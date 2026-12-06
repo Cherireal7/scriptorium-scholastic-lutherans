@@ -1,43 +1,41 @@
-# Jakob Andreae, *Theological Disputations* — Working Notes
+# Andreae — complete fresh English translation
 
-## Volume architecture
+## Editor instruction, 2026-12-06
 
-- One continuous master translation: `review/andreae-disputationes.md`.
-- One collected DOCX and PDF for the entire disputation corpus.
-- Disputations remain internally identified by number, title, date, and respondent, but are not published as separate translation files.
-- Source facsimiles may be grouped by witness under `sources-original/`; these are evidentiary files, not separate deliverables.
+Translate the complete collected disputations, starting again from the Latin; do not reuse either previous opening translation. Andreae now takes priority over Musculus and Melanchthon. Paedagogia remains untouched and reserved for Claude.
 
-## Disputation I — *De norma veritatis* (1588)
+## Source and scope
 
-## Scope
+1593 Montbéliard, Jakob Foillet, at the expense of Wendelin Humm. Title page verified visually, SBB PPN766549208, canvas 5. Source: https://content.staatsbibliothek-berlin.de/dc/PPN766549208/manifest . Shelfmark Be 2673. 672 scan canvases, including binding and colour target; printed body 642 pages. The supplied Filebin URL returns HTTP 404.
 
-Complete translation of the independent six-page disputation (four leaves including the title leaf), not an excerpt from the later collected *Disputationes theologicae*.
+The printed contents (canvases 21–22) lists 50 numbered disputations. Use this order, not the previous draft numbering. I is Scripture’s authority, II the judge in controversies. The independent 1588 De norma veritatis witness was previously called I; it is not automatically an extra chapter of this collected edition. Preserve it in the archive; compare any textual correspondence when translating collected II, without reusing the old English.
 
-## Text base
+Full scope includes title, Heerbrand’s preface, both dedicatory letters, original contents, Mackler’s poem, all 50 disputations, embedded letters and supplementary texts (including Luther and Eusebius Cleber). Preserve individual attributions; do not represent all included texts as Andreae’s authorship. Library section ranges overlap at shared boundary pages: verify each join visually.
 
-- Badische Landesbibliothek Karlsruhe, shelf mark 60 A 2690 R.
-- Regensburg: Johann Burger, 1588.
-- VD16 ZV 583; URN `urn:nbn:de:bsz:31-128697`.
-- Public Domain Mark 1.0.
-- Local facsimile and BLB OCR stored under `sources-original/`.
+## Files
 
-## Collation decisions
+- `review/andreae-disputationes.md`: new continuous master, translated directly from source images.
+- `review/archive-before-2026-12-06/`: preserved old draft and notes, excluded from new build.
+- `source-map.json`: library structural ranges, acquisition/mapping aid, not proof of translation completeness.
+- `sources-original/sbb-1593/manifest.json` and `NNNN.jpg`: local facsimile.
+- `acquire-source.py`: resumable four-connection source downloader.
 
-- The BLB OCR is heavily corrupted by long-*s*, ligatures, and hyphenated line endings. All substantive text was checked visually against PDF images 4 and 6–10.
-- Thesis 3 reads *Beroeensibus* and refers to Paul and Silas (Acts 17:11).
-- Thesis 4 reads *in Apostolorum doctrinam, quae indubitata erat*; “which was beyond doubt” preserves the argumentative force.
-- Thesis 10 prints Augustine’s older citation as “Epist. 19 ad Hieronymum”; modern numbering is Epistle 82.3. The first quotation is *Contra Maximinum* II.14.3.
-- Thesis 12 marginally identifies “Chusani epistola 2. de usu communionis.” The English retains Andreae’s three extracted propositions and typographical emphasis without attempting to reconstruct their wider Cusan context in the body.
-- The final declaration’s *cum ipso … nequaquam disputandum esse* has been rendered “no disputation whatsoever … is to be held with him,” preserving its procedural force.
+## Method
 
-## Editorial restraint
+Follow shared/translation-pipeline.md, shared/formatting-standard.md and current macOS build implementation. Faithful complete English; no summaries or omitted theses. Preserve thesis numbering, respondent/date, marginal citations, Greek and German meaning, source page references. Hidden source anchors in master. KJV for direct Scripture quotations, with significant differences recorded. Historical polemics remain the author’s text. No invented identifications or citation verification claims.
 
-The original is exceptionally short. No artificial parts, contents page, glossary, or decorative half-title sequence have been added. The reader-facing apparatus is limited to a source note and twelve notes needed to identify citations or explain editorial decisions.
+Any model credit in the new preface names Astra. Do not copy the obsolete Claude attribution. Final deliverable is one collected edition, PDF and editable DOCX, after source and Scripture audits. No claim of completion from mere scaffolding, source acquisition, or partial rendering.
 
-## Disputation II — *De auctoritate ... et perspicuitate Sacrae Scripturae*
+## Progress
 
-- Text base: Andreae, *Disputationes theologicae* (Montbéliard/Frankfurt, 1593), Staatsbibliothek zu Berlin, PPN 766549208, collection canvases 25–37.
-- Fourteen downloaded images include canvas 38 only as the boundary check: canvas 38 begins the next disputation, *De iudice in controversiis*.
-- Respondent: M. Christoph Scholtius of Breslau in Silesia; held in 1588.
-- Translation progress: complete through thesis 71, including the dedication and concluding transition to the disputation on traditions.
-- Thesis 7’s exact chronological claim, 2,461 years of oral transmission before the written Decalogue, has been preserved rather than harmonized with a modern chronology.
+Source acquisition and fresh translation in progress. Earlier two translations archived, not reused. Front matter and all 50 disputations remain subject to a coverage audit. See master source anchors for actual translated coverage.
+
+### Fresh draft checkpoint
+
+Disputations I–IV drafted directly from canvases 25–55 (printed pages 1–31): 71, 35, 80, and 31 numbered theses respectively. Number sequence check passes. Source, quotation, and layout audits remain pending; no final edition has been built. Continue with Disputation V, canvas 56. Original front matter remains to translate.
+
+Disputation V also drafted through its unnumbered conclusion: canvases 56–62, printed pages 32–38, 30 numbered theses plus subsequent prose. Next: VI, Traditions, lower canvas 62.
+
+Disputation VI drafted through thesis 53 and its concluding continuation, canvases 62–72 (pp.38–48). The full 72-item list in thesis 27 and 9-item list in thesis 42 are included. Next: VII, Christian Religion, lower canvas 72.
+
+Structural verification: Pandoc parses without warnings; six thesis sequences (300 total) contiguous; all footnote references defined uniquely; the two embedded lists parse as 72 and 9 items. Page-continuation paragraph breaks repaired. These mechanical checks do not constitute a translation or Scripture audit.

@@ -20,7 +20,9 @@ The completed [Praetorius *Syntagma Musicum* trilogy](https://github.com/Cherire
 
 - Musculus, *Precationes* — two volumes, Frankfurt on the Oder 1561 (strict) and Leipzig 1573 (enlarged); translated, audited and built 2026-11-26 (`devotional/musculus-precationes/`)
 
-**Volumes shipped as translation + PDF (some passes deferred):** Chytraeus 1594 Catechism, Selnecker *Institutes* Pars I + II, Grosse *Die alten Tröster*, Andreae *Disputationes*, Quenstedt *Exercitationes*, Kirchner *Enchiridion*.
+**Volumes shipped as translation + PDF (some passes deferred):** Chytraeus 1594 Catechism, Selnecker *Institutes* Pars I + II, Grosse *Die alten Tröster*, Quenstedt *Exercitationes*, Kirchner *Enchiridion*.
+
+**Andreae collected disputations (fresh restart, 2026-12-06):** The previous two-text draft is archived. Complete 1593 collection now in progress: I–VI freshly drafted from the Latin scan (300 numbered theses plus associated prose); VII–L and original front matter remain. Source and quotation audits pending. This is not a shipped complete collection.
 
 **In progress:** Flacius, *Catalogus Testium Veritatis* (~58%).
 

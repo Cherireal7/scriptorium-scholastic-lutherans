@@ -1,0 +1,464 @@
+[
+  {
+    "title": "Vorderdeckel",
+    "first_canvas": 1,
+    "last_canvas": 1,
+    "status": "not_translated"
+  },
+  {
+    "title": "Exlibris",
+    "first_canvas": 2,
+    "last_canvas": 2,
+    "status": "not_translated"
+  },
+  {
+    "title": "Vorsatz",
+    "first_canvas": 3,
+    "last_canvas": 4,
+    "status": "not_translated"
+  },
+  {
+    "title": "Druckermarke",
+    "first_canvas": 5,
+    "last_canvas": 5,
+    "status": "not_translated"
+  },
+  {
+    "title": "Vorwort",
+    "first_canvas": 7,
+    "last_canvas": 10,
+    "status": "not_translated"
+  },
+  {
+    "title": "Widmung",
+    "first_canvas": 11,
+    "last_canvas": 16,
+    "status": "not_translated"
+  },
+  {
+    "title": "Widmung",
+    "first_canvas": 17,
+    "last_canvas": 20,
+    "status": "not_translated"
+  },
+  {
+    "title": "Index Disputationum Quae In Hoc Opere Continentur.",
+    "first_canvas": 21,
+    "last_canvas": 22,
+    "status": "not_translated"
+  },
+  {
+    "title": "Beiträger",
+    "first_canvas": 23,
+    "last_canvas": 24,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Authoritate, Origine, Causa, ... Et Perspicuitate Sacrae Scripturae Veterus et Novi Testamenti.",
+    "first_canvas": 25,
+    "last_canvas": 38,
+    "status": "first_draft_complete_audit_pending"
+  },
+  {
+    "title": "Disputatio De Iudice In Controversiis De Fide & religione Christiana.",
+    "first_canvas": 38,
+    "last_canvas": 43,
+    "status": "first_draft_complete_audit_pending"
+  },
+  {
+    "title": "Disputatio De Dicto D. Pauli Ad Rom. XII. ...",
+    "first_canvas": 43,
+    "last_canvas": 52,
+    "status": "first_draft_complete_audit_pending"
+  },
+  {
+    "title": "Disputatio De Spiritu Et Litera.",
+    "first_canvas": 53,
+    "last_canvas": 55,
+    "status": "first_draft_complete_audit_pending"
+  },
+  {
+    "title": "De Autoritate Conciliorum In Ecclesia Dei.",
+    "first_canvas": 56,
+    "last_canvas": 62,
+    "status": "first_draft_complete_audit_pending"
+  },
+  {
+    "title": "Disputatio De Traditionibus.",
+    "first_canvas": 62,
+    "last_canvas": 72,
+    "status": "first_draft_complete_audit_pending"
+  },
+  {
+    "title": "De Religione Christiana Disputatio.",
+    "first_canvas": 72,
+    "last_canvas": 89,
+    "status": "not_translated"
+  },
+  {
+    "title": "Vorwort",
+    "first_canvas": 90,
+    "last_canvas": 90,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Trinitate.",
+    "first_canvas": 91,
+    "last_canvas": 101,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Duabus Naturis In Christo ...",
+    "first_canvas": 102,
+    "last_canvas": 115,
+    "status": "not_translated"
+  },
+  {
+    "title": "Studiosae Iuventuti In Academia Wittenbergensi ...",
+    "first_canvas": 115,
+    "last_canvas": 119,
+    "status": "not_translated"
+  },
+  {
+    "title": "Repetitio Doctrinae Reverendi In Christo Patris D. D. Martini Lutheri ...",
+    "first_canvas": 119,
+    "last_canvas": 160,
+    "status": "not_translated"
+  },
+  {
+    "title": "De Coena Dominica.",
+    "first_canvas": 160,
+    "last_canvas": 185,
+    "status": "not_translated"
+  },
+  {
+    "title": "Eine Schrifft Doct. Mart. Luth. De Transsubstantiatione ...",
+    "first_canvas": 186,
+    "last_canvas": 188,
+    "status": "not_translated"
+  },
+  {
+    "title": "Reverendo Et Clarissimo Viro ... D. M. Andreae Pouchenio ... Iacobus Andreae D. S. In Christo.",
+    "first_canvas": 188,
+    "last_canvas": 190,
+    "status": "not_translated"
+  },
+  {
+    "title": "Iacobus Andreae D. Studiosae Iuventuti in Academia Tubingensi S.",
+    "first_canvas": 190,
+    "last_canvas": 191,
+    "status": "not_translated"
+  },
+  {
+    "title": "Eusebii Cleberi Disputatio: De Unione personali duarum Naturarum in Christo.",
+    "first_canvas": 191,
+    "last_canvas": 266,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Dicto Pauli Ad Coloss. II. ...",
+    "first_canvas": 266,
+    "last_canvas": 276,
+    "status": "not_translated"
+  },
+  {
+    "title": "De Maiestate Hominis Christi ...",
+    "first_canvas": 276,
+    "last_canvas": 292,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Persona Christi, Et Unione Personali in Christo.",
+    "first_canvas": 292,
+    "last_canvas": 318,
+    "status": "not_translated"
+  },
+  {
+    "title": "Contra Impiam Et Blasphemam Doctrinam Calvinianorum.",
+    "first_canvas": 319,
+    "last_canvas": 319,
+    "status": "not_translated"
+  },
+  {
+    "title": "De Coena Domini perversa Doctrina Sacramentariorum.",
+    "first_canvas": 319,
+    "last_canvas": 330,
+    "status": "not_translated"
+  },
+  {
+    "title": "De persona Christi, Et Communicatione Idiomatum.",
+    "first_canvas": 330,
+    "last_canvas": 344,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Religiosa Adoratione Totius Christi ...",
+    "first_canvas": 344,
+    "last_canvas": 363,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Homine Ad Imaginem Dei Creato ...",
+    "first_canvas": 364,
+    "last_canvas": 368,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Viribus Humanis: Seu libero Arbitrio.",
+    "first_canvas": 369,
+    "last_canvas": 375,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio Contra Concilium Tridentinum, De Peccato Originis.",
+    "first_canvas": 375,
+    "last_canvas": 393,
+    "status": "not_translated"
+  },
+  {
+    "title": "Magnificio Viro ... Domino Achatio Hohenfeldero ... Iacobus Andreae D. Salutem.",
+    "first_canvas": 394,
+    "last_canvas": 396,
+    "status": "not_translated"
+  },
+  {
+    "title": "Alia Disputatio De Peccato Originis.",
+    "first_canvas": 396,
+    "last_canvas": 405,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Lege.",
+    "first_canvas": 405,
+    "last_canvas": 410,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Consiliis.",
+    "first_canvas": 411,
+    "last_canvas": 418,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Evangelio.",
+    "first_canvas": 419,
+    "last_canvas": 424,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Iustificatione.",
+    "first_canvas": 425,
+    "last_canvas": 434,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Bonis Operibus.",
+    "first_canvas": 434,
+    "last_canvas": 440,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Discrimine Veteris Et novi Testamenti.",
+    "first_canvas": 440,
+    "last_canvas": 445,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Ecclesia.",
+    "first_canvas": 445,
+    "last_canvas": 453,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Ministerio Ecclesiastico, Et eius efficacia.",
+    "first_canvas": 453,
+    "last_canvas": 464,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Iure Vocandi Ministros Ecclesiae.",
+    "first_canvas": 465,
+    "last_canvas": 471,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Sacramentis In Genere.",
+    "first_canvas": 471,
+    "last_canvas": 475,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Baptismo.",
+    "first_canvas": 475,
+    "last_canvas": 483,
+    "status": "not_translated"
+  },
+  {
+    "title": "Alia Disputatio De Baptismo.",
+    "first_canvas": 483,
+    "last_canvas": 493,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Sacramento Coenae Dominicae.",
+    "first_canvas": 493,
+    "last_canvas": 502,
+    "status": "not_translated"
+  },
+  {
+    "title": "Alia Disputatio De Sacramento Eucharistiae.",
+    "first_canvas": 503,
+    "last_canvas": 505,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Dicto Christi Ioannis Sexto:",
+    "first_canvas": 506,
+    "last_canvas": 527,
+    "status": "not_translated"
+  },
+  {
+    "title": "Vorwort",
+    "first_canvas": 527,
+    "last_canvas": 527,
+    "status": "not_translated"
+  },
+  {
+    "title": "Cyrillus Tom. 3. de recta Fide ad Theodosium ...",
+    "first_canvas": 527,
+    "last_canvas": 530,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De De Coena Domini ...",
+    "first_canvas": 530,
+    "last_canvas": 536,
+    "status": "not_translated"
+  },
+  {
+    "title": "De Persona Christi.",
+    "first_canvas": 536,
+    "last_canvas": 543,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Confirmatione.",
+    "first_canvas": 543,
+    "last_canvas": 548,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Poenitentia.",
+    "first_canvas": 548,
+    "last_canvas": 557,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Extrema Unctione.",
+    "first_canvas": 557,
+    "last_canvas": 561,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Sacramento Ordinis Dicto.",
+    "first_canvas": 561,
+    "last_canvas": 568,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Matrimonio.",
+    "first_canvas": 568,
+    "last_canvas": 579,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Praedestinatione.",
+    "first_canvas": 579,
+    "last_canvas": 596,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Regno Christi.",
+    "first_canvas": 596,
+    "last_canvas": 599,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Antichristo.",
+    "first_canvas": 599,
+    "last_canvas": 608,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Resurrectione Mortuorum.",
+    "first_canvas": 608,
+    "last_canvas": 611,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Calamitatibus, Et Cruce, Et Veris consolationibus.",
+    "first_canvas": 611,
+    "last_canvas": 614,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Invocatione Dei.",
+    "first_canvas": 615,
+    "last_canvas": 620,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Magistratibus Civilibus, Et Dignitate rerum Politicarum.",
+    "first_canvas": 620,
+    "last_canvas": 629,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio De Ceremoniis Humanis In Ecclesia.",
+    "first_canvas": 629,
+    "last_canvas": 636,
+    "status": "not_translated"
+  },
+  {
+    "title": "Synopsis Epistolae S. Pauli Ad Romanos.",
+    "first_canvas": 636,
+    "last_canvas": 653,
+    "status": "not_translated"
+  },
+  {
+    "title": "Disputatio Summarie Complectens Praecipua Capita, Quae in Epistola Pauli ad Romanos continentur.",
+    "first_canvas": 653,
+    "last_canvas": 666,
+    "status": "not_translated"
+  },
+  {
+    "title": "Vorsatz",
+    "first_canvas": 667,
+    "last_canvas": 668,
+    "status": "not_translated"
+  },
+  {
+    "title": "Spiegel",
+    "first_canvas": 669,
+    "last_canvas": 669,
+    "status": "not_translated"
+  },
+  {
+    "title": "Rückdeckel",
+    "first_canvas": 670,
+    "last_canvas": 670,
+    "status": "not_translated"
+  },
+  {
+    "title": "Buchrücken",
+    "first_canvas": 671,
+    "last_canvas": 671,
+    "status": "not_translated"
+  },
+  {
+    "title": "Farbinformation",
+    "first_canvas": 672,
+    "last_canvas": 672,
+    "status": "not_translated"
+  }
+]
