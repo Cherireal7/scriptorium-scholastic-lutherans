@@ -71,3 +71,9 @@ XIII now fully drafted through107, canvases276–292. Contiguous sequence1–107
 ## 2026-12-07 — XIV complete first draft; XV begun
 
 XIV242 theses plus full German Luther quotation drafted292–318. Contiguous sequence verified; printed220/201/404 corrected to200/202/204 with notes. XIV respondent Marbach/date1571 provisional;133 peculiar source branches of bodies retained;173 grammar shift noted;226 Hugh reference needs collation. XV heading and1–10 drafted319–320; NEXT11 begins320 and continues321. XV respondent spelling Varnbill provisional. All audits remain pending.
+
+## 2026-12-07 — XV complete first draft; XVI begun
+
+XV fully drafted through168, canvases319–344. Continuous sequence1–168 verified; Supper1–81 and Christology82–168. Full Brenz/Luther quotations148–149 retained. XV55 source Ioannes Stapulensis preserved,66 double-negative flagged,90/163 marginal references need collation,112 Vigilius compressed syntax flagged,140 Koran quotation translated from printed Latin. XVI heading and1–2 drafted344; NEXT3 begins344 and continues345. XVI respondent/date1581 provisional,2 marginal references provisional. All source/KJV audits pending; front matter remains untranslated.
+
+XVI completed first draft1–122, canvases344–363. Contiguous sequence verified. Repeated opponent quotations and all nine arguments preserved. XVI43 damaged/awkward Damascene wording provisionally rendered with note;90 source Philippians2 ending differs from KJV, retained. Unnumbered image-of-God disputation heading/preface/1–6 drafted364; NEXT7 begins365. All audits pending.

@@ -5329,7 +5329,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 [^xv-163]: The compact marginal citations are reproduced as printed. Their attribution, punctuation, and exact correspondence to the quoted passages require collation with the cited editions.
 
-## Disputation XVI. On the Religious Adoration of the Whole Christ according to the Divine and Human Nature
+# Disputation XVI. On the Religious Adoration of the Whole Christ according to the Divine and Human Nature
 
 1581\. Respondent: Master Tobias Bruno of Augsburg.[^xvi-respondent]
 
@@ -5342,3 +5342,279 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 [^xvi-respondent]: The heading's marginal entry reads “Anno 1581. Respond. M. Tobias Bruno, August.” The surname and identification of the place remain subject to bibliographical verification.
 
 [^xvi-2]: The lower marginal references appear to read “Dan. 4” and “2 Reg. 10”; they are retained rather than silently replaced with conjectured references.
+
+**3.** But since the divine majesty, considered in its own nature, of itself and absolutely, is dreadful to all creatures, not only because of its infinite power and wisdom but also, and especially, because of its most perfect holiness <!-- Source: canvas 345, printed p. 321 --> and justice, access to it does not lie open to sinners without a mediator.
+
+**4.** For as regards the mass of the whole human race, such as we all are begotten by our parents, the lot and condition of all men is the same, according to that saying of the Apostle: “They are all gone out of the way, they are together become unprofitable.” [Romans 3; Psalms 5, 14.][^xvi-4]
+
+**5.** Therefore in the Old Testament a mercy seat was appointed, at which place vows became acceptable to God and sacrifices were offered to the Lord for a sweet-smelling savor. From there also God, when invoked, gave answers to his chosen people. [Exodus 25.]
+
+**6.** But this was only a type and shadow of that true mercy seat and Mediator, the Savior promised from the very beginning of the world. [Hebrews 10; Genesis 3, 22, 26.]
+
+**7.** But the true and only Mediator between God and men is our Lord Jesus Christ, the Son of God and Mary, as it is written: “There is one God, and one mediator between God and men, the man Christ Jesus; who gave himself a ransom for all.” [1 Timothy 2.]
+
+**8.** He is the true mercy seat, foreshadowed by the type of the ancient Mosaic mercy seat, according to that saying of the Apostle: “Being justified freely by his grace through the redemption that is in Christ Jesus: whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the redemption of sins that are past, that he might be just, and the justifier of him which believeth in Jesus.” [Romans 3.][^xvi-8]
+
+**9.** But in order that he might discharge the office of Mediator and accomplish what was necessary for the salvation of the human race, he had to consist of two natures.
+
+**10.** For since satisfaction for sins could be made to the severity of God's most perfect justice only by the most bitter penalty of death, it was necessary to assume a nature which could both suffer and die.
+
+**11.** But since a mere man, a *psilos anthropos*, however holy, could not endure and overcome the terrors of death and hell, and thus of God's infinite and most grievous wrath, as greatly as God can be angry with a sinner, it was also necessary that he be God.
+
+**12.** Therefore, being related to both parties, God the Father and men—to him on account of the utterly simple unity of the divine nature, but to us on account of the assumption of human nature—by enduring suffering and rendering his obedience unto death, he reconciled the human race <!-- Source: canvas 346, printed p. 322 --> to God the Father as the true and only Mediator.
+
+**13.** Therefore this true and only Mediator, consisting of two natures, namely divine and human, according to his love toward the human race earnestly calls all sinners to himself when he says: “Come unto me, all ye that labour and are heavy laden, and I will give you rest.” [Matthew 11.]
+
+**14.** For God does not will the death of any sinful man, but that all should live eternally with him, the Father, and the Holy Spirit, as he says in the Prophet: “As I live, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live.” [Ezekiel 18, 33.]
+
+**15.** Let us therefore approach this Mediator, our Lord Jesus Christ, as the throne of grace, with true faith and full assurance of spirit, that we may obtain mercy. [Hebrews 4.]
+
+**16.** For clear testimonies stand in Scripture that this Mediator must be invoked, as it is written: “All kings shall fall down before him: all nations shall serve him.” Likewise: “Prayer also shall be made for him continually; and daily shall he be praised.” [Psalm 72.] Isaiah 11: “The Gentiles shall entreat him.” Psalm 45: “The king shall greatly desire thy beauty: he is thy Lord, thy God; and they shall worship him.” Isaiah 49: “Kings shall see and arise, princes also shall worship, because of the LORD that is faithful.” Hebrews 1: “And let all the angels of God worship him.”[^xvi-16]
+
+**17.** But because the Mediator's person consists of two natures, one of which is the Creator of all created things, while the other is a creature, an unhappy controversy has arisen in the Zwinglian and Calvinist school concerning according to which nature he must be invoked. With it they now endeavor to disturb our churches also.
+
+**18.** For since it is proper to the divine nature alone to be adored with religious worship, as it is written, “Thou shalt worship the Lord thy God, and him only shalt thou serve,” the Calvinist teachers vehemently contend that this worship is by no means owed to the human nature, which is a creature, nor can it be attributed to it without offense to the divine majesty. [Deuteronomy 6; Matthew 4.]
+
+**19.** And it is manifest that this worship of adoration presupposes a nature to which all things are most present and which knows them all, which is a knower of hearts, searching hearts and trying the reins, which also sees the recesses and groanings of hearts. The Zwinglians assert that this by no means belongs to the human nature.
+
+**20.** Therefore, since these things are proper to an omnipotent nature, but the human nature itself in Christ is neither omnipotent of itself nor, according to their opinion, has omnipotence really been communicated <!-- Source: canvas 347, printed p. 323 --> to it or can it be communicated to it, the Zwinglian and Calvinist teachers most zealously contend that religious invocation must by no means be directed to it, however much it is established in and remains in the personal union. [1. Lambert Daneau. 2. Beza. 3. The Orthodox Zwinglian Consensus.]
+
+**21.** Although these things are plausibly proposed, nevertheless it is in truth horrible blasphemy against the person of the Mediator, our Lord Jesus Christ, to deny religious adoration to Christ insofar as he is man. By this not only is his due honor withdrawn from him, but the highest consolation is also taken away from the faithful in their greatest temptations.
+
+**22.** For since, insofar as he is man, he is most closely related to us miserable sinners, for that reason we also approach with greater confidence that, as our flesh, he will hear our prayers.
+
+**23.** But when they endeavor to establish by testimonies of Holy Scripture that religious adoration must be directed to the divinity alone, they reveal their impiety more fully.
+
+**24.** This impious doctrine arose from the perverse disputation concerning the communication of the properties of the natures in Christ and its Nestorian interpretation. Since the Zwinglians and Calvinists deny that this communication is real, and teach that it consists only in an interchange of names, and therefore affirm that it is nothing other than an expression and manner of speaking, it was necessary that they should at last slip into this foul error also concerning the adoration of Christ.
+
+**25.** Nor indeed is there any controversy concerning Christ's human nature in the abstract, considered of itself, in itself, or properly according to itself and without regard to its union with the Word. Rather, the whole dispute concerns Christ's human nature assumed by the Son of God into the unity of his person and remaining in the union.
+
+**26.** For whoever adores the human nature outside the personal union, in itself, of itself, according to itself and according to the property of its nature, as though it subsisted of itself—as is the nature of all the Patriarchs, Prophets, Apostles, Martyrs, and other holy men—with the religious worship owed to God alone, let him be anathema.
+
+**27.** Similarly also, whoever directs his invocation to Christ's human nature separately, without consideration of the divine nature with which Christ's flesh is hypostatically united and joined in the person of the Son of God, undoubtedly errs.
+
+**28.** For that Christ's flesh, or his human <!-- Source: canvas 348, printed p. 324 --> nature, which John the Evangelist embraces under the name of flesh when he says, “The Word was made flesh”—that is, the Son of God was made man—is adored with religious worship, it has neither of itself nor from itself, but only from this: that the human nature, assumed and personally united with the Word, has been exalted and placed upon the throne proper to God's majesty. [John 1.]
+
+**29.** Therefore, when Christ's flesh remains in and is considered in this personal union, religious invocation is directed, on account of this union, no less to it than to the Godhead.
+
+**30.** Thus the whole Christ is adored with one religious adoration, not only as God but also as man.
+
+**31.** For insofar as he is God by nature, he is adored of himself with the Father and the Holy Spirit, to whom this worship is properly and intrinsically owed. But insofar as he is man, he is adored not of himself but on account of the Word, by whom the man has been personally assumed, as antiquity has spoken.
+
+**32.** Therefore when we say that the whole Christ is adored with religious worship, we say that the object of that adoration is not only the divinity but also the humanity assumed by the Son of God into the unity of his person.
+
+**33.** Hence we read in Matthew 14: “Then they that were in the ship came and worshipped him, saying, Of a truth thou art the Son of God.” Here they adored Christ not only in respect of the divinity but also insofar as he is man. This was also done elsewhere in many places, Mark 5; John 9.
+
+**34.** Therefore we say that the doctrine of the Zwinglians and Calvinists is execrable, because they affirm that whoever directs the religious worship of adoration not only to the Godhead as the sole object of religious adoration, but also to Christ's flesh or human nature, even as it remains in the personal union, is accursed, a blasphemer, an idolater, and condemned by God's mouth. [Lambert Daneau.]
+
+[^xvi-4]: The compact marginal Psalm reference appears as “Psal. 5 14.” Its punctuation and first numeral require collation; the quotation corresponds to Romans 3:12.
+
+[^xvi-8]: The printed quotation has *redemptionem* (“redemption”) where Romans 3:25 ordinarily has remission; this reading is preserved. Andreae omits the intervening words before the end of verse 26.
+
+[^xvi-16]: The Isaiah 11 and Psalm 45 quotations differ from the KJV and are translated from the Latin as printed, including “thy God” and the plural “they shall worship him.”
+
+**35.** But lest anyone suppose that we have invented these things and unjustly imputed them to our Calvinist and Zwinglian adversaries, we shall append their words entirely unchanged, and the arguments by which they endeavor to establish this impiety, so that studious youth may know to beware of it. For thus writes Daneau, a celebrated champion of the Calvinist sect in our time: “‘Cursed,’ says the Prophet, speaking in God's own person, ‘be the man that trusteth in man, and maketh flesh his arm.’ But Christ's flesh is true flesh, and the man Christ is a true man. Whoever adores or invokes any man with religious worship places his trust in the one whom he thus <!-- Source: canvas 349, printed p. 325 --> invokes and adores. Therefore whoever directs his adoration or invocation to Christ's flesh itself is accursed by God's own mouth.” Thus far Lambert Daneau's words. [Jeremiah 17. First argument against the religious adoration of Christ's flesh. Daneau, in the examination of Chemnitz's book, p. 417.]
+
+**36.** This argument of Daneau, transcribed word for word from his book, should be refuted not with a pen but with a thunderbolt. In it he affirms that whoever places his trust in the man Christ insofar as he is a true man and directs his adoration to his flesh is accursed by God's own mouth, whereas the Prophet speaks of a simple, bare, and mere man, who is only man and a *psilos anthropos*. But Christ is not a *psilos anthropos*, that is, only man; rather, he is such a man as is united with God, as learned antiquity speaks, and constitutes one personal unity with the Word, the Son of God. Therefore the ancient orthodox teachers of the Church also frequently call him a deified man. [Gregory Nazianzen; Damascene.]
+
+**37.** Nor let the Calvinists, subtle indeed and knowledgeable in the doctrine of learned antiquity, here charge us with ignorance of concrete and abstract terms, saying that not a man but humanity was assumed by the Son of God.
+
+**38.** For thus they would also have to accuse the orthodox Fathers, whose clear testimonies confirm that they frequently spoke in this manner. We shall enumerate some of them. Cyril, book 9 of the *Thesaurus*, chapter 3: “He assumed man, not to plunge the free nature of the Godhead into the form of a servant, but to raise our servitude to the honor of ruling.” Gregory of Nyssa, in Theodoret's second dialogue: “This very right hand of God, the maker of all things, brought the man united to it to its own sublimity.” Jerome, on the Epistle to the Philippians, chapter 2: “Because the assumed man deigned to humble himself, the divinity, which cannot be humbled, exalted him who had been humbled.” Didymus of Alexandria, book 3 *On the Holy Spirit*: “Because this God the Word assumed man, and raising him after death set him above all principalities, powers, virtues, and dominions, all the angels of God are subjected to him, commanded to adore him, knowing that he is united with God the Word,” and so forth.
+
+**39.** Nor is it unknown to the Sacramentarians that the term “man” is a species, and therefore, even with Daneau himself as witness, a name of nature signifying humanity, and in this manner abstract. It is not concrete unless you add the name “Christ.” These are Daneau's words: “These expressions, ‘God,’ ‘man,’ if I may say so with Chemnitz's leave, are sometimes names of natures, but not always of persons,” and so forth. [Daneau, in the examination of Chemnitz's book, pp. 2, 23.][^xvi-39]
+
+**40.** Therefore we say that it is blasphemy and a detestable and abominable heresy that the Calvinists forbid us to place our trust in the <!-- Source: canvas 350, printed p. 326 --> man Christ and to adore him with religious worship insofar as he is man.
+
+**41.** But with blasphemous mouth they also affirm that we who adore the man Christ are idolaters. “Those,” says Daneau, “are true idolaters who serve, that is, adore or invoke, those who by nature are not gods. Galatians 4. But Christ's flesh is not God by nature, although it is hypostatically united to the true God. Therefore those who direct their invocation properly to it are true idolaters.” [Second argument against the religious adoration of Christ's flesh. Mark well.] “But this word ‘by nature,’” says Daneau, “is of such weight in this passage of Paul that even if Chemnitz's invention concerning the real communication of the essentials of the Godhead into the assumed human nature were true, nevertheless it would not follow that Christ's flesh is the object of adoration, because it would be God by grace, not by nature.” [Mark well.]
+
+**42.** From this single argument alone it is clear that we invent nothing against the Calvinist teachers, since they themselves openly testify that although Christ's flesh is hypostatically united to the true God, nevertheless it is by no means therefore to be adored with religious worship, nor can it be adored without idolatry. For even if the true God communicated to it his majesty, which is proper to the Godhead, nevertheless because it is not God by nature, that is, is not the divine nature, therefore it must by no means be adored. This must be carefully noted.
+
+**43.** But as regards the minor proposition, when they say, “Christ's flesh is not God,” we oppose to it that saying of Damascene: “The Lord's flesh has been deified, being made at once God and of God, as Gregory, the speaker of divine things, says: of these, the one deifies, while the other has been deified. I would venture to say that what anoints becomes at once God and man, and what is anointed becomes God.” [Damascene, book 3, chapter 17, *On the Orthodox Faith*.][^xvi-43]
+
+**44.** Nor indeed has the deified flesh therefore been turned away from its own nature, as the same Damascene says, or from its natural properties. [In the same place.]
+
+**45.** For even after the union the natures remained unconfused and their properties unharmed. But “God's flesh,” says Damascene, “has been enriched with divine actions on account of its most pure union with the Word, namely the hypostatic union, by no means suffering the loss of its natural properties.” [In the same place.]
+
+**46.** But lest anyone stumble over the word “properly,” its homonymy or equivocal use must also be explained. Sometimes it is referred to the Godhead alone, because it is said to be proper to the divine nature, to which the religious worship of adoration belongs not on account of something <!-- Source: canvas 351, printed p. 327 --> else but on account of itself and simply. At other times it is referred to the assumed human nature, in comparison with other men and all creatures, on account of the personal union, because by reason of this it is proper to this assumed substance alone, taken into the unity of the person of the Son of God, to be adored with the Word. But how Daneau employs it, he himself is his own best interpreter when he writes: “But how, I ask, can it happen that if Christ's human nature is honored and adored with religious worship just as the divine nature is, it is not itself also divine, or God, and consequently how can the distinction of those natures now remain intact?” [Page 419.] And a little later: “Indeed, confusion of the natures necessarily follows from this, that Christ's flesh is to be adored just as the Godhead.”
+
+**47.** Hence it is manifest that Daneau denies religious adoration to Christ's flesh for this reason: namely, that it does not have this from itself and of itself by the property of its nature, which is attributed to the Godhead alone. For this reason he also asserts that the Godhead alone is the sole object of adoration.
+
+**48.** Therefore he also removes religious adoration as idolatrous from Christ's human nature not only in respect of the abstract, as it is considered outside the union, as many have hitherto falsely supposed, but simply and in every respect and manner. He teaches that it must not be adored either of itself and properly, because it is not God by nature, or on account of the union or the communication of the divine majesty proper to the Godhead, because it has this only by grace, which itself is not a sufficient cause for it to be adored, since nothing must be adored except what is God by nature. Galatians 4. “For,” he says, “Christ's flesh in the union itself is true flesh and truly a creature, and therefore is never to be adored with religious worship.”
+
+**49.** But we teach the contrary: that the Son of God, insofar as he is God, is indeed the proper object of adoration, and that the religious worship of adoration is properly owed to him alone insofar as he is God. But because the assumed nature is personally united with the Word, although this is not proper to the flesh as it is proper to the Godhead, nevertheless in comparison with other men it is also said to be proper to it on account of the unity of the person of the Son of God.
+
+**50.** For as there is one Christ, God and man, so God and man, the whole person and the whole of him, is one object of adoration, since he is adored not with one adoration insofar as he is God and another insofar as he is man, but with one adoration according to both natures, notwithstanding <!-- Source: canvas 352, printed p. 328 --> that the assumed flesh is not God by nature. Since Daneau denies this, he is openly convicted of Nestorianism.
+
+**51.** We have wished to give these admonitions especially on account of those who, fleeing the light, are unwilling openly to profess their faith, or rather their false opinion, and do not desire to be taught, but in corners continually rattle against us the names of Eutychians, Marcionites, and Manichaeans. Thus the godly may have something to oppose to the outcries of those who complain that the Calvinists are being wronged and clamor that they speak of Christ's humanity in the abstract when they forbid religious adoration to be directed to it.
+
+**52.** For they openly testify—as we shall point out a little later in the following propositions—that Christ's flesh must be adored neither in the abstract nor in the concrete, that is, considered neither outside nor within the union. Daneau's words run thus: “Does Chemnitz therefore say that Christ must not be adored outside the union? But who ever said or thought this? Indeed, the Fathers themselves, whose testimonies I have produced, deny that our adoration should be directed to Christ's flesh even as it remains in the union itself.” [In the examination of Chemnitz's book, p. 420. Mark well.]
+
+**53.** But let us also recite their remaining arguments: “Whoever invokes a creature or adores it with religious worship is a blasphemer against God. Deuteronomy 4, 10; Matthew 4. Christ's flesh, even glorified and remaining in the union of Christ's person, is a creature. Therefore whoever directs his adoration to it blasphemes God.” [Third Calvinist argument. Mark well.]
+
+**54.** The solution of this argument is easy and ready. For we must answer that the major proposition speaks of a creature which is only a creature.
+
+**55.** For although Christ's flesh, that is, his glorified human nature, even as it remains in the union, is and remains a creature, nevertheless the prophetic and apostolic writings teach that it has been exalted into the majesty proper to the Godhead, in which it is adored and invoked together with the Godhead with one *latria* and religious worship proper to God.
+
+**56.** This honor has fallen to none of the angels. For to which of the angels did he say, “Sit on my right hand”? But he said it to Mary's Son. [Hebrews 1.]
+
+**57.** His humanity also knows, sees, and hears the recesses, groanings, and sighs of hearts, as judge of the living and the dead.
+
+[^xvi-39]: The marginal page reference appears as “2. 23.” and is retained pending collation of Daneau's edition.
+
+[^xvi-43]: The printed Latin has the awkward “*simul Deus & Deus facta*.” The English provisionally understands the second occurrence as genitival (“of God”), consistent with the following contrast between what deifies and what is deified. This quotation requires collation with the cited Latin edition.
+
+**58.** “Those who adore or invoke their fellow servants and those who are among their brethren with religious worship are rebuked and condemned by the Holy Spirit himself through the angel. Revelation 19, 22. But Christ, insofar as he is man, is a <!-- Source: canvas 353, printed p. 329 --> fellow servant and one of our brethren, although the firstborn. Therefore Christ, insofar as he is man, must not be adored or invoked.” [Daneau's fourth argument.]
+
+**59.** This argument too is blasphemous against Christ. In it the Calvinists affirm that whoever adores Christ insofar as he is man is condemned by the Holy Spirit, because he is our fellow servant, just as the angels also must by no means be adored.
+
+**60.** For Christ, now remaining in glory according to the flesh, is not a servant or fellow servant but our Lord: according to the divinity born of the Father, but according to the flesh made Lord through the union and exaltation, as it is written: “Ye call me Master and Lord: and ye say well; for so I am.” [John 13.] Likewise: “Therefore let all the house of Israel know assuredly, that God hath made that same Jesus, whom ye have crucified, both Lord and Christ”—made him, I say—and so forth. And Damascene: “Christ's flesh, always united to God's Word according to the hypostasis, how shall it be a servant? For since Christ is one, he cannot be his own servant and Lord, for these are spoken not absolutely but in relation to another. Whose servant, then, will he be? The Father's? Then not all things whatsoever the Father has belong to the Son, if he is the Father's servant, for he is by no means his own.” [Damascene, book 3, chapter 21. Mark well.] And again: “But those who call him a servant divide him in two, like Nestorius. We, however, call him Ruler and Lord of every creature.” Thus far Damascene.
+
+**61.** Hence it is no longer to be wondered at that the Calvinist teachers instruct their hearers in their public sermons neither to bend the knee nor uncover the head at the name of Jesus whenever it is named. For since they deny him what is greater, namely religious adoration and invocation, it is by no means surprising that he should therefore also be judged unworthy of this ceremony and outward honor, yet it is dreadful to hear.
+
+**62.** But now to reduce Christ, established in divine glory, to the number of servants or fellow servants—what else is this than to depose him from the right hand of the power and majesty of God the Father? We adore and worship him as Lord, placed at the Father's right hand in his glory.
+
+**63.** Therefore, since these four arguments breathe nothing but extreme and abominable impiety, in which Daneau horribly abuses the testimonies of Holy Scripture against the intention of the Holy Spirit to debase the majesty of the man Christ, we <!-- Source: canvas 354, printed p. 330 --> in turn openly confess that those themselves are accursed, blasphemous, and condemned by God's mouth who deprive Christ Jesus our Lord, insofar as he is man, of the glory and honor of religious adoration, and thus strip him of his divine majesty into which he has been received as man.
+
+**64.** The fifth argument is the same as the second: “God alone must be adored. Revelation 19, 22. But Christ's flesh is not God. Therefore,” and so forth. To the minor proposition we answer with Damascene by a distinction. For although the flesh is not God by nature, nevertheless it has been assumed into the unity of the Word, whence it has also been made a participant in this honor of religious adoration and invocation. [Fifth argument.]
+
+**65.** “When Paul says that Christ must be adored, he explains in respect of which nature this must be attributed to him, calling him God, Romans 9. Therefore Christ must be adored insofar as he is God, not insofar as he is man.” [Sixth argument.]
+
+**66.** But in that passage the Apostle treats not at all of adoration, either insofar as he is God or insofar as he is man, but incidentally of Christ's person and of the distinction of the natures in Christ's person: whence Christ is according to the flesh, namely from the fathers, who nevertheless is not only man but also true God, blessed above all forever. [Romans 9.]
+
+**67.** But because God and man are one person in Christ, therefore the glory owed to God and the worship of adoration are attributed to him not only as God but also insofar as he is man.
+
+**68.** “The Lord says in Isaiah 42, ‘My glory will I not give to another.’ Christ's flesh is not God. Therefore God's glory must not be given to it. But this glory is religious adoration.” [Seventh argument, p. 418.]
+
+**69.** The Prophet speaks of idols when he says, “My glory will I not give to another, neither my praise to graven images.” These idols have not been assumed into the unity of the person of the Son of God. Of them the Apostle says, “An idol is nothing in the world.” [1 Corinthians 8.] Therefore it is horrible blasphemy to compare Christ's flesh, placed upon the throne proper to the divine majesty, with idols.
+
+**70.** For Christ's flesh has been assumed into the unity of the person of the Son of God and subsists in his hypostasis, existing in one personal unity with it.
+
+**71.** Therefore when the glory of adoration is attributed to the assumed flesh, it is not given to another person, of whom the Prophet speaks, separated from the person of the Son of God, but to the nature which subsists in the person of the Son of God.
+
+**72.** Hence it is written concerning Christ according to his humanity: “Father, glorify <!-- Source: canvas 355, printed p. 331 --> thou me with the glory which I had with thee before the world was.” Likewise, that he is in the glory of the Father. [John 17; Philippians 2.] Therefore that statement taken from Isaiah has nothing to do with Christ's flesh, nor can it be referred to it without blasphemy.
+
+**73.** “This was once Nestorius's error: to teach that Christ insofar as he is man must be adored together with the Word. Therefore whoever today teaches and urges the same is a Nestorian.” [Eighth Calvinist argument, p. 418.]
+
+**74.** This argument is answered by distinguishing the word “with,” which is employed in two ways in this disputation. Sometimes it joins person with person; at other times, nature with person.
+
+**75.** Therefore when someone teaches that Christ's flesh, or the assumed man, is a person of its own which subsists of itself outside the union or hypostatic unity of the Word, and that it must be adored with God the Word, he professes Nestorius's error, condemned by the Council of Ephesus in the eighth anathema. Its words are these: “If anyone dares to say that the assumed man must be co-adored with God the Word, co-glorified, and jointly named God, as one with another—for the prefix ‘with’ forces the foregoing things to be understood thus—and does not rather venerate Emmanuel with one supplication and render him one glory, according as the Word was made flesh, let him be anathema.”
+
+**76.** But since the Word and assumed flesh are one person, not two persons, invocation is therefore not directed as to two Christs separated from each other. Rather, as the person is one, so the adoration also is one, so that the flesh is accorded the same honor of religious adoration and stands as the object of that adoration no less than the Godhead itself.
+
+**77.** Therefore when it is said that the assumed flesh is adored with the Word in religious worship and has been constituted the object of religious invocation, the little word “with” is employed very differently.
+
+**78.** For it does not signify that one is adored with another, but that what has been assumed into the unity of the hypostasis of the adorable person is glorified with one and the same honor. For thus Damascene speaks: “We say that Christ sits bodily at the right hand of God the Father. But we do not speak of a local right hand of the Father. For how does he who is uncircumscribed have a local right hand? For a local right and left belong to things that are circumscribed. Therefore by the Father's right hand we understand the glory and honor of the Godhead, in which the Son of God, existing before the ages as God and consubstantial with the Father, became incarnate in the last times and sits bodily, his flesh being <!-- Source: canvas 356, printed p. 332 --> glorified together with him. For he is adored with his flesh by every creature with one adoration.” Likewise: “We adore the Son with the Father and the Holy Spirit, incorporeal indeed before the assumption of humanity, and now the same incarnate and made man, and together with this existing as God. Therefore his flesh according to its own nature, if in thought you separate the humanity from the divinity, is not adorable; but united to God the Word, it is adored on account of him and in him.” [Damascene, book 4, chapter 2, *On the Orthodox Faith*.] Here he uses the prefix “co-” and the word “with” concerning Christ's flesh, but differently from their use by the Council of Ephesus in the eighth anathema.
+
+**79.** Ninth argument: “All the orthodox Fathers teach that invocation and adoration must be directed not to Christ's flesh itself, even as it remains in the hypostasis of the Son of God, but to the Son's Godhead itself. Therefore whoever wishes, holds, and says that when Christ is adored or invoked Christ's flesh itself is also the object of such adoration and invocation contradicts the orthodox Fathers, godly and learned antiquity, and the Church.” [Ninth Calvinist argument, p. 418.]
+
+**80.** The writings of the orthodox Fathers refute the vanity of this argument. For the testimonies of the Fathers and of godly antiquity are manifest and clear, teaching that not only Christ's Godhead but also his humanity must be adored with religious worship. Cyril, in the defense of the eighth anathema: “If anyone says that the Lord's flesh is from above and not from the Virgin Mary, or that a conversion or confusion of the natures has occurred, or that our Lord's flesh is not to be adored as being a man's, and is not to be adored as the flesh of the Lord and God, the holy and catholic Church anathematizes him.” Theodoret: “The Lord's body, glorified with divine glory, is adored by the heavenly powers.” Likewise: “That body has been deemed worthy of sitting at God's right hand and is adored by every creature, as that which is called God's body.” Ambrose: “The angels adore not only Christ's divinity but also his footstool.” Chrysostom: “Truly it is great, marvelous, and full of amazement that our flesh sits on high and is adored by angels and archangels. Often revolving this in my mind, I am transported with wonder and think great things concerning the human race.” Augustine, on Psalm 98: “He took earth from earth, because flesh is from the earth, and he received flesh from Mary's flesh. And because he walked here in that very flesh and gave that very flesh to be eaten for salvation, no one eats that flesh unless he has first adored it. We have discovered how such a footstool of the Lord may be adored. And not <!-- Source: canvas 357, printed p. 333 --> only do we not sin by adoring it, but we sin by not adoring it.” The same, on John, *On the Lord's Words*, sermon 58: “But I adore the Lord's flesh, indeed the perfect humanity in Christ, because it has been assumed by the divinity and united to the Godhead, so that I confess not one and another but one and the same God and man to be the Son of God.” “I fear to touch a coal because of the fire joined to the wood. I adore both natures of Christ my God together because of the Godhead united to the flesh.” Damascene, book 3, chapter 2, *On the Orthodox Faith*.
+
+**81.** Therefore it is clearer than the midday light that the Calvinist teachers openly profess Nestorianism when they withdraw from Christ according to the flesh the worship of religious adoration. By this reasoning Christ is divided into two persons, one of which is adored while the other adores the Godhead. [Pages 422, 423.]
+
+**82.** For Daneau's words run thus: “Faith acknowledges and apprehends Christ as both God and man insofar as it regards him as our Redeemer. Nevertheless it does not therefore confuse the operation of the Godhead in the work of this redemption and salvation, or its glory or honor, with the operation, glory, and honor of Christ's humanity, so that true and Christian faith should attribute equal honor to both natures. Rather, it leaves to the Godhead what is proper to it, such as to be adored and invoked, and to Christ's flesh what belongs to flesh and a creature: to be less, indeed to adore that Godhead to which it is united in person.”
+
+**83.** For just as Nestorius left to Christ's flesh the things proper to it—to be born of a woman, suffer, and be crucified—and was unwilling to say that God was born of a woman, suffered, and was crucified, although he confessed not two Christs but one Christ, a single person, so the Calvinists leave to Christ's flesh what is proper to flesh, namely to adore, and wholly take away from it what is proper to the Godhead, namely to be adored. They deny that this honor can be attributed to Christ's flesh without confusion of the natures and without equating the human nature with the divinity.
+
+**84.** From this it follows that, just as no wrong was done to Nestorius when he was accused and condemned by the Council of Ephesus for teaching two Christs—one God, who was neither born of a woman nor suffered nor was crucified, but another who was born of a woman, suffered, and was crucified—no account being taken of his protestation that he taught not two persons in Christ but one single person, so also no wrong is done to the Calvinists when they are accused and justly condemned for the same Nestorian heresy. For they contend that the glory and honor of <!-- Source: canvas 358, printed p. 334 --> adoration belong to the Godhead alone, so that it is adored, but can in no way be attributed to the flesh. Rather, it belongs to the flesh to adore the Godhead to which it is united in person, although they too clamor that they believe the unity of Christ's person.
+
+**85.** For just as he denied that the properties of the humanity—to be born of a woman, suffer, be crucified, and so forth—were communicated to the divinity in Christ's person, so the Calvinists deny that the properties of the Godhead, which are embraced in the single term “omnipotence,” are communicated to the human nature.
+
+**86.** Hence they conclude that since it is proper to the Godhead alone to be adored with religious worship, therefore this worship and honor by no means belong to Christ's flesh, even in the union itself. This is openly Nestorian. For by this reasoning two persons are openly constituted in Christ: one which is adored, and another which adores that to which it is proper to be adored.
+
+**87.** For where actions and sufferings which belong to the whole person are divided and separated, there it is manifest that the natures also are separated and two persons constituted.
+
+**88.** From all these things it manifestly appears what Satan seeks through the disputation instituted concerning a verbal communication of properties: namely, to strip Christ insofar as he is man of all his divine majesty and depose him from the right hand of the power and majesty of God the Father, and thus finally also deny that he is God, which Calvinists in great number are now beginning to do in many places.
+
+**89.** But Christ's adoring God the Father while walking upon earth took place in the state of humiliation. Now, after laying aside the form of a servant, exalted to the Father's right hand according to the human nature, he is invoked in his entirety, as God and man, with one religious adoration together with the Father and the Holy Spirit.
+
+**90.** For since Jesus Christ, Mary's Son, was in the form of God from the very time of his conception, “thought it not robbery to be equal with God: but made himself of no reputation, and took upon him the form of a servant, and was made in the likeness of men: and being found in fashion as a man, he humbled himself, and became obedient unto death, even the death of the cross. Wherefore God also hath highly exalted him, and given him a name which is above every name: that at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; and that every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.” [Philippians 2.][^xvi-90]
+
+**91.** The context of the words itself teaches that these words of the Apostle concerning the form of a servant must be understood not absolutely of the nature of <!-- Source: canvas 359, printed p. 335 --> humanity, but of the servile condition which Christ insofar as he is man took upon himself for the sake of our salvation.
+
+**92.** For according to the divinity he could neither be exalted nor humbled; this took place according to the humanity, as the orthodox Fathers have unanimously written.
+
+**93.** Likewise also, according to the divinity nothing was bestowed upon him by grace, which St. Paul by the word *echarisato* shows to belong to Christ according to the humanity, so that now every knee of things in heaven, in earth, and so forth should bow to the exalted nature, namely the flesh, which is to be adored and worshipped.
+
+**94.** Thus Christ, exalted in the Father's glory, laid aside the form of a servant of which Paul speaks. Having been made Lord, he retains the human nature perpetually and never again lays aside what he assumed, as Damascene says.
+
+**95.** Therefore, just as according to the human nature he took upon himself for a time the form of a servant—which signifies not human nature but a servile condition, as the Apostle explains in many words in that passage, “was made in the likeness of men: and being found in fashion as a man”—so according to the same humanity he obtained this glory and majesty: that at the name of Jesus, that is, not only to his divinity but also to his humanity, every knee of things in heaven, in earth, and under the earth should bow, that is, he should be adored, as it is written: “Every knee shall bow to me.” [Romans 14.]
+
+**96.** Moreover, the fraud and deceit which the Calvinists and Zwinglians use to deceive as many as possible must be noted: when they teach that the whole Christ must be adored, they nevertheless understand this of only one nature, namely the divine.
+
+**97.** For they understand this of the person, which the human nature does not constitute, but which is whole in itself.
+
+**98.** But there is a great difference between the expressions when we say “the person of the Word” or “the person of Christ,” although there is numerically one person, not two persons in Christ.
+
+**99.** For the person of the Word consists of one divine nature and a personal property by which the Son is said to be begotten of the Father.
+
+**100.** But Christ's person consists not of only one nature but of two, even with Daneau himself as witness when he says that we indeed adore and invoke the whole Christ, lest we divide or separate Christ's person, <!-- Source: canvas 360, printed p. 336 --> which is one, consisting of both natures. [Page 415.]
+
+**101.** Therefore when Daneau adds that adoration and invocation are not properly directed to the whole of Christ, not even on account of the union, even if he fully conceded that a communication of the essential properties of the divine nature had also taken place in the human nature, but must be directed to the Godhead alone, it is manifest that he teaches that not the whole Christ must be adored but only one nature, namely the divinity, to which it is proper to be adored.
+
+**102.** For what else is “the whole of Christ” than “the whole Christ”? And what else is “the whole Christ” than “the whole of Christ”? As Augustine says: “Take,” he says, “the whole Christ: the Word, mind, reason, and flesh; this whole is Christ.” [Tractate 23 on John.] So also Damascene: “I fear to touch a coal because of the fire joined to the wood. Thus I adore both on account of the Godhead joined and united to the flesh.” Likewise Leo, sermon 8 on Lent: “Do not think as though in Christ there were either humanity alone or divinity alone; but faithfully believe both, adore both.”
+
+**103.** Therefore the statement that the whole Christ, but not the whole of Christ, must be adored must be driven out of school and Church alike as an absurd, incoherent, and impious invention.
+
+**104.** They also abuse a comparison taken from a king's garment and diadem, which the Fathers employed in a very different sense: these are venerated and honored civilly when the king is clothed in them, but by no means when they lie separately. [Daneau, p. 421.]
+
+**105.** For although they confess that the conjunction of the assumed flesh with the assuming Word is different from that of a human king with his purple and diadem, and that the communication of the adoration and worship rendered to the Word with the assumed flesh is also different from the communication to his diadem of the honor rendered to the king himself, nevertheless they openly testify that it by no means follows from this that religious adoration or invocation should be borne and directed properly to Christ's flesh itself, although personally united to the Godhead of the Word.
+
+[^xvi-90]: The source's ending reads “the Lord Jesus Christ [is] in the glory of God the Father,” rather than the KJV's “Jesus Christ is Lord, to the glory of God the Father.” That wording is preserved because the following argument depends upon it.
+
+**106.** Hence it is also clear what Daneau here understands by the word “properly.” For just as when someone addressing a king uncovers his head and bends the knee, the king's diadem and garment participate in the same honor, yet he directs his speech not to the diadem or purple but to the king himself, who is clothed in purple and adorned with the diadem, so they say that one who adores Christ with religious worship regards not Christ's <!-- Source: canvas 361, printed p. 337 --> flesh itself or his human nature, nor directs his adoration to it, but to the Godhead alone, which personally dwells in the assumed human nature itself, or is personally united to it.
+
+**107.** In this respect it is by no means a likeness but a great unlikeness, which does not explain this mystery but obscures it and entirely withdraws this divine honor from Christ's humanity.
+
+**108.** But a most fitting likeness is set forth in the Athanasian Creed: “As the flesh and rational soul are one man, so God and man are one Christ.”
+
+**109.** For just as someone addressing a man speaks neither with the soul alone nor with the body alone but with both together, and his speech is properly borne and directed to both as to a single object, so one invoking Christ and adoring him with religious worship properly directs his whole adoration or invocation not only to the Godhead but also to his humanity. This invocation is heard and answered not by the Godhead alone but also by his humanity, that is, by the whole Christ according to the humanity no less than according to the Godhead, and thus by the whole of Christ. This can by no means be said of a king's purple or diadem.
+
+**110.** Thus Stephen, seeing Jesus in his humanity standing at God's right hand, properly directs his invocation and religious adoration not only to the Godhead but also to the humanity which he sees, when he prays: “Lord Jesus, receive my spirit.” [Acts 7.]
+
+**111.** The same fallacy must also be carefully observed which the Calvinists practice under the term “man,” when they say that they by no means deny that the man Christ must be adored and invoked with religious worship, but not Christ's humanity. Here under this term “man” they understand not the assumed humanity but only the hypostasis or person of the Son of God, who is to be invoked only insofar as he is God; but the humanity must never be adored, since this honor, proper to the Godhead alone, by no means belongs to it.
+
+**112.** And because they contend especially by the authority of antiquity and the orthodox Fathers to establish their error, the Fathers' testimonies must be carefully observed, in which through abstract terms they also attribute religious adoration to Christ's flesh. Some of these have been recited above.
+
+**113.** Nor indeed do they practice the same fraud upon us only in the communication of properties, but also in predications in which the natures in the concrete are predicated of one <!-- Source: canvas 362, printed p. 338 --> another. From this their fraud and deception concerning the communication of properties also follow.
+
+**114.** For when it is said, “This man is God,” the term “man,” according to the opinion of the Calvinists and Jesuits, denotes not Christ's humanity but the hypostasis or person of the Son of God, so that the sense is: “The Son of God is God, who sustains the human nature.” For in their opinion the subject and predicate must stand for the same thing, so that by an identical predication subject and predicate are one and the same, in order for the proposition “This man is God” to be true; otherwise it cannot be made true by any power of God. By this reasoning the natures in Christ are separated, and it is openly denied that the man Christ, Mary's Son, is God.
+
+**115.** These are the monstrosities of Thomistic theology, by which the foundations were laid for the perverse doctrine of the new Nestorians, whom Luther foretold were lurking in the papal kingdom and would one day break forth. [Wittenberg volume 2, folio 228.]
+
+**116.** And this is the society of the Jesuits, emissaries of the Roman pontiff raised up to restore the fallen impiety and idolatry of the papacy, who have now openly joined themselves to the Calvinist Nestorians in the doctrine of Christ's person, associates and champions of the same heresy.
+
+**117.** Against this impiety that single saying of John the Evangelist must be noted and opposed to their false doctrine: “The Word was made flesh.” The Creed of the Nicene Synod converts this into the form of expression, “God was made man.” Here the term “flesh” can by no means be understood of the hypostasis of the Son of God, since it can by no means be said that the Word was made Word. For this could not occur, since he always is from eternity. But the Word was made what he was not before, namely flesh, which signifies the whole human nature.
+
+**118.** Therefore, since in the Evangelist's words the term “flesh,” placed as predicate, signifies humanity, which consists of rational soul and body, and not the person of the Word, it is also manifest that in the subject of this proposition, “This man is God,” the human nature is designated by the term “man.”
+
+**119.** Nor indeed is the proposition therefore false or impossible because disparate things are predicated of one another. For although the predication is not customary or accommodated to philosophical rules, nevertheless it is true on account of the personal union, which is a thing unheard of and unknown to all philosophers outside the Church. Its explanation and understanding must be sought from God's Word alone, and no example of it exists in the nature <!-- Source: canvas 363, printed p. 339 --> of things. Whoever denies it and calls it false or impossible is a Nestorian, whom all the godly and orthodox anathematize.
+
+**120.** From this admirable union it follows, because the man consisting of soul and body is and is said to be God on account of the personal union, that also in the other proposition the term “man” is understood not as the hypostasis of the Word but as the assumed nature, subsisting not of itself or in its own hypostasis but in the hypostasis of the Son of God, when it is said: “This man, Christ, must be adored with religious worship.” Here the assumed humanity also is a true object of adoration, to which religious invocation is directed no less than to the Godhead itself.
+
+**121.** For those who adore Christ with religious worship speak not only with his divinity but also with his humanity, and thus with his human spirit, not as with two Christs but with one. Having experienced our miseries in that human spirit, he knows how to sympathize with us and can help us with brotherly affection by the divine power to which he has been exalted according to the flesh.
+
+**122.** Therefore all who have shaken off the yoke of papal impiety and, freed from it through the revealed doctrine of the truth of the Gospel, have attained the true and saving knowledge of Christ and his benefits, if they wish to provide for the eternal salvation of their souls, should carefully beware of the fellowship of Jesuits, Calvinists, and Zwinglians and their blasphemous heresy. By it the teachers of both sects openly deny that in Christ the man is God and strip Christ's humanity of all the majesty of the divinity. Moreover, with blasphemous mouth the Zwinglians and Calvinists forbid Christ to be adored any longer according to his humanity, even as it exists and remains in the union itself, under the most grievous penalty appointed for blasphemers and idolaters.
+
+<!-- Source: canvas 364, printed p. 340 -->
+
+# Disputation on Man Created in God's Image and Its Horrible Destruction
+
+1571\. Respondent: Israel Wieland.[^image-respondent]
+
+After the disputation concerning the most holy Trinity and Christ's person, human nature follows for examination. The philosophers lament that it is horribly corrupted, but they are utterly ignorant of the cause and origin of its depravity, which the Holy Scriptures truly set forth.
+
+## Proposition I
+
+**1.** They openly testify that in the beginning man, the most perfect of all creatures upon earth and ruler of all the rest, was created in God's image.
+
+**2.** Although ecclesiastical writers refer God's image to the powers of the soul, knowledge of which can to some extent lead us to contemplation of the most holy Trinity, with the Word of the Lord going before us, nevertheless with St. Paul we refer it to true righteousness and holiness, with which the whole human nature was adorned in body and soul.
+
+**3.** For man was created by God righteous and holy. In his nature the rays of divine wisdom, truth, righteousness, and holiness shone, so that he could both truly know God his Creator and worship him in perfect righteousness by his own powers granted to him by God in creation itself, and perfectly satisfy the law inscribed and set forth in his mind.
+
+**4.** But after he transgressed God's command, he utterly lost this true image of God, namely true righteousness and holiness. In its place succeeded Satan's image, which is the horrible corruption and destruction of human nature in respect of this divine image.
+
+**5.** Yet this is not an abolition of human nature whereby its substance is said to have been reduced entirely to nothing or exchanged for a contrary substance.
+
+**6.** For after the fall Adam remained, as regards substance, essence, and nature, that same Adam who was created by God before the fall.
+
+[^image-respondent]: The marginal respondent entry reads “Israël Wielandt.” The surname is provisionally normalized as Wieland; the printed year is abbreviated “71.”
