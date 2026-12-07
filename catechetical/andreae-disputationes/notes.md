@@ -67,3 +67,7 @@ Andreae reply to Cleber fully drafted through441, canvases203–266 (443 numbere
 XII fully drafted, 74 theses plus full reader address, canvases266–276. Number sequence verified. XIII preface and theses1–21 drafted276–279; next22 begins bottom279 and continues280. All linguistic/source/KJV audits pending. XII respondent surname Hesch and compact marginal patristic citations need collation. XIII13 small 1Cor marginal chapter provisional; XIII16 prints Acts7 for likely17, footnoted; XIII21 source adds of God, preserved. Frontmatter remains pending.
 
 XIII now fully drafted through107, canvases276–292. Contiguous sequence1–107 verified. All audits pending. XIII13/24/35/48 compact references need collation; XIII98 Psalm quotation source wording retained. Next XIV heading and propositions1–12 atcanvas292;13 begins293.
+
+## 2026-12-07 — XIV complete first draft; XV begun
+
+XIV242 theses plus full German Luther quotation drafted292–318. Contiguous sequence verified; printed220/201/404 corrected to200/202/204 with notes. XIV respondent Marbach/date1571 provisional;133 peculiar source branches of bodies retained;173 grammar shift noted;226 Hugh reference needs collation. XV heading and1–10 drafted319–320; NEXT11 begins320 and continues321. XV respondent spelling Varnbill provisional. All audits remain pending.
