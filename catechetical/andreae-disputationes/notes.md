@@ -91,3 +91,5 @@ XXIV90 theses425–434 and XXV44 theses434–440 complete first draft, sequences
 XXVI45 theses440–445 and XXVII84 theses445–453 complete first draft; sequences verified. XXVI44 source Solomonis retained with note; XXVII21 small Greek provisional,28 prints1Cor6,39 prints1John5,73 printsJohn16and15. XXVII12 doubledAmen retained. XXVIII heading and1 drafted453; NEXT2 at454. All audits pending.
 
 XXVIII84 theses453–464 complete first draft, sequence verified. Full German Luther quotation and separate Latin rendering both translated in67. XXVIII7 prints1Thess3,18 printsJer2;43 Matthew chapter illegible;53/65 historical references and67 Jena marginal citation require collation. XXIX heading and1–8 drafted465; NEXT9 bottom465 continues466. All audits pending.
+
+XXIX55 theses465–471 complete first draft, sequence verified. Patristic and canon-law references15/32/36/38/53 provisional and footnoted. XXX heading/preface/1–7 drafted471; NEXT8 bottom471 continues472. All audits pending.

@@ -7756,3 +7756,139 @@ Since at this time the matter is disputed, and many raise the question to whom t
 **7.** For just as this could not be attempted in any city or province without tumult and sedition, indeed the crime of treason, so neither can the former be done in the Church, God's house and the city of the Lord of hosts, without the utmost *ataxia*, disorder, and the gravest stain of sacrilege. [Hebrews 3; Psalm 48.]
 
 **8.** Lest they should be suspected and hated on this account, God's holy men always solemnly testified concerning their calling, saying: “The word of the LORD came unto me,” etc.; “Paul, a servant of Jesus Christ, called to be an apostle”; “Peter, an apostle of Jesus Christ”; “James, a servant of God and of our Lord Jesus Christ”; “There was a man sent from God, whose name was John,” etc. Nor did any of them ever hold or exercise the public office of teaching by calling himself. [Jeremiah 2; Ezekiel 1; Hosea 1; Romans 1; 1 Peter 1; James 1; John 1.]
+
+**9.** Finally, even the very term “election” or “calling” <!-- Source: canvas 466, printed p. 442 --> contradicts this appointment made by oneself concerning oneself, since only he is said to be called who is summoned by another. Hence that saying of the apostle: “How shall they preach, except they be sent?” And through the prophet the Lord cries: “They ran, and I did not send them.” [Romans 10; Jeremiah 23.]
+
+**10.** Therefore, although election and calling to the Church's ministry ought to be made by someone other than oneself, nevertheless a calling made by just any other person is not to be held lawful.
+
+**11.** For an election or calling to ecclesiastical office made by one person alone, with the judgment of others neglected, cannot be just and valid.
+
+**12.** For Christ and his apostle Peter deny that the outward administration of the Church on earth is a monarchy, such that the election and calling of the Church's ministers ought to depend upon the decision of one person alone.
+
+**13.** Therefore it was rightly established in the Fourth Council of Carthage, chapter 22, that not the bishop alone or only one ruler of the Church, but the whole presbytery—that is, as Jerome expressed it in Latin, the whole senate of the Church—should elect those to be placed over the people and called to ecclesiastical offices.
+
+**14.** The same thing is also forbidden in the Decretum, Distinction 63, to be done by the Church's patron alone or by only one of its members, such as an emperor, king, prince, or anyone else.
+
+**15.** Nevertheless this was customarily done in Bernard's time in Gaul, where in disputed elections people appealed to the king, Bernard himself protesting and writing: “What could be more insolent or more unworthy than for anyone to claim ecclesiastical dignities for himself by the savagery of arms, rather than by uprightness of conduct?” [Bernard, Epistle 158.][^xxix-15]
+
+**16.** Hence arose those most grievous and exceedingly prolonged wars between the Henrys, Roman emperors, and the Gregorys, Roman pontiffs, since both parties endeavored to draw the right of election to themselves alone and claim it as their own.
+
+**17.** Therefore, since calling to ecclesiastical functions ought not to be made by one person alone, it follows that this right belongs to several in the Church, indeed to all, and thus to the whole Church in which the election takes place.
+
+**18.** For what touches all ought to be done by all; and learned antiquity judged that he who is to be set over all should also be elected by all.
+
+**19.** Now all the persons of whom the Church consists form principally two <!-- Source: canvas 467, printed p. 443 --> orders: one comprises the rulers or pastors; the other, the subjects, whom they call the flock or people. [Hebrews 13.]
+
+**20.** This right of calling the Church's ministers certainly belongs to both these orders, but in different ways and according to the condition of each order. For just as the government of the Church on earth is not monarchical, so neither is it democratic, in which everything is done in confusion; rather, it is aristocratic, as we are taught by Christ's parable in Matthew 24 and 25.
+
+**21.** Therefore we affirm that the pastors, whom Paul calls both bishops and presbyters, have the chief role in this matter. [Acts 20; Titus 1.]
+
+**22.** For they are adorned with that distinguished and illustrious title *tōn hēgoumenōn*, that is, “leaders,” because in ecclesiastical affairs they ought to go before the rest with their voice and counsel, and lead them, not be led by them, since the people is to be taught, not followed. [Hebrews 13.]
+
+**23.** Hence, if anything requires deliberation, they themselves assemble first; and if anything is to be done, it is referred first to them, as may be seen in the Acts of the Apostles and ecclesiastical histories. [Acts 11; 15; 16; 20.]
+
+**24.** Therefore, if the *probouleuma*, preliminary deliberation, concerning matters to be done and decided in the Church belongs to the pastors and rulers of the Church, why should not the initial designation, examination, presentation, and nomination of persons to be called to ecclesiastical offices belong to them also? [Acts 1.]
+
+**25.** This right of theirs is confirmed by the example of the primitive Church, in which the apostles first brought forward the matter of the coming election of Matthias and set forward two, that is, designated them, and presented and nominated those designated to the whole assembly. [Acts 1.]
+
+**26.** In this manner Paul and Barnabas appointed presbyters at Iconium, Lystra, and Antioch. And it is written that for this purpose Titus was left by Paul in Crete, to be the governor and moderator of ecclesiastical elections. [Acts 14; Titus 1.]
+
+**27.** We know that the same was also observed in later centuries. For when a pastor died or was removed from office for certain reasons, this charge of designating and examining was entrusted to neighboring ministers, whom they called bishops. [Cyprian, book 1, chapter 4; Bernard, Epistle 202.]
+
+**28.** Nor was this undeservedly so. For if in the other arts judgment is referred to the practitioner, certainly in appointing pastors it must also be referred to pastors. And since at all times the greatest care must be taken that unworthy men are not brought to the Church's helm, no one can consider and decide this more rightly than suitable pastors of the Church, who have learning joined with innocence of life.
+
+<!-- Source: canvas 468, printed p. 444 -->
+
+**29.** Nevertheless, when we affirm that pastors have the chief role in electing and designating a person for ecclesiastical office, we do not exclude the votes of the laity.
+
+**30.** For the apostles did not claim the right of calling and election for themselves alone, but appointed presbyters by *cheirotonēsantes*, that is, through the Church's votes. [Acts 14; 2 Corinthians 8.]
+
+**31.** Paul certainly left this right to the Corinthian church when he wrote to it: “Whomsoever ye shall approve by your letters, them will I send,” etc. [1 Corinthians 16.]
+
+**32.** Formerly this was so required for a just and lawful calling that all elections made *aneu laou synaineseōs*, that is, as Cyprian renders it, without the people's knowledge and assent, were rendered invalid. [Chrysostom, On the Priesthood, book 3; Theodoret, History, chapters 20 and 22.][^xxix-32]
+
+**33.** The same was also commonly done in Cyprian's time. For thus he writes, book 1, chapter 4: “For this reason the people, obedient to the Lord's precepts and fearing God, ought to separate itself from a sinful ruler and not mingle itself with the sacrifices of a sacrilegious priest, since it itself especially has the power either to elect worthy priests or to reject unworthy ones. We see that this too proceeds from divine authority: that a priest should be chosen in the people's presence, before the eyes of all, and approved as worthy and suitable by public judgment and testimony.”
+
+**34.** Ambrose, book 10, Epistle 82: “Rightly did he turn out so great a man whom the whole Church elected. And rightly was it believed that he had been elected by divine judgment whom all the peoples had requested.”
+
+**35.** “Nor does any reason permit,” says Leo I, “that those should be reckoned among the bishops who have neither been elected by the clergy nor requested by the people.”
+
+**36.** To this belong also the remaining canons, Distinction 63: “The consent and desire of the clergy and people are required. For the election belongs to the priests, and the consent of the faithful people must be employed.” Again: “You shall not consecrate bishops throughout Aemilia except after the election or consent of the clergy and people,” etc. [See also Distinctions 23, 24, 65, 67; 8, question 1.][^xxix-36]
+
+**37.** Therefore the people's votes must not be neglected in elections, since the people is the greatest part of the Church and can judge the life, conduct, and gifts of the ministers to be elected.
+
+**38.** But because the whole multitude of the people could not always conveniently be assembled and the votes of individuals requested, this became customary among Christians: before ordination the names of those to be elected and called were publicly announced over a *trinundinum*, that is, through three solemn ecclesiastical assemblies, and the people was admonished that if anyone had anything against the person to be ordained, he should bring it forward and state it. [Lampridius, Life of Alexander; Socrates, book 5, chapter 3.][^xxix-38]
+
+[^xxix-15]: The small marginal epistle number is provisionally read as 158.
+
+[^xxix-32]: The small Greek phrase and abbreviated Theodoret reference require collation.
+
+[^xxix-36]: The compact marginal canon-law references are reproduced provisionally in their printed order.
+
+[^xxix-38]: The abbreviated marginal author and title are provisionally expanded as Lampridius, Life of Alexander.
+
+<!-- Source: canvas 469, printed p. 445 -->
+
+**39.** But now, according to the condition of these times, in which for many reasons and circumstances the common and universal assent of the people cannot be obtained, necessity itself requires that the people's votes be entrusted to the judgment of honorable men as principal members of the Church representing it. Formerly, in a special sense of the name, they also called these presbyters; today they call them elders, rulers, and councilors of the Church.
+
+**40.** But the rest of the Church gives its assent to the person elected and heard by silence alone. In the ancient Church this assent was customarily given sometimes by spoken voice, sometimes in writing, but generally by raising hands.
+
+**41.** Thus formerly the whole manner of electing and calling consisted in the presbytery's judgment and the people's vote, when the magistrates were still unbelievers.
+
+**42.** But after emperors, kings, and princes embraced the Christian religion, the will, consent, and authority of these magistrates also began to be required and employed in the election and calling of ecclesiastical persons, and not without reason.
+
+**43.** For it is not fitting that matters to be done publicly, which moreover concern the people subject to them and finally are of such a kind as to concern them on account of religion, should be carried out without their knowledge and consent.
+
+**44.** Not only ecclesiastical histories but also the canons and decrees themselves testify that this is the civil magistrate's right: Distinction 63, the canon *Reatina Ecclesia*, the canon *Hadrianus Papa*, the canon *In Synodo*, etc.
+
+**45.** Leo I, in Epistle 87, judged and handed down by decree that the elections of Roman pontiffs and other bishops should be referred to princes and emperors because of the dissensions of schismatics and heretics, by which God's Church was sometimes shaken and endangered. Therefore the clergy's election was presented to princes so that, strengthened by their authority, none of the schismatics and heretics would dare oppose it. To this end the election of Eradius, proposed by Augustine while he was still living and confirmed by the people, was reported to the emperors Theodosius and Valentinian.
+
+**46.** And although godly and faithful magistrates can moderate and govern that election of ecclesiastical persons, or rather the approval made by the people, nevertheless they ought not to preside over the designation made by the presbytery or prescribe to it the persons to be elected.
+
+<!-- Source: canvas 470, printed p. 446 -->
+
+**47.** An example of this modesty is presented in Emperor Valentinian. For when the synod gave him, as a godly and wise prince, a free choice to propose and elect whomever he wished, he answered the assembled bishops: “Such an election belongs to you. For you, possessing divine grace and shining with that splendor, will be better able to choose.” Thus he afterward gave his assent to the election made. [Tripartite History, book 8, chapter 8.]
+
+**48.** But most modest of all is the constitution of the emperors Charles and Louis, which reads as follows: “Not ignorant of the sacred canons, so that in God's name the holy Church may more freely enjoy its honor, we give our assent to the ecclesiastical order that bishops be elected by the election of clergy and people according to the statutes of the canons.” [Distinction 63.]
+
+**49.** Therefore we condemn both those ancient heretics, the Aerians, and these more recent sectarians, the Anabaptists and enthusiasts, who make ecclesiastical functions common to everyone, so that each may thrust and intrude himself into them according to his own whim.
+
+**50.** Moreover, we condemn that canon of the Council of Trent in which it decreed: “If anyone shall say that orders conferred by bishops without the consent or calling of the people or secular power are invalid, let him be anathema.” [On the Sacrament of Order, chapter 4, canon 7.]
+
+**51.** It is also an impious and unjust usurpation of another's right when civil magistrates take from the presbytery that initial vote in electing and designating ecclesiastical persons, or deprive the Church of its right and themselves thrust pastors upon it while it is unaware and unwilling, since he who is given to a flock that does not assent cannot be a lawful pastor, as Gregory the Great says in Epistles 67 and 90.
+
+**52.** It is all the more unjust that in certain places the papist magistrate claims for himself so completely the election of ministers to be appointed in an orthodox Church that he excludes both the presbytery itself and the whole people from the election, and even attempts to thrust less suitable persons upon an unwilling Church. The pragmatic sanction of the religious peace also forbids this, and it is abhorrent to the sense and judgment of all good men.
+
+**53.** Therefore we must distinguish the respective roles of the presbytery, the people, and the faithful magistrate in those elections, so that each may be given what belongs to him. “For what the Lord requires of the bishop,” says Ambrose, “is one thing; what he requires of the people is another.” [On the Priestly Dignity, book 3.][^xxix-53]
+
+**54.** Therefore whoever is appointed pastor of the Church by the presbytery, with the magistrate's knowledge and the people's consent, is a lawful minister of the Word and sacraments.
+
+<!-- Source: canvas 471, printed p. 447 -->
+
+**55.** Furthermore, we affirm that the manner of dismissal or deposition is similar to that of election, so that judgment concerning the former must be drawn from the latter.
+
+[^xxix-53]: The compact reference *De Sacr. dig. l. 3* is expanded provisionally; the work and reference require collation.
+
+# Disputation XXX: On the Sacraments in General
+
+1573\. Respondent: Master Benedict Unger of Pforzheim.[^xxx-respondent]
+
+Since the other mark of the Church is the lawful use of the sacraments, we must inquire in order concerning their number and which are truly and properly called sacraments of the New Testament.
+
+## Theses
+
+**1.** Among the Latins, *sacramentum* is so called from *sacrum*, something sacred. Sometimes it signifies money deposited with a pontiff by two litigants, so that the one who prevailed in the pledged dispute would take away his own money intact, while the forfeited money would be claimed for the treasury. At other times it signifies whatever was done with the solemn sanction of an oath interposed. [Varro, On the Latin Language, book 4.]
+
+**2.** Therefore, since the use of the word “sacrament” has a broad scope, ecclesiastical writers have not always used it in one and the same sense. [Augustine, City of God, book 10, chapter 5.]
+
+**3.** Hence those most common definitions of a sacrament: “A sacrament is a sign of a sacred thing.” Again: “A sacrament is the visible form of invisible grace.”
+
+**4.** But it has not inappropriately been applied by ecclesiastical writers to signify divine mysteries, by which the promise of grace is designated, with an oath and a thing more precious than all gold and silver interposed.
+
+**5.** But since our present disputation chiefly concerns those sacraments which are properly sacraments, their definition must above all be carefully delivered.
+
+**6.** For the name “sacrament” embraces all the signs which God has ever marked out for human beings, to make us more certain and secure concerning the truth of his promises.
+
+**7.** These are of two kinds. For he willed some to exist in natural things: of this kind were the tree of life in Paradise, to foster faith concerning immortality, and the heavenly bow, given to Noah and his posterity as a memorial that he would not afterward destroy the inhabitants of the earth by a flood.
+
+[^xxx-respondent]: The abbreviated place *Pfortz.* is provisionally expanded as Pforzheim.
