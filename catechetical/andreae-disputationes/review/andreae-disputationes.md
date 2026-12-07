@@ -10241,9 +10241,13 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **58.** But we do not doubt that the doctrine by which Gratian condemns the marriages of priests in his Decree is a doctrine of devils, blasphemous against God and his ordinance. There the marriage of priests and the procreation of children are called a crime, and he therefore judges that married men ought by no means to be admitted to sacred offices, because it is written: “Be ye holy; for I am holy.” Likewise: “They that are in the flesh cannot please God.” [Distinction 82, chapters *Proposuisti* and *Plurimos*; Leviticus 20; Romans 8.]
 
-**59.** Of the same ungodliness is what the same Gratian reports from Innocent: “Since they themselves”—he means priests—“ought to be and to be called the temple and vessels of the Lord, the sanctuary of the Holy Spirit, it is unworthy for them to be enslaved to beds and lusts.”
+**59.** Of the same ungodliness is what the same Gratian reports from Innocent: “Since they themselves”—he means priests—“ought to be and to be called the temple and vessels of the Lord, the sanctuary of the Holy Spirit, it is unworthy for them to be enslaved to beds and lusts.”[^xxxix-innocent]
 
-**60.** For there is true holiness and chastity also in marriage, as Paphnutius rightly said: “Intercourse with one's own spouse is chastity.” <!-- Source: canvas 567, printed p. 543 --> The whole Council of Nicaea approved this judgment as godly and holy and suspended the impious decree concerning the celibacy of priests, by which the world has been filled with unspeakable lusts. [Distinction 31, chapter *Nicaena Synodus*.]
+[^xxxix-innocent]: Compare Gratian, *Decretum*, D.28 c.2, *Decernimus*, attributed there to Innocent II. The canon-law edition reads *immunditiis*, “impurities,” where Andreae prints *lasciviis*, “lusts,” retained in translation. See https://www.e-rara.ch/download/pdf/17612121.pdf#page=46.
+
+**60.** For there is true holiness and chastity also in marriage, as Paphnutius rightly said: “Intercourse with one's own spouse is chastity.” <!-- Source: canvas 567, printed p. 543 --> The whole Council of Nicaea approved this judgment as godly and holy and suspended the impious decree concerning the celibacy of priests, by which the world has been filled with unspeakable lusts. [Distinction 31, chapter *Nicaena Synodus*.][^xxxix-paphnutius]
+
+[^xxxix-paphnutius]: Compare Gratian, *Decretum*, D.31 c.12, *Nicaena synodus*, reporting Paphnutius’s argument that intercourse with one’s own spouse is chastity. The cited text says the council refrained from imposing the proposed rule; Andreae’s description of suspending an “impious decree” is his own formulation. See https://www.e-rara.ch/download/pdf/17612121.pdf#page=52. This identifies his textual source, rather than independently establishing the reported event.
 
 **61.** And it is a diabolical saying that those who live in marriage live in the flesh.
 
