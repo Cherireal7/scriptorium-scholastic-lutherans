@@ -129,3 +129,8 @@ XXXVII84complete548–557; printed41as43and63as62 restored with notes. Audit31Is
 ## Checkpoint: Extreme Unction and Orders completed in draft
 
 Translated XXXVIII 17–46 (canvases 559–561), XXXIX all 79 conclusions (561–568), and XL 1–5 (568). Next: XL 6, beginning at the bottom of canvas 568 and continuing on 569. All remain first drafts awaiting full source audit. Preserved polemic, citations, quotations, and repetitions. XXXIX respondent abbreviated Christ. Bogne. Bavar.: expanded surname provisional. XXXIX 19 printed 16 restored with note; XXXIX 30 defective Non tamen construction has editorially supplied restriction [only], requiring collation. XXXIX 68 marginal 1 Tim. 15 retained in note with intended citation. XXXVIII 41 larvatum rendered mere specter; review nuance. Source page misprints recorded in anchors for canvases 559, 562, 563.
+
+
+## Checkpoint: Matrimony complete in draft
+
+XL all 131 conclusions now drafted (568–579); XLI Predestination heading/respondent and thesis 1 saved. Next XLI 2 begins bottom of canvas 579 and continues 580. XL audit flags: 14 small Genesis reference provisionally 27; 36 source reference incomplete 30 q.; 66–78 preserve distinctions between guilty-party remarriage and desertion without harmonizing; 86 source misnumbered 66; 89 contracted before wedding with impotent person syntax; 95 uxorem sororis apparently reversed for sororem uxoris, rendered wife’s sister with explicit footnote; 104 printed194 restored; 124 ad eam Ecclesiam retained that Church, inspect antecedent and argument; 131 separation from priests doctrine retained. XLI respondent expansion provisional. No final source audit or exports yet.

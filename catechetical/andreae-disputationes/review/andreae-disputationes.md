@@ -9976,3 +9976,287 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 **4.** Therefore marriage is honorable before God and men, as the Epistle to the Hebrews says. [Hebrews 13.]
 
 **5.** And this was not after the fall of our first parents Adam and Eve, but while they were still established in the state of innocence.
+
+**6.** Although God created man male and female so that they might <!-- Source: canvas 569, printed p. 545 --> live in marriage and thus be two in one flesh, nevertheless he does not approve every indiscriminate union, regulated by no law, which the unlawful consent of two persons produces. [Genesis 2.]
+
+**7.** For although it is true that the consent of the contracting parties makes a marriage, nevertheless this consent ought to be of such a kind that it does not conflict with the divine will.
+
+**8.** For it can happen that not God but the devil joins those who do not submit their consent to be governed and regulated by the Lord's Word.
+
+**9.** We are speaking of the marriage of those who are still minors, concerning whom it is written: “If a man entice a maid that is not betrothed, and lie with her, he shall endow her and have her as his wife. If the maid's father refuse to give her, he shall pay money according to the dowry which virgins are accustomed to receive.” And again: “Thy daughter thou shalt not give unto his son, nor his daughter shalt thou take unto thy son.” [Exodus 22; Deuteronomy 22; Deuteronomy 7.]
+
+**10.** From this it is evident that parental consent is necessarily required in those who have not reached the lawful age at which women are exempted from paternal authority as regards marriage, with the authority of a judge nevertheless intervening and correcting the parents' error.
+
+**11.** And this is not only because this age is ignorant of its own advantages and disadvantages and often rushes to its destruction through blind passion, but also so that the parents may retain their authority, which God wishes to be preserved inviolate. Nature testifies that they are so devoted to their children's welfare that they neglect their own advantages for their sake.
+
+**12.** Therefore Adam also did not take Eve until she had been brought and betrothed to him by God himself. And Rebekah was betrothed to Isaac after her father's consent had first been ascertained. Thus Hamor first asks Jacob, Dinah's father, before she is joined in marriage. [Genesis 2; Genesis 24; 34.]
+
+**13.** In this matter honorable and godly children, according to the doctrine of the Fourth Commandment, have always rendered their parents reverence and obedience worthy of the labors of their upbringing.
+
+**14.** Conversely, accursed children, despising God's command, have been ungrateful to their parents and, by contracting marriages against their will, have troubled them and inflicted no slight insult upon them. Such were Esau and others like him. [Genesis 27.][^xl-14]
+
+[^xl-14]: The small marginal chapter number is provisionally read as 27; the accounts of Esau's marriages also appear in Genesis 26 and 28.
+
+**15.** But this disobedience and detestable obstinacy of children conflicts not only with the Holy Scriptures and the examples of the godly; it also contradicts the civil laws, which strictly demand children's reverence <!-- Source: canvas 570, printed p. 546 --> and obedience toward their parents in entering marriages.
+
+**16.** For although the imperial laws prescribe a limit in these matters, nevertheless children are bound by divine law to perpetual reverence and honor toward their parents, whom they ought never to neglect if they wish to pursue godliness.
+
+**17.** Nor is any injustice or harm done to children in this respect.
+
+**18.** For if a father delays betrothing his daughter beyond her twenty-fifth year, she herself may freely choose a husband for herself, just as the magistrate can also correct the parents' error or passion.
+
+**19.** But it is especially absurd that persons contracting marriage without the knowledge or against the will of godly parents should become successors to their goods, which they have acquired by great labors.
+
+**20.** Meanwhile, to say nothing of the emperor's affirmation that it was established not only by civil but also by natural law that the father's consent should precede marriage,
+
+**21.** From this it is evident that nothing contrary can be godly established.
+
+**22.** Therefore the magistrate acts rightly who by his authority dissolves marriages entered into with rash daring without parental consent, if the parents have just grounds for dissent.
+
+**23.** For just as no one ought to separate those whom God has joined, so God has permitted those whom the devil has joined to be separated, notwithstanding the promise made.
+
+**24.** For if a daughter's vow made to God without her father's knowledge is not binding, and if, upon her father's protest and contradiction, the daughter is released from the vow by the divine Word, how much less ought a promise made to a man to be valid when parental judgment rightly corrects it? [Numbers 30.]
+
+**25.** And it is a matter of the worst example, by no means tolerable in a commonwealth, if by deceit and fraud the consent of an age not yet mature is unlawfully extorted without the parents' knowledge.
+
+**26.** Indeed, this must by no means be approved even if, without any deceit being involved, children have arrogated this to themselves through some rashness, with a free will neither coerced nor seduced.
+
+**27.** But just as parents are free to consent to such marriages, so their conscience is in no way wounded if, in order to maintain the authority given them by God, they do not consent to such marriages but prevent them, both to preserve public propriety and to maintain household discipline.
+
+**28.** But those who, because of the sacred obligation of an oath or a promise made, oppose their parents and remain fixed and persist in an error once conceived, <!-- Source: canvas 571, printed p. 547 --> lest perchance they incur God's wrath, not only never render their conscience tranquil, but at the same time also summon the divine curse upon themselves.
+
+**29.** For the sin is the more atrocious the more a promise made against God's express will is confirmed by profaning the divine name, since he has severely forbidden us to take his name in vain.
+
+**30.** Therefore those sin doubly who deny their parents the honor owed them and the obedience commanded by divine law, and confirm that obstinacy by profaning the divine name. Divine vengeance also generally attends them.
+
+**31.** For the Lord has promised long life and blessing to children who render their parents due honor and obedience.
+
+**32.** Therefore those who deny them this honor lest they seem to have committed perjury can by no means promise themselves a blessing.
+
+**33.** But such children of disobedience console themselves in vain with the authority of pontifical law and the protection of the canonists.
+
+**34.** For although the canonist doctors seem to think differently from these things, pontifical law itself nevertheless seems by no means to approve this license of children.
+
+**35.** For it affirms that only that consent which accords with the laws suffices for lawful marriage. [27, question 2, chapter *Sufficiat*.]
+
+**36.** And some of the Roman pontiffs openly testify that a lawful marriage cannot be made unless the girl is sought from her parents. [Chapter *Aliter*, 30, question …][^xl-36]
+
+[^xl-36]: The printed marginal reference stops at “30. q.” without supplying a question number.
+
+**37.** Natural law and modesty seem to counsel that this be done.
+
+**38.** Nor is it an obstacle that the canonical laws wish marriages to be free.
+
+**39.** For marriage is not therefore said to be impeded, since when the father does not consent the judge can interpose his office. [Matthew 19.]
+
+**40.** But if the matter seems ambiguous in canon law because contrary canons concerning it are found, while it is most clearly decided in civil law, it must be judged, also according to the common pronouncement of the doctors, that if something is doubtful in either body of law but manifest in the other, one must always abide by that which renders the question free from doubt. Therefore we judge that this whole matter must be settled from divine and civil laws.
+
+**41.** Nor must the Roman Antichrist be regarded. Just as in all other matters he has exalted himself above God in the Church, perverted his ordinances, and left nothing undefiled by human traditions, so he also dissolves and horribly perverts the laws of matrimony.
+
+**42.** For the consent of those whom God declares can by no means be joined <!-- Source: canvas 572, printed p. 548 --> the Roman pontiff confirms as lawful by his diploma.
+
+**43.** Conversely, those who can lawfully be joined or have been joined he either wickedly excludes from matrimony or dissolves their holy marriages, contrary to God's express Word.
+
+**44.** And since care must be taken for conscience, it is safer to submit oneself to the divine command and to submit rash promises to parental authority, as to a divine ordinance, for correction, than to profane God's name and cover oneself with human authority as with fig leaves in order to deny the honor owed.
+
+**45.** Human laws have their causes and reasons by which they sometimes permit things prohibited by divine law.
+
+**46.** But the mind of a godly person looks not to those laws, which were not given for him, but to the divine will, to which he godly submits himself.
+
+**47.** Among these is also Moses' law concerning a bill of divorce, by which even the Jews' public adulteries were tolerated in the Israelite commonwealth because of the hardness of heart of that most wicked people.
+
+**48.** Moses wished to remind the wicked Jews of this when he declares that a woman dismissed by her husband apart from the case of adultery has been defiled and made abominable by a second marriage.
+
+**49.** And evil men enjoyed this law, which the magistrate permitted for the sake of public tranquility.
+
+**50.** Correcting this, Christ recalled us all to the Lord's institution, by which God willed that male and female should be joined by an indissoluble bond.
+
+**51.** “Moses,” he says, “because of the hardness of your hearts suffered you to put away your wives: but from the beginning it was not so. And I say unto you, Whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and whoso marrieth her which is put away doth commit adultery.” [Matthew 19.]
+
+**52.** For the sole cause of divorce is adultery. Unless this occurs between spouses, they are joined by an indissoluble bond until death.
+
+**53.** Therefore, apart from the case of adultery, a man who has dismissed his wife cannot take another wife, because she is and remains his wife even when dismissed, as it is written: “The husband hath not power of his own body, but the wife.” [1 Corinthians 7.]
+
+**54.** Likewise no one can take the dismissed woman as his wife, because she is and remains the wife of the husband who dismissed her without lawful cause, to whom she is joined by an indissoluble bond.
+
+<!-- Source: canvas 573, printed p. 549 -->
+
+**55.** But when a husband is separated from his wife by public judgment because of adultery, the innocent person is released, so that the wife may marry whom she wishes, or the husband take the wife whom he wishes, only in the Lord.
+
+**56.** Therefore the pontifical doctors err when they affirm that the essential elements of matrimony are not dissolved by adultery.
+
+**57.** And they are cruel toward the innocent person when they permit no separation other than a separation of cohabitation and what they call a half-divorce.
+
+**58.** For the guilty person is reckoned as dead. When the magistrate, according to the duty of his office, has removed that person from their midst and punished him with death, all dispute is removed.
+
+**59.** Indeed, as long as the husband lives, the woman is bound by his law. But if her husband falls asleep, she is released from his law. [Romans 7.]
+
+**60.** But when the magistrate does not perform his office and spares the guilty party contrary to God's express and severe command, let him see how he will answer to God.
+
+**61.** Indeed, he punishes thieves without mercy with the death penalty, although they can compensate for their offense twofold or fourfold, in which manner they were also punished by divine law. [Proverbs 6.]
+
+**62.** But the crime of adultery is of such a kind that, once it has been committed, what has been taken away cannot be restored.
+
+**63.** Although pardon for it can be obtained from God through repentance, nevertheless the husband's jealousy, as Solomon says, will not spare in the day of vengeance, nor will it yield to anyone's entreaties or allow itself to be appeased by any gift.
+
+**64.** Therefore those who spare the guilty person not only cast themselves into great difficulties, but also cast the persons whom they seem to spare, because they do not have the gift of continence, into eternal danger concerning their salvation and soul. Unable to contain themselves and having lost all shame, they publicly prostitute themselves; for their souls the magistrate is bound to render an account to God.
+
+**65.** But that the papists thrust the innocent person into monasteries as a punishment is as pleasing to God as the papal monasteries are pleasing to him, which are nothing other than receptacles of spiritual and carnal fornication.
+
+**66.** Since therefore it is evident that the essential elements of matrimony are dissolved by adultery and that neither party is any longer joined to the other by the bond, a man who takes as his wife a woman dismissed because of adultery therefore by no means commits adultery.
+
+<!-- Source: canvas 574, printed p. 550 -->
+
+**67.** For he does not take another man's wife, from whom she has been separated through adultery.
+
+**68.** For if the magistrate spares her life, greater regard must be had for her soul.
+
+**69.** But when the apostle affirms that a husband or wife is not bound to servitude when the other spouse has departed because of unbelief, being unwilling to dwell with the believer, he by no means thereby contradicts Christ, who affirms that adultery is the sole cause of the dissolution of marriage.
+
+**70.** For since at that time the unbelieving person abused the authority of an unbelieving magistrate, who readily allowed divorces of this kind out of hatred of the Christian religion, no means of protection remained to the believer by which the unbelieving person could be compelled to cohabit.
+
+**71.** Therefore the apostle counsels the believing person to bear this patiently, yet on this condition: that he remain perpetually concerned about winning the departing unbelieving spouse.
+
+**72.** Nor does he teach that one must immediately hasten to another marriage for this reason.
+
+**73.** I judge that the same must be thought concerning desertion for other causes, when an honorable married woman is deserted by a wicked husband.
+
+**74.** For if, by Christ's law, she to whom the due marital benevolence is denied because of her husband's illness is not permitted to unite herself with another, this must much more be observed in the case of desertion, where hope of conjugal life still remains.
+
+**75.** The apostle wished to signify this in no obscure words, which immediately follow: “But the Lord hath called us in peace. For what knowest thou, O wife, whether thou shalt save thy husband? Or what knowest thou, O man, whether thou shalt save thy wife?”
+
+**76.** Therefore an honorable married woman will act most rightly if she abstains from a second marriage until she has been assured of the death of the husband who deserted her.
+
+**77.** For although the magistrate's severity sometimes fails in such a case, divine vengeance and punishment nevertheless generally attend deserters and free the innocent party from bondage. This is most safely awaited.
+
+**78.** But since, according to Moses' law, a dismissed woman is by no means permitted to marry her first husband after the death of her husband from a second marriage, those who permit a second marriage in this case on the condition that, if the first husband returns, the second be compelled to yield rely upon no law, either divine or human.
+
+<!-- Source: canvas 575, printed p. 551 (misprinted 552) -->
+
+**79.** For Moses openly affirms that the dismissed woman has been defiled by intercourse with another man and has therefore become abominable to her first husband.
+
+**80.** Therefore it is safest that, following the explanation of the Mosaic law delivered by Christ, we abstain as far as possible from betrothals of this kind, which the civil laws reluctantly admit in order to avoid a greater evil.
+
+**81.** But the canonists are exceedingly foolish when, explaining the ground of divorce on account of religion, they assign only this reason: if the unbelieving person is found to be blasphemous.
+
+**82.** For since one who was a blasphemous persecutor of Christ became almost first among the apostles, why should one not also be permitted to hope well of a blasphemous person who blasphemes what he does not know?
+
+**83.** And there is an immense difference between blasphemers who think that they are honoring God, not blaspheming him, while they contradict a truth not yet known to them, and those who vomit forth blasphemies against the God whom they acknowledge and confess.
+
+**84.** Experience also has taught that such persons, after conversion, have pursued true religion with greater zeal than those who never contradicted it.
+
+**85.** Therefore blasphemy is not a just cause of divorce.
+
+**86.** Likewise no prolonged or foul disease dissolves the bond of marriage.[^xl-86]
+
+[^xl-86]: This conclusion is misnumbered “66” in the source.
+
+**87.** And since the Holy Spirit is the closest bond of the marriage of the godly, sympathy toward a godly spouse afflicted with ill health will prevail more through God's grace than the passion of lust, which godly prayers and a temperate manner of living restrain.
+
+**88.** Therefore let the magistrate not readily admit a dispensation in such a case, which the wicked could abuse to satisfy their lust.
+
+**89.** Likewise, when a potent person has contracted with an impotent person before the wedding, we judge that the potent person is not bound by the bond of matrimony if that person does not wish to cohabit.
+
+**90.** For the person fit for marriage has been deceived and, since that person cannot hope for the due conjugal benevolence, is free before God and men from the one with whom that person was never united.
+
+**91.** Yet even in this case let no loose rein be given to lusts, but let matters be handled circumspectly according to the judge's decision.
+
+**92.** If any further cases occur in which the magistrate is compelled <!-- Source: canvas 576, printed p. 552 --> to grant a dispensation to avoid a greater danger, let him do this only for the gravest reasons, so that the truth belonging to the divine will may stand, by which adultery is asserted in Christ's clear words to be the sole cause of divorce.
+
+**93.** Polygamy also must be condemned, by which the divine ordinance is disturbed and the law of marriage violated.
+
+**94.** For although the Holy Scriptures report that the holy patriarchs had two or more wives together at one time, nevertheless God must be understood to have tolerated this rather than approved it.
+
+**95.** Therefore also, when the commonwealth of Israel had been established by laws, the Lord corrected it by a most severe law when he prohibited anyone from taking a wife's sister, which he had previously tolerated in the holy patriarch Jacob. [Leviticus 18.][^xl-95]
+
+[^xl-95]: The source prints *uxorem sororis*, literally “the wife of a sister,” apparently reversing *sororem uxoris*, “a wife's sister.” The reference to Jacob and Leviticus 18 determines the intended relationship; this requires source collation.
+
+**96.** And Christ says: “From the beginning it was not so,” but they were two—two, I say—in one flesh. [Matthew 19.]
+
+**97.** Although the Mosaic laws concerning marriages are truly divine, nevertheless, because they were given to the Israelite people alone, they do not so bind all peoples that they must be observed by them as Mosaic laws.
+
+**98.** For just as every people is subject to its own magistrate, so it is also bound to obey that magistrate's laws. [Romans 13.]
+
+**99.** Therefore in matrimonial cases, when a godly magistrate looks to the divine laws enacted under Moses to see what reverence for blood relationship was approved by God, he by no means sins.
+
+**100.** In this matter also, when something has been established for the sake of public propriety, even if it is not expressed in divine laws, godly minds judge that it must be obeyed.
+
+**101.** But when the papists number matrimony not only among the sacraments but even among the sacraments of the New Testament, they err doubly in this.
+
+**102.** For this holy covenant of conjugal love was consecrated by God himself not in the New Testament, but before the first-formed ones, our first parents, sinned. [Genesis 2; Matthew 5 and 19.]
+
+**103.** But although it is God's work and a divine ordinance, and therefore also a sign of a sacred thing, it must not on that account be numbered among the sacraments.
+
+**104.** For to constitute a sacrament it does not suffice that something be a divine ordinance and a sign of a sacred thing, that is, of the Church with Christ its head.[^xl-104]
+
+[^xl-104]: The source misnumbers this conclusion “194.”
+
+**105.** For in this manner an infinite number of sacraments would be established in the Church, if something that is a divine ordinance were to be accorded the name of a sacrament because of its signification.
+
+<!-- Source: canvas 577, printed p. 553 (misprinted 555) -->
+
+**106.** For in this manner all stars, mustard seeds, grain, shepherds, vines, stones, houses, fields, flowers, and similar things would enter the number of sacraments, because sacred things are foreshadowed and signified in Scripture by all these.
+
+**107.** Nor should anyone allow himself to be deceived by the word “sacrament” which the Vulgate translation has in the passage where the apostle discusses marriage.
+
+**108.** For the word “sacrament” is attributed not to outward marriage but to Christ's union with the Church, which he calls a great mystery. “This is a great mystery,” he says, “but I speak concerning Christ and the church.” [Ephesians 5.]
+
+**109.** Therefore the marriage joined between male and female is not a sacrament or mystery, but reminds us of the sacrament or mystery of which the apostle speaks.
+
+**110.** But the Latin translator of Paul's words by no means uses the word “sacrament” in the same sense in which ceremonies instituted by God to confirm the promises concerning the remission of sins are called sacraments in the Church.
+
+**111.** Since therefore those who for this reason number marriage among the sacraments of the New Testament have fallen through the ambiguity of the word and ignorance of the Greek language, they deserve partly pardon and partly rebuke.
+
+**112.** Another far greater absurdity is added when they number matrimony among the sacraments of the New Testament, yet exclude all priests from it as from a carnal manner of life in which they cannot please God, contrary to the clear examples of the primitive Church and the testimonies of the apostles.
+
+**113.** This reason alone was sufficient for the Greek Church to separate itself from the Roman and never to approve this mark of Antichrist. Among them the marriages of priests also, according to the apostle's doctrine, are free to all and permitted to priests as well.
+
+**114.** Nor is it an obstacle that they have suffered some human failing concerning the second marriages of priests, provided that a testimony of apostolic doctrine and practice remains in those churches against the doctrine of devils introduced by the Roman pontiffs.
+
+**115.** But especially to be condemned are the Encratites and the Tatianists, who condemned marriages instituted by God as a profane manner of life conflicting with true holiness.
+
+**116.** The papists are no better than these, since for the same <!-- Source: canvas 578, printed p. 554 --> reason they condemn the marriages of priests: that in them they cannot preserve priestly holiness.
+
+**117.** Nor must their excuse or pretext be admitted when they affirm that no one is compelled to renounce matrimony by oath, but that they leave it free to each person's will.
+
+**118.** For without God's Word, contrary to the apostle's express testimony and the examples of the primitive Church, they have imposed this law upon the order of priests: that no married man administer sacred things. This law, which descended not from heaven but was brought from hell, must be detested and abominated by all Christians as a doctrine of devils.
+
+**119.** And papistical magistrates pay the just penalties of their ungodliness when they are struck with manifest blindness, so that, expelling married pastors, they generally have as caretakers of their souls men most impure and covered with unspeakable lusts—excellent caretakers indeed, to whom herds of swine ought to be entrusted.
+
+**120.** Nor does matrimony, however holy a manner of life, sanctify anyone.
+
+**121.** For unbelieving and evil people can live in marriage, who nevertheless are and are reckoned spouses before God and the world.
+
+**122.** But when the apostle writes that an unbelieving wife is sanctified through a believing husband, he wished to say only this: that a husband does not sin if he has taken an unbelieving wife, intercourse with whom, like all other things, is holy to him, that is, lawful and permitted, according to that saying of the same apostle: “Unto the pure all things are pure.” [1 Corinthians 7; Titus 1.]
+
+**123.** But when true faith and godliness are added, it is by far a most holy manner of life, a workshop of all virtues, in which the greatest part of the saints of the heavenly host passed their lives with the approval of the divine will.
+
+**124.** As regards the examination of matrimonial cases, we judge that it pertains to that Church. The rule of its judgments is God's Word, to which, like all other things, judgments concerning the confirmation or dissolution of marriages are subject.[^xl-124]
+
+[^xl-124]: The source reads *ad eam Ecclesiam pertinere*. The demonstrative “that” is retained; the relation to the following discussion of civil adjudication requires further collation.
+
+**125.** When these are lawfully determined through the magistrate, they are approved by God, however loudly the papists cry that they belong to priests alone, as something spiritual, and not to the civil magistrate.
+
+**126.** For matrimony is an outward, bodily thing, which is also called spiritual because it is from God's Spirit, not a human institution or something devised by men.
+
+<!-- Source: canvas 579, printed p. 555 -->
+
+**127.** Just as the Christian magistracy also is spiritual in a twofold way: because it has been ordained by God as a good thing, and because it consists of spiritual men, members of Christ's body.
+
+**128.** When ministers of the Church are joined to it, we judge that this is done not so much for the sake of judgment as for the sake of conscience. Their service is employed neither ungodly nor uselessly in settling other lawsuits and disputes also.
+
+**129.** For the dispute is not always about adulteries and fornications, which are easily judged in a matrimonial court. Rather, countless disputes arise between spouses, who can sometimes be recalled to the right way more quickly by godly admonitions and persuasions drawn from the fountains of Holy Scripture than if only the magistrate's severity and fear of punishment intervened.
+
+**130.** But if matrimonial cases belong solely to the bishops' court because the spiritual marriage between Christ and the Church is signified by the marriage of male and female, in the same manner only bishops and sacrificing priests will be permitted to cultivate fields and prune vineyards, since Christ's closest bond with the faithful is foreshadowed by vines and branches, by a field and seed, and therefore by agriculture.
+
+**131.** Therefore, just as in other matters pertaining to God's worship a godly magistrate with his subjects godly separates himself from the priests' doctrine and the divine worship which they hand down, so also he ought to retain his right in examining and adjudicating matrimonial cases, etc.
+
+# Disputation XLI: On Predestination
+
+1574\. Respondent: M. Anastasius Kommerell, of Tübingen.[^xli-respondent]
+
+[^xli-respondent]: The source abbreviates the name “Anastas. Kōmerel. Tub.” The expansion is provisional pending identification.
+
+## Theses
+
+**1.** Since, after the doctrine of the sacraments which we proposed for discussion in public disputations, the doctrine concerning the predestination of the elect to eternal life follows in the exposition of theological commonplaces, we have judged that it too ought to be examined carefully.
