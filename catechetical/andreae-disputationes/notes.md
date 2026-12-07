@@ -104,3 +104,8 @@ XXXII90 theses483–493 complete first draft, sequence verified. XXXII28 sourceR
 ### Checkpoint: Supper disputations XXXIII–XXXIV
 
 XXXIII complete through thesis 97 (canvases 493–502); XXXIV complete, all 29 propositions (503–505). Both remain first drafts pending source audit. XXXIII preserves all polemics and repeated exhortations; XXXIV respondent expansion and the parenthetical Gratias in thesis 25 remain explicitly provisional. Next: XXXV, canvas 506.
+
+
+### Checkpoint: XXXV and Cyril appendix
+
+XXXV complete, 189 paragraphs numbered 1–190 with source number 26 absent; all text retained. Canvases 506–527. Reader address and first Cyril extracts at 527 translated; next canvas 528 under Explanation of Twelve Chapters, Anathema 11. Audit flags: thesis 5 true bread; 24 Son of Highest; 66 Acts5/2Cor5 and hearts; 119 printed 1Cor1; 121 Greek terms; 143 marginal signatures; 158 Luther German incipits/folio345; 170 Greek; 60 compressed union syntax; 62 Latin syntax; 164 Athanasius/Theodoret abbreviation. Cyril edition year etc66 and consecutive citations179B/281B retained and noted. Full source audit pending.

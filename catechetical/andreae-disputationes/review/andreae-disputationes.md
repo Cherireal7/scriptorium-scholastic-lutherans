@@ -8622,3 +8622,443 @@ Since it has been discovered that very many labor under the error of thinking th
 **28.** For it is sufficient that, according to the Apostle's admonition, each examine himself, not others whom he cannot, by reason of his calling, correct and make better.
 
 **29.** And those who approach unworthily, without true repentance, and do not discern the Lord's body, eat judgment to themselves, not to the godly.
+
+# Disputation XXXV: On Christ's Saying in John 6
+
+<!-- Source: canvas 506, printed p. 482 -->
+
+“It is the spirit that quickeneth; the flesh profiteth nothing: the words that I speak unto you, they are spirit, and they are life.”
+
+1584\. Respondent: M. Eberhard Bidenbach.
+
+## Theses
+
+**1.** Since from the beginning of the unhappy controversy concerning the Lord's Supper the Zwinglians employed chiefly two foundations, like a brazen wall, to establish their error—namely, the articles of the Apostles' Creed concerning Christ's ascension into heaven and his sitting at God's right hand, and Christ's saying in John 6, “The flesh profiteth nothing,” etc.—and since the explanation of the articles of the Creed has now been presented several times and the openly false Zwinglian interpretation often refuted, we trust that we shall do something worthwhile if the true and genuine meaning also of Christ's words, “The flesh profiteth nothing,” is accurately explained and vindicated from Zwinglian and Calvinian corruption by a public disputation.
+
+**2.** But before all else, the issue of the disputation and conversation which Christ held with the Capernaumites, to whom Christ spoke these words, must be carefully considered.
+
+**3.** For there the chief matter treated is the truth of the doctrine of Christ's Gospel, namely, whether Christ's doctrine is true and worthy of belief.
+
+**4.** The Capernaumites show this in express words, saying: “What sign shewest thou then, that we may see, and believe thee? what dost thou work? Our fathers did eat manna in the desert; as it is written, He gave them bread from heaven to eat.”
+
+**5.** To them Christ replies: “Verily, verily, I say unto you, Moses gave you not that bread from heaven; but my Father giveth you the true bread from heaven. For the true bread is he which cometh down from heaven, and giveth life unto the world. I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst.”[^xxxv-5]
+
+[^xxxv-5]: The source reads “the true bread” in the second sentence, rather than the usual “the bread of God.” Its wording is retained.
+
+**6.** Hearing this, the Jews murmured because he had said, “I am the living bread which came down from heaven,” and said: “Is not this the son of Joseph, <!-- Source: canvas 507, printed p. 483 --> whose father and mother we know? how is it then that he saith, I came down from heaven?”
+
+**7.** From these words it is manifest that the substance, issue, and principal proposition of the whole disputation concerns the truth of Christ's doctrine: whether what he had said was true, “I am the bread of life which came down from heaven, which giveth life unto the world.” The Jews assailed this as manifestly false and absurd.
+
+**8.** Therefore the word “how” does not inquire concerning the manner in which something is to be done or has been done, but simply denies, and accuses Christ's discourse concerning himself of falsehood.
+
+**9.** This meaning of the word is customary in Scripture. Matthew 23: “Ye generation of vipers, how can ye escape the damnation of hell?” That is, you will by no means escape. Likewise, Matthew 12: “If Satan cast out Satan, how shall then his kingdom stand?” That is, it can in no way stand. Likewise, in John 12 the Jews say: “We have heard that Christ abideth for ever: and how sayest thou, The Son of man must be lifted up?” That is, you are not speaking the truth. Mark 4: “How then will ye know all parables?” That is, you will not understand.
+
+**10.** From this it is by no means obscure, but plain, that the Jews did not ask about the manner in which Christ had descended from heaven, for they simply did not believe this. Rather, since they openly condemned as false what he had said, “I am the bread which came down from heaven,” the issue of the Jews' conversation with Christ was whether he had descended from heaven, not how he had descended; whether he was heavenly bread, the bread of life, or life-giving bread, not how he was so.
+
+**11.** The same is also the meaning of Christ's words concerning his flesh which follow in the same conversation, when he says: “The bread that I will give is my flesh, which I will give for the life of the world.” Here the Jews contended not only with Christ, but also among themselves, and said: “How can this man give us his flesh to eat?”
+
+**12.** For they did not inquire concerning the manner of eating, how Christ's flesh was to be eaten, but simply and manifestly condemned as false and absurd that eating which Christ asserted in express words.
+
+**13.** Christ's reply also confirms the same thing. Repeating seven times his doctrine concerning himself as the living bread and concerning his flesh as true food, he did not discuss the manner of eating the flesh in even a single word. He certainly would have done so if the Capernaumites, not doubting the truth of his doctrine, <!-- Source: canvas 508, printed p. 484 --> but desiring to be taught, had asked how his flesh was to be eaten. This the Capernaumites by no means did.
+
+**14.** Therefore, just as on the Capernaumites' side there are continual denials, so on Christ's side there are continual assertions that what he had once affirmed concerning his flesh as heavenly bread is true.
+
+**15.** But in all these assertions Christ uses the word “eating” metaphorically. For him, to eat his flesh signifies the same thing as to believe in Christ, that for the salvation of the human race he will give his flesh unto death and shed his blood for the remission of sins.
+
+**16.** But the people furnished the occasion for the metaphor: having been miraculously filled with bread in the wilderness, they sought not heavenly bread, but only sustenance for the body.
+
+**17.** Therefore, after Christ rebuked this perverse concern in them, continuing in the metaphor he commends himself with his Gospel to them under the name of “bread,” just as under the words “eating” and “drinking” he commends faith in himself. He says: “Labour not for the meat which perisheth, but for that meat which endureth unto everlasting life, which the Son of man shall give unto you.”
+
+**18.** But that Christ uses the word “eating” metaphorically in this passage is expressly declared by the following words. For when the people asked, “What shall we do, that we might work the works of God?” he answered and said to them: “This is the work of God, that ye believe on him whom he hath sent.”
+
+**19.** Therefore to eat the heavenly bread, or Christ's flesh, in John, chapter 6, signifies not eating with the mouth, but believing that Christ delivered himself unto death for us.
+
+**20.** The Capernaumites understood this figurative discourse of Christ concerning the eating of his flesh carnally, as though he were commending to his disciples the butchery of his flesh, and thus a crime, or teaching an impossible thing.
+
+**21.** Refuting this, Christ confirms the truth of his doctrine with seven express assertions, saying: (1) “Verily, verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.” (2) “Whoso eateth my flesh, and drinketh my blood, hath eternal life; and I will raise him up at the last day.” (3) “For my flesh is meat indeed, and my blood is drink indeed.” (4) “He that eateth my flesh, and drinketh my blood, dwelleth in me, and I in him.” (5) “As the living Father hath sent me, and I live by the Father: so he that eateth me, even he liveth by me.” (6) <!-- Source: canvas 509, printed p. 485 --> “This is that bread which came down from heaven.” (7) “Not as your fathers did eat manna, and are dead: he that eateth of this bread shall live for ever.”
+
+**22.** These assertions manifestly teach that the truth of Christ's doctrine concerning the heavenly bread and his flesh is being inculcated, not that the manner of eating it is being discussed.
+
+**23.** But since the Capernaumites knew no other eating than carnal and physical eating, Christ, in the following words, recalls them from those gross thoughts to a spiritual consideration of his flesh, and distinguishes it from all other human flesh, saying: “It is the spirit that quickeneth; the flesh profiteth nothing: my words which I have spoken unto you are spirit, and life.”
+
+**24.** For although Christ's flesh, in respect of its substance, is of one species with our flesh, true and real flesh, not fictitious or imaginary, and like our flesh except for sin, nevertheless it is not merely animate flesh, but spiritual, according to that article of the Apostles' Creed: “Who was conceived by the Holy Spirit.” Likewise, according to that saying of the angel Gabriel: “The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore that holy thing which shall be born of thee shall be called the Son of the Highest.” Likewise: “Whatsoever is born of the Spirit is spirit.” [Luke 1; John 3.][^xxxv-24]
+
+[^xxxv-24]: The source's quotation of Luke 1 reads “Son of the Highest”; this has been retained rather than changed to the usual wording of Luke 1:35, “Son of God.”
+
+**25.** Therefore, when Christ speaks of eating his flesh in John, chapter 6, he teaches that all carnal thoughts must be cast aside, as though he had spoken of merely animate human flesh. Such was the flesh imagined by the Capernaumites, who were ignorant that Christ's flesh is spirit, conceived of the Holy Spirit and born of the Spirit.[^xxxv-number26]
+
+[^xxxv-number26]: The printed numbering proceeds directly from 25 to 27. No intervening text is visible in the source; the printed sequence is retained.
+
+**27.** Therefore Christ's words, when he says “The flesh profiteth nothing,” cannot without the greatest blasphemy be understood or explained of Christ's flesh. They speak of bare flesh without spirit, as the Capernaumites falsely imagined even Christ's flesh to be.
+
+**28.** But when flesh is opposed to spirit, nothing other than flesh is understood, whether it is understood of bare flesh or of flesh contaminated by sins.
+
+**29.** But Christ's flesh is not such flesh as the Capernaumites imagined in their minds.
+
+**30.** For bare flesh, even holy or sanctified flesh, cannot give eternal life.
+
+**31.** But Christ openly testifies concerning his flesh that his flesh is bread which gives life to the world.
+
+<!-- Source: canvas 510, printed p. 486 -->
+
+**32.** For this is proper to spirit, as Christ says: “It is the spirit that quickeneth.”
+
+**33.** But Christ's flesh was never without spirit. Rather, in the conception itself it was made one person with spirit, that is, with the Logos, who is spirit, so that when it began to exist it was flesh that was spirit, or spiritual flesh. [John 4.]
+
+**34.** Therefore Christ's flesh not only lives, but is also truly and really life-giving, according to that saying of the Apostle: “The first man Adam was made a living soul; but the last a quickening spirit.” Likewise Christ himself: “He that eateth me, even he liveth by me.” Likewise: “He that eateth of this bread shall live for ever.” Likewise: “My flesh is meat indeed, and my blood is drink indeed.” [1 Corinthians 15.]
+
+**35.** Therefore Christ's flesh was rightly called life-giving by the Synod of Ephesus. These are its words: “Therefore we necessarily add this also. For proclaiming the death according to the flesh of the only-begotten Son of God, that is, Jesus Christ, and likewise confessing his resurrection and ascension into the heavens, we celebrate in the churches the unbloody service of the sacrifice. Thus we also approach the mystical blessings and are sanctified, being made partakers of the holy body and precious blood of Christ, the Redeemer of us all, receiving it not as common flesh—God forbid!—nor as that of a man sanctified and joined to the Word according to a unity of dignity, or as possessing a divine indwelling, but as truly life-giving and made the very own flesh of the Word himself. For being life naturally, as God, because he was united to his own flesh, he declared it to be life-giving. And therefore, although he says to us, ‘Verily, verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood,’ nevertheless we ought not to regard it as that of one man among us—for how could a man's flesh be life-giving according to its own nature?—but as truly made the very own flesh of him who for us became and was called the Son of Man.” [Council of Ephesus in the time of Pope Celestine, fol. 605.]
+
+**36.** For what is proper to the divinity, the flesh has truly and really communicated to itself through the personal union and from its union with the Word.
+
+**37.** Since the Calvinists and Zwinglians deny this, it is manifest from this that, like Nestorius, they do not believe in their hearts the personal union of the two natures in Christ, even if they profess it with their mouths.
+
+**38.** They define it in such a way that partly they explain the unknown through something equally unknown, and partly they posit a differentia which Christ's flesh has in common with all creatures.
+
+<!-- Source: canvas 511, printed p. 487 -->
+
+**39.** For some say that the personal union is the closest conjunction, by which the human nature is so united with the divine that they are one subsistent being (*hyphistamenon*). Although this is true, it is nevertheless no definition of the personal union, but a begging of the question. For “one person” and “one subsistent being” signify the same thing, and the question is what kind of union this is, such that they are one subsistent being.
+
+**40.** But others add, in place of the differentia: in this union the human nature is inseparably sustained by the Logos and so borne that, if it were not borne and sustained in this way by the Logos, it would be reduced to nothing. This differentia does not distinguish Christ, united with God in respect of his humanity, from Peter and Paul and the other blessed men in heaven. In them the Logos is inseparably present—for he is not separated from them for eternity—and sustains and so bears them that, if they were not sustained and borne in this way by the Logos, they would be reduced to nothing.
+
+**41.** Therefore this union, by which the Logos and the assumed nature are one person and one subsistent being, must be defined or described in such a way that it can apply to no other creature, whether heavenly or earthly, except the assumed mass.
+
+**42.** But this cannot be done a priori. For, as the Apostle testifies, it is a great mystery of godliness, and *arrhēton*, inexpressible in this age: “God was manifest in the flesh.” [1 Timothy 3.]
+
+**43.** Therefore it must be defined or described a posteriori, just as the essential union of soul and body and its description are established a posteriori, not a priori.
+
+**44.** For since the soul does nothing without the body, nor can the body do anything without the soul, and actions and sufferings are attributed not to man's parts separately but to the whole person, from this it is understood that soul and body are one subsistent being.
+
+**45.** Thus the character of the union of the Logos with the assumed nature is known from the communication which, in respect of the order of nature, is a consequence of the personal union. By it neither nature does anything without the communication of the other, but the whole person does all things. Since this applies to no angel or man—for he does only certain things, not all things, through each—it is evident from this that the union of the Logos with the assumed nature is unique, differing in its whole kind from the other species of God's union with the remaining creatures.
+
+**46.** Therefore it is permissible to define it thus: the personal union of the two natures, divine and human, in Christ, by which one subsistent being is constituted, is such a conjunction that the assumed nature is so sustained <!-- Source: canvas 512, printed p. 488 --> and borne by the Logos in his person that, just as the Logos does nothing without it, but does all things in heaven and earth in it, with it, and through it, so also the human nature suffers nothing without the Logos. Rather, in Christ's person, actions and sufferings proper to either nature are attributed to the whole person. This whole person is not merely man, nor merely God, but at once God and man in one person.
+
+**47.** From this it is also easy to gather a definition or description of the communication of attributes.
+
+**48.** For the communication of attributes is a true and real communication, in which the properties of one nature are attributed to the other nature, not apart or separately, but in the concrete, that is, in the union and through the preceding union of the natures, which are one subsistent being inexpressibly.
+
+**49.** In this way the communication of attributes is not confused with the hypostatic union, nor is the union defined without a real communication; and it is clearly explained whence Christ's flesh has been made life-giving and a partaker of omnipotence.
+
+**50.** Since the Calvinists and Zwinglians not only are ignorant of these things but also oppose them, it is no wonder that they detract from Christ's flesh the power of giving life and attribute it to spirit alone.
+
+**51.** Hence that godly saying of Damascene, most full of consolation: “The Lord's flesh is life-giving spirit, because it was conceived of the life-giving Spirit.” [On the Orthodox Faith, book 4, chapter 14.]
+
+**52.** Not because it has been changed into a spiritual and divine essence, but because it has been assumed into God, as Athanasius says; this has happened to no other creature.
+
+**53.** For neither did the Son of God pass through the womb of the blessed Virgin Mary as through a channel, with his flesh brought, as it were, from heaven, as the Valentinians falsely taught. Rather, the seed of Abraham was assumed from the substance of her flesh and sanctified through the Holy Spirit, of whom he was conceived; and his flesh, made one person with the Word who gives life to all things, personally partaking of the life-giving spirit, is itself also rightly called life-giving spirit.
+
+**54.** Christ's words also expressly confirm this when he says: “The words that I speak unto you, they are spirit, and they are life.” That is, they are to be understood spiritually, not of common flesh, but of my flesh, which, having been made a partaker of the Holy Spirit and of the power of giving life, itself also gives life.
+
+**55.** But the force and power of giving life are attributed to Christ's flesh in a twofold respect. First, in respect of merit, because Christ, God and man, by all <!-- Source: canvas 513, printed p. 489 --> his obedience in life and death—not owed, but undertaken by his most free will for the sake of our salvation—has given us life, that is, has delivered us from death.
+
+**56.** Next, it is called life-giving because, having been made a partaker of the power of giving life through the union, it efficaciously works life in believers, not only through imputation, but also in reality through the power of the divinity.
+
+**57.** For although the divinity, as the most perfect nature, did not need the assumed flesh for the work of giving life by any absolute necessity, nevertheless it pleased his infinite wisdom to assume it into participation in the divine operation and in his entire majesty.
+
+**58.** Hence, to accomplish the first stage of our being made alive, since satisfaction had to be made to God's justice through perfect obedience and innocent suffering, but the human nature alone could accomplish neither, flesh was joined to life, and life to flesh, so that through death he might destroy him who had the power of death. [Hebrews 2.]
+
+**59.** Hence the Church godly sings: “Life dies upon the tree; hell is despoiled by the bite.”
+
+**60.** For although life in itself, in the property of its own nature, cannot die—for it is not only immortal, but also immortality itself, which can bestow immortality upon others—nevertheless it was united with a nature in which it could die, namely the assumed flesh, so that it might be able to die. Without this life, the death of the flesh could neither have delivered us from death nor could hell have been despoiled, if only bare flesh had died upon the tree.
+
+**61.** But because this flesh is spirit, it therefore conquered death and despoiled hell.
+
+**62.** Therefore, the common and most hostile enemy of the human race having been conquered, this same flesh of Christ is united to the Word, and life has rendered it also life-giving, not so that the Word, or spirit, should accomplish all the works of giving life without it, but in it, with it, and through it.
+
+**63.** But that force of giving life has not been separated from the divinity and poured into the assumed flesh, as the Zwinglians and Calvinists slanderously allege that our men teach. Rather, it possesses this force in the union and through the personal union, remaining with the Logos.
+
+**64.** Thus Christ's flesh is by no means life-giving from itself and through itself; this properly belongs to the divinity alone.
+
+**65.** But through exaltation it has been made a partaker of this majesty, which was not communicated to Christ's flesh only after the resurrection. Rather, it possessed it in the maternal womb from the moment of conception.
+
+<!-- Source: canvas 514, printed p. 490 -->
+
+**66.** But that power of giving life is not some created power in Christ's flesh, but nothing other than the Logos himself, namely the eternal Word, who is life, able to give life to all things, according to that saying of John the Evangelist: “In him was life.” Likewise: “Ye killed the author of life.” Likewise: “Let the life of Jesus be manifested in your hearts.” To his own loftiness and power the flesh has ascended through the union, as Cyril says. These are his words: “The nature of the flesh itself cannot give life through itself, nor is it understood to exist alone in Christ, but it has joined to itself the Son of God, who is substantially life. Therefore, although Christ calls his flesh life-giving, he attributes the force of giving life not so much to it as to himself, or to his own spirit. For spirit gives life through itself, to whose power the flesh has ascended through the conjunction.” [John 1; Acts 5; 2 Corinthians 5. Cyril, On John, book 4, chapter 24, fol. 210.][^xxxv-66]
+
+[^xxxv-66]: The source's marginal references read Acts 5 and 2 Corinthians 5, and its third quotation reads “in your hearts.” These are retained as printed; they require comparison with the biblical passages and the cited edition of Cyril during the quotation audit.
+
+**67.** But no confusion either of natures or of properties follows from this communication of the power of giving life made in Christ's flesh, since that life-giving force is attributed to the natures in Christ's person not in one and the same way, but differently.
+
+**68.** For the divine nature is life from itself, in itself, and through itself, from eternity, able to give life to all things; to exercise this, it needs no creature, whether human or angelic.
+
+**69.** But the human nature has this power or might neither from itself nor in itself, absolutely or through itself, separated from the divinity, but from the divinity, remaining in the union with it effected in the person of the Word.
+
+**70.** For just as, after the soul has departed through death, none of those things proper to animate bodies is any longer attributed to the human body, so Christ's flesh partakes of the properties of the divinity only while remaining in the union.
+
+**71.** Therefore, when the work of giving life is attributed to Christ, it is ascribed to the whole person, not to one nature alone.
+
+**72.** This is also seen not in one work, but in all Christ's works, namely in redemption, in justification, in sanctification, and in raising the dead.
+
+**73.** Thus not the divine or human nature alone, but the whole Christ redeems us, justifies, sanctifies, raises from the dead, and makes us blessed forever.
+
+**74.** Whoever in these works separates the actions and ascribes them separately to this or the other nature without the communication of the other divides with Nestorius the one person of Christ into two and establishes two persons in Christ.
+
+**75.** Therefore the Calvinists' assertion is sacrilegious and blasphemous. Corrupting the genuine meaning of Christ's words, they so ascribe the giving of life to spirit alone <!-- Source: canvas 515, printed p. 491 --> that they not only exclude Christ's flesh from it, but also impiously dare to affirm that it is useless and by no means necessary.
+
+**76.** For neither does Christ, by this statement, “It is the spirit that quickeneth; the flesh profiteth nothing,” oppose spirit to his own flesh or compare it with that flesh, as our adversaries falsely and perversely teach. Rather, answering the carnal thoughts of the Capernaumites, who spoke of bare human flesh, he wished to teach the distinction between his flesh and the common flesh of all men, and whence his flesh possesses this power of giving life. Concerning it he proclaimed such magnificent and divine things: that it is the bread of life, and that it bestows eternal life.
+
+**77.** Therefore also, lest his words be understood of his own flesh, he says simply, without any restriction, “The flesh profiteth nothing,” and does not say, “My flesh profiteth nothing.” Rather, he attributes this to the Capernaumites' thoughts and rebukes in them that they could think no more highly of Christ's flesh than of common flesh.
+
+**78.** Agreeing with them like the grossest Capernaumites, the Calvinists and Zwinglians also openly confess in their falsely named Orthodox Consensus that they cannot think of Christ's body otherwise than the nature of a body requires and admits. [In the apologetic preface, fol. a.6, face 2.]
+
+**79.** But in this chapter Christ speaks of his flesh far otherwise, and proclaims loftier things concerning it than the nature of a body requires, or sense and human reason seem to admit, when he says: “My flesh is meat indeed.” Likewise: “The bread that I will give is my flesh, which I will give for the life of the world.” Likewise: “The bread which cometh down from heaven giveth life unto the world.” [John 6.]
+
+**80.** Therefore, since Christ's flesh is not such flesh as the Capernaumites falsely imagined, Christ also does not dispute with them about the manner of eating, but teaches that they are ignorant of what kind of flesh his is.
+
+**81.** Therefore, as regards the issue of this disputation and conversation, it remains immovable and firm that in Christ's conversation with the Capernaumites the manner of eating Christ's flesh is not disputed. Rather, the truth of his doctrine, and true recognition of him and faith in him, are discussed through the metaphorical words “bread” and “eating,” which Christ uses on the occasion of the feeding with loaves in the wilderness. By this he wished to teach the Capernaumites that he is not only true man, but also true God and the sole Savior of the whole world, and thus consists not of flesh alone, that is, human nature, but also of spirit.
+
+**82.** Therefore both the papists and the Zwinglians and Calvinists act wrongly in referring what Christ said in John 6 concerning the heavenly bread and its eating <!-- Source: canvas 516, printed p. 492 --> to the bread of the Eucharist and the eating commanded in the words of the testament.
+
+**83.** For if the papists contend that Christ's words must be understood as spoken of the Eucharist, they cut their own throats and openly accuse and convict themselves of sacrilege, because they forbid the laity the use of the cup contrary to Christ's express Word. For he expressly says in John 6: “Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.”
+
+**84.** But by abusing this discourse the Zwinglians and Calvinists vitiate and corrupt the genuine meaning of the words of Christ's testament. They have adapted it to the Lord's Supper in such a way as to persuade the inexperienced that no other eating of Christ's flesh is commanded in the Supper than that commended in John 6. In this they greatly err, as a comparison of the two passages manifestly teaches. [In the Orthodox Consensus, fol. 20b; fol. 12a.]
+
+**85.** For in the Lord's Supper Christ speaks of elemental bread, as the history of the institution openly testifies: “He took bread, blessed it, and brake it, saying, Take, eat; this is my body,” etc. But in John, chapter 6, he teaches not a word concerning elemental bread, but only concerning himself and his flesh, figuratively and metaphorically, under the word “bread.”
+
+**86.** Similarly, the word “eating” in the Lord's Supper is also taken properly, signifying eating with the outward mouth of the body. But in John, chapter 6, it is taken metaphorically and signifies nothing other than recognizing Christ as not only true man but also true God, and truly believing in him.
+
+**87.** Thirdly, it is manifest from St. Paul that the eating commanded in the Lord's Supper can take place unto judgment. But in John 6 Christ's flesh can never be eaten unto judgment. For to affirm this is just as if someone were to say that a man can truly believe in Christ unto judgment, which is false. [1 Corinthians 11.]
+
+**88.** But that the fathers of the ancient Church, as also Luther and other more recent teachers, have applied John, chapter 6, to this sacrament in their godly homilies was done by them for a far different reason and purpose.
+
+**89.** For since two things are presented to us in the Lord's Supper, namely the word of Christ's command and promise, “Take, eat; this is my body,” and the things presented in that promise, <!-- Source: canvas 517, printed p. 493 --> namely Christ's body and blood themselves, it is entirely necessary that sermons concerning the salutary use of the Lord's Supper mention that spiritual eating which is discussed in John 6.
+
+**90.** Before we speak of this, the homonymy or equivocation of the word “spiritually” must also be explained, since it is understood in two ways.
+
+**91.** First, concerning faith in Christ, so that to eat Christ spiritually is the same as to believe in Christ. This can occur even outside the use of the Lord's Supper.
+
+**92.** Next, the word “spiritually” is also understood of the manner of eating which takes place in the mystery of the Supper itself, when the bread of the Eucharist is eaten with the mouth; and it is opposed to thoughts concerning a Capernaumite butchery of Christ's flesh.
+
+**93.** For although the eating of Christ's flesh takes place with the mouth, which the orthodox fathers said takes place sacramentally, nevertheless it is not carnal but spiritual. Its manner is not natural, physical, or Capernaumite, but supernatural, divine, heavenly, and entirely spiritual. We are ignorant of this manner, which is known to God alone.
+
+**94.** But when it is said that in the use of the Lord's Supper spiritual eating, which takes place by faith alone, concurs with sacramental eating, both kinds of eating, comprehended in Christ's words, must be carefully distinguished.
+
+**95.** For, as Luther godly writes, the bodily mouth cannot receive the words of Christ's testament spiritually, as faith, or the mouth of faith, does. Conversely, faith cannot receive bodily, as it is bodily imparted to the mouth in the Lord's Supper.
+
+**96.** For through the bodily elements in the mystery, by the power of Christ's words, the mouth receives what Christ's words declare: “Take, eat; this is my body.” And the mouth itself does not understand what it receives. But faith understands what the mouth receives in this mystery, namely Christ's body and blood, by which faith itself is confirmed. And our bodies, receiving the Eucharist, are no longer corruptible, having the hope of resurrection, as Irenaeus says. [Book 4 against Valentinus, chapter 34.]
+
+**97.** Therefore the Lord so ordained it that the mouth should bodily—yet in the mystery, and not carnally—eat Christ's body in the bread unto the salvation of the heart, and the heart should eat spiritually, that is, believe, unto the salvation of the mouth.
+
+**98.** But it is one and the same Christ who is eaten spiritually by the heart through true faith and bodily in the mystery by the outward mouth; and body and soul together are truly and really filled unto spiritual life.
+
+<!-- Source: canvas 518, printed p. 494 -->
+
+**99.** But when we say that Christ's body is received bodily with the mouth in the Lord's Supper, nothing carnal, or according to the manner of this age, is to be imagined concerning the dimensions of a physical body, as though some little body with contracted limbs lay hidden in or under the bread.
+
+**100.** For this is a carnal imagination and childish thought concerning the mystery of the Supper. Therefore the homonymy or equivocation of the word “bodily” must also be carefully observed in this controversy.
+
+**101.** For sometimes it signifies a manner according to the physical and natural dimensions of a true body, in length, breadth, and depth.
+
+**102.** We do not say that Christ's body is present in, under, or with the bread in the Lord's Supper in this manner, nor that it is received with the mouth in this manner.
+
+**103.** But at other times it is opposed to an imagination of human thought, such as the Zwinglians and Calvinists invent when through faith they think concerning Christ's body, which nevertheless, outside man's thought, is in no way present.
+
+**104.** In this sense, but falsely, the Zwinglians say that Christ's body was as present to Abraham as it is present to us in the sacrament of the Eucharist. [Beza, in the Calm and Modest Reply to the Arguments of D. B., p. 27.]
+
+**105.** Against this error we oppose the word “bodily,” by which we signify and teach that Christ's body is truly and really present, distributed, and eaten by the mode of communicated majesty. In this manner it was not present in the sacred rites of the Old Testament, since the Son of God had not yet become incarnate, but had only been foreshadowed through types in respect of his humanity.
+
+**106.** But if a thing is also said to be received spiritually, this by no means prevents it from being a bodily thing and being received bodily.
+
+**107.** For it remains a bodily thing, and is either received or effected bodily, even though it is also either received or done spiritually.
+
+**108.** This is evident in all the things and works which the Lord commands his faithful on earth. In them two things are presented: the Word and the outward work. The former is received by faith; the latter is accomplished by outward action, and thus the work also is performed by faith.
+
+**109.** Thus Abraham offered his son Isaac spiritually in his heart on account of the word of divine command received through faith; and at the same time he also intended to offer him bodily, had he not been recalled by God from the outward work. Likewise the blessed Virgin, through faith in the word of promise, conceived and bore Christ spiritually in her heart, but bodily in her womb.
+
+**110.** But Christ is one, not changed into spirit with respect to his body, <!-- Source: canvas 519, printed p. 495 --> although according to the flesh he was also spiritually conceived.
+
+**111.** Therefore, since at his Last Supper Christ instituted a twofold eating of his flesh—namely, spiritual, that we should believe the word of his testament, that his body and blood were delivered unto death for us for the remission of sins; and bodily, because he commands us also to eat that same body bodily with the outward mouth when he says, “Take, eat; this is my body”—spiritual eating, which occurs by faith, and sacramental eating, which occurs with the mouth according to the words of the testament, can therefore coexist, nor does one remove the other.
+
+**112.** For unless the spiritual eating of Christ's flesh, concerning which John 6 speaks, precedes and concurs with the reception of the sacrament, Christ's body is indeed truly received according to the word of the testament, “This is my body,” but not unto life and salvation; rather, unto judgment and death.
+
+**113.** Therefore, for the reception of the sacrament to be salutary, the discourse of John 6 concerning faith in Christ is necessary, whether this is expressed in plain or metaphorical speech.
+
+**114.** Therefore careful attention must be paid to the deceit of the Zwinglians and Calvinists, who say that Christ's body and blood are present in the Lord's Supper, but not in the bread and cup.
+
+**115.** For they define the presence of Christ's body by faith's thought concerning the absent Christ, which makes an absolutely absent thing present in such a way that it is present only in thought, not outside this thought. In reality this is nothing other than if they were to say that faith, or faith's thought concerning Christ, is present, not Christ himself in respect of the assumed humanity.
+
+**116.** Therefore they falsely teach that in the Holy Supper nothing other than bread and wine is distributed by the hands of the ministers and received by the mouths of the recipients.
+
+**117.** From this also those statements in the writings of the orthodox fathers concerning the eating of the unworthy which appear to conflict can easily be reconciled. For sometimes they affirm that the ungodly truly eat Christ's flesh, but sometimes deny it.
+
+**118.** For if they discuss the eating of Christ's body according to John, chapter 6, they rightly exclude all the ungodly from the true eating of it. Nor does anyone truly eat Christ's body unless he is a living member of Christ's body, since eating in that passage is nothing other than embracing Christ by true faith, which all the ungodly lack.
+
+<!-- Source: canvas 520, printed p. 496 -->
+
+**119.** But when they speak of sacramental eating, they openly affirm, according to the Apostle's words, that it is common to the godly and ungodly. [1 Corinthians 1.][^xxxv-119]
+
+[^xxxv-119]: The marginal reference is printed “1 Cor. 1.”; the argument concerns 1 Corinthians 11. The source reference is retained.
+
+**120.** For since Christ offers his body and blood in the sacrament not only in the Word but also in the outward symbols, it is manifest from this that, although the ungodly and unworthy do not spiritually eat Christ's body through faith, which they lack, nevertheless they receive it in the symbols with their mouths unto judgment, according to that saying of the Apostle: “They who eat unworthily eat judgment to themselves, not discerning the Lord's body.”
+
+**121.** The malice of the Zwinglians and Calvinists is also remarkable. Since Christ instituted not only the bodily eating of his body, which takes place with the mouth together with the outward symbols, but also spiritual eating—which takes place by faith, when the words of promise are apprehended, that his body was delivered unto death for us and his blood shed for our sins—they separate spiritual from bodily eating and attribute to our men a Capernaumite butchery of Christ's flesh in the Lord's Supper, as though we taught nothing other than a Cyclopean eating of raw flesh and devouring of Christ's flesh.[^xxxv-121]
+
+[^xxxv-121]: The two Greek terms are provisionally read as *ōmophagia* and *sarkophagia*, “eating raw flesh” and “eating flesh”; the small type requires final collation.
+
+**122.** For in the salutary use of the Holy Supper of the Lord we never separate spiritual eating from bodily eating, but continually join them.
+
+**123.** And Christ continually remains the bread and food of life, whether he is received by the godly or by the ungodly in the mystery of the sacrament.
+
+**124.** But that the ungodly, by their ungodliness, separate sacramental eating from spiritual eating detracts nothing from Christ's institution and the perfection of the sacrament. They merely deprive themselves of the fruit of this salutary food.
+
+**125.** For that it does not work life in the ungodly happens not through a defect in the power of this food, but because the ungodly lack true faith, through which alone Christ's flesh gives life.
+
+**126.** Yet Christ is not therefore idle in them. Rather, because of their unbelief, he works judgment in them as efficaciously as he works life and salvation in the elect.
+
+**127.** And spirit does not accomplish this alone without the assumed flesh, but in the flesh, with the flesh, and through the assumed flesh. Thus Christ's flesh itself works, as his words openly declare: “My flesh is meat indeed.” Likewise: “The true bread is he which cometh down from heaven, and giveth life unto the world.”
+
+**128.** For neither is some local descent of the Son of God to be imagined from the highest heaven, which the Zwinglians assign to God the Father as a royal dwelling, <!-- Source: canvas 521, printed p. 497 --> from which he descended to earth and to which he returned with the assumed flesh after the resurrection, when the work of redemption had been accomplished, as Beza impiously prattles. [Against Brenz on the Omnipresence of Christ's Flesh, fol. 338.]
+
+**129.** And Christ openly says: “What and if ye shall see the Son of man ascend up where he was before?”
+
+**130.** But by these words he by no means opposes his ascension into heaven to the bodily presence of his body in the Supper, as the Zwinglians and Calvinists falsely teach. Rather, he confirms the truth of his words concerning his life-giving body and condemns the unbelief of the Capernaumites, who could not believe that Christ's flesh is true food.
+
+**131.** For this power in Christ's flesh was concealed during the time of his self-emptying. His glorious ascension into heaven manifested it: he now rules, also according to the flesh, over all creatures, heavenly and earthly, visible and invisible.
+
+**132.** Therefore, since he was not previously in a local heaven from which he descended, how will that heaven be local to which they say he ascended with the assumed humanity, where he says he had been before?
+
+**133.** For God, who is spirit and fills heaven and earth, is not moved from place to place. [Jeremiah 23; Isaiah 66; Psalm 139.]
+
+**134.** Nor was Christ's flesh brought from that fictitious heaven. Rather, it was assumed on earth from the substance of the blessed Virgin Mary by the Son of God into the unity of his person.
+
+**135.** Therefore Christ's descent from heaven, of which he speaks here, is the incarnation of the Son of God effected on earth without any local descent from heaven. By it the invisible God, made visible, filled the flesh assumed into the unity of his person with all the fullness of the divinity, and truly and really made it life-giving through the union and the communication of his own majesty. As Cyril says, it received the entire operation of the Word. [Cyril, On John, book 4, chapter 23.]
+
+**136.** But this is not a verbal communication or merely an interchange of names, as the Zwinglians and Calvinists falsely and impiously teach, but a real exaltation of Christ's flesh. By it the Logos really makes all the operations of his divine majesty common with that flesh as his own. [Cyril, On the Incarnation of the Only-Begotten, chapter 7.]
+
+**137.** “For as the Father hath life in himself; so hath he given to the Son to have life in himself; and hath given him authority to execute judgment,” because, he says, “he is the Son of man.” [John 5.]
+
+<!-- Source: canvas 522, printed p. 498 -->
+
+**138.** For Christ, insofar as he is God, has life in himself as the Father does, with this difference alone: the Father received it from no one, but the Son received it from the Father through eternal generation.
+
+**139.** But after flesh was assumed into the unity of his person, his flesh also possesses through the union the same life which he, as the eternal Son of God, possesses through the Father's eternal generation.
+
+**140.** Hence Athanasius rightly writes with Damascene: “The Lord's flesh is life-giving spirit, because it was conceived of the Holy Spirit. For that which is born of the Spirit is spirit.” [Athanasius, On the Human Nature, against Apollinarius; Damascene, On the Orthodox Faith, book 4, chapter 14.]
+
+**141.** Since these things are so, it must be condemned and abhorred in the Zwinglians and Calvinists as a crime of treason against the divine majesty that they have not been ashamed to apply Christ's saying, “The flesh profiteth nothing,” to Christ's flesh.
+
+**142.** Nor is this any less to be abhorred: that, by corrupting this statement, they attempt with sacrilegious audacity, so far as lies in them, to remove that same flesh of Christ from the Lord's Supper contrary to the express words of his testament and to despoil the Church of this highest treasure.
+
+**143.** For with blasphemous mouth they teach that the real presence of Christ's flesh in the Holy Supper of the Lord is neither useful nor necessary for that spiritual refreshment which Christ instituted in this sacred banquet. [In the Orthodox Consensus, α.6, β.5; fols. 125, 164, 126.][^xxxv-143]
+
+[^xxxv-143]: The small marginal signature and folio references are transcribed provisionally and require collation with the cited work.
+
+**144.** This blasphemy alone would suffice to deter all the godly from the impious doctrine of the sacramentarians, who arraign Christ himself and impiously accuse him as though in his testament he had commended to the Church a useless and unnecessary thing. The express words of Christ's testament themselves refute this vanity.
+
+**145.** For when Christ offered bread to the disciples, he did not say, “Take, eat; this is my spirit, which alone gives life, for my flesh profits nothing.” Rather, he said: “This is my body, which is given for you.”
+
+**146.** This body is truly food because it is God's body, not only living but also life-giving, a partaker of the power of giving life which is proper to God himself, through which spirit works life.
+
+**147.** This he not only promises in the Word, but also truly and really imparts in the outward symbol to all who use the sacrament.
+
+**148.** But it is useful only to believers. To unbelievers it is not only useless, but also destructive.
+
+**149.** Hence it ought no longer to seem strange to anyone that the Zwinglians and Calvinists have at length fallen into this horrible blasphemy, openly teaching that Christ's flesh, or his human <!-- Source: canvas 523, printed p. 499 --> nature, cannot be adored with religious worship without blasphemy and idolatry.
+
+**150.** For if, according to their opinion, Christ's flesh profits nothing for giving life, which spirit alone works in the use of the sacrament, and it is spirit alone that accomplishes this, what, I ask, can it profit even when invoked?
+
+**151.** The Calvinists of Bremen confirm this blasphemy by the same arguments as Lambert Daneau.
+
+**152.** For since the true ground of adoration is founded upon the statement of Deuteronomy 6, “Thou shalt worship the Lord thy God,” they openly affirm that the Württemberg theologians therefore teach wrongly when they teach that Christ's humanity, which is neither God nor omnipotent, is to be adored with religious worship. [In the Reply of the Bremen Men against the Württemberg Theologians, fol. 156.]
+
+**153.** For they contend that not the humanity itself, but only the deity in the humanity, is to be adored.
+
+**154.** Thus it is also no longer surprising that with the greatest blasphemy they dare to apply Jeremiah's saying to Christ's flesh: “Cursed be the man that trusteth in man, and maketh flesh his arm.” And therefore also that man is accursed who trusts in the man Christ. [Jeremiah 17.]
+
+**155.** For if Christ's flesh profits nothing, how should one trust in it?
+
+**156.** But it is by no means surprising that disciples of the Calvinists have defected in great numbers to the Arians and Mohammedans.
+
+**157.** For if Christ's flesh, that is, Christ insofar as he is man, is stripped of spirit and proclaimed useless and unnecessary for giving life, and thus the work of giving life is attributed to spirit alone because giving life is and remains proper to the divinity, it cannot happen otherwise than that the hearers eventually fall into those dreadful errors.
+
+**158.** Dr. Luther foretold with a prophetic spirit in various passages fifty years ago that this would happen and follow. [Jena edition, volume 3, fol. 79b, “And you should see”; fol. 345b, “Yet although,” etc.; fol. 478, “But I fear,” etc.][^xxxv-158]
+
+[^xxxv-158]: The source supplies short German incipits in the margin: “vnd du solst sehen,” “Doch wiewol,” and “Ich sorge aber.” These are translated above; the folio numerals, especially 345, remain provisional pending bibliographical collation.
+
+**159.** And these are the fruits of the Zwinglians' and Calvinists' disputation against the real communication of attributes, or properties, in Christ's person. They turn this into a phrase or manner of speaking and falsely and with blasphemy against Christ contend that it is nothing other than an interchange of names.
+
+**160.** Since all these things are manifest and by no means doubtful proofs that the spirit of the Zwinglians and Calvinists is not from God, but is <!-- Source: canvas 524, printed p. 500 --> the very Devil himself, the father of lies and most horrible errors, let all the godly diligently endeavor to guard themselves against it.
+
+**161.** Nor, on account of absurdities occurring to the blind judgment of human reason, should godly minds allow themselves to be drawn away by these false, vain teachers, supremely blasphemous against Christ, from the simple, true, and genuine meaning of the words of Christ's testament, in which Christ promises the real presence and distribution of his flesh and blood.
+
+**162.** This presence of Christ's flesh, which the Son of God commended to us in his testament for our benefit, can by no means be useless, but is most necessary to us. For God's spirit gives life only through this flesh, and Christ's flesh itself gives life not by itself but by the power of spirit. It concurs in this operation of spirit and has truly and really, through the personal union, been made a partaker of this power and itself also life-giving.
+
+**163.** But the greatest consolation is laid up for all the godly in the use of this sacrament, which ought also to rouse all Christians to its frequent use: that with their mouths they receive not only bread and wine, but also Christ's body, truly present in the mystery, as a pledge of salvation, by which they were redeemed; and with their mouths they drink his blood, which was shed for their sins.
+
+**164.** By these not only are their souls refreshed, but their bodies also are fed and nourished unto the most certain hope of immortality and resurrection, as the fathers of the ancient Church have said. Bread and wine can never accomplish this. [Irenaeus, book 4 against Valentinus, chapter 34; likewise book 5 against the same. Athanasius in Theodoret, Dialogue 2.]
+
+**165.** Since the Zwinglians and Calvinists cannot refute this doctrine concerning the life-giving flesh, expressed in the Lord's Word and attested by the great consensus of the orthodox fathers, they nevertheless endeavor so to wrap it up that they seem to hold and teach the same things as we do, although they do nothing of the kind.
+
+**166.** This is especially what the bat who has not dared to disclose his own name endeavors to do under the fictitious name Hermann Pacificus in his published, impious theses concerning Christ's flesh.
+
+**167.** For although at the beginning the Zwinglians sharply contended that Christ's flesh profits nothing in the use of the Lord's Supper, and therefore that its presence is neither useful nor necessary, but that it benefited us only on the cross in respect of merit, now they concede in words that it is life-giving not only in respect of merit, but also in respect of efficacy. [Thesis 13.]
+
+<!-- Source: canvas 525, printed p. 501 -->
+
+**168.** And they say that efficacy is not only the gracious imputation or application of that merit, but also the very restoration and renewal of life in us. [Thesis 16.]
+
+**169.** No one could have understood this otherwise than as a confession by this fugitive from the light that the flesh also has been made a partaker of the power and action of giving life by which life is restored in us.
+
+**170.** But the following thesis expressly teaches the contrary. He says: “This re-creation, as I may call it, is indeed the operation of the creative nature alone, just as death is properly a suffering of the flesh. Yet just as death is a ransom on account of the dignity of the person, so the Word gives us life on account of the recognized obedience and death of his flesh. For this reason that efficacy also is a benefit of the person, although in itself it is an action of the omnipotent divine nature alone.”[^xxxv-170]
+
+[^xxxv-170]: The Greek terms in the quotation are *anaktisis*, *energeia*, and *lytron*, rendered “re-creation,” “operation,” and “ransom.”
+
+**171.** Here it is manifest that under the word “efficacy” no participation in the life-giving power is attributed to Christ's flesh, but nothing other than the merit of his passion and death is understood.
+
+**172.** Thus they give us mere words when they say that Christ is truly our life, way, truth, and resurrection according to both natures, both in merit and in efficacy, while nevertheless preserving the distinction of properties.
+
+**173.** For by the distinction of natures they understand that the Word, the Logos, does not communicate his power or action to the assumed nature, but regards only its obedience and death.
+
+**174.** Therefore, because in their opinion a creature cannot be life-giving—which is the reason why it was fitting that the Mediator should be God and man—they falsely teach, according to the Nestorian heresy, that this action must be ascribed to the Logos alone.
+
+**175.** Therefore thesis 21 is manifestly impious, sounding thus: “And although the benefit belongs to the whole person, nevertheless the action is proper to the omnipotent divine nature, according to that saying of 1 John 3: ‘For this purpose the Son of God was manifested, that he might destroy the works of the devil,’ namely sin and death. These evils the Logos alone indeed removed and destroyed, but nevertheless in the nature, or ministry of that nature, which they had oppressed with miserable servitude and tyranny.”
+
+**176.** For not only the Logos, but also the seed of the woman, crushed the serpent's head and removed and destroyed these evils.
+
+**177.** But the malice of this bat and fugitive from the light is remarkable: to attribute to our men an Eutychian confusion of natures, he does not fear to lie shamelessly that we attribute and <!-- Source: canvas 526, printed p. 502 --> ascribe to Christ's flesh absolutely what is properly due to God alone.
+
+**178.** For we by no means attribute the force of giving life to Christ's flesh absolutely, but on account of the union with the Word, whence it has come into participation in this power and efficacy. As Cyril says, whom they falsely cite for themselves: “He who was begotten of the living Father is life according to nature. But his body also gives life no less. For it is ineffably united to the Son of God, by whom all things are given life.”
+
+**179.** For they so attribute the giving of life to the Word alone, because it is proper to him, that they take away participation in it from Christ's flesh. Testimonies drawn from Cyril's own writings teach that Cyril never dreamed of this; we shall recite some of them at the end of the disputation.
+
+**180.** But it is manifestly Nestorian that the same fugitive from the light asserts that actions in Christ's person belong to the natures.
+
+**181.** For although the force of giving life is proper to the divine nature, nevertheless that action by which we are given life is ascribed not only to the divine nature, but also to the assumed human nature, which through the personal union has come into participation in this power and action.
+
+**182.** It is also manifestly false that they attribute this benefit to the whole person if they attribute the force of giving life to the Logos alone, since Christ's whole person is not the Logos alone, but the assumed flesh also is required for it.
+
+**183.** Thus they also trifle when they ascribe the destruction of sin and death to the Logos alone in such a way that they meanwhile add that it was accomplished in that nature and through the ministry of that nature which these evils had oppressed with miserable servitude and tyranny.
+
+**184.** For by “ministry” they understand only the passion and death, which are referred to the aspect of Christ's merit. They entirely exclude the human nature from participation in the action, the operation of giving life, which follows upon that merit in the application of Christ's benefit.
+
+**185.** From this one sees what sort of conjurers the Calvinists are, who, because of the sting of conscience, do not dare openly to say what they think.
+
+**186.** For the question concerns participation in the power of giving life, which is proper to God and is now efficacious in the sacrament, in the use of the Lord's Supper, after Christ's passion and death have been overcome for our sake: whether Christ's flesh has truly been made a partaker of this power.
+
+**187.** Therefore to the Calvinists' heretical rule we oppose this catholic <!-- Source: canvas 527, printed p. 503 --> orthodox rule against the bat: actions and sufferings in Christ are attributed to the person, not to the natures separately.
+
+**188.** For although divine actions are proper to the divine nature, just as sufferings are proper to the human nature, nevertheless because of the unity of the person the human nature participates in the actions of divine power, just as the Son of God has sufferings in common with the assumed nature, meanwhile remaining impassible in himself on account of the immutability of his nature.
+
+**189.** Therefore it is certain that the Calvinists err no less horribly in the doctrine of justification by faith than concerning the Lord's Supper, because they say that only the flesh died for us, attributing this action of redemption to the human nature, not to Christ's whole person.
+
+**190.** For although that flesh was not only flesh but the very own flesh of him who assumed it, nevertheless Scripture does not speak thus, that flesh died for us, but that the Son of God died for us.
+
+# To the Godly Christian Reader, Greeting
+
+Since the Calvinists strive with all their might, by corrupting Cyril's words, to show that he contends for the assertion of their error against our doctrine concerning Christ's flesh—something which the masked Christian Hessiander especially attempted to do in a particular booklet—it seemed good to recite certain illustrious testimonies from this author according to the Basel edition of Hervagius and Episcopius, in the year etc. 66, so that the godly reader may see with what shamelessness they falsely attribute all these things to Cyril. By these it is manifestly demonstrated that the Calvinists and Zwinglians openly profess the error and heresy of Nestorius, since, to preserve Zwingli's error, they attribute the operation of giving life to spirit alone and exclude Christ's flesh from this communication of a property of the divinity.[^cyril-edition]
+
+[^cyril-edition]: The source abbreviates the edition's year as “Ann. &c. 66.” The precise bibliographical identification remains to be verified.
+
+# Testimonies of Cyril
+
+## Cyril, Volume 3, On the Right Faith to Theodosius, fol. 179B
+
+“How then, tell me, I pray, does the flesh give life? Or how is that which is from earth understood also to be from heaven? According to the union, namely with the living and heavenly Word.”
+
+A little later, fol. 281B:
+
+“Therefore antiquity also must be attributed to him together with the flesh, as to God united to flesh according to nature, who is accustomed also to make the goods of his own nature common to his own body.”[^cyril-folios]
+
+[^cyril-folios]: The source prints “fol. 179B” followed by “a little later, fol. 281B.” This apparent inconsistency is retained for bibliographical verification.
+
+## Cyril, Explanation of the Twelve Chapters or Anathemas, Anathema 11, fols. 139–140
