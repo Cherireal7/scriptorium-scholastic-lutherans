@@ -7892,3 +7892,97 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 **7.** These are of two kinds. For he willed some to exist in natural things: of this kind were the tree of life in Paradise, to foster faith concerning immortality, and the heavenly bow, given to Noah and his posterity as a memorial that he would not afterward destroy the inhabitants of the earth by a flood.
 
 [^xxx-respondent]: The abbreviated place *Pfortz.* is provisionally expanded as Pforzheim.
+
+**8.** But he displayed some in miracles. Examples of this kind <!-- Source: canvas 472, printed p. 448 --> were Gideon's fleece, which the Lord moistened with dew while the ground was dry, to promise Gideon victory; and again he moistened the ground while leaving the fleece untouched. Likewise, the shadow of the sundial was drawn backward ten degrees to promise Hezekiah recovery.
+
+**9.** In this sense the washing of feet has also been called a sacrament by ecclesiastical writers. By it Christ willed to remind his disciples both of his love toward them and, in turn, of their love toward one another.
+
+**10.** And the breaking of bread by which Christ was recognized by the disciples going to Emmaus is likewise called a sacrament by Augustine.
+
+**11.** For whenever signs pertain to divine things, as the same St. Augustine testifies, they are called sacraments. [Augustine, Epistle 5 to Marcellinus.]
+
+**12.** Thus the ancient translator, whenever he wished to render the word *mystērion* in Latin, especially where divine things were treated, translated it “sacrament”: Ephesians: “That he might make known unto us the sacrament of his will.” Ephesians 3: “Because by revelation the sacrament was made known unto me.” Ephesians 5: “This sacrament is great: but I speak concerning Christ and the church.”
+
+**13.** In this manner ceremonies appearing before people's eyes in the sacred assembly were generally adorned with the most august name of sacrament, lest anything be said beneath the greatness of spiritual things.
+
+**14.** Therefore sacraments properly so called are divine ordinances in which the Lord, his promise confirmed by an oath, not only sets forth things presented to the eyes and almost all the senses, but together with them distributes heavenly gifts, by which faith toward God, charity toward one's neighbor, patience, and the remaining virtues are confirmed in the elect.
+
+**15.** God is the sole and only Author of all these.
+
+**16.** For just as it is not in the power of the Church or of any human being to establish new articles of faith, so it is not in any human being's power to institute sacraments.
+
+**17.** But in giving us spiritual things through bodily things, God thereby accommodates himself to our weakness. For if we were incorporeal, as Chrysostom says, he would give these things to us naked and incorporeal. [Homily 60 to the People.]
+
+**18.** Now a sacrament properly so called consists of an outward element and the word of promise, by which God promises us his grace and seals the remission of sins obtained by his blood.
+
+**19.** Hence St. Augustine calls the sacraments visible words, because in them God's Word is not only heard, but he willed to meet the weakness of our faith by depicting his will as though in pictures. [On John, Homily 80; Against Faustus, book 19.]
+
+<!-- Source: canvas 473, printed p. 449 -->
+
+**20.** These are of two kinds. For some foreshadow absent things; others truly and really presented things present together with the elements.
+
+**21.** In this respect the distinction between the sacraments of the Old and New Testaments is evident: the former signified Christ according to the flesh, but the latter present his body to the Church.
+
+**22.** But by God's Word we understand not the pronouncing of a few words, but the full and entire institution, by which the divine will and ordinance is fulfilled.
+
+**23.** Thus St. Augustine's words must be understood: “Let the Word be added to the element, and it becomes a sacrament.” [Augustine, Homily 13 on John.]
+
+**24.** Therefore careful attention must be paid to what Christ did, what he commanded us to do, what the apostles followed, and what the earliest Church observed.
+
+**25.** For even those things which appear truly and properly to be sacraments must by no means be regarded as sacraments when Christ's institution is departed from.
+
+**26.** For a ceremony instituted outside and apart from God's Word does not have the character of a sacrament.
+
+**27.** Thus sacrifices not offered in the proper place, being bound by the Lord's Word to the tabernacle of testimony, were sacrificed not to God but to demons.
+
+**28.** This too must be carefully observed: ecclesiastical writers have used the word “sacrament” in different ways when discussing sacraments properly so called.
+
+**29.** For sometimes they use it properly, namely when the word signifies both the sign and the thing signified together. At other times they use it less properly, when it is attributed to the sign alone.
+
+**30.** Thus also by the “thing of the sacrament” they do not always understand one and the same thing. For sometimes the thing of the sacrament signifies that part of it which pertains to the sacrament's substance: as in the sacrament of Baptism, the Holy Spirit; in the Lord's Supper, Christ's body and blood. But sometimes it signifies the fruit which the faithful receive from it: in Baptism, regeneration; in the Lord's Supper, vivification.
+
+**31.** These things must therefore be observed lest, deceived by error, we falsely think that the substance of the sacraments depends upon the worthiness and faith of the recipient or distributor.
+
+**32.** For the substance of the sacraments of the New Testament rests not upon the recipient's worthiness and faith but upon the word of Christ who instituted them, who is the body and truth of all the sacraments of the New Testament, truly present in the sacraments, <!-- Source: canvas 474, printed p. 450 --> who also, being present, works all things in believers.
+
+**33.** Therefore, although faith is necessarily required to receive the fruit of the sacraments—according to that saying of Augustine, “For whence has water so great a power that it touches the body and washes the heart, unless the Word effects it, not because it is spoken but because it is believed? For even in the Word itself the passing sound is one thing, the abiding power another”—nevertheless the substance of the sacraments is founded in no way upon the recipient's faith, but upon the divine institution alone. Their truth stands even if people do not obtain their fruit, according to that saying: “God alone is true, every man a liar”; he “cannot deny himself.” [Augustine, Homily 13 on John; Romans 3; 2 Timothy 2.]
+
+**34.** But since there is a union of sign and thing signified in the sacraments, which with the great agreement of all ecclesiastical writers they call sacramental, this too must be explained in such a way that neither a sacrilegious separation is made nor a workshop of idolatry established.
+
+**35.** For those who separate the sign and thing signified, which are united and joined by the word of institution, thrust the shell upon God's Church in place of the kernel.
+
+**36.** But those who do not retain the lawful use of the sacraments and nevertheless bind the thing of the sacrament to the signs pass into the camp of magicians and enchanters, attributing to the recitation of words the power which must be ascribed to Christ's institution alone.
+
+**37.** Now there are only two sacraments of the New Testament properly so called, according to that saying of Augustine: “Since the Lord's resurrection, the Lord himself and apostolic discipline have handed down a few signs in place of many, very easy to perform, most august in meaning, most chaste in observance, such as Baptism and the celebration of the Lord's body and blood.” [Augustine, On Christian Doctrine, book 3, chapter 9.]
+
+**38.** Although the sacraments have many ends, nevertheless this principal end must be preferred far above all others: they are signs of God's will toward us, by which God testifies most effectually concerning his will.
+
+**39.** Then other ends follow, namely confession, distinction from the other sects, solemn public assembly, admonition concerning mutual duties, concerning thanksgiving to be rendered to God, and concerning the mutual goodwill of the Church's members, which is nourished and confirmed by the use of the sacraments.
+
+**40.** For just as the sacraments are testimonies of grace and salvation given to us by the Lord, so on our part they are also marks of profession, by which we publicly swear by God's name and in turn bind ourselves to him by our faithfulness.
+
+**41.** For God wills his people to be exercised by the sacraments for the fostering, <!-- Source: canvas 475, printed p. 451 --> awakening, and confirming of faith, and for testifying to religion before human beings.
+
+**42.** Therefore the opinion of the Anabaptists must be condemned, who assert that the sacraments are merely signs or marks of profession and distinction, by which Christians are distinguished from non-Christians.
+
+**43.** No less must the delusion of the enthusiasts be rebuked, by which they affirm that the revelation of the Holy Spirit is sufficient and that the use of the sacraments need not be greatly urged.
+
+**44.** Schwenckfeld's error must also be condemned, who denies that the sacraments instituted by Christ are instruments through which the Lord pours the gifts of his grace into us.
+
+**45.** The error of the papists must also be condemned, who acknowledge neither more nor fewer than seven sacraments of the New Testament, namely Baptism, Confirmation, the Eucharist, Penance, Extreme Unction, Order, and Matrimony.
+
+**46.** The opinion also conflicts with the true use of the sacraments which asserts that the sacraments benefit *ex opere operato*, by the work performed, without a good movement in the one using them, that is, without true faith.
+
+**47.** For although the substance of the sacraments does not depend upon the faith of the recipient or distributor, nevertheless they benefit none except the faithful and true believers, since the promise of grace is received by faith alone; those destitute of faith are also deprived of the grace of the sacraments.
+
+**48.** Those also err greatly who, rarely or never approaching the Church's sacrament, imagine that the same grace of God is continually present with them.
+
+**49.** For although Christ is the same outside the sacraments and in the sacraments, nevertheless the *koinōnia*, communion, of him and of his benefits in the use of the sacraments differs from that outside it. Defined in differing ways by Christ's Word, it is also conferred upon us in diverse ways, not in one and the same manner.
+
+# Disputation XXXI: On Baptism
+
+1573\. Respondent: Master Johannes Pappus of Lindau.
+
+## Propositions
+
+**1.** Since the sacraments in general were treated in the preceding disputation, and we are to dispute concerning each individually in order, we shall now treat Baptism, which holds first place among them all.

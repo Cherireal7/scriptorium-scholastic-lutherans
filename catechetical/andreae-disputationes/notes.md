@@ -93,3 +93,5 @@ XXVI45 theses440–445 and XXVII84 theses445–453 complete first draft; sequenc
 XXVIII84 theses453–464 complete first draft, sequence verified. Full German Luther quotation and separate Latin rendering both translated in67. XXVIII7 prints1Thess3,18 printsJer2;43 Matthew chapter illegible;53/65 historical references and67 Jena marginal citation require collation. XXIX heading and1–8 drafted465; NEXT9 bottom465 continues466. All audits pending.
 
 XXIX55 theses465–471 complete first draft, sequence verified. Patristic and canon-law references15/32/36/38/53 provisional and footnoted. XXX heading/preface/1–7 drafted471; NEXT8 bottom471 continues472. All audits pending.
+
+XXX49 theses471–475 complete first draft, sequence verified. XXX23/33 source AugustineHom13onJohn retained;19 givesHom80. XXX20 source past tense retained;49 koinonia renderedcommunion. XXXI heading/1 drafted475; NEXT2 bottom475 continues476. All audits pending.
