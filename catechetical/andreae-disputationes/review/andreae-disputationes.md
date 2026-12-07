@@ -1,4 +1,4 @@
-<!-- Fresh translation begun 2026-12-06 from SBB PPN766549208. Full first draft including original preliminary matter, I–L and inserts. Fidelity and Scripture audits pending. Previous opening translations archived and not reused. -->
+<!-- Fresh translation begun 2026-12-06 from SBB PPN766549208. Complete English text including original preliminary matter, I–L and inserts. Full OCR comparison and second source-image comparison recorded in HANDOFF.md. External-edition collations and final proof status are recorded separately; this is a review edition. Previous opening translations archived and not reused. -->
 
 <!-- Source: canvas 5, original title page -->
 
@@ -1956,7 +1956,7 @@ The emperor Justinian provided by law that no cleric, soldier, or person of any 
 
 **87.** But Christ's humanity, although it is a creature, is nevertheless not itself a person, as other human beings are. Rather, it subsists in the person of the Son of God, into whose unity it has been assumed. Since it has no actions or sufferings separate from the person of the Son of God, but they belong to the whole person and are common to both natures, therefore, just as the Son of God was not a debtor to keep the Mosaic law, neither was Christ, that is, insofar as he assumed human nature in the reality of his person. For he is nothing other than the Son of God, who assumed human nature into the unity of his person.
 
-**88.** Thus Christ's obedience which he rendered to his mother did not belong to the humanity, which is not a person, nor was it an action of the humanity separate from the Son of God, but of the Son of God and man together. On this account it was not owed but unowed. This he also sometimes declared to his mother, lest she demand from her Son as a debt what was voluntary. [John 2; Matthew 12; Luke 2.][^ix-matt]
+**88.** Thus Christ's obedience which he rendered to his mother did not belong to the humanity, which is not a person, nor was it an action of the humanity separate from the Son of God, but of the Son of God and man together. On this account it was not owed but unowed. This he also sometimes declared to his mother, lest she demand from her Son as a debt what was voluntary. [John 2; Matthew 18; Luke 2.][^ix-matt]
 
 **89.** Therefore those who imagine Christ's obedience to have been owed in respect of his humanity <!-- source: SBB PPN766549208, canvas 114, printed p.90 --> make a person out of the human nature with Nestorius, and attribute to it its own particular actions separate from the divinity, which our faith and religion do not admit. But if no actions and sufferings belong to the human nature alone, but are common to the whole person, by that very fact they are unowed and were rendered for us toward our justification.
 
@@ -1984,7 +1984,7 @@ The emperor Justinian provided by law that no cleric, soldier, or person of any 
 
 **101.** But those who are ignorant of this stray from the goal of eternal salvation and fall into destructive errors, not only concerning the two natures in Christ and their personal union, but also concerning the works of our redemption, the distinction between the Old and New Testaments, Christ's true presence both in the Lord's Supper and outside the Supper in adversities, and very many passages of Scripture concerning the person of the Messiah. The understanding of these either remains concealed or is corrupted by manifest distortion.
 
-[^ix-matt]: The marginal chapter number after Matthew is indistinct in the scan; the reading 12 is provisional pending the reference audit.
+[^ix-matt]: The enlarged scan reads Matthew 18. This printed reference is retained; the account of Christ’s mother and brethren is in Matthew 12:46–50.
 
 # To the Studious Youth at the University of Wittenberg
 
@@ -1998,7 +1998,7 @@ But how sad were the changes, how destructive the disputations and conflicts of 
 
 Although these conflicts were many and varied, concerning numerous articles of heavenly doctrine which during Luther's lifetime were taught with great and godly agreement, nevertheless one was more harmful than all the rest: that which arose concerning the person of Christ and the Lord's Supper. Although it did not immediately break out, its seeds were nevertheless being scattered while Luther was still alive. Afterwards these gradually grew and were secretly instilled into innocent young people, until, like a hidden fire, the controversy acquired strength with the passage of time and finally burst into a tremendous conflagration.
 
-For those who were plotting the suppression of Luther's doctrine concerning the Lord's Supper did not act openly, as befits upright men in all things, but especially in confessing the truth of heavenly doctrine. As Christ says: “I spake openly to the world; I ever taught in the synagogue, and in the temple, whither the Jews always resort; and in secret have I said nothing.”
+For those who were plotting the suppression of Luther's doctrine concerning the Lord's Supper did not act openly, as befits upright men in all things, but especially in confessing the truth of heavenly doctrine. As Christ says: “I spoke openly to the world; I always taught in the synagogue and in the temple, where all the Jews gather, and I said nothing in secret.”
 
 But whenever an account of their faith was demanded of them, even by the supreme magistrate, they wickedly affirmed that they remained steadfast in Dr. Luther's doctrine concerning the Lord's Supper, although nothing was further from their intention or belief. First of all they craftily began to attack his doctrine concerning Christ's person. Yet even this they attempted not openly against him, but against Dr. Brenz, a man who had rendered outstanding service to Christ's Church, and his faithful and sincere colleagues and other learned men, through whose sides they struck at Dr. Luther and his doctrine.
 
@@ -2186,7 +2186,7 @@ Drawn not from the pools of the sophists, but from the clearest fountains of Isr
 
 **68.** This alone ought also to recall us from this curious inquiry: since we do not yet know ourselves, namely how the soul is united to the body, with what great rashness do we thrust ourselves into investigating God's mystery!
 
-**69.** For while students of philosophy miserably torment themselves over the word *ἐντελέχεια*, entelechy, by which Aristotle attempted to explain the communication and union of soul and body, simple Christians extricate themselves from it by God's simple Word, which is written: “And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.” [Genesis 2.] This knowledge is sufficient for them, whence they say with the psalmist: “Such knowledge is too wonderful for me; it is high, I cannot attain unto it.” [Psalm 139.]
+**69.** For while students of philosophy miserably torment themselves over the word *ἐντελέχεια*, entelechy, by which Aristotle attempted to explain the communication and union of soul and body, simple Christians extricate themselves from it by God's simple Word, which is written: “The Lord God formed man from the clay of the earth, and breathed into his face the breath of life; and man became a living soul.” [Genesis 2.] This knowledge is sufficient for them, whence they say with the psalmist: “Such knowledge is too wonderful for me; it is high, I cannot attain unto it.” [Psalm 139.]
 
 **70.** But that we might in some manner be led to a knowledge of this wonderful union, or, as the Church sings, wonderful exchange, the prophets and apostles, and indeed Christ himself, set before our eyes for contemplation the divine majesty to which the human nature in Christ has been raised and exalted through the personal union.
 
@@ -2304,7 +2304,7 @@ Drawn not from the pools of the sophists, but from the clearest fountains of Isr
 
 **123.** Third, in the same way the Son of God has truly and really communicated to the assumed nature the majesty proper to the *Λόγος*, without any confusion of natures or properties. The article of the Apostles' Creed, “He sits at the right hand of God the Father Almighty,” and clear testimonies of Holy Scripture confirm this. Hebrews 1: He “sat down on the right hand of the Majesty on high.” Ephesians 1: He “set him at his own right hand in the heavenly places, far above all principality, and power, and might, and dominion, and every name that is named, not only in this world, but also in that which is to come: and hath put all things under his feet.” Philippians 2: He “hath given him a name which is above every name.” Daniel 7: “Behold, one like the Son of man came with the clouds of heaven, and came to the Ancient of days.” And he gave him power, honor, and a kingdom; his power is an everlasting power which shall not be taken away.[^x-dan123]
 
-**124.** But this power is eternal not merely because it will endure forever, but because it also existed from eternity, as did the glory of which John 17 speaks: “Glorify thou me ... with the glory which I had with thee before the world was.” Oecumenius, from Chrysostom, on Hebrews 1: “Insofar as he is God, he has an eternal throne. But what he had as God he received as man. Therefore as man he hears, ‘Sit thou at my right hand’; for as God he has eternal dominion.”
+**124.** But this power is eternal not merely because it will endure forever, but because it also existed from eternity, as did the glory of which John 17 speaks: “Glorify me with that glory which I had with you before this world existed.” Oecumenius, from Chrysostom, on Hebrews 1: “Insofar as he is God, he has an eternal throne. But what he had as God he received as man. Therefore as man he hears, ‘Sit thou at my right hand’; for as God he has eternal dominion.”
 
 **125.** For although the human nature did not exist from eternity, since the union took place in time, nevertheless the power communicated to it is from eternity.
 
@@ -2542,7 +2542,7 @@ Drawn not from the pools of the sophists, but from the clearest fountains of Isr
 
 **230.** Therefore just as someone would be an inept disputant if, arguing from an inanimate body to an ensouled one, he wished to demonstrate that the eye does not see, the ear does not hear, and the ensouled body does not feel, because mountains, stones, and tree trunks do not see, hear, or feel—
 
-**231.** With the same absurdity, not to say greater impiety, the Sacramentarians argue: Peter's and Paul's body is not present in two places at once; therefore neither is Christ's body.
+**231.** The Sacramentarians argue with the same absurdity—or rather, with greater impiety: Peter's and Paul's body is not present in two places at once; therefore neither is Christ's body.
 
 **232.** For Christ is not simply man, like Peter or Paul, but is such a man as is God in the unity of the person of the *Λόγος*.
 
@@ -2980,7 +2980,7 @@ Drawn not from the pools of the sophists, but from the clearest fountains of Isr
 
 **134.** But we would wish that those who charge us in their writings with a Capernaite butchery of Christ's flesh, and on this account try to make our doctrine hateful to their hearers, would first agree among themselves in this matter. For the chief patrons and fiercest defenders of their error testify in public writings that they hold us excused on this account, since they condemn not only that gross and Capernaite eating of Christ's flesh, but also every, every, every real presence and eating, in whatever manner, whether heavenly or supernatural, or whatever other manner can be conceived or named. [The Heidelberg theologians in their *Apology*.]
 
-**135.** Likewise, falsely and with diabolical sarcasm they mock this supreme mystery: when we call the manner of presence ἄρρητον, ineffable, they affirm that it is rightly ineffable, because no one can express what does not exist. For this impiety they will pay the penalty to the Son of God, whom they mock here.
+**135.** Likewise, with biting wit and diabolical sarcasm they mock this supreme mystery: when we call the manner of presence ἄρρητον, ineffable, they affirm that it is rightly ineffable, because no one can express what does not exist. For this impiety they will pay the penalty to the Son of God, whom they mock here.
 
 <!-- Source: canvas 179, printed p. 155 -->
 
@@ -3462,7 +3462,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **55.** For it by no means follows: “The human nature is not everywhere essentially, as God is; therefore it is in no way everywhere essentially, that is, really.” [Thesis 25.]
 
-**56.** And St. Augustine rightly admonishes that when God is said to be diffused everywhere, carnal thought must be resisted and the mind recalled from bodily senses, lest we believe that God is diffused throughout all things as though by spatial magnitude, as smoke, air, or this light is diffused. [Letter 57.]
+**56.** And St. Augustine rightly admonishes that when God is said to be diffused everywhere, carnal thought must be resisted and the mind recalled from bodily senses, lest we believe that God is diffused throughout all things as though by spatial magnitude, as smoke, air, or this light is diffused. [Letter 57.][^xi-dardanus]
 
 **57.** If our adversaries considered this rightly, they would also cease wickedly imputing to us their own fantasy concerning the coextension of the human nature in Christ with the deity into all places.
 
@@ -3538,7 +3538,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **89.** And let our Cleber, with his Zwinglian fellowship, carefully note here the expressions of learned antiquity, since they perpetually charge us with ignorance <!-- Source: canvas 214, printed p. 190 --> and confusion of concrete and abstract terms. Irenaeus wrote that the Son of Man was commingled with the Word; and Augustine, that God was mingled with man. [Theses 31, 32.]
 
-**90.** Therefore, just as the personal unity of soul with body in man cannot subsist unless the soul communicates itself with all its powers to the body—without which it does nothing, but in the body, with the body, and through the body does all things, nevertheless retaining its powers intact in itself—so Augustine says: “Man came to God, but God did not depart from himself.” [Augustine, Letter 3 to Volusianus.]
+**90.** Therefore, just as the personal unity of soul with body in man cannot subsist unless the soul communicates itself with all its powers to the body—without which it does nothing, but in the body, with the body, and through the body does all things, nevertheless retaining its powers intact in itself—so Augustine says: “Man came to God, but God did not depart from himself.” [Augustine, Letter 3 to Volusianus.][^xi-volusianus]
 
 **91.** But although by the analogy of the mixture of soul with body he explains the mixture of God with man in Christ, nevertheless he by no means asserts the physical communication of divine properties which the Zwinglians contend follows from that mixture, as his plain words testify.
 
@@ -3555,6 +3555,12 @@ For just as the union of the natures in Christ's person is not essential but per
 **97.** For the Zwinglians and Calvinists entirely strip Christ, insofar as he is man, of God's omnipotence, and as far as lies in them depose him from the right hand of God's power and majesty, which is nothing other than omnipotence. The Fathers openly taught the real communication of this, as has been demonstrated in the *Solid Refutation* of their heterodox *Consensus*.
 
 **98.** Since our trifler understands this well, distrusting his most wretched cause, he admonishes in thesis 41 of his disputation that, as in this cause, so also in most other theological controversies, τὸ ῥητόν, the wording, of the Fathers must not be pressed so pedantically, but diligently referred to the writer's intention, end, and aim.
+
+[^xi-255]: The print reads *substantia* (“substance”); “subsistence” renders the apparent intended *subsistentia*, corresponding to *subsistit* in proposition 254. The emendation is interpretive, not a different reading of the scan.
+
+[^xi-dardanus]: Augustine’s Letter 57 to Dardanus is Letter 187 in modern numbering. The passages quoted here are found at 4.11 (proposition 56), 6.18 (60–61), and 3.10 (66–67, 69, 75). In 56, as in Cleber’s preceding Part I, proposition 25, the 1593 text reads *fumus* (“smoke”), whereas the Latin text consulted reads *humus, aut humor* (“earth, or liquid”). In 61 the print has “and things which will be nowhere will not exist” where that text has “and because they will be nowhere, they will not exist.” These printed variants are retained. Andreae’s explanation of the quotations is his own interpretation. See [Augustine, Letter 187](https://www.augustinus.it/latino/lettere/lettera_192_testo.htm).
+
+[^xi-volusianus]: The source’s Letter 3 to Volusianus is Augustine, Letter 137 in modern numbering: 3.10 for the sentence quoted in proposition 90, and 3.11 for the extended quotation in 92 and its reprises in 102–103. The quoted passage agrees in substance with the Latin text; the interpretation that follows is Andreae’s. See [Augustine, Letter 137](https://www.augustinus.it/latino/lettere/lettera_138_testo.htm).
 
 [^xi-ref84]: The source prints 1 Corinthians 10; the language of bringing thought captive corresponds to 2 Corinthians 10:5.
 
@@ -3838,11 +3844,11 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **227.** For God by the property of his nature can neither be born of a woman, nor suffer, nor be crucified, nor die or be buried. Just <!-- Source: canvas 234, printed p. 210 --> as man also, by the property of his nature in itself, cannot be omnipotent, omniscient, or omnipresent.
 
-**228.** Therefore, when the Apostle Paul attributes to the Son of God what is proper to humanity, he adds the distinguishing particle “according to.” “Paul,” he says, “separated unto the gospel of God ... concerning his Son ... which was made of the seed of David according to the flesh.” [Romans 1.]
+**228.** Therefore, when the Apostle Paul attributes to the Son of God what is proper to humanity, he adds the distinguishing particle “according to.” “Paul,” he says, “set apart to preach the gospel of God concerning his Son, made of David’s seed according to the flesh.” [Romans 1.]
 
 **229.** For to be made of David's seed is proper not to the deity but to the flesh. Yet it is attributed to the Son of God because of the unity of the person—that is, because of the real communication of the natures effected—so that it may be taught that not a mere man, but truly the Son of God, was really born of David's seed through a woman.
 
-**230.** So also he writes in Romans 9: “Whose are the fathers, and of whom ... Christ came,” adding “as concerning the flesh,” lest he perhaps be thought simply a mere man who received his beginning only from the fathers.
+**230.** So also he writes in Romans 9: “To whom belong the fathers, and from whom is Christ,” adding “according to the flesh,” lest he perhaps be thought simply a mere man who received his beginning only from the fathers.
 
 **231.** But when he adds, “Who is over all, God blessed for ever,” he does not add this distinguishing expression, “according to the deity,” as being superfluous and unnecessary, but simply writes that Christ is God blessed for ever.
 
@@ -3892,7 +3898,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **254.** Therefore the fraud and deceit are manifest when the Zwinglians and Calvinists speak with us and acknowledge with their mouths that the Lord of glory was crucified, and that the man in Christ's person is omnipotent, omniscient, and omnipresent insofar as the human nature subsists in the assuming deity. For they impiously assert that this is said and predicated of God and man only verbally.
 
-**255.** As though subsistence in the assuming deity attributed nothing to the assumed nature other than merely verbal predications! This is manifestly false, impious, and blasphemous.
+**255.** As though subsistence in the assuming deity attributed nothing to the assumed nature other than merely verbal predications![^xi-255] This is manifestly false, impious, and blasphemous.
 
 **256.** From this it is also manifest and indubitable that the Zwinglians and Calvinists cling to the same error as Nestorius, who constantly professed with his mouth the unity of the person in Christ, but refused to concede this real predication and communication.
 
@@ -4002,7 +4008,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **306.** But when he openly denies that there is one consideration of deity and humanity in the union and another outside the union, who is so blind as not to see that he also openly denies the personal union through the Nestorian error and asserts a bare and simple juxtaposition of natures without real communication?
 
-**307.** “God the Word,” says Nestorius, with Cyril recounting his words, “was before he became man, both Son and God and united to the Father; but in later times he received the form of a servant. Yet since previously he both was and was called Son, after the assumption of the form of a servant he cannot be called Son separately, lest we establish two sons.” Likewise: “We retain the unconfused conjunction of the natures. We confess God in the man. We worship the man as coadored with Almighty God by the divine conjunction.” Likewise: “I do not begrudge the Christ-bearing Virgin this designation, but I know that she is venerable because she received God, through whom the Lord of all came forth, through whom the Sun of righteousness shone forth. Again, I regard the applause with suspicion, as to how you understood that ‘came forth.’ What <!-- Source: canvas 246, printed p. 222 --> I said, ‘came forth,’ is not to me the same as ‘was born.’ For I have not so quickly forgotten my words: that God came forth from the Christ-bearing Virgin I have been taught by divine Scripture.” And a little later: “Therefore divine Scripture certainly does not say that God was born of the Christ-bearing Virgin, but Jesus Christ, the Son and Lord. ‘Arise, and take the young child and his mother.’ It did not say, ‘Arise, and take God and his mother.’” Likewise: “In himself God is not what was formed in the womb; in himself God is not what was buried in the tomb. For in this manner we would be adorers of a man and worshipers of one manifestly dead. But [there is] glory in him insofar as he was assumed; because of him who assumed him, as joined to the one who assumed him, he is called God together with him.”[^xi-307] The same in the letter to Cyril: “Since Christ was about to make a commemoration, lest anyone from this suspect God the Word to be passible, he names Christ as signifying the appellations of impassible and passible substance in a single person, insofar as Christ may be called both impassible and passible without danger: impassible indeed in deity, but passible in the nature of the body.” And a little later: “In this I praised the division of the natures”—the following words teach that the term “division” is put for distinction—“according to the manner of the humanity and deity, and their conjunction in one person; and those who say that God the Word had no need of a second birth from a woman and profess the deity incapable of suffering.” Thus far Nestorius's words. [From Nestorius's book; see Cyril, volume 4, column 300. Nestorius's confession concerning Christ. Note well: Nestorius concedes a verbal communication. The Zwinglians and Calvinists are worse than Nestorius. Note well: Nestorius acknowledges one single person in Christ.]
+**307.** “God the Word,” says Nestorius, with Cyril recounting his words, “was before he became man, both Son and God and united to the Father; but in later times he received the form of a servant. Yet since previously he both was and was called Son, after the assumption of the form of a servant he cannot be called Son separately, lest we establish two sons.” Likewise: “We retain the unconfused conjunction of the natures. We confess God in the man. We worship the man as coadored with Almighty God by the divine conjunction.” Likewise: “I do not begrudge the Christ-bearing Virgin this designation, but I know that she is venerable because she received God, through whom the Lord of all came forth, through whom the Sun of righteousness shone forth. Again, I regard the applause with suspicion, as to how you understood that ‘came forth.’ What <!-- Source: canvas 246, printed p. 222 --> I said, ‘came forth,’ is not to me the same as ‘was born.’ For I have not so quickly forgotten my words: that God came forth from the Christ-bearing Virgin I have been taught by divine Scripture.” And a little later: “Therefore divine Scripture certainly does not say that God was born of the Christ-bearing Virgin, but Jesus Christ, the Son and Lord. ‘Arise, and take the young child and his mother.’ It did not say, ‘Arise, and take God and his mother.’” Likewise: “What was formed in the womb is not God in itself; what was buried in the tomb is not God in itself. For in this manner we would be adorers of a man and worshipers of one manifestly dead. But since [God is] in him who was assumed, because of him who assumed him, as joined to the one who assumed him, he is called God together with him.”[^xi-307] The same in the letter to Cyril: “Since Christ was about to make a commemoration, lest anyone from this suspect God the Word to be passible, he names Christ as signifying the appellations of impassible and passible substance in a single person, insofar as Christ may be called both impassible and passible without danger: impassible indeed in deity, but passible in the nature of the body.” And a little later: “In this I praised the division of the natures”—the following words teach that the term “division” is put for distinction—“according to the manner of the humanity and deity, and their conjunction in one person; and those who say that God the Word had no need of a second birth from a woman and profess the deity incapable of suffering.” Thus far Nestorius's words. [From Nestorius's book; see Cyril, volume 4, column 300. Nestorius's confession concerning Christ. Note well: Nestorius concedes a verbal communication. The Zwinglians and Calvinists are worse than Nestorius. Note well: Nestorius acknowledges one single person in Christ.]
 
 **308.** Notwithstanding these things, nevertheless he was condemned by Cyril and the Fathers of the Council of Ephesus for heresy and for dividing the unity of Christ's person into two persons and two sons, because he denied the communication of the idioms of humanity and asserted that they were attributed to God not really but in word alone.
 
@@ -4014,7 +4020,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **312.** But in this they are found worse than Nestorius himself: because of the personal union effected between the divine and human natures into one single and inseparable person, Nestorius attributed to the assumed man the worship of religious adoration proper to God alone. The Zwinglians and Calvinists condemn this as blasphemous and idolatrous, and declare by God's mouth that all are accursed who direct religious adoration not only to the deity but also to the humanity in Christ's person. They teach that the humanity must be removed far from that religious adoration, lest worship proper to God alone be attributed to a creature. “Because of him who bears,” says Nestorius, “I worship also him who is borne; because of the invisible one, I adore him who appeared. Therefore I do not separate the honor of him who is not separated. I separate the natures, but unite the adoration.”
 
-**313.** But that he uses the term “separate” for “distinguish” is evident from his expression when he speaks in the same manner concerning the Trinity: “The operations of the Trinity,” he says, “are common and have only a division of persons. Therefore the glory of the Only-begotten is sometimes applied to the Father. For he says, ‘It is my Father that honoureth me.’ Sometimes to the Holy Spirit: for he says, ‘The Spirit of truth ... shall glorify me.’ Sometimes also to Christ's power.” Nor was he therefore accused by the Council or anyone else of error against the unity of the divine essence. And he manifestly declares that he acknowledges one single person in Christ, and not two sons in Christ.
+**313.** But that he uses the term “separate” for “distinguish” is evident from his expression when he speaks in the same manner concerning the Trinity: “The operations of the Trinity,” he says, “are common and have only a division of persons. Therefore the glory of the Only-begotten is sometimes applied to the Father. For he says, ‘It is my Father that honoureth me.’ Sometimes to the Holy Spirit: for he says, ‘The Spirit of truth shall glorify me.’ Sometimes also to Christ's power.” Nor was he therefore accused by the Council or anyone else of error against the unity of the divine essence. And he manifestly declares that he acknowledges one single person in Christ, and not two sons in Christ.
 
 **314.** Therefore, since the Zwinglians and Calvinists with their limping Cleber, the wolf of St. Gallen, impiously deprive Christ the man of this honor, they speak and write with blasphemous mouth and pen, which Nestorius certainly did not do. “Because,” he says, “he is joined to him who was Son in the beginning, after he has been joined to him he cannot admit division with respect to the dignity belonging to the Son.”
 
@@ -4030,7 +4036,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **320.** For just as the flesh can become a participant in religious adoration proper to the deity, which Nestorius conceded without a change of the flesh into deity, so the Word, or Son of God, remaining impassible in himself, could because of the assumed flesh truly be born of a woman and suffer impassibly, as the Council of Ephesus speaks with Cyril.
 
-[^xi-307]: The print reads *Verum gloriam in eo, qua assumptus est, propter eum qui suscepit, tanquam susceptori coniunctus, una cum illo Deus vocatur*. The opening accusative *gloriam* (“glory”) lacks a clear governing verb; “[there is]” makes the incomplete construction readable without supplying an act of glorifying absent from the print. Collation with the cited Cyril text remains necessary.
+[^xi-307]: The scan reads *Verum quoniam in eo, qua assumptus est, propter eum qui suscepit, tanquam susceptori coniunctus, una cum illo Deus vocatur*. The compressed opening is rendered with “[God is]” supplied and *qua* understood as referring to the assumed man. Compare the fuller parallel in Cyril, *Against Nestorius* II.12, which explains that God is in the assumed man and that the latter receives the name God from his assumer. The 1593 excerpt also omits the parallel's intervening clause about what was formed of the Spirit. See [P. E. Pusey's translation](https://ccel.org/ccel/pearse/morefathers/files/cyril_against_nestorius_02_book2.htm).
 
 **321.** Nor, however, is suffering attributed to him in word alone. For he suffers truly and really in the assumed flesh because of the unity of the person; and he suffers <!-- Source: canvas 249, printed p. 225 --> impassibly by the property of the divine nature, which could not in itself be wounded and torn, yet sustained the injuries and insults inflicted in the flesh.
 
@@ -4038,13 +4044,13 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **323.** Therefore, since the Zwinglians and Calvinists remain in the same error concerning the communication of the idioms of divinity, they attack it with this sole Nestorian argument, which they invent from their own brain: that by this method human nature is transformed into divine nature and altogether abolished if it really becomes a participant in the properties of divinity. It is sufficient for them to say this, and they do not think it necessary to prove it.
 
-**324.** But since Nestorius denied the former communication, therefore the Fathers charged him with κρεωφαγία and σαρκοφαγία, meat-eating and flesh-eating, in the Lord's Supper, which Nestorius consistently denied.
+**324.** But since Nestorius denied the former communication, therefore the Fathers charged him with κρεοφαγία and σαρκοφαγία, meat-eating and flesh-eating, in the Lord's Supper, which Nestorius consistently denied.
 
 **325.** On this account he continually pressed against his accusers that saying of Christ in John 6, writing: “‘Whoso eateth my flesh, and drinketh my blood.’ He did not say,” says Nestorius, “‘Whoever eats and drinks my divinity.’”
 
-**326.** But the Fathers of the Council took no account of this. Although he taught that the assumed man was exalted to equal dignity, nevertheless because he did not concede the doctrine concerning the real communication of the idioms of humanity in Christ's suffering, and refused to say that the Word was born and suffered, they rightly inferred against him that outside that union and real communication of Christ's flesh with the divinity there could be no eating of his flesh other than Capernaite κρεωφαγία and σαρκοφαγία, meat-eating and flesh-eating, in which nothing other than bare flesh would be eaten. Nevertheless, Nestorius certainly did not assert this either, but continually complained that a manifest injustice was done him.
+**326.** But the Fathers of the Council took no account of this. Although he taught that the assumed man was exalted to equal dignity, nevertheless because he did not concede the doctrine concerning the real communication of the idioms of humanity in Christ's suffering, and refused to say that the Word was born and suffered, they rightly inferred against him that outside that union and real communication of Christ's flesh with the divinity there could be no eating of his flesh other than Capernaite κρεοφαγία and σαρκοφαγία, meat-eating and flesh-eating, in which nothing other than bare flesh would be eaten. Nevertheless, Nestorius certainly did not assert this either, but continually complained that a manifest injustice was done him.
 
-**327.** Therefore it is no wonder, since our Calvinists do not believe the true union and communication of natures and idioms, that they wrongly charge us also with κρεωφαγία, meat-eating, in the Lord's Supper. For the Fathers of the Council of Ephesus taught the true eating of Christ's body in the holy Eucharist from no other source than the power of the union of the flesh with the Word, according to the words of the testament: “This is my body.” This we also do. Therefore we care nothing for their calumnies and horrible blasphemies which they vomit against <!-- Source: canvas 250, printed p. 226 --> this mystery and communication of Christ's flesh and blood in the Lord's Supper. The Lord will terribly avenge these upon them.
+**327.** Therefore it is no wonder, since our Calvinists do not believe the true union and communication of natures and idioms, that they wrongly charge us also with κρεοφαγία, meat-eating, in the Lord's Supper. For the Fathers of the Council of Ephesus taught the true eating of Christ's body in the holy Eucharist from no other source than the power of the union of the flesh with the Word, according to the words of the testament: “This is my body.” This we also do. Therefore we care nothing for their calumnies and horrible blasphemies which they vomit against <!-- Source: canvas 250, printed p. 226 --> this mystery and communication of Christ's flesh and blood in the Lord's Supper. The Lord will terribly avenge these upon them.
 
 **328.** Therefore, since our Cleber with his Zwinglian and Calvinist companions openly teaches that the properties of deity and humanity in Christ's person are communicated mutually only in word and verbally, we leave all Christ's faithful to judge whether we do them an injustice by steadfastly saying that they profess the very Nestorian heresy itself.
 
@@ -4268,7 +4274,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **433.** These are the foundations of the doctrine of each side. It rests with the hearer whether he wishes to believe Christ's plain words or trust Zwingli's explanation, which he acknowledges he learned in a dream from a spirit, whether black or white he did not remember.
 
-**434.** Thus concerning Christ's person we believe and confess that, because the Word was made flesh and God was made man, wherever the Word or Son of God is, there also is the assumed man. Therefore the whole Christ is present to all creatures, according to the Apostle's saying: “He ascended up far above all heavens, that he might fill all things.” Likewise: “Thou hast put all things under his feet: all sheep and oxen, yea, and the beasts of the field.” Likewise: “Set him at his own right hand in the heavenly places, far above all principality, and power ... and dominion, and every name that is named, not only in this world, but also in that which is to come.” [Ephesians 4; Psalm 8; Ephesians 1.]
+**434.** Thus concerning Christ's person we believe and confess that, because the Word was made flesh and God was made man, wherever the Word or Son of God is, there also is the assumed man. Therefore the whole Christ is present to all creatures, according to the Apostle's saying: “He ascended up far above all heavens, that he might fill all things.” Likewise: “Thou hast put all things under his feet: all sheep and oxen, yea, and the beasts of the field.” Likewise: “Set him at his own right hand in the heavenly places, far above all principality, and power, and dominion, and every name that is named, not only in this world, but also in that which is to come.” [Ephesians 4; Psalm 8; Ephesians 1.]
 
 **435.** On the contrary, the Zwinglians teach that the whole Christ, God and man, is present only in some one place in heaven, but in the remaining <!-- Source: canvas 266, printed p. 242 --> places only God is present, and not the man also.
 
@@ -4388,7 +4394,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **46.** For although deity is nowhere without its fullness, since it is a most simple spirit, nevertheless this indwelling of it is attributed to no creature in heaven and earth except the man assumed by the Son of God into the unity of his own person.
 
-**47.** For “of his fulness have all we received,” says the Evangelist; but not the fullness itself. Rather, as the Apostle speaks, each receives “according to the measure of the gift of Christ.” [John 1.]
+**47.** For “from this fullness we all receive,” says the Evangelist; but not the fullness itself. Rather, as the Apostle speaks, each receives “according to the measure of the gift of Christ.” [John 1.]
 
 **48.** But this fullness of the Godhead can in no manner be understood of created gifts which are also given in part to the faithful, as the Calvinists dare assert not only rashly and audaciously but also shamelessly, against the godly consensus of all antiquity.
 
@@ -4463,7 +4469,7 @@ And if any concord is to be hoped for in this controversy, which for very many y
 
 [^xii-19]: The margin prints 2 Corinthians 15. The passage is 1 Corinthians 15:28; the source’s wording “And then God will be all in all” is retained.
 
-[^xii-59]: The print reads *animalium corpus* (“a body of animals”), apparently a typographical corruption of *animatum corpus* (“an ensouled body”); the latter is the reading translated here.
+[^xii-59]: The print reads *animalium corpus* (“a body of animals”), apparently a typographical corruption of *animatum corpus* (“an ensouled body”); the latter is the reading translated here. It is also attested in the [Klosterneuburg antiphon manuscript transcription](https://austriamanus.org/chant/6256), Cl1023, fol. 001r, sequence 3.
 
 # Disputation XIII. On the Majesty of Christ the Man and the True and Substantial Presence of His Body and Blood in the Eucharist
 
@@ -4471,11 +4477,13 @@ And if any concord is to be hoped for in this controversy, which for very many y
 
 ## Preface
 
-There is a most elegant comparison in Vincent of Lérins. “Let the religion of souls,” he says, “imitate the course of bodies, which, although with the succession of years they develop and unfold their proportions, nevertheless remain the same as they were.” And a little afterward: “Hence there is no doubt that this is the legitimate and right rule of advancement, this the established and most beautiful order of growth: that advancing age should always disclose in the grown the same parts and forms which the wisdom of the Creator had previously formed in the little ones.” And it is a horrible sin if anyone should become the author or propagator of a new doctrine for which he does not have Christ, the Prophets, and the Apostles as authorities. Following this rule, we shall endeavor in a brief disputation to repeat and explain the doctrine concerning the person of Christ and his majesty which the Prophets, Apostles, Fathers of the primitive Church, confessors, and martyrs have handed down to us, and which at this time has come into controversy as though it were new and unknown to learned antiquity, so that what <!-- Source: canvas 277, printed p. 253 --> was simply believed from the Apostles' time—as the same Vincent of Lérins says—may also be believed more diligently in our time.
+There is a most elegant comparison in Vincent of Lérins. “Let the religion of souls,” he says, “imitate the course of bodies, which, although with the succession of years they develop and unfold their proportions, nevertheless remain the same as they were.” And a little afterward: “Hence there is no doubt that this is the legitimate and right rule of advancement, this the established and most beautiful order of growth: that advancing age should always disclose in the grown the same parts and forms which the wisdom of the Creator had previously formed in the little ones.” And it is a horrible sin if anyone should become the author or propagator of a new doctrine for which he does not have Christ, the Prophets, and the Apostles as authorities. Following this rule, we shall endeavor in a brief disputation to repeat and explain the doctrine concerning the person of Christ and his majesty which the Prophets, Apostles, Fathers of the primitive Church, confessors, and martyrs have handed down to us, and which at this time has come into controversy as though it were new and unknown to learned antiquity, so that what <!-- Source: canvas 277, printed p. 253 --> was simply believed from the Apostles' time—as the same Vincent of Lérins says—may also be believed more diligently in our time.[^xiii-vincent]
+
+[^xiii-vincent]: The bodily-growth comparison is from Vincent of Lérins, *Commonitorium* 23 (24 in some editions). The preface's final allusion adapts the same chapter's statement about councils making earlier belief more explicit; “from the Apostles' time” and “in our time” are Andreae's adaptation. Compare the [Latin and English text](https://www.ldysinger.com/@texts/0444_vinc-lerins/02_comin-24.htm).
 
 ## Conclusions
 
-**1.** Now this is the godly and apostolic doctrine against the perverse opinions of Arius, Nestorius, Eutyches, Photinus, Apollinaris, the Samosatene, and similar heretics: that two natures have been personally united in Christ. One of these, namely the divine, shares its essence with the person of the Father and of the Holy Spirit; but the other, the human, is of our substance, flesh of our flesh and bone of our bones. [Ephesians 5.]
+**1.** Now this is the godly and apostolic doctrine against the perverse opinions of Arius, Nestorius, Eutyches, Photinus, Apollinaris, the Samosatene, and similar heretics: that two natures have been personally united in Christ. One of these, namely the divine, shares its essence (οὐσία) with the person of the Father and of the Holy Spirit; but the other, the human, is of our substance, flesh of our flesh and bone of our bones. [Ephesians 5.]
 
 **2.** Therefore by reason of the one nature Christ both is and is called Creator, through which nature the ages were established and all things were made, as it is written: “And without him was not any thing made.” But by reason of the other he is a creature, whose beginning is from the substance of the blessed Virgin Mary through the power of the Holy Spirit. [John 1; Colossians 1; Genesis 3; Luke 1; Hebrews 2.]
 
@@ -4491,7 +4499,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **8.** The third is that by which substance and accident constitute one in subject, as whiteness and a wall are one in subject.
 
-**9.** The last is that by which two natures or substances constitute one personal entity, not as a composite from parts constituting some third thing essentially, but as it were accidentally, as the scholastics speak: constituting one besides the natures and substances, without <!-- Source: canvas 278, printed p. 254 --> there existing some third substance in itself which is neither God nor man. For each nature is predicated of the whole Christ as to what he is, which is not the case in natural composites. For we say, “Christ is God”; likewise, “Christ is man.” We cannot in the same way say, “Man is soul,” or, “Man is body,” since a human being is something compounded from both, namely an existing third essence.
+**9.** The last is that by which two natures or substances constitute one personal entity, not as a composite from parts constituting some third thing essentially (οὐσιωδῶς), but as it were accidentally, as the scholastics speak: constituting one besides the natures and substances, without <!-- Source: canvas 278, printed p. 254 --> there existing some third substance in itself which is neither God nor man. For each nature is predicated of the whole Christ as to what he is, which is not the case in natural composites. For we say, “Christ is God”; likewise, “Christ is man.” We cannot in the same way say, “Man is soul,” or, “Man is body,” since a human being is something compounded from both, namely an existing third essence (οὐσία).
 
 **10.** Therefore this fourth account of union is inferior to the first. For divinity and humanity are never one in essence, as are the three hypostases in the divinity. Yet in a certain respect it is superior to the second, and thus the union of Christ's humanity with the divinity, constituting the person, is closer than that of the soul with the body.
 
@@ -4499,11 +4507,11 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **12.** For God is a Spirit and an utterly simple essence, which wherever it is said to be is wholly there, not having one part outside another. [John 4.]
 
-**13.** But man, although he too is partly spirit, and in this respect is readily joined to spirit, nevertheless does not consist of a spiritual nature alone, as do the angels, but also of a body. It is proper to a body to have one part outside another; nor can it touch the divinity by some natural contact. And it has been assumed by the Word into the unity of the person no less than the soul. [1 Corinthians 6; Genesis 2.][^xiii-13]
+**13.** But man, although he too is partly spirit, and in this respect is readily joined to spirit, nevertheless does not consist of a spiritual nature alone, as do the angels, but also of a body. It is proper to a body to have one part outside another; nor can it touch the divinity by some natural contact. And it has been assumed by the Word into the unity of the person no less than the soul. [1 Corinthians 1; Genesis 2.][^xiii-13]
 
 **14.** For the personal union cannot be defined by the presence of the divinity alone in Christ the man, even an inseparable and perpetual presence. For God is also in the angels and blessed human beings, from whom he will not be separated to eternity, as it is written: “And so shall we ever be with the Lord.” Nevertheless he cannot be said to be personally united with them. For religion and godliness forbid us to say, “Gabriel is God; Paul is God; Peter is God,” although God never withdraws from their spirit. [1 Thessalonians 4.]
 
-**15.** But the opinion of those who introduce here only a grammatical communication of the properties of the natures in Christ must be utterly rejected, since they attribute to Christ the man, or to his humanity, nothing beyond the name of majesty, denying the reality itself. By this reasoning no more dignity and eminence would be present in Christ's human nature than in any other human beings—indeed, even less.
+**15.** But the opinion of those who introduce here only a grammatical communication of the properties (ἰδιώματα) of the natures in Christ must be utterly rejected, since they attribute to Christ the man, or to his humanity, nothing beyond the name of majesty, denying the reality itself. By this reasoning no more dignity and eminence would be present in Christ's human nature than in any other human beings—indeed, even less.
 
 **16.** For all created things, both visible and invisible, have from God both their <!-- Source: canvas 279, printed p. 255 --> existence and whatever they are; by him, present in them, they are cherished and sustained. [Ephesians 4; Acts 7; Genesis 1.][^xiii-16]
 
@@ -4513,11 +4521,11 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **19.** But we must diligently distinguish between the properties of the human nature which are attributed to the divine on account of the personal union, and the properties of the divine nature which are ascribed to the human on account of the same union. For the humanity did not assume the divinity, but was itself assumed by the divinity into the unity of the person, and cannot render the divinity infirm, although the person who is God and man is truly and rightly said to suffer and die. Conversely, the humanity is perfected by the divinity, which really communicates its properties to the humanity, so that it is not merely living but also life-giving, not merely powerful but also omnipotent: the human nature, I say, not the divine alone.
 
-**20.** Nor must a presence of God in Christ different from that in all the other creatures be imagined or fabricated with respect to the essence of the divinity. Just as this presence is distinguished in creatures by its operation, because it acts and works different things in different creatures, so it is poured wholly into Christ, so that it now works nothing apart from him, but works all things in all in and through Christ the man.
+**20.** Nor must a presence of God in Christ different from that in all the other creatures be imagined or fabricated with respect to the essence (οὐσία) of the divinity. Just as this presence is distinguished in creatures by its operation (ἐνέργεια), because it acts and works different things in different creatures, so it is poured wholly into Christ, so that it now works nothing apart from him, but works all things in all in and through Christ the man.
 
 **21.** And this is the communication of all the fullness of the Godhead, concerning which the same Apostle speaks: “In whom,” he says, “are hid all the treasures of the wisdom and knowledge of God.” And again: “For in him dwelleth all the fulness of the Godhead bodily.” [Colossians 2.][^xiii-21]
 
-[^xiii-13]: The small marginal reference to 1 Corinthians requires final collation; the argument recalls 1 Corinthians 6:17.
+[^xiii-13]: The margin prints 1 Corinthians 1; the argument recalls 1 Corinthians 6:17.
 
 [^xiii-16]: The printed marginal reference reads Acts 7; the likely intended passage is Acts 17:28.
 
@@ -4545,13 +4553,13 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **32.** Nor must some bodily magnitude be attributed to God, by which he is diffused everywhere like air.
 
-**33.** For wherever God is, there he is wholly: namely, wholly whole, not because of parts and on account of things other than himself, since divisible parts—that is, those through which the whole is divisible—are other than the whole. This accords with the account and definition of spirit, as we read in Scripture: “God is a Spirit.” [John 4.]
+**33.** For wherever God is, there he is wholly: namely, wholly whole (ὅλως ὅλον), not because of parts and on account of things other than himself, since divisible parts—that is, those through which the whole is divisible—are other than the whole. This accords with the account and definition of spirit, as we read in Scripture: “God is a Spirit.” [John 4.]
 
-**34.** Therefore, since the divinity has assumed man into the unity of the person—the account and definition of which is the communication of God's fullness, in whom all the Godhead dwells bodily—it follows that Christ's humanity itself also is present everywhere. Since this has come into controversy at this time, it must be explained as clearly as possible according to the analogy of faith and the manifest testimonies of Holy Scripture. [Colossians 2.][^xiii-34]
+**34.** Therefore, since the divinity has assumed man into the unity of the person—the account and definition of which is the communication of God's fullness, in whom all the Godhead dwells bodily—it follows that Christ's humanity itself also is present everywhere. Since this has come into controversy at this time, it must be explained as clearly as possible according to the analogy (ἀναλογία) of faith and the manifest testimonies of Holy Scripture. [Colossians 6.][^xiii-34]
 
-**35.** Now there is a threefold consideration of one and the same body of Christ. One is physical, by which it too was subject to natural properties and affections, which we call passible. Another is that by which it now is and is called impassible, by reason of the glory concerning which it is written: “Eye hath not seen, nor ear heard, neither have entered into the heart of man.” The third is that of majesty, by which, assumed into fellowship with the divinity, it is in equal glory and majesty with the Word, by whom it has been assumed into the unity of the person. [Isaiah 64; 1 Corinthians 2; Acts 2.][^xiii-35]
+**35.** Now there is a threefold consideration of one and the same body of Christ. One is physical, by which it too was subject to natural properties and affections, in which respect we call it passible. Another is that by which it now is and is called impassible, by reason of the glory concerning which it is written: “Eye hath not seen, nor ear heard, neither have entered into the heart of man.” The third is that of majesty, by which, assumed into fellowship with the divinity, it is in equal glory and majesty with the Word, by whom it has been assumed into the unity of the person. [Isaiah 64; 1 Corinthians 2; Acts 6.][^xiii-35]
 
-**36.** According to the physical mode, it neither was, nor is, nor ever will be diffused everywhere, as was shown above. In this respect all the testimonies of Scripture which speak of Christ must be understood and explained: that he left the world; “For ye have the poor always with you; but me ye have not always.” Likewise, “I leave the world.” Among these are also the following: “He is risen; he is not here.” “And I am glad for your sakes that I was not there, to the intent ye may believe,” etc.
+**36.** According to the physical mode, it neither was, nor is, nor ever will be diffused everywhere, as was shown above. In this respect all the testimonies of Scripture which speak of Christ must be understood and explained: that he left the world; “Ye will always have the poor, but ye will not always have me.” Likewise, “I leave the world.” Among these are also the following: “He is risen; he is not here.” “And I am glad for your sakes that I was not there, to the intent ye may believe,” etc.
 
 **37.** Nor is this majesty attributed to it insofar as it is glorious in heaven, since our bodies also will be made like it, as it is written to the Philippians: “Who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself.” For it is neither expanded and diffused <!-- Source: canvas 282, printed p. 258 --> into immensity nor multiplied, both of which conflict with the reality of a human body.
 
@@ -4583,9 +4591,9 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 [^xiii-28]: The source prints Jeremiah 25; the quoted words are Jeremiah 23:24.
 
-[^xiii-34]: The small printed Colossians chapter is malformed or erroneous; the passage is Colossians 2:9.
+[^xiii-34]: The margin prints Colossians 6; the passage is Colossians 2:9.
 
-[^xiii-35]: The small Acts reference requires collation; the context points to Acts 2:33.
+[^xiii-35]: The margin prints Acts 6; the context points to Acts 2:33.
 
 [^xiii-48]: The abbreviated edition and folio reference require bibliographical collation.
 
@@ -4601,7 +4609,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **55.** Therefore in the Lord's Supper we acknowledge not so much a presence as an administration of Christ's body and blood, which outside it takes place neither everywhere nor always, but at its customary times and places in which the Church uses the Lord's Supper.
 
-**56.** In this respect the bread and wine of the Supper, like the water of Baptism, are set apart from the number of other creatures. In them he wills not merely to be present according to the manner of God's right hand, which is ineffable, but also to be distributed as food and drink for the consolation of the Church of God.
+**56.** In this respect the bread and wine of the Supper, like the water of Baptism, are set apart from the number of other creatures. In them he wills not merely to be present according to the manner of God's right hand, which is ineffable (ἄρρητος), but also to be distributed as food and drink for the consolation of the Church of God.
 
 **57.** Therefore in the Supper, in the respect in which it is called food and drink, Christ's very own body and his very own blood are distributed with the bread and wine of the Lord's Supper, to increase God's life in us and strengthen our faith.
 
@@ -4623,7 +4631,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **65.** All the less, therefore, ought the truly godly to be troubled by the variety of phrases which we use in describing this mystery, when Christ's body is said to be distributed in the bread, with the bread, under the bread. [Luther, German Jena edition, volume 3, fol. 478.]
 
-**66.** For since the manner of God's right hand is ineffable, and has also bestowed an ineffable mode upon Christ's body, placed in supreme majesty, which <!-- Source: canvas 286, printed p. 262 --> is above all things, in all things, and through all things, the human tongue, because of the deficiency of its understanding, is compelled to stammer in this manner. When others examine this with minute strictness and assail it hatefully under the appearance of contradiction, they demonstrate how foreign they are to the knowledge of the majesty of Christ the man. And since they are such severe censors of phrases, let them themselves see to it that they do not perhaps at some point accuse St. Paul of inconsistency and vanity. For although he writes to the Romans that Christ is God forever, nevertheless to the Corinthians, as though forgetful of this, he says that God was in Christ, which certainly sounds different from saying that Christ is God. Why, then, should we not be permitted, in explaining this sacramental union, to say that Christ's body is with the bread, in the bread, under the bread, since Christ himself said, “This is my body”? [Romans 9; 2 Corinthians 5; Matthew 26; Luke 22.]
+**66.** For since the manner of God's right hand is ineffable (ἄρρητος), and has also bestowed an ineffable (ἄρρητον) mode upon Christ's body, placed in supreme majesty, which <!-- Source: canvas 286, printed p. 262 --> is above all things, in all things, and through all things, the human tongue, because of the deficiency of its understanding, is compelled to stammer in this manner. When others examine this with minute strictness (ἀκριβῶς) and assail it hatefully under the appearance of contradiction, they demonstrate how foreign they are to the knowledge of the majesty of Christ the man. And since they are such severe censors of phrases, let them themselves see to it that they do not perhaps at some point accuse St. Paul of inconsistency and vanity. For although he writes to the Romans that Christ is God forever, nevertheless to the Corinthians, as though forgetful of this, he says that God was in Christ, which certainly sounds different from saying that Christ is God. Why, then, should we not be permitted, in explaining this sacramental union, to say that Christ's body is with the bread, in the bread, under the bread, since Christ himself said, “This is my body”? [Romans 9; 2 Corinthians 5; Matthew 26; Luke 22.]
 
 **67.** But it is better to adore so sublime a mystery than to confine the mode of this majesty within the narrow bounds of our reason.
 
@@ -4637,9 +4645,9 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **72.** For Christ did not will to play with his disciples by a sign or figure of his body and blood, which by their nature can accomplish nothing toward preserving spiritual life in us. Rather, he willed to offer his true body and <!-- Source: canvas 287, printed p. 263 --> blood, as in the first Supper, so also at all times when the Lord's Supper instituted by him is celebrated, and to nourish us unto immortality.
 
-**73.** This form of speech, by which we retain the express wording of Christ's words, is called synecdoche, customary and familiar in Holy Scripture. Yet by it things not absent but present and promised in the Word are offered with the external signs to those who eat in the Supper.
+**73.** This form of speech, by which we retain the express wording (τὸ ῥητόν) of Christ's words, is called synecdoche (συνεκδοχή), customary and familiar in Holy Scripture. Yet by it things not absent but present and promised in the Word are offered with the external signs to those who eat in the Supper.
 
-**74.** When this majesty of Christ the man has been sketched, however imperfectly, and known through faith, it can readily be understood in what respect errors have hitherto been committed in many ways in the matter of the Lord's Supper. Especially absurd is the opinion of the Anabaptists, which affirms that the Lord's Supper can be celebrated by the mere breaking of bread and remembrance of Christ's death. For Christ speaks of the true food and drink of eternal life, which the elements of bread and wine cannot provide, but which the true body and true blood of Christ do provide, being both truly present and, when administered, supplying nourishment for eternal life in believers. “These things received and drunk,” says Hilary, “bring it about that Christ is in us and we in him.”
+**74.** When this majesty of Christ the man has been sketched, however imperfectly, and known through faith, it can readily be understood in what respect errors have hitherto been committed in many ways in the matter of the Lord's Supper. Especially absurd is the opinion of the Anabaptists, which affirms that the Lord's Supper can be celebrated by the mere breaking of bread and remembrance of Christ's death. For Christ speaks of the true food and drink of eternal life, which the elements of bread and wine cannot provide, but which the true body and true blood of Christ do provide, being both truly present and, when administered, supplying nourishment for eternal life in believers. “These things received and drunk,” says Hilary, “bring it about that Christ is in us and we in him.”[^xiii-hilary]
 
 **75.** But most absurd of all are the papists, who thrust upon the Church a new God fabricated from the substance of bread and wine, who nevertheless immediately flies away again before supplying food in those receiving the Sacrament. For thus run the words of the Gloss, distinction 2, chapter *Tribus gradibus*: “It is certain,” says the Gloss, “that as soon as the species are ground by the teeth, Christ's body is immediately caught up into heaven.”
 
@@ -4653,7 +4661,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **79.** For the disputations of the sophists concerning the little word “for” are well known. To retain it, they distort the words of Scripture written by the Apostle: “In the church I had rather speak five words with my understanding, <!-- Source: canvas 288, printed p. 264 --> than ten thousand words in an unknown tongue.” This, indeed, they understand of these five words: “For this is my body.”[^xiii-79]
 
-**80.** Yet it must not therefore be thought that the consecration by the ministers of the Church, by which bread and wine are consecrated into Christ's body and blood, is nonexistent or empty. It takes place not by some papal incantation, or transubstantiation, or some local enclosure, since Christ's body in heaven, without physical place, has all things present in itself in a heavenly manner. But since the elements of bread and wine were once consecrated by Christ—that is, appointed to this sacred use, to serve in the Lord's Supper for the administration of his body and blood—the action is truly sacred. And the minister is said to consecrate when, by reciting the word of institution, he recalls to the Church's memory the first consecration made by Christ himself, whose force endures perpetually, as does that of this word also: “Let the earth bring forth grass.” [Genesis 1.]
+**80.** Yet it must not therefore be thought that the consecration by the ministers of the Church, by which bread and wine are consecrated into Christ's body and blood, is nonexistent or empty. It takes place not by some papal incantation, or transubstantiation, or some local enclosure, since Christ's body in heaven, without physical place, has all things present in itself in a heavenly manner. But since the elements of bread and wine were once consecrated by Christ—that is, appointed to this sacred use, to serve in the Lord's Supper for the administration of his body and blood—the action is truly sacred. And the minister is said to consecrate when, by reciting the word of institution, he recalls to the Church's memory the first consecration made by Christ himself, whose force endures perpetually, as does that of this word also: “Let the earth bring forth green grass.” [Genesis 1.]
 
 **81.** For these are words of administration, in respect of which Christ's body is said to be either present or absent in the Supper. And it has rightly been said that outside the use instituted by Christ nothing has the character of a sacrament.
 
@@ -4681,7 +4689,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **92.** But when they define this as taking place through the intervening power of the Holy Spirit, with the body as it were sacramentally absent and removed by a long distance, they too offend against this majesty of Christ the man.
 
-**93.** For Christ the man, absent in his body and blood in respect of majesty, does not deal with us only through the Holy Spirit in the administration of the sacrament of bread and cup. Rather, most closely present in his body and blood, <!-- Source: canvas 290, printed p. 266 [misprinted 264] --> while he nourishes us sacramentally, he at the same time also bestows the gifts of the Holy Spirit.
+**93.** For Christ the man does not deal with us only through the Holy Spirit in the administration of the sacrament of bread and cup while absent in his body and blood in respect of majesty. Rather, most closely present in his body and blood, <!-- Source: canvas 290, printed p. 266 [misprinted 264] --> while he nourishes us sacramentally, he at the same time also bestows the gifts of the Holy Spirit.
 
 **94.** And we judge that those who teach that faith makes absent things—namely Christ's body and blood—present hold an erroneous opinion and are ignorant of the nature of true faith in this matter.
 
@@ -4715,6 +4723,8 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 [^xiii-98]: The source's wording of Psalm 18:25–26 differs from the KJV and is translated directly here, since Andreae's explanation turns upon its wording.
 
+[^xiii-hilary]: Hilary, *On the Trinity* VIII.14. Andreae abbreviates the wording and reverses the order of its final two clauses; the substance agrees with the [Latin text](https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/8).
+
 # Disputation XIV. On the Person of Christ and the Personal Union in Christ, and on the Communication of Their Properties, Etc.
 
 1571\. Respondent: Master Philipp Marbach of Strasbourg.[^xiv-respondent]
@@ -4725,7 +4735,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **3.** Therefore he did not assume it as a garment which has nothing in common with him, or which he might put off again in due time.
 
-**4.** Nor did he assume it as David speaks concerning himself: “When my father and my mother forsake me, then the LORD will take me up.”
+**4.** Nor did he assume it as David speaks concerning himself: “My father and my mother have forsaken me, but the Lord has taken me up.”
 
 **5.** But he so assumed it that in him, by reason of the assumed nature, all the fullness of the Godhead dwells bodily. [Colossians 2.]
 
@@ -4757,7 +4767,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **18.** Therefore Christ's person is said to consist of two natures in which he subsists: divine and human.
 
-**19.** These two natures have been united in the person of the Son of God not without communication.
+**19.** These two natures have been united in the person of the Son of God not without communication (κοινωνία).
 
 **20.** For this is the lowest degree among things which are united: when, united to one another, they communicate nothing to one another.
 
@@ -4765,7 +4775,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **22.** Since this communication is clearer than the personal union—as something subsequent in order to the personal union itself, although it came into being at the same time as the union itself—the Prophets and Apostles have led us through it to the consideration of that wondrous and ineffable personal union.
 
-**23.** Our forefathers called this the communication of properties, that is, the communication of the things proper to each nature.
+**23.** Our forefathers called this the communication of properties (κοινωνία ἰδιωμάτων), that is, the communication of the things proper to each nature.
 
 **24.** Now there is a twofold account of properties. For some are proper to the individual natures, and some to the person.
 
@@ -4819,7 +4829,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **49.** And to show how little just cause those have for censuring this phrase who always have learned antiquity upon their lips—although Dr. Luther has so freed us from it that our faith rests not upon human authority but upon God's Word, from which we seek both the explanation and confirmation of all parts of Christian doctrine—we shall append Cyril's words, which will free us from the charge of novelty. His words are these:
 
-**50.** “The nature of the flesh cannot of itself give life. For what greater thing would the nature of the Godhead have? Nor is the flesh understood to be alone in Christ, but it has the Son communicated to it, who is substantially life. Therefore, when Christ calls it life-giving, he attributes the power of giving life not to it as to himself or to his own Spirit. For the Spirit gives life on account of himself; to his power the flesh has ascended through conjunction.” Not verbally, or merely in phrase or manner of speaking, as the new Zwinglians speak and write, but really and truly, as Cyril openly testifies.
+**50.** “The nature of the flesh cannot of itself give life. For what greater thing would the nature of the Godhead have? Nor is the flesh understood to be alone in Christ, but it has the Son communicated to it, who is substantially life. Therefore, when Christ calls it life-giving, he does not attribute the power of giving life to it in the same way as to himself or to his own Spirit. For the Spirit gives life on account of himself; to his power the flesh has ascended through conjunction.” Not verbally, or merely in phrase or manner of speaking, as the new Zwinglians speak and write, but really and truly, as Cyril openly testifies.
 
 **51.** Therefore the Word has truly and really communicated his operations to the assumed nature, not in such a way that the humanity of itself has operations like those of the Word and separated from the Word, but because the Word, through the assumed nature, in it and through it, exercises all the works of his omnipotence.
 
@@ -4831,7 +4841,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **53.** The ancients intended this to be understood when they wrote that each nature acts with the communication of the other. [Pope Leo, Epistle 10.]
 
-**54.** Thus the Word has also truly and really communicated to the assumed nature his majesty, which belongs to no creature, according to these sayings of Scripture: “The Father loveth the Son, and hath given all things into his hand.” Likewise, “When he had by himself purged our sins, sat down on the right hand of the Majesty on high.” Likewise, “We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens; a minister of the sanctuary, and of the true tabernacle, which the Lord pitched, and not man.” Likewise, “Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession.” And Christ says, “All power is given unto me in heaven and in earth.” All these and very many other similar passages must be understood of Christ according to the human nature. [John 3; Hebrews 1, 8; Psalm 2; Matthew 28.]
+**54.** Thus the Word has also truly and really communicated to the assumed nature his majesty, which belongs to no creature, according to these sayings of Scripture: “The Father loveth the Son, and hath given all things into his hand.” Likewise, “When he had by himself purged our sins, sat down on the right hand of the Majesty on high.” Likewise, “We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens; a minister of the sanctuary, and of the true tabernacle, which God pitched, and not man.” Likewise, “Ask of me, and I shall give thee the heathen for thine inheritance, and the uttermost parts of the earth for thy possession.” And Christ says, “All power is given unto me in heaven and in earth.” All these and very many other similar passages must be understood of Christ according to the human nature. [John 3; Hebrews 1, 8; Psalm 2; Matthew 28.]
 
 **55.** Therefore whoever affirms that the union of the two natures, divine and human, took place without a true and real communication is utterly ignorant of what the personal union of the Word with the assumed nature is.
 
@@ -4921,11 +4931,11 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **96.** For concerning the saints it is written: “I will pour out my spirit upon all flesh.” Joel 2. And again: “I will pour my spirit upon thy seed.” Isaiah 44. And Zechariah 12: “I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and of supplications.”
 
-**97.** But John speaks concerning Christ: “For God giveth not the Spirit by measure.” “The Father loveth the Son, and hath given all things into his hand.” And again: “And of his fulness have all we received.” [John 3, 1.][^xiv-97]
+**97.** But John speaks concerning Christ: “For God giveth not the Spirit by measure.” “The Father loveth the Son, and hath given all things into his hand.” And again: “And of his fulness have all we received.” [John 3, 5.][^xiv-97]
 
-**98.** Here this also must be noted: since the Prophets use the word “pouring out” metaphorically in the doctrine merely of the distribution in portions of the Holy Spirit's gifts, which accrue to the saints, and the word “pouring out” signifies copiousness and abundance, what godliness will forbid us from using the same expression most especially concerning Christ? Into him, with respect to the human nature, or according to the human nature, the Holy Spirit has truly been poured out not by measure but without measure.
+**98.** Here this also must be noted: since the Prophets use the word “pouring out” metaphorically (μεταφορικῶς) in the doctrine merely of the distribution in portions of the Holy Spirit's gifts, which accrue to the saints, and the word “pouring out” signifies copiousness and abundance, what godliness will forbid us from using the same expression most especially concerning Christ? Into him, with respect to the human nature, or according to the human nature, the Holy Spirit has truly been poured out not by measure but without measure.
 
-**99.** From all these things it is manifest that we can define more rightly what the personal union is not than what it is. It is an ineffable mystery which, as though beholding it from afar through the communication of properties and the majesty communicated to the Son of man, or to Christ according to the human nature, we admire together with the angels.
+**99.** From all these things it is manifest that we can define more rightly what the personal union is not than what it is. It is an ineffable (ἄρρητον) mystery which, as though beholding it from afar through the communication of properties and the majesty communicated to the Son of man, or to Christ according to the human nature, we admire together with the angels.
 
 **100.** For although by retaining the customary description—which says that the personal union is that in which the divine and human nature constitute one subsisting entity (ὑφιστάμενον) in Christ's person—we say something, nevertheless the mystery is not yet sufficiently explained. To elucidate it, ancient and recent teachers of the Church use comparisons, yet all together confess that, on account of the sublimity of the mystery, no example of it exists in nature.
 
@@ -4975,7 +4985,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 [^xiv-94]: The printed divine name within the Colossians quotation is typographically damaged; the quotation is Colossians 2:9.
 
-[^xiv-97]: The margin appears to read John 3, 5; the last quotation is John 1:16.
+[^xiv-97]: The margin prints John 3, 5; the last quotation is John 1:16.
 
 [^xiv-102]: The source reads “seeing their thoughts” rather than the KJV's “knowing their thoughts.” Its wording is retained because the following argument repeats “saw.”
 
@@ -5043,7 +5053,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **150.** Nor is Christ's dominion according to the human nature such that, simply and in every manner absent in his humanity, he uses the work of substitutes, as it is said that kings have long hands.
 
-**151.** Rather, the Son of man, present to all creatures according to the mode of the majesty of God's right hand, which is ineffable to us, governs all things in heaven and on earth with his omnipotent right hand, as it is written: “He shall have dominion also from sea to sea, and from the river unto the ends of the earth.” “And blessed be the name of his majesty for ever: and let the whole earth be filled with his majesty.” [Psalm 72.][^xiv-151]
+**151.** Rather, the Son of man, present to all creatures according to the mode of the majesty of God's right hand, which is ineffable to us, governs all things in heaven and on earth with his omnipotent right hand, as it is written: “He shall have dominion also from sea to sea, and from the river unto the ends of the earth.” “And blessed be the name of his majesty for ever: and the whole earth shall be filled with his majesty.” [Psalm 71.][^xiv-151]
 
 **152.** But he is present not locally, a mode of presence which would conflict with the reality and property of a human body, but personally, and because he sits at the right hand of God's power and majesty.
 
@@ -5053,9 +5063,9 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **155.** The second mode of presence is that by which he has promised his presence peculiarly to his Church: “I am with you alway, even unto the end of the world,” and, “Where two or three are gathered together in my name, there am I in the midst of them.” He says “I am,” not “I shall be.” For he never departs in personal presence, though he continually comes to the elect in grace. [Matthew 28, 18.]
 
-[^xiv-133]: The source reads “trunk and branches of bodies” (*stipiti et ramis corporum*), an unusual expression retained here for final collation.
+[^xiv-133]: The source reads “trunk and branches of bodies” (*stipiti et ramis corporum*), an unusual expression confirmed against the scan and retained here.
 
-[^xiv-151]: The source uses “majesty” where the KJV has “glorious name” and “glory” in Psalm 72:19; its wording is retained because it bears directly on the argument.
+[^xiv-151]: The margin prints Psalm 71 (Vulgate numbering; Psalm 72 in most English Bibles). The source uses “majesty” where the KJV has “glorious name” and “glory” in Psalm 72:19; its wording is retained because it bears directly on the argument.
 
 **156.** But the particular mode of presence is that which he expressed and defined in the words of institution of the Lord's Supper when he said: “Take, <!-- Source: canvas 309, printed p. 285 --> eat; this is my body, which is given for you.” “Take, drink; this is my blood, which is shed for you for the remission of sins.”[^xiv-156]
 
@@ -5107,7 +5117,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **180.** For where a real communication of the natures is not believed, there the personal union is dissolved and what is proper to the person is ascribed to the nature.
 
-**181.** Meanwhile, however, we by no means condemn the phraseology of the holy Fathers by which the properties of the natures are attributed to Christ's person according to different respects. Yet they in no manner understood this without a real communication of the natures.
+**181.** Meanwhile, however, we by no means condemn the phraseology of the holy Fathers by which the properties of the natures are attributed to Christ's person according to different respects (κατ’ ἄλλο). Yet they in no manner understood this without a real communication of the natures.
 
 **182.** Thus it is rightly said that Christ, or the Son of God, suffered according to the flesh, which is the same as Peter's statement: “Christ hath suffered in the flesh.” Just as it is also rightly said that Christ is everywhere according to the divine nature.
 
@@ -5117,7 +5127,9 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **185.** For although the properties of one nature can never become the properties of the other nature, nevertheless our faith and religion teaches that they are truly communicated personally.
 
-**186.** For since the whole Word has really communicated himself to the assumed nature, he has also communicated to it all that he possessed from eternity. “The Son of God,” says Thomas Aquinas, “bestowed upon the Virgin's Son, God upon man, the divinity upon the flesh, what he himself always possessed with the Father.”
+**186.** For since the whole Word has really communicated himself to the assumed nature, he has also communicated to it all that he possessed from eternity. “The Son of God,” says Thomas Aquinas, “bestowed upon the Virgin's Son, God upon man, the divinity upon the flesh, what he himself always possessed with the Father.”[^xiv-186]
+
+[^xiv-186]: The quotation occurs in Thomas Aquinas, *Catena aurea on Matthew* 28, lecture 3, at Matthew 28:18, where it is attributed to Severianus, rather than presented as Thomas's own statement. The Latin agrees with the words quoted here apart from the introductory *quippe*. See https://www.corpusthomisticum.org/cmt26.html .
 
 **187.** Therefore the distinction between the concrete and the abstract must be diligently observed, <!-- Source: canvas 312, printed p. 288 --> lest either the natures be mingled or the unity of the person dissolved.
 
@@ -5125,7 +5137,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **189.** This union brings it about that the properties of one nature are predicated of the other not in the abstract but in the concrete, that is, of the whole person. Thus: “God died,” not “The divinity died”; “The man is omnipotent, everywhere present,” not “The humanity, considered in the abstract and by itself, is omnipotent, everywhere present.”
 
-**190.** But here the deception of those must be diligently observed who, speaking alike but not thinking alike, say that the properties of each nature are predicated of the whole person.
+**190.** But here the deception of those must be diligently observed who, speaking alike but not thinking alike (ὅμοια λαλοῦντες, ἀλλ’ οὐχ ὅμοια φρονοῦντες), say that the properties of each nature are predicated of the whole person.
 
 **191.** For they say that this predication is a phrase or form of speech by which a property or operation belonging to one nature is attributed to the person according to a certain rule and manner, namely in the concrete, which signifies the whole agent having both natures. Yet there is no real communication of these natures, but only an exchange of names and appellations.
 
@@ -5225,7 +5237,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **230.** They teach that there is no real communication of the divine nature and human nature in Christ's person, but only a combination and joining together without the communication just mentioned.
 
-**231.** Similarly also, that there is no real communication of properties, but only a communication of names.
+**231.** Similarly also, that there is no real communication of properties (ἰδιωμάτων), but only a communication of names (ὀνομάτων).
 
 **232.** They teach ἀλλοίωσις (*alloeosis*), by which they imagine that one nature is taken for the other in Holy Scripture when it is said, “The flesh is the life of the world”—that is, the divinity is life. Likewise, “God died for us”—that is, Christ's flesh or humanity died for us.
 
@@ -5282,11 +5294,11 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **6.** For the disagreement among them was not slight, but such that one utterly overthrew the other's foundations, however much they agreed in the common error concerning the absence of Christ's body in the Lord's Supper.
 
-**7.** For Karlstadt placed the whole support of his opinion in the word “this,” by which he vigorously contends that Christ pointed out not the bread of the Supper but his visible body.
+**7.** For Karlstadt placed the whole support of his opinion in the word “this” (τοῦτο), by which he vigorously contends that Christ pointed out not the bread of the Supper but his visible body.
 
-**8.** But Zwingli, openly contradicting Karlstadt and accusing him of error in interpreting Christ's words, stubbornly maintaining that by the pronoun “this” Christ pointed out not his body but the bread of the Supper, placed the error of his opinion in the verb “is” and interpreted it as “signifies.”
+**8.** But Zwingli, openly contradicting Karlstadt and accusing him of error in interpreting Christ's words, stubbornly maintaining that by the pronoun “this” (τοῦτο) Christ pointed out not his body but the bread of the Supper, placed the error of his opinion in the verb “is” and interpreted it as “signifies.”
 
-**9.** Oecolampadius, accusing both of error, interpreted the word “this” of the bread and retained the grammatical meaning of the word “is,” but interpreted the word “body” as a figure of Christ's body.
+**9.** Oecolampadius, accusing both of error, interpreted the word “this” (τοῦτο) of the bread and retained the grammatical meaning of the word “is,” but interpreted the word “body” as a figure of Christ's body.
 
 **10.** But Caspar Schwenckfeld, disagreeing with all these and accusing them of error, utterly perverted the construction of the testament's words, changed the order, and arranged Christ's words in this manner: “My body is this.” He left the genuine meaning to each and every word: namely, that “body” signifies Christ's true body; that the verb “is” must by no means be interpreted as “signifies,” but must be left in the proper meaning of the substantive verb; and that by the word “this” Christ pointed out the bread, contrary to Karlstadt's opinion. Thus the meaning of Christ's words according to Schwenckfeld is this: “My body is this,” namely true bread, but heavenly bread, concerning which Christ discoursed in John 6.
 
@@ -5306,7 +5318,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **17.** But we must never depart from the proper signification and simple meaning of the words unless it conflicts with manifest articles of faith or commands something contrary to the divine will.
 
-**18.** In this respect it is easy for the learned to recognize figurative expressions, so that every prophecy or meaning of Holy Scripture accords with the faith and agrees with itself in every part.
+**18.** In this respect it is easy for the learned to recognize figurative expressions, so that every prophecy or meaning of Holy Scripture accords with the faith (ἀνάλογος) and agrees with itself in every part.
 
 **19.** Therefore, since the simple meaning of Christ's testamentary words, “This is my body,” etc., conflicts with human sensation and reason—inasmuch as in the use of the Lord's Supper Christ's body is not seen with the eyes, handled with the hands, or perceived by taste and smell, and a human body is contained at one and the same time in only one place—there has been long, extensive, and sharp contention concerning how these words ought to be interpreted and understood.
 
@@ -5346,7 +5358,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **37.** For to none of the angels, much less to any of the holy human beings, did the Lord say: “Sit on my right hand, until I make thine enemies thy footstool.” [Hebrews 1. Note Psalm 110.]
 
-**38.** But since God's right hand is neither a place in heaven nor in a place, but signifies nothing other than God's omnipotence, as it is written, “The right hand of the LORD doeth valiantly,” the fabrication of the Sacramentarians is manifest. To exclude Christ's body from the use of the Eucharist, they shamelessly affirm, without any authority of the holy Scriptures, that God's right hand also signifies a fixed place in heaven. [Psalm 118.]
+**38.** But since God's right hand is neither a place in heaven nor in a place, but signifies nothing other than God's omnipotence, as it is written, “The right hand of the Lord has done valiantly,” the fabrication of the Sacramentarians is manifest. To exclude Christ's body from the use of the Eucharist, they shamelessly affirm, without any authority of the holy Scriptures, that God's right hand also signifies a fixed place in heaven. [Psalm 118.]
 
 **39.** In this respect it is manifest that the Sacramentarians are utterly ignorant of what heaven is and what it means to ascend into heaven, but thrust upon the Church of God concerning heavenly things nothing but carnal thoughts, not greatly unlike Mohammedan ones.
 
@@ -5482,7 +5494,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **100.** For them, in explaining the Scriptures, concrete terms which designate the whole person are abstract, and with their order exchanged, so that “man” is taken not for humanity but for divinity, and “God” for humanity.
 
-**101.** For when Christ says, “I leave the world,” “Me ye have not always,” they dream that the personal terms “I” and “me” must be understood not of the whole person but of the humanity alone: namely, that Christ's humanity leaves the world and that we do not always have Christ's humanity with us. As though Christ had not spoken of his whole person, in which he was leaving the world in such a manner, not that he would no longer be present to his Church, but that he would no longer visibly converse with the Apostles.
+**101.** For when Christ says, “I leave the world,” “Me ye will not always have,” they dream that the personal terms “I” and “me” must be understood not of the whole person but of the humanity alone: namely, that Christ's humanity leaves the world and that we do not always have Christ's humanity with us. As though Christ had not spoken of his whole person, in which he was leaving the world in such a manner, not that he would no longer be present to his Church, but that he would no longer visibly converse with the Apostles.
 
 [^xv-90]: The three references are reproduced as printed. The corresponding passages occur in *Exposition of the Orthodox Faith* [III.18 and III.21](https://www.newadvent.org/fathers/33043.htm), and [II.22](https://www.newadvent.org/fathers/33042.htm), respectively, in the standard four-book division. Andreae’s Latin excerpts are retained; the particular Latin edition behind his citations has not been identified.
 
@@ -5546,7 +5558,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **130.** We have recited these testimonies of the Fathers here not because we wish to contend by human authority, but to demonstrate against the vain outcries of many that we have departed from the antiquity of the Church neither in substance nor in expressions. But we teach that the assertion or confirmation of the truth must be sought from Scripture alone. It is abundantly established in the Old and New Testaments, so that we have no need of human testimony.
 
-**131.** Since these things are so, the Jesuits are justly condemned for manifest impiety, openly convicted of the Nestorian heresy, who with impious and <!-- Source: canvas 338, printed p. 314 --> blasphemous mouth dare to affirm that not even a grammatical or verbal communication of omnipotence can take place in the human nature. [Jesuits, in the Ingolstadt disputation, 1564, thesis 29.]
+**131.** Since these things are so, the Jesuits are justly condemned for manifest impiety, openly convicted of the Nestorian heresy, who with impious and <!-- Source: canvas 338, printed p. 314 --> blasphemous mouth dare to affirm that a grammatical or verbal communication of omnipotence can indeed take place in the human nature. [Jesuits, in the Ingolstadt disputation, 1564, thesis 29.][^xv-131]
 
 **132.** Indeed, they most unjustly accuse and condemn not only us but all learned antiquity for error when, because the union of the natures was effected in the person, they rashly pronounce that terms signifying not nature but person must always be used for the communication of properties. [In thesis 30.]
 
@@ -5630,13 +5642,15 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 [^xv-163]: The compact marginal citations are reproduced as printed. Their attribution, punctuation, and exact correspondence to the quoted passages require collation with the cited editions.
 
+[^xv-131]: The print reads *in natura humana Grammaticam quidem aut verbalem communicationem omnipotentiae fieri posse*, without a negative. Its affirmative wording is retained. The surrounding argument, especially propositions 142 and 156, suggests that *ne* may have dropped out before *quidem* (yielding “not even”); the text has not been silently emended to that conjecture.
+
 # Disputation XVI. On the Religious Adoration of the Whole Christ according to the Divine and Human Nature
 
 1581\. Respondent: Master Tobias Bruno of Augsburg.[^xvi-respondent]
 
 ### Proposition I
 
-**1.** That the highest worship, most pleasing to God, is the godly, religious, and devout invocation of the divine being, made in spirit and in truth, is evident from that saying of Joel: “And it shall come to pass, that whosoever shall call on the name of the LORD shall be delivered.” [John 4; Joel 2.]
+**1.** That the highest worship, most pleasing to God, is the godly, religious, and devout invocation of the divine being, made in spirit and in truth, is evident from that saying of Joel: “And everyone who calls on the name of the Lord shall be saved.” [John 4; Joel 2.]
 
 **2.** His most serious command demands of us that we render this worship to God: “Call upon me in the day of trouble.” God's sweetest promises also awaken confidence in us, so that we may in no way doubt that we are heard. The examples of very many godly men demonstrate this, who, placed in the greatest distresses and dangers, fled to God in godly invocation and were not only heard but also wonderfully delivered. [Psalm 50; John 16; Daniel 4; 2 Kings 10.][^xvi-2]
 
@@ -5646,7 +5660,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **3.** But since the divine majesty, considered in its own nature, of itself and absolutely, is dreadful to all creatures, not only because of its infinite power and wisdom but also, and especially, because of its most perfect holiness <!-- Source: canvas 345, printed p. 321 --> and justice, access to it does not lie open to sinners without a mediator.
 
-**4.** For as regards the mass of the whole human race, such as we all are begotten by our parents, the lot and condition of all men is the same, according to that saying of the Apostle: “They are all gone out of the way, they are together become unprofitable.” [Romans 3; Psalms 5, 14.][^xvi-4]
+**4.** For as regards the mass of the whole human race, such as we all are begotten by our parents, the lot and condition of all men is the same, according to that saying of the Apostle: “They are all gone out of the way, they are together become unprofitable.” [Romans 5; Psalms 5, 14.][^xvi-4]
 
 **5.** Therefore in the Old Testament a mercy seat was appointed, at which place vows became acceptable to God and sacrifices were offered to the Lord for a sweet-smelling savor. From there also God, when invoked, gave answers to his chosen people. [Exodus 25.]
 
@@ -5654,7 +5668,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **7.** But the true and only Mediator between God and men is our Lord Jesus Christ, the Son of God and Mary, as it is written: “There is one God, and one mediator between God and men, the man Christ Jesus; who gave himself a ransom for all.” [1 Timothy 2.]
 
-**8.** He is the true mercy seat, foreshadowed by the type of the ancient Mosaic mercy seat, according to that saying of the Apostle: “Being justified freely by his grace through the redemption that is in Christ Jesus: whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the redemption of sins that are past, that he might be just, and the justifier of him which believeth in Jesus.” [Romans 3.][^xvi-8]
+**8.** He is the true mercy seat, foreshadowed by the type of the ancient Mosaic mercy seat, according to that saying of the Apostle: “Being justified freely by his grace through the redemption that is in Christ Jesus: whom God hath set forth to be a propitiation through faith in his blood, to declare his righteousness for the redemption of sins that are past, that he might be just, and the justifier of him who is of faith in Jesus Christ.” [Romans 3.][^xvi-8]
 
 **9.** But in order that he might discharge the office of Mediator and accomplish what was necessary for the salvation of the human race, he had to consist of two natures.
 
@@ -5664,13 +5678,13 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **12.** Therefore, being related to both parties, God the Father and men—to him on account of the utterly simple unity of the divine nature, but to us on account of the assumption of human nature—by enduring suffering and rendering his obedience unto death, he reconciled the human race <!-- Source: canvas 346, printed p. 322 --> to God the Father as the true and only Mediator.
 
-**13.** Therefore this true and only Mediator, consisting of two natures, namely divine and human, according to his love toward the human race earnestly calls all sinners to himself when he says: “Come unto me, all ye that labour and are heavy laden, and I will give you rest.” [Matthew 11.]
+**13.** Therefore this true and only Mediator, consisting of two natures, namely divine and human, according to his love toward the human race (φιλανθρωπία) earnestly calls all sinners to himself when he says: “Come unto me, all ye that labour and are heavy laden, and I will give you rest.” [Matthew 11.]
 
-**14.** For God does not will the death of any sinful man, but that all should live eternally with him, the Father, and the Holy Spirit, as he says in the Prophet: “As I live, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live.” [Ezekiel 18, 33.]
+**14.** For God does not will the death of any sinful man, but that all should live eternally with him, the Father, and the Holy Spirit, as he says in the Prophet: “As I live, I have no pleasure in the death of the wicked; but that he turn and live.” [Ezekiel 18, 33.]
 
 **15.** Let us therefore approach this Mediator, our Lord Jesus Christ, as the throne of grace, with true faith and full assurance (πληροφορία) of spirit, that we may obtain mercy. [Hebrews 4.]
 
-**16.** For clear testimonies stand in Scripture that this Mediator must be invoked, as it is written: “All kings shall fall down before him: all nations shall serve him.” Likewise: “They shall always adore him; they shall bless him all the day.” [Psalm 72.] Isaiah 11: “The Gentiles shall entreat him.” Psalm 45: “The king shall greatly desire thy beauty: he is thy Lord, thy God; and they shall worship him.” Isaiah 49: “Kings shall see and arise, princes also shall worship, because of the LORD that is faithful.” Hebrews 1: “And let all the angels of God worship him.”[^xvi-16]
+**16.** For clear testimonies stand in Scripture that this Mediator must be invoked, as it is written: “All the kings of the earth shall adore him; all nations shall serve him.” Likewise: “They shall always adore him; they shall bless him all the day.” [Psalm 72.] Isaiah 11: “The Gentiles shall entreat him.” Psalm 45: “The king shall greatly desire thy beauty: he is thy Lord, thy God; and they shall worship him.” Isaiah 49: “Kings shall see and arise, princes also shall worship, because of the LORD that is faithful.” Hebrews 1: “And let all his angels adore him.”[^xvi-16]
 
 **17.** But because the Mediator's person consists of two natures, one of which is the Creator of all created things, while the other is a creature, an unhappy controversy has arisen in the Zwinglian and Calvinist school concerning according to which nature he must be invoked. With it they now endeavor to disturb our churches also.
 
@@ -5708,7 +5722,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **34.** Therefore we say that the doctrine of the Zwinglians and Calvinists is execrable, because they affirm that whoever directs the religious worship of adoration not only to the Godhead as the sole object of religious adoration, but also to Christ's flesh or human nature, even as it remains in the personal union, is accursed, a blasphemer, an idolater, and condemned by God's mouth. [Lambert Daneau.]
 
-[^xvi-4]: The compact marginal Psalm reference appears as “Psal. 5 14.” Its punctuation and first numeral require collation; the quotation corresponds to Romans 3:12.
+[^xvi-4]: The scan reads “Rom. 5” and “Psal. 5 14.” These printed references are retained; the quotation corresponds to Romans 3:12 and Psalm 14:3.
 
 [^xvi-8]: The printed quotation has *redemptionem* (“redemption”) where Romans 3:25 ordinarily has remission; this reading is preserved. Andreae omits the intervening words before the end of verse 26.
 
@@ -5730,7 +5744,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **42.** From this single argument alone it is clear that we invent nothing against the Calvinist teachers, since they themselves openly testify that although Christ's flesh is hypostatically united to the true God, nevertheless it is by no means therefore to be adored with religious worship, nor can it be adored without idolatry. For even if the true God communicated to it his majesty, which is proper to the Godhead, nevertheless because it is not God by nature, that is, is not the divine nature, therefore it must by no means be adored. This must be carefully noted.
 
-**43.** But as regards the minor proposition, when they say, “Christ's flesh is not God,” we oppose to it that saying of Damascene: “The Lord's flesh has been deified, being at once God and made God, as Gregory, the speaker of divine things, says: of these, the one deifies, while the other has been deified—I would venture to say, *homotheon*, that is, at once God. And that which anoints becomes man, and that which is anointed becomes God.” [Damascene, book 3, chapter 17, *On the Orthodox Faith*.][^xvi-43]
+**43.** But as regards the minor proposition, when they say, “Christ's flesh is not God,” we oppose to it that saying of Damascene: “The Lord's flesh has been deified, being at once God and made God, as Gregory, the speaker of divine things, says: of these, the one deifies, while the other has been deified—I would venture to say, ὁμόθεον (*homotheon*), that is, at once God. And that which anoints becomes man, and that which is anointed becomes God.” [Damascene, book 3, chapter 17, *On the Orthodox Faith*.][^xvi-43]
 
 **44.** Nor indeed has the deified flesh therefore been turned away from its own nature, as the same Damascene says, or from its natural properties. [In the same place.]
 
@@ -5852,7 +5866,9 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **101.** Therefore when Daneau adds that adoration and invocation are not properly directed to the whole of Christ, not even on account of the union, even if he fully conceded that a communication of the essential properties of the divine nature had also taken place in the human nature, but must be directed to the Godhead alone, it is manifest that he teaches that not the whole Christ must be adored but only one nature, namely the divinity, to which it is proper to be adored.
 
-**102.** For what else is “the whole of Christ” than “the whole Christ”? And what else is “the whole Christ” than “the whole of Christ”? As Augustine says: “Take,” he says, “the whole Christ: the Word, mind, reason, and flesh; this whole is Christ.” [Tractate 23 on John.] So also Damascene: “I fear to touch a coal because of the fire joined to the wood. Thus I adore both on account of the Godhead joined and united to the flesh.” Likewise Leo, sermon 8 on Lent: “Do not think as though in Christ there were either humanity alone or divinity alone; but faithfully believe both, adore both.”
+**102.** For what else is “the whole of Christ” than “the whole Christ”? And what else is “the whole Christ” than “the whole of Christ”? As Augustine says: “Take,” he says, “the whole Christ: the Word, mind, reason, and flesh; this whole is Christ.” [Tractate 23 on John.][^xvi-102] So also Damascene: “I fear to touch a coal because of the fire joined to the wood. Thus I adore both on account of the Godhead joined and united to the flesh.” Likewise Leo, sermon 8 on Lent: “Do not think as though in Christ there were either humanity alone or divinity alone; but faithfully believe both, adore both.”
+
+[^xvi-102]: Augustine, *Tractates on John* 23.6, has *Verbum, mentem rationalem, et carnem* (“the Word, rational mind, and flesh”). Andreae's print instead separates *mentem: rationem & carnem* (“mind, reason, and flesh”); that wording is retained here. Latin: https://www.augustinus.it/latino/commento_vsg/omelia_023_testo.htm .
 
 **103.** Therefore the statement that the whole Christ, but not the whole of Christ, must be adored must be driven out of school and Church alike as an absurd, incoherent (ἀσύστατον), and impious invention.
 
@@ -6006,7 +6022,7 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **2.** For although the subject is one, namely the soul in respect of its faculties of intellect and will, nevertheless on account of man's mutability his faculty of choice is variously disposed.
 
-**3.** For in the beginning, when man was created perfect in God's image, his faculty of choice also was perfect, so that he rightly understood both God and the things created by God, and his will was subjected to no servitude except to God alone. God required this service of him freely, and man could render it without any inward impediment, as it is written: “He himself made man from the beginning, and left him in the hand of his counsel.” [Ecclesiasticus 16.][^xvii-3]
+**3.** For in the beginning, when man was created perfect in God's image, his faculty of choice also was perfect, so that he rightly understood both God and the things created by God, and his will was subjected to no servitude except to God alone. God required this service of him freely, and man could render it without any inward impediment, as it is written: “God created man in the beginning and left him to the choice of his own counsel.” [Ecclesiasticus 16.][^xvii-3]
 
 **4.** But after man departed from God through sin, he lost the freedom of this faculty of choice toward good but retained it toward evil, sinning not unwillingly or under compulsion but willingly, thus becoming sin's servant and Satan's slave, so that on account of this inward corruption in spiritual things he neither wills nor can perform anything good.
 
@@ -6158,9 +6174,9 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **18.** This rule must be opposed to all the specious thoughts of human philosophy, for the Holy Spirit so magnifies the greatness of this sin that human thought cannot attain to it. [Job 14; Romans 7; Genesis 6.]
 
-**19.** Therefore it must be established that original sin is by no means the least but, considered in its own manner, the greatest of all sins in God's eyes, because all actual sins are included in it, and original sin itself, inhering in nature until death, produces and works them as their fountain and origin. As it is written in Romans 7: “Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me.”
+**19.** Therefore it must be established that original sin is by no means the least but, considered in its own manner, the greatest of all sins in God's eyes, because all actual sins are included in it, and original sin itself, inhering in nature until death, produces and works them as their fountain and origin. As it is written in Romans 7: “If I do the evil that I do not will, it is not I who work it, but sin dwelling in me.”
 
-**20.** Hence Christ says: “Except a man be born of water and of the <!-- Source: canvas 378, printed p. 354 --> Spirit, he cannot enter into the kingdom of heaven.” [John 3.][^xviii-20] This statement embraces not only adults but equally infants with them, and thus the whole human race.
+**20.** Hence Christ says: “Except a man be born again of water and of the <!-- Source: canvas 378, printed p. 354 --> Spirit, he cannot enter into the kingdom of heaven.” [John 3.][^xviii-20] This statement embraces not only adults but equally infants with them, and thus the whole human race.
 
 **21.** But just as the Council rightly asserts that original sin can be removed neither by the powers of human nature nor by any other remedy than the merit of the one Mediator, our Lord Jesus Christ, who reconciled us to God in his blood, being made unto us righteousness, sanctification, and redemption, so it conflicts with all Holy Scripture when it asserts that through the grace of our Lord Jesus Christ conferred in Baptism not only is the guilt of this sin remitted, but the whole of that which has the true and proper character of sin is removed, and strikes with an anathema those who teach that it is merely not imputed to the baptized.
 
@@ -6212,13 +6228,13 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **44.** By this decree of the Council of Trent no less wrong is also done to the catholic Church.
 
-[^xviii-20]: The source says “kingdom of heaven,” whereas John 3:5 in the KJV has “kingdom of God.”
+[^xviii-20]: The source says “born again” and “kingdom of heaven,” whereas John 3:5 in the KJV has “kingdom of God.”
 
 [^xviii-42]: The source's “The evil which I hate, that do I” combines the wording of Romans 7:15 and 7:19; the combined form is retained.
 
 <!-- Source: canvas 381, printed p. 357 -->
 
-**45.** For although the Fathers rightly contend that the concupiscence remaining in the regenerate is not sin, nevertheless it is manifest that they understand this not simply but in respect of guilt. As Augustine openly testifies when he says: “For this is not to have sin: not to be guilty of sin.” [Augustine, to Valerius, book 2, chapter 24.] The same: “The concupiscence which remains in the regenerate after Baptism is not called sin in the same way in which it makes one guilty.” [Against Julian, book 2.]
+**45.** For although the Fathers rightly contend that the concupiscence remaining in the regenerate is not sin, nevertheless it is manifest that they understand this not simply but in respect of guilt. As Augustine openly testifies when he says: “For this is not to have sin: not to be guilty of sin.” [Augustine, to Valerius, book 2, chapter 24.] The same: “The concupiscence which remains in the regenerate after Baptism is not called sin in the same way in which it makes one guilty.” [Against Julian, book 2.][^xviii-45]
 
 **46.** Just as the same sin is also called by the Apostle condemning and not condemning in different respects.
 
@@ -6230,7 +6246,7 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **50.** For although the baptized have become beloved by God, nevertheless they are not therefore without any sin, pure and clean, nor is there nothing in them which God hates.
 
-**51.** For the law of sin fighting against the law of the mind is remitted in Baptism, but not ended, as Augustine says. Likewise: “It has not been abolished in such a way that there is no innate concupiscence in the flesh, but so that what was in him while living should not harm him when dead.” [Augustine, against Julian, book 5, chapter 5.] Likewise: “The answer is that the concupiscence of the flesh is remitted in Baptism not so that it does not exist, but so that it is not imputed. Although its guilt has now been discharged, nevertheless it remains until all our infirmity is healed.” [Augustine, to Valerius, book 1, chapter 25.]
+**51.** For the law of sin fighting against the law of the mind is remitted in Baptism, but not ended, as Augustine says. Likewise: “It has not been abolished in such a way that there is no innate concupiscence in the flesh, but so that what was in him while living should not harm him when dead.” [Augustine, against Julian, book 5, chapter 5.] Likewise: “The answer is that the concupiscence of the flesh is remitted in Baptism not so that it does not exist, but so that it is not imputed. Although its guilt has now been discharged, nevertheless it remains until all our infirmity is healed.” [Augustine, to Valerius, book 1, chapter 25.][^xviii-51]
 
 **52.** And since the Apostle so often admonishes us to put off the old man and put on the new, it is manifest that this has not been utterly completed and perfected in Baptism.
 
@@ -6256,11 +6272,15 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **63.** Through it the Roman beast has laid a foundation for building up and propagating the Pharisaic righteousness introduced into the Church under the papacy by the power of darkness, when it teaches that sinful man, according to Christ's Gospel, is by no means justified before God by an alien righteousness imputed through faith, but by his own righteousness inhering in a nature clean, pure, and without any stain after the reception of Baptism, by which he merits the remission of sins and eternal life, as the disputation concerning justification by faith will openly demonstrate.
 
-[^xviii-56]: The source's passive “*nec damnari potest amplius*” is retained. Its grammatical reference is compressed and requires collation; the surrounding argument concerns release from condemning guilt.
+[^xviii-56]: The source's passive “*nec damnari potest amplius*” is retained. The scan confirms this compressed grammatical construction; the surrounding argument concerns release from condemning guilt.
 
 [^xviii-60]: The source here says that God “does not hate sin in the regenerate,” after distinguishing in theses 23–24 between hatred of sin and non-imputation to the person. The wording is retained, together with the explanation which follows.
 
 <!-- Source: canvas 383, printed p. 359 -->
+
+[^xviii-45]: The first quotation is Augustine, *On Marriage and Concupiscence* I.26.29, rather than the printed II.24; the wording agrees apart from word order. The second condenses *Against Julian* II.9.32, replacing the context with an explicit reference to concupiscence after Baptism. Andreae’s abbreviated wording is retained. Latin texts: https://www.augustinus.it/latino/nozze_concupiscenza/nozze_concupiscenza_1_libro.htm and https://www.augustinus.it/latino/contro_giuliano/contro_giuliano_2_libro.htm .
+
+[^xviii-51]: The opening sentence abbreviates Augustine, *Against Julian* II.4.8. The next quotation adapts *On the Merits and Forgiveness of Sins and on the Baptism of Infants* I.39.70, whose final contrast is with the condition at birth (*nato*), not Andreae’s “while living” (*vivo*); the printed reference to *Against Julian* V.5 is retained. The last quotation is *On Marriage and Concupiscence* I.25.28, abbreviated and omitting “as sin” (*in peccatum*) before “imputed.” These differences belong to Andreae’s text and have not been silently corrected. Latin: https://www.augustinus.it/latino/contro_giuliano/contro_giuliano_2_libro.htm ; https://www.augustinus.it/latino/castigo_perdono/castigo_perdono_1_libro.htm ; https://www.augustinus.it/latino/nozze_concupiscenza/nozze_concupiscenza_1_libro.htm .
 
 # Disputation XIX: Another Disputation on Original Sin
 
@@ -6324,7 +6344,7 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **26.** Therefore the Anabaptists err horribly when they teach that infants are born without sin and therefore also have no need of Baptism, which is the washing of regeneration and renewal in the Holy Spirit. [John 3; Ephesians 5; Titus 3.]
 
-**27.** This is necessary for all descended from Adam without regard to age, according to that saying of Christ: “Except a man be born of water and of the Spirit, he shall not enter into the kingdom of heaven.” [John 3.][^another-original-27]
+**27.** This is necessary for all descended from Adam without regard to age, according to that saying of Christ: “Except a man be born again of water and of the Spirit, he shall not enter into the kingdom of heaven.” [John 3.][^another-original-27]
 
 **28.** For those err horribly who compare original sin after Baptism <!-- Source: canvas 386, printed p. 362 --> to tinder which easily catches the fire of sins, but is not sin if it produces no fruit from itself.
 
@@ -6336,9 +6356,9 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **32.** Therefore they taught that man without grace, by the powers of unregenerate nature, can fulfill God's law, but can satisfy it more easily through grace.
 
-**33.** For so great is the perfection of the divine law, and on the other hand the corruption still inhering in human nature even in the regenerate, that on account of the greatness of this disease we cannot recognize how far we fall short of that perfection of the divine will expressed in the law, according to that saying of the Psalm: “Who can understand his errors? cleanse thou me from secret faults,” O Lord. [Psalm 19.]
+**33.** For so great is the perfection of the divine law, and on the other hand the corruption still inhering in human nature even in the regenerate, that on account of the greatness of this disease we cannot recognize how far we fall short of that perfection of the divine will expressed in the law, according to that saying of the Psalm: “Who can understand his errors? cleanse thou me from secret faults, O Lord.” [Psalm 19.]
 
-**34.** But far grosser is the error of the Gentiles, who, extolling the light of reason, were ignorant of the greatness of the blindness in man's mind, according to that saying of the Apostle: “Ye were sometimes darkness, but now are ye light in the Lord.” Likewise that saying of Christ: “If therefore the light that is in thee be darkness, how great is that darkness!” [Ephesians 5; Matthew 6.]
+**34.** But far grosser is the error of the Gentiles, who, extolling the light of reason, were ignorant of the greatness of the blindness in man's mind, according to that saying of the Apostle: “Ye were sometimes darkness, but now are ye light in the Lord.” Likewise that saying of Christ: “If therefore the light that is in thee be darkness, how great will that darkness be!” [Ephesians 5; Matthew 6.]
 
 **35.** Therefore in knowing and judging divine things, the more human reason and intellect strive to approach God by their own powers, without the light of God's Word and the Spirit of the Lord going before them, the farther they recede from him.
 
@@ -6388,7 +6408,7 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **56.** Nor indeed are the Flacians so stupid that, because this seems to be said only of actual sins, they should exempt and free original sin from the same charge, as though it made no separation between us and God. Rather, it is especially accused as the fountain and root of all sins, and thus a most savage beast, being the author and leader of this separation between God and men.
 
-[^another-original-27]: The source says “shall not enter into the kingdom of heaven,” preserving its variation from John 3:5's “cannot enter into the kingdom of God.”
+[^another-original-27]: The source says “born again” and “shall not enter into the kingdom of heaven,” preserving its variation from John 3:5's “cannot enter into the kingdom of God.”
 
 **57.** Thus idolatry, unbelief, blindness, and profanation of the divine name and of the Sabbath, inhering in nature and born with us; implanted and inborn disobedience and obstinacy; murder, adultery, fornication, theft, perjury, and innate evil concupiscence forbidden in the Decalogue—all together are sins which separate God from us and hide his face from us. Yet we are not simply <!-- Source: canvas 389, printed p. 365 --> these sins. Rather, these sins neither exist nor arise without us, but partly inhere in our nature and partly are perpetrated by us; on their account man is accused, judged, and condemned by the divine law.
 
@@ -6398,7 +6418,7 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 
 **60.** For God neither created nor made original sin; the Devil alone is the author and creator of sin, as it is written: “When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.” [John 8.]
 
-**61.** Just as Adam was created from the dust of the earth and Eve from Adam's rib, so we, created from human seed, are creatures not of the Devil but of God, as it is written: “It is he that hath made us, and not we ourselves.” Again: “Thine hands have made me and fashioned me together round about. Thou hast poured me out as milk and curdled me like cheese; thou hast clothed me with skin and flesh, and knit me together with sinews.” [Psalm 101; Job 10.][^another-original-61]
+**61.** Just as Adam was created from the clay of the earth and Eve from Adam's rib, so we, created from human seed, are creatures not of the Devil but of God, as it is written: “It is he that hath made us, and not we ourselves.” Again: “Thine hands have made me and fashioned me together round about. Thou hast poured me out as milk and curdled me like cheese; thou hast clothed me with skin and flesh, and knit me together with sinews.” [Psalm 101; Job 10.][^another-original-61]
 
 **62.** Thus the Son of God assumed not sin but true human nature, of one species with ours, without sin; hence he is truly and rightly called our brother. [Psalm 28; John 20.][^another-original-62]
 
@@ -6542,6 +6562,8 @@ Tübingen, August 22, 1586.
 
 1586\. Respondent: Master Eberhard Bidenbach of Bebenhausen.
 
+## Thesis I
+
 **1.** In our age there are chiefly three kinds of men who grievously disturb the churches professing the Augsburg Confession: Jesuits, Calvinists, and Flacians.
 
 **2.** For although there are more sects, they are easily comprehended under these, from which they have in part sprung and with which they in part openly agree. Among their number are the Antitrinitarians, the new Arians, the Schwenckfeldians, and the Anabaptists, subdivided into very many sects.
@@ -6602,7 +6624,7 @@ Tübingen, August 22, 1586.
 
 **28.** In the theological school this doctrine is both intolerable, since by it almost all parts of Christian doctrine are corrupted and utterly overturned, and horribly blasphemous against God.
 
-**29.** For since it was not the Devil but God who not only created Adam from the dust of the earth and Eve from Adam's rib but also still creates the souls and bodies of individual men through natural propagation, if no distinction is admitted between propagated human nature and original sin, but they are simply the same thing, it is manifest that either God is made the author of sin or the Devil the creator of all men begotten and propagated from Adam and Eve.
+**29.** For since it was not the Devil but God who not only created Adam from the clay of the earth and Eve from Adam's rib but also still creates the souls and bodies of individual men through natural propagation, if no distinction is admitted between propagated human nature and original sin, but they are simply the same thing, it is manifest that either God is made the author of sin or the Devil the creator of all men begotten and propagated from Adam and Eve.
 
 **30.** Either of these is not only absurd but also manifestly impious and blasphemous.
 
@@ -6696,13 +6718,13 @@ Tübingen, August 22, 1586.
 
 [^xx-49]: The marginal reference concerns the natural and spiritual body; the closing quotation is 2 Corinthians 5:10.
 
-[^xx-50]: The source's first marginal reference appears as “Hebrews 3”; the language of likeness to the brethren is Hebrews 2:17. The later “Hebrews 2” is retained separately.
+[^xx-50]: The source's first marginal reference reads “Hebrews 3”; the language of likeness to the brethren is Hebrews 2:17. The later “Hebrews 2” is retained separately.
 
 [^xx-52]: The Latin shifts from sin to God's disfigured work in the pronoun *id*. The rendering retains this movement; the clause does not say that sin itself is justified.
 
 [^xx-58]: The marginal dedicatory-epistle signature sequence is provisional and requires collation.
 
-[^xx-62]: The printed reference to the German volume appears as fol. 82; the abbreviated edition reference requires collation. The source's repetitive phrase “either sin and of theft” is retained.
+[^xx-62]: The printed reference to the German volume reads fol. 82; the abbreviated edition reference requires collation. The source's repetitive phrase “either sin and of theft” is retained.
 
 [^xx-63]: The quotation retains the printed order and renders *convicia* as “revilings,” rather than substituting the KJV's “blasphemies.”
 
@@ -6741,6 +6763,8 @@ Tübingen, August 22, 1586.
 ## Question
 
 Since no people on earth has ever lived without law, yet the variety and dissimilarity of laws is very great, it is most worthy of inquiry which is the most perfect of all.
+
+## Proposition I
 
 **1.** They define law generally as doctrine which prescribes what must be done and what must be omitted.
 
@@ -6792,7 +6816,7 @@ Since no people on earth has ever lived without law, yet the variety and dissimi
 
 **24.** Hence St. Paul writes that the Jews placed under the law's ceremonies were as children under the elements of the world and in bondage, until through Christ they were freed not only from these ceremonies but also from the curse of the whole law. [Galatians 4.]
 
-**25.** When the burden of very many ceremonies had been removed, he bound together the fellowship of the new people with only two sacraments: to use Augustine's words, very few in number, very easy in observance, and most excellent in signification.
+**25.** When the burden of very many ceremonies had been removed, he bound together the fellowship of the new people with only two sacraments: to use Augustine's words, very few in number, very easy in observance, and most excellent in signification.[^xxi-25]
 
 **26.** From this it is gathered that ceremonial laws were an obscure preaching of the Gospel which foreshadowed Christ. To this the prophets' sermons were added as a light, commending to God's people the Messiah's future sacrifice.
 
@@ -6881,11 +6905,15 @@ Since no people on earth has ever lived without law, yet the variety and dissimi
 
 [^xxi-30]: The source has an additional *non* before *permisceret*, after the preceding *ne*. The translation takes this as a redundant negative within the prohibition against mingling divine rites with human traditions; a strictly cumulative reading of both negatives would reverse the sense.
 
+[^xxi-25]: Augustine, Letter 54.1.1 to Januarius, supplies the description of the sacraments and the fellowship of the new people. “Only two” is Andreae’s formulation: Augustine names Baptism and communion in Christ’s body and blood, then includes whatever else canonical Scripture commends. Latin: https://www.augustinus.it/latino/lettere/lettera_054_testo.htm .
+
 # Disputation XXII: On Counsels
 
 <!-- Source: canvas 411, printed p. 387 -->
 
 1572\. Respondent: Bernard Steiner.[^xxii-date]
+
+## Proposition I
 
 **1.** Those who distinguished the doctrine of Law and Gospel by the names *old law* and *new law* followed the Hebrews, among whom *torah* (תורה) signifies doctrine in general.
 
@@ -6897,7 +6925,7 @@ Since no people on earth has ever lived without law, yet the variety and dissimi
 
 **5.** But the scholastic doctors wandered far from the mark of truth. Not rightly understanding the doctrine of Law and Gospel, they confused these two principal parts of heavenly doctrine.
 
-**6.** Deceived by the word *law*, they taught that the law, both new and old—to use their phrase—is not different doctrines, but differs only in this: that the new law is more perfect than the old, leading nearer to God, since it is the law of love. [Thomas Aquinas, *Prima Secundae*, question 107, article 1.]
+**6.** Deceived by the word *law*, they taught that the law, both new and old—to use their phrase—is not different doctrines, but differs only in this: that the new law is more perfect than the old, leading nearer to God, since it is the law of love. [Thomas Aquinas, *Prima Secundae*, question 107, article 1.][^xxii-aquinas]
 
 **7.** Yet the old law, which is also properly called Law, is a law of love, and indeed of the most perfect love, according to this saying: “Thou shalt love thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength, and thy neighbour as thyself.” [Deuteronomy 6; Leviticus 19.]
 
@@ -6984,7 +7012,7 @@ Nevertheless, we propose only three for examination: concerning poverty, chastit
 
 **40.** For the things we use are either our own, in which case they have not been relinquished, or another's, in which case not only do we not leave all things, but we also steal what belongs to others.
 
-**41.** Thus chastity too belongs not to counsel, but is most strictly commanded by God. It is either conjugal intercourse or the purity of celibate life in those who are suited to celibacy because of immature age or who are endowed with a singular gift.
+**41.** Thus chastity too belongs not to counsel, but is most strictly commanded by God. It is either the conduct of married life or the purity of celibate life in those who are suited to celibacy because of immature age or who are endowed with a singular gift.
 
 [^xxii-date]: The worn marginal year is provisionally read as 1572; it requires collation. The respondent's printed surname is *Steiner*.
 
@@ -7018,7 +7046,7 @@ Nevertheless, we propose only three for examination: concerning poverty, chastit
 
 **53.** For this law has been imposed upon the ecclesiastical order not only without God's Word <!-- Source: canvas 416, printed p. 392 --> but also against God's express Word. By this law, against all divine right, men otherwise suitable in all respects are excluded from the ministry unless they have made this impious and satanic vow.
 
-**54.** The Greek Church has steadfastly rejected this tyranny of the Roman pontiff. In it, according to the apostles' doctrine and examples, the Church's ministers were and still are married. It answered the Roman pontiff: “We firmly believe your supreme power over your subjects. We cannot endure your supreme pride. We cannot satisfy your avarice. The Devil be with you, for God is with us.” [The Greeks' answer given to the Roman pontiff John 23.][^xxii-54]
+**54.** The Greek Church has steadfastly rejected this tyranny of the Roman pontiff. In it, according to the apostles' doctrine and examples, the Church's ministers were and still are married. It answered the Roman pontiff: “We firmly believe your supreme power over your subjects. We cannot endure your supreme pride. We cannot satisfy your avarice. The Devil be with you, for the Lord is with us.” [The Greeks' answer given to the Roman pontiff John 23.][^xxii-54]
 
 **55.** Nor did St. Paul advise anyone to vow perpetual chastity in virginity; rather, he most diligently dissuaded from it when he said: “And this I speak for your own profit; not that I may cast a snare upon you, but for that which is comely, and that ye may attend upon the Lord without distraction.”
 
@@ -7030,7 +7058,7 @@ Nevertheless, we propose only three for examination: concerning poverty, chastit
 
 **59.** But his addition, “He that giveth her not in marriage doeth better,” must not be understood to mean that virginity is more pleasing to God than marriage.
 
-**60.** For, as St. Peter testifies, “God is no respecter of persons: but in every nation he that feareth him, and worketh righteousness, is accepted with him.” And St. Paul: “There is neither Jew nor Greek, there is neither bond nor free: for ye are all one in Christ Jesus.” So also there is neither virgin nor wife; rather, if both believe, they are equally pleasing and acceptable to God for Christ's sake. [Acts 10; Galatians 3.]
+**60.** For, as St. Peter testifies, “God is no respecter of persons: but in every nation he that feareth him, and worketh righteousness, is accepted with him.” And St. Paul: “There is neither Jew nor Greek, there is neither bond nor free: for ye are all one in Christ Jesus.” So also there is neither virgin nor wife; rather, if both believe, they are equally pleasing and acceptable to God for Christ's sake. [Acts 10; Galatians 1.][^xxii-60]
 
 **61.** Therefore, when the Apostle says that he does better who does not give his daughter in marriage, this must be referred to the present necessity, as the Apostle explains himself: “Nevertheless,” he says, “such shall have trouble in the flesh.” Here also many hindrances occur, so that married persons are sometimes less ready for the invocation <!-- Source: canvas 417, printed p. 393 --> of the divine name. Celibates are largely free from these, if, adorned with a particular gift of the Holy Spirit, they are suited to celibacy.
 
@@ -7080,6 +7108,8 @@ Nevertheless, we propose only three for examination: concerning poverty, chastit
 
 [^xxii-54]: The historical attribution and numeral in the marginal reference are transcribed as printed and require bibliographical verification; the translation does not endorse the letter's authenticity.
 
+[^xxii-60]: The scan’s marginal reference reads “Galatians 1”; the passage quoted is Galatians 3:28. The printed reference is retained.
+
 # Disputation XXIII: On the Gospel
 
 <!-- Source: canvas 419, printed p. 395 -->
@@ -7087,6 +7117,8 @@ Nevertheless, we propose only three for examination: concerning poverty, chastit
 After disputing concerning the Law and falsely named counsels, we now propose for examination the truth concerning the Gospel also.
 
 1572\. Respondent: Master Jakob Andreae, the son.[^xxiii-respondent]
+
+## Proposition I
 
 **1.** *Evangelium* is a Greek word which in Latin means glad tidings.
 
@@ -7152,7 +7184,7 @@ After disputing concerning the Law and falsely named counsels, we now propose fo
 
 [^xxiii-22]: The source combines Romans 3:7 and 3:8, retaining the first-person claim and the proposed inference as a continuous quotation.
 
-**30.** For immediately in Paradise, after our first parents' fall, it was announced through the Son of God himself: “The woman's seed”—<!-- Source: canvas 422, printed p. 398 --> which is Christ, the Son of God and Mary—“shall crush the serpent's head.” By this promise the holy fathers sustained themselves down to Abraham. [Genesis 3; Galatians 3.]
+**30.** For immediately in Paradise, after our first parents' fall, it was announced through the Son of God himself: “The woman's seed”—<!-- Source: canvas 422, printed p. 398 --> which is Christ, the Son of God and Mary—“shall crush the serpent's head.” By this promise the holy fathers sustained themselves down to Abraham. [Genesis 3; Galatians 1.][^xxiii-30]
 
 **31.** This promise was afterward renewed to Abraham, Isaac, and Jacob. Repeated many times through the prophets and illuminated by their preaching, it was preserved until Christ's advent. [Genesis 22, 26, 28.]
 
@@ -7182,7 +7214,7 @@ After disputing concerning the Law and falsely named counsels, we now propose fo
 
 **43.** Therefore the ungodly outside the commonwealth of Israel have no reason to accuse God's hidden and secret decree, since they perish through their own fault, having mocked both the Jews and God's worship together with them.
 
-**44.** Thus Cicero has no excuse. Devoted to a multitude of gods and their profane worship, he despised the Jews' God and with blasphemous mouth called their religion a barbarous superstition. [Cicero, in the oration *For Flaccus*.]
+**44.** Thus Cicero has no excuse. Devoted to a multitude of gods and their profane worship, he despised the Jews' God and with blasphemous mouth called their religion a barbarous superstition. [Cicero, in the oration *For Flaccus*.][^xxiii-44]
 
 **45.** Others also experienced the same just judgment of God, bewitched by a vain opinion of human wisdom so that they did not magnify God's wisdom among the people of Israel.
 
@@ -7216,11 +7248,17 @@ To him be praise and glory forever. Amen.
 
 [^xxiii-50]: The compact marginal references are transcribed as printed. The reference to learning from the Father is John 6:45, although the margin prints “John 5.” The scan confirms “1 Thessalonians 3”; its intended passage still requires collation.
 
+[^xxiii-30]: The margin on printed p. 398 reads “Galatians 1”; the identification of the promised seed with Christ is in Galatians 3:16. The printed reference is retained.
+
+[^xxiii-44]: Cicero, *For Flaccus* 28.67, uses the expression *barbarae superstitioni* (“barbarous superstition”). The surrounding assessment here is Andreae’s characterization of Cicero. Latin text: https://www.latin.it/autore/cicerone/orationes/pro_flacco/067.lat.
+
 # Disputation XXIV: On Justification
 
 <!-- Source: canvas 425, printed p. 401 -->
 
 1572\. Respondent: Master Polycarp Leyser of Winnenden.
+
+## Proposition I
 
 **1.** St. Paul does not contradict himself when he most strictly exhorts Timothy to charge his hearers and their teachers, set over the churches everywhere, before the Lord, *μὴ λογομαχεῖν*, not to pursue battles over words, and in turn admonishes him to preserve the *ὑποτύπωσιν*, that is, the form of sound words which he heard from the Apostle. [2 Timothy 2; 2 Timothy 1.]
 
@@ -7256,7 +7294,7 @@ To him be praise and glory forever. Amen.
 
 **16.** For the word *justification* occurs in Holy Scripture with a threefold meaning.
 
-**17.** Sometimes it signifies to be absolved from righteousness and pronounced righteous, a meaning frequently used by the Hebrews. Proverbs 17: “He that justifieth the wicked, and he that condemneth the just, even they both are abomination to the LORD.” [Proverbs 17.][^xxiv-17]
+**17.** Sometimes it signifies to be absolved from righteousness and pronounced righteous, a meaning frequently used by the Hebrews. Proverbs 17: “He that justifieth the wicked, and he that condemneth the just, each is abominable before God.” [Proverbs 17.][^xxiv-17]
 
 **18.** At other times *to be justified* signifies to be declared and demonstrated righteous. James 2: “But wilt thou know, O vain man, that faith without works is dead? Was not Abraham our father justified by works?” And 2 Timothy 3: “God was manifest in the flesh, justified in the Spirit,” that is, declared the Son of God through the sending of the Holy Spirit. [James 2; 2 Timothy 3.][^xxiv-18]
 
@@ -7268,7 +7306,7 @@ To him be praise and glory forever. Amen.
 
 **22.** Sometimes it signifies God's gratuitous gifts, with which Christians are adorned and differ from one another. Ephesians 4: “Unto every one of us is given grace according to the measure of the gift of Christ.” [Ephesians 4.]
 
-**23.** Next, it signifies God's gratuitous favor and mercy toward us unworthy sinners, by which he embraces the elect and faithful: “By grace ye are saved.” “Ye are not under the law, but under grace.” And: “Where sin abounded, grace did much more abound.” [Ephesians 2; Romans 6.]
+**23.** Next, it signifies God's gratuitous favor and mercy toward us unworthy sinners, by which he embraces the elect and faithful: “By grace ye are saved.” “Ye are not under the law, but under grace.” And: “Where sin abounded, there grace abounded.” [Ephesians 2; Romans 6.]
 
 **24.** In the doctrine of justification, the word *grace* is taken not for the Holy Spirit's gift, by which are understood the virtues with which the Lord has adorned his elect, but for God's most merciful will. By it, without any regard to our virtues, works, or merits—which are nothing—he freely receives believers into grace, forgives sins, and acknowledges them as his children, for the sake of Christ's obedience alone, rendered for us. [Romans 3; Galatians 2.]
 
@@ -7322,11 +7360,11 @@ To him be praise and glory forever. Amen.
 
 **49.** For sometimes it is ascribed to his person, sometimes to his obedience, and sometimes to his blood, and this in a diverse form of expression. [1 Corinthians 1; Romans 5; Ephesians 1.]
 
-[^xxiv-13]: The source prints “session 4, canon 13”; this reference requires collation. The translated wording is the source's report of the decree.
+[^xxiv-13]: The source prints “session 4, canon 13.” The passage is in session 4’s Decree on the Edition and Use of the Sacred Books, its opening paragraph, rather than a numbered canon 13. Andreae abbreviates the decree, omitting its introductory rationale and the clause about the Vulgate’s long ecclesiastical use. Latin text: https://catholon.com/council-text.html?council=19&document=trent-session-04&lang=en.
 
-[^xxiv-14]: The abbreviated book numeral is provisionally read as 2. The chapter references are retained as printed and require collation against Augustine.
+[^xxiv-14]: The abbreviated book numeral is read as 2. The two passages are Augustine, *On Christian Doctrine* II.14.21 and II.11.16, rather than the printed chapters 13 and 10. The first is adapted into indirect speech and stops before Augustine’s alternative of comparing several translators; the second omits his parenthetical reference to those he is instructing. Andreae’s form is retained. Latin text: https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_2_libro.htm.
 
-[^xxiv-17]: The source reads *a iustitia absolvi*, literally “to be absolved from righteousness,” although the intended forensic contrast suggests *ab iniustitia*, “from unrighteousness.” The anomalous printed reading is retained for collation.
+[^xxiv-17]: The source reads *a iustitia absolvi*, literally “to be absolved from righteousness,” although the intended forensic contrast suggests *ab iniustitia*, “from unrighteousness.” The anomalous reading, confirmed against the scan, is retained.
 
 [^xxiv-18]: The source twice prints “2 Timothy 3”; the quotation is 1 Timothy 3:16.
 
@@ -7424,15 +7462,17 @@ To him be praise and glory forever. Amen.
 
 [^xxiv-63]: The source prints “Romans 4”; the quotation is Romans 5:10.
 
-[^xxiv-79]: This preserves Andreae's attribution and claim. The authorship of the cited treatise and the accuracy of the characterization require bibliographical audit.
+[^xxiv-79]: Compare *De venerabili sacramento altaris*, chapter 1, which contrasts the offering on the cross for original debt with repeated altar offerings for daily offenses. The passage does not say ‘alone’; that restriction belongs to Andreae’s characterization. The consulted Corpus Thomisticum edition assigns the treatise to an unknown author rather than Aquinas. Andreae’s attribution and argument are retained. [Latin text](https://www.corpusthomisticum.org/xsa.html).
 
-[^xxiv-87]: The quotation is translated from Andreae's printed wording, including its reference to infirmity and indisposition; collation with the conciliar text remains pending.
+[^xxiv-87]: The quotation matches session 6, canon 13, including its reference to infirmity and indisposition, apart from word order and Andreae’s duplicated opening *quis*, rendered once. Latin text: https://www.domus-ecclesiae.de/magisterium/tridentinum.decretum-de-justificatione.html.
 
 [^xxiv-90]: The list's historical terminology is retained in full. “The day of the great Preparation” denotes Good Friday; the Palm Sunday donkey and wooden dove refer to ceremonial objects. The precise referents of the statue-raising and fire-and-water ceremonies require historical collation.
 
 # Disputation XXV: On Good Works
 
 1572\. Master Moses Pflacher, *Emēhaus.*[^xxv-respondent]
+
+## Proposition I
 
 **1.** Since our obedience—that is, the righteousness of a good conscience, or of works, which God strictly commands—must necessarily follow reconciliation, we judge that we shall do something worthwhile if, after the doctrine of justification lately examined, we briefly and clearly explain the true judgment concerning this part of Christian doctrine also, following the order which Master Philip Melanchthon observed in treating the commonplaces.
 
@@ -7452,7 +7492,7 @@ To him be praise and glory forever. Amen.
 
 **8.** For although Cicero lives honorably and deserves well of the whole human race in governing the commonwealth, and even understands that God is one eternal mind, the cause of good, as Plato defined him, nevertheless, because he does not know God's promises, he doubts whether he and others are heard and helped by him, especially in calamities. By this doubt he renders all his works useless before God and is plunged into horrible darkness. [Romans 14.]
 
-**9.** Christ preaches concerning this inward worship when he says: “The true worshippers shall worship the Father in spirit and in truth.” St. Paul calls it *λογικόν*, reasonable worship, in which the mind understands God, recognizes God's wrath, and again sustains itself by faith. This faith looks upon the Son of God and acknowledges that we are received by God for the sake of Christ the Mediator. [John 4; Romans 12.][^xxv-9]
+**9.** Christ preaches concerning this inward worship when he says: “The true worshippers shall worship the Father in spirit and in truth.” St. Paul calls it *λογικόν*, reasonable worship, in which the mind understands God, recognizes God's wrath, and again sustains itself by faith. This faith looks upon the Son of God and acknowledges that we are received by God for the sake of Christ the Mediator. [John 4; Romans 10.][^xxv-9]
 
 **10.** Although we confess that outward conduct can be governed by human diligence and powers, nevertheless inward obedience cannot be begun without knowledge of the Gospel and the help of the Holy Spirit, who arouses new movements in the heart agreeing with God's Law. Concerning this gift Zechariah preaches in most sweet words: “I will pour upon the house of David the spirit of grace and of supplications.” In these words he comprehended the chief acts of worship which are the fountains of all obedience: faith and invocation.
 
@@ -7494,7 +7534,7 @@ To him be praise and glory forever. Amen.
 
 **28.** But the latter seems to savor of Epicureanism and can be abused by profane men for every kind of wickedness, impiously crying out that they must therefore abstain from the pursuit of good works lest they be barred from access to the heavenly kingdom because of good works.
 
-**29.** Nor is there reason for the former party, bringing forward St. Paul's words, “With the mouth confession is made unto salvation,” to resolve obstinately to defend their position to the Church's offense, since the latter also seem to have the same Apostle's testimony for themselves. Elsewhere he writes and affirms that he counts all his works as refuse, *σκύβαλα*, and loss. [Romans 10; Philippians 3.]
+**29.** Nor is there reason for the former party, bringing forward St. Paul's words, “With the mouth confession is made unto salvation,” to resolve obstinately to defend their position to the Church's offense, since the latter also seem to have the same Apostle's testimony for themselves. Elsewhere he writes and affirms that he counts all his works as refuse, *σκυβάλοις*, and loss. [Romans 10; Philippians 3.]
 
 **30.** For the Apostle posits neither statement absolutely and simply, as the propositions mentioned above sound. First he affirms that with the heart we believe unto righteousness, that is, are justified by faith alone in Christ, who is also the sole cause of our salvation. He teaches that this salvation is joined with our confession. And, speaking very circumspectly to the Philippians concerning the loss of his works, he adds: “I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord: *for whom* I have counted all things loss, and do count them but refuse, that I may win Christ, and be found in him, not having mine own righteousness of the law, but that which is through the faith of Christ, the righteousness which is of God by faith.” [Romans 10; Philippians 3.][^xxv-30]
 
@@ -7502,7 +7542,7 @@ To him be praise and glory forever. Amen.
 
 **32.** Thus salutary peace and concord are restored to God's Church as regards this controversy; Christ's merit alone, purged of all human merits, is asserted; the Epicureans' clamors and profane thoughts are countered; and zeal for doing good is kindled and confirmed in all who truly believe.
 
-[^xxv-9]: The source's marginal Romans chapter is provisionally read as 12; the term *logikon* is in Romans 12:1.
+[^xxv-9]: The scan’s margin reads Romans 10; the term *logikon* is in Romans 12:1. The printed reference is retained.
 
 [^xxv-13]: The source has no repeated negative before “righteous ... because of their own worthiness.” The bracketed words make explicit the negation carried over from “by no means satisfy”; no independent affirmative claim of justification by works is intended in context.
 
@@ -7512,7 +7552,7 @@ To him be praise and glory forever. Amen.
 
 **33.** But the impiety of the Roman pontiffs must be condemned, by which, in imitation of the Gentiles, they enrolled certain persons among the saints after death because of <!-- Source: canvas 439, printed p. 415 --> supposed merits and holiness which the world admires.
 
-**34.** For just as among the Gentiles a law was anciently established that no one should be held a god among the Romans unless confirmed by the Senate's decree and judgment, so only those were held to be saints whom the Roman Antichrist judged worthy of this rank of honor. [Eusebius, *Ecclesiastical History*, book 2, chapter 2.]
+**34.** For just as among the Gentiles a law was anciently established that no one should be held a god among the Romans unless confirmed by the Senate's decree and judgment, so only those were held to be saints whom the Roman Antichrist judged worthy of this rank of honor. [Eusebius, *Ecclesiastical History*, book 2, chapter 2.][^xxv-34]
 
 **35.** But all who believe in Christ are truly holy and blessed, even while living in this world, as Christ says: “Blessed art thou, Simon Barjona.” And the Apostle Paul calls the Corinthians saints, and all the other faithful of Christ to whom he writes.
 
@@ -7534,9 +7574,13 @@ To him be praise and glory forever. Amen.
 
 **44.** Likewise we affirm that monks and nuns have the less holiness the more zealously they follow monastic rules such as are observed in all papal monasteries in our age. Devised by human will alone without God's Word and by no means in accord with faith, these rules are contrary to faith.
 
+[^xxv-34]: Eusebius, *Ecclesiastical History* II.2.2, reports the requirement of a senatorial vote and decree; II.2.5 also quotes Tertullian on it. The comparison with canonization is Andreae’s. Text: https://www.newadvent.org/fathers/250102.htm.
+
 # Disputation XXVI: On the Distinction between the Old and New Testaments
 
 1572\. Respondent: Master Philip Lutz of Stuttgart.[^xxvi-respondent]
+
+## Proposition I
 
 **1.** Although the Church has been one and perpetual from man's creation, and the promise was issued after Adam's fall, nevertheless the propagation of doctrine has differed in different polities.
 
@@ -7596,7 +7640,7 @@ To him be praise and glory forever. Amen.
 
 **27.** Finally, the knowledge of Christ was not so clear in the Old Testament, where the promises were somewhat more obscure, and Christ himself was foreshadowed by the type of the Mosaic ceremonies; and he was set before the Israelites while they were still as children under the elements of the world, as under guardians, until the appointed time.
 
-**28.** To this belongs what St. Paul writes, that the Law was a schoolmaster unto Christ, where by the term “Law” he includes the whole Old Testament. [Galatians 4.]
+**28.** To this belongs what St. Paul writes, that the Law was a schoolmaster unto Christ, where by the term “Law” he includes the whole Old Testament. [Galatians 4.][^xxvi-28]
 
 **29.** For the whole ordering of the Mosaic religion was nothing other than a schooling, in which the Jewish people was kept as an infant until the Church grew to maturity and, the fullness of the Gentiles having entered and the elements having been removed, attained the perfection of that doctrine which God willed to reveal to the whole world at the appointed time.
 
@@ -7608,7 +7652,7 @@ To him be praise and glory forever. Amen.
 
 **33.** Jeremiah speaks to this effect: “I spake not unto your fathers, nor commanded them in the day that I brought them out of the land of Egypt, concerning burnt offerings or sacrifices: but this thing commanded I them, saying, Obey my voice, and I will be your God, and ye shall be my people: and walk ye in all the ways that I have commanded you, that it may be well unto you.” [Jeremiah 7.]
 
-**34.** In the same sense the apostle called not only the moral Law but the whole Levitical worship the killing letter, openly testifying that its observance without Christ not only profits nothing but even does harm: “If ye be circumcised, Christ shall profit you nothing.” Again: “Christ is become of no effect unto you, whosoever of you are justified by the law.” [2 Corinthians 3; Galatians 5; ibid.]
+**34.** In the same sense the apostle called not only the moral Law but the whole Levitical worship the killing letter, openly testifying that its observance without Christ not only profits nothing but even does harm: “If ye be circumcised, Christ shall profit you nothing.” Again: “Ye are severed from Christ, ye who are justified by the law.” [2 Corinthians 3; Galatians 5; ibid.]
 
 **35.** Therefore those err greatly who think that in the Old Testament the people of Israel had promises only concerning the possession of Canaan, but not concerning eternal life.
 
@@ -7634,7 +7678,9 @@ To him be praise and glory forever. Amen.
 
 **45.** But because the laws of the Gentiles were more negligent in two matters, namely in punishing blasphemies and promiscuous lusts, for which the divine Law established the severest penalties, godly and wise governors must consider God's will concerning these offenses in the divine Law.
 
-[^xxvi-44]: The source prints *Solomonis*, “of Solomon.” This unusual comparison has been retained; a possible error for “Solon” requires collation.
+[^xxvi-44]: The source prints *Solomonis*, “of Solomon.” The scan confirms this unusual comparison, which is retained; “Solon” would suit the argument, but is not the printed reading.
+
+[^xxvi-28]: The printed margin reads Galatians 4; the schoolmaster expression is in Galatians 3:24, while the guardians and appointed time in proposition 27 recall Galatians 4:1–2.
 
 # Disputation XXVII: On the Church
 
@@ -7708,7 +7754,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **29.** Nor is what the whole assembly neglects imputed to each individual, since those who eat unworthily eat judgment to themselves alone, not to others. [1 Corinthians 11.]
 
-**30.** The error of the Donatists must also be sharply rebuked. They contend that neither the Gospel nor any sacrament is effectual if the minister's conduct is vicious. By this the truth of God's Word is called into doubt and our faith is utterly emptied.
+**30.** The error of the Donatists must also be sharply rebuked. They contended that neither the Gospel nor any sacrament is effectual if the minister's conduct is vicious. By this the truth of God's Word is called into doubt and our faith is utterly emptied.
 
 **31.** For since hearers cannot look into the hearts of the Church's ministers, they will have to remain perpetually in doubt about the power of the Word and sacraments.
 
@@ -7720,7 +7766,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **34.** Nevertheless, the exercise of the office itself is valid, even when hypocrites minister, provided that they sit in Moses' seat, that is, teach the doctrine delivered by God and lawfully observe the rites instituted by Christ.
 
-**35.** The comparison of Nazianzen is worthy of remembrance: the impression of a seal is the same whether it is engraved upon a gold ring or an iron one.
+**35.** The comparison of Nazianzen is worthy of remembrance: the impression of a seal is the same whether it is engraved upon a gold ring or an iron one.[^xxvii-35]
 
 **36.** While the Anabaptists in our age renew this heresy of the Donatists, boasting that they constitute a Church in which there are absolutely no wicked people, they have betrayed the spirit of falsehood by unspeakable lusts and sedition.
 
@@ -7738,9 +7784,9 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **43.** For since one place had been appointed for the sacred rites, and it was not lawful to offer elsewhere, so long as they themselves did what the Lord commanded, they were in no way defiled by what others did against the Lord in that same place, from which they were not free to depart.
 
-[^xxvii-21]: The scan has *λόγον οὐσιωμένον*, referring to the substantial Word; the earlier draft incorrectly split the second word into two adjectives and added “living.” The unusual Greek form is retained; its accentuation requires final collation.
+[^xxvii-21]: The scan has *λόγον οὐσιωμένον*, referring to the substantial Word; the earlier draft incorrectly split the second word into two adjectives and added “living.” The Greek form has been checked against the scan and is retained.
 
-**44.** But the situation of the New Testament is altogether different. Since neither the Church nor God's worship is bound to any place, the godly and faithful person ought to separate himself from a sacrilegious priest, to use Cyprian's words, even if that priest retains some part of his ministry intact. For a little leaven leavens the whole lump; through such association a fall into idolatry is easy, especially among the inexperienced; and the example of the godly, even in lawful things, seems to confirm the impiety of others in unlawful things, <!-- Source: canvas 450, printed p. 426 --> when both employ the services of the same ministers, the former in lawful things, the latter in unlawful things.
+**44.** But the situation of the New Testament is altogether different. Since neither the Church nor God's worship is bound to any place, the godly and faithful person ought to separate himself from a sacrilegious priest, to use Cyprian's words,[^xxvii-44] even if that priest retains some part of his ministry intact. For a little leaven leavens the whole lump; through such association a fall into idolatry is easy, especially among the inexperienced; and the example of the godly, even in lawful things, seems to confirm the impiety of others in unlawful things, <!-- Source: canvas 450, printed p. 426 --> when both employ the services of the same ministers, the former in lawful things, the latter in unlawful things.
 
 **45.** Although the power of God's Church is great, according to that saying of Christ, “If he neglect to hear the church, let him be unto thee as an heathen man and a publican,” nevertheless it is not absolute or unlimited, but bounded by the Lord's Word. [Matthew 18.]
 
@@ -7798,7 +7844,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **72.** Hence no interpretation ought to be received which, according to the apostle's saying, is not in proportion to our faith. [Romans 12.]
 
-**73.** For the gift of interpretation is a light which the Holy Spirit, the Teacher of truth, kindles in chosen vessels. He binds both the apostles themselves and the whole Church to Christ's delivered doctrine, according to that saying: “The Holy Ghost shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.” [John 16 and 15.]
+**73.** For the gift of interpretation is a light which the Holy Spirit, the Teacher of truth, kindles in chosen vessels. He binds both the apostles themselves and the whole Church to Christ's delivered doctrine, according to that saying: “The Holy Ghost shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.” [John 16 and 15.][^xxvii-73]
 
 **74.** Although we ought rightly to give thanks to God for this gift and for the vessels of the Holy Spirit adorned with it, nevertheless we must know that not only can those fall who formerly held right opinions, but even those who hold right opinions have some obscurity and their own stubble.
 
@@ -7827,11 +7873,17 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 [^xxvii-33]: The margin prints “Luke 19,” although the quotation is Luke 10:16.
 
+[^xxvii-44]: Compare Cyprian, Letter 67.3: the people should separate from a sinful prelate and not join in the sacrifices of a sacrilegious priest. Andreae adapts these expressions to his argument. Latin excerpt: https://www.katapi.org.uk/EarlyWriters/EarlyCWritersBySel.php?No=58.
+
+[^xxvii-73]: The printed references are retained; the quoted words are from John 14:26.
+
+[^xxvii-35]: Gregory of Nazianzus, *Oration 40: On Holy Baptism*, section 26, compares identical impressions made in wax by gold and iron signet rings. Andreae gives a concise paraphrase. Text: https://www.newadvent.org/fathers/310240.htm.
+
 # Disputation XXVIII: On the Ecclesiastical Ministry and Its Efficacy
 
 1588\. Respondent: Master Georg Schopp of Königsberg.[^xxviii-respondent]
 
-## Theses
+## Thesis I
 
 **1.** Although the gifts of God which the Lord has bestowed upon the human race are very many, indeed innumerable, nevertheless the ecclesiastical ministry is rightly numbered among the greatest.
 
@@ -7851,7 +7903,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **7.** As it is written: “Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine.” And again: “We beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you; and to esteem them very highly in love for their work's sake.” Of the apostles Christ says: “Ye are the salt of the earth.” Again: “Ye are the light of the world.” He says: “He that heareth you heareth me; and he that despiseth you despiseth me.” And Paul to Timothy: “In doing this thou shalt both save thyself, and them that hear thee.” For, as the same apostle testifies, the ministry of the Gospel is the ministry of the Spirit, of righteousness, and of life. [1 Timothy 5; 1 Thessalonians 3; Matthew 5; Luke 10; 1 Timothy 4.]
 
-**8.** Yet this will and power of the Church's ministers is not absolute, so that they can teach whatever they themselves wish and save whomever they themselves wish. Rather, it is bounded by God's Word and Spirit, according to that saying of Paul: “I will not dare to speak of any of those things which Christ hath not wrought by me.” And Christ: “It is not ye that speak, but the Spirit of your Father which speaketh in you.” [Romans 15; Matthew 10.]
+**8.** Yet this will and power of the Church's ministers is not absolute, so that they can teach whatever they themselves wish and save whomever they themselves wish. Rather, it is bounded by God's Word and Spirit, according to that saying of Paul: “I dare not speak of anything that Christ does not accomplish through me.” And Christ: “It is not ye that speak, but the Spirit of your Father which speaketh in you.” [Romans 15; Matthew 10.]
 
 **9.** The Lord has shown how great its necessity is not only by word but also by examples. For Cornelius is directed to Peter through an angel; and Paul too, before he came to the knowledge of himself and was incorporated into the Church, is sent by Christ himself to Ananias, from whom he was to receive the doctrine of salvation and Baptism. [Acts 10; ibid., 9.]
 
@@ -7871,7 +7923,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **17.** Now this calling belongs to God alone, who hires laborers for his vineyard and harvest, as it is written: “He ascended up on high, that he might give gifts unto men: some apostles, some prophets, some evangelists, some teachers, some pastors.” This he accomplishes in two ways. [Ephesians 4.]
 
-**18.** First, he ordained to this office in a special manner those chosen from their mother's womb and appointed to this charge, without a human calling intervening. Such was the calling and condition of the prophets and apostles, as it is written: “Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.” Again: “Paul, an apostle, not of men, neither by man, but by Jesus Christ,” etc. [Jeremiah 2; Galatians 1.]
+**18.** First, he ordained to this office in a special manner those chosen from their mother's womb and appointed to this charge, without a human calling intervening. Such was the calling and condition of the prophets and apostles, as it is written: “Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.” Again: “Paul, an apostle, not of men, neither by man, but by Jesus Christ,” etc. [Jeremiah 2; Galatians 1.][^xxviii-18]
 
 **19.** Furthermore, he also ordained others to this charge before they were formed in their mothers' wombs, <!-- Source: canvas 456, printed p. 432 --> but in such a way that, prepared through godly education and discipline and furnished and adorned with the necessary gifts of ability and learning, they are called through men in an orderly and lawful manner. Yet their calling is no less divine than the former, which was made neither from men nor through men, but immediately by God. Such was the calling of Timothy, Titus, and others whom the apostles placed over the churches.
 
@@ -7881,7 +7933,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **22.** Hence Cyprian testifies that it proceeds from divine authority that a priest should be designated in the presence of the people, before the eyes of all, and confirmed by public testimony. For it is of the greatest concern to the people to have suitable pastors and teachers from whom they may learn the true religion. [Book 1, Epistle 5.][^xxviii-22]
 
-**23.** But after various and dangerous disturbances had repeatedly arisen in such a *χειροτονία*, when the churches' ministers were elected and confirmed by the votes of the whole people—as ecclesiastical history testifies in describing Ambrose's election to the episcopate, who, while he was endeavoring with the weightiest reasoning to compose the people's minds and calm the disturbance, was elected bishop of the Milanese church by everyone's votes—this manner of election was also changed. [Ecclesiastical History, book 11, chapter 11; Tripartite History, book 7, chapter 8.]
+**23.** But after various and dangerous disturbances had repeatedly arisen in such a *χειροτονία*, when the churches' ministers were elected and confirmed by the votes of the whole people—as ecclesiastical history testifies in describing Ambrose's election to the episcopate, who, while he was endeavoring with the weightiest reasoning to compose the people's minds and calm the disturbance, was elected bishop of the Milanese church by everyone's votes—this manner of election was also changed. [Ecclesiastical History, book 11, chapter 11; Tripartite History, book 7, chapter 8.][^xxviii-23]
 
 **24.** Therefore, with the judgment and authority of the ecclesiastical order preserved, whose members can judge doctrine and the other gifts rightly and accurately better than others, the Church's power, or the votes of individuals, in electing ministers of the Word was entrusted, by the people's will, to a few who held right views concerning the ministry and thoroughly understood the Church's true and pure doctrine, and who represented the whole multitude. Those designated with their consent were regarded as duly elected; afterward, brought before the whole people, they were consecrated and confirmed by the laying on of the presbytery's hands and the Church's prayers.
 
@@ -7943,7 +7995,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **52.** Those who teach otherwise contradict the truth and manifestly fall into the heresy of the Donatists, who attributed part of the efficacy of the Word and sacraments to the personal worthiness of the minister of the Word.
 
-**53.** This error of the Donatists was condemned by the true Church more than a thousand years ago. As Augustine testifies, they unhappily disputed about communion alone and therefore wished to rebaptize the Catholics, saying that they did not possess what they gave; they were unwilling even to acknowledge them as brothers. [Augustine, Epistle 5 to Boniface; Augustine on Psalm 32.]
+**53.** This error of the Donatists was condemned by the true Church more than a thousand years ago. As Augustine testifies, they unhappily disputed about communion alone and therefore wished to rebaptize the Catholics, saying that the Catholics did not possess what the Donatists gave; they were unwilling even to acknowledge them as brothers. [Augustine, Epistle 5 to Boniface; Augustine on Psalm 32.][^xxviii-augustine-53]
 
 **54.** For just as they maintained that there was no true Church among them on account of dissoluteness of life, so they also contended that there was no true calling of ministers and no true sacraments among those who, in their opinion, stood outside the true Church.
 
@@ -7967,7 +8019,7 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 
 **64.** Thus Christ also teaches that the doctrine of the Law is to be heard from the Pharisees' mouth so long as they sat in Moses' seat, that is, proclaimed Moses' Law. Thus the Church held Baptism administered by heretics to be valid, although their calling is not regarded as lawful. [Matthew 23.]
 
-**65.** Thus in ecclesiastical history we read that boys were baptized by Athanasius on the seashore. But after it was learned that everything had been done according to the religious rite, Bishop Alexander, having consulted with a council of clergy and paying no regard to the fact that Athanasius as a boy was not in an ordinary calling, is reported rightly to have determined that Baptism must by no means be repeated for those upon whom water had been poured with the questions and answers complete. [Ecclesiastical History, book 10, chapter 14; Tripartite History, book 7, chapter 8.]
+**65.** Thus in ecclesiastical history we read that boys were baptized by Athanasius on the seashore. But after it was learned that everything had been done according to the religious rite, Bishop Alexander, having consulted with a council of clergy and paying no regard to the fact that Athanasius as a boy was not in an ordinary calling, is reported rightly to have determined that Baptism must by no means be repeated for those upon whom water had been poured with the questions and answers complete. [Ecclesiastical History, book 10, chapter 14; Tripartite History, book 7, chapter 8.][^xxviii-65]
 
 **66.** From all these things it is evident that, if Baptism depended even in the smallest part upon the minister's lawful calling, godly bishops <!-- Source: canvas 462, printed p. 438 --> and governors of the Church would never have held valid the Baptism administered by heretics—whose calling is admittedly unlawful, since it takes place outside the Church—or that administered by Athanasius in a boyhood game.
 
@@ -8041,6 +8093,12 @@ Thus far Luther's words.
 
 [^xxviii-22]: The marginal reference is book 1, epistle 5. The passage is found in [Cyprian, Epistle 67](https://www.katapi.org.uk/EarlyWriters/EarlyCWritersBySel.php?No=58), in the discussion of choosing a bishop in the presence of the people. The historical book-and-letter numbering is retained; its precise edition has not been identified.
 
+[^xxviii-18]: The printed Jeremiah 2 is retained; the quotation is Jeremiah 1:5.
+
+[^xxviii-23]: Ambrose’s election is recounted in Rufinus, [Church History XI.11](https://katholikon.org/rufinus/church-history/b11c11). The subsequent alteration of electoral procedure is Andreae’s inference, not a statement in that chapter.
+
+[^xxviii-65]: Compare Rufinus, [Church History X.14](https://katholikon.org/rufinus/church-history/b10c14). The clause concerning complete questions and answers closely follows Rufinus; Andreae adds the argument about ordinary calling. Rufinus continues that the customary priestly rites should be completed; Andreae does not reproduce that continuation.
+
 # Disputation XXIX: On the Right of Calling Ministers of the Church
 
 1580\. Respondent: Master Moses Pflacher of Kaufbeuren.
@@ -8049,7 +8107,7 @@ Thus far Luther's words.
 
 Since at this time the matter is disputed, and many raise the question to whom the right of calling ministers of the Church belongs, it seems worthwhile to inquire what must be known about it.
 
-## Theses
+## Thesis I
 
 **1.** Now it is undoubted and placed beyond all controversy that this right belongs properly and principally to God, the Author, Preserver, and Governor of the ecclesiastical ministry. [Jeremiah 23; Matthew 9; John 20; 1 Corinthians 12; Ephesians 4.]
 
@@ -8093,11 +8151,11 @@ Since at this time the matter is disputed, and many raise the question to whom t
 
 **21.** Therefore we affirm that the pastors, whom Paul calls both bishops and presbyters, have the chief role in this matter. [Acts 20; Titus 1.]
 
-**22.** For they are adorned with that distinguished and illustrious title *τῶν ἡγουμένων*, that is, “leaders,” because in ecclesiastical affairs they ought to go before the rest with their voice and counsel, and lead them, not be led by them, since the people is to be taught, not followed. [Hebrews 13.]
+**22.** For they are adorned with that distinguished and illustrious title *τῶν ἡγουμένων*, that is, “leaders,” because in ecclesiastical affairs they ought to go before the rest with their voice and counsel, and lead them, not be led by them, since the people is to be taught, not followed. [Hebrews 14.][^xxix-22]
 
 **23.** Hence, if anything requires deliberation, they themselves assemble first; and if anything is to be done, it is referred first to them, as may be seen in the Acts of the Apostles and ecclesiastical histories. [Acts 11; 15; 16; 20.]
 
-**24.** Therefore, if the *προβούλευμα*, preliminary deliberation, concerning matters to be done and decided in the Church belongs to the pastors and rulers of the Church, why should not the initial designation, examination, presentation, and nomination of persons to be called to ecclesiastical offices belong to them also? [Acts 1.]
+**24.** Therefore, if the *προβούλευμα*, preliminary deliberation, concerning matters to be done and decided in the Church belongs to the pastors and rulers of the Church, why should not the initial designation, examination, presentation, and nomination of persons to be called to ecclesiastical offices belong to them also? [Acts 16.]
 
 **25.** This right of theirs is confirmed by the example of the primitive Church, in which the apostles first brought forward the matter of the coming election of Matthias and set forward two, that is, designated them, and presented and nominated those designated to the whole assembly. [Acts 1.]
 
@@ -8182,15 +8240,18 @@ Since at this time the matter is disputed, and many raise the question to whom t
 
 [^xxix-49]: The scan prints *Arrianos*, “Arians.” The earlier draft silently rendered this “Aerians”; the printed name is restored. Whether Aerians were intended requires further collation.
 
+
+[^xxix-22]: The margin prints Hebrews 14; the designation occurs in Hebrews 13:7, 17, and 24.
+
 # Disputation XXX: On the Sacraments in General
 
 1573\. Respondent: Master Benedict Unger of Pforzheim.[^xxx-respondent]
 
 Since the other mark of the Church is the lawful use of the sacraments, we must inquire in order concerning their number and which are truly and properly called sacraments of the New Testament.
 
-## Theses
+## Thesis I
 
-**1.** Among the Latins, *sacramentum* is so called from *sacrum*, something sacred. Sometimes it signifies money deposited with a pontiff by two litigants, so that the one who prevailed in the pledged dispute would take away his own money intact, while the forfeited money would be claimed for the treasury. At other times it signifies whatever was done with the solemn sanction of an oath interposed. [Varro, On the Latin Language, book 4.]
+**1.** Among the Latins, *sacramentum* is so called from *sacrum*, something sacred. Sometimes it signifies money deposited with a pontiff by two litigants, so that the one who prevailed in the pledged dispute would take away his own money intact, while the forfeited money would be claimed for the treasury. At other times it signifies whatever was done with the solemn sanction of an oath interposed. [Varro, On the Latin Language, book 4.][^xxx-varro]
 
 **2.** Therefore, since the use of the word “sacrament” has a broad scope, ecclesiastical writers have not always used it in one and the same sense. [Augustine, City of God, book 10, chapter 5.]
 
@@ -8212,7 +8273,7 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **10.** And the breaking of bread by which Christ was recognized by the disciples going to Emmaus is likewise called a sacrament by Augustine.
 
-**11.** For whenever signs pertain to divine things, as the same St. Augustine testifies, they are called sacraments. [Augustine, Epistle 5 to Marcellinus.]
+**11.** For whenever signs pertain to divine things, as the same St. Augustine testifies, they are called sacraments. [Augustine, Epistle 5 to Marcellinus.][^xxx-marcellinus]
 
 **12.** Thus the ancient translator, whenever he wished to render the word μυστήριον (*mystērion*) in Latin, especially where divine things were treated, translated it “sacrament”: Ephesians: “That he might make known unto us the sacrament of his will.” Ephesians 3: “Because by revelation the sacrament was made known unto me.” Ephesians 5: “This sacrament is great: but I speak concerning Christ and the church.”
 
@@ -8224,11 +8285,11 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **16.** For just as it is not in the power of the Church or of any human being to establish new articles of faith, so it is not in any human being's power to institute sacraments.
 
-**17.** But in giving us spiritual things through bodily things, God thereby accommodates himself to our weakness. For if we were incorporeal, as Chrysostom says, he would give these things to us naked and incorporeal. [Homily 60 to the People.]
+**17.** But in giving us spiritual things through bodily things, God thereby accommodates himself to our weakness. For if we were incorporeal, as Chrysostom says, he would give these things to us naked and incorporeal. [Homily 60 to the People.][^xxx-chrysostom]
 
 **18.** Now a sacrament properly so called consists of an outward element and the word of promise, by which God promises us his grace and seals the remission of sins obtained by his blood.
 
-**19.** Hence St. Augustine calls the sacraments visible words, because in them God's Word is not only heard, but he willed to meet the weakness of our faith by depicting his will as though in pictures. [On John, Homily 80; Against Faustus, book 19.]
+**19.** Hence St. Augustine calls the sacraments visible words, because in them God's Word is not only heard, but he willed to meet the weakness of our faith by depicting his will as though in pictures. [On John, Homily 80; Against Faustus, book 19.][^xxx-visible-words]
 
 <!-- Source: canvas 473, printed p. 449 -->
 
@@ -8238,7 +8299,7 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **22.** But by God's Word we understand not the pronouncing of a few words, but the full and entire institution, by which the divine will and ordinance is fulfilled.
 
-**23.** Thus St. Augustine's words must be understood: “Let the Word be added to the element, and it becomes a sacrament.” [Augustine, Homily 13 on John.]
+**23.** Thus St. Augustine's words must be understood: “Let the Word be added to the element, and it shall become a sacrament.” [Augustine, Homily 13 on John.][^xxx-23]
 
 **24.** Therefore careful attention must be paid to what Christ did, what he commanded us to do, what the apostles followed, and what the earliest Church observed.
 
@@ -8258,7 +8319,7 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **32.** For the substance of the sacraments of the New Testament rests not upon the recipient's worthiness and faith but upon the word of Christ who instituted them, who is the body and truth of all the sacraments of the New Testament, truly present in the sacraments, <!-- Source: canvas 474, printed p. 450 --> who also, being present, works all things in believers.
 
-**33.** Therefore, although faith is necessarily required to receive the fruit of the sacraments—according to that saying of Augustine, “For whence has water so great a power that it touches the body and washes the heart, unless the Word effects it, not because it is spoken but because it is believed? For even in the Word itself the passing sound is one thing, the abiding power another”—nevertheless the substance of the sacraments is founded in no way upon the recipient's faith, but upon the divine institution alone. Their truth stands even if people do not obtain their fruit, according to that saying: “God alone is true, every man a liar”; he “cannot deny himself.” [Augustine, Homily 13 on John; Romans 3; 2 Timothy 2.]
+**33.** Therefore, although faith is necessarily required to receive the fruit of the sacraments—according to that saying of Augustine, “For whence has water so great a power that it touches the body and washes the heart, unless the Word effects it, not because it is spoken but because it is believed? For even in the Word itself the passing sound is one thing, the abiding power another”—nevertheless the substance of the sacraments is founded in no way upon the recipient's faith, but upon the divine institution alone. Their truth stands even if people do not obtain their fruit, according to that saying: “God alone is true, every man a liar”; he “cannot deny himself.” [Augustine, Homily 13 on John; Romans 3; 2 Timothy 2.][^xxx-33]
 
 **34.** But since there is a union of sign and thing signified in the sacraments, which with the great agreement of all ecclesiastical writers they call sacramental, this too must be explained in such a way that neither a sacrilegious separation is made nor a workshop of idolatry established.
 
@@ -8266,7 +8327,7 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **36.** But those who do not retain the lawful use of the sacraments and nevertheless bind the thing of the sacrament to the signs pass into the camp of magicians and enchanters, attributing to the recitation of words the power which must be ascribed to Christ's institution alone.
 
-**37.** Now there are only two sacraments of the New Testament properly so called, according to that saying of Augustine: “Since the Lord's resurrection, the Lord himself and apostolic discipline have handed down a few signs in place of many, very easy to perform, most august in meaning, most chaste in observance, such as Baptism and the celebration of the Lord's body and blood.” [Augustine, On Christian Doctrine, book 3, chapter 9.]
+**37.** Now there are only two sacraments of the New Testament properly so called, according to that saying of Augustine: “Since the Lord's resurrection, the Lord himself and apostolic discipline have handed down a few signs in place of many, very easy to perform, most august in meaning, most chaste in observance, such as Baptism and the celebration of the Lord's body and blood.” [Augustine, On Christian Doctrine, book 3, chapter 9.][^xxx-37]
 
 **38.** Although the sacraments have many ends, nevertheless this principal end must be preferred far above all others: they are signs of God's will toward us, by which God testifies most effectually concerning his will.
 
@@ -8292,11 +8353,18 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **49.** For although Christ is the same outside the sacraments and in the sacraments, nevertheless the κοινωνία (*koinōnia*), communion, of him and of his benefits in the use of the sacraments differs from that outside it. Defined in differing ways by Christ's Word, it is also conferred upon us in diverse ways, not in one and the same manner.
 
+
+[^xxx-23]: Compare Augustine, [Tractate 80.3 on John](https://www.augustinus.it/latino/commento_vsg/omelia_080_testo.htm), rather than the printed Homily 13. Andreae changes the indicative wording to an exhortation and future; his wording is retained. The visible-word description in thesis 19 also occurs here.
+
+[^xxx-33]: The quotation is found in Augustine, Tractate 80.3 on John (linked above), not the printed Homily 13. Andreae adds the introductory connective but otherwise closely follows this excerpt.
+
+[^xxx-37]: Compare Augustine, [On Christian Doctrine III.9.13](https://www.augustinus.it/latino/dottrina_cristiana/dottrina_cristiana_3_libro.htm). Andreae condenses the opening, explicitly supplies signs, and shortens the reference to the sacrament of Baptism. The introductory assertion that there are only two is Andreae’s.
+
 # Disputation XXXI: On Baptism
 
 1573\. Respondent: Master Johannes Pappus of Lindau.
 
-## Propositions
+## Proposition I
 
 **1.** Since the sacraments in general were treated in the preceding disputation, and we are to dispute concerning each individually in order, we shall now treat Baptism, which holds first place among them all.
 
@@ -8378,7 +8446,7 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **38.** And people would have to be perpetually withheld from Baptism by ministers, since they cannot see who are true believers; or they would have to be baptized with doubtful faith.
 
-**39.** “It does not matter,” says Augustine, “when the integrity of the sacrament is in question, what the person receiving the sacrament believes or with what kind of faith he is imbued. It certainly matters very greatly, but for the way of salvation, not for the question of the sacrament.” [Against the Donatists, book 3, chapter 14.]
+**39.** “It does not matter,” says Augustine, “when the integrity of the sacrament is in question, what the person receiving the sacrament believes or with what kind of faith he is imbued. It certainly matters very greatly, but for the way of salvation, not for the question of the sacrament.” [Against the Donatists, book 3, chapter 14.][^xxxi-39]
 
 <!-- Source: canvas 480, printed p. 456 -->
 
@@ -8388,13 +8456,13 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **42.** Sponsors who answer and promise in the infant's place in Baptism do not belong to Baptism's substance, but remind the Church of Christ's promise, who pledged himself on behalf of infants unable to speak because of their age when he said: “Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of heaven.” [Mark 10.]
 
-**43.** But since they have voluntarily bound themselves to godly, holy, and faithful instruction, let them consider that they render worship most pleasing to God if they take care that infants bereft of their parents are instructed in the true faith and guarded by holy discipline. [On Consecration, Distinction 4, chapter *Vos ante*.]
+**43.** But since they have voluntarily bound themselves to godly, holy, and faithful instruction, let them consider that they render worship most pleasing to God if they take care that infants bereft of their parents are instructed in the true faith and guarded by holy discipline. [On Consecration, Distinction 4, chapter *Vos ante*.][^xxxi-43]
 
 **44.** Those who think that the form of Baptism prescribed by Christ can be changed after the apostles' example, whom we read to have baptized in Jesus' name, are ignorant of the true and genuine sense of the evangelist's words. [Acts 2.]
 
 **45.** For when we read that people were baptized or were to be baptized in Jesus' name, the evangelist wished nothing else to be understood than what the apostle writes: “As many of us as were baptized into Jesus Christ were baptized into his death.” In this respect we are baptized neither in the Father's name nor in the Holy Spirit's, since only the Son of God the Father died for our salvation, not the Father or the Holy Spirit. [Romans 6.]
 
-**46.** But let us know that it makes no difference whether we are sprinkled with water or immersed, and whether once or three times, since no express word concerning this matter exists, and within one faith differing custom does no harm to the holy Church. [Gregory to Bishop Leander; Distinction 4.]
+**46.** But let us know that it makes no difference whether we are sprinkled with water or immersed, and whether once or three times, since no express word concerning this matter exists, and within one faith differing custom does no harm to the holy Church. [Gregory to Bishop Leander; Distinction 4.][^xxxi-46]
 
 **47.** Although the ministry of baptizing belongs to the ministers to whom the ministry of the Word has been entrusted, nevertheless, since the sacraments have been given to the Church, which is mistress and which ministers ought to serve rather than rule, just as in a case of necessity anyone who can do so from God's Word is free to teach and console, so everyone is permitted to baptize without distinction of sex.
 
@@ -8424,13 +8492,13 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 [^xxxi-36]: The source's unusual application of “justify wisdom through her children” is retained without substituting a more expected argument.
 
-[^xxxi-41]: The compact marginal citation reads provisionally *de unico Baptismo l. 6*; its title and numbering require collation.
+[^xxxi-41]: The margin prints *de unico Baptismo l. 6*. The first quotation is found instead in Augustine, [On Baptism against the Donatists III.10.15](https://www.augustinus.it/latino/sul_battesimo/sul_battesimo_3_libro.htm), with a changed opening connective and minor grammatical adaptation. The printed book number is retained. The second quotation corresponds to [Tractate 5.6 on John](https://www.augustinus.it/latino/commento_vsg/omelia_005_testo.htm), rather than the printed Tractate 6; Andreae slightly recasts its wording.
 
 **59.** But the most pernicious error of all, and intolerable in God's Church, is that of the Anabaptists, who keep newborn infants from Baptism and teach that those who received Baptism in infancy must renounce it <!-- Source: canvas 482, printed p. 458 --> and be baptized again.
 
 **60.** For since Baptism is the washing of regeneration and renewal in the Holy Spirit, infants conceived and born in sins, flesh of flesh, need this benefit no less than adults. Christ affirms that it is administered through water and the Spirit, that is, through Baptism. [Psalm 51; John 3.]
 
-**61.** Therefore this is not a new thing recently introduced by human authority, but, as St. Augustine testifies, it has been practiced in the Church ever since the apostles' times. [Augustine, On Baptism against the Donatists, book 4, chapter 23.]
+**61.** Therefore this is not a new thing recently introduced by human authority, but, as St. Augustine testifies, it has been practiced in the Church ever since the apostles' times. [Augustine, On Baptism against the Donatists, book 4, chapter 23.][^xxxi-61]
 
 **62.** Nor is it an obstacle that they appear incapable of receiving instruction and cannot answer and promise for themselves, as is customary in covenants.
 
@@ -8458,9 +8526,17 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **74.** But godly parents must take diligent and solicitous care lest sin be committed in this matter through our fault.
 
-[^xxxi-66]: The source prints the double negative *negant … nullam esse*, literally “deny … that there is no.” This reverses the expected sense in context. It is retained here and requires source collation rather than silent correction.
+[^xxxi-66]: The 1593 scan confirms the double negative *negant … nullam esse*, literally “deny … that there is no.” This reverses the expected sense in context. The printed wording is retained rather than silently corrected.
 
 [^xxxi-72-73]: The source places Luke 17 beside proposition 72 and Genesis 12 beside 73. The printed placement and chapter numbers are retained for collation.
+
+[^xxxi-39]: Compare Augustine, [On Baptism against the Donatists III.14.19](https://www.augustinus.it/latino/sul_battesimo/sul_battesimo_3_libro.htm). Andreae abbreviates the opening reference to the sacrament’s integrity and holiness and slightly recasts the concluding contrast; his version is translated here.
+
+[^xxxi-61]: Augustine discusses the Church’s inherited practice of infant Baptism in [On Baptism IV.23.30](https://www.augustinus.it/latino/sul_battesimo/sul_battesimo_4_libro.htm); the explicit inference to apostolic authority follows in IV.24.31. Andreae summarizes the argument.
+
+[^xxxi-43]: The canon is Gratian, [On Consecration, Distinction 4, chapter 105](https://reader.lombardpress.org/text/gratiandecretum/gd-p3d4), instructing sponsors to teach and admonish their godchildren. Andreae applies it particularly to children bereft of parents; the canon itself is not limited to orphans.
+
+[^xxxi-46]: Compare Gratian, [On Consecration, Distinction 4, chapter 80](https://reader.lombardpress.org/text/gratiandecretum/gd-p3d4), transmitting Gregory’s letter to Leander on single or triple immersion. Andreae’s final clause closely follows it. The preceding extension to sprinkling and assertion about the absence of an express command are Andreae’s formulation.
 
 # Disputation XXXII: Another Disputation on Baptism
 
@@ -8470,7 +8546,7 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 Since it has been discovered that very many labor under the error of thinking that the Zwinglians and Calvinists disagree with us in only one article of the Christian religion, namely concerning the Lord's Supper, it has seemed fitting to examine their errors concerning Baptism also in a brief disputation, so that studious youth may understand that in this part of doctrine they profess and propagate more errors, and errors more hideous and intolerable in God's Church.
 
-## Theses
+## Thesis I
 
 **1.** It is evident from the Lord's Word that Baptism, the other sacrament instituted by Christ, is a washing of regeneration and renewal in the Holy Spirit, in which those born again through water and the Spirit are adopted as God's children and sealed unto the eternal inheritance. As it is written: “Christ loved his church, and gave himself for it; that he might sanctify it, cleansing it with the washing of water by the word.” Again: “According to his mercy he <!-- Source: canvas 484, printed p. 460 --> saved us, by the washing of regeneration, and renewing of the Holy Ghost.” [Ephesians 5; Titus 3.]
 
@@ -8532,7 +8608,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **27.** Hence St. Paul wrote to the Galatians: “As many of you as have been baptized have put on Christ.” [Galatians 3.]
 
-**28.** For although hypocrites do not obtain the fruit of regeneration and renewal, nevertheless they have not been sprinkled with bare water without the Holy Spirit, in whose name they have been baptized into Christ's death. For human unbelief does not nullify God's truth and faithfulness. [Romans 5; Psalm 115.]
+**28.** For although hypocrites do not obtain the fruit of regeneration and renewal, nevertheless they have not been sprinkled with bare water without the Holy Spirit, in whose name they have been baptized into Christ's death. For human unbelief does not nullify God's truth and faithfulness. [Romans 5; Psalm 115.][^xxxii-28]
 
 **29.** But that they are deprived of the fruit is not the fault of the Holy Spirit or of Christ, who are present with the water in the Baptism of ungodly people no less than of godly people, in whose name they are baptized. Rather, it is their own fault, who through their unbelief and impiety do not receive but reject the offered grace of the Holy Spirit.
 
@@ -8652,7 +8728,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **87.** From this even those moderately instructed readily understand that the Baptism which they received in infancy is of absolutely no use to troubled consciences if this doctrine of the Calvinists is judged true.
 
-**88.** Hence also there is no doubt that, unless God mercifully averts it, horrible Epicureanism will follow, the πρόδρομος (*prodromos*), forerunner, of the Son of Man's coming to judgment. Through it, with the power and efficacy not only of this sacrament but also of the whole ecclesiastical ministry diminished, this perverse doctrine will loose the reins of every desire.
+**88.** Hence also there is no doubt that, unless God mercifully averts it, horrible Epicureanism will follow, the πρόδρομον (*prodromon*), forerunner, of the Son of Man's coming to judgment. Through it, with the power and efficacy not only of this sacrament but also of the whole ecclesiastical ministry diminished, this perverse doctrine will loose the reins of every desire.
 
 **89.** For whoever is persuaded that, if he has not been ordained and created for eternal life, he will never attain God's grace even if he is baptized a thousand times, but conversely, if he has been ordained to eternal life, he will never lose the Holy Spirit, faith, and God's grace although he rushes into horrible sins, cannot but come to despise not only the sacrament of Baptism but also the whole ecclesiastical ministry, and plunge into every crime or into despair.
 
@@ -8660,11 +8736,14 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **90.** Since the Calvinists teach and stubbornly assert all these things, even if they professed no other error, they would have to be excluded from the fellowship of Christians on account of these hideous errors alone.
 
+
+[^xxxii-28]: The printed Romans 5 is retained; the statement about unbelief and God’s faithfulness corresponds to Romans 3:3–4. Psalm 115 is numbered according to the Vulgate (Psalm 116 in the Hebrew numbering).
+
 # Disputation XXXIII: On the Sacrament of the Lord's Supper
 
 1574\. Respondent: Master Johann Lang of Memmingen.
 
-## Theses
+## Thesis I
 
 **1.** Since in our age there are not a few, and very diverse, opinions concerning the sacrament of the Lord's Supper, which the papists place third among the sacraments, it seems at this time a matter most worthy of investigation and very necessary to inquire what the eternal truth is and what the immutable will expressed in the words of Christ's testament is.
 
@@ -8672,7 +8751,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **3.** Now the Lord's Supper is a sacrament instituted by Christ, in which Christ's body and blood are truly and substantially present with bread and wine consecrated by the Lord's Word, and are distributed to all who eat in it.
 
-**4.** Therefore the Eucharist consists of two things, to use Irenaeus's words: an earthly thing, bread and wine; and a heavenly thing, Christ's body and blood. [Irenaeus, book 4, chapter 34.]
+**4.** Therefore the Eucharist consists of two things, to use Irenaeus's words: an earthly thing, bread and wine; and a heavenly thing, Christ's body and blood. [Irenaeus, book 4, chapter 34.][^xxxiii-irenaeus]
 
 **5.** These are sacramentally joined by the Lord's Word, according to that saying of the apostle: “The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?” [1 Corinthians 10.]
 
@@ -8684,7 +8763,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **8.** Hence it is evident that the unity of faith is by no means violated by differing customs of churches: some customarily consecrate as often as wine is poured into the cup, while others are content with one solemn recitation of the consecration in a language known to the people, so that all communicants may understand that what is distributed is not ordinary bread, but bread consecrated by the Lord's Word, and therefore with it Christ's true body.
 
-**9.** For man does not make the sacrament; Christ's institution does. His Word is perpetually effectual; since through it what did not exist began to exist, how much more can things which existed continue to exist and be changed into something else, so that what was bread before consecration is now Christ's body after consecration. [Ambrose, On the Sacraments.]
+**9.** For man does not make the sacrament; Christ's institution does. His Word is perpetually effectual; since through it what did not exist began to exist, how much more can things which existed continue to exist and be changed into something else, so that what was bread before consecration is now Christ's body after consecration. [Ambrose, On the Sacraments.][^xxxiii-ambrose]
 
 **10.** But when ecclesiastical writers say that bread is changed into Christ's body, this must be understood soberly.
 
@@ -8698,7 +8777,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **15.** But as regards the customary terms “substantially,” “really,” “corporeally,” “essentially,” and “naturally,” which ecclesiastical writers both ancient and recent have used, we do not employ them in the sense in which those inexperienced in these disputes, or slanderers, understand them.
 
-**16.** For by these terms we do not express the mode of Christ's body insofar as it is a body, by which it is circumscribed and, to use Augustine's words, is in heaven according to the mode of a true body, which, when he walked on earth, was circumscribed by physical place.
+**16.** For by these terms we do not express the mode of Christ's body insofar as it is a body, by which it is circumscribed and, to use Augustine's words, is in heaven according to the mode of a true body, which, when he walked on earth, was circumscribed by physical place.[^xxxiii-augustine]
 
 <!-- Source: canvas 495, printed p. 471 -->
 
@@ -8720,7 +8799,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **25.** For to give life belongs to God alone. Christ's flesh has become a participant in his majesty not in words alone, but truly and really, so that Christ's flesh not only lives, like the flesh of other saints, but also really gives life. Thus it is the food of life which is really distributed in this mystery.
 
-**26.** Therefore, just as animate bodies differ from inanimate bodies <!-- Source: canvas 496, printed p. 472 --> not with respect to body, but because of the soul, whence they are called animate, and have properties different from those of inanimate bodies, so also Christ's deified body, to speak with Nazianzen, differs from the animate bodies of all the saints, and has properties far different from those of the saints' bodies.
+**26.** Therefore, just as animate bodies differ from inanimate bodies <!-- Source: canvas 496, printed p. 472 --> not with respect to body, but because of the soul, whence they are called animate, and have properties different from those of inanimate bodies, so also Christ's deified body, to speak with Nazianzen, differs from the animate bodies of all the saints, and has properties far different from those of the saints' bodies.[^xxxiii-nazianzen]
 
 **27.** For Christ's body, or his entire human nature, has become the life-giving God's own, assumed into one person by the Son of God and truly and really exalted to the right hand of God's power, omnipotence, and majesty. Hence it has become life-giving and possesses the majesty of omnipresence, which the flesh of no holy man possesses.
 
@@ -8730,7 +8809,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **30.** For the properties of the divine majesty are not attributed to Christ's body in such a way that Christ's flesh or humanity has them in common with the divinity only verbally and not at all really.
 
-**31.** For although the human nature cannot be constituted the subject of the divine properties, in which respect it is not capable of them, nevertheless, since it has the λόγος (Logos) personally united to itself, it also has the whole fullness of divinity communicated to itself, as the apostle testifies: “In him dwelleth all the fulness of the Godhead bodily,” that is, as in his own body. [Colossians 2.]
+**31.** For although the human nature cannot be constituted the subject of the divine properties, in which respect it is not capable of them, nevertheless, since it has the λόγον (Logos) personally united to itself, it also has the whole fullness of divinity communicated to itself, as the apostle testifies: “In him dwelleth all the fulness of the Godhead bodily,” that is, as in his own body. [Colossians 2.]
 
 **32.** Hence it follows that not merely the λόγος (Logos), or the divinity alone, is present and works all things, but Christ, the Son of God and of man, because he does all things with the assumed humanity and through it, and nothing without it.
 
@@ -8740,7 +8819,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 <!-- Source: canvas 497, printed p. 473 -->
 
-**35.** For whatever is attributed to Christ according to his human nature above the common condition of the other saints is all on account of the mystery of the union, by which the human nature has truly and really come into κοινωνία (*koinōnia*), participation, in the whole divine majesty and all its power.
+**35.** For whatever is attributed to Christ according to his human nature above the common condition of the other saints is all on account of the mystery of the union, by which the human nature has truly and really come into κοινωνίαν (*koinōnian*), participation, in the whole divine majesty and all its power.
 
 **36.** Hence Jesus Christ's blood cleanses us from every sin; hence his flesh is truly food; hence his blood is truly drink; hence the truth of his promises: “I am with you unto the end of the world.” [1 John 1; John 6; Matthew 2.][^xxxiii-36]
 
@@ -8946,7 +9025,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 1584\. Respondent: M. Eberhard Bidenbach.
 
-## Theses
+## Thesis I
 
 **1.** Since from the beginning of the unhappy controversy concerning the Lord's Supper the Zwinglians employed chiefly two foundations, like a brazen wall, to establish their error—namely, the articles of the Apostles' Creed concerning Christ's ascension into heaven and his sitting at God's right hand, and Christ's saying in John 6, “The flesh profiteth nothing,” etc.—and since the explanation of the articles of the Creed has now been presented several times and the openly false Zwinglian interpretation often refuted, we trust that we shall do something worthwhile if the true and genuine meaning also of Christ's words, “The flesh profiteth nothing,” is accurately explained and vindicated from Zwinglian and Calvinian corruption by a public disputation.
 
@@ -8966,7 +9045,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **8.** Therefore the word “how” does not inquire concerning the manner in which something is to be done or has been done, but simply denies, and accuses Christ's discourse concerning himself of falsehood.
 
-**9.** This meaning of the word is customary in Scripture. Matthew 23: “Ye generation of vipers, how can ye escape the damnation of hell?” That is, you will by no means escape. Likewise, Matthew 12: “If Satan cast out Satan, how shall then his kingdom stand?” That is, it can in no way stand. Likewise, in John 12 the Jews say: “We have heard that Christ abideth for ever: and how sayest thou, The Son of man must be lifted up?” That is, you are not speaking the truth. Mark 4: “How then will ye know all parables?” That is, you will not understand.
+**9.** This meaning of the word is customary in Scripture. Matthew 23: “Ye generation of vipers, how can ye escape the damnation of hell?” That is, you will by no means escape. Likewise, Matthew 12: “If Satan cast out Satan, how shall then his kingdom stand?” That is, it can in no way stand. Likewise, in John 12 the Jews say: “We have heard that the Messiah must abide for ever: and how sayest thou, The Son of man must be lifted up?” That is, you are not speaking the truth. Mark 4: “How then will ye know all parables?” That is, you will not understand.
 
 **10.** From this it is by no means obscure, but plain, that the Jews did not ask about the manner in which Christ had descended from heaven, for they simply did not believe this. Rather, since they openly condemned as false what he had said, “I am the bread which came down from heaven,” the issue of the Jews' conversation with Christ was whether he had descended from heaven, not how he had descended; whether he was heavenly bread, the bread of life, or life-giving bread, not how he was so.
 
@@ -8992,7 +9071,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **20.** The Capernaumites understood this figurative discourse of Christ concerning the eating of his flesh carnally, as though he were commending to his disciples the butchery of his flesh, and thus a crime, or teaching an impossible thing.
 
-**21.** Refuting this, Christ confirms the truth of his doctrine with seven express assertions, saying: (1) “Verily, verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.” (2) “Whoso eateth my flesh, and drinketh my blood, hath eternal life; and I will raise him up at the last day.” (3) “For my flesh is meat indeed, and my blood is drink indeed.” (4) “He that eateth my flesh, and drinketh my blood, dwelleth in me, and I in him.” (5) “As the living Father hath sent me, and I live by the Father: so he that eateth me, even he liveth by me.” (6) <!-- Source: canvas 509, printed p. 485 --> “This is that bread which came down from heaven.” (7) “Not as your fathers did eat manna, and are dead: he that eateth of this bread shall live for ever.”
+**21.** Refuting this, Christ confirms the truth of his doctrine with seven express assertions, saying: (1) “Verily, verily, I say unto you, Except ye eat the flesh of the Son of man, and drink his blood, ye shall have no life in you.” (2) “Whoso eateth my flesh, and drinketh my blood, hath eternal life; and I will raise him up at the last day.” (3) “For my flesh is meat indeed, and my blood is drink indeed.” (4) “He that eateth my flesh, and drinketh my blood, dwelleth in me, and I in him.” (5) “As the living Father hath sent me, and I live by the Father: so he that eateth me, even he liveth by me.” (6) <!-- Source: canvas 509, printed p. 485 --> “This is that bread which came down from heaven.” (7) “Not as your fathers did eat manna, and are dead: he that eateth of this bread shall live for ever.”
 
 **22.** These assertions manifestly teach that the truth of Christ's doctrine concerning the heavenly bread and his flesh is being inculcated, not that the manner of eating it is being discussed.
 
@@ -9128,7 +9207,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **82.** Therefore both the papists and the Zwinglians and Calvinists act wrongly in referring what Christ said in John 6 concerning the heavenly bread and its eating <!-- Source: canvas 516, printed p. 492 --> to the bread of the Eucharist and the eating commanded in the words of the testament.
 
-**83.** For if the papists contend that Christ's words must be understood as spoken of the Eucharist, they cut their own throats and openly accuse and convict themselves of sacrilege, because they forbid the laity the use of the cup contrary to Christ's express Word. For he expressly says in John 6: “Except ye eat the flesh of the Son of man, and drink his blood, ye have no life in you.”
+**83.** For if the papists contend that Christ's words must be understood as spoken of the Eucharist, they cut their own throats and openly accuse and convict themselves of sacrilege, because they forbid the laity the use of the cup contrary to Christ's express Word. For he expressly says in John 6: “Except ye eat the flesh of the Son of man, and drink his blood, ye shall have no life in you.”
 
 **84.** But by abusing this discourse the Zwinglians and Calvinists vitiate and corrupt the genuine meaning of the words of Christ's testament. They have adapted it to the Lord's Supper in such a way as to persuade the inexperienced that no other eating of Christ's flesh is commanded in the Supper than that commended in John 6. In this they greatly err, as a comparison of the two passages manifestly teaches. [In the Orthodox Consensus, fol. 20b; fol. 12a.]
 
@@ -9200,7 +9279,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **117.** From this also those statements in the writings of the orthodox fathers concerning the eating of the unworthy which appear to conflict can easily be reconciled. For sometimes they affirm that the ungodly truly eat Christ's flesh, but sometimes deny it.
 
-**118.** For if they discuss the eating of Christ's body according to John, chapter 6, they rightly exclude all the ungodly from the true eating of it. Nor does anyone truly eat Christ's body unless he is a living member of Christ's body, since eating in that passage is nothing other than embracing Christ by true faith, which all the ungodly lack.
+**118.** For if they discuss the eating of Christ's body according to John, chapter 6, they rightly exclude all the ungodly from the true eating of it. Nor, they say, does anyone truly eat Christ's body unless he is a living member of Christ's body, since eating in that passage is nothing other than embracing Christ by true faith, which all the ungodly lack.
 
 <!-- Source: canvas 520, printed p. 496 -->
 
@@ -9266,7 +9345,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **145.** For when Christ offered bread to the disciples, he did not say, “Take, eat; this is my spirit, which alone gives life, for my flesh profits nothing.” Rather, he said: “This is my body, which is given for you.”
 
-**146.** This body is truly food because it is God's body, not only living but also life-giving, a partaker of the power of giving life which is proper to God himself, through which spirit works life.
+**146.** This body is truly food because it is God's body, not only living but also life-giving, a partaker of the power of giving life which is proper to God himself; through this body spirit works life.
 
 **147.** This he not only promises in the Word, but also truly and really imparts in the outward symbol to all who use the sacrament.
 
@@ -9612,7 +9691,7 @@ A little later, fol. 281B:
 
 **78.** But let the express testimonies of Scripture suffice for our faith, which openly attribute this majesty to Christ according to his human nature.
 
-**79.** These admit no Zwinglian or Calvinian ἀλλοίωσις (*alloiōsis*), or interchange of names, by which one nature is taken for the other. This is not merely a human invention but a diabolical fiction, by which Christ's humanity is not only stripped of its majesty and deposed from God's right hand, but the hypostatic union also is openly dissolved and removed.
+**79.** These admit no Zwinglian or Calvinian ἀλλοίωσιν (*alloiōsin*), or interchange of names, by which one nature is taken for the other. This is not merely a human invention but a diabolical fiction, by which Christ's humanity is not only stripped of its majesty and deposed from God's right hand, but the hypostatic union also is openly dissolved and removed.
 
 <!-- Source: canvas 539, printed p. 515 -->
 
@@ -9628,7 +9707,9 @@ A little later, fol. 281B:
 
 **85.** But it is manifest to all the godly, even those moderately instructed, that this blasphemous doctrine cannot be demonstrated or confirmed by any testimony of Scripture.
 
-**86.** For if what John wrote is true, “The Word was made flesh,” where the word “flesh” necessarily signifies man, as the Nicene Creed renders it, “God was made man,” why could not this proposition also stand, “Man is God,” with the proper and customary meaning of the word “man” preserved? [John 1.]
+**86.** For if what John wrote is true, “The Word was made flesh,” where the word “flesh” necessarily signifies man, as the Nicene Creed renders it, “God was made man,” why could not this proposition also stand, “Man is God,” with the proper and customary meaning of the word “man” preserved? [John 1.][^supper1585-86]
+
+[^supper1585-86]: The print reads *Cur non ... consistere non posset?*, with a second negative. The translation takes the second *non* as redundant in this rhetorical question; a strictly literal double negative would reverse the argument.
 
 **87.** From this it is manifest that the Jesuits and Calvinists do not believe the personal union of the natures, or the unity of the person in Christ, but openly deny it, whatever they may at length discuss concerning it in specious and ornate sayings.
 
@@ -9666,7 +9747,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **101.** Therefore no thought of the flesh or human nature is necessary; indeed, it must be entirely removed in the religious adoration of God and the divine nature, even in Christ himself, since this honor is due to God alone. [In the Assertion against Jakob Andreae's Last Writing, printed at Geneva in the year etc. 85; ibid., p. 38. Horrible and Nestorian blasphemy.]
 
-**102.** But when Christ, insofar as he is man, is said to be invoked with religious adoration, they openly and shamelessly affirm with blasphemous mouth that this takes place through ἀντίδοσις (*antidosis*), that is, through an attribution of words, and that in word or verbally these actions receive appellations of this kind. [Ibid., p. 24.]
+**102.** But when Christ, insofar as he is man, is said to be invoked with religious adoration, they openly and shamelessly affirm with blasphemous mouth that this takes place through ἀντίδοσιν (*antidosin*), that is, through an attribution of words, and that in word or verbally these actions receive appellations of this kind. [Ibid., p. 24.]
 
 **103.** “For no creature,” writes Daneau in a booklet recently issued from the Genevan school, “can or ought to be religiously adored, whether it subsists in itself, or has its hypostasis in another, or is united or joined to any other nature or thing. But Christ's flesh, even united to the deity of the Logos and remaining and considered in the union itself, is nevertheless always a creature. Therefore Christ's flesh, even joined to the deity of the Logos and subsisting, remaining, and considered in its union, ought not and cannot be religiously adored, and consequently neither is it itself an object of religious adoration.” [Ibid., p. 55. Note well: these are Daneau's very blasphemous words.]
 
@@ -9785,7 +9866,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 [^xxxvi-35]: The source's marginal reference reads Revelation 17; the quotation corresponds to Revelation 13:15–16. The printed reference is retained.
 
-**36.** For not only have the bishops, falsely so named, received and handled this mark with their right hand, but the whole rabble of sacrificing priests has been branded on the right hand with the same mark, that by the abomination of Masses they might provoke God's wrath against the human race.
+**36.** For not only have the bishops, falsely so named, received this mark with their right hand and now handle it, but the whole rabble of sacrificing priests has been branded on the right hand with the same mark, that by the abomination of Masses they might provoke God's wrath against the human race.
 
 **37.** But children and old men, small and great, rich and poor, without distinction of sex, are compelled to receive it on the forehead. Nor, according to the words of the Apocalypse, is anyone permitted to sell or buy in those places where this beast rules unless he has this mark or the name of the beast.
 
@@ -9803,9 +9884,9 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 [^xxxvi-42]: The source reads *permittendo*, “by permitting,” where the preceding contrasts use *promittendo*, “by promising.” The printed wording is retained.
 
-**43.** Others hold that it was instituted by the apostles; others, not by the apostles but by the Church or the Council of Meaux. [Gabriel Biel, on Sentences, book 4, distinction 7; Bonaventure, Sentences, book 4, distinction 7, question 1.]
+**43.** Others hold that it was instituted by the apostles; others, not by the apostles but by the Church or the Council of Meaux. [Gabriel Biel, on Sentences, book 4, distinction 7; Bonaventure, Sentences, book 4, distinction 7, question 1.][^xxxvi-bonaventure]
 
-**44.** Therefore, since by the testimony of the papal doctors themselves, even the seraphic ones, nowhere in Scripture is it read where and when Christ instituted this falsely named sacrament of confirmation, and since they simultaneously confess that neither Christ nor the apostles used either the matter or the form which our papists use, but only the laying on of hands, which, according to St. Augustine's testimony, was nothing other than prayer, all truly faithful followers of Christ act godly and holily who shun and detest this mark of the beast. [Augustine, On Baptism against the Donatists, book 3, chapter 26.]
+**44.** Therefore, since by the testimony of the papal doctors themselves, even the seraphic ones, nowhere in Scripture is it read where and when Christ instituted this falsely named sacrament of confirmation, and since they simultaneously confess that neither Christ nor the apostles used either the matter or the form which our papists use, but only the laying on of hands, which, according to St. Augustine's testimony, was nothing other than prayer, all truly faithful followers of Christ act godly and holily who shun and detest this mark of the beast. [Augustine, On Baptism against the Donatists, book 3, chapter 26.][^xxxvi-augustine]
 
 **45.** And we do not doubt that those are open and manifest deniers of evangelical doctrine, and thus of our Lord Jesus Christ, who after knowledge of him receive this mark and offer their children, as to the god Moloch, to be tormented eternally with devils and condemned idolaters, so far as lies in them.
 
@@ -9859,7 +9940,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 <!-- Source: canvas 551, printed p. 527 -->
 
-**21.** This same faith also makes the distinction between servile and filial fear. Servile fear is terror without faith, which in reality flees from God. But filial fear is terror by which a man grieves that he has offended God, yet does not flee from him, but seeks him in confidence in the Mediator and approaches him in πληροφορία, full assurance, of faith, seeking and receiving the forgiveness of sin.
+**21.** This same faith also makes the distinction between servile and filial fear. Servile fear is terror without faith, which in reality flees from God. But filial fear is terror by which a man grieves that he has offended God, yet does not flee from him, but seeks him in confidence in the Mediator and approaches him in πληροφορίᾳ, full assurance, of faith, seeking and receiving the forgiveness of sin.
 
 **22.** But these things are learned more rightly in exercises of godliness and in true temptations than apprehended in disputations.
 
@@ -10005,7 +10086,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 1574\. Respondent: M. Paul Vogel, of Gerlingen.
 
-## Theses
+## Thesis I
 
 **1.** Since sin is committed against God in both ways, when divine worship is instituted without God's Word or when divinely ordained sacred rites are abolished, we shall explain in this disputation what a Christian ought to think concerning the customary anointing which they call extreme unction.
 
@@ -10155,7 +10236,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 [^xxxix-19]: The source misnumbers this conclusion “16.” The sequence requires 19.
 
-**20.** Thus St. Ambrose, a man of consular rank and still a catechumen, was elected bishop at Milan by the unanimous voice of the people after Auxentius's death, when a grave dissension concerning his successor had arisen among the people. [Rufinus, book 2, chapter 11.]
+**20.** Thus St. Ambrose, a man of consular rank and still a catechumen, was elected bishop at Milan by the unanimous voice of the people after Auxentius's death, when a grave dissension concerning his successor had arisen among the people. [Rufinus, book 2, chapter 11.][^xxxix-rufinus]
 
 **21.** The same custom was retained also in Cyprian's time. As he reports, a bishop was substituted in the deceased man's place when he was elected by the vote of all the people. [Cyprian, book 1, epistle 5.][^xxxix-21-location]
 
@@ -10233,7 +10314,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **52.** For the administration of the household church provides no obscure indication of the man to whom the public Church may safely be entrusted, as the apostle bears witness when he says: “If a man know not how to rule his own house, how shall he take care of the church of God?” [1 Timothy 3.]
 
-**53.** But the reasons by which they exclude a twice-married man—that is, one who takes another wife after the death of his deceased wife—from ecclesiastical office are childish and unworthy of theological seriousness: 1. Because of a defect of the sacrament, since there is no sacrament of unity there, because he has divided his flesh. 2. Because of the prerogative of the sacraments. 3. Because of the sign of incontinence, since he has passed from one woman to another. 4. Because he does not have the face to exhort to widowhood. [Gratian, Distinction 26, chapters *Acutius* and *Una*; Distinction 82, chapter *Proposuisti*.]
+**53.** But the reasons by which they exclude a twice-married man—that is, one who takes another wife after the death of his deceased wife—from ecclesiastical office are childish and unworthy of theological seriousness: 1. Because of a defect of the sacrament, since there is no sacrament of unity there, because he has divided his flesh. 2. Because of the prerogative of the sacraments. 3. Because of the sign of incontinence, since he has passed from one woman to another. 4. Because he does not have the face to exhort to widowhood. [Gratian, Distinction 26, chapters *Acutius* and *Una*; Distinction 82, chapter *Proposuisti*.][^xxxix-bigamy]
 
 **54.** For in Christ we are all one, whether a husband has had three or four wives succeeding one another through death, or only one. [Galatians 3.]
 
@@ -10243,7 +10324,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **57.** Indeed, he is so far from exhorting to widowhood according to the papists' opinion that he wishes the younger women to marry, govern the household, and bear children. [1 Timothy 5.]
 
-**58.** But we do not doubt that the doctrine by which Gratian condemns the marriages of priests in his Decree is a doctrine of devils, blasphemous against God and his ordinance. There the marriage of priests and the procreation of children are called a crime, and he therefore judges that married men ought by no means to be admitted to sacred offices, because it is written: “Be ye holy; for I am holy.” Likewise: “They that are in the flesh cannot please God.” [Distinction 82, chapters *Proposuisti* and *Plurimos*; Leviticus 20; Romans 8.]
+**58.** But we do not doubt that the doctrine by which Gratian condemns the marriages of priests in his Decree is a doctrine of devils, blasphemous against God and his ordinance. There the marriage of priests and the procreation of children are called a crime, and he therefore judges that married men ought by no means to be admitted to sacred offices, because it is written: “Be ye holy; for I am holy.” Likewise: “They that are in the flesh cannot please God.” [Distinction 82, chapters *Proposuisti* and *Plurimos*; Leviticus 20; Romans 8.][^xxxix-58-sources]
 
 **59.** Of the same ungodliness is what the same Gratian reports from Innocent: “Since they themselves”—he means priests—“ought to be and to be called the temple and vessels of the Lord, the sanctuary of the Holy Spirit, it is unworthy for them to be enslaved to beds and lusts.”[^xxxix-innocent]
 
@@ -10257,7 +10338,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **62.** For to live in the flesh is to indulge the desires of the flesh contrary to God's command and precept, not to obey the divine ordinance.
 
-**63.** Since the Council of Trent confirmed this decree, it is demonstrated, as by a most certain and infallible mark, that it was governed not by the Holy Spirit but by the evil spirit and enemy of truth.
+**63.** Since the Council of Trent confirmed this decree,[^xxxix-trent] it is demonstrated, as by a most certain and infallible mark, that it was governed not by the Holy Spirit but by the evil spirit and enemy of truth.
 
 **64.** But as regards ecclesiastical jurisdiction, it is neither greater than nor different from the power of preaching God's Word and administering the sacraments.
 
@@ -10289,7 +10370,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **76.** For things once dedicated to God are owed chiefly to the ministry of the Church. The remainder ought to serve the use of the poor and common necessities, not pleasures and luxury.
 
-**77.** But the plundering of ecclesiastical goods so displeases God that he did not wish even things offered to idols among the Gentiles to be profaned by human audacity, but declared all those wretched who had touched the gold of Toulouse.
+**77.** But the plundering of ecclesiastical goods so displeases God that he did not wish even things offered to idols among the Gentiles to be profaned by human audacity, but declared all those wretched who had touched the gold of Toulouse.[^xxxix-toulouse]
 
 **78.** For since they regarded their idols as true gods, he who abominates idols justly punished this insult as having been done to himself as the true God.
 
@@ -10299,7 +10380,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 1574\. Respondent: M. Georg Heckel, of Strasbourg.
 
-## Theses
+## Conclusion I
 
 **1.** The papists number matrimony in the last place among the sacraments of the New Testament. How truly they assert this deserves investigation.
 
@@ -10323,7 +10404,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **11.** And this is not only because this age is ignorant of its own advantages and disadvantages and often rushes to its destruction through blind passion, but also so that the parents may retain their authority, which God wishes to be preserved inviolate. Nature testifies that they are so devoted to their children's welfare that they neglect their own advantages for their sake.
 
-**12.** Therefore Adam also did not take Eve until she had been brought and betrothed to him by God himself. And Rebekah was betrothed to Isaac after her father's consent had first been ascertained. Thus Hamor first asks Jacob, Dinah's father, before she is joined in marriage. [Genesis 2; Genesis 24; 34.]
+**12.** Therefore Adam also did not take Eve until she had been brought and betrothed to him by God himself. And Rebekah was betrothed to Isaac after her father's consent had first been ascertained. Thus Hamor first asks Jacob, Dinah's father, before she is joined to him in marriage. [Genesis 2; Genesis 24; 34.][^xl-12]
+
+[^xl-12]: The source includes *ei*, ‘to him,’ without naming the intended bridegroom in this sentence; the pronoun is retained.
 
 **13.** In this matter honorable and godly children, according to the doctrine of the Fourth Commandment, have always rendered their parents reverence and obedience worthy of the labors of their upbringing.
 
@@ -10411,7 +10494,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **52.** For the sole cause of divorce is adultery. Unless this occurs between spouses, they are joined by an indissoluble bond until death.
 
-**53.** Therefore, apart from the case of adultery, a man who has dismissed his wife cannot take another wife, because she is and remains his wife even when dismissed, as it is written: “The husband hath not power of his own body, but the wife.” [1 Corinthians 7.]
+[^xl-53]: This conclusion is numbered “52” a second time in the source.
+
+**53.**[^xl-53] Therefore, apart from the case of adultery, a man who has dismissed his wife cannot take another wife, because she is and remains his wife even when dismissed, as it is written: “The husband hath not power of his own body, but the wife.” [1 Corinthians 7.]
 
 **54.** Likewise no one can take the dismissed woman as his wife, because she is and remains the wife of the husband who dismissed her without lawful cause, to whom she is joined by an indissoluble bond.
 
@@ -10423,7 +10508,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **57.** And they are cruel toward the innocent person when they permit no separation other than a separation of cohabitation and what they call a half-divorce.
 
-**58.** For the guilty person is reckoned as dead. When the magistrate, according to the duty of his office, has removed that person from their midst and punished him with death, all dispute is removed.
+**58.** For the innocent person is reckoned as dead.[^xl-58] When the magistrate, according to the duty of his office, has removed that person from their midst and punished him with death, all dispute is removed.
+
+[^xl-58]: The source prints *innocens persona*, ‘innocent person.’ The surrounding argument, especially conclusions 60–64, appears to require ‘guilty person’; the printed wording is retained.
 
 **59.** Indeed, as long as the husband lives, the woman is bound by his law. But if her husband falls asleep, she is released from his law. [Romans 7.]
 
@@ -10655,7 +10742,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **29.** This book is sealed and cannot be opened by any human being except him to whom the key of David has been given upon his shoulder, who opens and there is no one who shuts, and shuts and there is no one who opens. “No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.” [Isaiah 22; John 1.]
 
-**30.** Therefore whoever desires to learn God's election must hear Christ. God the Father says from heaven: “Hear ye him.” Taking every thought (πᾶν νόημα) of ours captive into obedience to him, let us by no means allow our thoughts to wander outside his Word. [Matthew 17; 2 Corinthians 10.]
+**30.** Therefore whoever desires to learn God's election must hear Christ. God the Father says from heaven: “Hear ye him.” Taking every thought of ours (πᾶν νόημα ἡμῶν) captive into obedience to him, let us by no means allow our thoughts to wander outside his Word. [Matthew 17; 2 Corinthians 10.]
 
 **31.** He openly affirms that it is not the will of the Father in heaven that one of these little ones should perish.
 
@@ -10663,7 +10750,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **33.** From this it is certainly established that, just as God does not will sin but hates and abominates it, as it is written, “Thou art not a God that hath pleasure in wickedness,” so also he does not will the death of any person or delight in that person's death. [Psalm 5.]
 
-**34.** Therefore Calvin's saying is ungodly, execrable, and to be expelled from God's Church, when he writes that God, for a certain reason, although unknown to us, willed man to fall. Likewise: “The first man fell because God had so decreed; why he decreed it is hidden from us.” [Calvin, in his commentary on Genesis, chapter 3.]
+**34.** Therefore Calvin's saying is ungodly, execrable, and to be expelled from God's Church, when he writes that God, for a certain reason, although unknown to us, willed man to fall. Likewise: “The first man fell because God had so decreed; why he decreed it is hidden from us.” [Calvin, in his commentary on Genesis, chapter 3.][^xli-34-source]
+
+[^xli-34-source]: The first statement abridges Calvin’s discussion at Genesis 3:1; the second corresponds to *Institutes* III.23.8, although only the Genesis commentary is cited in the margin. Calvin’s fuller passages also distinguish divine ordination from human fault; Andreae’s selected wording and criticism are retained. See [Commentary on Genesis](https://www.ccel.org/ccel/calvin/calcom01.ix.i.html) and [Institutes III.23.8](https://ccel.org/ccel/calvin/institutes/institutes.v.xxiv.html).
 
 **35.** That saying also is blasphemous and in no way tolerable in God's Church: that God has made an eternal decree concerning certain people who must necessarily be damned and can in no way be saved.
 
@@ -10787,7 +10876,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **89.** But when the advocates of the perverse doctrine concerning predestination made in God's absolute decree have been admonished concerning this ungodliness and the absurdities following from it, they usually reply that these things ought not to be related to the people indiscriminately at every time and place, but soberly and prudently, and ought to be proposed at their proper time, when the people have been well established in the remaining parts of doctrine.
 
-**90.** They follow the custom of the blinded Jews, who, according to Jerome's testimony, forbade the common people for a time to read certain passages of the prophets.
+**90.** They follow the custom of the blinded Jews, who, according to Jerome's testimony, forbade the common people for a time to read certain passages of the prophets.[^xli-90-source]
+
+[^xli-90-source]: Compare Jerome’s prologue to *Commentary on Ezekiel*, book I: he reports an age restriction, until thirty, on reading the beginning of Genesis, the Song of Songs, and the beginning and end of Ezekiel. Andreae compresses the report and supplies the polemical comparison. [Latin text](https://la.wikisource.org/wiki/Commentaria_in_Ezechielem_(Hieronymus)/1).
 
 **91.** In this manner Christ also comes under their rebuke, since he set forth the doctrine of election in his public sermons not only to the godly and faithful immediately at their calling, but also to ungodly despisers. “Many,” he says to the mixed multitude, “are called, but few chosen.” [Matthew 20.]
 
@@ -10999,7 +11090,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 Since the most august name of Christ has been preserved in the kingdom of Israel from the times of the prophets and propagated also to other peoples throughout the whole world, so that there seems to be no nation under the sun to which it is unknown, the nature of his kingdom is most worthy of investigation.
 
-## Theses
+## Thesis I
 
 **1.** For the Jews, however blinded, not only retain the name of Christ, but in hope of his kingdom—from which hope they have nevertheless entirely fallen by God's just judgment—endure the harshest bondage and an exile of fifteen hundred years under the appearance of great cheerfulness.
 
@@ -12341,7 +12432,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **175.** This faith makes the bodies of the faithful a living sacrifice, holy, acceptable to God, the reasonable worship of God.
 
-**176.** By it the prayers of the godly are sanctified through Christ's Spirit. These are the sacrifice concerning which the prophet Malachi, with Jerome as interpreter, prophesied when he says: “From the rising of the sun even unto the going down of the same my name is great among the Gentiles; and in every place sacrifice is made and a pure offering is offered unto my name.”
+**176.** By it the prayers of the godly are sanctified through Christ's Spirit. These are the sacrifice concerning which the prophet Malachi, with Jerome as interpreter, prophesied when he says: “From the rising of the sun even unto the going down of the same my name is great among the Gentiles; and in every place sacrifice is made and a pure offering is offered unto my name.”[^romans-jerome]
 
 **177.** For although the prayers and thanksgivings of the godly are defiled on account of the corruption of nature and are not absolutely pure, nevertheless, because they are sanctified through Christ's blood by his Spirit, they are regarded as pure before God.
 
@@ -12740,3 +12831,41 @@ The following records features of this particular library copy, rather than addi
 [^printer-device]: The device’s legend reads *Ecce cibo comedens, dulcedine fortis abundat. Iud. XIIII. cap.* Its wording, alluding to Samson’s riddle in Judges 14:14, is translated as engraved rather than replaced with the biblical verse.
 
 [^macler-arms]: *Teutonis arma* is literally “the German’s arms,” with “arms” meaning weapons. The martial image anticipates the sword and enemies in the following lines; no particular military event or bearer of the arms is identified in the poem.
+
+[^xxxvi-augustine]: The statement about laying on hands as prayer occurs in *On Baptism* III.16.21, not chapter 26 in the consulted numbering. Augustine contrasts repeatable laying on hands with unrepeatable baptism. Andreae’s application to confirmation is his own argument. [Latin text](https://www.augustinus.it/latino/sul_battesimo/sul_battesimo_3_libro.htm).
+
+[^xxxix-rufinus]: Compare Rufinus, *Church History* XI.11 (book II of his continuation): Ambrose’s unanimous election while still a catechumen is reported there. The general account of subsequent electoral development in conclusion 23 is Andreae’s inference. [Latin text](https://katholikon.org/rufinus/church-history/b11c11).
+
+[^xxxix-58-sources]: The passages are Gratian, *Decretum*, D.82 c.2 (*Proposuisti*, attributed to Innocent I) and c.3 (*Plurimos*, attributed to Siricius). Both concern continence after ordination; the cited biblical arguments and description of procreation as a crime are present. Andreae’s introductory condemnation is his own. [Consulted edition, pp. 127–128](https://www.e-rara.ch/download/pdf/17612121.pdf#page=127).
+
+[^xxxix-toulouse]: Compare Aulus Gellius, *Attic Nights* III.9.7, explaining the proverb about the gold taken from the temples of Tolosa (Toulouse). Andreae adds the theological explanation in this and the following conclusion. [Latin text](https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Gellius/3*.html#9).
+
+[^xxxix-trent]: Compare Trent, session XXIV, canon 9 on matrimony, which rejects the validity of marriages contracted by clerics in sacred orders or religious bound by solemn vows. Andreae’s judgment concerning the spirit governing the council is his own polemic. [Canon 9](https://history.hanover.edu/texts/Trent/ct24.html).
+
+[^xxii-aquinas]: Aquinas distinguishes the laws as imperfect and perfect in relation to the same final end, and in the second reply contrasts fear and love. Andreae’s wording summarizes and criticizes this account rather than quoting it verbatim. Compare *Summa theologiae* I–II, q.107, a.1, especially the answer and reply 2: [Latin text](https://www.corpusthomisticum.org/sth2106.html).
+
+[^xxxvi-bonaventure]: Bonaventure, *Sentences* IV, d.7, a.1, q.1, reply 1, presents differing views concerning institution and prefers the account that the sacramental form was instituted under the Holy Spirit after the apostles. Question 2 similarly treats the material element. This supports part of Andreae’s survey; the reference to Meaux and the full Biel passage have not been independently located. [Latin text](https://magistersententiarum.com/ouvrages/bonaventura/liber-iv/distinctio-vii).
+
+
+[^xxx-varro]: The account of the litigants’ deposit corresponds to Varro, *On the Latin Language* V.180 in modern numbering; Andreae prints book 4. His description abridges Varro and omits the amounts deposited. See https://www.thelatinlibrary.com/varro.ll5.html.
+
+[^xxx-marcellinus]: The statement is found in Augustine, Letter 138.1.7 to Marcellinus in modern numbering. Andreae closely paraphrases its description of signs concerning divine things. See https://www.augustinus.it/latino/lettere/lettera_139_testo.htm.
+
+[^xxx-chrysostom]: Compare Chrysostom, *Homilies on Matthew* 82.4, where the contrast between incorporeal gifts and their sensible means of delivery occurs. Andreae gives a shortened form and cites a different homily collection. The passage has been compared with the English translation; his particular Latin edition and collection numbering have not been established. See https://www.newadvent.org/fathers/200182.htm.
+
+[^xxx-visible-words]: Both references contain the visible-word comparison: Augustine, *Tractates on John* 80.3 and *Against Faustus* XIX.16. The latter contrasts changing bodily signs with the abiding spiritual gift. The rest of this thesis is Andreae’s explanation. See https://www.augustinus.it/latino/commento_vsg/omelia_080_testo.htm and https://www.augustinus.it/latino/contro_fausto/libro_19_testo.htm.
+
+[^xxviii-augustine-53]: The first phrase corresponds to Augustine, Letter 185.1.1 to Boniface (modern numbering); the remainder abridges *Exposition of Psalm* 32, exposition II, sermon 2, section 29. Augustine reports the Donatists’ refusal to recognize Catholic baptism while urging Catholics to recognize them as brothers. See https://www.augustinus.it/latino/lettere/lettera_189_testo.htm and https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_043_testo.htm.
+
+[^xxxix-bigamy]: Compare Gratian, D.26 c.2 (*Acutius*) on the sacrament of unity and D.26 c.4 (*Una*, attributed to Ambrose) on repeated marriage and exhortation to widowhood. The printed text of *Una* concerns the prerogative of ordination, whereas Andreae here writes “of the sacraments.” D.82 c.2 concerns clerical continence. This identifies the cited canons without treating Andreae’s four-part digest as a continuous quotation from them. See https://www.e-rara.ch/download/pdf/17612121.pdf, PDF pages 44–45 and 127.
+
+
+[^xxxiii-irenaeus]: Compare Irenaeus, *Against Heresies* IV.18.5 in modern numbering, on the Eucharist’s earthly and heavenly realities. Andreae’s identification of the two realities is explanatory expansion. Comparison here is with the published English translation, not his early Latin edition: https://www.newadvent.org/fathers/0103418.htm.
+
+[^xxxiii-ambrose]: Compare Ambrose, *On the Sacraments* IV.4.14–15, which connects consecration with Christ’s creative word and includes the wording about existing things being changed. Andreae condenses the passage; his following account of that change is his own interpretation. Latin text: https://ancientlibrary.net/ambrose-de-sacramentis/4/.
+
+[^xxxiii-augustine]: The expression concerning the manner of a real body corresponds to Augustine, Letter 187.13.41 to Dardanus. Andreae’s distinction between modes of presence in the surrounding theses is his interpretation, not a continuous quotation of Augustine. See https://www.augustinus.it/latino/lettere/lettera_192_testo.htm.
+
+[^xxxiii-nazianzen]: Compare Gregory of Nazianzus, *Oration* 45.9, which speaks of Christ’s flesh being deified. Andreae supplies no precise location; this parallel supports the terminology without establishing that the whole analogy derives from Gregory. Compared in English translation: https://www.newadvent.org/fathers/310245.htm.
+
+[^romans-jerome]: Jerome’s *Commentary on Malachi*, on 1:10–13, explains the incense as the prayers of the saints and contrasts Christian spiritual offerings with animal sacrifices. Andreae’s attribution thus has a textual basis; the following polemical conclusions are his own. Latin text, PL 25, commentary on chapter 1: https://sophiascriptura.com/fathers/jerome-commentarii-malachiam/0/.

@@ -3,13 +3,12 @@
 ## Scope and completion criteria
 All fifty disputations, supplementary texts and preliminary matter are drafted. The user has now explicitly requested completion of the full OCR/source, quotation and house-format audits. Do not describe review proofs as publication-ready.
 
-## Current audit status (supersedes older queue entries below)
-- All fifty disputations, supplements and preliminary matter: sequential OCR-to-English comparison complete.
-- Complete second source-image passes: preliminary matter, I–VIII, XXXVIII–XXXIX, XLII–L. Other sections have selected scan checks recorded below; their full second passes remain open.
-- Latest corrections include XLV31 grammar, XLVII60 innocent man, XLVIII59 concealed errors, XLIX199 greetings, L78 disclosed emendation, XLIII48 canon-law grammar, and VIII33 passive syntax. Earlier contradictory entries are historical, not current readings.
-- External-source checks continue; locating a quotation does not independently verify every historical claim made by the disputants. Exact early-edition matching and respondent identification remain open where stated.
-- Whole-proof visual approval remains open. Automated geometry and sampled rendered checks do not substitute for it.
-- Footnotes now use left alignment to avoid stretched spacing around long source URLs; refreshed proof awaits visual verification.
+## Current audit status (supersedes historical entries below)
+- Complete English text: all fifty disputations, supplements and preliminary/copy matter.
+- Sequential OCR-to-English comparison: complete.
+- Second complete source-image comparison: complete for the entire volume, including Greek/Hebrew and printed marginal references; see section-by-section continuations.
+- External quotation audit: continuing. Newly located XLI34Calvin,90Jerome; XXXVI44Augustine; XXXIX20Rufinus,58Gratian,63Trent,77Gellius; XXIV79anonymous altar treatise; XXII6Aquinas; XXXVI43Bonaventure. Exact early editions and remaining items are not all verified.
+- Current proof: 858 pages, rebuilt from manuscript d0cd701ddfaa8df9b53f79806105fb90454a57c8cd89cb424545bfbf9d89527c. All pages inspected in 36 labeled 600-pixel contact sheets for layout; full-size samples 595/721/795 checked. Automated all-page boundaries/glyph checks clean; all399 footnotes resolve. This is a whole-volume layout overview plus selected full-size checks, not a full-size rereading of858 pages. External citation audit remains open.
 
 ## Source-fidelity ledger (historical; consult continuations for closures)
 - I–IV: second scan comparison completed in previous session (canvases25–55); sequential OCR comparison now complete (see continuation below).
@@ -204,3 +203,181 @@ VIII second scan comparison91–101 complete, all53theses/question;1568/Piscator
 VIII external collation: opening prohibition located Code1.1.4 (Marcian452), not Justinian as issuing emperor; original attribution/reference retained with note. VIII5 Code1.1.1 opening matched as paraphrase. VIII16 necessitate partum located Augustine DeTrinitateVII.4.7–9, especially9; printed IV.7 appears reversed. Added source notes, preserving printed reference.
 
 Checkpoint proof refresh:848pages; manuscript8d504a6634dc46d5354d6b373428ce1584d791aa50f734def4c0487319a79084; PDF1d8738c29b365c61e0f6289bc8a4bf5a4b80b71204c30edb96829bb4241dea65; DOCX9a3726124634f4fbf252cfddc537188eb12ad9f2a7a6a38d2b45d6a7913b04c2. Automated geometry all848pages passes with no outside/near-edge/replacement-glyph findings;344footnotes unique, resolved and referenced;35blankpages all even. Rendered physical125,127,714,715,763,764,776,793,827,841 inspected: notes complete, no clipping; left-aligned notes resolve prior stretched justification. Full visual audit remains open.
+
+IX full second scan comparison102–115upper complete, all101propositions;1569/M.FranciscoPeletenioMontisbelgardensi heading, Greek5/27/42/53/74/79/93, duplicate44 and allmargins confirmed. Enlarged113 resolves IX88(previously provisional12) as Matthew18; corrected IX88 body and note while identifying actual parallel12:46–50. External CardinalHugh93 remains open.
+
+Wittenberg address115lower–119upper full second scan comparison complete. Greek118 πληροφορία/119 λόγος and12October1580 confirmed. John18:20 quotation revised from KJV whither Jews always resort to printed quo omnes Iudaei conveniunt, where all the Jews gather; preserves omnes instead of substituting always. Other prose including per unum and omnipotentisPatris confirmed. Historical rector-postface collation remains open.
+
+
+### Continuing full scan pass: Disputation X, Christology (2026-12-07)
+
+Read every source page from canvas 119 lower through 160 upper against the English Christology section, all 300 numbered propositions plus the duplicated 58 (retained as 58a/58). The source-to-English second scan pass for this section is complete; this does not close external-source collation or the full-volume visual audit. Greek, inline quotations, and marginal citations were included. Canvas 160 lower, Supper proposition 1, was also compared.
+
+Corrections: X.69 now translates the printed Genesis wording directly (clay of the earth; into his face), replacing KJV substitutions. X.124 now gives the complete printed John 17 quotation without an artificial ellipsis. X.231 restores the force of non dico ... sed maiore impietate (or rather, with greater impiety). Confirmed by enlarged canvas 146 that X.201 reads ex patre, not ex parte: the existing from the Father is correct. Confirmed the Greek in X.65/69/73/79/88/103/111/121/138/155/160/174–180/191/207/221/238/246/259/282/290–296 and the printed reference/number anomalies already noted (including 236 for 263 and John 19 at X.200).
+
+External quotations still require their separate collation, especially Jerome/Damasus X.48, Theodoret, Athanasius, Cyril, Vigilius X.161, Leo, Oecumenius/Theophylact, the Ingolstadt theses, and the historical Latin Quran at X.136. Next sequential scan page: canvas 161, Supper proposition 2.
+
+### Continued second scan pass: X, Lord’s Supper
+
+Compared all 185 propositions with scans 160 lower–185, including Greek, marginal references, and the concluding prayer. Corrected proposition 135: printed `salse` means with biting wit, not falsely (`false`). Confirmed the 268/168 misnumbering and retained its existing note. This closes the section’s second scan-to-English pass; independent verification of its patristic and other external quotations remains open.
+
+### Continued second scan pass: interstitial texts before XI
+
+Compared scans 186–203 upper against the complete English Luther transubstantiation text, Pouchenius letter, Tübingen address, and all 41 + 13 + 26 Cleber propositions. Checked Greek technical terms and small marginal references, including Pouchenius folios 15b/122a and Hebrews 1. Confirmed the letter’s 14 December 1585 date and the distinct 1583 publication / 1585 defense dates at the XI heading. No additional translation corrections required in these interstitial texts. External Erasmus/Irenaeus, Augustine, Cyril and Luther edition collation remains separate and unfinished. XI’s second scan pass resumes at scan 204 (its heading and propositions 1–3 on scan 203 have been checked).
+
+### XI, second scan pass and Augustine collation in progress
+
+Second scan comparison now covers XI heading and propositions 1–219 (including 40b/41b), scans 203–232; proposition 220 continues onto the next uninspected scan 233. Margins, Greek and quoted material compared throughout this range. No new substantive English correction in this range. Independently collated XI90 and the complete XI92 quotation with Augustine Letter 137.3.10–11 (modern numbering), and 102–103 reprises; the collection calls it Letter 3 to Volusianus. Added a cross-reference note, keeping Andreae’s interpretation distinct from Augustine’s quoted text. Primary Latin: https://www.augustinus.it/latino/lettere/lettera_138_testo.htm . Dardanus correspondence remains in progress.
+
+
+### XI full second source-image comparison completed
+
+Compared every remaining scan 237–266 upper against XI246–441, closing the complete second image pass for XI1–441 plus 40b/41b (203–266). Greek and marginal references checked throughout; retained the existing notes for 307’s defective syntax, 374’s numbering, and 416’s construction. Restored the printed quotation in 228, including *praedicandum* (to preach), removed imported biblical ellipses in 230, 313 and 434, aligned the Greek meat-eating spelling in 324/326/327 with printed κρεοφαγία, and disclosed the contextual reading of printed *substantia* as subsistence in 255.
+
+External collation: Augustine, Letter 137.3.10–11 (old Letter 3 to Volusianus), matches XI90/92/102–103 in substance. Letter 187.3.10, 4.11 and 6.18 (old Letter 57 to Dardanus) collated against XI56/60–61/66–67/69/75; added modern locations and recorded the print’s smoke versus earth/liquid and relative-clause versus causal-clause variants. Andreae’s interpretation remains distinguished from Augustine’s quoted words. XI’s remaining external citations, including the long Nestorius/Cyril excerpts, remain open. Next full second image pass: XII266–276. Proof must be rebuilt after manuscript changes.
+
+
+### XII full second source-image comparison completed
+
+Compared XII1–74 and the entire following address to the Christian reader against scans266 lower–276 upper. Checked Greek14/41/42/73 and the address quotation, respondent/year, all marginal references including Damascene3.7, Cyril10.13 and4.25, TheodoretDialogue2, BasilNativity, EpiphaniusAncoratus, BremenElenchusR2, Ingolstadt74, and LutherGermanJena3p393. Corrected47 to present-tense “from this fullness we all receive” to follow *accipimus* rather than importing the familiar perfect-tense biblical wording. Existing source-anomaly notes retained. External patristic/Reformation quotation checks remain open. Next second scan pass: XIII276 lower onward.
+
+
+## Continued collation: XI307 correction to earlier audit
+- Magnified canvas246 reads **quoniam**, not **gloriam**. The earlier audit's supposed accusative “glory” and supplied “[there is]” were our misreading, not a printer's error; both have been removed. This supersedes every earlier assertion of that reading.
+- Recast the preceding predicates accurately: what was formed/buried is not God in itself. Rendered the compressed next sentence with a marked supply and note, using the parallel in Cyril, Against Nestorius II.12 (Pusey1881, https://ccel.org/ccel/pearse/morefathers/files/cyril_against_nestorius_02_book2.htm). The print's qua remains disclosed. The omitted Spirit clause is noted, not silently imported.
+- Located XII50 in Damascene, Orthodox Faith III.7 (https://www.newadvent.org/fathers/33043.htm), and XII52 in Theodoret, Dialogue2, Gregory of Nyssa Against Eunomius excerpt (https://www.newadvent.org/fathers/27032.htm). English primary translations corroborate the passages; exact early Latin wording remains uncollated.
+- XII59's contextual emendation animatum is corroborated by the antiphon manuscript transcription at https://austriamanus.org/chant/6256 (Klosterneuburg Cl1023, folio001r, sequence3).
+
+## XIII complete second source-image pass
+- Compared all107 propositions and preface continuation against canvases277–292upper (preface276lower previously reviewed). Greek terms and marginal folios inspected. Restored Greek alongside English at1/9/15/20/33/34/56/66/73.
+- Magnifications resolve XIII13 as printed1Cor1 (intended6:17), XIII34 as Col6 (intended2:9), XIII35 as Acts6 (context2:33). Preserved erroneous print and updated notes; no longer unresolved scan readings.
+- XIII35 clarified that the body, not its properties, is called passible; XIII36 preserved the source's future-tense wording of the poor/me saying; XIII80 restored green (*virentem*); XIII93 adjusted negation scope so the English does not independently assert Christ's absence.
+- Luther folios XIII41=501,48=385,50=500,64=500/498,65=478,69=530/469 confirmed. External exact-edition collation still pending. Hilary74, Gloss75 and Vincent preface external checks remain.
+- XIV1–12 scan292 read; XIV4 Psalm quotation corrected to source's perfect tense rather than imported English future/conditional. XIV second scan continuation starts293.
+
+- XIII external: Hilary On the Trinity VIII.14 matched in Latin; abbreviated/reordered final clauses disclosed in note. Vincent Commonitorium23 (24 in some editions) bodily analogy and final allusion located in Latin; final allusion adapts the council-context wording. Notes added. Gloss75 remains uncollated.
+- XIV scans293–303 compared (through111). Corrected50 non ita…ut comparison and54 source Deus in Hebrews8 quotation;97 confirmed printed John3,5 and retained with correct1:16 note. Greek terminology restored at19/23/98/99. Continuation starts304.
+
+## XIV complete second source-image pass
+- All242 propositions and closing German Luther quotation now compared with scans292lower–318. Source numbering defects200/202/204 confirmed and existing notes retained. Greek178/179/181/188/190/199/220/230–232 checked; restored181/190/231.
+- XIV133's stipiti et ramis corporum confirmed on306. XIV151 prints Psalm71 (Vulgate), not72; corrected marginal number and explanatory note, and future replebitur translated shall be filled.
+- XIV178 Chalcedon quotation prints essence of natures (not usual difference), retained. XIV186 attributed to Aquinas: search points to Peter Chrysologus Sermon80.9, possible intermediary citation not yet established. XIV195 Athanasius Dialogue5 and226 Hugh in2Cor10 confirmed as printed; exact identification pending.
+- XIV242 and whole closing Luther German excerpt checked; faithful. Second pass continuation begins XV/canvas319. External checks remain separate and incomplete.
+
+## Continued source comparison: XV and XIV quotation identification
+- XIV186 located in Aquinas, Catena aurea Matthew28 lecture3, under Severianus; Latin matches apart from quippe. Added explanatory note; Andreae attribution retained. Primary: https://www.corpusthomisticum.org/cmt26.html . Chrysologus authorship lead remains a separate unverified identification.
+- XV scans319–328 fully compared, propositions1–69. Respondent abbreviation/year, Greek7–9/18/22/52–53 and marginal Scotus III distinction10 confirmed. Restored selected Greek terms and XV38 perfect tense fecit rather than imported present. Existing XV66 negative-discrepancy note confirmed. Continuation329.
+
+- XV second source-image pass completed through344upper, all168propositions, including lengthy quotations and all margins. XV101 future habebitis restored. Important correction XV131: scan338 demonstrably lacks a negative; prior translation silently supplied not even. Now translates printed affirmative and notes likely missing ne, distinguished from explicit negatives in142/156. Magnification /tmp/xv131.png. External XV quotation collation still open. Next sequential second scan: XVI344lower onward.
+
+## XVI complete second source-image pass
+- Compared all122 propositions on344lower–363, all margins, Greek and extended quotations included. Restored Greek13/43 and source biblical wording at1/8/14/16; removed imported words not in Latin. XVI4 scan reads Romans5, Psalms5/14; preserved with explanatory reference to actual Romans3:12/Psalm14:3.
+- Confirmed Daneau references39=2.23,46=419,52=420,68/73/79=418,81=422/423,100=415,104=421; Damascene43=III17,60=III21,78=IV2,80=III2; Augustine102Tractate23,LeoLentsermon8,Luther115WittenbergII228. These printed locations are not independent external collation. Next sequential scan364, Image of God.
+
+- XVI102 externally matched Augustine Tractate23.6; noted printed mentem/rationem versus primary mentem rationalem, preserving Andreae.
+
+## Image of God and XVII complete second source-image passes
+- Compared all38 Image of God propositions on364–368 and all51 XVII propositions on369–375 (372–373 previously compared). Greek and marginal references checked; Image of God25 printed Colossians2 retained. External Augustine38, Democritus and Luther XVII references remain open.
+- XVII3 adjusted Ecclesiasticus quotation to the source’s explicit God and arbitrio consilii sui, removing imported in the hand. Printed chapter16 versus actual15:14 remains noted.
+- Re-magnification of XVII44 (374, /tmp/xvii44.png) decisively reads intueatur, NOT invocatur. Existing regard is correct and remains unchanged. This corrects a provisional unsaved reading in the working summary.
+- Next full second source-image pass: XVIII376 onward.
+
+## XVIII complete second source-image pass
+- All63 propositions compared against375lower–382, including Greek7/11/17/32 and margins. XVIII19 restored malum and the source’s compact Romans7 wording;20 restored renatus (born again). XVIII56 passive damnari confirmed; explanatory note updated without silently changing to active condemn.
+- Augustine margins45: to Valerius II24 / Against Julian II;51: Against Julian V5 / to Valerius I25 confirmed as printed. External collation in progress. Next second scan: XIX383.
+
+- XVIII45/51 Augustine quotations now externally collated in Latin: Marriage/Concupiscence I26.29 and I25.28; Against Julian II9.32 and II4.8; Merits/Forgiveness I39.70. Added notes on printed mislocations, abridgment, vivo/nato variant, and omission of in peccatum. Author wording preserved. Trent decree comparison remains.
+
+## XIX complete second source-image pass
+- All109 propositions and closing doxology compared with383–393. Greek4/40/86, margins, original misnumbers68/93 and non decimas96 confirmed. Corrected27 renatus (born again),33 inclusion of O Lord within quotation,34 future erunt,61 limo as clay rather than imported dust.
+- Printed Psalm101/28 at61/62 confirmed and notes retained. External Horace42, Luther100 and historical Flacian assertions remain distinct from source-image verification. Next scan: letter394–396, XX396 onward.
+
+## Hohenfelder letter and XX complete second source-image passes
+- Compared full letter394–396 and all77 XX propositions396–405upper, including all Greek and marginal bibliographies. Restored omitted Thesis I heading and XX29 limo (clay). XXI Proposition I heading also restored on405.
+- Hohenfelder printed Achtersam/Almeck and date22August1586 confirmed; historical names still uncollated. XX62 German folio82/Church Postil Circumcision confirmed; XX35 prints1John2, XX44Romans7, XX50Hebrews3; erroneous printed references preserved with existing notes. XX11/20/55/58 external Flacius edition/signature collation and Luther references remain open. Next sequential pass XXI406 onward (405–407 now read).
+
+## XXI and XXII complete second source-image passes
+- XXI question and all62 propositions compared405–410. Greek42 and all marginal references checked, including printed Matthew5 and anomalous veil direction20, redundant non30. Augustine29 independently matches City of God VII32 (https://www.augustinus.it/latino/cdd/cdd_07_libro.htm);25 matches Letter54.1.1, with note distinguishing Andreae’s only two from Augustine’s longer statement.
+- XXII all83 propositions compared411–418, Hebrew1, Greek20, headings and margins included. Restored Proposition I. Corrected41 conversatio coniugalis to conduct of married life (not intercourse);54 Dominus to Lord;60 printed Galatians1 retained with actual3:28 note. Year remains worn/provisional1572; Greek-church letter54 and Aquinas6 external checks still pending. Next full pass XXIII419.
+
+## XXIII complete second source-image pass
+- Compared all55 propositions and doxology419–424, including Greek and margins. Restored Proposition I;30 corrected printed Galatians1 (actual3:16) with note.42 explicitly includes a via sua, so from his way is faithful and retained.50 printed1Thess3/John5 confirmed.
+-44 Cicero Pro Flacco28.67 externally checked in Latin; phrase barbarae superstitioni verified, surrounding assessment identified as Andreae’s. Next sequential scan425/XXIV.
+
+## XXIV complete second source-image pass
+- Compared all90 propositions425–434upper, Greek and margins, extended ritual inventory included. Restored Proposition I (also XXV opening).17 coram Deo rendered before God;23 repeated superabundavit retained without imported comparative. Printed a iustitia17,2Tim3 at18,Romans4 at63, elliptical56 confirmed.
+-13 external Trent session4 decree on edition/use matched as abridgment, printed canon13 mislocation noted.87 session6 canon13 Latin matched, word-order changes and repeated quis noted.14 Augustine matched II14.21/II11.16, abridgments and printed chapters13/10 noted. Hosius88/Louvain89/pseudo-Aquinas79 and ritual history90 remain external tasks. Next full second pass XXV435 (opening434 checked).
+
+## XXV complete second source-image pass
+- All44 propositions434lower–440upper compared.9 margin reads Romans10 (actual12:1), corrected and noted;29 Greek dative σκυβάλοις restored.13 missing negative carried by context,19 printed Romans8 confirmed. Eusebius34 externally located II2.2/2.5, note added distinguishing Andreae’s analogy. Emēhaus geographical abbreviation unresolved. XXVI440–442 (through24 opening) read/compared; remaining443–445 next.
+
+## XXVI complete second source-image pass
+- All45 propositions440lower–445upper compared. Restored Proposition I;34 corrected quotation’s grammatical subject (Ye are severed from Christ).28 printed Gal4 retained with3:24 explanatory note.44 Solomonis confirmed, no silent Solon emendation.13 Greek confirmed. Worn year/name440 remain provisional. Next XXVII446 onward; opening445 checked.
+
+## XXVII complete second source-image pass
+- Question/all84 conclusions445lower–453 compared, Greek21 and margins confirmed.30 restored past tense contended;73 printed John16/15 retained with actual14:26 note.35 Gregory Nazianzen Oration40.26 located (English primary translation comparison);44 Cyprian67.3 Latin located, adaptation noted. Historical assertions67–68 not independently verified. Next full pass XXVIII454; partial prior checks454–455/458–459/463 do not replace remainder.
+
+## XXVIII complete second source-image pass
+- All84 theses453lower–464, German and Latin Luther67 independently included, compared. Corrected Thesis I heading and8 present non audeo/non facit;18 printed Jeremiah2 noted as actual1:5. Greek21/23 and margins verified;43 Matthew number remains ink-obscured. Cyprian22 Latin67.4 compared, historical1.5 edition unresolved. Luther Jena105–106 external edition collation pending; Augustine53 and church histories23/65 now being located. Next sequential scan465/XXIX.
+
+## XXIX complete second source-image pass
+- All55 theses and question compared465–471upper, including Greek22/24/30/32 and margins. Restored Thesis I (also XXX).22 printed Hebrews14 restored with note pointing to13;24 printed Acts16 restored from1. Other marginal/canon references confirmed; external historical and canon-law collations remain open. Next full scan XXX472 onward.
+- XXVIII53 clarified pronoun antecedents: Catholics lacked what Donatists gave, according to the reported Donatist claim. External sources located but detailed notes still pending.
+
+## XXX complete second source-image pass
+- All49 theses471lower–475 compared, Greek12/49 and margins included.19 Homily80/AgainstFaustus19 confirmed.23 future fiet restored;XXXI Proposition I restored.
+-23/33 Augustine externally matched Tractate80.3, printed Homily13 mislocation noted;19 visible-word phrase also there.37 Christian DoctrineIII9.13 matched with abridgment note. External Varro, Augustine11/AgainstFaustus19 and Chrysostom17 still open.
+- XXVIII23/65 Rufinus XI11/X14 Latin compared and notes added distinguishing author argument and omitted continuation. Augustine53 Psalm32 II sermon2 section29 matched, detailed note/Letter185 still pending. Next full second scan XXXI476 onward.
+
+## XXXI complete second source-image pass
+- All74 propositions475lower–483upper compared; Greek2/3/10/20, margins and redundant negative66 confirmed. Restored XXXII Thesis I.72Luke17/73Genesis12 confirmed as printed. External Augustine39/41/61, Gregory46 and canon43 now being collated. Next full sequential scan XXXII484 onward.
+
+- XXXI external closures:39 AugustineBaptismIII14.19 abridged;41 firstIII10.15(notVI), secondJohnTractate5.6(not6);61IV23.30/24.31.43GratianConsecrationD4c105Vosante;46D4c80GregoryLeander. Notes distinguish author adaptations.
+
+## XXXII complete second source-image pass
+- All90 theses483lower–493upper compared; Greek88 and all margins included.28Romans5/Ps115 confirmed and explanatory note added.XXXIII Thesis I restored.
+- IMPORTANT correction to prior partial Greek audit: magnified492 (/tmp/xxxii88.png) clearly reads accusative πρόδρομον, not nominative πρόδρομος. Restored printed accusative/transliteration; earlier partial-pass claim is superseded.
+- Broad attributions to Calvinists remain Andreae’s argument; external specific wording77 idolomania still unlocated. Next full scan XXXIII494 onward.
+
+## XXXIII complete second source-image pass
+- All97 theses493lower–502 compared. Restored printed Greek accusatives31λόγον/35κοινωνίαν;28/32/50/69 checked.36Matthew2 and40Psalm52/115 confirmed.59placement2Cor12 retained. External Irenaeus4/Ambrose9/Augustine16/Nazianzen26/Ephesus86 still open. Next scan503/XXXIV.
+
+## XXXIV complete second source-image pass
+- All29 propositions503–505 compared. No further translation correction identified. Respondent name remains provisional;25Gratias and attributed Augustine proverb external identification pending.
+
+## XXXV second pass underway
+- Compared506–509 through31. Restored Thesis I;9 restored oporteat/Messiah wording;21 restored future non habebitis. Next scan510.
+- Continued XXXV510–521 through137, including Greek39/42/48/66/121 and margins.83 future restored;118 dicunt attribution restored.62 irregular syntax confirmed.35folio605,66Acts5/2Cor5,78a6face2,84folios20b/12a,104Brenz27,128338,135Cyril4.23/136Incarnation7 confirmed. Next522.
+
+## XXXV complete second source-image pass
+- All190 theses506–527 and attached reader/Cyril extracts527–530 compared.146 clarified per quod refers to body, not power. Greek170/177/178, marginal signatures143, folios152/158, and all Cyril references checked. Printed179B/281B and chapter144 retained. External collation of quoted editions remains open. Unnumbered Supper530 opening1–4 also compared; next531.
+
+## Unnumbered Supper/person disputation complete second source-image pass
+- All116 propositions530–543 compared, including German Luther91 and Hebrew34/39. Restored Greek accusatives79alloiōsin/102antidosin.86 redundant second non disclosed.108 already noted redundant non confirmed. Daneau references98–103, respondent/year confirmed; external Luther/Zwingli/Daneau still pending. XXXVI543opening1–4 checked; next544.
+
+## XXXVI complete second source-image pass
+- All45 propositions543–548 compared.36 present tractant restored; Greek10/39, rites8/28–30, all margins and anomalous numbering25 confirmed. External Pontifical/Gratian/Biel/Bonaventure/Augustine still open.
+
+## XXXVII complete second source-image pass
+- All84 propositions548–557 compared.21 Greek dative restored.7Matthew13,31positive desideravimus,40mixed tenses,41/63numbering,75Daniel2 confirmed. Next unchecked sequential segment XL568;XXXVIII/XXXIX were completed previously.
+
+## XL complete second source-image pass
+- All131 conclusions568–579 compared. Restored Conclusion I and XXXVIII Thesis I.12 restored ei/to him with pronoun note;53 repeated52 disclosed;58 retained printed innocens with explicit apparent-error note instead of silent guilty emendation.95 reversed relationship,104misnumber,124ad eam Ecclesiam confirmed. Greek87/102/114 and margins compared. XXXVI36 tractant present correction now verified applied.
+- Next full scan XLI580–596; opening579 compared. External canon-law references remain pending.
+
+## XLI complete second source-image pass; sequential scan pass closed
+- All181 propositions579–596 compared, Greek7/30/38/143/165/171, margins and doxology included. Restored Greek30hemōn (already translated in English); restored XLII Thesis I from596.47nolit,57Rom20,70iustitiam,117/133/162numbering,142qui,154quem all confirmed; existing notes retained. Calvin34,Jerome90,Erasmus136,Beza143 external quotation collation still pending.
+- Together with previously recorded segments, the complete second source-image comparison is now closed. This does NOT close outstanding external-edition collations, provisional names, or full rendered-proof review.
+
+## Additional external-source collation
+- XXVIII53: Latin Letter185.1.1 and Psalm32 expositionII sermon2 section29 compared; combined abridgment noted.
+- XXX1VarroV180 (printedIV),11Letter138.1.7,17ChrysostomMatthew82.4 (English comparison only),19AugustineJohn80.3/FaustusXIX16 located and notes added.
+- XXXIX53: canonical locations compared; the four-part digest is not a continuous quotation, and sacramentorum differs from the cited ordination wording.
+
+- XXXIII4IrenaeusIV18.5,9AmbroseIV4.14–15,16Augustine187.13.41,26Gregory45.9 parallel; XLIX176JeromeMalachi1 Latin located. Notes distinguish exact matches, explanatory expansions, English-only comparison and parallel rather than exact citation.
+
+## 858-page proof review checkpoint
+- PDF SHA256 ef3bae43d9ed41b8eedf7688ff0605bb6eeb111f90d13bbc054b85a4da875fa2; DOCX8c85f3afcd8c57aa12cb5eced05163067edec65c68a7a5c8818f46c48d080ce3. Matching PDF/DOCX rebuilt with current source-audit status in preliminary note.
+- All858 pages viewed at overview scale in36 labeled sheets. No clipping, collisions or stranded headings identified. Expanded TOC, index tables, chapter openings, notes and deliberate blanks inspected; blanks all even. Full-size595/721/795 confirm note spillover/URLs, long notes, Hebrew and Greek render correctly. All fonts embedded.399 footnotes: no duplicates, undefined references or unused definitions.
+- Forty-nine explicit Disputation headings in master are expected: XI uses its original opposing-theses title; formatter labels it XI. This is not a missing disputation.
+- External collation still open; do not replace the outstanding quotation audit with the completed source-fidelity or overview-layout checks.
