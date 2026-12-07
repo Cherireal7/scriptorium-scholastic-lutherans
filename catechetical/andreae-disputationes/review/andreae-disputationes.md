@@ -10260,3 +10260,433 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 ## Theses
 
 **1.** Since, after the doctrine of the sacraments which we proposed for discussion in public disputations, the doctrine concerning the predestination of the elect to eternal life follows in the exposition of theological commonplaces, we have judged that it too ought to be examined carefully.
+
+**2.** For just as the highest consolation of the godly is laid up in it, <!-- Source: canvas 580, printed p. 556 --> so Satan strives in various ways either wholly to abolish it for godly people or to pervert it.
+
+**3.** But first of all the apostolic rule must be firmly retained which he delivered to the Romans when he said: “Whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.” [Romans 15.]
+
+**4.** From this it is manifest that whatever weakens this hope and overturns the consolation set before the godly in the Gospel does not proceed from the Holy Spirit but must be referred to Satan as its author.
+
+**5.** This is so true that the doctrine of the Law, which the apostle calls the ministry of death and which terrifies and accuses sinners' consciences, serves the consolation of the godly and by no means conflicts with it.
+
+**6.** For the Law does not terrify, accuse, and condemn in order to take the hope of eternal life away from wretched sinners, but so that, despairing of their own powers and human righteousness, they may seek it in Christ and retain it with the firmest confidence in divine mercy.
+
+**7.** Therefore the doctrine of predestination must be treated and taught so that it increases consolation and confirms the hope of godly people, which rests upon faith as its substance, or its firmest foundation, and by no means puts its possessors to shame.
+
+**8.** But a careful distinction must be made between God's foreknowledge or providence and predestination or election. Confusing these not only disturbs the doctrine of election but also takes all consolation away from the godly.
+
+**9.** For they have rightly called providence that by which God maintains his ordering in the government of the world and all things. It extends to the whole compass of the world and to all creatures; by it God sees nothing from afar but has all things before him and present.
+
+**10.** But predestination and gracious election is God's eternal decree concerning the salvation of those people who repent and believe in Christ, the Savior and sole Redeemer of the world.
+
+**11.** The cause of this election is no human merit, as the scholastic theologians falsely supposed, but God's mere mercy and Christ's merit, as it is written: “It is not of him that willeth, nor of him that runneth, but of God that sheweth mercy.” And again: “The children being not yet born, neither having done any good or evil, that the purpose of God according to election might stand, not of works, but of him that calleth; it was said unto her, The elder shall serve the younger.” [Romans 9; Malachi 1.]
+
+<!-- Source: canvas 581, printed p. 557 -->
+
+**12.** But just as God's mercy has not been declared to us outside Christ, so it must by no means be considered outside Christ.
+
+**13.** Therefore predestination must not be judged from human reason.
+
+**14.** For just as human reason is blind in other parts of spiritual doctrine, so it is also wholly ignorant of this doctrine concerning the election of those to be saved.
+
+**15.** Those who follow it, clinging to a certain absolute decree of God, are finally led—since God's foreknowledge cannot be mistaken—to think that an absolute decree of God has been made concerning certain persons who must necessarily be saved and cannot be damned, and concerning certain others who must necessarily be damned and cannot be saved.
+
+**16.** Two absurdities follow from this. One is that believers in the greatest temptations can raise themselves by no consolations against this consideration of God's foreknowledge. God's infallible foreknowledge is always before their eyes, by which all things happen with absolute necessity and cannot happen otherwise than God has foreseen.
+
+**17.** The other is that Epicureans open a window, both for themselves and for others, to perpetrate any crimes whatsoever.
+
+**18.** For they say that people strive in vain to become conformed to God's law and will and thus escape temporal and eternal punishments.
+
+**19.** For those whom God has foreseen as to be saved are awakened by an inward call through the Holy Spirit, according to the good pleasure of his will, at a time when they least think of it, so that they follow the divine call.
+
+**20.** But the rest, destined to eternal destruction by God's hidden decree and absolute will, are neither seriously called by God to repentance nor ever truly enlightened, because they have been reprobated by God's absolute decree so that they cannot truly believe. Rather, they believe only for a time, having faith that is not true but temporary; the outcome demonstrates this when we see that they by no means persevere.
+
+**21.** Equipped with these weapons, when they pronounce indiscriminately concerning God's providence and predestination from reason's judgment, they evade all things, even divine aids, which are shown for planting true godliness in people's minds.
+
+**22.** Predestination and the election of those to be saved are also wrongly judged from the Law.
+
+**23.** For just as the Law commands good things and prohibits evil things, decreeing rewards for the good and punishments for the evil, so it also applies God's decree to human <!-- Source: canvas 582, printed p. 558 --> merits, pronouncing that those to be saved have been elected because God saw that they would be good and bestows eternal life upon their merits, but that the evil are damned because God saw that they would be evil.
+
+**24.** But since it is certain that God's purpose and decree are founded not upon human merits, virtues, or works, but upon God's mercy alone and Christ's merit, this judgment of people concerning God's decree and predestination is also wholly blind.
+
+**25.** For there is one mass from which the whole human race has been propagated. Since it is infected with sin, all people without distinction must by God's just judgment be adjudged to eternal fire, whether God regards their nature itself, their virtues and vices, or their conduct.
+
+**26.** Therefore judgment concerning predestination must be drawn from elsewhere, namely from the doctrine of the Gospel.
+
+**27.** For the Gospel preaches clearly concerning election. “Many,” says Christ, “are called, but few chosen.” Likewise: “The foundation of God standeth sure, having this seal, The Lord knoweth them that are his.” And in the Acts of the Apostles: “And as many as were ordained to eternal life believed.” [Matthew 20; 2 Timothy 2; Acts 13.]
+
+**28.** It has also defined the manner in which predestination has taken place and takes place. For it points to Christ, who is the book of life in which the names of the elect are found written, concerning which illustrious testimonies of Holy Scripture exist. In the Psalm: “Let them be blotted out of the book of the living.” In Daniel: “And thy people shall be delivered, every one that shall be found written in the book.” And in Revelation: “Whosoever was not written in the book of life was cast into the lake.” And again: “None shall enter except he who is written in the book of life.” [Revelation 20; Revelation 21.]
+
+**29.** This book is sealed and cannot be opened by any human being except him to whom the key of David has been given upon his shoulder, who opens and there is no one who shuts, and shuts and there is no one who opens. “No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.” [Isaiah 22; John 1.]
+
+**30.** Therefore whoever desires to learn God's election must hear Christ. God the Father says from heaven: “Hear ye him.” Taking every thought of ours captive into obedience to him, let us by no means allow our thoughts to wander outside his Word. [Matthew 17; 2 Corinthians 10.]
+
+**31.** He openly affirms that it is not the will of the Father in heaven that one of these little ones should perish.
+
+**32.** The prophets and apostles agree with him. “As I live, saith the Lord,” in Ezekiel, “I have no pleasure in the death of the wicked; but that the wicked turn from his way and live.” And Paul: “God will have all men to be saved, and to come unto the knowledge of the truth.” And St. Peter: “The Lord <!-- Source: canvas 583, printed p. 559 --> who promised is not slack, as some men count slackness; but is longsuffering toward us, not willing that any should perish, but to receive all unto repentance.” [Ezekiel 33; 1 Timothy 2; 2 Peter 3.]
+
+**33.** From this it is certainly established that, just as God does not will sin but hates and abominates it, as it is written, “Thou art not a God that hath pleasure in wickedness,” so also he does not will the death of any person or delight in that person's death. [Psalm 5.]
+
+**34.** Therefore Calvin's saying is ungodly, execrable, and to be expelled from God's Church, when he writes that God, for a certain reason, although unknown to us, willed man to fall. Likewise: “The first man fell because God had so decreed; why he decreed it is hidden from us.” [Calvin, in his commentary on Genesis, chapter 3.]
+
+**35.** That saying also is blasphemous and in no way tolerable in God's Church: that God has made an eternal decree concerning certain people who must necessarily be damned and can in no way be saved.
+
+**36.** For it conflicts not only with God's simple and universal promise, but also with God's clear and most sacred oath: “As I live, I have no pleasure in the death of the sinner.” And again: “Why will ye die, O house of Israel? For I have no pleasure in the death of him that dieth, saith the Lord GOD: wherefore turn yourselves, and live ye.” [Ezekiel 33, 18.]
+
+**37.** But the cause of this error and ungodliness is that, considering God's foreknowledge wrongly, they confuse it with predestination or election, as though it imposed upon created things a necessity by which they are driven to sins.
+
+**38.** For Holy Scripture is so far from teaching that people sin necessarily in order to preserve God's foreknowledge that it does not hesitate to attribute repentance to God, speaking in human terms, although this seems especially to conflict with his nature. Jeremiah 18: “At what instant I shall speak concerning a nation, and concerning a kingdom, to pluck up, and to pull down, and to destroy it; if that nation repent of its evil, against which I have spoken, I also will repent of the evil that I thought.”
+
+**39.** By these words he demonstrates that both things displease him perfectly and wholly: both that people sin and that they perish. He wills them neither secretly nor openly to sin or perish, but to repent and live.
+
+**40.** Therefore they sin and perish by their own will and fault, against God's will.
+
+**41.** Hence also the prophet declares it to be God's alien work when the Lord is angry. “He is angry,” he says, “that he may do his work. His work is alien, that he may perform his work; his work is foreign to him.”
+
+<!-- Source: canvas 584, printed p. 560 -->
+
+**42.** For just as God is good by nature, so he wills that it be well with all.
+
+**43.** But the whole of Holy Scripture teaches that there is no other cause of God's hatred and wrath against people than sin, which God has willed neither secretly nor openly, but hates and abominates, as it is written: “Thy destruction is from thyself, O Israel; only in me is thy help.” And Isaiah: “Your iniquities have separated between you and your God, and your sins have hid his face from you, that he will not hear.” [Hosea 13; Isaiah 59.]
+
+**44.** The effect and companion of sin is death, by which is understood not only the violent dissolution of human nature and the soul's departure from the body, but also afflictions of every kind, and indeed eternal separation from God's mercy.
+
+**45.** Yet these themselves do not follow sinners by any absolute necessity or hidden decree of God without regard to transgression of the divine law and will, so that they cannot be averted. Rather, they follow through the fault of people who do not turn to God as he calls and strikes them, as it is written: “The people turneth not unto him that smiteth them.” [Isaiah 9.]
+
+**46.** Therefore it is blasphemy to affirm that certain persons do not believe because God does not will them to believe, concerning whom he has made a hidden decree that he does not wish to give them faith and that they therefore do not believe.
+
+**47.** It is also blasphemy to affirm that God does not seriously call all to repentance, but only certain persons, concerning whom he has made a hidden decree from eternity that he does not will to save them.[^xli-47]
+
+[^xli-47]: The source reads *quod nolit illos salvare*, “that he does not will to save them.” This apparently conflicts with the preceding restrictive clause but is retained rather than silently changed to *velit*.
+
+**48.** In this manner the ministry of the Church would be a game through which God would not seriously call impenitent people but play with them: namely, those whom God would seem seriously to call, yet whom he does not will to save, but who hear God's Word for this reason, that their damnation may become greater and more intolerable.
+
+**49.** For just as God is seriously angry at sin, not with the appearance of feigned dissimulation—sin which he has never willed, either openly or secretly, never wills, and never will will—so also he seriously calls all, all, all, I say, to repentance.
+
+**50.** But that not all are saved whom God does not wish to perish is caused neither by a decree of God, which exists nowhere in Holy Scripture, nor by sin, which the ungodly share with godly people, since we have all sinned and Christ has sufficiently made satisfaction for the sins of the whole world. Rather, it is because people reject God's offered grace, revealed and set forth in Christ to the whole world, as it is written: “How often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!” [1 John 2; Matthew 23.]
+
+<!-- Source: canvas 585, printed p. 561 -->
+
+**51.** Nor is it an objection that accepting God's offered grace and assenting to God's Word do not belong to human powers, as it is written: “We are not sufficient of ourselves to think any thing as of ourselves.” [2 Corinthians 3.]
+
+**52.** For God has openly testified concerning his will that he will not deny his grace to those who learn, as Christ says: “Every man therefore that hath heard, and hath learned of the Father, cometh unto me.” [John 6.]
+
+**53.** But he hears the Father who attends to the Father's voice sounding from heaven: “This is my beloved Son, in whom I am well pleased; hear ye him.” [Matthew 17.]
+
+**54.** This Son of God the Father calls all people to himself: “Come unto me, all ye that labour and are heavy laden, and I will give you rest.” [Matthew 11.]
+
+**55.** This call also is serious toward all, not feigned toward certain persons whom, although according to the doctrine of some he does not wish to come to him in accordance with his eternal decree made concerning their destruction, he nevertheless calls to himself so that they may become worse and he may exact heavier punishments from them.
+
+**56.** Therefore hearers of the Gospel ought not to afflict themselves with these thoughts: whether they are among those to whom God wishes to give faith.
+
+**57.** For neither the Father nor the Son commands them to do this, but commands them to hear God's Word, through the hearing of which faith and the Holy Spirit are given, as it is written: “Faith cometh by hearing, and hearing by the word of God.” [Romans 10.][^xli-57]
+
+[^xli-57]: The source prints “Rom. 20.” The cited passage is Romans 10:17.
+
+**58.** Therefore those who do not care for the preaching of God's Word, but despise or blaspheme it, since God does not will contempt of his Word and blasphemy, must accuse not some hidden decree of God made concerning their damnation, but their own malice, which is the sole cause of their destruction.
+
+**59.** And the wicked are so far from being able to refer the cause of their destruction to some hidden decree of God made concerning their damnation that, even without the Law being preached, all people are accused by their own conscience and charged as liable to God's eternal wrath.
+
+**60.** This testimony of our conscience, as a handwriting against us, ought to be an incitement to all people to seek the firm consolation which God in his Word revealed to the whole world already from the foundation of the world, immediately after the fall of the human race.
+
+**61.** The patriarchs were faithful guardians of this consolation before the human race had multiplied and spread immensely. All people ought to have heard them and joined themselves to them who <!-- Source: canvas 586, printed p. 562 --> perished because of contempt for the doctrine delivered through the patriarchs.
+
+**62.** Afterward, when the human race was dispersed throughout the whole earth, God chose a peculiar people among whom this doctrine concerning the sole Savior of the whole world might be preserved. He made this people illustrious in all monarchies above all other peoples, so that those who, disregarding signs and wonders, despised the Jewish people and their sacred rites might pay the penalties deserved by willful ignorance, not an ignorance capable of excusing them.
+
+**63.** For those who neglect and despise the light revealed in God's Word deserve to be blinded.
+
+**64.** This contempt is also the one and sole cause of blinding, not God's hidden will or his absolute decree by which he does not wish them to believe.
+
+**65.** To this must be referred that saying of John: “Therefore they could not believe, because that Esaias said again, He hath blinded their eyes.” [John 12.]
+
+**66.** Not because God absolutely does not wish them to believe, but that he might avenge contempt for his Word by this most just punishment.
+
+**67.** Nor does God do anyone an injustice when the human will opposes itself to God's revealed will and God in turn blinds the minds of such people.
+
+**68.** Hence St. Paul: “Israel, which followed after the law of righteousness, hath not attained to the law of righteousness.” Likewise: “The Israelites, being ignorant of God's righteousness, and wishing to establish their own righteousness, have not submitted themselves unto the righteousness of God.” [Romans 9, 10.]
+
+**69.** For people worship their own thoughts as idols and prefer them to God's express Word. Rejecting this from themselves, they also reject the Holy Spirit, the restorer of human nature, who is efficacious through the Word preached and heard.
+
+**70.** In the same category must be placed people devoted to their pleasures, which even human reason condemns, so that, although acknowledging God in part, yet holding righteousness in unrighteousness, they have been cast away by God's just judgment. [Romans 1.][^xli-70]
+
+[^xli-70]: The source reads *iustitiam … in iniustitia detinentes*, “holding righteousness in unrighteousness,” rather than the usual wording about holding the truth in unrighteousness.
+
+**71.** But the Gentiles, who did not follow after righteousness, apprehended righteousness, namely the righteousness which is of faith. For, regarding the depravity of human nature and the imperfection of virtues and works, and despairing of their own righteousness, they do not violently reject the Holy Spirit's instrument, namely the preaching of God's Word, but trust in the righteousness of Christ alone, who died and rose again for us. [Romans 10.][^xli-71]
+
+[^xli-71]: The source's marginal reference is Romans 10; the opening language echoes Romans 9:30.
+
+**72.** These are the causes of rejection which Holy Scripture shows. But the origin of damnation must in no way be referred to an eternal absolute decree of God by which God is said to have made a distinction within the human race without any <!-- Source: canvas 587, printed p. 563 --> condition or regard to unbelief, and to have predestined these to eternal joy but those to eternal destruction.
+
+**73.** But the absurdity and ungodliness of the doctrine concerning God's absolute decree, by which he has destined certain persons to eternal damnation, necessarily to be damned, is so great that, if it is set forth in bare words, even without any refutation added, godly minds recoil from it with their whole heart. By it both the ministry of the Word is enervated and the use of the sacraments rendered entirely useless.
+
+**74.** For they affirm that, since God foreknew all things before the foundation of the world, most freely willed them, and destined them to their ends, while some people are damned and others saved, it necessarily follows that he himself, already from all eternity, also predestined all people to their ends, and therefore elected some to life and reprobated others to death.
+
+**75.** And that this predestination was made only from the absolute purpose of the divine will, without any condition whatsoever.
+
+**76.** Therefore reprobation as well as election is firm and immutable, so that the elect cannot become reprobate nor the reprobate elect, nor can the latter be saved or the former damned. Accordingly both must necessarily arrive at the end to which they have been predestined from eternity.
+
+**77.** And that, just as for election, so also for reprobation no other cause can be assigned than the free purpose of the divine will, so that whoever have been reprobated to eternal death have been rejected not because of foreseen unbelief or other sins, but only according to the purpose of God's will, and that a most just purpose. [Marginal comment: O blasphemy!]
+
+**78.** That God willingly permits the reprobate to rush into sins and walk in their own ways, and has so rejected them that they cannot—although through their own fault—not act according to their corrupt nature.
+
+**79.** And that he has ordained them not only to those punishments of sins which are not sins, but even to those which are sins; yet not insofar as they are sins, but insofar as they are punishments of sins. [Marginal comment: O blasphemy!]
+
+**80.** These things and their consequences manifestly betray the spirit of lying, which sets forth the doctrine of predestination against the will and clear testimonies of the Holy Spirit in such a way that it conflicts diametrically with the doctrine of the Gospel.
+
+**81.** For the Gospel openly teaches that unbelief is the sole cause of reprobation, as it is written: “He that believeth not shall be damned.” Likewise: “If they abide not still in unbelief, they shall be graffed in.” [Mark 16; Romans 11.]
+
+**82.** Just as God neither wills nor approves this unbelief, <!-- Source: canvas 588, printed p. 564 --> but abominates and condemns it, so also he does not wish people to perish in it, but to cast unbelief away, believe in the Son who has been sent, and be saved through him.
+
+**83.** But the absurdities which follow this doctrine concerning the absolute reprobation of the damned cannot be expressed in speech.
+
+**84.** For the universal promises of the Gospel, in which the highest consolation of afflicted consciences consists, are entirely enervated when they are so restricted to certain persons only that it is openly denied that they pertain to all people.
+
+**85.** The same will also happen in the use of the sacraments. Since through them the Holy Spirit is efficacious only in those concerning whose salvation God has made an absolute decree, anxious consciences will remain perpetually at a loss and will not dare to promise themselves God's grace with certainty.
+
+**86.** Prayer and invocation of God also will be rendered doubtful by this opinion, so that they can never pray from faith as long as that absolute decree of God remains before their eyes.
+
+**87.** For although they seem to pray with some confidence, nevertheless, because they are taught that there is a temporary faith belonging not to the elect but to the reprobate, and since the outcome is still doubtful, they are compelled to doubt perpetually.
+
+**88.** But a godly mind readily penetrates and overcomes all these absurdities and obstacles when it thinks nothing of God's absolute decree but regards the will revealed in the Word.
+
+**89.** But when the advocates of the perverse doctrine concerning predestination made in God's absolute decree have been admonished concerning this ungodliness and the absurdities following from it, they usually reply that these things ought not to be related to the people at any time and place, but soberly and prudently, and ought to be proposed at their proper time, when the people have been well established in the remaining parts of doctrine.
+
+**90.** They follow the custom of the blinded Jews, who, according to Jerome's testimony, forbade the common people for a time to read certain passages of the prophets.
+
+**91.** In this manner Christ also comes under their rebuke, since he set forth the doctrine of election in his public sermons not only to the godly and faithful immediately at their calling, but also to ungodly despisers. “Many,” he says to the mixed multitude, “are called, but few chosen.” [Matthew 20.]
+
+**92.** But he spoke of it far differently from the way some describe it today. He nowhere said that people rush into their sins and walk in their own ways with his willing consent, but wept over the ungodly citizens of Jerusalem, <!-- Source: canvas 589, printed p. 565 --> who were to undergo the harshest punishments because of contempt for God's Word and unbelief alone.
+
+**93.** Following him, the apostles set before the whole world not God's absolute will but the sweetest doctrine of election in Christ. “He chose us in Christ,” says the apostle, “before the foundations of the earth were laid.” [Ephesians 1.]
+
+**94.** Nor does the apostle ascend higher in his exposition of this entire doctrine in Romans, from chapter 9 through chapter 12, than to demonstrate that our justification is gratuitous because it depends not upon our works or righteousness but upon God's election.
+
+**95.** Yet in such a way that it is sought not in an absolute decree but in Christ's revealed will.
+
+**96.** For what Scripture testifies concerning the will of counsel the Holy Spirit refers to the work of redemption, not to reprobation. [Acts 2; Romans 3; John 16; 1 John 2.]
+
+**97.** But as to the saying, “Because God does not change what he could change by his omnipotence if he wished, he seems in some manner to will that which he permits”—what, I ask, is this but a foolish thought about God arising from human reason and blindness, which godly people must flee?
+
+**98.** Scripture testifies that when evil people unknowingly advance this by their ungodliness, they act not according to God's will but against his will, although God uses their malice for his glory.
+
+**99.** But what more ought God to will for the sake of our salvation? He has set forth a Savior to the world, instituted the ministry of Word and sacraments, and willed that his Son be heard. Through the Word heard and preached, which, as Paul says, has been proclaimed in the whole world, he has promised the grace of the Holy Spirit to work in our hearts, which by no means belongs to human powers. Yet people either wholly neglect this instrument of the Holy Spirit, despise it, or cruelly persecute it. Does he seem unjust because he casts away and condemns such people?
+
+**100.** Or should he institute violent drawings, so that for the acknowledgment of his will there would be no need at all for the ministry of the preached Word and the use of the sacraments?
+
+**101.** This will has been so explained through the preaching of Law and Gospel that we must by no means inquire concerning the hidden God and his hidden will.
+
+**102.** Nor are they supported by what is written: “He hath done whatsoever he hath pleased.” [Psalm 113.]
+
+<!-- Source: canvas 590, printed p. 566 -->
+
+**103.** By these words the divine majesty and infinite power, which no creature can resist, are explained.
+
+**104.** But this must not be applied to the reprobation of the wicked in such a way that he willed their destruction without the condition of unbelief.
+
+**105.** Nor should anyone be disturbed that many hear yet do not believe.
+
+**106.** For who hears or does not hear is not for our judgment, since we cannot descend into anyone's heart, but for God's alone, who alone searches hearts and tries the reins. [Jeremiah 17.]
+
+**107.** And to this pertains that saying of the apostle: “O the depth of the riches both of the wisdom and knowledge of God! how incomprehensible are his judgments, and his ways past finding out!” [Romans 11.]
+
+**108.** But let this be a most certain rule, against which the gates of hell will not prevail: that the Holy Spirit wills to work faith, conversion, and the true acknowledgment of God through the preaching and serious hearing of God's Word which God requires of us.
+
+**109.** But if anyone says that a person who hears and desires to learn is not granted faith because God, on account of a hidden decree concerning him made in God's secret counsel, does not will him to believe but to perish in his unbelief, we have no doubt that this person blasphemes against God and speaks not only without Scripture but in contradiction to the prophetic and apostolic writings.
+
+**110.** In this manner absolutely nothing is attributed to human powers, since it belongs to God alone to give the increase.
+
+**111.** But this is awaited in vain unless planting and watering take place.
+
+**112.** Just as watering and planting also take place in vain unless the increase is given by God.
+
+**113.** Thus also it is not of him who wills or runs, but of God alone who shows mercy. [Romans 9.]
+
+**114.** For although a person hears God's Word for a long time and a preacher teaches for a long time, nevertheless neither can the teacher give faith to the hearer nor can the person hearing awaken it in himself by his own powers.
+
+**115.** But let the third be present, who is in the midst of two or three, that is, even in a Church gathered into a very small number, where one can teach and another hear, where teaching and hearing take place. He through his Holy Spirit converts the hearts of hearers and often also instructs teachers through hearers in mutual conversation.
+
+**116.** As the apostle writes concerning himself to the Romans: “I long to see you, that I may impart unto you some spiritual gift, to the end ye may be <!-- Source: canvas 591, printed p. 567 --> established; that is, that I may receive common consolation among you through the mutual faith both of you and me.” [Romans 1.]
+
+**117.** But it is Satan's voice, to be driven away with clubs, if anyone says: “Perhaps by a hidden decree of the divine will I am reprobate, so that whether I teach or hear, I nevertheless depart devoid of the Holy Spirit's grace, or believe only for a time.”[^xli-117]
+
+[^xli-117]: The source misnumbers this conclusion “114.”
+
+**118.** These are the devil's fiery darts, by which he insults God.
+
+**119.** For God has by no means made a decree from eternity concerning certain people that he does not wish them to hear God's Word, and that, however much they hear, he does not wish them to believe or to give them faith.
+
+**120.** But he wills—he wills, I say—that all people hear God's Word. He wills that they believe these things; he wills to give faith to those who hear. He does not will that anyone perish or be damned, but that through faith in Christ all be saved, since he died for all.
+
+**121.** But when Christ says that he prays not for the world but for those whom the Father has given him, he does not mean that God does not wish the world to be saved. [John 17.]
+
+**122.** For God the Father so loved the world—the world, I say—that he gave his only-begotten Son for it. Rather, it is because the world does not wish to hear God's Word, which it persecutes. [John 3.]
+
+**123.** To the same point pertains also that saying of the Psalm: “He sheweth his word unto Jacob, his statutes and his judgments unto Israel. He hath not dealt so with every nation, and his judgments they have not known.” [Psalm 147.]
+
+**124.** For he proclaims the benefit of the preservation of God's worship and the promises concerning the Messiah, which God had established among the Israelite people.
+
+**125.** But he did not will that the Gentiles should not approach this worship, since Christ was proclaimed as the expectation of the Gentiles, in whom all nations were to be blessed. [Genesis 22, 49.]
+
+**126.** And he gave a command concerning foreigners who would join themselves to this people, so that they might know that not only Abraham's descendants but also the Gentiles were to be saved.
+
+**127.** Therefore the ungodliness of the Gentiles, who did not join themselves to the Israelite people, is accused, not some hidden decree of God made concerning their destruction.
+
+**128.** Thus it is said in Acts: “And as many as were ordained to eternal life believed.”
+
+**129.** But that ordination must not be restricted to an absolute decree made outside Christ and outside the order instituted by God.
+
+<!-- Source: canvas 592, printed p. 568 -->
+
+**130.** Rather, that is God's ordination by which he ordained the ministry of the Word and willed that people hear the preached Word.
+
+**131.** And since they cannot believe by their own powers, God has promised the Holy Spirit in this sacred assembly, in which his Word is set forth and God's will, unknown to human reason, is revealed. He will bring it about that God also has mercy upon all who hear with a desire to learn. Without his mercy our willing and running are nothing, so that the beginning, middle, and end of our salvation may be the glory of God alone, nothing of ours.
+
+**132.** But when we affirm that a person ought both to will and to run, we by no means attribute the beginning of salvation to ourselves.
+
+**133.** Indeed, God calls before we will, and unless he himself called, we would never will or run.[^xli-133]
+
+[^xli-133]: The source misnumbers this conclusion “113.”
+
+**134.** But God requires this outward obedience of running, willing, and hearing God's Word as a schooling toward Christ, which nevertheless will never effect a person's conversion.
+
+**135.** But just as after the fall of the first parents there remained in human nature the ability to hear the secular discourses of wise men, which nevertheless are not an instrument for conversion, so also a person by his remaining powers can approach the assembly of the called and hear the preaching of God's Word, which is the instrument of the Holy Spirit, or stop his ears, meditate upon it, or reject it entirely.
+
+**136.** And just as those who hear and meditate upon the Lord's Law can attribute nothing to themselves—not even that little portion of which Erasmus speaks—in assenting to the divine promises, but that entire assent is the work and gift of the Holy Spirit alone in us, so also those who do not approach the assembly of the called, who neither hear God's Word nor meditate upon it, can charge all the blame for their destruction to themselves alone, and nothing to God, without considering any hidden decree of God made concerning their damnation, of which they falsely accuse God.
+
+**137.** For whom he elected, them he also called; whom he called, them he also justified; whom he justified, them he also glorified. [Romans 8.]
+
+**138.** Thus the cause of election is the same as that of justification: God's gratuitous mercy, declared through Christ to the whole world.
+
+**139.** Hence St. Paul affirms that God bore with great longsuffering the vessels of wrath prepared for destruction, not that he made them.
+
+**140.** For man made and formed himself a vessel of wrath, although in the beginning he had been made by God a vessel of glory and mercy.
+
+**141.** But the vessels of mercy, he says, God prepared for glory, whom he called.
+
+<!-- Source: canvas 593, printed p. 569 (misprinted 558) -->
+
+**142.** And just as this is God's work, so the former is the work of the devil and of perverted human nature, which deformed human nature and by this very act prepared it for destruction.[^xli-142]
+
+[^xli-142]: The Latin relative *qui* makes the precise attachment of “which deformed human nature” awkward after the reference to both the devil and perverted human nature. The causal contrast is retained; the syntax requires collation.
+
+**143.** Therefore the error of those who affirm that people saying the vessels of wrath are prepared by themselves are no less foolish than someone who affirms that a vessel is fashioned not by a potter but by itself is gross and palpable. [Beza, in his annotations on Romans, chapter 10.][^xli-143]
+
+[^xli-143]: The printed marginal reference reads Romans 10; the discussion of vessels is in Romans 9.
+
+**144.** For there is an immense difference between clay and human nature, since clay lacks choice and is of necessity subject in all things to the potter's will.
+
+**145.** But man, created by God in the beginning as a vessel of glory and left in the hand of his own counsel, made himself a vessel of dishonor at Satan's instigation, which God neither willed nor worked.
+
+**146.** Nor does St. Paul mean what they perversely infer when he teaches that the mass of all people, good and evil, is the same.
+
+**147.** Meanwhile we by no means deny that, since the ungodly are no less God's creatures than the godly, they also were formed by God, and that hell was prepared by the same God for those who by their unbelief excluded themselves from God's grace, bestowed through Christ so that they might be saved.
+
+**148.** Therefore the immutable truth stands that no one is saved unless elected by God and predestined to eternal life, according to that saying of Christ: “My sheep hear my voice, and I know them, and they follow me: and I give unto them eternal life; and they shall never perish, neither shall any man pluck them out of my hands.” [John 10.]
+
+**149.** To this pertains also that saying of St. Paul concerning Jacob and Esau: “The children being not yet born, neither having done any good or evil, that the purpose of God according to election might stand, not of works, but of him that calleth, it was said, The elder shall serve the younger. As it is written, Jacob have I loved, but Esau have I hated.” [Romans 9; Genesis 25; Malachi 1.]
+
+**150.** By these words the apostle wished to proclaim God's mercy, by which alone Jacob was saved.
+
+**151.** For the salvation of an elected person depends upon him who calls, not upon the worthiness of the one called.
+
+**152.** But that election is not absolute; it was made in Christ, according to that saying: “He chose us in Christ,” who died no less for Esau than for Jacob. [Ephesians 1.]
+
+**153.** Nor would deprivation of the birthright have damned the former, just as its acquisition did not save the latter.
+
+**154.** But contempt for the divine promise brought destruction upon Esau and his descendants <!-- Source: canvas 594, printed p. 570 --> the Edomites, a contempt which God did not will. Jacob's faith, however, brought salvation, which God willed and worked in him through the Holy Spirit's instrument, namely paternal instruction. Jacob heard and received it through God's grace, but Esau despised it.
+
+**155.** But as regards temptations concerning election, although there is one mass of the whole human race and the same condition as to nature, nevertheless those born of believing parents enjoy a great privilege.
+
+**156.** For although carnal birth contributes nothing to salvation, since it takes place in sins, nevertheless the promise not only pertains to them, but has also been sealed to them through Baptism. Through this washing they have been regenerated and grafted into God's Church.
+
+**157.** Therefore, when after growing up they perceive themselves to be troubled by Satan concerning their election, if they truly believe, they ought by no means to doubt it but diligently endeavor, according to Peter's admonition, to make it sure. [2 Peter 1.]
+
+**158.** For it has been revealed, offered, bestowed, and confirmed to them in Christ by him who calls. They ought as little to doubt this as it is wicked and sacrilegious to doubt God's promise confirmed by an oath and the sacraments.
+
+**159.** Contradicting this, the advocates of the error concerning predestination do not hesitate to affirm that not all infants are regenerated through Baptism, but only those whom God has destined to eternal salvation by that hidden decree.
+
+**160.** Therefore they say that Baptism is only a sign of regeneration, which God works in the baptized person not immediately but only after many years.
+
+**161.** Against this error we establish with certainty that all baptized infants are truly regenerated and grafted into Christ through this washing of regeneration. [Galatians 3.]
+
+**162.** But that, when they have grown up, they lose this grace of the Holy Spirit received in Baptism by committing sins against conscience, let them attribute not to God's hidden decree but to their own malice, through which they have fallen from God's grace.[^xli-162]
+
+[^xli-162]: This conclusion is printed “163,” followed by another “163.” The first is restored to 162.
+
+**163.** God's promise is also valid in adults who are baptized after the likeness of Simon Magus, even though they by no means enjoy it unless they have cast away unbelief.
+
+**164.** For our unbelief does not make God's promise or faithfulness void.
+
+<!-- Source: canvas 595, printed p. 571 -->
+
+**165.** No less pernicious is the error flowing from this perverse opinion concerning God's hidden decree, when they affirm that, because God's gifts are without repentance, those whom God has once deemed worthy of his saving grace do not lose the Holy Spirit through sins against conscience, but God's hidden seed remains in the elect like a spark of fire in the ashes.
+
+**166.** For David truly lost the Holy Spirit through adultery, whose grace the Lord granted him anew through Nathan's preaching of repentance.
+
+**167.** And the apostle openly testifies that those who have truly been grafted into the good olive tree can truly fall away.
+
+**168.** Just as also those who, cut out of the naturally wild olive tree, are grafted contrary to nature into the good olive tree, when he says: “Behold the goodness and severity of God: on them which fell, severity; but toward thee, the goodness of God, if thou continue: otherwise thou also shalt be cut off. And they also, if they abide not still in unbelief, shall be graffed in.” [Romans 11.]
+
+**169.** Here it must be diligently observed that those to be damned fall away not through some absolute and hidden decree of God but because of unbelief—because of unbelief, I say—just as those to be saved are grafted in through faith.
+
+**170.** And Christ testifies that, after an unclean spirit has been expelled, a person can become the lodging of seven worse spirits.
+
+**171.** Therefore God's gifts, as far as he is concerned, are always without repentance, since the divine nature is immutable and is not changed like man, but remains perpetually the same and consistent with itself.
+
+**172.** His immutable will is that all believe the Gospel and that those who believe be saved. [Mark 16.]
+
+**173.** Just as his will is also immutable that whoever does not believe be damned.
+
+**174.** Nor does the universality of the Gospel promises conflict with the particularity of election.
+
+**175.** For he has promised eternal salvation not indiscriminately to all but only to believers.
+
+**176.** Therefore particular election is included in the universal promise, lest anyone think that the Gospel's promise does not pertain to him because of his sins or some absolute decree of God perhaps made concerning his hidden and inevitable damnation.
+
+**177.** Therefore the doctrine is exceedingly sweet and full of consolation when divine election and predestination are set forth in Christ, <!-- Source: canvas 596, printed p. 572 --> whose cause is God's mere mercy offered in Christ, just as the cause of reprobation is none other than the unbelief of the ungodly, because they do not hear God's Word but despise it.
+
+**178.** Therefore they also do not obtain the Holy Spirit's grace so that they may believe.
+
+**179.** Through the preached Word, while he awakens faith in the hearers, the Holy Spirit inscribes the names of the elect in the book of life, that is, Christ.
+
+**180.** While these remain in faith and adhere to Christ through faith, no one can snatch them from Christ's hands.
+
+**181.** For just as they do not trust in their merits, so neither do they trust in their powers, but in the grace and power of Christ alone, by which alone they are fortified against the flesh, the devil, and the world. Always exulting in the hope of future glory, they work out their salvation in fear and trembling, lest through unbelief or other sins they fall from this grace of God, but that they may be preserved perpetually in Christ. To him, together with God the eternal Father and the Holy Spirit, be praise, honor, and glory forever. Amen.
+
+# Disputation XLII: On the Kingdom of Christ
+
+1574\. M. Zacharias Greins, of Stuttgart.[^xlii-respondent]
+
+[^xlii-respondent]: The name appears in abbreviated form as “Zach. Greins. Stutgard.” The expanded forename and surname reading are provisional pending identification.
+
+## Question
+
+Since the most august name of Christ has been preserved in the kingdom of Israel from the times of the prophets and propagated also to other peoples throughout the whole world, so that there seems to be no nation under the sun to which it is unknown, the nature of his kingdom is most worthy of investigation.
+
+## Theses
+
+**1.** For the Jews, however blinded, not only retain the name of Christ, but in hope of his kingdom—from which hope they have nevertheless entirely fallen by God's just judgment—endure the harshest bondage and an exile of fifteen hundred years under the appearance of great cheerfulness.
+
+**2.** The Turks also, whom they call hereditary enemies of the Christian religion, are so far from being strangers to Christ's name that Muhammad, whose religion the Turks profess, boasts that he was raised up by God for this purpose: to bring people back by the sword to obedience to Christ's Gospel, from which they had shamefully fallen away.
+
+**3.** But Christ's name seems less unknown among the <!-- Source: canvas 597, printed p. 573 --> papists, who suppose themselves to be Christ's sole and most beloved bride, and suppose that no one belongs to Christ's kingdom who does not acknowledge and approve their sacred rites.
+
+**4.** To say nothing of the countless sects, each of which claims both Christ's name and his kingdom for itself, although they are most alien to it.
+
+**5.** Therefore it is not only worthwhile but also very necessary rightly to know the nature and extent of Christ's kingdom, outside which no salvation is to be hoped for.
+
+**6.** But it is evident from the prophetic and apostolic writings that Christ's kingdom is spiritual, that is, Christ reigns in the human spirit, which he renews and subjects to his will.
+
+**7.** Therefore the weapons also are spiritual by which the human spirit is conquered so that it may serve Christ.
+
+**8.** He exercises this rule when he sits at the right hand of the power and majesty of the invisible God the Father, intercedes for us, gives the remission of sins and the Holy Spirit to his Church, sanctifies its children, and raises them on the last day to eternal life and glory.
+
+**9.** But because man is not only spirit but also flesh, he therefore bestows his benefits not without outward instruments which meet our eyes and senses.
+
+**10.** Therefore the ministry of the Gospel has been instituted and ordained, by which people are called to the acknowledgment of Christ and through which the Holy Spirit is efficacious.
+
+**11.** Therefore the error of the Schwenckfeldians must be condemned. They affirm that the Logos through his Spirit works the acknowledgment of God in believers in such a way that they judge the instruments not only unnecessary but also insulting to God; he is not efficacious through them but works the conversion of the elect without any instrument.
+
+**12.** False and erroneous also is the opinion of the Jews of our age by which they promise themselves a Christ who will lead the Jewish people, dispersed throughout the whole world, back to the land promised to their fathers and compensate for the miseries of an exile of fifteen hundred years with pleasures of every kind.
+
+**13.** This opinion is not so much erroneous as also foolish and absurd, since during this whole time they have lacked a prophet, and this carnal happiness, if there is any, would provide nothing to the dead and only scant consolation to the living, who will die shortly afterward.
