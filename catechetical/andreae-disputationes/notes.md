@@ -47,3 +47,7 @@ Disputation VII complete first draft, all 170 theses from canvases 72–89, plus
 ## 2026-12-07 — tranches VIII–IX and Wittenberg address
 
 Drafted VIII in full (53 theses, canvases 91–101), IX in full (101 propositions, canvases 102–115), and the entire address to the Wittenberg students (115–119). Continuous numbering checks pass. All 672 source JPGs are now present. Source/linguistic and KJV audits remain pending; completion here means first draft only. VIII.45 preserves the source's surprising `non omnimodo simplicissime unam` with a note; IX.43 corrects the duplicated printed 44 with a note. IX.88 Matthew chapter remains provisional. Next: X begins on canvas119, thesis3 continues120. No later text or front matter should be treated as translated yet.
+
+## 2026-12-07 — X working checkpoint
+
+X, On Christ's Person: complete first draft through numbered 300, canvases119–160; 301 numbered paragraphs because the printed duplicate58 is preserved as58a and58. Sequence check passes. X, On the Lord's Supper: drafted1–61, canvases160–169. Next62 begins at bottom169 and continues170. All quotations, polemical repetitions, and Greek distinctions retained. Page156 continuation of278 restored before279. Audits remain pending. Front matter and subsequent works not yet translated.
