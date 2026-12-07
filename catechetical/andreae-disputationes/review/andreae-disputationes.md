@@ -10690,3 +10690,255 @@ Since the most august name of Christ has been preserved in the kingdom of Israel
 **12.** False and erroneous also is the opinion of the Jews of our age by which they promise themselves a Christ who will lead the Jewish people, dispersed throughout the whole world, back to the land promised to their fathers and compensate for the miseries of an exile of fifteen hundred years with pleasures of every kind.
 
 **13.** This opinion is not so much erroneous as also foolish and absurd, since during this whole time they have lacked a prophet, and this carnal happiness, if there is any, would provide nothing to the dead and only scant consolation to the living, who will die shortly afterward.
+
+**14.** No less absurd also is the error of the Anabaptists, who have imagined <!-- Source: canvas 598, printed p. 574 --> that before the last day the Church will be a certain worldly polity in which the godly reign, destroy all the ungodly by arms, and occupy all dominions.
+
+**15.** For the kingdom of Christ or the Messiah is not of this world; rather, he was sent to testify to the truth, and whoever is of the truth hears him. [John 18.]
+
+**16.** For from the foundation of the world the Messiah has promised his subjects not the pleasures of this age but spiritual benefits, righteousness and eternal life, which are gifts not of this age but of the other.
+
+**17.** Therefore the citizens of Christ's kingdom are not only strangers and exiles in this world, but also dwell in the midst of enemies, as in foreign territory.
+
+**18.** This is the reason why all who wish to live godly suffer persecution in this world: they are killed all the day long and are reckoned as sheep for slaughter. [2 Timothy 3; Psalm 43.]
+
+**19.** For their life is hidden with Christ in God. But when Christ, who is the life of the elect, is manifested, then the elect also will be manifested with him in glory. There they will be like him, because they will see him as he is.
+
+**20.** Therefore the Church of Christ, which is his kingdom, is so far from invading the dominions of the world that it will rather dwell amid the greatest dangers and afflictions.
+
+**21.** Hence Scripture also declares that Antichrist's seat is established not outside Christ's kingdom, but that he will rule in God's temple, that is, in Christ's kingdom itself, until the last day. Christ, coming, will destroy him by his glorious advent. [2 Thessalonians 2.]
+
+**22.** His saying is that both swords have been given to him by God, so that he not only presides over bishops but also subjects emperors and kings to himself, and that it lies in his power to depose them from government and release their subjects from obedience to them.
+
+**23.** For since the Gospel is the ministry of the Spirit, it concerns spiritual and eternal goods also; it does not establish worldly dominions, as it is written: “The weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds.” With these weapons we demolish counsels and every high thing exalted against the knowledge of God. [2 Corinthians 10.]
+
+**24.** But although pastors of the churches have power to excommunicate the ungodly and impenitent who are guilty of manifest <!-- Source: canvas 599, printed p. 575 --> crimes, nevertheless they are permitted to do this not by bodily force but by the Word alone.
+
+**25.** The Chiliasts also err concerning Christ's kingdom, dreaming that the godly will reign with Christ on earth for a thousand years in the first resurrection which they invent.
+
+**26.** But when the Anabaptists together with the Jews adduce testimonies of the prophets by which they seem to describe the Messiah's kingdom as worldly, they follow their own carnal dreams rather than attend to the prophets' meaning.
+
+**27.** For although they employ figures drawn from worldly dominions, nevertheless they expressly testify that Christ's kingdom will be spiritual.
+
+**28.** And Daniel openly testifies that Christ will be killed, as Isaiah also testifies that he will lay down his soul for sins.
+
+**29.** The Gospel written by the apostles, which is the best interpreter of the prophets, manifestly affirms the same.
+
+**30.** But although Christ's kingdom is one and eternal, nevertheless it has a twofold mode.
+
+**31.** For it is only begun in this life, in which the faithful receive the firstfruits of the Spirit, subject to many afflictions, as it is written: “And they that understand among the people shall instruct many, and they shall fall by the sword.”
+
+**32.** But in the other age its perfection will be supreme; and when Christ has been subjected to him who subjected all things to him, God will be all in all. To him be praise, honor, and glory forever. Amen.
+
+# Disputation XLIII: On Antichrist
+
+1572\. Respondent: M. Christoph Hermann, of Kirchheim.[^xliii-respondent]
+
+[^xliii-respondent]: The source abbreviates the name and place “Christop. Herman. Kircheim.” The expansion is provisional pending identification.
+
+## Question
+
+Since various opinions concerning Antichrist have arisen in the Church—against whom Christ and his apostles diligently admonished all the truly godly to guard themselves—it is worthwhile to investigate who he is.
+
+## Propositions
+
+**1.** For although the name Antichrist applies to all who oppose Christ's doctrine, concerning whom John says in his canonical epistle, “Little children, it is the last time: and as ye have heard that antichrist shall <!-- Source: canvas 600, printed p. 576 --> come, even now are there many antichrists; whereby we know that it is the last time,” [1 John 2.]
+
+**2.** Nevertheless there is no doubt that St. Paul wished to designate a particular and eminent adversary of Christ, in whom all the filth of ungodliness and abomination has flowed together, to whom the name Antichrist also applies most properly, when he writes: “For the Lord shall not come, except there come a falling away first, and that wicked man be revealed, the son of perdition; who is an adversary and exalteth himself above all that is called God and divine power, so that he sitteth in the temple of God, shewing himself that he is God.” [2 Thessalonians 2.]
+
+**3.** But although there are many marks by which this eminent Antichrist has been described by Christ and the apostles, nevertheless we judge the chief ones to consist in the wonders and lying signs of his kingdom, because in some manner he shares the others with the remaining false teachers, the common antichrists.
+
+**4.** But especially false is what certain persons ignorant of Holy Scripture have hitherto fabled concerning one person who will arise from the tribe of Dan, like a serpent in the way and a horned snake in the path. [Genesis 49.]
+
+**5.** For after the scattering of the Jewish people predicted by the prophets, the remnants of the Jews will never aspire to such a kingdom in which the prophecy concerning Antichrist's kingdom can be fulfilled.
+
+**6.** Nor must the Turkish Muhammad be regarded as the Antichrist of whom the apostle Paul preaches. He says that he needs no miracles, wonders, and signs because his religion has been confirmed by the miracles of Christ and the apostles; yet he blasphemes Christ and cruelly persecutes him in his members.
+
+**7.** And the means by which Muhammad, like a most atrocious pagan persecutor, has attempted not to deceive but to devastate the Lord's Church are too gross to deceive those devoted to the Christian name. In his kingdom, or rather barbarous tyranny, neither Holy Scripture—the books of the Old or New Testament—nor the sacraments, the power of the keys, the Apostles' Creed, the Lord's Prayer, or the Decalogue has a place. Rather, true religion being entirely neglected and trampled underfoot, everything in his kingdom is done according to his whim.
+
+**8.** But according to the apostle's prophecy Antichrist will reign, and indeed not outside God's Church but in God's temple, where the number of the elect must be sought. His appearance <!-- Source: canvas 601, printed p. 577 --> of holiness and religion, meeting everyone's eyes, will be so great that, according to Christ's prophecy, even the elect would be led into error if it were possible. “Having,” says the apostle, “a form of godliness, but denying its truth.” [2 Timothy 3.][^xliii-8]
+
+[^xliii-8]: The source reads “truth” (*veritatem*) rather than the usual “power” in the citation of 2 Timothy 3:5.
+
+**9.** Nor can they with any plausibility twist the apostle's prophecy concerning Antichrist against us poor little Lutherans, as they call us, whom they loudly proclaim to be so destitute of all wonders and miracles that we cannot even heal a lame dog.
+
+**10.** This we indeed willingly acknowledge, since we bring no doctrine other than Christ's, which has been confirmed by his astonishing miracles.
+
+**11.** But Antichrist's new doctrine needs new wonders, signs, and miracles.
+
+**12.** This Antichrist is none other than the Roman papacy, in which all the marks coincide by which Christ and the apostles described the idol of abomination, Antichrist, against whom posterity must guard itself.
+
+**13.** For he sits, that is, reigns, in God's temple and rules over the consciences of peoples who acknowledge Holy Scripture, the books of the Old and New Testaments, and possess and approve Baptism, the Lord's Supper, absolution, all the parts of the catechism, the Apostles' Creed, the Lord's Prayer, and the Decalogue.
+
+**14.** And this kingdom of his, from the highest head to the lowest member, has been so constituted by its laws that, with the Mosaic polity excepted, there has scarcely been a kingdom on earth which could be compared with Antichrist's kingdom in respect of order.
+
+**15.** For whoever has injured even a doorkeeper or the lowest parish priest has touched the apple of the Roman pontiff's eye. The most severe observance of this order, as the sinews of the pontifical kingdom, has also strengthened Antichrist's tyranny.
+
+**16.** From this it is understood that those do not rightly understand Antichrist's kingdom who ask whether there was also a Church under the papacy and whether any were saved under it.
+
+**17.** For Antichrist's very seat certainly teaches that under the papacy and its densest darkness there was a Church, and indeed a most choice one, that is, truly godly, faithful, and elect persons who were undoubtedly saved.
+
+**18.** For if there had been no elect persons in this assembly, there would have been no kingdom of Antichrist, who, according to Christ's and the apostle's prophecy, had to reign in God's temple, that is, in the midst of the true Church.
+
+**19.** But Antichrist employed such cunning that, although he seemed to concede to the Church the aforementioned treasure—Holy Scripture, Baptism, the Lord's Supper, <!-- Source: canvas 602, printed p. 578 --> the Apostles' Creed, the Lord's Prayer, etc.—and indeed to commend and protect it, nevertheless he so contaminated and corrupted it by his constitutions that it profited the multitude embracing his constitutions nothing.[^xliii-19]
+
+[^xliii-19]: The source misnumbers this proposition “91.”
+
+**20.** For the end of the doctrine of Law and Gospel is that people, having acknowledged their sins, receive the remission of sins in Christ's merit alone, applied through faith alone, and give thanks to God.
+
+**21.** But the Roman Antichrist directed the powers of his whole kingdom to this end: that, with the merit of Christ alone obscured and obliterated, the whole world might be led to the merits of its own works and confidence in them.
+
+**22.** Hence it came about that, just as the Roman pontiff's person and all his majesty oppose Christ's person and humility, so also the pope's doctrine conflicts diametrically with Christ's doctrine.
+
+**23.** In perverting this he not only opposed himself to Christ but exalted himself above him, moved by no reverence even for his most holy testament, which he changed with sacrilegious audacity and deprived the laity of the use of the consecrated cup under penalty of anathema.
+
+**24.** Since he could not ascend to this kingdom immediately because of the brightness of Christ's name, he prepared a way for himself by long circuitous paths and the passage of many centuries, laying now one and now another of its foundations.
+
+**25.** And this is the mystery of iniquity of which St. Paul speaks, which he affirms had already begun in his own time.
+
+**26.** For he speaks of a horrible falling away which will so occupy the whole Church of God that the enemies of truth, retaining the name of the Church and indeed claiming it for themselves alone, will trample upon God's true Church.
+
+**27.** The spirit of Antichrist attempted this falling away in wonderful ways in the primitive Church.
+
+**28.** Yet there is a great falling away from Christ's doctrine by which Muhammad through his Quran has torn an almost infinite multitude of people from the body of the true Church.
+
+**29.** In this manner Muhammad also claims his own part in the fulfillment of Paul's prophecy, in his own way.
+
+**30.** Nevertheless, the wicked man and son of perdition who is the adversary of whom the apostle speaks must not be sought in that assembly where scarcely any trace of the Christian religion remains.
+
+**31.** Rather, he will exercise his dominion in God's temple, that is, in God's true Church, which is and remains Christ's Church and bride, where all things left intact <!-- Source: canvas 603, printed p. 579 --> in God's Word have been contaminated and corrupted by his opinions and tyranny.
+
+**32.** For in the papacy there was true Holy Scripture, intact and by no means corrupted; there was true Baptism, the true Lord's Supper, true absolution, the true Creed, the true Lord's Prayer, the true Decalogue, and therefore also a true and holy Church. But all things were so oppressed by the Roman pontiff's tyranny and the monks' opinions that they could be recognized and distinguished from human traditions only by the elect.
+
+**33.** Nor were defenders of truth lacking who in each age censured the errors creeping in.
+
+**34.** Moreover, the opinion and persuasion concerning his holiness were so great among most people that Antichrist seemed not only to detest fornication and adulteries but even to abstain from lawful things, that is, marriage, under the pretext of virginity and chastity through the administration of celibacy; and he excluded from it priests who carried the Lord's vessels in God's temple, contrary to the apostle's express testimony, with a most severe and more than Cyclopean tyranny.
+
+**35.** Such great signs and wonders were also added, by which he confirmed all his traditions contrary to God's Word, that he turned almost the entire world to astonishment. The Lombard History, the Legend of the Saints, is a most sufficient witness to this.
+
+**36.** By these alone the papists, convicted of ungodliness by God's express Word, attempt to defend their forms of worship, because in their opinion God would not have permitted such things to happen unless this worship of saints, and therefore the entire pontifical kingdom, were approved by him.
+
+**37.** But lest this kingdom be shaken in any way, and so that it might endure, the spirit of Antichrist judged that above all a head of ungodliness must be established, by whose authority and command everything would be done.
+
+**38.** Therefore, seizing the opportunity that Rome was the head of the world, he wished it also to be the metropolis and head of his kingdom.
+
+**39.** Its beginnings seemed sufficiently auspicious to him because in ecumenical councils convened by the authority of godly emperors the first seat belonged to the bishop of Rome.
+
+**40.** Since the godly bishops of Rome in the primitive Church were content with this dignity, they not only left the rights and privileges of individual metropolitans inviolate—each of whom had full authority in his own diocese—but, when occasion offered, defended them against ambitious men by their intercessions through the aid of the emperors.
+
+<!-- Source: canvas 604, printed p. 580 -->
+
+**41.** Thus Leo I, against the arrogance of Anatolius of Constantinople, defended the dignity, rights, and privileges of the sees of Alexandria and Antioch according to the canons of the Council of Nicaea, through the aid of Emperor Marcian and Empress Pulcheria.
+
+**42.** Thus the fathers of the Council of Nicaea attributed no greater or fuller authority to the bishop of Rome than to the bishop of Alexandria or Antioch, “because,” says the council's canon, “a like custom belongs also to the bishop of the city of Rome.”
+
+**43.** Afterward, when the bishop of Constantinople, stirred by ambition because the seat of the Roman Empire had been transferred to Constantinople, called himself universal patriarch, Gregory, bishop of Rome, opposing him, abominated that expression as wicked, ungodly, and unspeakable. He also refuses it when written to him by Eulogius, bishop of Alexandria: “In the preface,” he says, “of the letter which you addressed to me, you took care to impress the word of a proud appellation, calling me universal pope. I beg that your holiness, most sweet to me, do this no further. For what is bestowed upon another beyond what reason requires is taken away from you. For if your holiness calls me universal pope, you deny that you yourself are what you confess me to be universally. And indeed your holiness knows that this was offered to my predecessors in the holy Synod of Chalcedon and afterward by the succeeding fathers; nevertheless none of them ever wished to use this title.” [Book 7, epistle 30.]
+
+**44.** And Gregory did not conceal what lay hidden under the same title and what Satan sought, when he said: “But I confidently say that whoever calls himself universal bishop, or desires to be called so, in his exaltation precedes Antichrist, because by being proud he places himself before the others.” [Book 6, epistle 194.]
+
+**45.** Boniface III, receiving this mark of Antichrist from Phocas and transmitting it to posterity, bestowed Antichrist's kingdom together with the title upon his successors.
+
+**46.** Once this had been obtained and confirmed by the passage of time, the Roman pontiffs arrogated to themselves authority over all churches, which they received neither from Christ nor from Peter.
+
+**47.** Hence those sayings peculiar to Antichrist: “Where there is superiority, there is the power of commanding; the necessity of obeying awaits the rest.” “The pope is superior to councils.” “The pope cannot err.” “The pope is the universal bishop of all churches and the supreme head on earth.” “The pope is a divine power, presenting himself as a certain invisible God.” <!-- Source: canvas 605, printed p. 581 --> “The pope can change the form of the sacraments handed down by the apostles.” “The pope must be believed absolutely.” “The pope can decree against the epistles of St. Paul.” “All things are permitted to the pope,” etc.
+
+**48.** And the chapter in Gratian's Decree is well known: “If the pope, neglectful of his own and his brethren's salvation, is found useless and remiss in his works, and moreover silent concerning the good, which harms himself and everyone more, nevertheless he leads innumerable peoples in crowds with himself, the foremost slave of hell, to be beaten with many stripes with him forever. No mortal presumes here to reprove his faults, because he who is to judge all is to be judged by no one, unless he is found to have deviated from the faith. For his perpetual stability the whole body of the faithful prays the more earnestly, the more closely it perceives that its own salvation, after God, depends upon his safety.” [Gratian, Distinction 40, chapter *Si papa*.]
+
+**49.** With this lust for ruling confirmed in the Roman pontiff, God's temple in which he sits, that is, the Church spread far and wide, has been filled with countless errors and more than abominable idol-madness, the merit of Christ alone being obscured.
+
+**50.** And when, by a misguided imitation of the Jews, he assumed for himself the role of high priest in the Church without any evangelical authority, as with all other things, so especially he converted the instituted sacrament of Christ's most holy body and blood into a propitiatory sacrifice for the sins of the living and the dead. This world has seen no greater abomination than that.
+
+**51.** To commend it to the inexperienced multitude, he adorned it, according to Daniel's prophecy and John's Revelation, with gold, silver, purple, fine linen, pearls, and splendid things of that kind.
+
+**52.** While by this he professes to celebrate the remembrance of Christ's death, the evil spirit, the man of sin and son of perdition, has led all spectators away from confidence in Christ's death alone to confidence in their own works and merits.
+
+**53.** For not the merit of Christ's work alone, but the work of the sacrificing priest, contrary to the merit of Christ's death, was commended as propitiatory for the sins of the living and the dead.
+
+**54.** Hence private masses were instituted and increased without limit, and indeed a peculiar kind of priests, not only unfit to teach the Gospel but scarcely literate, was consecrated solely to sacrifice for the living and the dead.
+
+<!-- Source: canvas 606, printed p. 582 -->
+
+**55.** With this worship confirmed, a door was opened to the devil, through which he introduced idolatries and superstitions of every kind into God's Church. By these all things which by their nature were good and proper to God's Church were contaminated.
+
+**56.** Yet in these things, always to deceive the simple, there resounded the name of God, the holy Trinity, Father, Son, Holy Spirit, the Church, Baptism, the sacrament of Christ's body and blood, invocation, thanksgiving, and the glorification of the divine name.
+
+**57.** Hence the worship, invocation, and merits of saints were confirmed by almost countless but lying miracles. Their vanity is so great that by these very things even the devil himself mocked people's credulity and frivolity, as the legend of Gangolf relates.
+
+**58.** Although God is not the author of all these things, nevertheless according to his most just judgment he permitted them to happen in order to avenge the world's ingratitude. “Because they received not the love of the truth, that they might be saved, therefore God,” says the apostle, “sent them the working of delusion, that they should believe a lie: that all might be judged who believed not the truth, but approved unrighteousness.” [2 Thessalonians 2.]
+
+**59.** Although this final calamity of the world, brought about by Satan's cunning, grew through human power, nevertheless it will not be destroyed by human power.
+
+**60.** For since, according to the prophet's prediction, he dispenses the treasures of the world, joined with all the delights of the flesh, to his worshippers, he will always have those who establish his kingdom until the end of the age.
+
+**61.** But because he exercises tyranny over people's consciences, which he subjects to himself and holds captive by an opinion of holiness and a false persuasion of divine authority, he is slain only by the Spirit of the Lord's mouth.
+
+**62.** This happens through the Word of the Gospel, through which Christ, efficacious by his Holy Spirit, tears from the Roman pontiff the mask by which he passed himself off in God's temple as Christ's vicar, so that all the godly may recognize him as Antichrist, who fights under Christ's banner against Christ and his true members.
+
+**63.** Although before the last day, according to Revelation, the whore arrayed in purple and scarlet, adorned with gold, precious stone, and pearls, having in her hand a golden cup full of abomination and the filthiness of her fornication, and upon her forehead a name written, “Mystery, Babylon the Great, the Mother of Fornications and Abominations of the Earth,” drunk with the blood of the saints and the blood of the martyrs of Jesus, will go to destruction, be stripped naked, and be deprived of her <!-- Source: canvas 607, printed p. 583 --> riches, nevertheless, according to the apostle's prophecy, the Lord will utterly destroy her at his last advent. [Revelation 17 and 18.]
+
+**64.** Since therefore the Roman pontiff is undoubtedly Antichrist, that adversary of God who must be cast into the lake of burning fire and brimstone, let all who wish to deliver their souls guard themselves against the mark of this beast and come out of her, lest they become partakers of her sins and receive of her plagues.
+
+**65.** Meanwhile, however, let them also remember that not all things which he has abused to establish his kingdom are peculiar to Antichrist and therefore to be rejected.
+
+**66.** For in that way Holy Scripture, the sacraments, the Lord's Prayer, the Decalogue, etc., and indeed the name of God, the most holy Trinity, would also have to be cast away, which in the papacy he has impiously profaned to confirm idolatries of every kind.
+
+**67.** To this also pertains the arrangement of ecclesiastical order. When it is neglected or disturbed, we see contempt for the ministry of the Word, and indeed for the whole of true religion, follow.
+
+**68.** But although the authority of godly bishops must be diligently preserved, nevertheless no one is permitted to rule in the Church at his own discretion.
+
+**69.** But since, according to their gifts, some are subject to others in ecclesiastical office, unless this authority remains safe and sound for the ministers of the Church, no less danger must be feared from that disorder and anarchy than the Church has experienced under pontifical tyranny.
+
+**70.** Therefore, just as the pontiff's arrogance and tyranny are deservedly condemned because he cast the magistrate down from his position so that he might not examine religion, so also the rashness of the magistrate must be condemned when he so subjects the Church's ministers to himself that he strips them of all authority, seizes for himself the things belonging to ecclesiastical office, and excludes the Church's ministers from all judgment and examination in ecclesiastical cases and those pertaining to ministers.
+
+**71.** We see this happen where magistrates, out of hatred for the episcopal name, arrange matters in the Church at their own discretion contrary to the Church's custom, judge ministers, and, without lawful examination, of which theologians are entirely despoiled, now reject and now receive them.
+
+**72.** But the middle way, most pleasing to God, is that by which the chief judge and chief priest—that is, the magistrate of each place, who is reckoned in the place of the Church's elders whom the primitive Church had as guardians of public discipline, and the bishop of the Church—joined together, combine their <!-- Source: canvas 608, printed p. 584 --> labors in ecclesiastical affairs, so that the remaining ministers of the Church are kept in their duty, purity of doctrine and public discipline are preserved, and ecclesiastical goods are not profaned but preserved for God's worship, the support of the Church's ministers, schools, and the poor, and public, lawful, and necessary uses.
+
+**73.** But by a bishop we understand not a mitred and masked creature of the Roman pontiff or Antichrist, but a godly and learned man, adorned with the remaining virtues necessary for the administration of the Church, the principal minister of the Church in each province or distinguished city, such as ecclesiastical history and the holy ecumenical councils teach existed in the primitive Church.
+
+**74.** For in this manner the magistrate, not exceeding the measure and limits of his office, will clear himself of the charge of meddling in another's oversight and the things contained under it; and the Church's ministers will be entirely freed from the suspicion of seeking dominion. For the former, because of the bishops' admonitions and inspections, will by no means dare to profane the Church's goods; and the latter, kept in their duty by the authority of the magistrate present, will not dare to establish anything at their own discretion.
+
+# Disputation XLIV: On the Resurrection of the Dead
+
+1574\. Respondent: M. Melchior Bestlin, of Böblingen.[^xliv-respondent]
+
+[^xliv-respondent]: The source reads “Melchior Bæstlin, Bobling.” The surname is provisionally rendered Bestlin pending identification.
+
+## Theses
+
+**1.** Since, after the doctrine of the creation of all things from nothing, scarcely any article of our Christian faith and religion seems to conflict more with human reason than that concerning the resurrection of the flesh, we shall also teach its certainty in a brief disputation.
+
+**2.** Not only do the Epicureans of our age mock it, but in all ages even men renowned for learning and godliness have condemned it as absurd.
+
+**3.** Among these in Christ's time were the Sadducees, so named from righteousness, who boasted before the people of a certain peculiar holiness.
+
+**4.** The apostles St. Peter and Paul testify that there will be very many like these in the world's old age.
+
+**5.** Although the Lord has set before us a certain likeness of it in nature, since we see that a grain cast into the earth first dies and decays before it is born anew and grows into a stalk, <!-- Source: canvas 609, printed p. 585 --> so that the blindness of the human mind may the more readily submit itself to the Lord's Word, nevertheless undoubted faith in it rests upon God's Word alone.
+
+**6.** Therefore there are chiefly two foundations of it. One is God's Word, which openly testifies concerning the resurrection of the flesh. The other is the examples of those who, having truly died, rose again.
+
+**7.** For Christ and the holy fathers and prophets raised with him did not suddenly vanish like fleeting specters. Rather, there were frequent and prolonged meetings and familiar conversations concerning so great a work of God, the restoration of human nature, and so great a glory of God bestowed upon us.
+
+**8.** By these the truth of the divine promises was confirmed, where we read written: “Thy dead shall live; my slain shall rise again.” [Isaiah 26.]
+
+**9.** But although not only the godly and faithful but also the ungodly and unbelieving will rise from the dead, nevertheless the condition of the latter will differ from that of the former.
+
+**10.** For the former will rise to life and glory, John 5; but the latter to judgment, “whose worm shall not die, and their fire shall not be quenched,” Isaiah 65.[^xliv-10]
+
+[^xliv-10]: The source cites Isaiah 65; the words concerning the worm and fire occur in Isaiah 66:24.
+
+**11.** But what the condition of the bodies will be is something we believe rather than something that may be investigated by the thoughts of human reason.
+
+**12.** For although the apostle affirms that a spiritual body rises, nevertheless he does not explain its nature.
+
+**13.** But some wrongly infer that the same flesh which was buried will not rise, because the apostle says that a natural body is sown and a spiritual body rises.
+
+**14.** For it is numerically the same body and the same flesh both which is buried and which rises, as it is written: “Again I shall be clothed with my skin, and in my flesh I shall see God. I myself shall see him, and my eyes shall behold him, and not another. This hope of mine is laid up in my bosom.”
+
+**15.** But because that which rises is called spiritual, it must not be thought to have been changed into a spirit. “Handle me,” says Christ, “for a spirit hath not flesh and bones, as ye see me have.”
+
+**16.** Rather, this must be referred to the glory and majesty which our bodies will have because of the most excellent indwelling of God's Spirit, by which he will be all in all.
+
+**17.** But we can more readily explain what this is not than what it is. For eye has not seen, nor ear heard, nor has it entered into the heart of man.[^xliv-17]
+
+[^xliv-17]: The source misnumbers this conclusion “15.”
