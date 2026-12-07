@@ -144,3 +144,8 @@ XLI all181 conclusions translated579–596. XLII Kingdom heading, question,1–1
 ## Checkpoint: Kingdom and Antichrist complete in draft
 
 XLII32complete596–599; XLIII74complete599–608; XLIV1–17done608–609. Next XLIV18canvas610. Audit XLII18Psalm43 source retained. XLIII8source truth vs power2Tim3 noted;19printed91 restored;43 Gregory long quotation complete;44 source6ep194 retained;47 invisible God source retained;48 entire Si papa quote translated, primo mancipio attachment provisional;50Greek kakozelia;63entire Revelation composite;72chief judge/priest and elder parenthesis complete;74Greek allotrioepiskopia rendered meddling in another oversight. XLIVrespondent Bæstlin provisional;7Christ with raised saints extensive conversations source assertion retained;8Isaiah my slain;10Isa65 vs66note;14full Job Vulgatevariant;17printed15restored.
+
+
+## Checkpoint: Resurrection and Calamities complete in draft
+
+XLIV31complete608–611; XLV40complete611–614; XLVI1–12complete615. Next XLVI13canvas616. XLIV21–23 no physical place/physical body claims carefully preserved as distinct from earlier same-body claim;30divine omnipotence Christ is/has preserved. XLV13secundum cursum terrae rendered course of earthly affairs note;17Romans variant all guilty;23Jer30lest seem innocent;31Christian philosophy syntax contextual;37philosophers cannot calm submit nofaith. XLVI1575JohannBerlocherBavarian;9Psalm109small marginal provisional. Full audit and exports pending.

@@ -10942,3 +10942,157 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 **17.** But we can more readily explain what this is not than what it is. For eye has not seen, nor ear heard, nor has it entered into the heart of man.[^xliv-17]
 
 [^xliv-17]: The source misnumbers this conclusion “15.”
+
+<!-- Source: canvas 610, printed p. 586 -->
+
+**18.** Just as also the other things which will pertain to the perfect blessedness of the saints.
+
+**19.** But especially to be reproved is the opinion of those who dream of bodily pleasures in the other age, such as Muhammad promised his worshippers in the Quran.
+
+**20.** Not very unlike these are those who attribute to Christ and the other saints rising with him I know not what sittings and strollings in heaven.
+
+**21.** For just as in that eternity there is no time, so also there is no physical place.
+
+**22.** For a physical body will not rise, but a spiritual one, which has laid aside physical properties.
+
+**23.** Therefore those also err who affirm that Christ's body is contained in heaven by physical location.
+
+**24.** But when Christ says, “I go to prepare a place for you,” this is not unlike his saying, “Ye shall eat and drink with me in my kingdom.” There, by words drawn from worldly things, he explains the happiness and blessedness of the other life.
+
+**25.** There will also be a great difference among glorified bodies, as it is written: “There is one glory of the sun, and another glory of the moon, and another glory of the stars: for one star differeth from another star in glory. So also is the resurrection of the dead.”
+
+**26.** And just as there will be degrees of punishments in hell, as it is written, “It shall be more tolerable for Sodom,” etc., so also there will be degrees of glory among those to be saved.
+
+**27.** Yet this glory is produced not by the merits of human works, as the papists have trifled concerning their little crowns, but by the gratuitous promise of divine kindness, by which he has promised a reward to those who put the gifts they have received to good use.
+
+**28.** But the divine majesty of Christ's flesh in heaven differs in its entire kind from this glory, by which it has been placed at the right hand of God's power and majesty.
+
+**29.** For although Enoch, Elijah, and others are in heaven with Christ, and their bodies in their own degree have been conformed to Christ's glorious body, nevertheless none of them has been placed or ever will be placed at the right hand of almighty God.
+
+**30.** Therefore also the power of Christ the man is not some intermediate power between God's and the saints', but the same divine omnipotence which Christ himself is according to the divine nature, and which according to the <!-- Source: canvas 611, printed p. 587 --> human nature he has from the personal union. This has happened to none of the saints, and in this manner this man alone is omnipotent.
+
+**31.** Whoever denies the real communion of this in Christ in the manner explained denies Christ's true ascension into heaven and his sitting at the right hand of God's power and majesty, and indeed Christ himself, who is our life and salvation.
+
+# Disputation XLV: On Calamities, the Cross, and True Consolations
+
+1575\. Respondent: M. Thomas Loher, of Sindelfingen.
+
+## Theses
+
+**1.** Since man, the most excellent of all creatures on earth, created by God to rule over all the others, is subject to infinite and most grievous afflictions and miseries, what the cause and explanation of this not only seem to be but truly are is a matter especially worthy of a theologian and exceedingly necessary.
+
+**2.** For whether we regard God's providence or his supreme goodness, the disturbance of order in the most excellent creature seems a thing to wonder at.
+
+**3.** And all the more because we see that generally the best people not only fare badly but are afflicted, almost beyond their strength, more than other people, even the most wicked.
+
+**4.** Not only do secular histories recount countless examples of this, but the Holy Scriptures also spend the greatest part of their narrative in recalling the misery of the most holy fathers, prophets, and apostles.
+
+**5.** This inversion of things finally brought it about that people, rushing into Epicurean opinions, not only denied God's providence but even extinguished in their minds every distinction between honorable and shameful things.
+
+**6.** Many also, when they fell into despair through considering these evils, were unable to extricate themselves by any means.
+
+**7.** Therefore the doctrine concerning the cross and calamities is exceedingly necessary in God's Church, since Christ's faithful people are especially oppressed by them on this earth, beyond all other peoples, at all times.
+
+**8.** But the philosophers erred at the outset when, not ascending beyond their reason, <!-- Source: canvas 612, printed p. 588 --> they placed the cause in matter, which because of privation continually desires different forms.
+
+**9.** For just as sin in human nature is not a form but a deformity, so also all evils which follow sin as its effects must be numbered among privations rather than forms.
+
+**10.** Therefore the Christian must ascend higher in order to attain the first cause of such changes.
+
+**11.** Those also err who number the conjunction and position of the stars among the efficient causes of these evils because they variously temper matter.
+
+**12.** For although the heavenly bodies have their own power to act upon these lower things, nevertheless they were by no means created by God to impel people to sins.
+
+**13.** And their power is directed according to the course of earthly affairs, so that their efficacy depends more upon the earth than the earth upon heaven's motion, as it is written: “If ye walk in my commandments, I will give you the early and latter rain.”[^xlv-13]
+
+[^xlv-13]: The source's *secundum cursum terrae* is rendered “according to the course of earthly affairs” in light of the ensuing moral condition concerning obedience. The phrase requires further collation.
+
+**14.** Yet observations of the course of the stars are not on that account to be despised, but are most worthy of a Christian. God wonderfully orders this course for people's welfare, so that he either exercises or withdraws their power whenever and wherever it has seemed good to God according to the good pleasure of his will.
+
+**15.** Therefore sayings which attribute dominion over earthly things to the planets are not only profane but ungodly, proceeding from Chaldea, not the Church, and are intolerable in the Church.
+
+**16.** But the Church alone in the whole world knows the true causes of afflictions and disorder, of which human philosophy is for the greatest part ignorant.
+
+**17.** The first cause is the disobedience of our first parents and the corruption itself propagated through them to their descendants, as it is written: “Through sin death entered into the world, and death passed upon all men, because all are guilty.” [Romans 5.]
+
+**18.** From this it flowed that the life-giving vigor placed by God in human nature became weaker, so that wretched nature, deprived of its gift, rushes into death because of God's wrath.
+
+**19.** After this corruption of nature, the greatest darkness also followed in the mind, producing countless errors by which people are carried into their own destruction.
+
+<!-- Source: canvas 613, printed p. 589 -->
+
+**20.** To this is added the fury of the devil, the spirit hostile to God, who out of hatred for God rages against the weakness of human nature and increases its evils.
+
+**21.** From this it is understood how great sin is, since all these evils follow it as their fountain and origin.
+
+**22.** But human reason can extricate itself still less when it sees that those especially, and more than others, are afflicted in this world whom it perceives to be true cultivators of righteousness and holiness.
+
+**23.** For it is ignorant of the original vice which adheres even to the regenerate in this life, because of which they are not unjustly afflicted by God, as it is written: “I will chastise thee, lest thou seem innocent to thyself.” And: “Judgment begins at the house of God.” [Jeremiah 30; 1 Peter 4.]
+
+**24.** And because Satan also burns with greater hatred of Christ and the Church, he therefore plots against the Church more furiously.
+
+**25.** Often also calamities are punishments of particular offenses, which God, truly angry at sins, inflicts upon people both to punish wicked deeds and to recall the fallen to repentance.
+
+**26.** But especially glorious in the afflictions of the saints is this: that the distinction between human philosophy and heavenly doctrine may be seen. To the latter the holy martyrs bear illustrious testimony by their constancy, and they overcome the world's vanity by an undoubted hope of immortality, glory, and eternal grace, which belongs only to the godly and which they do not share with the philosophers.
+
+**27.** For they endured intolerable pains not for the sake of some vain glory, but to serve and celebrate God.
+
+**28.** And since they understand that, because of their inward uncleanness, security, self-admiration, and very many doubts, it is advantageous for them that faith and true invocation be awakened, they glory in the afflictions themselves, as the apostle bears witness. [Romans 5.]
+
+**29.** But just as human philosophy does not see the principal causes of human miseries, so also it is ignorant of efficacious remedies.
+
+**30.** This is the reason why even the wisest, as they call them, are either most foolish, flee their calling, or are broken and succumb in the struggle of temptations.
+
+**31.** But when people have been imbued with Christian philosophy, they oppose divine providence to the mutability of fortune and human events. They know that by it not only good things are sent from God, but evil things also are determined in their order, so that a hair does not fall from the head without the will of God the Father.
+
+<!-- Source: canvas 614, printed p. 590 -->
+
+**32.** And this doctrine is peculiar to the Gospel: that believers are certain that the human race has been subjected to so many immense miseries not to rush into eternal destruction, but to acknowledge God's wrath against sins, be recalled to repentance by this admonition, and return to God as its helper.
+
+**33.** For they are certain of God's help and presence, that he will either mitigate the punishments or deliver them entirely.
+
+**34.** Therefore with true faith and fervent invocation they flee to God, trusting in the Mediator, who took upon himself what is most grievous in afflictions and, having appeased God's wrath and expiated sin, rendered afflictions salutary for us, so that they serve the future glory of God's children.
+
+**35.** Since this faith and invocation sometimes become colder even in the truly godly, they are kindled and stirred up by the fire of afflictions.
+
+**36.** And afflictions are the material of a virtue exceedingly beautiful and peculiar to Christians: patience, by which they know that they render holy obedience to God and therefore cheerfully submit themselves to his will.
+
+**37.** But although admonitions concerning patience also exist among the philosophers, nevertheless, since they do not ascend above reason's judgment, they are far too low for those lacking Christian faith to be able to submit themselves to God with a composed mind.
+
+**38.** For philosophical patience is to obey reason in miseries, so that we moderate grief to this extent: that we do nothing contrary to justice or other virtues.
+
+**39.** But Christian patience is to obey God in enduring miseries, lest we either fall away from God, become angry with him, or act against God's other precepts, but rather moderate the grief of our mind and await help and alleviation from God.
+
+**40.** Therefore in our miseries let us separate ourselves from the pagans and seek firm consolation in God's Word alone.
+
+# Disputation XLVI: On the Invocation of God
+
+<!-- Source: canvas 615, printed p. 591 -->
+
+1575\. Respondent: M. Johann Berlocher, Bavarian.
+
+## Assertions
+
+**1.** Since scarcely any other Christian virtue is found with more corruptions mixed into it than the invocation of God, regard for our eternal salvation and present life requires from us a true knowledge of it.
+
+**2.** For when it is neglected, the doctrine of faith is also neglected, which ought especially to shine in invocation.
+
+**3.** But true invocation of God is the work of the Church alone, just as also is the true acknowledgment of God, by which it is distinguished from all peoples on earth.
+
+**4.** Therefore it must be diligently considered what difference there is between the true invocation which God's Church makes and pagan, Muhammadan, and Jewish invocation.
+
+**5.** But the distinction must be drawn from the acknowledgment of God, in which pagans, Jews, and Turks err in a twofold way.
+
+**6.** First, indeed, concerning God's essence, because all who, situated outside God's Church, are ignorant of the Gospel do not acknowledge God as one in essence and three in persons.
+
+**7.** Therefore, since they do not honor God's Son, neither do they invoke God the Father, however much they contend that they invoke God, the Creator of heaven and earth.
+
+**8.** The other is that they are ignorant of God's will revealed in the promise and in the Son, the Mediator, and do not know whether God wishes to receive their prayers or why he receives them.
+
+**9.** Since they doubt this will, their prayer also affects God not with honor but with insult and is turned into sin. [Psalm 109.]
+
+**10.** But the Church alone rightly acknowledges God as he has revealed himself in his Word; its prayer is both pleasing to God and efficacious.
+
+**11.** For the minds of the faithful do not wander when they pray, as do those of the pagans, but think upon the true God, who has revealed himself to his Church from the beginning of the world by delivering his Word and sending his Son, our Lord Jesus Christ, as Mediator.
+
+**12.** When a person regards his precept by which he has commanded us to invoke him, he considers it an immense sin not to render worship to God, as it is written: “Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.” [Psalm 50.]
