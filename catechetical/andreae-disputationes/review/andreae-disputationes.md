@@ -7283,3 +7283,249 @@ To him be praise and glory forever. Amen.
 **23.** For the Old Testament is the covenant which the Lord entered into with Abraham and all his posterity and confirmed by astonishing miracles. It bound only those descended from him or those who, having received circumcision, joined themselves to that outward people. “The covenant,” says the prophet, “which I made with your fathers.”
 
 [^xxvi-respondent]: The worn marginal year and surname are provisionally read as 1572 and Lutz; both require collation.
+
+**24.** But he entered into the covenant of the New Testament with all peoples, <!-- Source: canvas 443, printed p. 419 --> throughout the length and breadth of this world, who embrace the Gospel with certain faith.
+
+**25.** Furthermore, the Old Testament required circumcision and the observance of the other ceremonies, indeed of the entire Law.
+
+**26.** In the New Testament, however, faith alone is required, which is effectual through charity, that is, is joined with truth, with love of God and one's neighbor. A few ceremonies instituted by Christ serve this faith, namely Baptism and the Lord's Supper.
+
+**27.** Finally, the knowledge of Christ was not so clear in the Old Testament, where the promises were somewhat more obscure, and Christ himself was foreshadowed by the type of the Mosaic ceremonies; and he was set before the Israelites while they were still as children under the elements of the world, as under guardians, until the appointed time.
+
+**28.** To this belongs what St. Paul writes, that the Law was a schoolmaster unto Christ, where by the term “Law” he includes the whole Old Testament. [Galatians 4.]
+
+**29.** For the whole ordering of the Mosaic religion was nothing other than a schooling, in which the Jewish people was kept as an infant until the Church grew to maturity and, the fullness of the Gentiles having entered and the elements having been removed, attained the perfection of that doctrine which God willed to reveal to the whole world at the appointed time.
+
+**30.** But in the New Testament, the true Messiah having been manifested, the brightest light of the Gospel has arisen. Wrapped in no shadows, it sets forth the will of God most openly revealed in Christ, and sets before the children of God as much knowledge of the eternal inheritance as they can receive in this world.
+
+**31.** Hence St. Paul: “Unto me, who am less than the least of all saints, is this grace given, that I should preach among the Gentiles the unsearchable riches of Christ; and enlighten all men concerning the dispensation of the mystery which from the ages hath been hid in God,” etc. And again: “We with unveiled face beholding the glory of the Lord are changed into the same image from glory to glory, even as by the Spirit of the Lord.” [Ephesians 3; 2 Corinthians 3.]
+
+**32.** It must also be carefully observed that the prophets and apostles sometimes discuss the old covenant according to the opinion of the priests and common people, rather than according to God's institution. In doing so they do not detract from God's covenant, but rebuke the perversity of the shepherds and people <!-- Source: canvas 444, printed p. 420 --> who observed that old covenant with Christ excluded, whom they recognized as illegitimate offspring, and not as children of the testament.
+
+**33.** Jeremiah speaks to this effect: “I spake not unto your fathers, nor commanded them in the day that I brought them out of the land of Egypt, concerning burnt offerings or sacrifices: but this thing commanded I them, saying, Obey my voice, and I will be your God, and ye shall be my people: and walk ye in all the ways that I have commanded you, that it may be well unto you.” [Jeremiah 7.]
+
+**34.** In the same sense the apostle called not only the moral Law but the whole Levitical worship the killing letter, openly testifying that its observance without Christ not only profits nothing but even does harm: “If ye be circumcised, Christ shall profit you nothing.” Again: “Christ is become of no effect unto you, whosoever of you are justified by the law.” [2 Corinthians 3; Galatians 5; ibid.]
+
+**35.** Therefore those err greatly who think that in the Old Testament the people of Israel had promises only concerning the possession of Canaan, but not concerning eternal life.
+
+**36.** For as regards the promise concerning the Messiah, the peoples of the Old and New Testaments differ in this: they believed in him who was to come; we believe in him who has been manifested.
+
+**37.** But grace, that is, the free remission of sins, was the same among both peoples.
+
+**38.** No less do the papists err, who, after the veil of the temple was rent, renew in the Church not only the Mosaic ceremonies by which Christ was foreshadowed, but even a sacrifice in imitation of that one, without God's Word and command.
+
+**39.** For the Church of the New Testament is free from this burden of Mosaic ceremonies, by which the person and office of Christ are obscured rather than illuminated.
+
+**40.** The Anabaptists also err, who assign those things belonging to the moral Law—concerning the magistracy, oaths, the possession of private property, judgments, lawful wars, and similar things—to the people of the Old Testament in such a way that they affirm these same things to be unlawful for Christians in the New Testament.
+
+**41.** But the most vain of all in our time are the Jews, who, neither looking to the end of the Mosaic Law, which is Christ, nor taking any account of the prophets, await the Messiah promised to the fathers, from whom they expect not spiritual benefits, namely the remission of sins, but only the advantages of this life.
+
+<!-- Source: canvas 445, printed p. 421 -->
+
+**42.** In this way they show themselves to be children of neither the Old nor the New Testament, but a people blinded and cast off by God.
+
+**43.** For although the prophets everywhere preach concerning Christ as a king who will deliver his people from the hand of their enemies, nevertheless they meanwhile teach clearly that his kingdom will be spiritual, not worldly, and that he will rescue his people from all their iniquities.
+
+**44.** From this it is also understood that, after the Mosaic polity has been utterly destroyed, the judicial laws delivered to this people which are not natural precepts concern us no more than the laws of Solomon.[^xxvi-44]
+
+**45.** But because the laws of the Gentiles were more negligent in two matters, namely in punishing blasphemies and promiscuous lusts, for which the divine Law established the severest penalties, godly and wise governors must consider God's will concerning these offenses in the divine Law.
+
+[^xxvi-44]: The source prints *Solomonis*, “of Solomon.” This unusual comparison has been retained; a possible error for “Solon” requires collation.
+
+# Disputation XXVII: On the Church
+
+1573\. Master Georg Schutzius of Esslingen.
+
+## Question
+
+Since an assembly of people can scarcely be found which does not claim for itself the name and dignity of the true Church of God, we judge this a matter most worthy of investigation and supremely necessary: What is the true Church of God, and where on earth is it found?
+
+## Conclusions
+
+**1.** The word *ekklesia* has a broad meaning: in Latin it sometimes signifies an assembly or congregation, and sometimes the place in which people assemble. But for us in this disputation it signifies that congregation of people which God acknowledges as his people on earth.
+
+**2.** Now the Church of which we speak is the visible assembly of those who embrace the Gospel of Christ and rightly use the sacraments, in which God is effectual through the ministry of the Gospel and regenerates many unto eternal life. Nevertheless, in this assembly there are many who have not been born again.
+
+**3.** Its condition is twofold. In part it triumphs with Christ in heaven: <!-- Source: canvas 446, printed p. 422 --> the assembly of the elect who, having overcome all human things, enjoy eternal glory with the Son of God. In part, however, it still fights on earth under the banner of Christ's cross.
+
+**4.** Although there is only one Church militant on earth, ever since our first parents Adam and Eve, nevertheless, since it is dispersed in many places, Holy Scripture speaks of several churches in the plural.
+
+**5.** This same Church is also called sometimes visible, sometimes invisible, by ecclesiastical writers.
+
+**6.** For insofar as that assembly which hears God's Word and declares its assent comes before human eyes, it is the visible Church. Nevertheless, within it the elect cannot be distinguished from hypocrites by human judgment.
+
+**7.** But the invisible Church is that which the holy apostle describes: it is the Church of the righteous, which Christ so loved that he gave himself for it, that he might sanctify it, cleansing it with the washing through the Word, that he might present it to himself glorious, not having spot or wrinkle, but that it should be holy and without blame. [Ephesians 5.]
+
+**8.** The article of the Apostles' Creed speaks of the Church considered in this way: “I believe the holy catholic Church, the communion of saints.”
+
+**9.** The Church is also divided into the true Church, which is God's people, and that of hypocrites, which draws near to God with its lips while its heart is far from him. [Isaiah 29.]
+
+**10.** Now the Holy Spirit gathers Christ's Church through God's Word preached throughout the whole world, and joins it together through the sacraments as through sinews, so that it is the body of Christ, fitted and joined together through every supporting joint, according to the working in the measure of each part, which makes the increase of the body unto its own edification. [Mark 16; Matthew 28; Romans 10; Ephesians 4.]
+
+**11.** This true Church of God is built upon the foundation of the apostles and prophets, Christ being the chief cornerstone, according to these sayings of Scripture: “For other foundation can no man lay than that is laid, which is Jesus Christ.” Again: “Thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.” [Ephesians 2; 1 Corinthians 3; Matthew 16.]
+
+**12.** To this Church alone God has given the power of remitting and retaining sins, according to that saying of Christ: “Verily, verily, I say unto you, Whatsoever ye shall bind on earth shall be bound in heaven: and whatsoever ye shall loose on earth shall be loosed in heaven.” [Matthew 18.][^xxvii-12]
+
+[^xxvii-12]: The source doubles “Amen”; the repetition is retained in translation.
+
+<!-- Source: canvas 447, printed p. 423 -->
+
+**13.** Therefore remission of sins is found in Christ's Church alone, and outside it no salvation is to be hoped for. Like Noah's ark, it preserves the elect, while outside it an innumerable multitude perishes eternally in the sea and flood of this world. [Genesis 8; 1 Peter 3.]
+
+**14.** Although this treasure has been entrusted by God to the whole Church, nevertheless he willed that an order should exist and be maintained with respect to teaching and the administration of God's mysteries, according to that saying of the apostle: “When he ascended up on high, he gave gifts unto men; and he gave some, apostles; and some, prophets; and some, evangelists; and some, pastors; and some, teachers.” [Ephesians 4.]
+
+**15.** The Church is bound to this order in such a way that, in a case of necessity, each of its members, without distinction of sex or age, may exercise the ministry.
+
+**16.** Although a greater appearance of holiness is displayed by the church of hypocrites, nevertheless, because it departs from the Lord's Word and establishes forms of worship by human authority, either without God's Word or contrary to God's express Word, and cruelly defends them, we know it to be the church of evildoers.
+
+**17.** For the signs which identify the Church are the uncorrupted Gospel and the lawful use of the sacraments, according to that saying of Christ: “Go ye into all the world, and preach the gospel to every creature. He that believeth and is baptized shall be saved.” Again: “If any man preach another gospel, let him be accursed.” Nevertheless, great weakness meanwhile clings to the teachers, so that some have more light and others less. [Mark 16; Matthew 28.]
+
+**18.** Hence it has happened that, although the chief teachers retained the foundation of the Church, nevertheless they sometimes spoke inconsiderately about human affairs, insofar as the custom of their age sprinkled some contagion upon them all.
+
+**19.** From all these things it is evident that the true Church of God must not be sought outside the number of those who are called.
+
+**20.** For although certain true members frequently live in harsh captivity, nevertheless they join themselves to the outward assembly of those who rightly invoke God, either openly from time to time, or by their own signs and groanings. In this assembly God is rightly acknowledged, according to that saying of the prophet: “I have loved the beauty of thy house.” Again: “How amiable are thy tabernacles, O LORD!” [Psalm 26; Psalm 84.]
+
+**21.** Therefore the Schwenckfeldian enthusiasts err greatly, who, denying the efficacy of the Holy Spirit to the outward Word, understand by the Word <!-- Source: canvas 448, printed p. 424 --> which came to the prophet the *logos ousiōdēs empsychos*, the substantial, living Word, and not the vocal word through which the Church is gathered.[^xxvii-21]
+
+**22.** For although the Logos is continually present with his Church and gathers it by the power of the Holy Spirit, nevertheless he does not do this without the preaching of the vocal word, as the apostle testifies: “How shall they believe in him of whom they have not heard? and how shall they hear without a preacher? and how shall they preach, except they be sent?” [Romans 10.]
+
+**23.** Nor is anything taken away from the glory of Christ, our Mediator between God and us, when the divinely established order is observed in teaching and in the administration of the sacraments.
+
+**24.** For he who plants is nothing, and he who waters is nothing; but he who gives the increase is everything. To him alone be honor and glory forever. Amen.
+
+**25.** The Anabaptists also err, who, inventing some imagined ideal of a holy and immaculate Church, proudly despise all ecclesiastical assemblies.
+
+**26.** For the Church, purified by Christ's blood, is clean from every sin through the imputation of Christ's righteousness. Yet because of its inherent disease and the human weaknesses accompanying it, it is compelled always to pray: “And forgive us our debts.”
+
+**27.** Nor does anyone have a just cause to separate himself from a Church in which he sees not only weaknesses but even public and manifest offenses.
+
+**28.** For those who ought to separate themselves from a brother living disorderly are bound to the Word and the lawful use of the sacraments. [1 Corinthians 6.]
+
+**29.** Nor is what the whole assembly neglects imputed to each individual, since those who eat unworthily eat judgment to themselves alone, not to others. [1 Corinthians 11.]
+
+**30.** The error of the Donatists must also be sharply rebuked. They contend that neither the Gospel nor any sacrament is effectual if the minister's conduct is vicious. By this the truth of God's Word is called into doubt and our faith is utterly emptied.
+
+**31.** For since hearers cannot look into the hearts of the Church's ministers, they will have to remain perpetually in doubt about the power of the Word and sacraments.
+
+**32.** Hence Christ compares his Church to a net in which there are good and bad fish. This must be understood not only of the hearers but also of the teachers. [Matthew 13.]
+
+**33.** Therefore the sacraments are effectual because of God's promise, not because of the minister's worthiness, according to that saying: “He that heareth you heareth me.” [Luke 10.]
+
+<!-- Source: canvas 449, printed p. 425 -->
+
+**34.** Nevertheless, the exercise of the office itself is valid, even when hypocrites minister, provided that they sit in Moses' seat, that is, teach the doctrine delivered by God and lawfully observe the rites instituted by Christ.
+
+**35.** The comparison of Nazianzen is worthy of remembrance: the impression of a seal is the same whether it is engraved upon a gold ring or an iron one.
+
+**36.** While the Anabaptists in our age renew this heresy of the Donatists, boasting that they constitute a Church in which there are absolutely no wicked people, they have betrayed the spirit of falsehood by unspeakable lusts and sedition.
+
+**37.** Yet we by no means judge that publicly scandalous men should be tolerated in the Church's ministry; rather, they should be expelled.
+
+**38.** Nevertheless, human weaknesses must meanwhile be distinguished from public crimes and tolerated according to the apostle's admonition, since the Lord appoints men, not angels, to the ministry of the Church.
+
+**39.** But with those who, polluted by false opinions, defend impious doctrine, attack the true doctrine, and kill the godly for confessing the true doctrine—with this assembly the godly have no fellowship, according to that saying of the apostle: “Flee idolatry.” [1 John 5.]
+
+**40.** For not only is their conduct vicious, but the ministry itself has also been changed.
+
+**41.** But when some part of the ministry, such as the administration of a sacrament, is retained intact even by those who corrupt doctrine, its use is valid because it is administered in the Church's stead, not because of these persons.
+
+**42.** Nor do we think that the Israelites sinned who sought circumcision and the lawful sacred rites from those who, by adding other rites, defiled themselves and those who assented to them.
+
+**43.** For since one place had been appointed for the sacred rites, and it was not lawful to offer elsewhere, so long as they themselves did what the Lord commanded, they were in no way defiled by what others did against the Lord in that same place, from which they were not free to depart.
+
+[^xxvii-21]: The small Greek phrase is provisionally read *logos ousiōdēs empsychos*; its lettering requires collation.
+
+**44.** But the situation of the New Testament is altogether different. Since neither the Church nor God's worship is bound to any place, the godly and faithful person ought to separate himself from a sacrilegious priest, to use Cyprian's words, even if that priest retains some part of his ministry intact. For a little leaven leavens the whole lump; through such association a fall into idolatry is easy, especially among the inexperienced; and the example of the godly, even in lawful things, seems to confirm the impiety of others in unlawful things, <!-- Source: canvas 450, printed p. 426 --> when both employ the services of the same ministers, the former in lawful things, the latter in unlawful things.
+
+**45.** Although the power of God's Church is great, according to that saying of Christ, “If he neglect to hear the church, let him be unto thee as an heathen man and a publican,” nevertheless it is not absolute or unlimited, but bounded by the Lord's Word. [Matthew 18.]
+
+**46.** For it does not lie within the Church's power to establish new articles of faith or change the sacraments instituted by Christ.
+
+**47.** For the Church is bound to God's Word and the ministry of the Gospel, as the apostle says: “If any man preach another gospel, let him be accursed.” And the prophet: “To the law and to the testimony. Whosoever speaketh not according to this word shall have no morning light.” [Galatians 1; Isaiah 8.]
+
+**48.** Therefore those are utterly mistaken who teach that God's Church is bound to the regular succession of bishops and colleges.
+
+**49.** For when ministers, whether bishops, colleges, or others, teach things contrary to the Gospel and the doctrine of the apostles, it is necessary to follow Paul's rule: “If any man teach another gospel, let him be accursed.” [Galatians 1.]
+
+**50.** Nor is the minister alone endangered by teaching falsehood; rather, when the blind leads the blind, both fall into the ditch. [Matthew 15.]
+
+**51.** Those miserably deceive both themselves and others who, looking to human empires and polities, transform the Church into a kingdom by a certain imitation, and imagine that the Church is a multitude subject to the one Roman pontiff, distinguished from other peoples by ceremonies which the pontiffs have instituted, bound to the regular succession of bishops and to the interpretation delivered by pontiffs or synods.
+
+**52.** For Christ is the Church's sole head, and each member of his body has been placed in its own position and rank according to the measure of his gift, so that they may serve one another. [Ephesians 4.]
+
+**53.** Therefore the ordering is very different, since in a kingdom supreme authority and power belong to the king, whom the rest are bound to obey.
+
+**54.** But in the Church the assembly is of such a kind that there is indeed a distinction between teachers and hearers, and there are certain ranks: some are apostles, others pastors, etc. Nevertheless, the power of all ministers with respect to spiritual things is the same, although their gifts differ.
+
+**55.** There is also a great difference between ecclesiastical judgments and civil judgments. For in civil affairs either the monarch alone pronounces judgment <!-- Source: canvas 451, printed p. 427 --> by his own authority, or the opinion of the majority prevails in the senate.
+
+**56.** But in the Church the judgment agreeing with God's Word prevails, together with the confession of the godly, whether they are more or fewer than the ungodly.
+
+**57.** And although we are greatly helped in making our confession when the agreement of others is also added, nevertheless judgment rests upon the authority of God's Word alone, not upon that of any man.
+
+**58.** Therefore the teaching Church must be heard in such a way that we always know God's Word itself to be the sole judge.
+
+**59.** The defenses of the Church and of the state are also altogether different. For in a kingdom armies and resources are necessary for domestic expenses and for waging wars. But the Church has no defenses bound to particular places; generally it triumphs under the cross and perpetual afflictions, stripped of every human defense.
+
+**60.** Therefore those err who falsely think that the Church was founded upon Peter, to whom alone Christ entrusted the keys of loosing and binding on earth.
+
+**61.** For Christ gave the keys to the whole Church; and after Christ's resurrection the apostles received from Christ, with equal authority, the power of retaining and remitting sins. [Matthew 18; John 20.]
+
+**62.** Those also err who say that the Church's power is something other than the power of remitting sins.
+
+**63.** Those also err who think that certain cases of sins have been reserved to the Roman pontiff as Peter's successor and universal bishop, in which a parish priest ought not to absolve a penitent person, who has been absolved by God before he hears the pastor's voice of absolution.
+
+**64.** But no one ought to neglect ordinary absolution, which was instituted by Christ to confirm our faith and is also his voice, whether it is heard publicly or privately.
+
+**65.** When one person tyrannically seizes for himself this power which belongs to the whole Church, the Church ought to claim its right and free itself from tyranny.
+
+**66.** Above all, the tyranny and impiety of the Roman pontiff must be condemned, who, under the pretext of the power of the keys, which is rightly terrible to all impenitent sinners, has been accustomed at his pleasure to release subjects from obedience to the magistrate.
+
+**67.** The tyranny of satisfactions, introduced under ecclesiastical power, <!-- Source: canvas 452, printed p. 428 --> by which some were kept from the use of the Eucharist for three years, others for ten years, and others until the end of life, also grew so much in the course of time that it finally collapsed without anyone opposing it.
+
+**68.** From it arose also the impious madness concerning indulgences. Whereas in the primitive Church these were a remission of imposed public penance, afterward they were changed into a relaxation of punishment justly suffered for faults, drawn from the treasury of the Church—which also contained the merits of the saints—to discharge the debt to divine justice.
+
+**69.** No less false is the claim that the power of interpreting Scripture belongs only to those whom the Roman pontiff acknowledges as his creatures.
+
+**70.** For the understanding and interpretation of Holy Scripture is a particular gift of God, which according to his will he bestows upon whom he wills.
+
+**71.** Therefore all who undertake to interpret Holy Scripture must acknowledge themselves to be disciples of the prophets and apostles, not their masters.
+
+**72.** Hence no interpretation ought to be received which, according to the apostle's saying, is not in proportion to our faith. [Romans 12.]
+
+**73.** For the gift of interpretation is a light which the Holy Spirit, the Teacher of truth, kindles in chosen vessels. He binds both the apostles themselves and the whole Church to Christ's delivered doctrine, according to that saying: “The Holy Ghost shall teach you all things, and bring all things to your remembrance, whatsoever I have said unto you.” [John 16 and 15.]
+
+**74.** Although we ought rightly to give thanks to God for this gift and for the vessels of the Holy Spirit adorned with it, nevertheless we must know that not only can those fall who formerly held right opinions, but even those who hold right opinions have some obscurity and their own stubble.
+
+**75.** Nevertheless, we by no means condemn those things introduced into the Church so that, according to the apostle's doctrine, all things may be done decently and in order. [1 Corinthians 14.]
+
+**76.** Yet moderation must be observed in these things, and the rule must continually be maintained that they are not acts of worship of God, according to that saying of Christ: “In vain they do worship me, teaching for doctrines the commandments of men.” [Matthew 15.]
+
+**77.** The opinion of necessity must also be far removed from such traditions. For this reason their diversity is by no means harmful, but very salutary, so that the Church may understand that human traditions are not to be demanded and observed at all times with the same necessity with which God's Word must always be obeyed.
+
+<!-- Source: canvas 453, printed p. 429 -->
+
+**78.** Above all, the arrangement of order must not be violated without the gravest cause. Through it those who excel others in gifts can provide for the weakness of others, and not only teach the Church entrusted to them but also direct teachers inferior in gifts.
+
+**79.** But this eminence is not dominion; rather, the greater the gifts, the greater the service. [John 13; Luke 22.]
+
+**80.** The reverence and submission shown to them ought to be all the greater as the impulse of the Holy Spirit in the teachers to pursue the Church's edification is greater.
+
+**81.** For thus inferiors will envy their superiors neither the gifts nor the dignity which they understand will benefit the Church and themselves. Nor will those superior in gifts despise or reject their inferiors; rather, acknowledging one another as brothers, they will help one another with their gifts.
+
+**82.** But because the corruption of human nature is great, inclining it toward pride and contempt for others, and it does not readily allow itself to be brought into order, it concerns the churches to support the authority of those whom they understand to be able to direct the pursuits and conduct of others, and to restrain the insolence of inferiors who seek, without cause and from sheer ambition, to stir up disturbances.
+
+**83.** In this matter the godly magistrate ought to excel. He will perform his duty in preserving the authority of ministers and the arrangement of order in such a way that he does not meanwhile transgress the limits of his own office or wish to appropriate to himself what belongs to the Church's ministers.
+
+**84.** For although knowledge of the divine will ought to be common to all Christians, nevertheless each office has its own boundaries. If magistrates and ministers keep themselves within these and help one another, the churches generally flourish most greatly.
+
+# Disputation XXVIII: On the Ecclesiastical Ministry and Its Efficacy
+
+1588\. Respondent: Master Georg Schopp of Königsberg.[^xxviii-respondent]
+
+## Theses
+
+**1.** Although the gifts of God which the Lord has bestowed upon the human race are very many, indeed innumerable, nevertheless the ecclesiastical ministry is rightly numbered among the greatest.
+
+[^xxviii-respondent]: The marginal place abbreviation *Regiofont.* is rendered Königsberg; the precise place identification requires confirmation.
