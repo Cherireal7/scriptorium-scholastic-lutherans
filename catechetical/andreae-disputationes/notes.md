@@ -39,3 +39,7 @@ Disputation V also drafted through its unnumbered conclusion: canvases 56–62, 
 Disputation VI drafted through thesis 53 and its concluding continuation, canvases 62–72 (pp.38–48). The full 72-item list in thesis 27 and 9-item list in thesis 42 are included. Next: VII, Christian Religion, lower canvas 72.
 
 Structural verification: Pandoc parses without warnings; six thesis sequences (300 total) contiguous; all footnote references defined uniquely; the two embedded lists parse as 72 and 9 items. Page-continuation paragraph breaks repaired. These mechanical checks do not constitute a translation or Scripture audit.
+
+## 2026-12-07 tranche VII
+
+Disputation VII complete first draft, all 170 theses from canvases 72–89, plus Andreae’s address to the reader at canvas 90. Sequential thesis check passed. Source read directly from images; Greek and technical distinctions preserved. Marginal references needing collation are footnoted, not silently guessed. Full source and KJV audits pending. Next: VIII, Trinity, canvas 91.
