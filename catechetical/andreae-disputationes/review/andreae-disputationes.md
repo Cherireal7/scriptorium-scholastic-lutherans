@@ -3992,3 +3992,427 @@ For just as the union of the natures in Christ's person is not essential but per
 **440.** Therefore whoever directs religious adoration not only to the deity but also to the humanity, they pronounce by God's mouth accursed, idolatrous, blasphemous, and damned.
 
 **441.** Let this brief comparison suffice for godly minds to recognize the difference between our doctrine and that of our adversaries. Those who bring human reason captive into obedience to Christ and trust God's Word can readily judge to which each ought to adhere.
+
+# Disputation XII. On Paul's Saying in Colossians 2: “In Christ Dwelleth All the Fulness of the Godhead Bodily”
+
+1586\. Respondent: Master Jakob Hesch of Sulz.[^xii-respondent]
+
+<!-- Source: canvas 266, printed p. 242 -->
+
+**1.** It is established among all trustworthy teachers of the Church that the scope of all Holy Scripture, Old and New Testament, is Christ and the true knowledge of him.
+
+**2.** In the knowledge of him consists the salvation of our souls and eternal life, according to Christ's saying: “This is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent.” [John 17.]
+
+**3.** But since Christ's single person consists of two most different natures, of which one is said to dwell in the other, it is worthwhile carefully to consider the true and genuine meaning of St. Paul's words <!-- Source: canvas 267, printed p. 243 --> which occur in the Epistle to the Colossians: that all the fullness of the divinity dwells in Christ.
+
+**4.** Therefore first it must be seen what the term “Christ” signifies here, in whom the fullness of the divinity is said to dwell.
+
+**5.** For although the name “Christ” designates the whole person, who is the Son of God and the Son of Man, nevertheless it cannot be understood here without restriction.
+
+**6.** The words “fullness of the divinity” plainly teach this. By them nothing other is understood than all that the deity is and is said to be—or, speaking improperly, to possess. We embrace all these attributes in the single term “omnipotence.”
+
+**7.** Therefore, since the fullness of the divinity is one thing and the human nature assumed from the Virgin another, by reason of which nature Jesus, Mary's son, is called Christ, or Anointed, the indwelling of the fullness of the divinity must also be understood of that nature.
+
+**8.** But he was anointed by the Holy Spirit with respect to human nature, according to that saying of the Psalm: “God, thy God, hath anointed thee with the oil of gladness above thy fellows.” [Psalm 45.]
+
+**9.** Therefore, when it is said that all the fullness of the divinity dwells bodily in Christ, it is as though it had been said that it dwells in the assumed human nature, in the humanity, in the flesh, in the body, as in its own temple, as the Fathers, the Church's teachers, have spoken.
+
+**10.** St. Paul also spoke in the same manner elsewhere when he says: “God was in Christ, reconciling the world unto himself.” [2 Corinthians 5.]
+
+**11.** But the term “indwelling” certainly does not signify a bare presence of the divinity and its fullness, but demonstrates a mode of presence by which it is distinguished from all other modes of God's presence in created things, heavenly and earthly.
+
+**12.** For it is established that there are four modes of God's presence in creatures, which must by no means be confused. [Colossians 2.]
+
+**13.** But this distinction must not be taken with reference to the divine essence itself as it is in itself and always remains immutable in its perfection.
+
+**14.** For since God is most simple and a spirit without parts, and for this reason is wholly everywhere, substantially, <!-- Source: canvas 268, printed p. 244 --> essentially, really, and is not divided into parts, with reference to himself he is equally present to all creatures.
+
+**15.** For it is not one God who, being present, preserves and sustains all things, and another who governs God's holy people by his Holy Spirit, and another who glorifies them with the holy and blessed angels in eternal life, and another who gave the Spirit not by measure to the assumed man; but it is one and the same God in all.
+
+**16.** Therefore the distinction of his presence is described with reference to creatures, because he communicates himself to creatures in different ways.
+
+**17.** Therefore we say that there is a general and universal presence of God in all creatures, by which he sustains and preserves all things, which without his presence could not subsist even for a moment. This mode of presence is common to all creatures, concerning which Jeremiah 23 says: “Do not I fill heaven and earth?” Likewise: “Whither shall I go from thy spirit?” Psalm 139.
+
+**18.** But another mode of presence concerns the saints and faithful dwelling on earth, in whom God not only is, as in all creatures, sustaining and preserving them, but is also said to dwell in them, according to Christ's saying: “We will come unto him, and make our abode with him.” Likewise: “Know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God?” [John 14; 1 Corinthians 6.]
+
+**19.** The third mode of presence belongs to the other age, in which God will perpetually dwell in blessed people for their eternal glorification, concerning which the Apostle says that God will be “all in all.” [1 Corinthians 15.]
+
+**20.** The fourth mode of presence is singular, differing in its entire kind from the three modes of presence now recounted, concerning which Paul discusses here: “In Christ dwelleth all the fulness of the Godhead bodily.”
+
+**21.** To describe this mode properly and a priori, as the schools speak, does not belong to human wisdom or understanding; rather, it is a mystery which surpasses all the capacity of human understanding.
+
+**22.** For Christ's human nature is not merely sustained and preserved by the indwelling God, nor is it only sanctified and glorified above all other creatures by degrees of the Holy Spirit's gifts. Rather, it is so united and joined with God that we can truly say what Scripture plainly <!-- Source: canvas 269, printed p. 245 --> asserts: this man is true, eternal, almighty God, who administers heaven and earth.
+
+**23.** But this is not merely a designation by which the man is called almighty God without a real communication of deity effected in the man.
+
+**24.** For thus this fourth mode of God's presence in Christ's human nature would be far inferior to the remaining three modes of presence, in which by his presence he did not indeed give this designation, but really communicated himself to them through the bestowal of gifts. From him individual creatures also possess in their own degree what they would not possess without the presence of deity.
+
+**25.** Therefore, since a real communication of deity has in fact been effected in all creatures, it is extreme impiety to define God's presence in Christ the man by designation alone, without real communication.
+
+**26.** But St. Paul expressed this communication partly by the words “fullness of the Godhead” and partly by the word “bodily.”
+
+**27.** For the Apostle is not content to say that deity or divinity dwells in Christ, but adds the word “fullness,” with the universal mark “all.” By these words he intended to teach that not particular and measured gifts have been communicated to the assumed man Christ, as to other holy people from whom he would differ by degrees of gifts, but that the whole fullness of the Godhead has been given him without measure.
+
+**28.** From this as a consequence it becomes manifest that God dwells in the man assumed from the substance of the Virgin Mary otherwise than in the blessed angels and other holy people, however glorified.
+
+**29.** But he clearly explains this in one word and fortifies it against distortions of every kind when he says that it dwells “bodily” in Christ.
+
+**30.** But it is foolishly explained by the terms “substantially” and “essentially.”
+
+**31.** For God truly is substantially and essentially in all creatures, in holy angels and blessed people, according to that common saying: “In essence, in presence, in power, God is here and everywhere.”
+
+**32.** Therefore the term “bodily” must signify something else here.
+
+**33.** But the teachers of the Church, following the Holy Spirit's expression and words, have with great agreement interpreted it according to the analogy of faith: that he dwells in the assumed humanity as in his own proper temple.
+
+[^xii-respondent]: The respondent is printed “M. Iacobo Hesch, Sultzensi”; the identification and spelling await bibliographical collation.
+
+<!-- Source: canvas 270, printed p. 246 -->
+
+**34.** For divinity cannot dwell bodily in itself, since it is not a body or anything corporeal, but a most simple spirit, who spiritually was and dwelt in himself when there was no creature outside God.
+
+**35.** Cyril: “The same body of Christ is truly a temple. For in it the fullness of the Godhead willed to dwell bodily.”
+
+**36.** Athanasius: “When Paul says that all the fullness of the Godhead dwells bodily in Christ, it must be understood that this fullness dwells in the flesh.” The same: “In Christ—that is, in his flesh—all his fullness dwells bodily.”
+
+**37.** Therefore God's own temple is understood as Christ's body, or assumed human nature, in distinction from the other saints. Although they too are called temples of God, nevertheless they are not God's own temples in the manner in which the assumed man alone is the Son of God's own temple, which with the Son of God constitutes one person, namely Christ the Messiah, or Anointed.
+
+**38.** For although the Son of God in himself, without reference to the assumed human nature, is from eternity the second person of the Holy Trinity, nevertheless he was not Christ—that is, Anointed and Messiah—before he assumed human nature.
+
+**39.** Therefore, when in Christ we consider the person only insofar as he is the Son of God, he consists of one nature alone, namely divinity, and the personal property that he is born of the Father.
+
+**40.** But when we name the person of Christ, he consists of two natures, divine and human. These two united natures constitute Christ's person in such a way that one nature alone—whether the Son of God without the assumed man, or the assumed man without the Son of God—is not Christ.
+
+**41.** Therefore the mode of the Son of God's presence in the assumed human nature, or assumed man, as the orthodox Fathers commonly speak, differs from all other modes of presence because the assumed human nature constitutes with the Son of God one person, or subsisting thing, which is and is called Christ. This can be said of no angel or man, however holy and blessed.
+
+**42.** But since that union is a mystery to be adored, unspeakable and ineffable, surpassing the capacity of human understanding, the Holy Spirit has accurately described it in the sacred writings through the communication of majesty, which follows the union as its inseparable companion.
+
+<!-- Source: canvas 271, printed p. 247 -->
+
+**43.** For although the union of natures and communication of idioms occur simultaneously in time, nevertheless with respect to the order of nature the union precedes and the communication follows.
+
+**44.** But among the testimonies of the New Testament by which the majesty of Christ the man is celebrated, that which St. Paul left written to the Colossians stands out: “It pleased the Father that in him should all fulness dwell.”
+
+**45.** He repeats this more fully, significantly, and clearly in the second chapter, and diligently impresses it: “For in him,” he says, “dwelleth all the fulness of the Godhead bodily.” [Colossians 2.]
+
+**46.** For although deity is nowhere without its fullness, since it is a most simple spirit, nevertheless this indwelling of it is attributed to no creature in heaven and earth except the man assumed by the Son of God into the unity of his own person.
+
+**47.** For “of his fulness have all we received,” says the Evangelist; but not the fullness itself. Rather, as the Apostle speaks, each receives “according to the measure of the gift of Christ.” [John 1.]
+
+**48.** But this fullness of the Godhead can in no manner be understood of created gifts which are also given in part to the faithful, as the Calvinists dare assert not only rashly and audaciously but also shamelessly, against the godly consensus of all antiquity.
+
+**49.** For of created gifts, which are finite, there cannot be such a participation as Scripture proclaims in Christ: that we all receive of his fullness. Rather, it must be infinite, incapable of being exhausted. In this the whole chorus of the Fathers of the ancient, purer Church agrees with us.
+
+**50.** Damascene: “The divine nature communicates its own excellences to the flesh.” [Book 3, chapter 7.]
+
+**51.** Cyril: “The flesh, having become the flesh of the Only-begotten, who is life, has been brought to the power of life.” [On John, book 10, chapter 13.]
+
+**52.** Gregory of Nyssa: “The right hand itself exalted the man united to it into its own loftiness through the union.” [Theodoret, Dialogue 2.]
+
+**53.** Basil: “How is deity in the flesh? As fire in iron: not by passing over, but by communication. For the fire does not run out into the iron, but remaining in its place imparts to the heated iron its own capacity. Nor is it diminished by that communication, but fills the whole iron with itself, which is a participant in the fire.” [On the Holy Nativity of Christ.]
+
+**54.** Epiphanius: “The same is God, the same man, making the earthly body powerful together <!-- Source: canvas 272, printed p. 248 --> with the deity; he united it into one power, brought it into unity, being one Lord, one Christ, not two.” [In the *Ancoratus*.]
+
+**55.** Cyril: “Although the nature of the flesh, insofar as it is flesh, cannot give life, nevertheless it does so because it has received the whole operation of the Word.” [On John, book 4, chapter 23.]
+
+**56.** All these testimonies of the Fathers alike—to recount only some, and those few, out of very many—can in no manner be understood of some created power or operation, but of the eternal power proper to the divinity.
+
+**57.** Therefore the evasion of the Bremen theologians is empty. Following their teacher, they interpret this saying of St. Paul concerning the indwelling of the fullness of the Godhead in this manner: that in Christ there is not only visible human nature, but besides this another substance also, namely the Word, who is essentially God. [In the *Refutation of Paradoxes*, R.2.]
+
+**58.** As though in the blessed angels and human beings there were not also that same substance, namely the Word, who is substantially God and is in all things! By this method no distinction would be established between the assumed man in Christ and all other creatures.
+
+**59.** Therefore, since by the fullness of the divinity is understood not created gifts but the infinite majesty proper to God given to the assumed man—as the Apostle speaks, that there has been given him “a name which is above every name: that at the name of Jesus every knee should bow,” etc.—from this also it can readily be understood that the personal union in Christ is an ineffable and inscrutable mystery, as the Church sings: “O wondrous exchange! The Creator of the human race, taking an ensouled body from the Virgin.”
+
+**60.** Therefore whoever denies this communication of the majesty proper to the divinity, effected to the assumed nature in the person of the Son of God through the hypostatic union—which all the Calvinist teachers do, together with the impious and blasphemous Jesuits, their companions in religion and confession concerning Christ Jesus—and interprets that indwelling of God's fullness no otherwise than that in Christ there is not only visible human nature but besides this another substance also, namely the Word, who is essentially God, dissolves the unity of Christ's person and denies that Jesus Christ has come in the flesh. This is the spirit of Antichrist, as John speaks. [1 John 4.]
+
+**61.** When Calvin saw this and could not extricate himself, miserably tormenting himself in explaining this passage of Paul, he interpreted the word “bodily” <!-- Source: canvas 273, printed p. 249 --> as “substantially” and “essentially.” But how false this is, and that Christ has these things in common with all creatures, in which he is substantially and essentially present—as he is also substantially and essentially present in the holy angels and blessed human beings, and dwells in them by grace—has been shown a little above. [John Calvin, on the Epistle to the Colossians, chapter 2.]
+
+**62.** But lest his disciples be caught in their error, they play with ambiguities and wrap the impiety of their doctrine in phrases indeed customary in the Church, but to which they themselves attach a false and pernicious meaning.
+
+**63.** For they teach that Paul's saying is to be understood concerning the person of Christ: that all fullness dwells in him. For Paul does not say, “In Christ's human nature,” but, “In Christ dwelleth all the fulness of the Godhead.”
+
+**64.** But by the name “the person of Christ” they understand nothing other than the divinity alone of the Word, or the Word himself considered in the essence of the divinity alone, so that the assumed man is excluded from this interpretation. But because Christ is not merely the Word insofar as he was the Son of God from eternity without the assumption of human nature, but insofar as the Word is incarnate, God and man, their deception in the word “person” and its equivocal use is plainly seen.
+
+**65.** Since this is a common covering for very many errors, which they endeavor artfully to conceal and by this cunning to circumvent the unwary reader, all godly minds must diligently consider it.
+
+**66.** From all these things the true, authentic, and genuine meaning of St. Paul's words plainly appears. Since in Christ there are two natures, divine and human; since the fullness of the divinity differs in nothing from the divinity, which is an utterly simple essence; and since it is said to dwell bodily in Christ, this can and must be understood only of Christ's assumed humanity, or according to his assumed humanity.
+
+**67.** By this indwelling is understood the supreme majesty and the highest mode of communication, by which Christ according to his humanity properly excels all creatures, not merely in created gifts, but in the real communication of the glory of the divinity, and has been really exalted to the deity's own throne.
+
+**68.** Therefore the gross imagination of the exceedingly gross Jesuits, associates of Calvinist impiety in the doctrine concerning the person of Christ, is deservedly <!-- Source: canvas 274, printed p. 250 --> condemned. For they imagine that the divinity and its fullness dwell bodily in Christ's human nature without a real communication of itself, just as otherwise a man is said to inhabit a house. Their words are these: “Indeed, when we inhabit houses bodily, does it follow also that we have been so communicated to them that the houses are said to be endowed with the same properties and perfections with which we ourselves are endowed? What sort of explanation, then, is the author's, which dares to employ the names of indwelling and communication in the same manner?” Thus far the Jesuits' words. [In the refutation of thesis 74 of the Ingolstadt disputation of the Jesuits.]
+
+**69.** This gross ignorance and impiety in the Jesuits' heads ought to be purged with hellebore, not refuted with arguments. For they are by no means ignorant that the divinity's indwelling in Christ's assumed nature is not of the same kind as that by which we inhabit houses, as has been abundantly demonstrated above from the words of Holy Scripture and the interpretations of the Church's teachers.
+
+**70.** They also play marvelously with the words “in itself” when they argue that Christ's humanity “in itself” is neither capable of nor a participant in omnipotence, and thus in the fullness of the divinity.
+
+**71.** For they are not ignorant that these words have a double meaning. Sometimes they simply express and signify that a thing which has something “in itself” is a participant in and capable of that which nevertheless is distinct from its essence. But at other times they signify something which pertains to the substance, nature, and essence of the thing itself, and is, as it were, a part or property of it, without which it cannot exist or which cannot be separated from it.
+
+**72.** Therefore Christ's human nature, retaining the fullness of the divinity dwelling bodily in itself by reason of the personal union and real communication, is never, has never been, and will never be omnipotent “in itself”—that is, of itself, by a property of the nature and essence of the humanity—or be anything of those things which are attributed to the divine nature absolutely of itself and in itself.
+
+**73.** When this homonymy, or equivocation, or ambiguity of the little words “in itself” has been observed, it will be clear to all that in their opinion the Calvinists attribute to this assumed humanity nothing beyond empty titles and a verbal communication of that which is properly understood by the name of the majesty of the divinity. Yet by manifest calumny they ascribe to our teachers the error that they teach that the humanity has been made omnipotent in itself, just as the divinity is in itself—an error which throughout all eternity they can nowhere demonstrate in our teachers' writings.
+
+<!-- Source: canvas 275, printed p. 251 -->
+
+**74.** Therefore it is manifest that they refute not our position, but their own malicious fabrication.
+
+And these things concerning the true, genuine, and proper meaning of St. Paul's words, etc.
+
+## To the Godly and Christian Reader, Jakob Andreae Sends Greetings
+
+It has seemed good at this time to propose for public discussion this doctrine concerning the majesty of Christ the man and the true presence of his body and blood in the Eucharist, chiefly for these reasons. One is that I see certain theologians of our time so utterly forgetful of the doctrine which the Lord left us explained through Dr. Luther that they either condemn it outright as unknown, or at least judge that it has nothing to do with explaining this controversy and asserting the true presence of Christ's body and blood in the Sacrament, and that it is a discussion wholly foreign to it, introduced by these men only very recently. Yet in this doctrine that same Luther, of godly memory, placed the strength of his position, on the authority of Holy Scripture, against all the arguments of the opposing party. He affirms that by this reasoning alone their fabrications can be refuted and the true presence of Christ's body and blood asserted and confirmed, even if the words of the Supper had never been spoken by Christ. [German Jena edition, volume 3, p. 393.]
+
+The other is that by this very repetition of the godly doctrine concerning the right hand of God's majesty and Christ the man placed at it, our hearers may be stirred to a somewhat more careful consideration of our adversaries' doctrine. For they thrust upon the Church of God some fixed and definite place in heaven in place of the infinite majesty of God's right hand, where Christ, placed according to his human nature, sits, stands, and walks about according to his wholly free will. This is altogether at variance with the blessedness of glorified bodies, since in that happiness of the godly there is neither place nor movement from place to place, either toward something better or toward something worse; rather, blessed human beings, possessing within themselves all blessedness, which will be God, require nothing outside themselves.
+
+Finally, that all may see that it is no covering for error in this controversy to call people away from defining this majesty, which in itself can scarcely be represented by natural things and can in no way be fittingly and solidly explained by them. For just as comparisons have very great force in persuading and teaching, so in disputation they are found not merely to be of no benefit, but even to carry very great <!-- Source: canvas 276, printed p. 252 --> danger, because every comparison limps and, as the saying goes, does not run on four feet. Therefore by far the safest course in this controversy seems to be that, having learned this majesty of Christ the man as far as it is disclosed to us in Scripture, and having believed this presence of his body and blood in the administration of the Supper according to the will of him who instituted it, we cast aside all profane disputes concerning the mode of the presence. In considering so great a mystery, let us subject our eyes and mind—or, as the Apostle says, “bringing into captivity every thought to the obedience of Christ”—to Christ's utterly plain word in simplicity of faith.
+
+And if any concord is to be hoped for in this controversy, which for very many years has troubled the Church of God and greatly impeded the course of the Gospel—a concord which all the truly godly throughout the whole Christian world desire above all and most eagerly seek—I judge that we must expect it from this one consideration of the majesty of God's right hand. And I do not doubt that those who, while the churches are disturbed, stubbornly defend their carnal thoughts and, scrutinizing this majesty rather than adoring it, fail to work for godly concord, will render a most severe account to God, the Judge of the living and the dead. Farewell, and may you prosper.
+
+# Disputation XIII. On the Majesty of Christ the Man and the True and Substantial Presence of His Body and Blood in the Eucharist
+
+1564\. Respondent: Dr. Johann Jakob Grynaeus of Basel.
+
+## Preface
+
+There is a most elegant comparison in Vincent of Lérins. “Let the religion of souls,” he says, “imitate the course of bodies, which, although with the succession of years they develop and unfold their proportions, nevertheless remain the same as they were.” And a little afterward: “Hence there is no doubt that this is the legitimate and right rule of advancement, this the established and most beautiful order of growth: that advancing age should always disclose in the grown the same parts and forms which the wisdom of the Creator had previously formed in the little ones.” And it is a horrible sin if anyone should become the author or propagator of a new doctrine for which he does not have Christ, the Prophets, and the Apostles as authorities. Following this rule, we shall endeavor in a brief disputation to repeat and explain the doctrine concerning the person of Christ and his majesty which the Prophets, Apostles, Fathers of the primitive Church, confessors, and martyrs have handed down to us, and which at this time has come into controversy as though it were new and unknown to learned antiquity, so that what <!-- Source: canvas 277, printed p. 253 --> was simply believed from the Apostles' time—as the same Vincent of Lérins says—may also be believed more diligently in our time.
+
+## Conclusions
+
+**1.** Now this is the godly and apostolic doctrine against the perverse opinions of Arius, Nestorius, Eutyches, Photinus, Apollinaris, the Samosatene, and similar heretics: that two natures have been personally united in Christ. One of these, namely the divine, shares its essence with the person of the Father and of the Holy Spirit; but the other, the human, is of our substance, flesh of our flesh and bone of our bones. [Ephesians 5.]
+
+**2.** Therefore by reason of the one nature Christ both is and is called Creator, through which nature the ages were established and all things were made, as it is written: “And without him was not any thing made.” But by reason of the other he is a creature, whose beginning is from the substance of the blessed Virgin Mary through the power of the Holy Spirit. [John 1; Colossians 1; Genesis 3; Luke 1; Hebrews 2.]
+
+**3.** Therefore, just as, born of the eternal Father from eternity, he is the true, only-begotten, and eternal Son of God, so the same one, in the fullness of time, truly became the Son of man by reason of the assumed nature. He assumed not a phantom or shadow of a human body, as Marcion supposed, but a true body, which in respect of essence is one in species with ours.
+
+**4.** Yet there are not two sons, but one and the same Christ, both the Son of God and the Son of man in one person, Jesus Christ. [Luke 1; Colossians 2.]
+
+**5.** But since at this time not everyone holds the same opinion concerning the personal union of these two natures in Christ, which nevertheless the Holy Spirit has described for us clearly enough in the sacred writings, we shall endeavor briefly to explain it.
+
+**6.** Now a fourfold account of union, or of being one, presents itself to us here. The first of these is the simplest and most perfect, by which the three hypostases of the Father, Son, and Holy Spirit are one in essence.
+
+**7.** The second is natural, by which a certain composite is constituted from matter and form, as a human being from soul and body.
+
+**8.** The third is that by which substance and accident constitute one in subject, as whiteness and a wall are one in subject.
+
+**9.** The last is that by which two natures or substances constitute one personal entity, not as a composite from parts constituting some third thing essentially, but as it were accidentally, as the scholastics speak: constituting one besides the natures and substances, without <!-- Source: canvas 278, printed p. 254 --> there existing some third substance in itself which is neither God nor man. For each nature is predicated of the whole Christ as to what he is, which is not the case in natural composites. For we say, “Christ is God”; likewise, “Christ is man.” We cannot in the same way say, “Man is soul,” or, “Man is body,” since a human being is something compounded from both, namely an existing third essence.
+
+**10.** Therefore this fourth account of union is inferior to the first. For divinity and humanity are never one in essence, as are the three hypostases in the divinity. Yet in a certain respect it is superior to the second, and thus the union of Christ's humanity with the divinity, constituting the person, is closer than that of the soul with the body.
+
+**11.** But no gross gluing together must be imagined here, by which natural and bodily things are joined to one another at their extremities by mutual contact, or enclosed in one another or mingled by some embrace.
+
+**12.** For God is a Spirit and an utterly simple essence, which wherever it is said to be is wholly there, not having one part outside another. [John 4.]
+
+**13.** But man, although he too is partly spirit, and in this respect is readily joined to spirit, nevertheless does not consist of a spiritual nature alone, as do the angels, but also of a body. It is proper to a body to have one part outside another; nor can it touch the divinity by some natural contact. And it has been assumed by the Word into the unity of the person no less than the soul. [1 Corinthians 6; Genesis 2.][^xiii-13]
+
+**14.** For the personal union cannot be defined by the presence of the divinity alone in Christ the man, even an inseparable and perpetual presence. For God is also in the angels and blessed human beings, from whom he will not be separated to eternity, as it is written: “And so shall we ever be with the Lord.” Nevertheless he cannot be said to be personally united with them. For religion and godliness forbid us to say, “Gabriel is God; Paul is God; Peter is God,” although God never withdraws from their spirit. [1 Thessalonians 4.]
+
+**15.** But the opinion of those who introduce here only a grammatical communication of the properties of the natures in Christ must be utterly rejected, since they attribute to Christ the man, or to his humanity, nothing beyond the name of majesty, denying the reality itself. By this reasoning no more dignity and eminence would be present in Christ's human nature than in any other human beings—indeed, even less.
+
+**16.** For all created things, both visible and invisible, have from God both their <!-- Source: canvas 279, printed p. 255 --> existence and whatever they are; by him, present in them, they are cherished and sustained. [Ephesians 4; Acts 17; Genesis 1.][^xiii-16]
+
+**17.** No less must the opinion of those also be rejected who attribute to Christ the man communicated gifts of the divine majesty that are indeed great, many, and splendid, but not all, thereby reducing him to the rank of the holy angels or blessed human beings, to whom certain things, but not all, have been given according to the measure of Christ's gift. [Ephesians 4; 1 Corinthians 14.]
+
+**18.** But Scripture testifies that to the Son of man has been given not some or great power, but all power, according to this: “All power is given unto me in heaven and in earth.” “Thou hast put all things under his feet.” “And set him at his own right hand in the heavenly places, far above all principality, and power, and might, and dominion, and every name that is named, not only in this world, but also in that which is to come.” And again: “For God giveth not the Spirit by measure.” “The Father loveth the Son, and hath given all things into his hand.” [Matthew 28; Psalm 8; Ephesians 1; John 3.]
+
+**19.** But we must diligently distinguish between the properties of the human nature which are attributed to the divine on account of the personal union, and the properties of the divine nature which are ascribed to the human on account of the same union. For the humanity did not assume the divinity, but was itself assumed by the divinity into the unity of the person, and cannot render the divinity infirm, although the person who is God and man is truly and rightly said to suffer and die. Conversely, the humanity is perfected by the divinity, which really communicates its properties to the humanity, so that it is not merely living but also life-giving, not merely powerful but also omnipotent: the human nature, I say, not the divine alone.
+
+**20.** Nor must a presence of God in Christ different from that in all the other creatures be imagined or fabricated with respect to the essence of the divinity. Just as this presence is distinguished in creatures by its operation, because it acts and works different things in different creatures, so it is poured wholly into Christ, so that it now works nothing apart from him, but works all things in all in and through Christ the man.
+
+**21.** And this is the communication of all the fullness of the Godhead, concerning which the same Apostle speaks: “In whom,” he says, “are hid all the treasures of the wisdom and knowledge of God.” And again: “For in him dwelleth all the fulness of the Godhead bodily.” [Colossians 2.][^xiii-21]
+
+[^xiii-13]: The small marginal reference to 1 Corinthians requires final collation; the argument recalls 1 Corinthians 6:17.
+
+[^xiii-16]: The printed marginal reference reads Acts 7; the likely intended passage is Acts 17:28.
+
+[^xiii-21]: The source adds “of God” to the wording of Colossians 2:3; that addition is retained here.
+
+**22.** Nor by this real communication of all the fullness of the divinity is the human nature mingled with the divine, or, as <!-- Source: canvas 280, printed p. 256 --> some suppose, wholly abolished. Rather, what belongs to the divine nature essentially is communicated to the human in its own manner, as it were accidentally.
+
+**23.** Therefore, when it is said that the union of the two natures in Christ has been effected hypostatically, with the properties of each nature preserved, this must be understood and explained very soberly.
+
+**24.** For the divinity of the Word does not so contain itself within itself in its operation, which is itself utterly simple, that it pours, as it were, no perfection into the human nature. Rather, the humanity is a participant in all the fullness of the divine nature, and the hypostatic union of the two natures in Christ must be defined by this communication of properties alone. [Matthew 24; Colossians 2.][^xiii-24]
+
+**25.** In this manner indeed the substance of the human nature remains and is not changed into divinity, an opinion attributed to Eutyches. Rather, it is adorned with the magnificence of the divine nature, because it has been placed at God's right hand and exalted above all things. [Acts 2; Colossians 3.]
+
+**26.** For according to Scripture we make Christ's humanity equal to his divinity not in essence but in authority, not in being but in power, not in nature but in glory, not in substance but in majesty.
+
+**27.** But God's right hand does not signify some fixed place of the blessed in heaven, as some falsely suppose. With him there is neither right nor left—which, properly understood, are certain distinctions of bodies—but it signifies God's infinite and immeasurable power, wisdom, might, and majesty, as it is written: “The right hand of the LORD doeth valiantly.” [Psalm 118.]
+
+**28.** But Holy Scripture plainly testifies that God is everywhere: “Do not I fill heaven and earth? saith the LORD.” [Jeremiah 23.][^xiii-28]
+
+**29.** Nor is the divine essence said to be in created things in such a way that it is their essence, as the Stoics foolishly supposed, but because he is the Creator and Preserver of all things: “Without him was not any thing made.” And Christ says: “My Father worketh hitherto, and I work.” [John 1, 5.]
+
+**30.** Now there is a twofold consideration of God. One is in respect of his essence, according to which he is communicable only to the three hypostases in the divinity, which are one in essence. The other is according to his operation upon creatures. Therefore God, insofar as he is his own essence, is outside all creatures in such a way that he is not some part of them constituting the essence of a thing. But by reason of creation and government all creatures are said to be in God, not locally, not essentially, but operationally, inasmuch as he governs and preserves all things which are outside his essence.
+
+**31.** Hence it can also be understood how foreign to the truth is the opinion of the Schwenckfeldians, <!-- Source: canvas 281, printed p. 257 --> who affirm that God's power is in all things, but place his essence outside things, since God's power is God's very own and utterly simple essence.
+
+**32.** Nor must some bodily magnitude be attributed to God, by which he is diffused everywhere like air.
+
+**33.** For wherever God is, there he is wholly: namely, wholly whole, not because of parts and on account of things other than himself, since divisible parts—that is, those through which the whole is divisible—are other than the whole. This accords with the account and definition of spirit, as we read in Scripture: “God is a Spirit.” [John 4.]
+
+**34.** Therefore, since the divinity has assumed man into the unity of the person—the account and definition of which is the communication of God's fullness, in whom all the Godhead dwells bodily—it follows that Christ's humanity itself also is present everywhere. Since this has come into controversy at this time, it must be explained as clearly as possible according to the analogy of faith and the manifest testimonies of Holy Scripture. [Colossians 2.][^xiii-34]
+
+**35.** Now there is a threefold consideration of one and the same body of Christ. One is physical, by which it too was subject to natural properties and affections, which we call passible. Another is that by which it now is and is called impassible, by reason of the glory concerning which it is written: “Eye hath not seen, nor ear heard, neither have entered into the heart of man.” The third is that of majesty, by which, assumed into fellowship with the divinity, it is in equal glory and majesty with the Word, by whom it has been assumed into the unity of the person. [Isaiah 64; 1 Corinthians 2; Acts 2.][^xiii-35]
+
+**36.** According to the physical mode, it neither was, nor is, nor ever will be diffused everywhere, as was shown above. In this respect all the testimonies of Scripture which speak of Christ must be understood and explained: that he left the world; “For ye have the poor always with you; but me ye have not always.” Likewise, “I leave the world.” Among these are also the following: “He is risen; he is not here.” “And I am glad for your sakes that I was not there, to the intent ye may believe,” etc.
+
+**37.** Nor is this majesty attributed to it insofar as it is glorious in heaven, since our bodies also will be made like it, as it is written to the Philippians: “Who shall change our vile body, that it may be fashioned like unto his glorious body, according to the working whereby he is able even to subdue all things unto himself.” For it is neither expanded and diffused <!-- Source: canvas 282, printed p. 258 --> into immensity nor multiplied, both of which conflict with the reality of a human body.
+
+**38.** There remains the third account, that of majesty, by which, without extension and diffusion of the body, Christ's humanity is so perfected by the Word that it has things present to itself and is present to things by the same majesty as the divinity, although this takes place in the humanity in a different manner from that in the divinity.
+
+**39.** For Christ's humanity, even in glory, is and remains a creature which is never changed into the divine nature; therefore it cannot be everywhere in the manner in which the divinity is.
+
+**40.** But we call that a creature which has some beginning in time and was not from eternity, in whatever manner it has been made by God, whether created out of nothing or produced from some underlying matter. [Genesis 4; Luke 1.]
+
+**41.** Augustine wished to explain this majesty of Christ the man—by which he is present to all things, governs all heavenly and earthly things, so that nothing is hidden from him who will also be the Judge of our thoughts, and offers himself to the godly to be enjoyed both in the Word and in the Sacraments—by the comparison of the head, into which all the senses flow, whereas in the other members there is only touch. Others wished to explain it by the eye and vision and the human voice; others by the sun and its rays. But because all these things are physical, perceived by the senses and capable of being understood, they can in no manner explain this divine majesty, which is beyond and above physical things and altogether ineffable. We judge it safest and most pleasing to God, once absurdities concerning the extension and multiplication of Christ's body have been removed, to adore so sublime a mystery rather than to scrutinize it with human thoughts, to the offense of the divine majesty and the peril of our souls, and to define a mode other than that expressed by Christ's plain word. [Luther, German works, volume 3, fol. 501.]
+
+**42.** Nor, when we call people back from a curious investigation of this mode to the omnipotence and word of Christ placed at God's right hand, do we wish them to be wholly blind, but most keen-sighted in God's Word. When believers look upon and apprehend it with true faith, which is “the substance of things hoped for, the evidence of things not seen,” Scripture confirms a far more certain account of it than the images which human understanding fabricates for itself. [Hebrews 11.]
+
+**43.** But let no one be troubled that the mode of presence which we define by the majesty of God's right hand does not require diffusion of the body. For even if the body were extended to the utmost, nevertheless it would never be wholly <!-- Source: canvas 283, printed p. 259 --> everywhere except in respect of its parts: namely, the feet here, the head elsewhere, the right hand here, the left elsewhere, etc., but nowhere the whole. And in this manner, unless it sometimes turned itself about at intervals, no Christian on earth would enjoy the whole bodily Christ—if indeed even in this manner he could do so.
+
+**44.** The same faith and religion does not admit many bodies of Christ, infinite in number. It retains and preserves forever in the glory of the heavenly kingdom the one body assumed from the seed and substance of the blessed Virgin Mary into the unity of the person, without increase or diminution. [Luke 1; Isaiah 7; Hebrews 2.]
+
+**45.** Therefore let those who imagine a gross diffusion of Christ's body know that they not so much deny the reality of the human nature as deprive the Church and its individual members, so far as lies in them, of the whole Christ.
+
+**46.** To remove this vain and in every way absurd opinion concerning Christ's body, Christ, reclining and not moving himself from his place according to the physical condition of his body, distributed to his disciples with bread and wine his true body and true blood, according to the mode of perfection acquired through the hypostatic union. [Matthew 26; Mark 14; Luke 22.]
+
+**47.** Therefore, just as Christ the man received from the bodily indwelling of God's fullness all power over all heavenly and earthly creatures, so he also received a mode by which he is present to all things over which he presides.
+
+**48.** And nothing must be imagined here according to the condition and mode of creatures, but, as Dr. Luther left in writing, according to the nature and character of God's right hand. This mode is not physical or carnal, but altogether heavenly and spiritual, just as the divinity itself also is present to all things in a manner that is not physical but inscrutable to human understanding. [German Jena edition, volume 3, fol. 385.][^xiii-48]
+
+**49.** For Scripture testifies that God's right hand signifies nothing bodily, diffused, or extended. Therefore the mode by which this presence of Christ the man in all places is described can be nothing extended or diffused, or stretched out in respect of quantity or bodily dimension, but is the supreme perfection by which Christ's body has been exalted in majesty above all creatures. And in this manner he is present to all things not only by reason of that nature which is God from eternity, but also of that which, produced in time, bodily shares in all the fullness of the divinity, because, namely, he has all things present to himself. [Galatians 4; Colossians 2.]
+
+[^xiii-24]: The source's marginal Matthew reference appears as chapter 24; final collation is needed.
+
+[^xiii-28]: The source prints Jeremiah 25; the quoted words are Jeremiah 23:24.
+
+[^xiii-34]: The small printed Colossians chapter is malformed or erroneous; the passage is Colossians 2:9.
+
+[^xiii-35]: The small Acts reference requires collation; the context points to Acts 2:33.
+
+[^xiii-48]: The abbreviated edition and folio reference require bibliographical collation.
+
+**50.** To this effect Dr. Luther distinguishes among three modes of the presence of Christ's <!-- Source: canvas 284, printed p. 260 --> body. The first of these is bodily and circumscribed, as when he walked on earth, where he occupied places according to the magnitude of his body. To this mode, says Luther, belong all the statements which say of Christ that he has left the world. [German Jena edition, volume 3, fol. 500.]
+
+**51.** The second mode of presence is called by Luther spiritual and uncircumscribed, which the scholastics call the presence by which a thing is somewhere definitively. According to this mode he indeed occupies no places, but according to his will passes through all places, like vision and the human eye, sound, light, and color. In this manner he went through the stone of the tomb and closed doors, and could be present in the bread and wine of the Supper if he willed. [Matthew 28; John 20.]
+
+**52.** The third mode is altogether heavenly and divine, by which he constitutes one person with God. This mode far surpasses the second just mentioned, and according to it all creatures are far more present to him than according to the second mode.
+
+**53.** But the statement that Christ's body is present in the Supper must be distinguished from that general presence of majesty not so much with respect to himself as with respect to us.
+
+**54.** For just as the divine essence is divisible neither by place nor by time, yet in the operation by which it manifests itself, as it were, outside itself it is distinguished by places and times, so also this communicated divine majesty of Christ the man is in itself divisible neither by place nor by time, being everywhere and always present to all created things in a transcendent manner. Yet according to the manner and mode defined by himself his body is said to be either absent or present in the Supper. This presence is peculiar and is called sacramental.
+
+**55.** Therefore in the Lord's Supper we acknowledge not so much a presence as an administration of Christ's body and blood, which outside it takes place neither everywhere nor always, but at its customary times and places in which the Church uses the Lord's Supper.
+
+**56.** In this respect the bread and wine of the Supper, like the water of Baptism, are set apart from the number of other creatures. In them he wills not merely to be present according to the manner of God's right hand, which is ineffable, but also to be distributed as food and drink for the consolation of the Church of God.
+
+**57.** Therefore in the Supper, in the respect in which it is called food and drink, Christ's very own body and his very own blood are distributed with the bread and wine of the Lord's Supper, to increase God's life in us and strengthen our faith.
+
+<!-- Source: canvas 285, printed p. 261 -->
+
+**58.** And it is that very substantial body of Christ which bore the role of the Redeemer. And in offering it he did not say that he was offering a sign of his body, but his true body itself. For if the article *to* is attached to the predicate, the predicate is not simply predicated of the subject, but the subject is said to be the predicate itself.
+
+**59.** Therefore by these words, “This is my body,” Christ expressed that his very own body is present in the Supper: the thing signified, I say, and not merely a sign. And it is something singular that Christ willed to communicate to us in this Sacrament, together with all his benefits, also his whole self.
+
+**60.** But he himself defined the mode, not by quantity or some other absolute consideration, as insofar as the body is passible or glorious. For he says, “Which is given for you”; “Blood, which is shed for you”; “My flesh is meat indeed,” “which I will give for the life of the world.” [Matthew 26; Mark 14; Luke 22; John 6.][^xiii-60]
+
+**61.** But we call this body of Christ sacramental, not because we fabricate two bodies of Christ, but because the same body of Christ is present in the Supper in a different mode from that in which it suffered on the cross.
+
+**62.** Therefore there is no doubt that in this respect Christ's body is much more closely present to those using the Supper than the minister himself, through whose hand this Sacrament is administered.
+
+**63.** For just as the divinity beholds created things not outside itself, which would be evidence of need, but in itself—in which they also are, insofar as it is their cause—so also the session at God's right hand has bestowed upon Christ's humanity this majesty: that it does not look upon anything from afar, but has present in itself the reality of all things, of which we behold only a shadow, although we suppose ourselves much nearer to them than God himself. As the Apostle writes to the Galatians: “After that ye have known God, or rather are known of God.” For a person does not know himself as perfectly as he is known by God. [Chapter 4.]
+
+**64.** In explaining this mode, Luther uses the comparison of the eye and human vision, although its operation can in no manner equal that wondrous presence which Christ's humanity has received from the divinity through the hypostatic union. [German Jena edition, volume 3, fols. 500, 498.]
+
+**65.** All the less, therefore, ought the truly godly to be troubled by the variety of phrases which we use in describing this mystery, when Christ's body is said to be distributed in the bread, with the bread, under the bread. [Luther, German Jena edition, volume 3, fol. 478.]
+
+**66.** For since the manner of God's right hand is ineffable, and has also bestowed an ineffable mode upon Christ's body, placed in supreme majesty, which <!-- Source: canvas 286, printed p. 262 --> is above all things, in all things, and through all things, the human tongue, because of the deficiency of its understanding, is compelled to stammer in this manner. When others examine this with minute strictness and assail it hatefully under the appearance of contradiction, they demonstrate how foreign they are to the knowledge of the majesty of Christ the man. And since they are such severe censors of phrases, let them themselves see to it that they do not perhaps at some point accuse St. Paul of inconsistency and vanity. For although he writes to the Romans that Christ is God forever, nevertheless to the Corinthians, as though forgetful of this, he says that God was in Christ, which certainly sounds different from saying that Christ is God. Why, then, should we not be permitted, in explaining this sacramental union, to say that Christ's body is with the bread, in the bread, under the bread, since Christ himself said, “This is my body”? [Romans 9; 2 Corinthians 5; Matthew 26; Luke 22.]
+
+**67.** But it is better to adore so sublime a mystery than to confine the mode of this majesty within the narrow bounds of our reason.
+
+**68.** But in the words of the Supper, “This is my body,” “This is my blood,” we acknowledge a sacramental predication, by which the bread is said to be Christ's body, which in Holy Scripture is neither new nor unusual.
+
+**69.** For just as angels are called a flame of fire because of the form which they temporarily assume to undertake and perform divine ministries among human beings, although they are neither fire nor flames; and just as the Holy Spirit also is called a dove: so also the bread and wine of the Supper are rightly and truly called Christ's body and blood on account of the sacramental union, because they serve in the administration of Christ's most holy body and blood truly present, just as the flame of fire serves the ministry of angels who are present. [Hebrews 1; Luther, German works, fols. 530, 469.]
+
+**70.** Therefore we deservedly reject the interpretation of Christ's words which conflicts with Christ's meaning and last will, by which the substantive verb “is” is explained as “signifies,” in order to establish the absence of his body and blood in the Supper.
+
+**71.** No less absurd is the interpretation which understands only a figure of Christ's body in place of the reality, by which this most august Sacrament of the New Testament is placed below the figures of the Old Testament.
+
+**72.** For Christ did not will to play with his disciples by a sign or figure of his body and blood, which by their nature can accomplish nothing toward preserving spiritual life in us. Rather, he willed to offer his true body and <!-- Source: canvas 287, printed p. 263 --> blood, as in the first Supper, so also at all times when the Lord's Supper instituted by him is celebrated, and to nourish us unto immortality.
+
+**73.** This form of speech, by which we retain the express wording of Christ's words, is called synecdoche, customary and familiar in Holy Scripture. Yet by it things not absent but present and promised in the Word are offered with the external signs to those who eat in the Supper.
+
+**74.** When this majesty of Christ the man has been sketched, however imperfectly, and known through faith, it can readily be understood in what respect errors have hitherto been committed in many ways in the matter of the Lord's Supper. Especially absurd is the opinion of the Anabaptists, which affirms that the Lord's Supper can be celebrated by the mere breaking of bread and remembrance of Christ's death. For Christ speaks of the true food and drink of eternal life, which the elements of bread and wine cannot provide, but which the true body and true blood of Christ do provide, being both truly present and, when administered, supplying nourishment for eternal life in believers. “These things received and drunk,” says Hilary, “bring it about that Christ is in us and we in him.”
+
+**75.** But most absurd of all are the papists, who thrust upon the Church a new God fabricated from the substance of bread and wine, who nevertheless immediately flies away again before supplying food in those receiving the Sacrament. For thus run the words of the Gloss, distinction 2, chapter *Tribus gradibus*: “It is certain,” says the Gloss, “that as soon as the species are ground by the teeth, Christ's body is immediately caught up into heaven.”
+
+**76.** But Scripture speaks of Christ remaining in us when it promises us the flesh of the Son of man as food and drink for spiritual nourishment. [John 6.]
+
+**77.** And we acknowledge as altogether magical the consecration of the papists, by which their sacrificing priests suppose that by the recitation and force of the words of institution they can summon and draw Christ down from the heaven which they imagine.
+
+**78.** And this superstition is all the greater because they sew their own words onto Christ's words—words which are read neither in the Evangelists nor in St. Paul—and attribute no less power to them.
+
+[^xiii-60]: The printed Luke chapter appears as 2; the institution text is Luke 22. The source combines phrases from John 6:55 and 6:51.
+
+**79.** For the disputations of the sophists concerning the little word “for” are well known. To retain it, they distort the words of Scripture written by the Apostle: “In the church I had rather speak five words with my understanding, <!-- Source: canvas 288, printed p. 264 --> than ten thousand words in an unknown tongue.” This, indeed, they understand of these five words: “For this is my body.”[^xiii-79]
+
+**80.** Yet it must not therefore be thought that the consecration by the ministers of the Church, by which bread and wine are consecrated into Christ's body and blood, is nonexistent or empty. It takes place not by some papal incantation, or transubstantiation, or some local enclosure, since Christ's body in heaven, without physical place, has all things present in itself in a heavenly manner. But since the elements of bread and wine were once consecrated by Christ—that is, appointed to this sacred use, to serve in the Lord's Supper for the administration of his body and blood—the action is truly sacred. And the minister is said to consecrate when, by reciting the word of institution, he recalls to the Church's memory the first consecration made by Christ himself, whose force endures perpetually, as does that of this word also: “Let the earth bring forth grass.” [Genesis 1.]
+
+**81.** For these are words of administration, in respect of which Christ's body is said to be either present or absent in the Supper. And it has rightly been said that outside the use instituted by Christ nothing has the character of a sacrament.
+
+**82.** And those who pervert the use of the Sacrament, by which its substance is defined, contrary to the will of him who instituted it, are falsely said to handle the Sacrament or Christ's body.
+
+**83.** No less absurd and foreign to Christ's institution is also the opinion of the Schwenckfeldians, who utterly deny the administration of Christ's body and blood which takes place in the distribution of the bread and consecrated cup. Rather, they maintain that the words of administration are merely a sermon concerning Christ's body and blood: namely, that they are what bread and wine are, that is, food and drink. Therefore they entirely invert the construction of Christ's words, so that “the body” occupies the place of the subject, and “this” that of the predicate. St. Paul refutes the emptiness of this in 1 Corinthians 11, where he joins “this” with the subject “cup.” For his words run thus: “This cup is the new testament in my blood,” so that by this connection of the demonstrative pronoun and article with the cup he may testify that Christ's very own blood is communicated to us in the Supper.
+
+**84.** For in John chapter 6 Christ preaches at length concerning his flesh and blood, that they truly are the food and drink of eternal life. But that this food and drink is administered sacramentally with bread and wine in the Lord's Supper the institution itself clearly teaches.
+
+**85.** Nor let it offend anyone that these heavenly and spiritual things are administered by external and earthly elements.
+
+<!-- Source: canvas 289, printed p. 265 -->
+
+**86.** For the human role is nothing other than ministry, at which Christ himself, the Son of God and man, is present, himself truly offering his body and blood through the minister's hands. Just as in the sprinkling of water, which takes place through the minister, he regenerates by his Spirit, and at the preaching of the spoken word the eternal Word is present to teach human beings.
+
+**87.** Therefore the use of bread and wine serves not merely the thanksgiving about which the Schwenckfeldians preach, but the mystical administration of Christ's body and blood, which thanksgiving accompanies in the Sacrament when spiritual refreshment has taken place.
+
+**88.** No less deluded are all the Zwinglians, who admit in the Lord's Supper the presence of Christ's divinity alone, but of his body and blood nothing beyond a symbolic and figurative signification. On account of the visible ascension into heaven they so place Christ's body by physical location in a fixed place in heaven, where he sits, stands, or walks about, that according to his human nature he has no dealings with us dwelling on earth.
+
+**89.** This pernicious error has arisen from ignorance of the majesty of Christ the man, by which they so place Christ beneath God, like the other blessed human beings, that he is excluded from the fullness of the divinity, which is equal majesty, glory, and power with the Word.
+
+**90.** But Holy Scripture testifies that this majesty, or communication of all the fullness of the divinity, bestows upon Christ the man that glory by which, raised above all visible and invisible creatures, he is present to all things and governs them not merely as God but also as man according to this communication of the fullness of the Godhead. This mode is altogether unsearchable to human reason.
+
+**91.** Certain people approach our position more closely. While attributing to Christ the man the majesty just mentioned, by which it is not man through God but God through man who governs all things in heaven and on earth, they affirm with us not merely the presence of his divinity but also of his humanity, and its administration with bread and wine.
+
+**92.** But when they define this as taking place through the intervening power of the Holy Spirit, with the body as it were sacramentally absent and removed by a long distance, they too offend against this majesty of Christ the man.
+
+**93.** For Christ the man, absent in his body and blood in respect of majesty, does not deal with us only through the Holy Spirit in the administration of the sacrament of bread and cup. Rather, most closely present in his body and blood, <!-- Source: canvas 290, printed p. 266 [misprinted 264] --> while he nourishes us sacramentally, he at the same time also bestows the gifts of the Holy Spirit.
+
+**94.** And we judge that those who teach that faith makes absent things—namely Christ's body and blood—present hold an erroneous opinion and are ignorant of the nature of true faith in this matter.
+
+**95.** For faith cannot make Christ's body present in the Supper, because it is determined and measured by its object, just as knowledge is by the knowable thing, which knowledge does not make present, but rather the reverse. Likewise, what Christ's institution promises and offers as present, faith receives as already present, and does not seek it as an absent thing removed far away.
+
+**96.** But only those who, endowed with true faith, use the Sacrament in this sacred banquet enjoy Christ's benefit. For although they do not perceive Christ's body with the bodily mouth—a perception which would benefit a person, if he clung to that alone, only as much as it benefited those who crucified him—nevertheless they perceive it by faith, which is not bare speculation concerning Christ's absent body, but the true enjoyment of Christ present and indwelling.
+
+**97.** But those who approach the Lord's table without faith or true repentance, whether hypocrites or manifestly wicked people—who nevertheless ought to have been barred by ecclesiastical discipline—do not receive mere bread or drink wine with Christ absent. Rather, to them too Christ is present in his body and blood, indeed nearer than they are to themselves, as a most severe Judge, just as to the godly he is salvation and life.
+
+**98.** For Christ has not been placed in that majesty only to be the Savior of the godly, but also to exact punishment from the ungrateful. As it is written: “For the Father judgeth no man, but hath committed all judgment unto the Son,” “and hath given him authority to execute judgment also, because he is the Son of man.” Since this judgment takes place not outside the ungodly but in the inward recesses and spirit of the ungodly, none but those ignorant of Christ's majesty can deny that Christ is present also to them as Judge and, being present, exercises judgment in them. As it is written: “With the holy thou wilt be holy,” and “with the perverse thou wilt be perverse”—not by his own nature, but through the fault of the ungodly. [John 5; Psalm 18.][^xiii-98]
+
+**99.** But although the impenitent do not feel this judgment, nevertheless, since blindness and hardening are the greatest punishment in this life, which Christ inflicts upon those who despise his grace, this judgment, like sin, sleeps at the door and at last produces despair in the final agony. But the judgment eaten in the Supper, just as it is eternal for the reprobate, turns to good for the elect, as the Apostle <!-- Source: canvas 291, printed p. 267 --> admonishes: “But when we are judged, we are chastened of the Lord, that we should not be condemned with the world.” [Romans 1; Genesis 4; 1 Corinthians 11.]
+
+**100.** But let no one be offended by the use of the words “bodily” and “essentially,” which authors have used in this matter, as they are also inserted in the Apology of the Augsburg Confession.
+
+**101.** For they do not signify anything according to the manner of this age, but the presence of the true humanity itself, of Christ's body and blood, according to the mode communicated by the divinity, unknown to us, which we can however imperfectly sketch by certain similar things, with which we ought to be content.
+
+**102.** And this whole action is heavenly, performed in heaven: not that empyrean or Talmudic heaven, distant from us by an immense interval of place, to which certain unlearned people endeavor to send us away in our thoughts, but that which is defined by no physical place, but solely by the communication of God's grace.
+
+**103.** And although we ourselves also have used the word “spiritually” according to Luther's meaning, we nevertheless do not take it in the sense in which our adversaries do in this controversy. For in reality they think that only faith is present, not Christ's body and blood, but only their symbols, bread and wine; while faith in its thought ascends to the most remote place of the empyrean heaven, in which Christ's body has been placed. By this reasoning they attribute more power to faith than to Christ's body, since faith can ascend to the most distant places, but his body cannot descend to us on earth.
+
+**104.** But by the word “spiritually” we understand a heavenly mode belonging to another age, opposed to all physical and earthly things, by which Christ, truly present in his body and blood, works for salvation in the elect and judgment in the reprobate.
+
+**105.** Nor did the ancients mean anything else by “Lift up your hearts” than that our mind ought to be recalled from visible things to the consideration of the divine majesty and its present grace.
+
+**106.** And this is the brief, clear, true, and simple explanation of the Lord's Supper held by the Augsburg Confession and Apology and our churches, by which the true and substantial presence and administration of Christ's body and blood is asserted. Besides the words of institution, this consideration of the majesty of Christ the man placed at God's right hand confirms it for us.
+
+**107.** We strive to retain this doctrine not so much that the presence <!-- Source: canvas 292, printed p. 268 --> of his body and blood in the Supper may be preserved, as also that in all adversities, in true invocation, and finally in death itself, we may retain God himself as our present Deliverer. For since we cannot approach God and invoke him except through the mediation of Christ the man, it is necessary that we always have him present in our hearts. For this reason he has ascended into heaven and fills all things: that he may always appear before the Father and intercede for us.
+
+[^xiii-79]: The five Latin words are *Hoc est enim corpus meum*. The argument concerns the inclusion of *enim*, “for.” The Scripture cited is 1 Corinthians 14:19.
+
+[^xiii-98]: The source's wording of Psalm 18:25–26 differs from the KJV and is translated directly here, since Andreae's explanation turns upon its wording.
