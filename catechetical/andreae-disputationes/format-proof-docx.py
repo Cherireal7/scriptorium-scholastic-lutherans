@@ -186,6 +186,15 @@ def main(path):
             prop(pp,'keepNext');prop(pp,'keepLines');prop(pp,'jc',val='center')
             prop(pp,'spacing',before=600 if level==1 else 240,after=360 if level==1 else 160)
             if level==1:prop(pp,'pageBreakBefore')
+    # Ragged-right notes avoid stretched spaces around long source URLs.
+    if 'word/footnotes.xml' in data:
+        notes=E.fromstring(data['word/footnotes.xml'])
+        for p in notes.iter(w('p')):
+            pp=p.find(w('pPr'))
+            if pp is None: pp=add(p,'pPr')
+            prop(pp,'jc',val='left')
+        data['word/footnotes.xml']=E.tostring(notes,encoding='utf-8',xml_declaration=True)
+
     settings=E.fromstring(data['word/settings.xml']);prop(settings,'mirrorMargins');prop(settings,'updateFields',val='true')
     rels=E.fromstring(data['word/_rels/document.xml.rels']); types=E.fromstring(data['[Content_Types].xml'])
     for kind, suffix, instruction in [('header','Header','STYLEREF "Heading 1"'),('footer','Footer','PAGE'),('header','EmptyHeader',None),('footer','EmptyFooter',None)]:

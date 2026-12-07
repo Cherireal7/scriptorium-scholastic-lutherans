@@ -3,7 +3,15 @@
 ## Scope and completion criteria
 All fifty disputations, supplementary texts and preliminary matter are drafted. The user has now explicitly requested completion of the full OCR/source, quotation and house-format audits. Do not describe review proofs as publication-ready.
 
-## Source-fidelity ledger
+## Current audit status (supersedes older queue entries below)
+- All fifty disputations, supplements and preliminary matter: sequential OCR-to-English comparison complete.
+- Complete second source-image passes: preliminary matter, I–VIII, XXXVIII–XXXIX, XLII–L. Other sections have selected scan checks recorded below; their full second passes remain open.
+- Latest corrections include XLV31 grammar, XLVII60 innocent man, XLVIII59 concealed errors, XLIX199 greetings, L78 disclosed emendation, XLIII48 canon-law grammar, and VIII33 passive syntax. Earlier contradictory entries are historical, not current readings.
+- External-source checks continue; locating a quotation does not independently verify every historical claim made by the disputants. Exact early-edition matching and respondent identification remain open where stated.
+- Whole-proof visual approval remains open. Automated geometry and sampled rendered checks do not substitute for it.
+- Footnotes now use left alignment to avoid stretched spacing around long source URLs; refreshed proof awaits visual verification.
+
+## Source-fidelity ledger (historical; consult continuations for closures)
 - I–IV: second scan comparison completed in previous session (canvases25–55); sequential OCR comparison now complete (see continuation below).
 - V: scans and native Vision OCR compared, canvases56–62 upper, all30 theses plus entire unnumbered conclusion. Added source Luke10/correct Luke16:29 note; removed imported “witnesses” from the source-specific Augustine quotation.
 - VI: scans compared, canvases62–72 upper; all53 theses,72-item catalogue and9-item Basil list retained. Restored printed “these three” at43 with explanatory note rather than conjecturally replacing it with rites. Preserved Greek chiliasts alongside English at34. OCR comparison completed through canvas72 upper; final continuation checked and faithful.
@@ -173,3 +181,26 @@ Checkpoint rebuilt848pages, manuscript3f77fce0efe1dfdf9ba363838bb89ec73a85c42341
 XXXIX53 checked D26c2 Acutius and c4 Una on e-rara17612121 PDF44–45: sacramental rationale and exhortation-to-widowhood language located; author’s numbered summary is not a verbatim quotation (including sacramentorum where surrounding canon-law language concerns priestly prerogative). D82c2 Proposuisti and beginningc3 Plurimos read on127: quotations of holiness/Rom8 and disciplinary context confirmed. Context concerns continence after ordination; Andreae’s polemical characterization is retained as his argument, not an independent editorial claim.
 XXXIX59 located D28c2 Decernimus, InnocentII; scan46 confirms immunditiis vs Andreae lasciviis. Added variant/location note. XXXIX60 D31c12 Nicaena synodus scan52 confirms chastity quotation; added note distinguishing canon’s refusal to impose proposed rule from Andreae’s suspension wording. Historical event itself remains unverified independently.
 Checkpoint rebuilt848pages; manuscriptdbaa9ecf4fd16e41c578a087208f71256c565875dc1c24c3cd3dbd71e26d7ef5; PDFe4bb99cc7c541c0fc588ead0e987df7e315b52f8f484fd2bf2af3516923a07fe; DOCX21247b6eedc686fe06b9ed35ae21be8c705e58e5250a8f07aa66ba10f14b4d77. Automated all848page geometry passes;336footnotes unique/resolved/referenced;35blankpages all even. Physical714–715 visually inspected: new notes complete, no clipping. Long URLs cause some wide justified spacing in footnotes; general typography polish remains with whole-proof visual audit. Remaining external checks include Rufinus20, completeness of53’s four-part rationale, and Toulouse77–78.
+
+## Sustained final-audit continuation
+XLIV full second scan pass608 lower–611 upper completed, all31theses, Greek31, misnumber17 and Scripture margins. XLV full second scan pass611–614 completed, all40theses, heading1575/ThomasLoher/Syndelphing and margins confirmed. IMPORTANT superseding earlier XLV31 note: source divinam providentiam is ACCUSATIVE, volubilitati DATIVE. Earlier correction incorrectly reversed their grammatical roles. Revised English to set divine providence before themselves in face of mutable events; note now explicitly records grammar and contextual supply. Other earlier XLV13 finding retained.
+
+XLVIII full second scan comparison629 lower–636 upper completed, all77propositions, heading1575/TobiasBruno/August, Greek2/6/23/43/65/67 and margins30/41/47 confirmed. Corrected59 tectos errores from foul errors to errors concealed beneath them. Pighius20 external attribution remains open. XLIX heading636 confirms1585/HeinrichEfferhen/Schorndorf; biographical identification remains separate.
+
+XLIX full second scan comparison636–653 upper completed, all201propositions, Greek45/106/136, Scripture margins and existing anomalies55/132/165/172 confirmed. Clarified16 non sine omni lege as not without law altogether. Corrected199 salutem with precatur/affert/recipit to distinguish well-being prayed for from greetings conveyed and received; explanatory note added. Respondent note now distinguishes scan-confirmed spelling from pending biographical identification. External Jerome176 and Irenaeus178 remain open.
+
+L full second scan comparison653–666 completed, all109propositions, Greek12/15/37/39/54/77/87 and margins confirmed, including malformed91 and omitted clause39. Enlarged663 reveals sacerdotem Christi at78: existing English priesthood assumes sacerdotium, now explicitly disclosed in new note rather than silently emended. All other scanned prose retained. External Trent/Catechism/canon-law collation remains separate.
+
+XLVII full second scan comparison620 lower–629 upper completed, entire numbered sequence1–106 with source omission32, Greek56/97 and margins. Confirmed anomalies50/52 and transposition86. At60 scan625 expressly reads accusat innocentem: draft silently substituted offender. Restored innocent man and added note identifying probable nocentem without imposing it on source.
+
+XLIII full second scan pass599 lower–607 completed, with608 conclusion already checked, question and all74propositions. Confirmed1572 respondent abbreviations, Greek30/50/69, misnumber19, Gregory7.30 and6.194 margins, GratianD40SiPapa, negative64. External Gregory/Gratian/GoldenLegend attribution work remains separate.
+
+XLIII43–44 external Gregory collation: located Latin letters VIII.30 to Eulogius and VII.33 to Maurice; added notes preserving printed VII.30/VI.194 references, identifying abridgment43 and sacerdotem/Episcopum variant44. Latin Wikisource texts checked alongside NPNF/New Advent translations.
+
+XLIII48 collated visually with Gratian D40c6, early printed edition e-rara17612121 physical66/column130. Corrected dative primo mancipio gehennae (destination, not appositive description of pope) and singular vapulaturus (pope). Added collation/grammar note.
+
+VIII second scan comparison91–101 complete, all53theses/question;1568/PiscatorArgentinensis, Greek9/13/15/16/18/19/24/31/36/38/52 and Hebrew12/15/17/39 checked. Margins include Augustine4.7,2Tim6,Isaiah45,Romans12,2Tim3 and all closing citations; existing anomalies retained. Corrected33 passive describitur with ablative tribus hisce personis: God is described in terms of the three persons, not the three persons as grammatical object. External imperial laws/Augustine being checked separately.
+
+VIII external collation: opening prohibition located Code1.1.4 (Marcian452), not Justinian as issuing emperor; original attribution/reference retained with note. VIII5 Code1.1.1 opening matched as paraphrase. VIII16 necessitate partum located Augustine DeTrinitateVII.4.7–9, especially9; printed IV.7 appears reversed. Added source notes, preserving printed reference.
+
+Checkpoint proof refresh:848pages; manuscript8d504a6634dc46d5354d6b373428ce1584d791aa50f734def4c0487319a79084; PDF1d8738c29b365c61e0f6289bc8a4bf5a4b80b71204c30edb96829bb4241dea65; DOCX9a3726124634f4fbf252cfddc537188eb12ad9f2a7a6a38d2b45d6a7913b04c2. Automated geometry all848pages passes with no outside/near-edge/replacement-glyph findings;344footnotes unique, resolved and referenced;35blankpages all even. Rendered physical125,127,714,715,763,764,776,793,827,841 inspected: notes complete, no clipping; left-aligned notes resolve prior stretched justification. Full visual audit remains open.

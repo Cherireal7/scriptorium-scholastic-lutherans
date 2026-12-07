@@ -1634,7 +1634,9 @@ Since this is most shameful in a preacher, effort must be made so that, accordin
 
 ## Question
 
-The emperor Justinian provided by law that no cleric, soldier, or person of any other condition should attempt to discuss the Christian faith publicly before assembled and listening crowds. He threatened the severest punishment against those who disregarded this law, because they not only oppose the faith rightly expounded but also, by such controversy, profane mysteries worthy of reverence before Jews and pagans. A question therefore appears worthy of closer examination: Is it lawful to dispute publicly concerning the mystery of the most holy Trinity? [*On the Supreme Trinity and the Catholic Faith*, law 3.]
+The emperor Justinian provided by law that no cleric, soldier, or person of any other condition should attempt to discuss the Christian faith publicly before assembled and listening crowds. He threatened the severest punishment against those who disregarded this law, because they not only oppose the faith rightly expounded but also, by such controversy, profane mysteries worthy of reverence before Jews and pagans. A question therefore appears worthy of closer examination: Is it lawful to dispute publicly concerning the mystery of the most holy Trinity? [*On the Supreme Trinity and the Catholic Faith*, law 3.][^viii-law]
+
+[^viii-law]: The prohibition is preserved in Justinian’s *Code*, [1.1.4](https://www.thelatinlibrary.com/justinian/codex1.shtml), under Emperor Marcian and dated 452. The source’s attribution to Justinian and its reference “3” are retained. The law cited in conclusion 5 is *Code* 1.1.1, issued by Gratian, Valentinian, and Theodosius in 380; Andreae paraphrases its opening and adds his own interpretation.
 
 ## Conclusions
 
@@ -1674,7 +1676,9 @@ The emperor Justinian provided by law that no cleric, soldier, or person of any 
 
 **15.** Therefore, when we say that God is one in essence but that there are three hypostases in the divinity, we introduce neither empty utterances—*κενοφωνίαι*—nor fables, but speak with Holy Scripture. For when Moses says, “Hear, O Israel: the Lord thy God is one,” he says nothing other than that the divine essence signified by the word יהוה is one. [Deuteronomy 6.] John, however, when he writes, “There are three that bear witness, the Father, the Word, and the Holy Spirit; and these three are one,” says nothing other than that God, one in essence, <!-- source: SBB PPN766549208, canvas 94, printed p.70 --> is triune in hypostases. [1 John 5; John 17.]
 
-**16.** That the Latins used the term “person” for hypostasis occurred because of the heretics' cunning. For among the Latins “substance” means the same as “essence,” whereas among the Greeks there is a great difference between *οὐσία* and *ὑπόστασις*, both of which are rendered by the word “substance.” Against the heretics' assaults, the term “person,” born of necessity—to speak with St. Augustine—was employed lest, through the synonymy of “essence” and “substance,” we lose the distinctions of hypostases, that is, persons, in the divinity. [Augustine, *On the Trinity*, book 4, chapter 7.]
+**16.** That the Latins used the term “person” for hypostasis occurred because of the heretics' cunning. For among the Latins “substance” means the same as “essence,” whereas among the Greeks there is a great difference between *οὐσία* and *ὑπόστασις*, both of which are rendered by the word “substance.” Against the heretics' assaults, the term “person,” born of necessity—to speak with St. Augustine—was employed lest, through the synonymy of “essence” and “substance,” we lose the distinctions of hypostases, that is, persons, in the divinity. [Augustine, *On the Trinity*, book 4, chapter 7.][^viii-16]
+
+[^viii-16]: The discussion is in Augustine, [*On the Trinity* VII.4.7–9](https://www.augustinus.it/latino/trinita/trinita_07_libro.htm), especially §9 on terminology born of the necessity of speaking against heretical arguments. The printed book/chapter reference reverses VII and IV; it is retained here. Andreae gives an explanatory paraphrase, not a continuous quotation.
 
 **17.** Therefore, when we use the term “essence” in describing God, we intend nothing other—as do all catholic ecclesiastical writers, ancient and more recent—than what the prophets understood by the word יהוה, expressing the most simple unity of the divine nature and essence.
 
@@ -1712,7 +1716,7 @@ The emperor Justinian provided by law that no cleric, soldier, or person of any 
 
 **32.** When Christ is called the Son of the living God, the designation “God” must be understood with a qualification, not absolutely, for it is not employed in Scripture in only one sense. [Matthew 16.] Sometimes it is understood absolutely, when the essence of the Godhead, common to the three persons of the Godhead, is expressed, as when it is said: “In the beginning God created the heaven and the earth.” [Genesis 1.] At other times it signifies the hypostatic or personal distinction. [Matthew 6.] Thus when we say that Christ is the Son of God, we say that he is the Son not simply of God but of God the Father. For the Son himself is also true God, yet he cannot be his own Son.
 
-**33.** No fourth God is thereby invented, who would be neither the Father alone, nor the Son alone, nor the Holy Spirit alone—what the Antitrinitarians insultingly call a quaternity. For according to the Scriptures, God the Father is not simply God but the begetter, from whom are all things; the Son is not simply God but the begotten, through whom are all things; and the Holy Spirit is not simply God but the one proceeding, in whom are all things. Thus the apostle describes not one but these three persons: “For of him, and through him, and to him, are all things.” [Romans 12.][^viii-rom]
+**33.** No fourth God is thereby invented, who would be neither the Father alone, nor the Son alone, nor the Holy Spirit alone—what the Antitrinitarians insultingly call a quaternity. For according to the Scriptures, God the Father is not simply God but the begetter, from whom are all things; the Son is not simply God but the begotten, through whom are all things; and the Holy Spirit is not simply God but the one proceeding, in whom are all things. Thus the apostle describes God in terms of not one but these three persons: “For of him, and through him, and to him, are all things.” [Romans 12.][^viii-rom]
 
 **34.** From this it is also easily understood that God the Father did not become incarnate on account of the unity of the Son's essence with the Father. For God did not become incarnate insofar as he is simply God—on that account not only the Father with the Son but also the Holy Spirit would have had to become incarnate—but insofar as he is the begotten Son of God the Father, whose hypostasis <!-- source: SBB PPN766549208, canvas 98, printed p.74 --> really differs from the hypostasis of the Father and Holy Spirit. For just as we do not say that we understand by sensation or perceive by intellect, although these have one essence, namely the soul, even though their definitions are not one, so also in the Godhead the Father is not said to have become incarnate or suffered because the Son is one essence with the Father, from whom he really differs in hypostasis.
 
@@ -11163,9 +11167,13 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **42.** Thus the fathers of the Council of Nicaea attributed no greater or fuller authority to the bishop of Rome than to the bishop of Alexandria or Antioch, “because,” says the council's canon, “a like custom belongs also to the bishop of the city of Rome.”
 
-**43.** Afterward, when the bishop of Constantinople, stirred by ambition because the seat of the Roman Empire had been transferred to Constantinople, called himself universal patriarch, Gregory, bishop of Rome, opposing him, abominated that expression as wicked, ungodly, and unspeakable. He also refuses it when written to him by Eulogius, bishop of Alexandria: “In the preface,” he says, “of the letter which you addressed to me, you took care to impress the word of a proud appellation, calling me universal pope. I beg that your holiness, most sweet to me, do this no further. For what is bestowed upon another beyond what reason requires is taken away from you. For if your holiness calls me universal pope, you deny that you yourself are what you confess me to be universally. And indeed your holiness knows that this was offered to my predecessors in the holy Synod of Chalcedon and afterward by the succeeding fathers; nevertheless none of them ever wished to use this title.” [Book 7, epistle 30.]
+**43.** Afterward, when the bishop of Constantinople, stirred by ambition because the seat of the Roman Empire had been transferred to Constantinople, called himself universal patriarch, Gregory, bishop of Rome, opposing him, abominated that expression as wicked, ungodly, and unspeakable. He also refuses it when written to him by Eulogius, bishop of Alexandria: “In the preface,” he says, “of the letter which you addressed to me, you took care to impress the word of a proud appellation, calling me universal pope. I beg that your holiness, most sweet to me, do this no further. For what is bestowed upon another beyond what reason requires is taken away from you. For if your holiness calls me universal pope, you deny that you yourself are what you confess me to be universally. And indeed your holiness knows that this was offered to my predecessors in the holy Synod of Chalcedon and afterward by the succeeding fathers; nevertheless none of them ever wished to use this title.” [Book 7, epistle 30.][^xliii-43]
 
-**44.** And Gregory did not conceal what lay hidden under the same title and what Satan sought, when he said: “But I confidently say that whoever calls himself universal bishop, or desires to be called so, in his exaltation precedes Antichrist, because by being proud he places himself before the others.” [Book 6, epistle 194.]
+[^xliii-43]: This is an abridged quotation of Gregory’s letter to Eulogius, numbered VIII.30 in the [Latin collection](https://la.wikisource.org/wiki/Epistolae_%28Gregorius_Magnus%29/VIII). Intervening sentences are already omitted in the 1593 text; the translation preserves its selection and printed reference.
+
+**44.** And Gregory did not conceal what lay hidden under the same title and what Satan sought, when he said: “But I confidently say that whoever calls himself universal bishop, or desires to be called so, in his exaltation precedes Antichrist, because by being proud he places himself before the others.” [Book 6, epistle 194.][^xliii-44]
+
+[^xliii-44]: The passage is Gregory’s letter to Emperor Maurice, numbered VII.33 in the [Latin collection](https://la.wikisource.org/wiki/Epistolae_%28Gregorius_Magnus%29/VII). That text reads *universalem sacerdotem*, “universal priest”; the 1593 quotation has *universalem Episcopum*, “universal bishop,” retained here. The printed reference is also retained.
 
 **45.** Boniface III, receiving this mark of Antichrist from Phocas and transmitting it to posterity, bestowed Antichrist's kingdom together with the title upon his successors.
 
@@ -11173,7 +11181,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **47.** Hence those sayings peculiar to Antichrist: “Where there is superiority, there is the power of commanding; the necessity of obeying awaits the rest.” “The pope is superior to councils.” “The pope cannot err.” “The pope is the universal bishop of all churches and the supreme head on earth.” “The pope is a divine power, presenting himself as a certain invisible God.” <!-- Source: canvas 605, printed p. 581 --> “The pope can change the form of the sacraments handed down by the apostles.” “The pope must be believed absolutely.” “The pope can decree against the epistles of St. Paul.” “All things are permitted to the pope,” etc.
 
-**48.** And the chapter in Gratian's Decree is well known: “If the pope, neglectful of his own and his brethren's salvation, is found useless and remiss in his works, and moreover silent concerning the good, which harms himself and everyone more, nevertheless he leads innumerable peoples in crowds with himself, the foremost slave of hell, to be beaten with many stripes with him forever. No mortal presumes here to reprove his faults, because he who is to judge all is to be judged by no one, unless he is found to have deviated from the faith. For his perpetual stability the whole body of the faithful prays the more earnestly, the more closely it perceives that its own salvation, after God, depends upon his safety.” [Gratian, Distinction 40, chapter *Si papa*.]
+**48.** And the chapter in Gratian's Decree is well known: “If the pope, neglectful of his own and his brethren's salvation, is found useless and remiss in his works, and moreover silent concerning the good, which harms himself and everyone more, nevertheless he leads innumerable peoples in crowds with him to hell’s foremost slave, himself destined to be beaten with many stripes with that slave forever. No mortal presumes here to reprove his faults, because he who is to judge all is to be judged by no one, unless he is found to have deviated from the faith. For his perpetual stability the whole body of the faithful prays the more earnestly, the more closely it perceives that its own salvation, after God, depends upon his safety.” [Gratian, Distinction 40, chapter *Si papa*.][^xliii-48]
+
+[^xliii-48]: Collated with *Decretum*, D.40 c.6, [early printed edition, column 130](https://www.e-rara.ch/download/pdf/17612121.pdf#page=66). *Primo mancipio gehennae* is dative, the destination to which the pope leads the people; the singular *vapulaturus* refers to the pope. The 1593 text follows the canon closely, including the exception concerning departure from the faith.
 
 **49.** With this lust for ruling confirmed in the Roman pontiff, God's temple in which he sits, that is, the Church spread far and wide, has been filled with countless errors and more than abominable idol-madness, the merit of Christ alone being obscured.
 
@@ -11377,7 +11387,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **30.** This is the reason why even the wisest, as they call them, are either most foolish, flee their calling, or are broken and succumb in the struggle of temptations.
 
-**31.** But when people have been imbued with Christian philosophy, they subject the mutability of fortune and human events to divine providence.[^xlv-31] They know that by it not only good things are sent from God, but evil things also are determined in their order, so that a hair does not fall from the head without the will of God the Father.
+**31.** But when people have been imbued with Christian philosophy, they set divine providence before themselves in the face of the mutability of fortune and human events.[^xlv-31] They know that by it not only good things are sent from God, but evil things also are determined in their order, so that a hair does not fall from the head without the will of God the Father.
 
 <!-- Source: canvas 614, printed p. 590 -->
 
@@ -11687,7 +11697,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **59.** And this not so much for the preservation of civil society and from fear of punishment as for conscience's sake, since God himself has commanded this obedience and most strictly requires it of men. [Romans 13.]
 
-**60.** Therefore the magistrate renders worship most pleasing to God when, according to his calling, he administers judgments, serves in war, accuses an offender in court, pleads a case, and inflicts lawful punishment upon those justly condemned.
+**60.** Therefore the magistrate renders worship most pleasing to God when, according to his calling, he administers judgments, serves in war, accuses an innocent man in court,[^xlvii-60] pleads a case, and inflicts lawful punishment upon those justly condemned.
 
 **61.** Hence the prophets' most earnest preaching: “Seek judgment, judge the fatherless, plead for the widow,” etc. [Isaiah 1.]
 
@@ -11750,6 +11760,8 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 **89.** By the term discipline, however, we understand both tables of the Decalogue.
 
 **90.** For he is not merely a guardian of peace, like a herdsman, but also serves God's glory by not permitting perjuries and Epicurean madness to run rampant among God's people.
+
+[^xlvii-60]: The print reads *accusat innocentem*, “accuses an innocent man.” This conflicts with the account of just magistracy here. *Nocentem*, “an offender,” may have been intended, but the translation retains the printed reading.
 
 [^magistrates-52]: The source expressly reads “the magistrate's vengeance.” In light of theses 48–51, the reference appears to be to the magistrate's personal, vindictive abuse of his office, rather than lawful public punishment; the wording has not been silently changed.
 
@@ -11917,7 +11929,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **58.** For in this way people, led away from human traditions, learn the acts of worship more pleasing to God which are commanded in God's Word.
 
-**59.** Therefore the new papist orators must be gravely rebuked. They understand these evils, yet have nevertheless learned by marvelous sophistry to embellish human traditions and establish foul errors beneath them.
+**59.** Therefore the new papist orators must be gravely rebuked. They understand these evils, yet have nevertheless learned by marvelous sophistry to embellish human traditions and establish errors concealed beneath them.
 
 **60.** Meanwhile, however, we by no means condemn the fact that some indifferent rites still remain in the reformed churches.
 
@@ -11973,7 +11985,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **6.** For God is not glorified except according to his Word, which the Lord preserved in Abraham's posterity until the times of the Messiah.
 
-[^romans-synopsis-respondent]: The respondent's surname is provisionally read from the print as “Efferhen”; identification remains to be verified.
+[^romans-synopsis-respondent]: The print reads “Heinrich Efferhen, Schorndorf.” The reading has been checked against the scan; biographical identification remains unverified.
 
 <!-- Source: canvas 637, printed p. 613 -->
 
@@ -11995,7 +12007,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **15.** Since they did not fulfill this law but sinned against it, they will undergo God's righteous judgment.
 
-**16.** For those who sinned without the written law will indeed be judged without the written law, but not without every law.
+**16.** For those who sinned without the written law will indeed be judged without the written law, but not without law altogether.
 
 **17.** Therefore those err utterly who falsely imagine that, before the Mosaic law was given, nations and peoples were justified and saved before God by the law of nature.
 
@@ -12377,7 +12389,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **198.** It adds cheerfulness for carrying out all parts of duty.
 
-**199.** It not only prays for welfare but also brings and receives it, by which the hearts of the godly, separated by the greatest distance of places, are joined by a most intimate bond.
+**199.** It not only prays for well-being but also conveys and receives greetings, by which the hearts of the godly, separated by the greatest distance of places, are joined by a most intimate bond.[^xlix-199]
+
+[^xlix-199]: The Latin uses *salutem* with all three verbs: praying for well-being, conveying a greeting, and receiving one. The English distinguishes these related senses in this account of the greetings in Romans 16.
 
 **200.** It watches for the authors of dissensions and offenses and diligently observes those who bring other things differing from sound doctrine and through smooth speech and flattery seduce the hearts of people by no means wicked.
 
@@ -12585,11 +12599,13 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 **77.** For there was, is, and will be only one propitiatory sacrifice for <!-- Source: canvas 663, printed p. 639 --> the sins of the living and the dead: not indeed that crime of the Mass which the oft-mentioned council attempts to thrust upon us as sufficient for the living and the departed, for sins, punishments, satisfactions, and other necessities, but Christ's suffering and death. The sacrifices in the Old Testament were types and figures of it, and in the New the Eucharist is its memorial (μνημόσυνον). And just as in the New Testament there is only one propitiatory sacrifice, so also there is only one priest according to the order of Melchizedek, having no successor in the priesthood, but ministers, stewards of the mysteries of the kingdom, apostles, pastors, teachers. [Session 22, canon 3.]
 
-**78.** From this it follows that the papist sacrificing priests who are hired to offer for the sins of the living and the dead are not Christ's servants but the devil's ministers, insulting and blasphemous toward both Christ's priesthood and his sole and most perfect sacrifice. They detract from its merit by their invented offering and substitute their own work in its place.
+**78.** From this it follows that the papist sacrificing priests who are hired to offer for the sins of the living and the dead are not Christ's servants but the devil's ministers, insulting and blasphemous toward both Christ's priesthood and his sole and most perfect sacrifice.[^l-78] They detract from its merit by their invented offering and substitute their own work in its place.
 
 **79.** But although all Christians are equally priests and indeed, as Peter says, a royal priesthood, nevertheless, apart from a case of necessity, no one ought to assume for himself the ministry of teaching and administration of the sacraments unless regularly called.
 
 **80.** Just as the sacrifices of the Old Testament, by which people declared their gratitude toward the Lord for benefits received, were not of one kind, yet all are most pleasing to God when they proceed from faith, so in the New Testament love poured into believers' hearts through the Holy Spirit produces various kinds of sacrifices according to the condition of the things with which the faithful are occupied: readiness to forgive the neighbor's errors; hatred of evils; love of righteousness, equity, and every honorable thing; humility; zeal; cheerfulness in one's calling; prudence; hope; patience in afflictions; prayers; beneficence toward the poor; hospitality toward all, especially the household of faith; kindness toward hostile enemies; an affection corresponding to the neighbor's prosperous or adverse circumstances; avoidance of arrogance and private vengeance, divinely prohibited; and similar things which please the Lord more—to speak with the psalmist—than an ox or bullock bringing forth horns and hoofs.
+
+[^l-78]: The print reads *in sacerdotem pariter Christi, et sacrificium eius*, literally “against the priest of Christ and his sacrifice.” “Christ’s priesthood” follows the immediate argument of proposition 77 and understands *sacerdotium* for the printed *sacerdotem*; this is an editorial emendation, not the literal printed reading.
 
 [^romans-summary-66]: Printed “64”; the sequence requires 66.
 
@@ -12717,7 +12733,7 @@ The following records features of this particular library copy, rather than addi
 
 [^iii-77-print]: After *omnibus servivit* (“he served everyone”), the print has the defective *formam servit, & gestavit*. The translation takes *servit* here as a misprint for *servi* (“of a servant”), giving “bore the form of a servant.”
 
-[^xlv-31]: The print reads *exponunt*, not *opponunt*. The translation preserves the construction with the mutability of events as object and divine providence as dative: events are submitted to providence.
+[^xlv-31]: The print reads *volubilitati fortunae & humanorum casuum divinam providentiam exponunt*. The accusative *divinam providentiam* is the object: divine providence is set forth in the face of changing events. “Before themselves” makes this contextual sense explicit; *exponunt* is not silently emended to *opponunt*.
 
 [^xlvii-23]: The source reads *Libram & pondus iudicia Domini esse*, “the balance and weight are the Lord’s judgments.” Its wording is retained rather than replaced with the KJV wording of Proverbs 16:11.
 
