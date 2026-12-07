@@ -10553,7 +10553,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **124.** As regards the examination of matrimonial cases, we judge that it pertains to that Church. The rule of its judgments is God's Word, to which, like all other things, judgments concerning the confirmation or dissolution of marriages are subject.[^xl-124]
 
-[^xl-124]: The source reads *ad eam Ecclesiam pertinere*. The demonstrative “that” is retained; the relation to the following discussion of civil adjudication requires further collation.
+[^xl-124]: The scan confirms *ad eam Ecclesiam pertinere*, “to pertain to that Church.” The demonstrative is retained. The next proposition also allows lawful adjudication by the magistrate; the translation does not harmonize these statements by altering “Church” to “magistrate.”
 
 **125.** When these are lawfully determined through the magistrate, they are approved by God, however loudly the papists cry that they belong to priests alone, as something spiritual, and not to the civil magistrate.
 
@@ -10977,7 +10977,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 1574\. M. Zacharias Greins, of Stuttgart.[^xlii-respondent]
 
-[^xlii-respondent]: The name appears in abbreviated form as “Zach. Greins. Stutgard.” The expanded forename and surname reading are provisional pending identification.
+[^xlii-respondent]: The scan reads “M. Zach. Greins. Stutgard.” The forename is expanded as Zacharias, and Stutgard is rendered Stuttgart. Independent biographical identification remains pending.
 
 ## Question
 
@@ -11195,7 +11195,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **63.** Although before the last day, according to Revelation, the whore arrayed in purple and scarlet, adorned with gold, precious stone, and pearls, having in her hand a golden cup full of abomination and the filthiness of her fornication, and upon her forehead a name written, “Mystery, Babylon the Great, the Mother of Fornications and Abominations of the Earth,” drunk with the blood of the saints and the blood of the martyrs of Jesus, will go to destruction, be stripped naked, and be deprived of her <!-- Source: canvas 607, printed p. 583 --> riches, nevertheless, according to the apostle's prophecy, the Lord will utterly destroy her at his last advent. [Revelation 17 and 18.]
 
-**64.** Since therefore the Roman pontiff is undoubtedly Antichrist, that adversary of God who must be cast into the lake of burning fire and brimstone, let all who wish to deliver their souls guard themselves against the mark of this beast and come out of her, lest they become partakers of her sins and receive of her plagues.
+**64.** Since therefore the Roman pontiff is undoubtedly Antichrist, that adversary of God who must be cast into the lake of burning fire and brimstone, let all who wish to deliver their souls guard themselves against the mark of this beast and come out of her, lest they become partakers of her sins and receive of her plagues.[^xliii-64-negative]
+
+[^xliii-64-negative]: The print has *ne participes fiant delictorum eius, & de plagis eius non accipiant*, with an additional *non* in the second clause. The translation treats this as a redundant negative within the warning not to share either her sins or her plagues.
 
 **65.** Meanwhile, however, let them also remember that not all things which he has abused to establish his kingdom are peculiar to Antichrist and therefore to be rejected.
 
