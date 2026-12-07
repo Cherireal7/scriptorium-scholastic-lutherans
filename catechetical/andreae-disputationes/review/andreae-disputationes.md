@@ -10153,7 +10153,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **20.** Thus St. Ambrose, a man of consular rank and still a catechumen, was elected bishop at Milan by the unanimous voice of the people after Auxentius's death, when a grave dissension concerning his successor had arisen among the people. [Rufinus, book 2, chapter 11.]
 
-**21.** The same custom was retained also in Cyprian's time. As he reports, a bishop was substituted in the deceased man's place when he was elected by the vote of all the people. [Cyprian, book 1, epistle 5.]
+**21.** The same custom was retained also in Cyprian's time. As he reports, a bishop was substituted in the deceased man's place when he was elected by the vote of all the people. [Cyprian, book 1, epistle 5.][^xxxix-21-location]
+
+[^xxxix-21-location]: Compare Cyprian, Letter 59.6, on replacing a deceased bishop by the vote of the whole people (Latin: https://ancientlibrary.net/cyprian-epistulae/59/). Andreae abridges and recasts the passage; his historical numbering is retained.
 
 **22.** For the people, obeying the Lord's precepts and fearing God, ought—as the same Cyprian affirms—to separate themselves from a sinful ruler and not mingle themselves with the sacrifices of a sacrilegious priest, since they themselves especially have the power either to elect priests or to reject the unworthy. [The same, epistle 4.][^xxxix-cyprian]
 
@@ -10165,7 +10167,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **25.** This was indeed also confirmed by the decree of the Council of Nicaea, where it is commanded that bishops ought to be ordained by all those who are in their province. But if this proves difficult, either because of pressing necessity or the length of the journey, three bishops ought to be gathered together, etc.
 
-**26.** Therefore things are done most rightly, and the apostolic rule is observed, when in a matter pertaining to the whole Church each estate performs its office in the election of new ministers of the Church. [Distinction 64, chapter *Episc.*]
+**26.** Therefore things are done most rightly, and the apostolic rule is observed, when in a matter pertaining to the whole Church each estate performs its office in the election of new ministers of the Church. [Distinction 64, chapter *Episc.*][^xxxix-nicaea]
+
+[^xxxix-nicaea]: The preceding excerpt is Gratian, *Decretum*, D.64 c.1, *Episcopi*, transmitting Nicaea I, canon 4. The translation preserves Andreae’s abridgment and final “etc.” Compare the Latin text, columns 247–248: https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6029936_001/pages/ldpd_6029936_001_00000182.html.
 
 **27.** This is fulfilled especially when the people testify concerning innocence of life and conduct, the bishops with their brethren diligently and accurately investigate the doctrine and necessary gifts required for the ministry, and the magistrate governs and assists both by his authority, so that everything is done lawfully.
 
@@ -10201,7 +10205,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **42.** But we recognize as presbyters those who preside over the Church in word and doctrine, concerning whom the apostle says: “Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine.” [1 Timothy 5.]
 
-**43.** As Siricius rightly says, although this name is derived from old age, it indicates maturity of wisdom rather than grayness of the body. [Distinction 84, chapter *Quisquis*.]
+**43.** As Siricius rightly says, although this name is derived from old age, it indicates maturity of wisdom rather than grayness of the body. [Distinction 84, chapter *Quisquis*.][^xxxix-siricius]
+
+[^xxxix-siricius]: This wording belongs to Gratian’s commentary after D.84 c.5 (*Quisquis*), not to the preceding canon attributed to Siricius. Andreae’s attribution is retained. Compare *Decretum*, D.84, dictum after c.5, columns 295–296: https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6029936_001/pages/ldpd_6029936_001_00000206.html.
 
 **44.** But as regards the outward ceremony, namely the laying on of hands, which we read that the apostles employed upon those to whom they entrusted the office of teaching and the care of the Church, we also retain and religiously preserve it in our churches.
 
