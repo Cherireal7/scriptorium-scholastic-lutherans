@@ -3056,3 +3056,939 @@ Defended in 1585. Respondent: Master Andreas Pouchenius the younger, of Brunswic
 **3.** But whoever has ever taught or teaches such a mixture or equalization of the natures, we openly condemn under a dreadful anathema.
 
 [^xi-heading]: The Geneva 1583 publication statement refers to Cleber's disputation named in the title; the margin dates the defense of the opposing theses to 1585. The collection treats this material within its eleventh disputation unit.
+
+<!-- Source: canvas 204, printed p. 180 -->
+
+**4.** For the union in Christ's person was effected without a mixture of the properties of the natures, but with their difference perpetually preserved.
+
+**5.** Therefore they are in no way mixed by this union, but each nature retains its own essential properties, distinct from the other nature and its properties.
+
+**6.** We also openly condemn the error of those whom Cleber imagines to teach such a union or mixture of the natures in Christ that from the two natures, as from two whole things, some third, singular, mixed kind is constituted, neither perfectly divine nor perfectly human, but coalescing partly from the divine and partly from the human nature into some one peculiar mixed substance and nature. [Theses 6, 7, 8.]
+
+**7.** But we denounce as the greatest shamelessness, joined with the greatest impiety and falsehood, that Cleber and his associates in error are not afraid to ascribe so monstrous a doctrine to the teachers of our churches. For this manifestly false testimony they will render a most severe account to the Son of God, who is soon to come.
+
+**8.** For just as the divine nature in Christ is immutable, so that it cannot be altered, weakened, mixed, or changed, so the human nature always retains its substance and essential properties, even in the union itself, without any commixture, and never loses them. [Theses 9, 10.]
+
+**9.** Thus the essence of the divinity is infinite and uncircumscribed from eternity. But the human nature is not from eternity; it has a beginning in time, is and perpetually remains finite and circumscribed, and the finite is never mixed with the infinite, nor can it be mixed. [Thesis 11.]
+
+**10.** But since the immense and infinite Word assumed the finite and circumscribed human nature into the unity of his person without confusion or commixture of the natures and the properties of either nature, the question is what the Word really communicated to the assumed nature through this union.
+
+**11.** Before examining this, let us show what an excellent corrector of other people's language and writings our Cleber is. [Thesis 12.]
+
+**12.** For how orthodox is what he sets down in thesis 12 in these words: “It is true and most orthodox, and must in every way be most firmly believed, that although the Word is immense and infinite, the finite and circumscribed substance of the humanity has been assumed into the unity of the person by the person of the Word, truly, substantially, hypostatically, and thus really, supernaturally, and personally”? We shall see shortly.
+
+<!-- Source: canvas 205, printed p. 181 -->
+
+**13.** For none of the orthodox has denied or ever will deny that the human nature was truly and really assumed by the Word into the unity of the person in a supernatural manner, or was hypostatically united with him.
+
+**14.** But that being united substantially is the same as being united really, neither his Aristotle nor the orthodox, speaking carefully, will ever concede.
+
+**15.** For things united substantially constitute one substance, just as we say that things constituted from matter and form, as from imperfect substantial parts, are substantially united.
+
+**16.** But who among the orthodox has ever said or written that there is one substance in Christ, since our faith and religion teaches that there is indeed one person of Christ, but not one substance, because it consists of two complete substances or natures, which are united personally, not substantially?
+
+**17.** But if he says that he used the meaning of “substance” improperly, let him also cease slandering the expressions of others who sometimes use this word in the same manner for the word “really,” as we shall see below.
+
+**18.** And he admonishes in vain: “If, on account of that personal union, any mixture or equalization of the natures, namely, of the divine with the human, had taken place at the time of the incarnation of the Son of God, whether it be called partial or total, then surely this union or real communication of properties would have to be called and believed not supernatural or wonderful, but rather natural and physical.” [Thesis 15.][^xi-ref18]
+
+**19.** For no one teaches such a mixture or equalization of the divine and human natures in Christ, whether it be called total or partial. Rather, it is a malicious and satanic invention of the Calvinists and Zwinglians, by which they try to deceive the simple reader.
+
+**20.** But here there is no controversy concerning created gifts which inhere habitually in the human nature. Rather, the question concerns the grace of union, that is, uncreated gifts proper to the divinity, namely, infinite majesty, power, and wisdom: whether through this union they have come to the assumed human nature.
+
+**21.** But our wolf, together with his associates in error, errs by the whole breadth of heaven in taking an essential and a real communication of the divine essential properties as the same thing, and maliciously attributing it to our teachers. This is utterly unbecoming to good men, much less Christians or pastors of churches.
+
+**22.** For that essential communication has a place only in the three persons of the divinity, because the Father, Son, and Holy <!-- Source: canvas 206, printed p. 182 --> Spirit have one essence and nature. In these the three persons of the divinity do not differ as the divine and human natures differ from one another in Christ's person.
+
+**23.** Therefore this is detestable malice, from which he subsequently infers an absurdity concerning the confusion of the natures, born in their own brain, never asserted by us, but fabricated and constructed from their hypothesis.
+
+**24.** Accordingly, those who wickedly attribute such inventions of errors to others dispute concerning Christ's person and his natures not theologically or physically, but sophistically, slanderously, and thus diabolically.
+
+**25.** But it by no means follows that, if the communication is not essential, it is therefore not real either.
+
+For just as the union of the natures in Christ's person is not essential but personal, and therefore real, so the communication of properties is also personal and real, although it is not essential.
+
+**26.** And this communication is not physical but theological, not natural but supernatural, exceeding the capacity of human reason.
+
+**27.** For this is that most wonderful of all unions, to be adored and revered, the miracle of miracles, a preeminently real and unique union, because it has no parallel. [Thesis 15.]
+
+**28.** In this union the properties of the natures perpetually remain safe, whole, and uncorrupted, by no means mixed or confused with one another.
+
+**29.** Therefore whoever denies the real communication of essential divine properties given to the humanity by no means believes the mystery of the incarnation with Paul, who writes that the mystery of godliness is great: that God was manifested in the flesh. [Thesis 16; 1 Timothy 3.]
+
+**30.** For below we shall demonstrate more clearly than midday light that without this real communication the union is a bare juxtaposition of the natures.
+
+**31.** Thus we also steadfastly affirm that the divine nature has not been mixed with the human either essentially or accidentally, or in any other natural or physical manner, or any manner comprehensible to human reason. [Thesis 17.][^xi-number31]
+
+**32.** And if anyone teaches such a union or commixture, let him be anathema.
+
+**33.** Therefore our wolf of St. Gallen errs greatly in this: through ignorance and blindness of mind he falsely thinks that the real communication of the divine essential properties is a mixture, equalization, and confusion of the natures. [Thesis 18.]
+
+[^xi-ref18]: The printed marginal reference is thesis 15; the quoted passage corresponds to thesis 13 of Cleber's first part.
+
+[^xi-number31]: The source repeats 30 at this point; the consecutive number 31 is restored.
+
+**34.** For that communication does not take place essentially, so that the humanity possesses in itself the properties of the divinity in the same manner as the divinity, which in itself <!-- Source: canvas 207, printed p. 183 --> and by the property of its own nature is eternal, infinite, and almighty. Nor does it take place accidentally, so that the properties of the divinity, namely, eternity, infinity, and omnipotence, inhere in the human nature as accidents. These are all essential properties in the divinity, into whose nature no accident falls, and they cannot accrue to another nature, that is, inhere in it as accidents.
+
+**35.** Therefore, although that physical rule according to which everything attributed to things is said to occur essentially or accidentally does not apply to this mystery, nevertheless that communication of properties is real. It has a place not separately outside that wonderful union, but only in the union itself.
+
+**36.** Thus the human nature has omnipotence from this union, but is not omnipotence itself; and by possessing it personally, it has really become almighty. But the divinity is omnipotence itself. It does not have omnipotence in such a way that the divinity, or divine nature, is one thing and omnipotence another, as the human nature is one thing and omnipotence another. Therefore it is almighty in itself, that is, by the property of its nature and substance.
+
+**37.** Accordingly, we steadfastly affirm that the Zwinglians and Calvinists attribute physical communication to the teachers of our churches, who assert real communication, not only falsely but also shamelessly. For we do not doubt that they do this against their conscience, since physical communication is nowhere taught by us but is openly condemned in all our writings.
+
+**38.** But what the wolf of St. Gallen assumes as conceded is manifestly false when, without any proof, he sets down as a bare assertion: “Whoever establishes a real communication of the divine essential properties with the human nature, what else does he do than mix, equalize, and confuse divinity with humanity, Creator with creature, infinite with finite?” [Thesis 19.]
+
+**39.** For our wolf's bare assertion proves nothing. Reasons, arguments, and divine authority are needed if it is to be believed.
+
+**40.** For we have now demonstrated that this real communication can take place and has taken place without mixture or equalization of the natures, since the Word has been communicated to the assumed nature without confusion or equalization of the natures.
+
+**41.** Therefore it is not without cause or unjustly that we complain of you: you falsely attribute physical communication to our teachers; and <!-- Source: canvas 208, printed p. 184 --> we do not doubt that you do this against the testimony of your conscience, if you still have any. [Thesis 20.]
+
+**40b.** This has been manifestly demonstrated by comparing our doctrine concerning the personal union of the natures and the communication of attributes with natural mixture.[^xi-double40]
+
+**41b.** Our wolf himself also confirms this in the immediately following thesis while trying to prove the contrary: “Does he not,” he says, “mix the divine nature with the human who asserts that the human nature is equally infinite, everywhere present, and immense as the divine itself?”
+
+**42.** But who among our teachers ever taught or teaches that the human nature is equally infinite, everywhere present, and immense as the divine nature itself?
+
+**43.** Rather, we teach that the human nature in Christ, by the property of its own substance, perpetually is and remains finite, measured, and circumscribed, but personally has immense and infinite gifts, and thus the communicated majesty proper to the deity. This communication by no means mixes the natures and essences.
+
+**44.** Therefore no correction of our language or writings is needed in order that we may have our conscience seriously and rightly cleansed, as the false pastor of St. Gallen shamelessly charges us. [Thesis 22.]
+
+**45.** For whenever we discuss this communicated majesty, we speak with Scripture, which plainly testifies that it has been communicated to Christ insofar as he is man in reality, and not merely in name or words, as you impiously speak. [Danaeus, in the assertion against Jakob Andreae.][^xi-danaeus]
+
+**46.** Nor do we need infinite distinctions to explain our doctrine, of which we are falsely accused here. Rather, by necessary distinctions we warn our hearers concerning the sophistry of our adversaries and confirm them in the true faith against their snares. Without any distinction concerning so great a mystery, they so confidently deny things which Holy Scripture plainly commends in this man Christ. [Thesis 23.]
+
+**47.** Thus also the expression that this communication takes place “as though accidentally” is not ours or invented by our teachers, but taken from the writings of the scholastics. We demonstrated shortly before that it takes place neither essentially nor accidentally in the sense in which the schools use these words. With them this trifler may dispute.
+
+**48.** Nor is this expression by any means a general evasion or covering for any error. Rather, since we lack words by which to explain that wonderful <!-- Source: canvas 209, printed p. 185 --> union, of which no example exists in nature, we are compelled to stammer concerning so great a mystery. We shall dispute with no one over the expressions themselves, of which we are not the authors. [Thesis 24.]
+
+**49.** For the one person of Christ consists not of parts as of two imperfect things, but of two whole and perfect things, namely, perfect God and perfect man. Therefore, willing or unwilling, we are compelled to confess that they are joined or coupled neither essentially nor accidentally, but that the manner of union is ineffable.
+
+**50.** Thus it is truly and rightly asserted and believed concerning the deity that it alone, essentially, in itself, absolutely, and by the property of its nature, without reference to another, fills all things and is essentially present to all things, because this deity alone is infinite essence.
+
+**51.** But it is not rightly said of the humanity that it fills all things essentially in the same manner and is present to all things essentially, that is, in itself, by the property of its own nature, without reference to and the power of the divine nature; for in essence it is and perpetually remains finite.
+
+**52.** For the word “essentially” in this statement signifies the property of the nature.
+
+**53.** But when this word “essentially” is opposed to imagination and human thoughts, or to our adversaries' verbal predications, then the word “essentially” signifies the same as “really,” whose meaning extends more widely than that of the word “essentially.”
+
+**54.** When this ὁμωνυμία, ambiguity, of the word “essentially,” which our adversaries maliciously and sophistically misuse, has been observed and explained, the deceits and frauds of the Zwinglians can easily be met.
+
+**55.** For it by no means follows: “The human nature is not everywhere essentially, as God is; therefore it is in no way everywhere essentially, that is, really.” [Thesis 25.]
+
+**56.** And St. Augustine rightly admonishes that when God is said to be diffused everywhere, carnal thought must be resisted and the mind recalled from bodily senses, lest we believe that God is diffused throughout all things as though by spatial magnitude, as smoke, air, or this light is diffused. [Letter 57.]
+
+**57.** If our adversaries considered this rightly, they would also cease wickedly imputing to us their own fantasy concerning the coextension of the human nature in Christ with the deity into all places.
+
+**58.** For what is coextended presupposes something extended together with which it is extended.
+
+[^xi-double40]: After 41 the source repeats 40 and 41 before continuing with 42. Both additional propositions are preserved here as 40b and 41b.
+
+[^xi-danaeus]: The marginal title is abbreviated “Daneus in Assert. contra Ia. And. &c.” The work's precise bibliographical identification remains to be collated.
+
+**59.** Since, therefore, the divinity is not extended in order to be present to created things <!-- Source: canvas 210, printed p. 186 --> everywhere, what need does Christ's humanity have of that coextension in order that it too, in Christ, may be present to created things with the Word, who assumed it into the unity of his person?
+
+**60.** Therefore Augustine, settling this controversy, admonishes that one must carefully consider how God is everywhere. These are his words: “Furthermore, what we thought could not be understood with sufficient distinction when we said that God is wholly everywhere unless we added ‘in himself,’ I see must be explained more carefully. For how is he everywhere if he is in himself? Everywhere, indeed, because he is absent nowhere; but in himself, because he is not contained by those things to which he is present, as though he could not exist without them.” Likewise: “He is wholly in himself, and he is not in those things in which he is in such a way that he needs them, as though he could not exist except in them.” [Augustine, Letter to Dardanus, 57.]
+
+**61.** For our bodies cannot be present anywhere unless they are contained in the places where they are, without which they cannot exist. As Augustine immediately adds: “Take away spatial places from bodies, and they will be nowhere; and things which will be nowhere will not exist.”
+
+**62.** But God, existing in himself, can exist without places, since he also has in himself a manner of presence by which he is present to them and yet is not contained by them.
+
+**63.** Since, therefore, the assumed human nature in Christ is in the Word through the personal union, and not merely in some part of the Word but in the whole Word, and since this Word, dwelling wholly and bodily in the assumed human nature and nowhere leaving it, is everywhere in himself and has all things present without any diffusion, everyone can grasp that, through the communication of this majesty also, it is present in the Word to all creatures without any diffusion of the body. Therefore it does not need a local presence.
+
+**64.** In this manner also, like the divinity itself, it is not contained, yet being present it rules all things.
+
+**65.** These things are plain, open, and indubitable to godly minds, since Holy Scripture proclaims this presence so splendidly.
+
+**66.** But some may object that we too have our being, live, and move in God, yet are not therefore everywhere. Augustine answers them in the same place when he says: “For the most truthful Scripture says also of us that in him we live, move, and have our being; yet we are not everywhere as he is.” [Augustine, Letter 57.]
+
+**67.** Thus far Augustine's words on behalf of our adversaries. Now let us hear other words on our behalf: “But that man is in God otherwise, because God is in that <!-- Source: canvas 211, printed p. 187 --> man otherwise, in a certain proper and unique manner. For one person is God and man, and both are the one Christ Jesus, everywhere in that he is God, but in heaven in that he is man.”
+
+**68.** By these words St. Augustine by no means intends that Christ, in that he is man, is not everywhere in the same manner as we are not everywhere.
+
+**69.** And lest anyone infer such a thing from his words, he immediately adds the distinction: that this man is in God otherwise than Peter and Paul are—namely, in a proper and unique manner in him who is present in himself to all creatures. In him the humanity itself is also present to all creatures, but in the reality and property of its nature only in heaven, that is, in the condition of the other age, according to the manner of glorified bodies, and not on earth. Augustine had been asked only about this presence, as he writes: “We must beware,” he says, “lest we so establish the divinity of the man that we take away the reality of the body.” These words of Augustine must be understood not of bare divinity, but of the man's divinity, that is, participation in the eternal divinity effected in Christ's human nature.
+
+**70.** Augustine's expression must also be carefully observed when he says that Christ is everywhere “in that he is God,” but in heaven “in that he is man.” By these words he intended to say the same thing as Paul does through the distinguishing particles κατά, “according to,” by which not only the property of one nature is marked, but at the same time the reason is given why it is truly attributed to the other in the concrete because of the unity of the person.
+
+**71.** This by no means conflicts with that saying of the Apostle: “He ascended up far above all heavens, that he might fill all things.” Here Christ is spoken of according to the humanity, by no means according to the divinity, since the divinity neither ascends nor descends. [Ephesians 4.]
+
+**72.** Nor is there any reason for them to sing us their dreams concerning the fulfillment of prophecies about Christ, since here the filling of places above and below is discussed in plain words. This also cannot be understood of the divinity, since it does not move locally.
+
+**73.** To fill all things, the divinity did not need a bodily ascent, since it has always, at all times, filled all things.
+
+**74.** But in his humanity, although previously in the state of humiliation he moved from place to place, which belongs to need, after laying aside the form of a servant he was appointed, even according to the flesh, Lord of all things in this age and the age to come. According to the divinity, or “in that he is God,” or through participation in the divine majesty—for these are equivalent <!-- Source: canvas 212, printed p. 188 --> expressions—he is now truly and most perfectly present to all creatures even as man; and in God, who is everywhere in himself, outside place and time, exalted and placed at the right hand of God's power and majesty, he fills all things.
+
+**75.** For this presence no local or bodily diffusion is needed, which, as we have said, belongs to need. It is against this kind of ubiquity alone that Augustine argues in his letter to Dardanus, as his words plainly sound: “He will come,” he says, “in the same manner in which he was seen going into heaven, that is, in the same form and substance of the flesh, to which he indeed gave immortality but did not take away its nature. According to this form he must not be thought to be diffused everywhere.” For God himself is not diffused or extended, but, as Augustine writes in the same place, is everywhere in himself. He also has with himself everywhere in himself the assumed human nature, which itself too is present everywhere to all creatures without diffusion. [Note well.]
+
+**76.** Since, therefore, Christ's humanity is personally in God himself, there is no need of any local coextension or diffusion which the Zwinglians imagine in their coarse brain.
+
+**77.** But what the false pastor of St. Gallen writes is utterly false: that deity is mixed with humanity if we attribute to it any such manner of omnipresence whatsoever, since it is proper to God alone. [Thesis 26.]
+
+**78.** For although Christ's humanity is not present in the manner in which the divinity is, it by no means follows that the natures are therefore mixed if God attributes to the assumed nature another manner by which it is present to all creatures and rules them.
+
+**79.** For if God could really place the humanity in the infinite seat proper to the deity without mixture of the natures, while it remained finite and circumscribed by the property of its own nature, how could he not also communicate to it some manner of this presence without commixture of the natures?
+
+**80.** Perhaps someone will object that God could accomplish this but did not will it. We answer him: Paul plainly testifies that he not only could but also willed it when he says, “He ascended up far above all heavens, that he might fill all things.” [Ephesians 4.]
+
+**81.** And since the former assertion is no less absurd to human reason—namely, that a finite nature has become capable of and a participant in the infinite fullness of the entire deity—than being present to all creatures, let our adversaries answer us concerning that. [Colossians 2.]
+
+<!-- Source: canvas 213, printed p. 189 -->
+
+**82.** This manner of presence communicated to Christ's humanity has by no means been invented by us, but asserted and confirmed by St. Paul in plain words when he says, “He ascended up far above all heavens, that he might fill all things.” Ephesians 4.
+
+**83.** This manner of filling all things is not natural, defined by diffusion and bodily extension—the only manner which even now the Zwinglians, contradicting this divine majesty of Christ the man, attack as their own invention. Rather, it is supernatural, just as the union is supernatural by which the Word assumed the human nature into himself and into the unity of his person. In himself all things are present to him, and he himself is present everywhere in himself to all creatures. This manner is defined by the session at the right hand of God the Father Almighty, that is, by participation in the infinite divine majesty.
+
+**84.** If, in considering this majesty, the Zwinglians brought human reason captive into obedience to faith, Christ the Son of Man would receive his due honor even among them, and this unhappy controversy would long ago have been happily settled according to the wish of godly people. [1 Corinthians 10.][^xi-ref84]
+
+**85.** But by calling the communication of this majesty a human fiction—a communication which has come to the human nature exalted to the right hand of God's power, and is expressed and celebrated throughout Holy Scripture for our highest consolation—they betray extreme blindness of mind together with their greatest impiety. They must be left to his judgment, which they will not escape but will experience as dreadful at his glorious coming. [Thesis 28.]
+
+**86.** And since to sit at God the Father's right hand signifies nothing other than, being present everywhere, to govern all things omnipotently, which is said of Christ according to the man, with what shamelessness do they dare deny that this assertion of the majesty of Christ the man is an article of faith?
+
+**87.** For if they continue to say that God's right hand is a place in heaven, they will be refuted by Calvin himself in his commentary on the Epistle to the Ephesians, chapter 1.
+
+**88.** The Fathers' own explanation shows that they by no means misused the word “mixture” but used it soberly. By it they intended to teach that the union of the natures cannot subsist without real communication, but is a bare juxtaposition, as will be demonstrated shortly. [Theses 29, 30.]
+
+**89.** And let our Cleber, with his Zwinglian fellowship, carefully note here the expressions of learned antiquity, since they perpetually charge us with ignorance <!-- Source: canvas 214, printed p. 190 --> and confusion of concrete and abstract terms. Irenaeus wrote that the Son of Man was commingled with the Word; and Augustine, that God was mingled with man. [Theses 31, 32.]
+
+**90.** Therefore, just as the personal unity of soul with body in man cannot subsist unless the soul communicates itself with all its powers to the body—without which it does nothing, but in the body, with the body, and through the body does all things, nevertheless retaining its powers intact in itself—so Augustine says: “Man came to God, but God did not depart from himself.” [Augustine, Letter 3 to Volusianus.]
+
+**91.** But although by the analogy of the mixture of soul with body he explains the mixture of God with man in Christ, nevertheless he by no means asserts the physical communication of divine properties which the Zwinglians contend follows from that mixture, as his plain words testify.
+
+**92.** But let us not be reluctant to hear Augustine's very words, which demonstrate this wolf's falsehood in accusing Augustine of having spoken improperly. They sound as follows: “But if they demand an account of how God was mingled with man so that there should be one person of Christ, when this had to happen once, let them themselves give an account of what happens every day: how the soul is mixed with the body so that there should be one person of man. For just as the soul is united to the body in unity of person so that there is a man, so God is united to man in unity of person so that there is Christ. Therefore in that person there is a mixture of soul and body; in this person a mixture of God and man—provided, however, that the hearer departs from the ordinary manner of bodies, in which two liquids are customarily mixed so that neither preserves its integrity. Although even among bodies light is mixed with air without corruption. Therefore the person of man is a mixture of soul and body, but the person of Christ a mixture of God and man. For when the Word of God was mingled with a soul having a body, he assumed both soul and body at the same time. The former happens daily for the generation of human beings; the latter happened once for the deliverance of human beings. Yet the commixture of two incorporeal things ought to be more easily believed than that of one incorporeal and another corporeal thing. For if the soul is not deceived concerning its own nature, it understands itself to be incorporeal; much more is the Word of God incorporeal. Therefore the mingling of the Word of God and the soul ought to be more credible than that of soul and body. But the latter we experience in ourselves; the former we are commanded to believe in Christ.” Thus far Augustine's words. By them it is demonstrated that Augustine by no means <!-- Source: canvas 215, printed p. 191 --> misused the word “mixture,” but employed it so circumspectly and soberly to explain that real communication against bare juxtaposition that no one could in any manner twist it into the mixture fabricated by Cleber and the Zwinglians. [Augustine, Letter 3 to Volusianus.]
+
+**93.** Therefore with what shamelessness do the Zwinglians and Calvinists dare attribute that mixture to Luther because, using the word “mixture” after the Fathers' example, he wrote that the two natures in Christ are mixed not into one substance but into one person? For a mixture of the natures into one substance is a confusion of the natures, which Luther openly denies in this passage. [Thesis 36.]
+
+**94.** And it is the mark of an unjust and unfair critic, in excusing the Fathers, to seek the explanation of the word “mixture” elsewhere, yet in Luther to refuse to see it most carefully supplied in the same passage and sense; and to reprove and condemn in Luther what they approve and excuse in the Fathers. [Thesis 32.]
+
+**95.** But the Zwinglians and Calvinists will never be able to demonstrate that the Fathers used the word “mixture” in a sense other than our teachers do. [Thesis 38.]
+
+**96.** Therefore, although we by no means place the foundation of our faith, either partly or wholly, in the testimonies and authority of the holy Fathers, concerning this or any other part of Christian doctrine, since it rests upon God's Word alone and only, nevertheless we long ago demonstrated that those same Fathers stand on our side against our adversaries' impious and blasphemous error. [Thesis 34.]
+
+**97.** For the Zwinglians and Calvinists entirely strip Christ, insofar as he is man, of God's omnipotence, and as far as lies in them depose him from the right hand of God's power and majesty, which is nothing other than omnipotence. The Fathers openly taught the real communication of this, as has been demonstrated in the *Solid Refutation* of their heterodox *Consensus*.
+
+**98.** Since our trifler understands this well, distrusting his most wretched cause, he admonishes in thesis 41 of his disputation that, as in this cause, so also in most other theological controversies, τὸ ῥητόν, the wording, of the Fathers must not be pressed so pedantically, but diligently referred to the writer's intention, end, and aim.
+
+[^xi-ref84]: The source prints 1 Corinthians 10; the language of bringing thought captive corresponds to 2 Corinthians 10:5.
+
+**99.** This is a most certain argument that this Zwinglian false pastor is scourged by his own conscience, as one who doubts and hesitates concerning his own position. He refers his hearers not only away from the wording—that is, the simple and literal sense of the words of Christ's testament—but also away from the wording of the Fathers' words to I know not what <!-- Source: canvas 216, printed p. 192 --> intention of theirs. By this method we shall never be able to establish anything certain concerning either Christ's meaning or that of the holy Fathers.
+
+**100.** But we steadfastly retain τὸ ῥητόν, the wording, of the words of Christ's testament, which the wording of the holy Fathers' words openly confirms, and in which a person's conscience can safely rest.
+
+**101.** There is certainly no need to seek elsewhere, from other passages of Augustine's writings, the sense in which he understands the word “mixture,” or what he thinks concerning Christ's person and natures. For in this very passage, in the letter to Volusianus, he plainly explains both the meaning of this word and the matter itself, and carefully guards against anyone imagining a physical mixture or a bare juxtaposition of the natures in Christ's person, as may be seen in Augustine's words quoted above. [Thesis 34.]
+
+**102.** As for what Augustine repeats both here and often elsewhere—“As soul and body are one man, so God and man are one Christ”—although he excludes that mixture in which two liquids are customarily mingled so that neither preserves its integrity, nevertheless he by no means imagines an assumption of such a kind as could subsist without real communication. [Thesis 35.]
+
+**103.** To express this he says: “The person of man is a mixture of soul and body, but the person of Christ is a mixture of God and man.” Here by mixture he understands the communication of the soul's powers with the body: through participation in these the body both lives and feels, and the soul really has all its actions and operations in common with the body. [Augustine, Letter 3 to Volusianus.]
+
+**104.** Therefore the affected ignorance of our wolf of St. Gallen, joined with extraordinary shamelessness, deserves not only wonder but also detestation. For he dares attribute to Luther and our teachers a physical and Eutychian mixture of the natures and communication in Christ's person, merely because we acknowledge that Luther wrote that the two natures are mingled not into one substance but into one person.
+
+**105.** Indeed, since this most foolish man cannot deny that there is a physical communication of soul and body, which nevertheless is by no means that mixture of them concerning which he disputes so senselessly in these theses of his—where their qualities are broken down and somewhat corrupted within themselves by one another, so that a third mixed thing results—how, then, would this confusion of natures which they invent follow from a communication above nature and supernatural, or, as Irenaeus and Augustine express it, from a mixture of God and man? [Above, thesis 7.]
+
+**106.** For although soul and body constitute a certain third substantial thing, which does not happen in Christ's person, nevertheless no internal corruption of either soul or body arises from this.
+
+<!-- Source: canvas 217, printed p. 193 -->
+
+**107.** For the soul remains within itself whole and uncorrupted, with its powers, when it is physically united with the body and really communicated to it with its powers; the soul is nothing other than all its powers.
+
+**108.** So also, even if a physical communication of God with man were asserted in Christ—which, however, none of our teachers has ever done, but which our adversaries wickedly and criminally fabricated and attributed to our teachers—nevertheless not even that mixture of natures invented by our adversaries could be inferred from it, in which the properties were broken down and corrupted within themselves and a third mixed thing resulted which was neither God nor perfect man.
+
+**109.** From this appears how great is the vanity of this spirit, and the shamelessness joined with extreme malice of these people, who dare before God and his Church to attribute to us such a mixture and physical communication in the doctrine concerning Christ's person.
+
+**110.** Since the false pastor of St. Gallen—or, more truly, the wolf—cannot deny these things, he takes refuge in another most empty fiction and shamelessly asserts that, although he cannot deny that the Fathers used the word “mixture,” nevertheless we have written it in a new sense which we devised a few years ago. This he will never be able to demonstrate. [Theses 37, 38.]
+
+**111.** For we have at all times declared that the physical and Eutychian mixture of natures which they attribute to us, by which Christ does not remain within himself either true man or true God, is a most shameless and accursed Satanic lie of the Zwinglians and Calvinists. On this account we appeal to the tribunal of our Lord Jesus Christ, Judge of the living and the dead.
+
+**112.** And since they attack the divine majesty of Christ the man with nothing but the most manifest calumnies and lies—concerning which Holy Scripture testifies that Christ the man ascended above all heavens that he might fill all things; that he was exalted to the right hand of God's power and majesty, above all principality, power, and dominion; that to him was given a name above every name that is named, not only in this age but also in the other; and that even all beasts of the field, sheep, and oxen are subjected to his feet—we can bear their Satanic sarcasms until he himself comes to judgment and vindicates this majesty of his with the everlasting and miserable destruction of these most mendacious people. [Thesis 39; Ephesians 4; Hebrews 1; Ephesians 1; Philippians 2; Psalm 8.]
+
+**113.** But what the meaning and words of St. Augustine and the other Fathers were has been demonstrated in the *Solid Refutation* of the heterodox *Consensus* of the Zwinglians <!-- Source: canvas 218, printed p. 194 --> and Calvinists. In handling these they have not feared to commit so many manifest acts of falsification most openly, so that they might deceive the reader, as though their blasphemous doctrine had been confirmed by the Fathers' authority. [Thesis 40.]
+
+**114.** Since the wolf of St. Gallen is by no means ignorant of this, he concludes the theses of the first part of his disputation with these words: “For as in this cause, so also in most other theological controversies, τὸ ῥητόν, the wording, of the Fathers must not be pressed so pedantically, but diligently referred to the writer's intention, end, and aim.” We earnestly ask the godly reader to weigh these words carefully. From them it is manifest that the Zwinglians distrust the Fathers in this part of doctrine just as much as they are manifestly refuted by the plain words of Holy Scripture. [Thesis 41.]
+
+**115.** For in their *Orthodox Consensus* they teach that τὸ ῥητόν, the wording, in the words of Christ's testament—“This is my body,” etc., “This is my blood,” etc.—must not be pressed, but that their διάνοια, their intention and meaning, must be sought from the orthodox consensus of the Fathers. When one comes to reading these, and it is demonstrated that they themselves also not only retain the wording of the words of Christ's testament but diligently admonish all godly people to do the same, the Zwinglians and Calvinists again say that even the wording of the Fathers must not be pressed pedantically, but referred to their intention, end, and aim.
+
+**116.** But, by the immortal God, who is so foolish and stupid that he does not understand that the Zwinglians and Calvinists mock God and men alike? For from what, I ask, other than the authors' words can their intention and meaning be known? But let us proceed to examine the second part of our wolf's disputation.
+
+## Refutation of the Second Part of Cleber's Disputation: Whether the Personal Union Is a Juxtaposition
+
+**117.** Our disputant of St. Gallen is no less absurd in the second part of his disputation, when he asks whether the personal union is a juxtaposition. In it they anxiously try to remove from himself and his fellowship this foul error of which they have been openly convicted—especially he himself, who attempted to disturb the church at Memmingen with this heresy. [Thesis 1.]
+
+**118.** For when he was asked before the council in the town hall whether he believed that to the human nature in Christ not only the name but also actual <!-- Source: canvas 219, printed p. 195 --> omnipotence had been communicated, after hesitating a long time and finding no way to escape, he answered with a deep groan that he did not believe it. He was not only ordered to leave the council's presence, but also, after he had been convicted of error and several times courteously asked to abandon it, yet obstinately persisted in it, he was deposed from the ministry and driven from God's sheepfold as a wolf.
+
+**119.** In refuting the second part of his disputation, we shall demonstrate more clearly than the midday sun that he does the same thing here also.
+
+**120.** Nor will he be able to conceal his impiety by a bare denial of juxtaposition, or even by the feeble refutation of it set out in this disputation. [Thesis 2.]
+
+**121.** For the constant doctrine of the Zwinglians and Calvinists, and thus also of this wolf, is that not only the natures but also their essential properties are incommunicable.
+
+**122.** For, they say, if the divine nature had been communicated to the human, the divine nature would have been changed into the human according to the fiction of the Marcionites and Eutychians. By this method a duality of natures—that is, two divine natures—would be established.
+
+**123.** Likewise, if the properties of the divinity had been communicated to the assumed nature, they could no longer be properties of the divinity. It is sufficient for the Zwinglians and Calvinists to say these things; in their opinion there is no need also to prove them.
+
+**124.** Since these things are so, with what shamelessness does the trifler Cleber dare cry out that a signal injustice is done them by us because privately and publicly, secretly and openly, we write and teach that in their opinion the hypostatic union is like the gluing together of two boards? [Thesis 2.]
+
+**125.** For we certainly do not slanderously invent this charge against them, as Cleber complains here; rather, we have faithfully recounted their doctrine in this disputation, in which the real communication of idioms or properties in Christ's person is discussed. For concerning habitual gifts there was controversy between us.[^xi-125] [Thesis 3.]
+
+**126.** But Cleber foolishly, and in keeping with his ignorance, writes that this gluing together of boards is not even a physical conjunction. [Thesis 4.]
+
+**127.** For they are glued together neither against nature, nor apart from nature, nor above nature. Rather, this gluing really makes one συνεχές, or continuous thing, which previously did not exist, but there were two separate entities and boards.
+
+**128.** Although we are not unaware that none of our adversaries compares the personal union of the two natures in Christ with the likeness of <!-- Source: canvas 220, printed p. 196 --> boards—for thus they would manifestly betray the folly and impiety of their heart—nevertheless we shall plainly demonstrate that the definition of the personal union from which they fight against us attributes to Christ, with respect to the communication of idioms, no more than two boards joined together communicate to one another. Unless this is demonstrated, we shall allow ourselves to be accused of falsehood before God and men. [Theses 5, 6.]
+
+**129.** For they manifestly teach that the two natures in Christ are so united that the divinity retains its properties within itself in such a way that it communicates them to the other nature in no real manner, but only through an antidosis, or through an imitation of terms, merely in expression and words. Our wolf cannot deny this unless he wishes to be the most shameless of all men. For this communication alone, and not created habitual gifts, is the subject of the entire controversy between us and the Zwinglians. [Danaeus; Beza; Bullinger; Simler; the Heidelberg theologians.]
+
+**130.** We openly say that this assertion is a certain bare and simple juxtaposition of natures, in which the natures really communicate to the other nothing of what is proper to each nature. Let even a moderately instructed reader judge.
+
+**131.** But we are not at all moved by the splendid words our adversaries use in describing the personal union, which they define as an inseparable conjunction of natures by which one subsisting thing, or one hypostasis or subsistent, is constituted. Here “one subsisting thing,” which is nothing other than one personal thing, is put in the place of the distinguishing characteristic. For this is begging the question and defining the unknown through something equally unknown.
+
+**132.** But when it is asked how the Word and the assumed nature are one subsisting thing, they answer that the assumed nature is borne by the Word and so sustained that, unless it were borne in this manner, it would be reduced to nothing.
+
+**133.** To this explanation of a subsisting thing we have always fearlessly replied and asserted that, if this term “subsisting thing” signifies nothing more, all holy and blessed people—indeed, all creatures—are personally united to the Word, which, however, is utterly false. For the Word sustains and bears all creatures, which cannot bear and sustain themselves; and unless they were borne and sustained in this manner by the Word, they would be reduced to nothing.
+
+**134.** Since I have several times objected these things to the Calvinists and Zwinglians, the utmost malice and wickedness of Beza and his companions is evident. Without shame they have dared slanderously to attribute <!-- Source: canvas 221, printed p. 197 --> to me in all their writings the teaching that all creatures are personally united with the Son of God. This is not only a Satanic calumny but also a most shameless lie.
+
+**135.** For it is not my position that all creatures are personally united with the Word; rather, I have demonstrated that this is Beza's error, which follows from the insufficient definition of personal union which the Calvinists set forth.
+
+**136.** From this it has been manifestly demonstrated that the personal union, according to the position—or rather, opinion—of our adversaries, is nothing other than a bare juxtaposition of natures. We declare this opinion to be a detestable error.
+
+**137.** But so that we may be rightly understood by everyone, it must be known that when we used the likeness of two boards to demonstrate the absurdity and impiety of the Sacramentarians' heretical opinion, we intended to show nothing other than this one thing: that with respect to the idioms of the natures they teach a bare juxtaposition of natures, without real communication. Lest they seem to deny this communication altogether, they assert that the properties are predicated of one another “in words” or “in expression”—for these are their words—because of this juxtaposition. For just as two boards united by joining constitute one continuous thing, yet neither communicates to the other any of what it possesses as its own within itself, so also the two natures in Christ's person communicate to one another what is proper to each not really, but merely in expression and words. [Danaeus, in the assertion against Jakob Andreae.]
+
+[^xi-125]: The source reads “there was controversy” here, without a negative. Thesis 129 expressly says that created habitual gifts are not the subject of the controversy; the source's wording has been retained.
+
+**138.** For example, if one were covered with gold and the other with silver, because of the union of the resulting continuous thing I could truly say of this one continuous thing: “This is covered with silver; this is not covered with silver.” Likewise: “This is adorned with gold; this is not adorned with gold.” Although neither the gilded board ever becomes a participant in the silver nor the silvered board in the gold, nevertheless these statements would be true. So they openly teach that the two natures in Christ's person are united in such a way that because of that unity it can be said of Christ: “This person is God, and this person is man.” Yet it is in such a way that God does not really communicate to the assumed man his omnipotence among those things proper to himself, all of which we embrace in that one term; rather, they are predicated of the man merely in expression and words. At the same time they add this qualification also: under the term “man” we must understand not a true <!-- Source: canvas 222, printed p. 198 --> man but the Son of God, who alone is omnipotent. But not even the name of omnipotence can really be attributed to the assumed humanity without blasphemy.
+
+**139.** Therefore let God now judge, let all angels judge, let all godly people judge whether this is not a bare juxtaposition of natures with respect to the communication of idioms, which alone is disputed here. For concerning created gifts, as we have several times admonished—gifts in respect of whose degree and number he differs from the blessed angels and human beings—even the Turkish Koran itself attributes no less to Christ the man, Mary's son, than all the Zwinglians and Calvinists do, since it openly asserts that God bestowed upon him strength and power above all others. [Azoara 4.]
+
+**140.** But it is manifest that these adversaries of ours attribute less to Christ the man with respect to the personal union.
+
+**141.** For whereas the Koran acknowledges that God properly bestowed his soul upon Christ the man—whence Bibliander added in the margin of the Koran, “Why, then, do you deny the Son of God?”—the Zwinglians and Calvinists in their heterodox *Consensus* most fiercely contend that it is a figurative predication when it is said, “The man is God.” Moreover, they add that, if the proper meaning of the subject and predicate terms is retained, and the term “man” stands for a true man—that is, a true man consisting of soul and body is understood—this proposition cannot be made true by any power of God. Therefore the Son of God must be substituted in his place, in this manner: “The Son of God, sustaining the human nature, is God.” This, as Luther rightly says, is a most heretical statement. More concerning these things shortly. [Azoara 4.]
+
+**142.** Lest our wolf of St. Gallen seem to give no answer to all these things, he disputes at length. He admonishes that the personal union of the two natures in Christ must not be compared with the gluing together of two boards, and anxiously labors to show and demonstrate the difference between them, although this labor is hardly necessary. [Theses 5, 6.]
+
+**143.** For no one, unless manifestly impious, acknowledges that the personal union of the two natures in Christ is like two boards glued together. But since we have demonstrated that our adversaries do this, we wished to make plain to everyone how great is the absurdity of their doctrine concerning Christ's person.
+
+**144.** Nor will our wolf of St. Gallen extricate himself <!-- Source: canvas 223, printed p. 199 --> by recounting certain grounds of difference. For we are not concerned to teach that the personal union of the natures in Christ is like the gluing together of two boards; rather, we wish to demonstrate how foolish and impious is our adversaries' doctrine concerning this union, because they attack and condemn the real communication of idioms.
+
+**145.** First of all, his remarkable ignorance is evident in this: having misunderstood and misapplied Cyril's words, he censures as shameful and absurd the wish to imagine or establish some likeness between disparate things. Therefore, he thinks, one does not rightly compare a man to an ass or a sheep, but should compare a man with a man and a sheep with a sheep. [Thesis 7.]
+
+**146.** He is convicted of this error by his own example. For although he is a man by nature, nevertheless because of a likeness—that is, because of his ignorance and stupidity—he is compared to an ass. Thus you could rightly and grammatically say: “The man Cleber is an ass, or an ox, a cow, or a wolf, and not a sheep.” This is a grammatical figure, namely metaphor, once not unknown to him before seraphic theology occupied his head and brain and knocked out of him the knowledge and memory of this figure, by which disparate things are compared with one another because of a likeness.
+
+**147.** But if these things do not satisfy him, let him allow himself to be taught by the example and authority of his companions. In arguing against us concerning Christ's person, they compared the divinity to the ocean and the planetary spheres, but Christ's humanity to Antwerp and the bodies of the planets, in order to attack the ubiquity of Christ's body. [Peter Martyr; Theodore Beza; Dr. Olevianus in the Maulbronn Colloquy.]
+
+**148.** Since they did this not only foolishly but also impiously, because those coarse and utterly foolish likenesses fit neither Christ's divinity nor his humanity, let them cease censuring in our teachers the wish to use the likeness of two boards, not to explain the personal union, but to refute the manifest error of the Calvinists and Zwinglians and their false definition of the personal union, which they prattle was effected without real communication.
+
+**149.** But it is a Satanic sarcasm when he says that it is unbecoming to compare a man, or a ubiquitarian theologian, with a fattened calf. For the wolf of St. Gallen is not unaware whom he intended to single out.
+
+**150.** For we too could say in return, using the same figure of speech, that perhaps it would also be unbecoming to compare a Zwinglian pastor with an ox or a cow of St. Gallen. [Thesis 8.]
+
+<!-- Source: canvas 224, printed p. 200 -->
+
+**151.** But we must altogether avoid such a comparison, lest perhaps Zwinglian patience and modesty be offended, since they boast that they do everything without anger and without insult.
+
+**152.** But to return to Cyril's words and their meaning: we do not compare by a likeness the substance of two boards with the divine and human nature in Christ. Cyril speaks of this kind of comparison when comparing the substance of the Son's divinity with the Father. Rather, we speak of the Zwinglian gluing together by which they define the personal union without real communication, in which the natures retain what is proper to each in such a way that they really communicate nothing to one another in Christ's person. This is most aptly explained by the likeness of two boards. [Cyril, *Thesaurus*, book 2, chapter 1.]
+
+**153.** Therefore it is an empty evasion when he compares this likeness with the personal union in other respects, in which we are not unaware that the dissimilarity is very great. But he passes over with dry feet the refutation of the reason for which we instituted the comparison. Therefore he sells smoke when he first recounts that the two boards exist before they are glued together, which cannot be said of the humanity. [Thesis 9.]
+
+**154.** But in what he adds second to explain the difference—that two boards joined together constitute no single thing whatsoever, but always remain two in nature, number, and use, which is altogether opposed to the union called hypostatic—our wolf betrays his ignorance in philosophy and theology alike. For two boards glued together are no longer two, but constitute one συνεχές, or continuous thing, even though each remains what it is in its own nature. [Thesis 10.]
+
+**155.** But in what he adds concerning Nestorius—that this was therefore expressly condemned in Nestorius, since it tears up the office of mediation by its foundations because it divides the Mediator's own person into as many persons as there are natures—he thereby betrays his malice together with affected ignorance. For by this very thing we have long ago openly convicted the Zwinglians and Calvinists of being manifest Nestorians.
+
+**156.** For just as Nestorius always consistently taught one single person, not two separate persons, but one Christ, God and man, as his letter plainly teaches, so the Zwinglians and Calvinists also acknowledge with their mouths one person and one subsisting thing in Christ.
+
+<!-- Source: canvas 225, printed p. 201 -->
+
+**157.** But Nestorius's error was that in Christ's one person he denied the communication of the idioms of humanity, which are to be born of a woman, to suffer, and to die. He refused to attribute these to God as unworthy of God and opposed to his nature. Therefore he wished to call Mary χριστοτόκος, mother of Christ, and not θεοτόκος, mother of God. Likewise he says: “Do not boast, O Jew, because you crucified a man, not God.”
+
+**158.** This was certainly not a dispute over words between Nestorius and the Fathers of the Council of Ephesus, as though Nestorius had been unable to distinguish concrete and abstract terms: God and divinity, man and humanity.
+
+**159.** For what do the terms “God” and “man” signify, whether used absolutely or predicated of one another, other than divinity and humanity themselves?
+
+**160.** For God is divinity itself, and God is not one thing and God's own divinity another. And man is humanity itself, which consists of an organic body and a rational soul; man is not one thing and man's humanity another.
+
+**161.** Therefore, when Nestorius denied that Mary is θεοτόκος, mother of God, and likewise that God suffered, was crucified, and died, he intended and understood this: to be born of a woman, to suffer, and to be crucified have in reality nothing to do with the divinity, because it did not take its beginning in a woman's womb and can neither suffer, nor be crucified, nor die.
+
+**162.** On the contrary, the Fathers of the Council of Ephesus taught against Nestorius that Mary did not conceive and bear a man of such a kind as to be a mere man in her womb, but one who was truly the Son of God. Therefore not only a man but also true God, with whom the man is personally united, truly and really came forth from her womb, although the deity did not take its beginning in her or from her. Therefore they rightly contended that it must be believed and taught that she truly and really bore God and is thus truly and really called the mother of God. Consequently also not only man but God really suffered.
+
+**163.** For although, insofar as he is God, by the property of his nature he is not born of a woman and can neither suffer nor die, since he is and perpetually remains impassible and immortal, nevertheless he is born, suffers, is crucified, and dies according to the flesh, as the Apostle speaks. By this expression it is not taught that flesh suffered for us—which could not have redeemed us—but that the incarnate Son of God suffered for us. Although <!-- Source: canvas 226, printed p. 202 --> he was impassible with respect to the divinity, he assumed a passible nature so that he could suffer. [Romans 1; 1 Peter 2.]
+
+**164.** Thus the Apostles' Creed has: “I believe in Jesus Christ, his”—the Father's—“only Son, who”—the Father's only Son—“was conceived; who was born; who was crucified, died, and was buried.”
+
+**165.** Likewise Gabriel says to Mary: “That holy thing which shall be born of thee shall be called the Son of God.” Likewise: “He shall be great, and shall be called the Son of the Highest.” But he shall not merely be called this; he is also the Son of the Highest, according to Peter's saying: “Thou art the Christ, the Son of the living God.” [Matthew 15.][^xi-165]
+
+**166.** But just as it is apostolic to say that the Son of God, or Christ, was born of a woman, suffered, and was crucified according to the flesh, so it is Nestorian, Zwinglian, and heretical to say that only the flesh, or human nature, was born of the Virgin Mary, suffered, was crucified, and died, but that these things have absolutely and simply nothing to do with God or the divinity.
+
+**167.** Nor is a distinction made here between God and divinity, which the Calvinists continually do to conceal their frauds, so that they may always pass off the term “God” as a concrete term. Elsewhere in Holy Scripture, however, a distinction is made when it is attributed to the persons.
+
+**168.** For when the term “God” is used absolutely, nothing other than the divine essence is expressed, as the scholastic theologians commonly said in the schools: “God is his deity.” [Thomas Aquinas, part 1, question 3, article 3.]
+
+**169.** For just as this proposition is most true—“Divinity is impassible and immortal”—so this proposition also is most true: “God did not suffer; God was not crucified; God did not die.” [Danaeus, *Examination of Chemnitz's Book*, p. 22.]
+
+**170.** For the term “God,” used absolutely, is by no means a concrete term signifying God united to man, but signifies divinity alone, just as does the term “man” unless you add the term “Christ.” Not even the Calvinists themselves can deny this. [Luther, *On the Last Words of David*.]
+
+**171.** Therefore God considered absolutely and in himself—or, as Luther speaks, God separated from man—by the property of his nature is neither born of a woman, nor suffers, nor is crucified, nor dies.
+
+**172.** Just as man separated from God is neither omnipotent, nor omniscient, nor omnipresent.
+
+**173.** But God incarnate is born of a woman, suffers, is crucified, and dies. Likewise, the man personally united with the Son of God and exalted to the right hand of God's power and majesty is omnipotent, omniscient, and omnipresent. This is not merely in expression and words, <!-- Source: canvas 227, printed p. 203 --> and by an antidosis and exchange of names, as the Calvinists speak; for thus we would have been redeemed only in words.
+
+**174.** Hence Vigilius, a trustworthy writer even by the testimony of our adversaries, left it written that the divinity was fastened with nails but not pierced through. “I shall say it still more plainly,” he says: “The divinity was fastened with nails, but could not itself be penetrated.” He intimates that it was not bare flesh which suffered for us, yet neither did the deity suffer by the property of its nature. [Vigilius, book 2.]
+
+**175.** Therefore, since the Zwinglians and Calvinists deny this communication, they are not merely like Nestorius, but their error far surpasses Nestorius's heresy.
+
+**176.** For he contended, for Christ's honor and glory, that the properties of humanity were by no means communicated to the divinity, as being unworthy of God. But these men, to the dishonor of Christ the man, exalted according to the flesh to the right hand of God's power and majesty, fiercely contend that the properties of the divinity have by no means been communicated to the assumed nature—which Nestorius did not do.
+
+**177.** Thus they not only tear apart the Mediator's person by attributing the redemption of the human race and satisfaction for sins to Christ's flesh alone and dividing that person into as many persons as there are natures, but also attempt to depose the same Christ the man from the right hand of God's power and majesty, to which he has been exalted.
+
+**178.** But the likeness of two boards glued together certainly does not teach one to assert that the person of the Word began to exist only when the union was effected. [Thesis 11.]
+
+**179.** For in the likeness of two boards presented, one thing is not compared with another with respect to substance and essence; rather, gluing together is compared with gluing together.
+
+**180.** Thus also two boards put together by a craftsman's hand receive nothing from one another, but from the craftsman, so that a common artificial form is constituted from both. But the matter is far different in the personal union. [Thesis 12.]
+
+**181.** For although the divine nature, because of its supreme perfection, can receive nothing from the assumed humanity toward its own perfection, nor can it be weakened by it, nevertheless the assumed nature really received a twofold perfection from the divinity.
+
+**182.** One is habitual, by which in God's gifts it surpasses all creatures, heavenly and earthly, visible and invisible.
+
+[^xi-165]: The printed marginal reference is Matthew 15; Peter's confession is Matthew 16:16. Gabriel's words are Luke 1:35 and 1:32.
+
+<!-- Source: canvas 228, printed p. 204 -->
+
+**183.** The other is personal, by which it subsists in the person of the Son of God and has become bodily a participant in all the fullness of the divinity. [Colossians 1.][^xi-183]
+
+**184.** This fullness certainly cannot and must not be understood of the created gifts which inhere habitually in Christ's humanity, but of those things proper to the divinity which have otherwise been given or communicated to no creature. Thus also he received the Spirit not by measure, as though he were distinguished from the saints only by degrees of gifts. [John 3.]
+
+**185.** Since the Zwinglians and Calvinists not only deny all these things in plain words but also most fiercely attack them, because, namely, in their judgment the finite human nature seems wholly incapable of these infinite and uncreated gifts, no injustice is done them if it is asserted that they teach that divinity and humanity are glued together like two boards, neither of which really communicates to the other what is proper to itself. This will appear more clearly from what follows in Cleber's disputation. [Thesis 13.]
+
+## On the Third Part of the Disputation: Namely, the True Definition of the Personal Union in Christ, What Follows from It, and What Comes About Because of It
+
+**186.** But he speaks truly when he says that the personal union of the two natures in Christ is such and of such a kind that because of it we believe and teach that this person constituted from two natures is truly and really not only perfect God but also perfect man.
+
+**187.** But this is certainly not a definition of the personal union; it is explaining the unknown through something equally unknown.
+
+**188.** For there is no controversy that one person is constituted from two natures; likewise, that two natures are united in Christ; likewise, that he is not only perfect God but also perfect man. But the question is what the union is.
+
+**189.** Nevertheless, we thought it necessary to note in passing how he plays with the term “person of Christ.” For above he acknowledged that it is truly and rightly asserted of Christ's person that he fills all things, which he understands of the divinity alone. But here he teaches that Christ's person is constituted from two natures, and denies this attribute of the humanity. [Thesis 25.]
+
+**190.** From this it is manifest that the Zwinglians and Calvinists, using sophistry of this <!-- Source: canvas 229, printed p. 205 --> kind, plead a bad cause with a most evil conscience.
+
+**191.** On our side, however, there is no doubt that the personal union is neither physical nor natural, nor a bare or simple juxtaposition, but has a certain peculiar character.
+
+**192.** But what Cleber adds here in place of a distinguishing characteristic—“Above all others it is and is called a substantial, hypostatic, real, and personal union”—we have said above is begging the question.
+
+**193.** For “personal,” “subsistential,” and “hypostatic union” are synonyms, signifying one and the same thing, and therefore the thing defined, not the definition or merely some substantial part of it.
+
+**194.** And what he adds against Nestorius is manifestly false. For Nestorius consistently professed a personal, subsistential, and hypostatic union and one single person in Christ; he denied only the communication of idioms.
+
+**195.** But so far no definition of the personal union appears anywhere in this disputation of Cleber's.
+
+**196.** Since it cannot be defined a priori, because it is an ineffable mystery which human reason can neither comprehend nor the tongue express, Brenz, following the oracles of the Holy Spirit, defined it a posteriori: that is, from the bestowal of majesty which came to the assumed man through that union, namely, from the bodily indwelling of all the fullness of the Godhead. This in some manner sets forth for our knowledge that subsistential, hypostatic, and personal union by which the man Jesus, Mary's son, differs from all creatures not in degrees of gifts but in the entire kind of union.
+
+**197.** For although all the fullness of the divinity is wherever God is, which God everywhere has with himself, nevertheless it dwells bodily nowhere except in that one substance which the Son of God assumed from the holy Virgin Mary.
+
+**198.** This bodily indwelling is not a bare presence or juxtaposition of the divinity, or merely a sustaining or bearing; nor is it a physical or essential union, nor any commixture with humanity. Rather, it is an ineffable communication of the natures without any commixture or separation, by which the assumed humanity subsists not in itself after the manner of other human beings, but in the person of the Word, and has become a participant in all that God is and has, and thus in all the fullness of the Godhead—which has otherwise happened to no creature.
+
+**199.** This is a true and real definition—or rather description—of the personal union, drawn from Holy Scripture, not from the human brain. <!-- Source: canvas 230, printed p. 206 --> By it Christ, insofar as he is man, is truly distinguished from all other creatures in which God is or dwells, not by degrees of gifts but by real subsistence in the Word.
+
+**200.** In this admirable, singular, and most real personal union, because of the bodily indwelling of all the fullness of the Godhead, we steadfastly and fearlessly affirm that not only are things said of this person—which is where our adversaries err—but also they are predicated mutually of the natures themselves insofar as they are united in this manner, and that they are predicated by no means merely in word but in reality. [Thesis 7.]
+
+**201.** Thus it is not merely said: “This one”—Jesus of Nazareth, Mary's son—“is God, is man, is omnipotent, has died.” Rather, these propositions also are really true when it is said: “This man is God”; likewise, “God is truly this man”; likewise, “God in Christ suffered, was crucified, died, and was buried”; “This man is omnipotent, omniscient, and omnipresent.” This cannot truly be said of either Paul or Peter—namely, “Paul or Peter is God or omnipotent”—because neither Paul nor Peter is personally united with God. [Theses 3, 4.]
+
+**202.** Nor does the asinine Thomistic or Zwinglian alloeosis have a place here, by which they invent that these things are said only through an exchange of names, through an antidosis of terms, in expression and words: that in these propositions the term “man” has been put for God and “God” for man, so that this is the sense when it is said, “God suffered”—that is, the man suffered who is sustained by God in his person. Likewise, “The man is omnipotent”—that is, God is omnipotent who sustains this man in his person.
+
+**203.** This alloeosis, as Luther rightly writes, is a diabolical fiction which abolishes the unity of Christ's person, separates the natures, attributes the redemption of the human race to the flesh alone, and excludes the Son of God from this glory of the work of redemption, just as it excludes the assumed man from the majesty of the divinity, to which he has nevertheless really been exalted.
+
+**204.** Therefore it is a blasphemous utterance of the Zwinglians, Calvinists, and Jesuits when they say that these propositions—“God is man” and “Man is God”—cannot be made true by any power if the terms in the subject of each proposition are taken and understood in their proper meaning.
+
+[^xi-183]: The source gives Colossians 1; “all the fulness of the Godhead bodily” is Colossians 2:9.
+
+**205.** The sole reason for this error is the sophistical application to this mystery of a rule of human philosophy which says <!-- Source: canvas 231, printed p. 207 --> that disparate things, as also their properties, cannot be predicated of one another.
+
+**206.** This rule is true and has a place in separate disparate species: for example, a man cannot be an ox or an ass.
+
+**207.** But in theology and the mystery of the incarnation of the Son of God, where two disparate natures are united into one person, it can certainly have no place. Here, because of the real personal union effected, God truly and really, not figuratively, became man, suffered, was crucified, and died; and the man truly and really, not figuratively, is God, omnipotent, omniscient, and omnipresent. This is because of the communication effected between the natures mutually—not absolutely, as though one nature separated from the other received what is proper to the other, but in the person of the Word through the personal union effected.
+
+**208.** But our wolf foolishly calls it an effect and fruit of the personal union that such things are said of Christ. For the fruit and effect of the union is our redemption and eternal salvation, which could not be procured for us in any other way than through such a person who was at once God and man.
+
+**209.** But the deceit and fraud of Cleber and all the Zwinglians must be carefully observed and guarded against. Cleber attempts to conceal it here when he says: “Since Christ can be neither God nor man unless he is truly endowed with the essential properties both of deity and of humanity, it follows that those predications are real by which either divine or human things are attributed to this person; as if I should say that Christ is from eternity, uncreated, infinite, and uncircumscribed; and that Christ is created, conceived, born, and circumscribed by the members of his organic body. These correspond respectively to the statements: ‘Christ is God; Christ is man.’” For this can also happen in a bare juxtaposition of two boards. [Thesis 5.]
+
+**210.** Nestorius also conceded these same things, and there was never any dispute or controversy concerning these statements between him and the Fathers of the Council of Ephesus.
+
+**211.** For who would call Christ God or man unless he were both by nature and endowed with the properties of each nature?
+
+**212.** Thus also there is no dispute concerning that predication by which these things are stated jointly of Christ: “Christ is God and man.” Likewise, “Christ is uncreated”; “Christ is without father and without mother.” [Thesis 6.]
+
+<!-- Source: canvas 232, printed p. 208 -->
+
+**213.** All these statements are true and real in such a way that to each are assigned its own idioms: Christ is really eternal and immeasurable God, namely, according to the deity united to humanity. Likewise, Christ is really a created man, finite in time and quantity, namely, according to the humanity united to the Word. None of all these things, I say, did Nestorius deny.
+
+**214.** For the idioms of the divinity are never idioms of the humanity, and conversely; otherwise they would also inhere in the other nature in itself and absolutely, without conjunction or union with the other nature.
+
+**215.** But deception and fraud lie in what follows, when he says: “In the same manner that statement concerning the person is true in which nature is predicated of nature in the concrete: ‘God’—namely, the Word—‘is man, and that man is God,’ through the conjunction of the natures, namely, without any mixture of them.” [Thesis 8.]
+
+**216.** In these words Cleber indeed speaks with us, but does not think with us. For in reality he openly asserts a bare and simple juxtaposition of natures, which a little earlier he wished to appear to have refuted as blasphemous. We shall demonstrate this before the godly reader's eyes in examining the following theses.
+
+**217.** For here no mention is made of the communication of natures, but only of two extremes, neither of which is the personal union: namely, conjunction and commixture. Of these he condemns one, namely commixture, and posits conjunction without qualification.
+
+**218.** But he openly taught a little earlier that this conjunction differs in nothing from juxtaposition, when he contended that the natures retain their properties in such a way that they communicate none of them to one another.
+
+**219.** For to the Zwinglians and the wolf of St. Gallen this real communication of natures and properties is an Eutychian mixture of natures and properties. Nevertheless, the Fathers asserted it so expressly that to explain it they even used the word “mixture,” as has been demonstrated above.
+
+**220.** But as for what he adds—“For Christ is not orthodoxly called either God according to the humanity, whether united or considered in itself, or man according to the deity, whether considered in the unity or outside the unity”—here the disciple appears to be above his master. For Calvin himself writes plainly the contrary in the *Institutes*, book 2, chapter 14, section 4. These are his words: “Therefore we establish that Christ, as he is God and man, consisting of united though not confused natures, is our Lord <!-- Source: canvas 233, printed p. 209 --> and the true Son of God, even according to the humanity, although not by reason of the humanity.” Thus far Calvin's words.
+
+**221.** But the distinguishing particles customarily used in Holy Scripture, as also employed by the Fathers, not only denote the property of each nature—which young students should especially observe and attend to diligently—but at the same time also give the reason why the properties of one nature are attributed to the other nature in the concrete: namely, because of the personal union, that is, because of the true and real communication of the natures effected in the person of the Son of God.
+
+**222.** Nevertheless, Calvin uses the distinguishing particle “according to,” though not in the same meaning, yet not contrary to the orthodox faith, in order to retain the unity of the person against Nestorius's error, as his following words plainly teach. In this sense this expression is also sometimes found in Brenz's writings and those of our teachers, vindicated in the same manner against our adversaries' calumny and distortion.
+
+**223.** But these propositions, when it is said, “Man is God; God is man,” are not true through the communication of idioms. For in them there is no predication of properties, but only of the natures mutually in the concrete.
+
+**224.** But just as these expressions are nowhere found in Scripture—“Christ is God according to the humanity,” or “man according to the deity”—so also those expressions are nowhere found in Scripture: “Christ is God according to the deity,” or “man according to the humanity.” Let young students likewise note this diligently.
+
+**225.** For since deity differs in nothing from God, and humanity from man, what need is there in the statements mentioned for these distinguishing particles κατά, “according to,” or “in accordance with”?
+
+**226.** But when it is said, “This man Jesus, Mary's son, is omnipotent, omniscient, and omnipresent,” or, “The Son of God was born of a woman, suffered, was crucified, and died,” here the use of the distinguishing particles κατά, “according to,” is necessary. By them the reason is given and the cause demonstrated why the properties of humanity are attributed to God, and the properties of divinity to the man, not merely in words or expression, as the Zwinglians and Calvinists speak, but truly and really, although these seem opposed to the respective natures.
+
+**227.** For God by the property of his nature can neither be born of a woman, nor suffer, nor be crucified, nor die or be buried. Just <!-- Source: canvas 234, printed p. 210 --> as man also, by the property of his nature in itself, cannot be omnipotent, omniscient, or omnipresent.
+
+**228.** Therefore, when the Apostle Paul attributes to the Son of God what is proper to humanity, he adds the distinguishing particle “according to.” “Paul,” he says, “separated unto the gospel of God ... concerning his Son ... which was made of the seed of David according to the flesh.” [Romans 1.]
+
+**229.** For to be made of David's seed is proper not to the deity but to the flesh. Yet it is attributed to the Son of God because of the unity of the person—that is, because of the real communication of the natures effected—so that it may be taught that not a mere man, but truly the Son of God, was really born of David's seed through a woman.
+
+**230.** So also he writes in Romans 9: “Whose are the fathers, and of whom ... Christ came,” adding “as concerning the flesh,” lest he perhaps be thought simply a mere man who received his beginning only from the fathers.
+
+**231.** But when he adds, “Who is over all, God blessed for ever,” he does not add this distinguishing expression, “according to the deity,” as being superfluous and unnecessary, but simply writes that Christ is God blessed for ever.
+
+**232.** From these things it is manifest that the distinguishing particles are neither customary nor necessary in Scripture, nor have any use, when the union of natures in Christ's person is expressed: “God is man; this man is God.” Rather, they are customary and necessary only in those statements concerning the communication of idioms by which the properties of one nature are attributed to the other nature in the concrete.
+
+**233.** But concerning those statements by which the union of natures is expressed, another question has also arisen besides the former one: namely, when it is said, “This man, Mary's son, is God,” whether by the term “man” a true man consisting of soul and body is understood, and by the term “God” the Son of God. That is, if the proper and genuine meaning of these terms, “man” and “God,” is retained, whether these two disparate things, God and man, are truly and really predicated of one another, so that true man is truly God and true God is really man.
+
+**234.** Here the Jesuits, following the Thomistic asses, prattle that in this proposition, “This man is God,” the proper meaning of the term “man” cannot be retained, because it cannot be brought about by any power of God that man should be God while the proper meaning of the proposition's terms is retained.
+
+**235.** Therefore they contend that under the term “man,” through an antidosis or <!-- Source: canvas 235, printed p. 211 --> exchange of names, the Son of God must be understood, so that the meaning is: “The Son of God is God, who sustains the human nature.”
+
+**236.** But what else is this than a bare juxtaposition of the divine nature with the human, and a manifest denial of the personal union and communication of natures in Christ and of the incarnation of the Son of God?
+
+**237.** For from this it would follow that in John's words, “The Word was made flesh,” the term “flesh” also must not be taken in its proper meaning. In that passage it signifies nothing other than man, as the Fathers of the Council of Nicaea rendered it in their Creed: “God was made man.” But to understand and interpret these things only through an antidosis of terms—what else is this than openly to say that the Word was not made flesh, nor God man? [John 1.]
+
+**238.** The Zwinglians and Calvinists also remain in precisely the same error with their new expressions, when our trifler says: “Christ is God according to the deity, and man according to the humanity.” That is, God is God, and man is man. But in Christ the humanity has nothing in common or communicated with the deity, nor the deity anything with the humanity.
+
+**239.** For by this method deity is predicated only of God, and humanity only of humanity; but man is not predicated of God, nor God of man.
+
+**240.** But who is so stupid as not to know that God is God by his deity, and man is man by his humanity?
+
+**241.** This is what Luther wrote fifty years ago: that under the papacy there are still very many Nestorians who celebrate the Council of Ephesus and acknowledge with their mouths that man is God, yet do not believe it in their heart. He foretold with a prophetic spirit that this would be manifested in the Church in its own time; the Jesuits, companions of the Calvinists, now disclose it. [Luther, in the book *On the Church and Councils*; in the Major Postil, on the Gospel for Judica Sunday.]
+
+**242.** For the doctrine concerning the personal union of natures in Christ is subject to no philosophical rules and surpasses all the capacity of human reason and understanding. By it Jews, Turks, and all unbelievers are offended; they cannot grasp it, but condemn and curse it when it is taught that God is man, born of a woman, having suffered, been crucified, and died. And that utterance still sounds blasphemous in the ears of the Jews of our age, the chief priests, scribes, and Pharisees: “This man says that he is the Son of God.” In this the subject and predicate do not stand for the same thing, but properly, and in the proper meaning of the terms, signify disparate things more distant from one another than heaven and <!-- Source: canvas 236, printed p. 212 --> earth are from one another. This is the sole reason why they do not believe in Christ. For if this theology of the Calvinists and Jesuits had been known to them, by which they resolve this proposition, “Man is God”—that is, “God is God, who sustains this man”—they would have been less offended.
+
+**243.** Hence at last the impiety of Cleber and all the Zwinglians and Calvinists is manifested when he writes thus in the following thesis, number 9: “From this foundation arise statements by which properties essentially belonging to one nature are attributed to the other in the concrete, as: ‘The Lord of glory was crucified,’ and, ‘That man is from eternity immeasurable and everywhere.’ These too must be taken really of the person against Nestorius, and understood with the property of each nature preserved against Eutyches. This manner of speaking is customarily called the communication of idioms: real indeed concerning the person, but only verbal concerning the nature expressed in the concrete subject. For God did not suffer or undergo crucifixion according to the deity, but in the assumed flesh. Nor is the man immeasurable or everywhere according to the humanity, but insofar as he subsists in the assuming deity; nevertheless it is always true in the concrete because of the unity of the person.” [Thesis 9.]
+
+**244.** But what godly mind can hear or endure this impiety and blasphemy: that when it is said, “The Lord of glory was crucified,” the predication with respect to God the Word is only verbal? Therefore, since God suffered and was crucified verbally, did he also redeem us verbally? Is the glory of redemption therefore owed to him only verbally? Must thanks also be given to him only verbally for so great a benefit? Likewise, when it is said of the man in Christ's person, “This man is omnipotent,” the predication with respect to the human nature in Christ is only verbal! Who, I ask, is so blind and bereft of reason that he does not understand how impiously these things are said and written?
+
+**245.** For in these statements it is not taught what is proper to each nature, but why what is proper to one nature is predicated of the other nature in the concrete—and that not merely verbally, but truly and really.
+
+**246.** For otherwise the merit and glory of redemption, which consists in the suffering of Christ our Savior, would belong to the Son of God and be attributed to him only verbally, since not the Son of God but only his flesh <!-- Source: canvas 237, printed p. 213 --> would really have redeemed us. This is manifestly blasphemous and openly conflicts with the articles of the Apostles' Creed concerning Christ.
+
+**247.** Thus when it is said, “This man is omnipotent,” with the proper meaning of the term “man” retained, this is not predicated merely verbally of the man in Christ, but is really attributed to him.
+
+**248.** For although in himself and by the property of the divine nature God in Christ does not suffer, and the man does not become omnipotent and everywhere present in himself without reference to the divinity, nevertheless it truly happens, and these things are really attributed to each nature in the concrete—that is, because of the personal union.
+
+**249.** Therefore Cleber, with all his companions in error, errs by the whole breadth of heaven in thinking that, because God in himself and by the property of the divine nature cannot become man, suffer, be crucified, etc., and likewise because man in himself by the property of human nature cannot become omnipotent and omnipresent God, these things are therefore predicated verbally of God and man.
+
+**250.** For there is a third thing between these two, namely the personal union, which makes those statements and predications real even with respect to the natures. Because of it the blasphemies and indignities of suffering, crucifixion, and the most shameful death overflow from the flesh into the divine nature, or the assuming Word, even though the substance and essence of the divinity could by no means be wounded or torn as the human nature was torn and wounded.
+
+**251.** But when Cyril and Vigilius say that the divinity in Christ suffered impassibly, they do not affirm contradictory things of the same subject. For it suffered because of the union with the flesh, but did not suffer by the property of its own nature.
+
+**252.** Therefore whoever says that sufferings are referred to God, or to the divinity in Christ, and predicated of it only verbally, the whole Church of Christ anathematizes as blasphemous, manifestly heretical, and a denier of the Redeemer, the Son of God.
+
+**253.** Thus omnipotence is attributed to the assumed man not merely verbally, but truly and really in the concrete—that is, because of the personal union. Although he does not possess it in himself and absolutely—that is, by the property of his own nature without reference to the divinity—nevertheless he has it dwelling in him personally and bodily, truly and really communicated. This happens to no other creature, according to Christ's saying: “All power is given unto me”—Mary's son. Likewise: he “set him at his own right hand <!-- Source: canvas 238, printed p. 214 --> in the heavenly places, far above all principality, and power, and might, and dominion, and every name that is named, not only in this world, but also in that which is to come.” [Matthew 28; Ephesians 1.]
+
+**254.** Therefore the fraud and deceit are manifest when the Zwinglians and Calvinists speak with us and acknowledge with their mouths that the Lord of glory was crucified, and that the man in Christ's person is omnipotent, omniscient, and omnipresent insofar as the human nature subsists in the assuming deity. For they impiously assert that this is said and predicated of God and man only verbally.
+
+**255.** As though subsistence in the assuming deity attributed nothing to the assumed nature other than merely verbal predications! This is manifestly false, impious, and blasphemous.
+
+**256.** From this it is also manifest and indubitable that the Zwinglians and Calvinists cling to the same error as Nestorius, who constantly professed with his mouth the unity of the person in Christ, but refused to concede this real predication and communication.
+
+**257.** For he did not deny that that person who was born of Mary and crucified by the Jews is God, and that the human nature subsists in the person of the Son of God. But he refused to say this: “God was born of Mary; God was crucified by the Jews.” For the Fathers of the Council of Ephesus rightly insisted against Nestorius that these things are really attributed not only to Christ's flesh and humanity but also to God himself. Since Nestorius obstinately denied this, he also rejected the verbal statements themselves.
+
+**258.** Nor should anyone think that Nestorius's dispute with the Fathers of the Council was merely a dispute over words: namely, whether birth from Mary and suffering under Pilate could be verbally attributed to God with respect to the deity. Rather, the question concerned the reality: whether God was truly born of Mary; whether God suffered and was crucified truly and really. To assert this seemed to Nestorius an insult to God. Therefore he asserted that he would never, to all eternity, speak of a God two or three months old, or believe that God was born of a woman or crucified by the Jews.
+
+**259.** Hence the Fathers of the Council of Ephesus, notwithstanding Nestorius's open and manifest protestation and confession concerning the unity of the person in Christ, because he denied that this predication concerning the divine nature in Christ's person was real—even though he said that it was not a mere man who came forth from Mary, but one who was God—nevertheless justly and rightly condemned him for <!-- Source: canvas 239, printed p. 215 --> separating the natures and establishing two persons in Christ.
+
+**260.** For if God was not really born of Mary and did not suffer, then a man of such a kind was born of her and suffered who is not really God but only man, to whom alone suffering belongs.
+
+**261.** Therefore Nestorius conceded statements by which properties essentially belonging to one nature are attributed to the other in the concrete; for example: “Christ, who is God and man, one single person, was crucified.” But he refused to concede them concerning the nature expressed in the concrete subject, except verbally; for example: “God was born of a woman; God suffered.”
+
+**262.** Precisely the same is the manifest error of the Zwinglians and Calvinists, who most obstinately contend that God is not really predicated of man when it is said, “This man is God,” if by the term “man” a true man is understood. Rather, to them it means, “God is God.” What, I ask, is dissolving the personal union and denying the unity of the person in Christ, if this is not? And whoever does not understand this, or cannot understand it, must be stupid and dull-witted.
+
+**263.** Therefore, since those for whom this statement—“Man is God, and God is man”—is verbal with respect to the natures do not believe the true and real union of the natures, how could they believe the real communication of idioms, which is a consequence of the real union of the natures?
+
+**264.** Therefore they obstinately contend that the assumed man is truly and really omnipotent, omniscient, and omnipresent, and complain that a grievous injustice is done them when they are accused of denying that Christ the man is omnipotent and omnipresent. But if you regard and consider the human nature, they affirm with blasphemous mouth that this is predicated of it only verbally. Thus they play with words, deceive godly and simple minds, and entangle them in their errors.
+
+**265.** Therefore what intelligent person will any longer doubt that Cleber with his Zwinglians and Calvinists openly professes the Nestorian heresy?
+
+**266.** This will appear more clearly from the following thesis, in which he also separates the energies and operations, and attributes what is proper to divine power to the deity of the Word alone, and human things to the humanity. “What we have said,” he says, “concerning the distinction of natures and essential properties which must be preserved must also necessarily be asserted concerning the energies against <!-- Source: canvas 240, printed p. 216 --> the Monothelites. For the accomplished works are indeed common, being personal, but in such a way that what belongs to divine power is attributed to the deity of the Word alone, and human things to the humanity, each energy concurring toward the common effect according to its own nature.” [Thesis 10.]
+
+**267.** For as regards the Monothelites, who were the offspring of the Eutychians: because they believed only one nature in Christ, they therefore necessarily also believed simply one will in him. The trustworthy ancient teachers refuted them weightily.
+
+**268.** The Nestorians, contradicting this error, fell into the contrary one, asserting two wills in Christ's person in such a way that, excluding the divinity from communion in the energies of the humanity, as also the humanity from the divine energies, they openly dissolve the unity of the person along with their patriarch Nestorius.
+
+**269.** For the energies must be distinguished with respect to the property of the natures in such a way that we do not invent separate actions in Christ's person for accomplishing one work, but according to Leo's saying: “One nature does what is its own with the communication of the other.” This communication is certainly not verbal, as our wolf of St. Gallen teaches, but real, as will be explained shortly.
+
+**270.** But we affirm that whoever does not teach the communication of natures and properties in Christ's person can neither rightly believe nor teach concerning the energies and actions of the whole Christ.
+
+**271.** For when the energies are separate and without communication, even though they concur toward the same effect, nevertheless the unity of the person in Christ is dissolved. But no confusion of natures follows from the real communication of energies, as the Calvinists falsely teach.
+
+**272.** For just as no confusion of the natures of soul and body in man follows or is asserted when the soul's energies and their actions are communicated to the body through the essential union, so that they are actions of the whole man and not of the soul alone, which the soul accomplishes by its energies through the body's organs, so also no confusion or mixture of natures in Christ follows when the energies of the divinity, really communicated to the assumed nature through the personal union, concur in all actions and effects.
+
+**273.** On the contrary, the actions of two entirely different people with respect to powers and energies can concur toward one effect and accomplished work, yet between them there is no mutual communication. Such is the union of natures which Nestorius imagined and the Calvinists openly teach.
+
+<!-- Source: canvas 241, printed p. 217 -->
+
+**274.** Above we also showed the true use of the distinguishing particles in Christ's person: that they by no means belong to those statements by which the union of natures is expressed, when it is said, “Man is God; God is man.” Likewise, “Christ is God,” and, “Christ is man.”
+
+**275.** But when the property of one nature is attributed to the other nature in the concrete, there the use of the distinguishing particles by which this communication is expressed is necessary, to denote to which nature this property belongs and why it is also attributed to the other.
+
+**276.** Therefore, when the union of natures is expressed, no one says, “Christ is God according to both natures.” Rather, it is said absolutely: “Christ is God,” or, “He is man.” The reason is that in Christ's person two natures concur, divine and human, and are so personally united by communication of the natures that man is truly called God and is God, and God man. [Thesis 12.]
+
+**277.** But Cleber falsely charges our teachers with these expressions as wholly Eutychian, so that he may appear to say something toward establishing his error.
+
+**278.** Meanwhile he conceals his Nestorian error, by which he asserts that in this proposition, “This man is God,” the term “man” must not be understood properly. By this method the predicate “God” has nothing to do with the humanity, but subject and predicate stand for the same thing—that is, signify the same thing with respect to nature and essence—so that the sense is: “The Son of God is God, who sustains the human nature.” But if it is understood of the humanity, the predication is only verbal. This is openly Nestorian, impious, heretical, blasphemous, and most heretical, as Luther piously speaks. [Luther, in the treatise *On Transubstantiation*, Wittenberg volume, folio 228.]
+
+**279.** The same applies to the thesis which follows: “For precisely the same reason, since essential properties do not pass beyond their subjects, those statements are evidently false: ‘Christ suffered according to both natures,’ and, ‘Christ is everywhere according to both natures.’” For the character of statements by which the communication of idioms is explained is different from that of statements by which the union of natures is expressed. [Thesis 12.]
+
+**280.** For since by distinguishing particles an account is given of which nature in the person possesses as its own what is attributed to the whole Christ, therefore both in Holy Scripture and in the writings of the orthodox Fathers they are referred to one nature in such a way that at the same time the reason is also given why it is attributed in the concrete to the other nature and to the whole person.
+
+<!-- Source: canvas 242, printed p. 218 -->
+
+**281.** Thus Peter writes that Christ suffered in the flesh, or according to the flesh, which is the same thing. For to suffer is proper to the flesh, without which God cannot suffer, who by the property of his nature is and remains impassible.
+
+**282.** But because Christ exists in one person not only as flesh—that is, man—but also as spirit—that is, God—therefore suffering is truly and really attributed not only to the flesh but to the whole Christ, and thus also to God, because of the unity of the person. This God suffered for us, who sustained, even as God, all the blasphemies, injuries, and insults poured upon Christ, which the flesh could not have sustained and overcome. Therefore it is truly called the suffering of God—“God's torture,” “God's suffering.”
+
+**283.** Thus it is rightly said, “Christ the man is everywhere according to the divinity,” as the orthodox Fathers spoke, while his humanity exists locally in one place. Here the term “according to” first shows to which nature in Christ being everywhere is proper, namely, the divinity; and at the same time the reason is given why what is nevertheless not proper to man is attributed to the man: namely, because of the communication of the divine nature and the unity of the person.
+
+**284.** For just as the union is not verbal, by which only the name of deity has been communicated to the humanity, but the deity itself—and thus all the fullness of the Godhead which dwells bodily in his flesh—has been communicated, so also with respect to the natures this predication is true and real when it is said, “Christ the man is everywhere,” because this majesty is said to have been truly and really communicated to the humanity, as it is written: “He ascended up far above all heavens, that he might fill all things.”
+
+**285.** For these two propositions are not equivalent: “Christ the man is everywhere according to the divinity,” and, “Only Christ's divinity is everywhere.”
+
+**286.** For the former statement shows the reason why the man, Mary's son, is everywhere: namely, not by the property of his own nature, but through and because of the divinity, with which the assumed man, or his human nature and assumed flesh, is personally united. But the latter proposition speaks absolutely only of the divine nature, without any relation.
+
+**287.** Thus also these two propositions are not equivalent: “Christ suffered in the flesh for us,” and, “The flesh suffered for us.” For by the latter the Son of God is excluded from the suffering; by the former he is included, which even the moderately instructed understand.
+
+<!-- Source: canvas 243, printed p. 219 -->
+
+**288.** But the deceit and fraud of the Calvinists are thus manifestly detected if the expression is resolved according to their meaning when they say, “Christ is everywhere according to the divinity,” which for them signifies nothing other than, “Christ's divinity is everywhere.”
+
+**289.** Therefore whoever says that with respect to the natures these statements concerning Christ's humanity are only verbal predications when it is said, “Christ the man is omnipotent, omniscient, and omnipresent,” him we pronounce anathema.
+
+**290.** But the malice both of this wolf and of all the Zwinglians must be carefully noted: always, or for the most part, they join to those former predications and statements concerning Christ's humanity this also: “Christ's humanity is from eternity.”
+
+**291.** For these propositions differ very greatly from one another: “Christ's humanity is from eternity,” and, “Christ's humanity is omnipotent.”
+
+**292.** For the union of the divine and human natures in Christ's person is not from eternity, but was effected in time. Therefore Christ's humanity also is not from eternity, nor has it been communicated to it that it should itself be from eternity, either by the property of its nature or because of the union.
+
+**293.** But the assumed humanity truly and really became in time a personal participant in the omnipotent nature which is from eternity.
+
+**294.** Therefore because of the unity of the person it is rightly and truly said even of Christ the man: “Before Abraham was, I am,” although his flesh did not yet exist when Abraham existed—that is, the Word had not yet become incarnate before Abraham existed. For after the incarnation has been effected, the Son of God can nowhere be pointed out outside that assumed man except through the Nestorian heresy and an imagination concerning the diffusion of the deity. [John 8.]
+
+**295.** Therefore, although the Son of God not yet incarnate was the second person of the Trinity, who is expressed by the term “I,” nevertheless at the time when he spoke with the Jews, by the term “I” not the divinity alone was signified, but Christ, the person who consists of two natures. In this manner the Word existed before Abraham existed, but he was not yet incarnate, and thus Christ did not yet exist, whom Abraham saw as one who would come.
+
+**296.** From this it is manifest that, although with respect to God the same principle applies to all essential properties, nevertheless the same principle does not also apply with respect to their communication to human nature and the union. For human nature certainly did not exist from eternity, <!-- Source: canvas 244, printed p. 220 --> nor has it been converted into divinity, as was explained a little earlier.
+
+**297.** And it is known to everyone that when on our side the real communication of idioms was disputed, the discussion concerned only the majesty proper to the deity which has been really communicated to human nature through assumption into the unity of the person of the Son of God.
+
+**298.** For this communication there is certainly no need that the human nature should be from eternity, or be eternally begotten of God the Father like the Word, or be converted into spirit, or naturally or essentially become spirit. These are the absurdities which the Zwinglians and Calvinists infer from the real communication of idioms and charge against our teachers to conceal their own error. Rather, it is sufficient to have the Son of God personally united and communicated to it, as the orthodox Fathers speak, who is from eternity and is the Son begotten of the Father. In him the assumed man has been so exalted to the right hand of the power of God Almighty that, truly and really made a participant in the majesty proper to the eternal divinity, he has also truly and really become in time omnipotent, omniscient, and omnipresent.
+
+**299.** There is also an immense difference between these statements which the wolf of St. Gallen recounts in the following thesis: “The same applies,” he says, “to those by which nature is predicated of nature: ‘Humanity is deity,’ or, ‘Deity is humanity’; and likewise these: ‘Deity suffered’; ‘Humanity was from eternity,’ or, ‘is everywhere.’” [Thesis 13.]
+
+**300.** For the former statements have been simply and rightly rejected by the Church: “Deity is humanity,” and, “Humanity is deity.” For here no union is expressed; rather, by these expressions the natures are denoted simply and separately, outside the union, and are understood absolutely with respect to their own essence, without relation to or consideration of the other nature.
+
+**301.** But the latter statements were customary in the ancient, purer Church and employed by the orthodox Fathers; for example, “Deity suffered,” as appears from Cyril and Vigilius. The former wrote that deity suffered impassibly, and the latter writes that the same deity was fastened with nails. [Cyril; Vigilius.]
+
+**302.** So it was said a little earlier concerning the humanity: although it is not from eternity, nor is said to have existed from eternity, nevertheless it has in reality become a participant in the majesty of omnipotence through exaltation to God's right hand, which majesty existed from eternity.
+
+**303.** Therefore thesis 14 is not only false but also impious and blasphemous. In it the wolf of St. Gallen asserts: “Nor can those abstract statements be excused by any distinction; as if you should say that deity <!-- Source: canvas 245, printed p. 221 --> suffered in the flesh, or that humanity is everywhere in the deity of the Word. For by the designation of God”—namely, the Word—“as also of man”—namely, Mary's son—“in the concrete, because of the unity of the person, the whole person is understood against Nestorius, according to the usage of Scripture. But by the term ‘deity’ nothing other is expressed than deity itself, that is, the Word himself as he is in himself, whether considered united or outside the union. Likewise ‘humanity’ signifies nothing other than humanity itself, endowed with its essential properties, which therefore never pass beyond their own subject, whether it is considered as united or outside the union.” [Thesis 14.]
+
+**304.** In this thesis the wolf of St. Gallen manifestly betrays not only his ignorance but also his impiety and professes Nestorianism in plain words, when he denies that these abstract statements can be excused by any distinction: namely, if it is said, “Deity suffered in the flesh,” and, “Humanity is everywhere in the deity.” He assigns this reason: because by the term “deity” nothing other is signified or expressed than deity itself, that is, the Word himself as he is in himself, whether considered united or outside the union.
+
+**305.** But it is a sign of a most obtuse brain that this unlearned man does not understand that, if the words “in the flesh” and “in the deity” are added, by that very fact neither humanity nor divinity is considered as it is in itself. Rather, it is understood with respect to the union that suffering is attributed to the deity, or omnipresence to the humanity.
+
+**306.** But when he openly denies that there is one consideration of deity and humanity in the union and another outside the union, who is so blind as not to see that he also openly denies the personal union through the Nestorian error and asserts a bare and simple juxtaposition of natures without real communication?
+
+**307.** “God the Word,” says Nestorius, with Cyril recounting his words, “was before he became man, both Son and God and united to the Father; but in later times he received the form of a servant. Yet since previously he both was and was called Son, after the assumption of the form of a servant he cannot be called Son separately, lest we establish two sons.” Likewise: “We retain the unconfused conjunction of the natures. We confess God in the man. We worship the man as coadored with Almighty God by the divine conjunction.” Likewise: “I do not begrudge the Christ-bearing Virgin this designation, but I know that she is venerable because she received God, through whom the Lord of all came forth, through whom the Sun of righteousness shone forth. Again, I regard the applause with suspicion, as to how you understood that ‘came forth.’ What <!-- Source: canvas 246, printed p. 222 --> I said, ‘came forth,’ is not to me the same as ‘was born.’ For I have not so quickly forgotten my words: that God came forth from the Christ-bearing Virgin I have been taught by divine Scripture.” And a little later: “Therefore divine Scripture certainly does not say that God was born of the Christ-bearing Virgin, but Jesus Christ, the Son and Lord. ‘Arise, and take the young child and his mother.’ It did not say, ‘Arise, and take God and his mother.’” Likewise: “In himself God is not what was formed in the womb; in himself God is not what was buried in the tomb. For in this manner we would be adorers of a man and worshipers of one manifestly dead. But because of him who assumed him, as joined to the one who assumed him, he is called God together with him, glorifying in him that in which he was assumed.”[^xi-307] The same in the letter to Cyril: “Since Christ was about to make a commemoration, lest anyone from this suspect God the Word to be passible, he names Christ as signifying the appellations of impassible and passible substance in a single person, insofar as Christ may be called both impassible and passible without danger: impassible indeed in deity, but passible in the nature of the body.” And a little later: “In this I praised the division of the natures”—the following words teach that the term “division” is put for distinction—“according to the manner of the humanity and deity, and their conjunction in one person; and those who say that God the Word had no need of a second birth from a woman and profess the deity incapable of suffering.” Thus far Nestorius's words. [From Nestorius's book; see Cyril, volume 4, column 300. Nestorius's confession concerning Christ. Note well: Nestorius concedes a verbal communication. The Zwinglians and Calvinists are worse than Nestorius. Note well: Nestorius acknowledges one single person in Christ.]
+
+**308.** Notwithstanding these things, nevertheless he was condemned by Cyril and the Fathers of the Council of Ephesus for heresy and for dividing the unity of Christ's person into two persons and two sons, because he denied the communication of the idioms of humanity and asserted that they were attributed to God not really but in word alone.
+
+**309.** If the reader compares these things with the words and position of this pastor of St. Gallen and all the Zwinglians, he will discover no other dissimilarity between the Calvinists and Nestorius than this: that they are twice as bad as Nestorius himself.
+
+**310.** For Nestorius denied the communication of the properties of humanity as unworthy of God and opposed to his immutable and impassible nature, and conceded that they are attributed to him in word alone. This also is what our ox of St. Gallen does, together with all his companions in error, the Zwinglians and Calvinists.
+
+**311.** For Nestorius did not contend about the term, since he openly professes that he does not begrudge the Virgin Mary the designation “mother of God,” because she received <!-- Source: canvas 247, printed p. 223 --> God and through her the Lord of all came forth. In this also the agreement of the Zwinglians with Nestorius is evident, since they acknowledge that these things are communicated verbally to the nature. But to Nestorius “came forth” and “was born” did not signify the same thing, because the latter seemed to attribute a beginning even to the deity itself in the holy Virgin Mary's womb, and to attribute to the Word in himself what is proper to the flesh.
+
+**312.** But in this they are found worse than Nestorius himself: because of the personal union effected between the divine and human natures into one single and inseparable person, Nestorius attributed to the assumed man the worship of religious adoration proper to God alone. The Zwinglians and Calvinists condemn this as blasphemous and idolatrous, and declare by God's mouth that all are accursed who direct religious adoration not only to the deity but also to the humanity in Christ's person. They teach that the humanity must be removed far from that religious adoration, lest worship proper to God alone be attributed to a creature. “Because of him who bears,” says Nestorius, “I worship also him who is borne; because of the invisible one, I adore him who appeared. Therefore I do not separate the honor of him who is not separated. I separate the natures, but unite the adoration.”
+
+**313.** But that he uses the term “separate” for “distinguish” is evident from his expression when he speaks in the same manner concerning the Trinity: “The operations of the Trinity,” he says, “are common and have only a division of persons. Therefore the glory of the Only-begotten is sometimes applied to the Father. For he says, ‘It is my Father that honoureth me.’ Sometimes to the Holy Spirit: for he says, ‘The Spirit of truth ... shall glorify me.’ Sometimes also to Christ's power.” Nor was he therefore accused by the Council or anyone else of error against the unity of the divine essence. And he manifestly declares that he acknowledges one single person in Christ, and not two sons in Christ.
+
+**314.** Therefore, since the Zwinglians and Calvinists with their limping Cleber, the wolf of St. Gallen, impiously deprive Christ the man of this honor, they speak and write with blasphemous mouth and pen, which Nestorius certainly did not do. “Because,” he says, “he is joined to him who was Son in the beginning, after he has been joined to him he cannot admit division with respect to the dignity belonging to the Son.”
+
+**315.** Therefore blasphemous, more than Nestorian, detestable, and accursed is the utterance of the Calvinists by which they do not fear openly to assert that whoever directs his religious adoration not only to the deity but also to the flesh—that <!-- Source: canvas 248, printed p. 224 --> is, to the assumed human nature in Christ, even considered and remaining in the union itself—is by God's mouth accursed, blasphemous, idolatrous, and damned. [1. Lambert Daneau. 2. Beza. 3. The compilers of the *Orthodox Consensus*. 4. The Bremen Calvinists.]
+
+**316.** Therefore it is manifest fraud, joined with remarkable shamelessness, when Cleber here discusses the whole person of Christ against Nestorius with specious words, while understanding of the divine nature alone everything attributed to the man. This was Nestorius's very error, although he disputed only concerning the idioms of humanity as not communicated to the divinity, and did not dispute the communication of the Word's dignity effected to the assumed man, but openly and candidly confessed it because of the unity of the single person.
+
+**317.** Nevertheless, the Fathers of the Council of Ephesus by no means accepted this, but contended against Nestorius that, because by denying the real communication of the idioms of humanity he dissolved the unity of the person in Christ, he necessarily also invoked two Christs, although with one adoration.
+
+**318.** For whoever says “the whole person of Christ” understands not merely one nature, but both, divine and human. If anyone denies the real communion or communication of these natures and their properties, by that very fact he believes in his heart and teaches two persons, whatever he may proclaim about the unity of the person even in splendid words.
+
+**319.** But the sole cause of this error is that Nestorius, as an unlearned man—as Luther rightly writes of him—knew no other real communication of the properties of humanity in the person of the Word than one by which the Word would be transformed into flesh if he were said really to have become a participant also in its properties, namely birth from a woman and sufferings. Yet in confessing and asserting the communication of the idioms of the divinity in the assumed humanity, he did not notice that the same would follow—which, however, certainly does not follow.
+
+**320.** For just as the flesh can become a participant in religious adoration proper to the deity, which Nestorius conceded without a change of the flesh into deity, so the Word, or Son of God, remaining impassible in himself, could because of the assumed flesh truly be born of a woman and suffer impassibly, as the Council of Ephesus speaks with Cyril.
+
+[^xi-307]: The wording of this clause in the printed Latin is difficult; the translation preserves its reference to the honor of the assumed man and requires collation with the cited Cyril text.
+
+**321.** Nor, however, is suffering attributed to him in word alone. For he suffers truly and really in the assumed flesh because of the unity of the person; and he suffers <!-- Source: canvas 249, printed p. 225 --> impassibly by the property of the divine nature, which could not in itself be wounded and torn, yet sustained the injuries and insults inflicted in the flesh.
+
+**322.** Much more, however, since human nature is mutable, it has really been raised through that union to equal dignity, because with power, glory, and majesty equal to the Son of God, into the unity of whose person it has been assumed, it governs and administers all things in heaven and earth.
+
+**323.** Therefore, since the Zwinglians and Calvinists remain in the same error concerning the communication of the idioms of divinity, they attack it with this sole Nestorian argument, which they invent from their own brain: that by this method human nature is transformed into divine nature and altogether abolished if it really becomes a participant in the properties of divinity. It is sufficient for them to say this, and they do not think it necessary to prove it.
+
+**324.** But since Nestorius denied the former communication, therefore the Fathers charged him with meat-eating and flesh-eating in the Lord's Supper, which Nestorius consistently denied.
+
+**325.** On this account he continually pressed against his accusers that saying of Christ in John 6, writing: “‘Whoso eateth my flesh, and drinketh my blood.’ He did not say,” says Nestorius, “‘Whoever eats and drinks my divinity.’”
+
+**326.** But the Fathers of the Council took no account of this. Although he taught that the assumed man was exalted to equal dignity, nevertheless because he did not concede the doctrine concerning the real communication of the idioms of humanity in Christ's suffering, and refused to say that the Word was born and suffered, they rightly inferred against him that outside that union and real communication of Christ's flesh with the divinity there could be no eating of his flesh other than Capernaite meat-eating and flesh-eating, in which nothing other than bare flesh would be eaten. Nevertheless, Nestorius certainly did not assert this either, but continually complained that a manifest injustice was done him.
+
+**327.** Therefore it is no wonder, since our Calvinists do not believe the true union and communication of natures and idioms, that they wrongly charge us also with meat-eating in the Lord's Supper. For the Fathers of the Council of Ephesus taught the true eating of Christ's body in the holy Eucharist from no other source than the power of the union of the flesh with the Word, according to the words of the testament: “This is my body.” This we also do. Therefore we care nothing for their calumnies and horrible blasphemies which they vomit against <!-- Source: canvas 250, printed p. 226 --> this mystery and communication of Christ's flesh and blood in the Lord's Supper. The Lord will terribly avenge these upon them.
+
+**328.** Therefore, since our Cleber with his Zwinglian and Calvinist companions openly teaches that the properties of deity and humanity in Christ's person are communicated mutually only in word and verbally, we leave all Christ's faithful to judge whether we do them an injustice by steadfastly saying that they profess the very Nestorian heresy itself.
+
+**329.** Nor does it save them that Cleber says that the properties of the natures do not pass beyond their subject, whether the nature is considered as united or outside the union.
+
+**330.** For so that this communication of properties might really take place, they are not attributed to human nature separately in Christ. Rather, because the Son of God assumed the human nature into the unity of his own subject, his properties, remaining in their own subject proper to the divinity, are therefore personally communicated to the same nature, which has become a participant in that very subject and is united with him into one person.
+
+**331.** In this manner they do not inhere in human nature as in a subject, but in that manner in which the Word is in the assumed nature: not subjectively or formally, but personally. This manner is ineffable and divine, which we believe but do not comprehend.
+
+**332.** Thus the Son of God, really communicating his properties—that is, his omnipotence, omniscience, and omnipresence—to the assumed nature, does not pass beyond his own subject with his properties, nor give his glory to another separated from this subject. Rather, retaining these in himself, he has the same in common with the assumed flesh because of the unity of Christ's person.
+
+**333.** Similarly also suffering and death do not pass beyond their own subject, humanity; nevertheless the Word really has them in common with the flesh because of the unity of the person, as was stated a little earlier.
+
+**334.** Therefore it is certainly not a foolish argument, as Cleber prattles here, when in the communication of idioms we argue from concrete terms to abstract ones and say: because Almighty God became man, therefore his humanity became omnipotent in the union.
+
+**335.** For by this method we declare what has come to human nature through that <!-- Source: canvas 251, printed p. 227 --> union, lest these perhaps seem empty titles and verbal predications.
+
+**336.** Therefore it is rightly, piously, and truly said that the humanity is everywhere because it is united to the deity, which is everywhere.
+
+**337.** So also when it is said, “God suffered”: although deity in itself is impassible because of the immutability of its nature and its supreme perfection, nevertheless the Fathers of the Council of Ephesus rightly argued and contended against Nestorius that deity suffered because of the flesh personally united to it, so as to teach that it was not a mere or simple man who suffered for the sins of the world. [Cyril; Vigilius.]
+
+**338.** But lest it be said to have suffered in itself and by the property of its nature, Cyril adds “impassibly”: that is, it sustained pains not by the property of its nature, or in and of itself, but deity suffered in the flesh.
+
+**339.** Thus with a different relation both are rightly and truly said: that deity suffered in Christ, and that deity did not suffer. For it suffered because of the personal unity with the flesh, and did not suffer in itself—that is, by the property of its nature.
+
+**340.** Therefore let our Cleber first convict Cyril of blasphemy, who writes without blasphemy that deity suffered, before he accuses us on this account. For what Cleber adds is utterly false: that it is as blasphemous to say, “Humanity is everywhere because it is united to deity, which is everywhere,” or, “Deity suffered in the humanity because it was personally assumed by the Word,” as to say, “The assumed humanity became deity,” or conversely.
+
+**341.** For although divinity did not suffer in itself and by the property of its nature, nevertheless it must not simply be excluded from suffering. Otherwise the Son of God would have redeemed us in word alone, as Nestorius said that the Word of God was born of a woman and suffered in word alone.
+
+**342.** Therefore, when Cleber adds, “Although it is most true that God is man and suffered in the flesh, and that that man is God, personally adorned with all divine properties,” a moderately learned reader can understand that he offers nothing but the emptiest words.
+
+**343.** For how did God truly suffer if the suffering—that is, the injuries and insults inflicted upon Christ—has nothing really to do with the deity, but is attributed to it in word alone, as Cleber speaks here? Or how is the man really adorned with divine properties when those <!-- Source: canvas 252, printed p. 228 --> properties, according to the opinion of Cleber and the Zwinglians, are attributed to the assumed humanity in word alone? Whoever does not understand these things must be leaden, a block, a stump.
+
+**344.** For since the assumed human nature has become the Word's own temple, whatever happened to the body the Son of God not only reckons to have happened to the Word himself, upon whom these insults overflow, but he sustained them in the body and did not violently repel them, as he could have done.
+
+**345.** Therefore, just as Nestorius was deservedly condemned for heresy because of obstinacy in error, so the Zwinglians and Calvinists have long ago rightly been condemned on the same account and are also justly condemned today, because without cause they do not cease disturbing with the same error God's Church, already most afflicted and exposed to a thousand dangers.
+
+**346.** In this dispute the difference between these expressions must also be carefully explained when it is said that human nature is essentially adorned with divine properties, and that human nature is personally adorned with them. We deny the former and affirm the latter.
+
+**347.** For if we attend to the customary meaning of the term “essentially,” it is known to the learned that things which are essentially one are either simply one by unity of nature, as the persons of the Trinity are one, whose nature and essence are one; or they are one as matter and form, like soul and body in man, of which man consists as his substantial parts, neither of which is complete without the other.
+
+**348.** But none of these things is found in Christ's person, which consists of divinity and humanity, whose essence or nature is not one, nor is either a part, matter, or form of the other. Rather, two distinct, whole, and perfect natures are personally united.
+
+**349.** Therefore the likeness of soul and body has also been applied by the orthodox Fathers to the explanation of this mystery only in a certain respect.
+
+**350.** It is not without reason astonishing that Cleber so insolently rejects the likeness of glowing iron because it differs in its entire kind from the hypostatic union, as being effected through blending and mixture, like that of an accident with its subject. Yet the orthodox Fathers who fought against the Nestorians' trifles used it to explain this mystery, and otherwise he continually sets the orthodox Fathers against us. [Thesis 16.]
+
+**351.** But first of all the trifler ought to have remembered that what the Fathers <!-- Source: canvas 253, printed p. 229 --> adduced concerning heated iron is a likeness, not the identical thing, as we said concerning the likeness of soul and body.
+
+**352.** Next he ought not to have forgotten natural philosophy, which could have taught him that there is certainly no mixture of fire with iron when iron is made fiery, but a perichoresis—that is, permeation—as Damascene calls it.
+
+**353.** For the iron remains in itself, as does the fire also, and neither is mixed with the other as he defined above: when honey is mixed with water, neither the water nor the honey remains intact, but some third thing results, consisting of water and honey mixed together.
+
+**354.** Weakness of memory must also be charged against Cleber, since above he rightly said that properties do not pass beyond their own subject. But now he foolishly asserts against himself that the property of fire, namely the power of burning, inheres in iron as an accident in another subject.
+
+**355.** For iron is not called hot in the same way as hot water, where after the fire is removed the quality—that is, heat—inheres in the water. Rather, in glowing or fiery iron the substance of fire is present with its heat. For this is why iron is called fiery: because the substance of fire is in it and really communicates to the iron through that permeation its property, which is to burn, so that fiery iron burns more strongly than simple fire outside iron or without iron.
+
+**356.** Since our wolf cannot deny these things, he vainly trusts that by his arrogant treatment of this likeness he has satisfied the reader. By it he sees himself being slain and it demonstrated before the eyes that even a natural and physical communication of properties can take place without mixture and confusion of the natures. [Note well, candid reader.]
+
+**357.** But how shamefully he conducts himself in explaining this likeness is shown by his following thesis: “Indeed,” he says, “it would introduce confusion of properties and operations, and thus of the natures themselves. For iron does not burn, but the fire in the iron burns by its own power alone; nor does fire cut, but iron.” [Thesis 17.]
+
+**358.** But Damascene openly demonstrates the contrary, and the thing itself teaches it. For in this perichoresis, or permeation of fire into iron, not only the fire but also the fiery iron burns—and more strongly than simple fire—by the communicated strength and power of the fire permeating the iron. [Damascene.]
+
+**359.** Likewise the fire also cuts not by its own proper power, but by the communicated power of the iron, which it would never <!-- Source: canvas 254, printed p. 230 --> do by its communicated power of burning. In this manner the iron communicates to the fire what is proper to itself, just as conversely the fire communicates to the iron what is proper to itself, because of the communication of the natures of fire and iron previously effected through permeation.
+
+**360.** But far more absurd and utterly false is what he sets down in the following thesis: that the Fathers introduced this likeness not to prove the hypostatic union itself, but to confirm both the unity of the person and the unity of the personal accomplished works against the Nestorians, and the distinction of natures, properties, and operations, with the personal union nevertheless remaining intact, against the Eutychians, Monophysites, and Monothelites. [Thesis 18.]
+
+**361.** For in what, I ask, do the hypostatic union of natures in Christ and the unity of Christ's person differ, since the unity of Christ's person is nothing other than that the two natures, divine and human, are hypostatically united in the person of the Word?
+
+**362.** Unless perhaps we rightly call the hypostatic union the cause of the unity of the person in Christ, so that they differ from one another as cause and effect. The Fathers accurately explained both by the likeness of fiery iron, so that the fiery iron represents the unity of the person, and the union of iron with fire the hypostatic union.
+
+**363.** But since Nestorius erred in both because he denied the communication of the properties of human nature with the divine, therefore the Fathers also fought against him in both with this likeness: namely, that it certainly does not follow from that communication of properties that the divine nature was therefore made and created by the Holy Spirit if Mary is called the mother of God and said to have borne God, as Nestorius falsely argued.
+
+**364.** But just as neither the iron, because it is fiery, nor the fire in the fiery iron loses its substance and properties in that real communication of properties, by which they really communicate to one another—to one another, I say—what is proper to each nature, so that the fire cuts and the iron burns, and that without any commixture of substances or properties, so the divinity in Christ communicates divine majesty to the assumed nature because of the communication of natures effected, in such a way that the substance or nature of the Son of God is not commingled with the human nature.
+
+**365.** But just as the Fathers and teachers of the primitive <!-- Source: canvas 255, printed p. 231 --> Church rightly used this likeness to prove the communication of natures and properties, so they employed it by no means for the distinction of operations, as Cleber falsely recounts here, but also for their real communication.
+
+**366.** For in that union effected between fire and iron, the iron does not cut separately without the power of the fire, nor does the fire burn separately without the power of the iron. Rather, the iron burns by the communicated power of the fire, and the fire cuts by the communicated power of the iron; hence one accomplished work results from both natures and operations. If Cleber does not understand this, he has been transformed into an ox or a cow. For I would not call him an ass, which Scripture testifies did speak.
+
+**367.** From these things it is manifest that, with the distinction of natures and properties preserved, the real communication of natures, properties, and operations in the unity of Christ's person is truly and piously asserted against Nestorians, Eutychians, Monophysites, and Monothelites.
+
+**368.** For just as from his denial of the communication of properties Nestorius was detected in error concerning the union of natures, since he believed and taught a union without communication—a union subsisting without real communication of natures and properties—so, because the Eutychians, Monophysites, and Monothelites believed and taught only one nature in Christ, they were rightly accused and condemned for confusion and mixture of the natures and abolition of the human nature.
+
+**369.** Therefore wherever Cleber turns with his Zwinglian and Calvinist fellowship, everyone sees that he is confounded before God and men and caught in manifest error and the condemned Nestorian heresy.
+
+**370.** Indeed, to such an extent that he himself does not understand what he says, and so entangles himself in his own words and arguments that he can never unravel or extricate either himself or others from this error. This is both a punishment and God's just judgment against obstinate malice, because he refuses to believe the manifest truth, but kicks against the goad.
+
+**371.** The following theses, 19, 20, and 21, contain nothing disputed, when Cleber says: “We call essential properties of the natures those things which are said so intrinsically of them that, if they are removed, the natures cease to be what they are, and which therefore never pass beyond the subjects in which they inhere.”
+
+**372.** But what he infers and concludes from these things betrays the ignorance of an obtuse <!-- Source: canvas 256, printed p. 232 --> brain when he says: “Such are those things which in the deity are said of God's essence with reference to itself, not to created things: as immeasurable, infinite, uncreated, most simple, and the like; and those said of the individual persons in it, as begetting, which is attributed to the Father, being begotten to the Son, and proceeding to the Holy Spirit. But to be Lord, merciful, an avenger of sins, and the like, although insofar as they are said of God they are also essential and incommunicable, nevertheless inhere in and are rightly attributed to created things analogically as qualities, and indeed created and finite ones.” [Thesis 20.]
+
+**373.** For as to God's being called immeasurable, infinite, and most simple, who is unaware that this is said of God with reference to created things, which are finite, measured, and composite?
+
+**374.** For if we wish to speak properly of God, he is and is called not infinite but infinity itself; not immeasurable but immensity itself; not most simple but simplicity itself.[^xi-374]
+
+**375.** Thus also these are predicated of God relatively: that he is Lord, merciful, an avenger of sins, and the like, namely with reference to the creatures toward whom he acts in this manner.
+
+**376.** But although these also are essential in God, nevertheless they are certainly not incommunicable, as Cleber falsely argues here.
+
+**377.** For although they are not communicated essentially, as they are common to the three persons in the Trinity, nevertheless we have demonstrated above that they are communicated personally in the union itself, as is omnipotence, which is itself also essential.
+
+**378.** But these essential properties themselves certainly do not inhere in or get attributed to created things analogically as qualities. Rather, in created things there are created qualities which have no analogy to those essential properties of divinity, since there is no proportion between finite and infinite.
+
+**379.** Thus we also acknowledge as true thesis 21, in which it is said that such is the essential property in Christ of corporeal nature, and therefore of the human body, whether considered in thought in the union or outside the union, whether in infirmity or after glorification: namely, to be created, circumscribed by the dimensions of its organs, and therefore local.
+
+**380.** For these things so inhere in corporeal nature that, if it loses them, it is no longer what it is said to be. For human nature remains finite and circumscribed by the property of its nature even in glory, although there is no longer any physical location of it, since it has ceased to be a physical <!-- Source: canvas 257, printed p. 233 --> body to which a physical place is attributed, but has become a spiritual body which does not require a physical place.
+
+**381.** But what he adds in thesis 22—“Those essential properties of humanity, as also of deity, must indeed be professed personally united, yet in such a way that they do not pass beyond their own subjects, as has been said”—by this very thing he betrays the gnawing of conscience: though he sees the truth from afar, nevertheless he neither wishes nor dares to profess it.
+
+**382.** For in the customary expression we say that the natures are united; but that properties are united will not easily be found, so far as I know, in any approved ecclesiastical writer. All of them alike say that the natures are united, but because of the union of natures effected, the properties are communicated; hence it is called the communication of properties and communion of idioms. We demonstrated above that this can take place really without the idioms passing beyond their own subjects.
+
+**383.** But whether he will or not, Cleber is compelled to acknowledge that the communication of divine properties effected in the humanity differs greatly from that by which the properties of humanity are said to be communicated to deity, or to God in the person of the Word. This is because of the immutability of the divine nature, to which nothing can be added. Therefore he adds: “But concerning the other things it must be asserted, as the thing itself shows, that nothing has been added to the deity through the assumed humanity.” [Thesis 22.]
+
+**384.** Therefore, when the Word of life is said to be seen and handled, as it is written, “That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled, of the Word of life,” this is indeed said truly and really of the Word. But it is not in such a manner that something has been added to him from the humanity so that he is seen and handled in and of himself. Rather, he personally united himself with that nature and communicated himself to it, in whose form and appearance he is seen and handled. That form is in itself visible and tangible, whereas the Word in and of himself neither is nor ever was tangible or visible. [1 John 1.]
+
+[^xi-374]: The source misnumbers this thesis 375, followed by another 375. The consecutive number 374 is restored here.
+
+**385.** But our wolf argues far differently concerning the communication of divinity effected in human nature. For he acknowledges that very much has been added to human nature through the personal union. “But,” he says, “besides and beyond that ineffable exaltation by which it was effected that this man should subsist eternally in the person of the Word—which is called the grace of union and is entirely proper to Christ alone forever—qualities were conferred, of whatever kinds and however great a created thing <!-- Source: canvas 258, printed p. 234 --> can be capable of, so that Christ according to the humanity has truly been ineffably raised above even the angels themselves. This is called habitual grace, to be distinguished from the grace of union as following it.” [The Turkish Koran.]
+
+**386.** In these words Cleber attributes to Christ two things communicated from the divinity according to the humanity. First, the grace of union, which he says is an ineffable exaltation. Then qualities of whatever kinds and however great a created thing can be capable of.
+
+**387.** But since he is not unaware that there is no dispute concerning qualities of which a created thing can be capable, he speaks many words concerning this alone, but not a syllable concerning the grace of union and that exaltation by which the assumed humanity has been raised into God. Asked about this, he begs the question and answers that it is that grace by which it was effected that this man should subsist eternally in the person of the Word. For what else is the grace of union than this subsistence in the person of the Word? But what it has effected and how great a majesty has come to Christ the man, or to his humanity, our wolf does not say even one word.
+
+**388.** But the Holy Spirit, through the mouth and hand of the Apostle Paul, explains far differently the consequence of subsistence in the person of the Word when he says: “In him”—Christ—“dwelleth all the fulness of the Godhead bodily.” This is the grace of union, embracing the communication of infinite majesty and its fullness, effected really and not in word alone, as this trifler chatters. For this indwelling of all the fullness of the Godhead cannot even be imagined without real communication. By it Christ, insofar as he is man, differs from the holy angels and blessed human beings not in degrees or measure of gifts, but in the entire kind of glory. [Colossians 2.]
+
+**389.** This infinite majesty has really been communicated to Christ according to the human nature, or to the human nature in Christ, concerning which our Cleber says not even a word. But he philosophizes at length concerning conferred qualities of which a created thing can be capable, by which Christ according to the humanity has been ineffably exalted above even the angels themselves. This is called habitual grace, to be distinguished from the grace of union as following it. By this account he attempts to deceive the reader, so that he may appear to have attributed many great things to Christ the man, although the Koran attributes no less to him with respect to gifts, as was said above.
+
+**390.** For this trifler's rule is most certain as the foundation of their error concerning Christ's person—in the opinion of the Zwinglians and Calvinists <!-- Source: canvas 259, printed p. 235 --> —by which they say that human nature is incapable of omnipotence, and thus of all the fullness of the Godhead. This rule is refuted by St. Paul in plain words as impious and blasphemous against Christ when he says: “In him”—Christ—“dwelleth all the fulness of the Godhead bodily.” [Colossians 1, 2.]
+
+**391.** But this fullness cannot dwell bodily in the deity as in itself, because neither the divinity nor its fullness is a body.
+
+**392.** But it dwells in the assumed nature as in its own flesh and its own temple, as the orthodox Fathers have interpreted St. Paul's words as with one mouth.
+
+**393.** Therefore Cleber's malice is remarkable in that he discusses only that habitual grace in such a way that, when examining the grace of union, he not only makes no mention of divine majesty, but signifies not obscurely that human nature is in no manner capable of it. Yet because of the gnawing of conscience he does not dare openly to assert this here. For he readily understands that it sounds most evil in godly ears. Therefore he is copious in proclaiming habitual glory so as to overwhelm the hearer, that he may forget the other majesty which the Zwinglian band curses and condemns as invented by Satan. “This habitual exaltation of the humanity in Christ's person,” he says, “was given to the assumed flesh not in appearance, but truly and in reality.” As though any Christian doubts that which the Turks, sworn enemies of Jesus Christ, proclaim and celebrate!
+
+**394.** But what of the exaltation to the right hand of God's power and majesty, through which Christ's human nature, placed in God's own seat, has become a participant in all knowledge, all power, and all presence? By reason of this all the treasures of wisdom and knowledge are hidden in him, and omnipotent power and majesty have been given him, by which he fills heaven and earth, which is confined neither by places nor by times; by which he governs, rules, and administers all things in heaven and earth, sees and hears all things both within the Church and outside the Church, so as to protect and preserve the former, but gravely punish the latter and destroy the impenitent, turn aside their most evil counsels, and deliver his elect from their hands. All these things man can do by no created power, but only through participation in infinite power, which has come to Christ the man alone through the personal union. In this is placed the highest consolation of godly people on this earth. [Colossians 2; Matthew 28.]
+
+<!-- Source: canvas 260, printed p. 236 -->
+
+**395.** From all these things now recounted, any godly and intelligent reader will be able to judge how great is the emptiness of thesis 24. “These things being established,” he says, “which are most certain foundations, the controversy concerning real consubstantiation or transubstantiation must fall. Though this error is twofold, nevertheless it flows from precisely the same source: namely, that the true definition of the hypostatic union was either unknown or unobserved. From this, however, some have manifestly come both to Nestorianism in the division of the natures and to Eutychianism in the confusion of the properties, and finally to the Monophysites and Monothelites in the unity of operations.”
+
+**396.** For although we piously believe the true and real presence of Christ's body and blood in the Lord's Supper according to the words of Christ's testament, “This is my body; this is my blood,” etc., nevertheless we teach neither consubstantiation nor transubstantiation.
+
+**397.** For just as against the delirium of transubstantiation the truth and substance of the sacrament require that bread and wine remain in the Eucharist, as water in Baptism, as the earthly and external thing which meets the external senses, so also we neither believe nor teach any consubstantiation of Christ's body and blood in the Eucharist, since this sacramental presence is not physical, natural, or local, but mystical, supernatural, and thus divine and heavenly.
+
+**398.** And according to his infinite power God has many other modes besides those two of consubstantiation or impanation, and transubstantiation, which human reason, blind in spiritual matters, devises.
+
+**399.** Therefore whatever human reason and thought invent outside the Word concerning some little body hidden under the bread or in the bread, we declare to be human dreams lacking God's Word.
+
+**400.** But since it is a mystery and the mode of presence is mystical, Chrysostom admonishes that we must cling to the word of the testament alone and by no means doubt its truth, since it cannot deceive, whereas the senses and reason can deceive and be deceived. [Chrysostom, to the people of Antioch, homily 60; on Matthew, homily 83.]
+
+**401.** But if anything in Cleber's entire disputation is true, we say he wrote this truly: that both these errors arose from ignorance of the true definition of the hypostatic union.
+
+**402.** For if the personal union is rightly defined, which cannot be done without the communication of natures and of the majesty proper to the divinity, it is readily understood that for the real presence of Christ's body and blood in the Lord's Supper there is no need of either transubstantiation or consubstantiation, <!-- Source: canvas 261, printed p. 237 --> nor likewise of any local descent from heaven or from God's right hand.
+
+**403.** For just as the presence of majesty to which Christ's flesh has been exalted through the personal union is neither local nor natural, so also without consubstantiation, transubstantiation, or local descent—all of which are physical and fictions of human reason concerning this mystery—it grants Christ's body and blood a mode of presence to which human nature has truly and really been raised through exaltation to the right hand of God's power, so that there is no need of those fictions, consubstantiation, transubstantiation, or local descent.
+
+**404.** Since the Zwinglians and Calvinists shamefully err in this definition of the hypostatic union, and as far as lies in them really strip Christ's humanity of this majesty and openly and impiously teach that it is wholly incapable of it, and substitute in its place a false and openly Nestorian definition of union which subsists without real communication of this majesty, it is no wonder that they depart from the written words of Christ's testament and their simple and literal sense, and attack the real presence of Christ's body and blood with the external symbols.
+
+**405.** Hence it has happened that from this impious doctrine very many Zwinglians and Calvinists have come not only to Nestorianism but also to Arianism and Mohammedanism, according to Luther's prophecies. Our Cleber with his companions cannot deny this, however greatly they resent its being charged against them.
+
+**406.** For it is known to everyone that the Turkish Koran was compiled chiefly from Nestorianism, Arianism, and Judaism.
+
+**407.** But we have demonstrated above before the godly reader's eyes that neither Eutychianism nor the errors of the Monophysites and Monothelites follow from our doctrine concerning the real communication of the majesty proper to the divinity.
+
+**408.** But just as he has hitherto not ceased burdening the doctrine of our churches before his hearers with very many open calumnies, so also he concludes his disputation with a most shameless calumny and open lie. “By the same path,” he says, “people have at last generally gone so far astray that, rather than simply concede the truth of the history of the ascension, some do not fear to write, and others to defend, that the heavens into which Christ ascended, from which he will come, and where we hope to reign eternally with our Head, are everywhere.”
+
+<!-- Source: canvas 262, printed p. 238 -->
+
+**409.** For concerning the history of Christ's ascension he shamelessly lies when he charges our teachers with not simply conceding the truth of the history.
+
+**410.** For we teach, preach, believe, and celebrate according to the letter that on the day of the ascension Christ was gradually raised upward from earth toward the visible heavens in the sight of his disciples, and that a cloud withdrew him from their eyes.
+
+**411.** But we say that it is manifestly erroneous to define Christ's ascension into heaven by that visible spectacle alone. For what follows in the Apostles' Creed also belongs to Christ's ascension: “He sitteth at the right hand of God the Father Almighty.” By these words we invent no allegorical sense of the article concerning Christ's ascension into heaven, as our adversaries slander us, but receive it according to the letter and the proper and genuine sense of the words employed and explained in Scripture. For “to sit,” in this article of the Apostles' Creed, signifies not a local posture of the body—since with God there is neither a right nor a left place, because God is spirit—but to reign. The right hand of the Father Almighty also signifies not some exalted place in heaven, as the Zwinglians imagine, but God's omnipotence itself, which fills heaven and earth. Therefore we say that the literal and by no means allegorical sense is that Christ, received into heaven according to the human nature, present with Almighty God, governs, rules, and fills all things in heaven and earth.
+
+**412.** In this matter, if Cleber refuses to believe us, let him inspect Calvin's commentaries on the Epistle to the Ephesians, chapter 1. There he openly refutes the delirium of the Zwinglians by which they contend that Christ's body is in only one heaven because it has been placed in the heavens at God's right hand.
+
+**413.** And since it is certain that Christ was received into the heaven in which the Father was, according to Christ's saying, “I ascend unto my Father, and your Father; and to my God, and your God,” this certainly cannot be understood of a local heaven, since the Father was in Christ and Christ in the Father while he was still on earth.
+
+**414.** Therefore we say that heaven is the heavenly kingdom, which is defined neither by place nor by time, which eye has not seen, nor ear heard, nor has entered into man's heart.
+
+**415.** But if Cleber is offended that we define the heaven and heavenly kingdom into which Christ entered after his death and resurrection not by place but by blessedness, let him first summon St. Augustine for examination, who <!-- Source: canvas 263, printed p. 239 --> did not fear to write that devils carry hell about with them everywhere.
+
+**416.** For just as hell, so also heaven in this manner is circumscribed by no place; but it is described by unquenchable fire, a biting worm, weeping and wailing, gnashing of teeth, outer darkness, and the like.[^xi-416]
+
+**417.** But the Zwinglians and Calvinists imagine a local heaven in which God the Father resides like a king of this age. From this local heaven the Son of God descended into his mother's womb and with the assumed human nature returned into that same local heaven. This is a carnal thought of human vanity concerning God the Father no less than Christ himself, by which they tell tales concerning heaven and the blessedness of the other age scarcely less absurd than those contained in the Koran. [Zwinglian fictions concerning heaven. Beza.]
+
+**418.** But let us grant our adversaries that that heaven is a physical place entirely like a kingdom of this world, concerning which we also declare that we do not wish to contend further with our adversaries. Nevertheless, nothing is thereby either added to or taken from our doctrine concerning the majesty of Christ the man and the presence of his body and blood in the Supper, since we do not assert an absolute presence of Christ's body defined according to the property of a physical body.
+
+**419.** Rather, we assert a mystical presence which he possesses from the personal union and exercised in the Supper when, while reclining bodily, visibly, and tangibly with his disciples, he nevertheless truly and really distributed in mystery his body and blood as life-giving food and drink according to the words of his testament. Thus the two hundred Fathers of the Council of Ephesus rightly argued against Nestorius from the personal union concerning Christ's sacramental body.
+
+**420.** But since Cleber with his companions knows no other mode of presence than that one bodily, physical, visible, tangible mode, they attack us with what we willingly grant them: namely, that Christ's body is now in heaven in that manner, and not on earth.
+
+**421.** But conversely we say that they err by the whole breadth of heaven in confidently affirming that, because he is not present in the Lord's Supper in the manner in which he is thus in heaven, he is therefore present in no manner. And Cleber, that distinguished philosopher, is not ignorant of the fallacy from a qualified statement to an unqualified statement, of which they ought deservedly to be ashamed in so grave a matter, concerning Christ's glory and the eternal salvation of souls.
+
+[^xi-416]: The source's construction moves from hell and heaven together to descriptions of hell. Its wording has been retained rather than supplying an unprinted clarification.
+
+<!-- Source: canvas 264, printed p. 240 -->
+
+**422.** Therefore, since the matter stands thus, we too repeat the same prayer which Cleber added at the end of his disputation: May God most good and great open the eyes of the blind, and according to his goodness amend the obstinate or powerfully restrain them.
+
+**423.** For it is most certain that the Zwinglians and Calvinists profess a manifestly false and impious doctrine concerning Christ. They lead their hearers away from the written words of his testament and their plain and simple literal sense to human dreams which Zwingli himself acknowledges he learned in a dream from a spirit, whether black or white he did not remember. They strip Christ according to the humanity of all divine majesty proper to the deity, whom Holy Scripture openly teaches to have been exalted to the right hand of God's power. They also unjustly take from him the worship of adoration and finally leave him a mere man, of whom they predicate in word alone the divine majesty proper and essential to the deity. [Zwingli, in the *Subsidium*.]
+
+**424.** Whoever has been admonished concerning these things and understands them, yet does not acknowledge an evil and black spirit as their author, has been blinded by the prince of this age and willingly rushes into his own eternal destruction. We pray to God the Father of our Lord Jesus Christ with godly and ardent petitions that the Lord may deliver his own from this blindness of mind, recall to the way those who have been led astray and wander, and preserve those who think rightly steadfast in faith and in asserting the truth.
+
+**425.** But we both admonish and entreat Cleber and his companions, if they wish to write further against us and our doctrine, not to lie against us so shamefully and disgracefully, nor present their own inventions to their hearers under the name of our doctrine, as though we taught a carnal and physical presence of Christ's body in, under, or with the eucharistic bread, and a Capernaite butchering of Christ's flesh; likewise a physical mixture of the two natures in Christ and of their properties, by which Christ is neither true man nor true God, but a divine man; and similar things, in all of which they know that they lie shamelessly and diabolically.
+
+**426.** Rather, let them explain our position candidly and sincerely, without any calumny or malicious distortion, compare their opinion with it, and leave the judgment to their hearers.
+
+**427.** For thus everyone who has the salvation of his soul at heart will readily understand what he should believe or not believe, follow or flee. A bare and brief comparison of the two doctrines can accomplish this.
+
+**428.** For Zwingli teaches that τὸ ῥητόν—that is, the written text and letter—in <!-- Source: canvas 265, printed p. 241 --> the words of Christ's testament, “This is my body,” must not be pressed, but their intention and meaning sought from other passages of Scripture, especially Exodus 12. This came from the revelation made to Zwingli in a dream by a spirit, whether black or white he did not remember, but he gave thanks to God for the revelation. Thus the sense of these words is to be: “This signifies my body.”
+
+**429.** The Zwinglians establish as the foundation of their opinion that a true body cannot be in several places together and at once, and that God cannot accomplish this by all his power.
+
+**430.** The foundations of our position are the truth of the words of Christ's testament and God's omnipotence, because he said, “This is my body,” and he who said it is not only truthful and omnipotent but truth and omnipotence themselves.
+
+**431.** The Zwinglians say that the words of Christ's testament cannot be the foundation of faith and proof of our confession because they are disputed, their meaning being in litigation; and that God does not accomplish everything he can do. Therefore, unless we throw away these weapons and foundations of our position, namely the words of Christ's testament and God's power, they will dispute with us no further.
+
+**432.** We answer that no other word concerning the Lord's Supper exists in Holy Scripture besides the words of the testament. Therefore their literal sense is most presumptuously called into doubt, and their explanation neither ought nor can be sought elsewhere.
+
+**433.** These are the foundations of the doctrine of each side. It rests with the hearer whether he wishes to believe Christ's plain words or trust Zwingli's explanation, which he acknowledges he learned in a dream from a spirit, whether black or white he did not remember.
+
+**434.** Thus concerning Christ's person we believe and confess that, because the Word was made flesh and God was made man, wherever the Word or Son of God is, there also is the assumed man. Therefore the whole Christ is present to all creatures, according to the Apostle's saying: “He ascended up far above all heavens, that he might fill all things.” Likewise: “Thou hast put all things under his feet: all sheep and oxen, yea, and the beasts of the field.” Likewise: “Set him at his own right hand in the heavenly places, far above all principality, and power ... and dominion, and every name that is named, not only in this world, but also in that which is to come.” [Ephesians 4; Psalm 8; Ephesians 1.]
+
+**435.** On the contrary, the Zwinglians teach that the whole Christ, God and man, is present only in some one place in heaven, but in the remaining <!-- Source: canvas 266, printed p. 242 --> places only God is present, and not the man also.
+
+**436.** We believe that in Christ the man, human nature has truly and really become a participant in omnipotence and infinite wisdom and knowledge.
+
+**437.** The Zwinglians teach that omnipotence and infinite wisdom are attributed to human nature merely in expression and words.
+
+**438.** We teach that the whole Christ, God and man, must be adored with religious worship, and that the object of adoration in Christ is not only the deity but also the assumed humanity.
+
+**439.** On the contrary, the Zwinglians and Calvinists teach that in the religious adoration of Christ his humanity must be altogether removed, since this honor is owed to God alone and to no creature, and therefore not to Christ's flesh either.
+
+**440.** Therefore whoever directs religious adoration not only to the deity but also to the humanity, they pronounce by God's mouth accursed, idolatrous, blasphemous, and damned.
+
+**441.** Let this brief comparison suffice for godly minds to recognize the difference between our doctrine and that of our adversaries. Those who bring human reason captive into obedience to Christ and trust God's Word can readily judge to which each ought to adhere.

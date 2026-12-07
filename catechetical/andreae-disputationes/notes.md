@@ -57,3 +57,7 @@ X now complete first draft: Christ's Person1–300 plus duplicate58 (301paragrap
 ## 2026-12-07 — inserted texts and Cleber
 
 Full first drafts added: Luther's German On Transubstantiation186–188; letter to Andreas Pouchenius188–190; Tübingen student address190–191; all three parts of Cleber's opposing disputation191–203 (41+13+26 theses; numbering verified). Andreae's reply begins203: theses1–3 drafted. NEXT canvas204, thesis4. No later source yet translated. Cleber's views are reproduced under his own heading, distinct from Andreae's reply. Need bibliographical collation of Luther heading/E.F.G., compact marginal references in letter, and source's mismatched Proverbs26 phrasing (footnoted). All source and KJV audits pending.
+
+## 2026-12-07 — XI reply complete first draft
+
+Andreae reply to Cleber fully drafted through441, canvases203–266 (443 numbered paragraphs including repeated40/41 preserved as40b/41b). Sequential check passes. Cleber’s preceding three-part disputation already complete; combined source-map191–266 now draft-complete, audit pending. Printed31misnumbered30 and374misnumbered375 restored with notes. Reply125 lacks negative despite129; source retained with note. Long Nestorius quotation307 has difficult Latin clause flagged for collation. Reply416 source moves from hell/heaven to hell descriptions, retained with note. All source, Greek, patristic-reference and KJV audits remain pending. NEXT XII on Colossians2:9, lowercanvas266, beginningwithheading/thesis1. Frontmatter5–24 stilluntranslated.
