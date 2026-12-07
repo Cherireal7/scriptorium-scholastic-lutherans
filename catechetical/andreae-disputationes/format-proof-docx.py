@@ -83,7 +83,7 @@ def main(path):
     body.append(para("Translator’s Note",style='Heading1'))
     body.append(para('This working English translation includes the original preliminary matter, all fifty indexed disputations, and the supplementary texts embedded in the collection. The first two opening translations were made afresh with the remainder of this manuscript.'))
     body.append(para('The translation preserves the author’s numbered propositions, repetitions, quotations and polemical language. Editorial notes distinguish source anomalies, emendations and unresolved readings. Original page anchors remain in the editable master.'))
-    body.append(para('The complete draft is undergoing sequential comparison with the OCR and source images. Completion of the draft does not constitute completion of the source, Scripture or formatting audits. This is a review proof, not a publication-ready edition.'))
+    body.append(para('The complete draft has been compared sequentially with the OCR. Further source-image, quotation and rendered-page checks remain in progress. Completion of the draft does not constitute completion of the source, Scripture or formatting audits. This is a review proof, not a publication-ready edition.'))
     body.append(boundary(start=1))
     body.append(para('Table of Contents',style='TOCHeading'))
     toc=para();field(toc,'TOC \\o "1-1" \\h \\z', 'Update this field in Word or LibreOffice to display page numbers.');body.append(toc)
@@ -128,6 +128,36 @@ def main(path):
                 continue
         body.append(el)
     body.append(section())
+
+    # The translated original index needs a wide subject column. Body-style
+    # justification and first-line indents otherwise crowd adjacent cells.
+    for table in body.iter(w('tbl')):
+        rows=table.findall(w('tr'))
+        if not rows: continue
+        labels=[''.join(t.text or '' for t in cell.iter(w('t')))
+                for cell in rows[0].findall(w('tc'))]
+        if labels!=['Disputation','Subject','Original page']: continue
+        widths=[1600,4000,1255]
+        tp=table.find(w('tblPr'))
+        if tp is None: tp=add(table,'tblPr')
+        prop(tp,'tblW',w=sum(widths),type='dxa')
+        prop(tp,'tblLayout',type='fixed')
+        margins=prop(tp,'tblCellMar')
+        for side in ['left','right']: add(margins,side,w=90,type='dxa')
+        grid=table.find(w('tblGrid'))
+        if grid is None: grid=add(table,'tblGrid')
+        grid.clear()
+        for width in widths: add(grid,'gridCol',w=width)
+        for row in rows:
+            for cell,width in zip(row.findall(w('tc')),widths):
+                cp=cell.find(w('tcPr'))
+                if cp is None: cp=add(cell,'tcPr')
+                prop(cp,'tcW',w=width,type='dxa')
+                for p in cell.iter(w('p')):
+                    pp=p.find(w('pPr'))
+                    if pp is None: pp=add(p,'pPr')
+                    prop(pp,'jc',val='left')
+                    prop(pp,'ind',left=0,right=0,firstLine=0,hanging=0)
 
     styles=E.fromstring(data['word/styles.xml'])
     default=styles.find('./'+w('docDefaults')+'/'+w('rPrDefault')+'/'+w('rPr'))

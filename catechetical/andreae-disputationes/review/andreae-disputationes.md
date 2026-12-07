@@ -8,7 +8,7 @@ On the principal topics of Christian doctrine, proposed for disputation at vario
 
 With a preface by Jakob Heerbrand, Doctor of Theology.
 
-[Printer's device: “Out of the eater came forth meat, and out of the strong came forth sweetness.”]
+[Printer’s device: “Behold, the eater abounds in food, the strong in sweetness.” Judges, chapter 14.][^printer-device]
 
 Montbéliard: At the press of Jakob Foillet, at the expense of Wendelin Humm. In the year of the Lord 1593.
 
@@ -245,7 +245,7 @@ For those crushed beneath the weight of sin or hell,
 He anointed the saddest hearts with honey-flowing speech  
 And returned them joyful to the highest God.  
 With how great a heart, O Christ, he celebrated your death  
-And exalted name, the German's arms know.
+And exalted name, the German's arms know.[^macler-arms]
 
 <!-- Source: canvas 24 -->
 
@@ -260,11 +260,11 @@ Shall behold and read through this book,
 Which contains, written together in this one volume, all the sacred matters  
 That had been scattered in various places.  
 As long as men and the victorious knowledge of truth shall stand,  
-Though you perish, O departed spirit, this work will remain.[^macler-final-couplet]
+Though you perish at dawn, this work will remain.[^macler-final-couplet]
 
 END
 
-[^macler-final-couplet]: The closing couplet reads “Dum steterint homines verique scientia victrix, / (Mane licet pereas) hocce manebit opus.” “Veri” is construed as the objective genitive with “scientia”: knowledge of truth; “victrix” qualifies that knowledge. “Mane” appears to address the departed spirit, in a play on “manebit” (“will remain”). The unusual address “Mane” requires further philological review.
+[^macler-final-couplet]: The closing couplet reads “Dum steterint homines verique scientia victrix, / (Mane licet pereas) hocce manebit opus.” “Veri” is construed as the objective genitive with “scientia”: knowledge of truth; “victrix” qualifies that knowledge. Here *māne* is taken in its ordinary adverbial sense, “at dawn”; this also fits the opening long syllable of the pentameter. The second-person address may turn to the reader. Compare [Lewis and Short, māne](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n27856/).
 
 
 # Disputation I. The Authority of Holy Scripture
@@ -347,7 +347,7 @@ Dr Paul Eber, of blessed memory, and I, appointed as secretaries of the colloquy
 
 **29.** From this it may also readily be understood that the Church never had unrestricted choice in establishing the canon of sacred books. Rather, it was bound to the infallible testimony of antiquity, and thus of the first churches. By this testimony, as the same Tertullian witnesses, all other doctrines were to be prejudged as false if they entertained views contrary to the truth of the churches, the apostles, Christ, and God.
 
-**30.** For this reason the Church also rejected gospels published in the names of certain apostles—Matthias, Thomas, Bartholomew, James, Philip, Peter, and Andrew—because they did not agree with the mother churches and sources, whose truth was undoubted. Moreover, the apostles’ *autographs* were still extant in the churches in Tertullian’s time.
+**30.** For this reason the Church also rejected gospels published in the names of certain apostles—Matthias, Thomas, Bartholomew, James, Philip, Peter, and Andrew—because some did not agree with the mother churches and sources, whose truth was undoubted.[^i-30-syntax] Moreover, the apostles’ *autographs* (αὐτόγραφα) were still extant in the churches in Tertullian’s time.
 
 **31.** From this it also appears in what sense the apostle called the Church “the pillar and ground of the truth.”[^i-pillar]
 
@@ -439,7 +439,7 @@ The same: “Knowing that so great a confusion of affairs would arise in the las
 
 **58.** Therefore the audacity and profanity of Gregory of Valencia, the Jesuit of Ingolstadt, deserve detestation and abhorrence. In his *Analysis of the Catholic Faith*, page 348, he was not ashamed to burst forth in these words: “Furthermore, from what has been said it is understood that those authors must by no means be heard who still, after the Council of Trent, contend that the Vulgate edition can even now be corrected in certain places, as regards its very meaning, by the Hebrew and Greek copies as by the sources, as they call them. This may not be done. Rather, the Greek and Hebrew copies, wherever they disagree with our edition, must be corrected and amended by ours. For the Church has approved this edition in all respects, not those. Although it has not rejected those either, except where they contradict this edition of ours.” Thus far the Spaniard’s words.
 
-**59.** In this matter those Areopagites contradict not so much the unanimous judgments of the Fathers and teachers of the purer ancient Church as their own decrees, where this statement of Augustine is cited: “As the trustworthiness of the old books must be examined by the Hebrew volumes, so the truth of the new books requires the norm of the Greek language.”
+**59.** In this matter those Areopagites contradict not so much the unanimous judgments of the Fathers and teachers of the purer ancient Church as their own decrees, where this statement of Augustine is cited: “As the trustworthiness of the old books must be examined by the Hebrew volumes, so the truth of the new books requires the norm of the Greek language.”[^i-59-attribution]
 
 **60.** What especially deserves consideration is this: although Leo X approved the translation of the New Testament prepared by Erasmus, as though by his son, this council now condemns the same Erasmus, subsequently placed in the catalogue of heretics.
 
@@ -533,7 +533,7 @@ Since from the apostles’ times onward various heresies and disputes have troub
 
 <!-- source: SBB PPN766549208, canvas 40, printed p.16 -->
 
-**13.** Yet it does not follow that interpretation is useless or unnecessary. The apostle calls it prophecy, and it is nothing other than the continual comparison of Scripture’s statements with one another, with the analogy of faith always leading the way, accompanied by the other aids of learning. (1 Cor. 14.)
+**13.** Yet it does not follow that interpretation is useless or unnecessary.[^ii-13-negative] The apostle calls it prophecy, and it is nothing other than the continual comparison of Scripture’s statements with one another, with the analogy of faith always leading the way, accompanied by the other aids of learning. (1 Cor. 14.)
 
 **14.** Just as this gift of prophecy does not belong to everyone, so not all who read Holy Scripture are bound to attain that exact understanding of it, but only those who have been called and prepared to teach others.
 
@@ -551,7 +551,7 @@ Since from the apostles’ times onward various heresies and disputes have troub
 
 **21.** For the teachers of the Church never arrogated to themselves that honour—or rather, disgrace—which posterity attributed to them, partly without due consideration and partly impiously.
 
-**22.** We do not doubt that the canonization, as the papal party calls it, of certain teachers of the Church and the schools is nothing other than an inducement to impiety, by which Holy Scripture’s own authority has been obscured and almost destroyed.
+**22.** We do not doubt that the canonization, as the papal party calls it, of certain teachers of the Church and the schools is nothing other than a cloak for impiety, by which Holy Scripture’s own authority has been obscured and almost destroyed.
 
 **23.** For this honour is attributed to the canonical Scriptures: that they continually teach things true and consistent.
 
@@ -559,7 +559,7 @@ Since from the apostles’ times onward various heresies and disputes have troub
 
 **25.** Hence St Augustine: “Let no one hereafter ask me for my opinion; rather let us hear the oracles, and submit our little reasonings to the divine utterances.” (*On the Morals of the Catholic Church*, book 1, chapter 7.)
 
-**26.** Hence it is also evident that those act wrongly who accuse Holy Scripture of obscurity, as the same Augustine teaches: “Do not,” he says, “be rash in accusing Scripture of obscurity or of supposed perversity. There is nothing perverse here. Something is obscure, not that it may be denied you, but that it may exercise you when received.” (On Psalm 144.) And again: “The Holy Scriptures require not rash and proud accusers but diligent and pious readers.” (*Against Adimantus, the Disciple of Mani*, chapter 3.)
+**26.** Hence it is also evident that those act wrongly who accuse Holy Scripture of obscurity, as the same Augustine teaches: “Do not,” he says, “be rash in accusing Scripture of obscurity or of supposed perversity. There is nothing perverse here. Something is obscure, not that it may be denied you, but that it may exercise you who are to receive it.” (On Psalm 144.)[^ii-26-location] And again: “The Holy Scriptures require not rash and proud accusers but diligent and pious readers.” (*Against Adimantus, the Disciple of Mani*, chapter 3.)
 
 **27.** No less do those err who regard the authority of the ancients as so sacrosanct that they almost compel us to swear allegiance to their words. I prefer to refute this in Augustine’s words rather than my own: “Hear,” he says, “‘the Lord says.’ It does not say, ‘Donatus,’ or ‘Rogatus,’ or ‘Vincentius,’ or ‘Hilary,’ or ‘Ambrose,’ or ‘Augustine,’ but it says, ‘the Lord.’”
 
@@ -583,7 +583,7 @@ Therefore, if an angel from heaven were to preach another gospel, he would be ca
 
 **35.** Since the papal doctors refuse to admit this sole judge, Holy Scripture, in the examination of their doctrines and sacred rites, we may rightly call them, with Tertullian, “fugitives from the light,” who have no confidence in their cause, which is openly condemned in the Scriptures. We are prepared to demonstrate this in all the disputed articles. (Tertullian, *On the Resurrection of the Flesh*.)
 
-[^ii-maioribus]: The print reads *in ipsis maioribus*, rendered “among my predecessors.” This unusual wording is preserved as printed, rather than silently emended to *in ipsis moribus* (“in my own conduct”).
+[^ii-maioribus]: The print reads *in ipsis maioribus*, rendered “among my predecessors.” This unusual wording is preserved as printed, rather than silently emended to *in ipsis moribus* (“in my own conduct”). The parallel in Augustine, *On the Soul and Its Origin* IV.1, has *moribus*. Compare the [Latin text](https://la.wikisource.org/wiki/De_anima_et_eius_origine_(ed._Migne)) and [English edition](https://www.newadvent.org/fathers/15084.htm).
 
 [^ii-peter]: The source prints “1 Pet. 1.” The language about prophetic inspiration also recalls 2 Peter 1:21. The printed citation has been preserved for review.
 
@@ -671,7 +671,7 @@ Thus far Augustine's words, which deserve to be inscribed in letters of gold.
 
 **29.** The former interpretation is characteristic of heretics and intolerable in the Church. The latter, although not ungodly in itself, must nevertheless be corrected through brotherly discussion, lest we expose the foundations of our faith to ridicule by the enemies of truth.
 
-**30.** The continuing controversies in God's Church, and the surviving works of ecclesiastical writers both ancient and more recent, supply us with very many examples of both. The former have tried in vain and without success to establish and cloak their errors with testimonies of Holy Scripture. The latter, while fighting against heretics, <!-- source: SBB PPN766549208, canvas 47, printed p.23 --> sometimes adduced scriptural sayings less appropriately to establish true and godly doctrine. This may be seen in very many other disputes with heretics conducted in the primitive Church, but especially in the contest against the Arians.
+**30.** The continuing controversies in God's Church, and the surviving works of ecclesiastical writers both ancient and more recent, supply us with very many examples of both. The former [the heretics] have tried in vain and without success to establish and cloak their errors with testimonies of Holy Scripture. The latter, while fighting against heretics, <!-- source: SBB PPN766549208, canvas 47, printed p.23 --> sometimes adduced scriptural sayings less appropriately to establish true and godly doctrine. This may be seen in very many other disputes with heretics conducted in the primitive Church, but especially in the contest against the Arians.
 
 **31.** Since every interpretation of Holy Scripture, whoever its author may be, must therefore undergo examination by the analogy and norm of faith, this norm and rule of truth must necessarily be certain, unquestionable, and clear.
 
@@ -699,7 +699,7 @@ Thus far Augustine's words, which deserve to be inscribed in letters of gold.
 
 **43.** Therefore that declaration of the papist disputants at the last Colloquy of Worms, in 1557, is to be condemned and abhorred. With blasphemous mouth and pen they were not ashamed to assert that Holy Scripture is not the voice of the judge but the subject matter of the lawsuit, and, as the papists write, a mute, ambiguous, and obscure letter. If deprived of the Church's authority, they say, it would possess no more force than Aesop's fables.
 
-**44.** The Holy Spirit, on the contrary, pronounces quite differently concerning the prophetic writings. “Thy word is a lamp unto my feet,” says the psalmist. And again: “The commandment of the LORD is pure, enlightening the eyes.” [Psalms 119; 18.][^iii-ps] Peter says: “We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts.” [2 Peter 1.] This is Christ, the true Light, which lights every person coming into this world; and whatever obscurity there was in the prophets he has illuminated by his Gospel. [John 1.]
+**44.** The Holy Spirit, on the contrary, pronounces quite differently concerning the prophetic writings. “Thy word is a lamp unto my feet,” says the psalmist. And again: “The commandment of the LORD is pure, enlightening the eyes.” [Psalms 119; 18.][^iii-ps] Peter says: “We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in our hearts.”[^iii-44-our] [2 Peter 1.] This is Christ, the true Light, which lights every person coming into this world; and whatever obscurity there was in the prophets he has illuminated by his Gospel. [John 1.]
 
 **45.** Since the norm and rule of truth is certain, unquestionable, clear, and manifest to all Christians who have received even a moderate instruction in the catechism, and since the Holy Spirit commends the prophetic and apostolic writings as a lamp because they plainly set God's will before us, all interpreters of Holy Scripture who attend to it carefully can readily discern which interpretation conflicts with the analogy of faith itself and which agrees with it.
 
@@ -757,7 +757,7 @@ Thus far Augustine's words, which deserve to be inscribed in letters of gold.
 
 **69.** For Christ was not *made* Lord according to his divinity, since from eternity he is Lord with God the Father and the Holy Spirit. But according to his humanity too he was made Lord after laying aside the form and condition of a servant. “It is the body,” says Athanasius, “to which the Lord says: Sit at my right hand.” And Gregory of Nyssa says: “The apostle says that the human nature has been exalted; it was exalted because the man was made Lord and Christ.” [Theodoret, Dialogue 2; on Acts 2.]
 
-**70.** Since Christ, with respect to his humanity, was not Lord from eternity but in time was made Lord of all creatures, heavenly, earthly, and beneath the earth, and since this cannot occur without the communication of divine majesty proper to the Godhead—for this majesty is proper to divinity: to preside over all creatures together and at once, to be able to govern them, and to hold them in one's hand and power—it has been plainly demonstrated that Paul's statement that he is *in the form of God* must be understood of Christ the man, that is, of him with reference and respect to his humanity.
+**70.** Since Christ, with respect to his humanity, was not Lord from eternity but in time was made Lord of all creatures, heavenly, earthly, and beneath the earth, and since this cannot occur without the communication of divine majesty proper to the Godhead—for this majesty is proper to divinity: to preside over all creatures together and at once, to govern them powerfully, and to hold them in one's hand and power—it has been plainly demonstrated that Paul's statement that he is *in the form of God* must be understood of Christ the man, that is, of him with reference and respect to his humanity.
 
 **71.** This expression signifies the communication of the majesty of divinity, which took place through the personal union of the two natures in Christ. In order of explanation it follows that union, although in time they are simultaneous.
 
@@ -773,7 +773,7 @@ Thus far Augustine's words, which deserve to be inscribed in letters of gold.
 
 **76.** For Christ the man could not have been in the form of God unless he were true God, from whom his form cannot be separated.
 
-**77.** Here, however, the inquiry does not concern the form considered in and of itself, or whether God humbled himself by assuming humanity. This must be carefully and accurately considered. Rather, an example of humility is set forth: the man assumed into the unity of the person of God's Son did not grow proud because of this exaltation. Instead, in that exaltation he served everyone and bore the form of a servant, by which the form of God was concealed.
+**77.** Here, however, the inquiry does not concern the form considered in and of itself, or whether God humbled himself by assuming humanity. This must be carefully and accurately considered. Rather, an example of humility is set forth: the man assumed into the unity of the person of God's Son did not grow proud because of this exaltation. Instead, in that exaltation he served everyone and bore the form of a servant, by which the form of God was concealed.[^iii-77-print]
 
 **78.** This example plainly shows how an irrelevant sense, even though it does not conflict with the analogy of faith, differs from the proper and genuine sense.
 
@@ -1466,7 +1466,7 @@ Nor is anything certain brought forward from ecclesiastical writers, who openly 
 
 [^vii-order]: The order of clauses follows the printed Latin, which places *ad inferos descendit* before *mortuus atque sepultus*. It has not been silently rearranged into the usual order of the Creed.
 
-[^vii-return]: The print appears to give “2 Thess. 4.” The return of Christ described in chapter 4 is in 1 Thessalonians.
+[^vii-return]: The print gives “2 Thess. 4.” The return of Christ described in chapter 4 is in 1 Thessalonians.
 
 [^vii-marian]: The source abbreviates these citations as “Ex Antid. Animae. Bernhardinus in suo Mar.” and “Ex curs. horar. Mar. v.” The expanded titles and attribution remain provisional pending bibliographical verification.
 
@@ -3132,7 +3132,7 @@ Your son, Master Andreas, has undertaken to refute this impiety in a public disp
 
 Since, therefore, this malignant spirit has long tried to creep also into your Saxon churches as though through underground tunnels, and you have hitherto resisted these efforts bravely and steadfastly by the Lord's Spirit and his Word, I sincerely rejoice with the Church <!-- Source: canvas 190, printed p. 166 --> and with you that you will soon have that same son of yours as a faithful defender, who knows their evil arts, frauds, and deceptions, and can confront and thoroughly refute them. May the Lord Jesus Christ, exalted to the right hand of almighty power and the majesty proper to God not merely in name or words, but really, preserve you, together with your son and his other faithful ministers, safe and unharmed for as long as possible, to the glory of his name and the salvation of the Church. Amen. December 14, 1585.[^pouchenius-date]
 
-[^pouchenius-margin]: The compact marginal references to the *Orthodox Consensus* are provisionally read “fol. 15b, 122a”; the folio figures require further collation.
+[^pouchenius-margin]: The compact margin prints “fol. 15. b 122. a,” here rendered as folios 15b and 122a. The folio letters designate the two sides of the leaves.
 
 [^pouchenius-date]: The year is abbreviated in the source as “&c. 85,” expanded here as 1585.
 
@@ -3936,7 +3936,7 @@ For just as the union of the natures in Christ's person is not essential but per
 
 **277.** But Cleber falsely charges our teachers with these expressions as wholly Eutychian, so that he may appear to say something toward establishing his error.
 
-**278.** Meanwhile he conceals his Nestorian error, by which he asserts that in this proposition, “This man is God,” the term “man” must not be understood properly. By this method the predicate “God” has nothing to do with the humanity, but subject and predicate stand for the same thing—that is, signify the same thing with respect to nature and essence—so that the sense is: “The Son of God is God, who sustains the human nature.” But if it is understood of the humanity, the predication is only verbal. This is openly Nestorian, impious, heretical, blasphemous, and most heretical, as Luther piously speaks. [Luther, in the treatise *On Transubstantiation*, Wittenberg volume, folio 228.]
+**278.** Meanwhile he conceals his Nestorian error, by which he asserts that in this proposition, “This man is God,” the term “man” must not be understood properly. By this method the predicate “God” has nothing to do with the humanity, but subject and predicate stand for the same thing—that is, signify the same thing with respect to nature and essence—so that the sense is: “The Son of God is God, who sustains the human nature.” But if it is understood of the humanity, the predication is only verbal. This is openly Nestorian, impious, heretical, blasphemous, and most heretical, as Luther piously speaks. [Luther, in the treatise *On Transubstantiation*, Wittenberg volume 2, folio 228.]
 
 **279.** The same applies to the thesis which follows: “For precisely the same reason, since essential properties do not pass beyond their subjects, those statements are evidently false: ‘Christ suffered according to both natures,’ and, ‘Christ is everywhere according to both natures.’” For the character of statements by which the communication of idioms is explained is different from that of statements by which the union of natures is expressed. [Thesis 12.]
 
@@ -4885,7 +4885,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **82.** But there is another perfection of which the human nature is not the subject, and which the assumed human nature does not have of itself or in itself separated from the divine nature. For this is proper to the Word insofar as he is God, and does not pass over into another subject. But because the human nature has been assumed into the unity of the Word and a true and real communication of the natures has taken place, which constitutes Christ's person, the Word has this perfection personally in common with the assumed nature, because the flesh has become the Word's own. Because of this union the Son of God, exalted to God's right hand in his human nature, nowhere and never manifests any part of his majesty without the assumed nature, after Christ according to the flesh has been exalted to the right hand of power and majesty.
 
-**83.** Therefore, just as there is one divinity, namely that eternal and infinite Godhead, so this majesty also is one: namely, that infinite and immeasurable power, wisdom, and goodness, to the communication of which—or, as Cyril speaks, to the power of which—Christ's flesh has been raised. [Cyril, on John, book 4, chapter 23.]
+**83.** Therefore, just as there is one divinity, namely that eternal and infinite Godhead, so this majesty also is one: namely, that infinite and immeasurable power, wisdom, and goodness, to the communication (κοινωνία) of which—or, as Cyril speaks, to the power of which—Christ's flesh has been raised. [Cyril, on John, book 4, chapter 23.]
 
 **84.** Nor must the whole Trinity therefore be said to have become incarnate if this majesty, which is naturally and essentially common to the three persons of the Trinity, has been communicated in the assumed nature.
 
@@ -9206,9 +9206,9 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **120.** For since Christ offers his body and blood in the sacrament not only in the Word but also in the outward symbols, it is manifest from this that, although the ungodly and unworthy do not spiritually eat Christ's body through faith, which they lack, nevertheless they receive it in the symbols with their mouths unto judgment, according to that saying of the Apostle: “They who eat unworthily eat judgment to themselves, not discerning the Lord's body.”
 
-**121.** The malice of the Zwinglians and Calvinists is also remarkable. Since Christ instituted not only the bodily eating of his body, which takes place with the mouth together with the outward symbols, but also spiritual eating—which takes place by faith, when the words of promise are apprehended, that his body was delivered unto death for us and his blood shed for our sins—they separate spiritual from bodily eating and attribute to our men a Capernaumite butchery of Christ's flesh in the Lord's Supper, as though we taught nothing other than a Cyclopean eating of raw flesh and devouring of Christ's flesh.[^xxxv-121]
+**121.** The malice of the Zwinglians and Calvinists is also remarkable. Since Christ instituted not only the bodily eating of his body, which takes place with the mouth together with the outward symbols, but also spiritual eating—which takes place by faith, when the words of promise are apprehended, that his body was delivered unto death for us and his blood shed for our sins—they separate spiritual from bodily eating and attribute to our men a Capernaumite butchery of Christ's flesh in the Lord's Supper, as though we taught nothing other than a Cyclopean meat-eating (κρεοφαγίαν) and flesh-eating (σαρκοφαγίαν) of Christ's flesh.[^xxxv-121]
 
-[^xxxv-121]: The two Greek terms are provisionally read as *ōmophagia* and *sarkophagia*, “eating raw flesh” and “eating flesh”; the small type requires final collation.
+[^xxxv-121]: The source prints κρεοφαγίαν and σαρκοφαγίαν, “meat-eating” and “flesh-eating.” The first term does not itself specify that the flesh is raw.
 
 **122.** For in the salutary use of the Holy Supper of the Lord we never separate spiritual eating from bodily eating, but continually join them.
 
@@ -10885,9 +10885,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 <!-- Source: canvas 593, printed p. 569 (misprinted 558) -->
 
-**142.** And just as this is God's work, so the former is the work of the devil and of perverted human nature, which deformed human nature and by this very act prepared it for destruction.[^xli-142]
+**142.** And just as this is God's work, so the former is the work of the devil and of perverted human nature. It was he [the devil] who deformed human nature and by this very act prepared it for destruction.[^xli-142]
 
-[^xli-142]: The Latin relative *qui* makes the precise attachment of “which deformed human nature” awkward after the reference to both the devil and perverted human nature. The causal contrast is retained; the syntax requires collation.
+[^xli-142]: The print has masculine *qui*, referring back to the devil, rather than feminine *quae*, which would agree with “human nature.” The translation makes this antecedent explicit.
 
 **143.** Therefore the error of those who affirm that people saying the vessels of wrath are prepared (καταρτίζεσθαι) by themselves are no less foolish than someone who affirms that a vessel is fashioned not by a potter but by itself is gross and palpable. [Beza, in his annotations on Romans, chapter 10.][^xli-143]
 
@@ -11243,9 +11243,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **9.** But although not only the godly and faithful but also the ungodly and unbelieving will rise from the dead, nevertheless the condition of the latter will differ from that of the former.
 
-**10.** For the former will rise to life and glory, John 5; but the latter to judgment, “whose worm shall not die, and their fire shall not be quenched,” Isaiah 65.[^xliv-10]
+**10.** For the former will rise to life and glory, John 5; but the latter to judgment, “whose worm shall not die, and their fire shall not be quenched,” Isaiah 63.[^xliv-10]
 
-[^xliv-10]: The source cites Isaiah 65; the words concerning the worm and fire occur in Isaiah 66:24.
+[^xliv-10]: The source prints Isaiah 63; the words concerning the worm and fire occur in Isaiah 66:24.
 
 **11.** But what the condition of the bodies will be is something we believe rather than something that may be investigated by the thoughts of human reason.
 
@@ -11325,7 +11325,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **13.** And their power is directed according to the course of earthly affairs, so that their efficacy depends more upon the earth than the earth upon heaven's motion, as it is written: “If ye walk in my commandments, I will give you the early and latter rain.”[^xlv-13]
 
-[^xlv-13]: The source's *secundum cursum terrae* is rendered “according to the course of earthly affairs” in light of the ensuing moral condition concerning obedience. The phrase requires further collation.
+[^xlv-13]: The source's *secundum cursum terrae* is rendered “according to the course of earthly affairs” in light of the ensuing moral condition concerning obedience. The reading *cursum terrae* is confirmed in the scan; the expansion “earthly affairs” expresses its contextual sense.
 
 **14.** Yet observations of the course of the stars are not on that account to be despised, but are most worthy of a Christian. God wonderfully orders this course for people's welfare, so that he either exercises or withdraws their power whenever and wherever it has seemed good to God according to the good pleasure of his will.
 
@@ -11363,7 +11363,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **30.** This is the reason why even the wisest, as they call them, are either most foolish, flee their calling, or are broken and succumb in the struggle of temptations.
 
-**31.** But when people have been imbued with Christian philosophy, they oppose divine providence to the mutability of fortune and human events. They know that by it not only good things are sent from God, but evil things also are determined in their order, so that a hair does not fall from the head without the will of God the Father.
+**31.** But when people have been imbued with Christian philosophy, they subject the mutability of fortune and human events to divine providence.[^xlv-31] They know that by it not only good things are sent from God, but evil things also are determined in their order, so that a hair does not fall from the head without the will of God the Father.
 
 <!-- Source: canvas 614, printed p. 590 -->
 
@@ -11591,7 +11591,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **22.** Therefore, just as the order of persons, things, magistrates, citizens, laws, judgments, contracts, offenses, and punishments must be preserved, so the norm of this order in a Christian commonwealth must be the eternal law in the divine mind.
 
-**23.** And since Satan rages horribly against this order, the mind must diligently be strengthened by the testimonies of Holy Scripture. It testifies that the magistrate is God's ordinance; that God transfers and establishes kingdoms; that through God kings reign; that a just balance and weight are the Lord's, Proverbs 16; that the judgment exercised is not man's but God's, 2 Chronicles 20; that judgment must be sought, the oppressed aided, and the widow defended, Isaiah 1. These and very many similar sayings confirm that the political order is approved by God. [Romans 13; Daniel 2; Proverbs 8.][^magistrates-chronicles]
+**23.** And since Satan rages horribly against this order, the mind must diligently be strengthened by the testimonies of Holy Scripture. It testifies that the magistrate is God's ordinance; that God transfers and establishes kingdoms; that through God kings reign; that the balance and weight are the Lord's judgments, Proverbs 16;[^xlvii-23] that the judgment exercised is not man's but God's, 2 Chronicles 20; that judgment must be sought, the oppressed aided, and the widow defended, Isaiah 1. These and very many similar sayings confirm that the political order is approved by God. [Romans 13; Daniel 2; Proverbs 8.][^magistrates-chronicles]
 
 **24.** Hence God has honored those established in lawful magistracy with his own name also: “I have said, Ye are gods,” Psalm 82. And he has most strictly forbidden that they, as gods, should be disparaged or cursed. Exodus 22.
 
@@ -12291,7 +12291,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **164.** For just as in Elijah's time the Lord reserved for himself seven thousand who did not bow their knees before Baal, so now also the door of the kingdom of heaven stands open no less to Jews than to Gentiles, if they turn to Christ, the book of life.
 
-**165.** Their sole obstacle is that, while they endeavor to establish their own righteousness, they do not submit to God's righteousness, which is from faith to faith in Christ.
+**165.** Their sole obstacle is that, while they endeavor to establish their own righteousness, they do not submit to God's righteousness, which is from faith to faith in Christ.[^romans-synopsis-165]
+
+[^romans-synopsis-165]: The print reads “ex fide in fide Christum,” an irregular construction. The translation understands the intended sense as “from faith to faith in Christ”; the wording is not silently presented as grammatically regular Latin.
 
 **166.** For just as at every time generally only a remnant has been saved, so few Jews are converted to God after the Gospel has been spread throughout the whole earth.
 
@@ -12305,7 +12307,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **171.** But their unbelief prevents men from enjoying these gifts.
 
-**172.** But as to why the Lord recalls this person and not another to the true way, although in our judgment the one is not unlike the other in ungodliness—which he can do by his absolute will—here we must restrain ourselves and subject our thoughts to God without accusing his judgment. He owes no one anything and knows the recesses of hearts.
+**172.** But as to why the Lord recalls this person and not another to the true way, although in our judgment the one is not unlike the other in ungodliness—which he could do by his absolute will—here we must restrain ourselves and subject our thoughts to God without accusing his judgment. He owes no one anything and knows the recesses of hearts.
 
 **173.** This is the sum of the doctrine of the apostolic, catholic, and ancient Roman primitive faith, planted by the apostles themselves, concerning the justification of sinful man before God. Whoever rests in it will be saved; but whoever teaches the contrary and perseveres in it is, according to the apostle's severe admonition, anathema.
 
@@ -12319,7 +12321,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **178.** From this sacrifice the celebration of the Lord's Supper received the name Eucharist, if we believe Irenaeus, that most ancient ecclesiastical writer.
 
-[^romans-synopsis-trent]: This is the author's presentation of Trent's canon. The phrases concerning hesitation arising from one's infirmity and indisposition are retained as printed; the quotation must not be treated as a verified verbatim transcription of the council's canon.
+[^romans-synopsis-trent]: The quotation corresponds to the Council of Trent, session 6, canon 13, including its wording about one's infirmity and indisposition. The preceding characterization of the council is Andreae's polemical interpretation. See the [Latin canons on justification](https://la.wikisource.org/wiki/Concilium_Tridentinum#Canones_de_iustificatione).
 
 **179.** By placing the idol of the Mass in its place, the Roman Antichrist is insulting <!-- Source: canvas 652, printed p. 628 --> and blasphemous toward the true and sole sacrifice of Christ accomplished on the cross.
 
@@ -12688,3 +12690,23 @@ The following records features of this particular library copy, rather than addi
 [^vii-104refs]: At VII.104 the source prints Matthew 18 and Isaiah 45. The quoted invitations and forgiveness correspond to Matthew 11:28 and Isaiah 43:25; the other references are retained.
 
 [^xli-154-pronoun]: The source uses the masculine relative pronoun *quem*, referring back to God or the Holy Spirit, rather than the feminine *institutionem* (“instruction”). The personal pronoun is therefore retained in English.
+
+[^i-59-attribution]: Andreae attributes this statement to Augustine. It occurs in Jerome, Letter 71.5 to Lucinius; the attribution in the translated source is retained. See [Jerome’s Latin text](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=&inframe=1&lang=1&level=4&links=&rumpfid=Hieronymus%2C+Epistulae%2C+3%2C+++71&tabelle=Hieronymus&translation_links=1).
+
+[^ii-26-location]: The printed reference is Psalm 144. The quotation is found in Augustine, *Expositions of the Psalms*, Psalm 146, section 12. See the [Latin text](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=&inframe=1&lang=1&level=&links=1&rumpfid=Augustinus%2C+Enarrationes+in+Psalmos%2C+146&tabelle=Augustinus&translation_links=1).
+
+[^i-30-syntax]: The print has *quaedam … non consentirent* (“some … did not agree”), with an irregular subjunctive construction. “Because” supplies the apparent causal connection; *quaedam* is retained as “some.”
+
+[^ii-13-negative]: The print reads *Neque … nulla inutilis, aut non necessaria*, with an apparently redundant *nulla* (“no”). The translation follows the evident argument: Scripture’s clarity does not render interpretation useless or unnecessary.
+
+[^iii-44-our]: Andreae prints *in cordibus nostris*, “in our hearts,” rather than “in your hearts” in 2 Peter 1:19. His quoted wording is retained.
+
+[^iii-77-print]: After *omnibus servivit* (“he served everyone”), the print has the defective *formam servit, & gestavit*. The translation takes *servit* here as a misprint for *servi* (“of a servant”), giving “bore the form of a servant.”
+
+[^xlv-31]: The print reads *exponunt*, not *opponunt*. The translation preserves the construction with the mutability of events as object and divine providence as dative: events are submitted to providence.
+
+[^xlvii-23]: The source reads *Libram & pondus iudicia Domini esse*, “the balance and weight are the Lord’s judgments.” Its wording is retained rather than replaced with the KJV wording of Proverbs 16:11.
+
+[^printer-device]: The device’s legend reads *Ecce cibo comedens, dulcedine fortis abundat. Iud. XIIII. cap.* Its wording, alluding to Samson’s riddle in Judges 14:14, is translated as engraved rather than replaced with the biblical verse.
+
+[^macler-arms]: *Teutonis arma* is literally “the German’s arms,” with “arms” meaning weapons. The martial image anticipates the sword and enemies in the following lines; no particular military event or bearer of the arms is identified in the poem.

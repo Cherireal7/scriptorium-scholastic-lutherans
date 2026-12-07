@@ -4,9 +4,9 @@
 All fifty disputations, supplementary texts and preliminary matter are drafted. The user has now explicitly requested completion of the full OCR/source, quotation and house-format audits. Do not describe review proofs as publication-ready.
 
 ## Source-fidelity ledger
-- I–IV: second scan comparison completed in previous session (canvases25–55); OCR comparison still pending.
+- I–IV: second scan comparison completed in previous session (canvases25–55); sequential OCR comparison now complete (see continuation below).
 - V: scans and native Vision OCR compared, canvases56–62 upper, all30 theses plus entire unnumbered conclusion. Added source Luke10/correct Luke16:29 note; removed imported “witnesses” from the source-specific Augustine quotation.
-- VI: scans compared, canvases62–72 upper; all53 theses,72-item catalogue and9-item Basil list retained. Restored printed “these three” at43 with explanatory note rather than conjecturally replacing it with rites. Preserved Greek chiliasts alongside English at34. OCR comparison completed through canvas71; verify canvas72 upper against OCR to close.
+- VI: scans compared, canvases62–72 upper; all53 theses,72-item catalogue and9-item Basil list retained. Restored printed “these three” at43 with explanatory note rather than conjecturally replacing it with rites. Preserved Greek chiliasts alongside English at34. OCR comparison completed through canvas72 upper; final continuation checked and faithful.
 - VII: all170 theses and following Godly Reader address compared against OCR72–90; uncertain readings checked on scans. Corrected unrighteous, millennium subject, marginal citations, Greek, direct quotations and source-reference notes. Additional second scan review of74–76,78,81,85–86,88 remains.
 - VIII: all53 theses and opening question compared with OCR91–101; scans97,100–101 verified for terminology, anomalous qualification at45 and references. Clarified soul comparison at28 and retained both image expressions at31.
 - IX: all101 propositions compared with OCR102–115; scanned102,106,110,113 plus crop of113. Corrected30/34 temporal syntax,66 misplaced before-God-and-men phrase,78 explicit at-that-time causal clause. Matthew reference at88 remains difficult (crop /tmp/andreae-matt.jpg); retain provisional note.
@@ -59,7 +59,7 @@ All fifty disputations, supplementary texts and preliminary matter are drafted. 
 - XLVIII: all77 propositions compared with OCR629–636 upper. Restored Greek2,6,23,43,65,67;5 present does not lack,27 merited,45 past arrogated,59 foul (tetros, not concealed). Date1575 confirmed629. Remaining Greek/marginal scans and Pighius external collation pending.
 - XLIX: all201 propositions compared with OCR636–653 upper; scans640–641,645 checked. Restored Greek45,106,136;52 plural you,55 past received,174 plural from both (faith and love).64 garbled OCR recovered from scan;105 source iustitiae confirmed against misleading OCR militiae. Remaining margins34/56/157, heading/respondent, source anomalies165/172, external Trent/Irenaeus/Jerome collation pending.
 - L: all109 propositions and entire11-item list13 compared with OCR653–666; scans654–655,660 checked. Restored Greek12,15,37,39,54,77,87;13 Mass reference canon3 (not2);36 present receive,37 modifier attachment,51 past has cast away.10 God as implied subject noted.12 OCR periuratos checked against scan per iuratos: original sworn retained (proposed perjured correction withdrawn). Remaining date/name and margins, Greek scans, external Trent/Jesuit Catechism/Gratian collation pending.
-- Front/back matter and I–IV OCR pass remain pending.
+- Front/back matter and I–IV OCR comparison completed in subsequent continuations below; unresolved scan/philological items remain explicitly listed.
 
 ## OCR
 No pre-existing OCR was in the source directory. ocr-pages.swift creates raw Apple Vision OCR, language correction disabled, en-US character recognition, with text and JSON line boxes/confidence. This is an imperfect transcription of Latin, especially long-s, Greek, marginal notes and figures; it is never substituted for scan inspection. Output: sources-original/ocr-vision/. All672 canvases have now been processed. Latin Tesseract installation/model acquisition also attempted; verify completion before using.
@@ -84,3 +84,49 @@ Checkpoint 83c50a8 produced an 848-page review proof (317 linked footnotes); the
 XLI.154 pronoun checked on scan 594: masculine quem cannot agree with feminine institutionem. Corrected “it” to “him,” with a note retaining the God/Holy Spirit antecedent ambiguity. This closes that specific pending pronoun item.
 
 Final checkpoint for this audit tranche: regenerated matching 848-page PDF/DOCX with manuscript SHA-256 23b9b1e9ee121912c4fe738fa57cde8aad403fe84860fa13af0a5e0579fff5f5. All 318 footnote definitions are unique and referenced. Visually sampled physical PDF page 785: Hebrew, Greek footnote, running head and page number render legibly without clipping. This is a sample, not full-volume visual approval. Remaining audit work listed above is still open.
+
+
+## I–IV sequential OCR comparison completed
+
+Read and compared the full English I–IV (I dedication and 71 theses, II question and 35 propositions, III 80, IV 31) against OCR canvases 25–55, including shared-page continuations. Supplementary scan checks: 30, 32, 33, 35, 41, 51, 53. Restored αὐτόγραφα in I.30; corrected II.22 integumentum to “cloak,” II.26 accepturum to “you who are to receive it,” and III.70 potenter gubernare to “govern them powerfully.” IV date 1575 confirmed against OCR misreading 1578. I.45 2 Timothy 3, I.57 1 Corinthians 14 confirmed: no citation emendation needed. I.49 printed double Psalm 119 confirmed; existing note retained. No propositions omitted.
+
+This completes the sequential OCR comparison for all disputations I–L and the original preliminary matter. It does not close the outstanding scan inventory, external quotation verification, or whole-proof visual inspection. I.30 printed quaedam/antecedent syntax, II.13 apparent redundant nulla, III.30 illi/hi antecedents, III.44 nostris/vestris quotation difference, III.77 possible duplicated feruit, and first-section external quotations merit follow-up.
+
+
+### External quotation checks begun
+
+I.59: located quotation in Jerome, Letter 71.5 to Lucinius (Monumenta Latin text), rather than Augustine; added attribution note, preserving authorial text. II.26: located the first quotation in Augustine, Enarrationes in Psalmos 146.12 (Monumenta), not printed Psalm 144; added location note, preserving printed reference. II.33: compared Augustine De anima et eius origine IV.1 (Migne text on Latin Wikisource, independently English New Advent 15084); confirms moribus, unlike this volume's maioribus; expanded existing note without silent emendation. The maioribus reading is also present in early printed canon-law tradition (e-rara 25051272, D.9 c.4), so do not assume a unique Andreae printer error. I.44 Tertullian De praescriptione 22 located in ANF transcript: excerpt/ellipsis pattern corresponds, including the source's final etc.; Latin exact collation still open because web retrieval failed on repeat. I.50 Matthew attribution: Opus imperfectum 49 lead found, primary passage still to verify before replacing provisional note.
+
+### Opening scan queries closed
+
+Rechecked scans 30, 40, 48 and 52. I.30 printed quaedam now represented as “some,” with note for supplied causal construction. II.13 printed redundant nulla explicitly recorded, intended argument retained. III.30 heretics antecedent clarified in brackets. III.44 scan confirms nostris: corrected “your hearts” to “our hearts” and documented departure from biblical wording. III.77 scan confirms malformed formam servit: retained intended form-of-a-servant translation with explicit emendation note. VI final shared-page continuation on canvas72 compared with OCR and found faithful. Corrected two Monumenta note URLs to exact retrieved resource queries. External quotation and remaining margin/Greek/whole-proof tasks remain open.
+
+### Later scan queries resolved
+
+Scans593,609 (including enlarged numeral),612,613,622 checked. XLI.142 masculine qui attached explicitly to devil, with note. XLIV.10 printed Isaiah63 confirmed (not65); body and note corrected, actual biblical parallel66:24 retained in note. XLV.13 cursum terrae confirmed, explanatory rendering retained. XLV.31 printed exponunt confirmed, replaced conjectural “oppose” with “subject ... to divine providence,” documented. XLVII.23 restored iudicia: “the balance and weight are the Lord’s judgments,” with source-quotation note. Remaining tasks elsewhere unchanged.
+
+### Christology margin checks
+
+Scans136,137,166,173,182 confirm X.131 explanatory29/theses34,38; X.135 theses38–42; Supper39 Matthew11; Supper94 Ephesians4/Matthew28; Supper164 Augustine John27. No citation changes needed. Scans241 (enlarged),300,336 confirm XI.278 Wittenberg volume2 fol228 (restored omitted volume2), XIV.83 Cyril John4.23, XV.122 Cyril John4.24 and Damascene3.17. Restored XIV.83 Greek κοινωνία alongside translation. Pouchenius189 Hebrews1 confirmed; enlarged folio notation reads15b,122a. Provisional note replaced with transcription explanation.
+
+I.44 Latin external collation completed by direct retrieval of Tertullian De praescriptione (https://www.tertullian.org/latin/de_praescriptione_haereticorum.htm), chapter22.2–3,6,8–9. English matches the excerpt as Andreae prints it; source’s abridgment and etc. preserved. Chapters21.4–5 also corroborate I.27/29’s borrowed phrases. This closes the retrieval-specific pending item, not the other external citations.
+
+I.64 Augustine Psalm57 quotation verified at Enarratio57.6 (https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_073_testo.htm), matching translated excerpt. II.26 second quotation verified at Contra Adimantum3.4 (https://www.augustinus.it/latino/contro_adimanto/contro_adimanto_libro.htm); faithful, no change.
+
+### Preliminary scan pass completed
+
+Read remaining scans5–7,9–11,13,20 against English. Confirmed Heerbrand April3,1592, Lutz close1592, March5 oath, dedication1Timothy6. No additional main-text omission found on these pages. Enlarged/rotated printer device5: legend actually “Ecce cibo comedens, dulcedine fortis abundat. Iud. XIIII. cap.” Replaced imported biblical wording with literal engraved legend, restored Judges14 reference, added transcription note. This completes the specified preliminary scan/margin queue; external quotations and Macler poem’s philological queries remain.
+
+Proof rebuilt at intermediate manuscript d3bcd43d97960585c15967ecddf9d9f671751391c6e254daf86e1f6b7076f2ae:848pages. Automated bbox check across all848pages found no text outside page or within12pt of trim, no replacement/box characters; all35blankpages even-numbered (recto-section layout), allfontsubsets embedded with Unicode mapping. Report review/build/layout-audit.json. Physical56 visually checked, clean. This is not whole-volume visual approval. Printer-device correction above requires final refresh.
+
+Macler23–24 revisited: Teutonis arma confirmed, literal rendering retained with explanatory martial-image note. Final Mane licet pereas revised from unsupported “O departed spirit” to ordinary adverbial “though you perish at dawn”; note gives lexical basis and metrical support, while second-person addressee remains interpretive. No independent textual parallel found.
+
+### Continued scan and layout audit
+- VII: completed the remaining second scan queue, canvases74–76,78,81,85–86,88. References and translated passages compared; canvas81 confirms the printed 2 Thess.4 (not a translator correction to 1 Thess.4); note now records confirmation. External quotation collation remains separate.
+- Reformatted all three original-index tables: fixed column widths, wider subject column, left alignment, zero inherited first-line indents and cell padding. Regenerated the 848-page proof and visually checked physical page31: numerals and subject titles no longer crowd each other. Other full-volume visual checks remain pending.
+- Updated proof status paragraph to distinguish completed sequential OCR comparison from continuing scan, quotation and rendered-page checks.
+- XLIX: scans639,641,649–651 confirm34 Genesis3/22/27,56 1Timothy1,157 Matthew23. At165 confirmed irregular printed ex fide in fide Christum; added transparent translation note. At172 confirmed absoluta voluntate sua facere posset; changed can to could to preserve the modal tense. No silent doctrinal harmonization with156. Heading/respondent and external quotations remain pending.
+- XXXV: enlarged scan510 confirms council folio605, closing605/695 ambiguity. Enlarged scan520 confirms121 κρεοφαγίαν and σαρκοφαγίαν, not provisional ōmophagia; restored both Greek terms and removed unsupported raw. Other listed margins and external quotations remain open.
+- External collation: XLIX146 Trent session6 canon13 matches Latin text, including propriae infirmitatis et indispositionis; pending-transcription note replaced with verified reference, distinguishing preceding authorial interpretation. L4 canon12 also matches the Latin text. Source: https://la.wikisource.org/wiki/Concilium_Tridentinum#Canones_de_iustificatione (1738 edition transcription).
+
+Checkpoint proof refresh: 848 pages; manuscript SHA256 eb5851322c6dbff9473eaf98aa0c07e7931030199dcc8d19280fc120121d24a9; PDF 8dbfed176817338377bb641db60656fe7d2d855f64b973e48a16db4c83a6fde0; DOCX 4a653dff772ca51bf5063ad8c73b7cc862a3d14a96865c47347d8d34314ab48f. Automated geometry check all848pages: no out-of-page/within12pt trim text or replacement/box characters;36blankpages all even. All329footnote definitions unique, referenced and resolved. Updated build/layout-audit.json. Whole-volume visual and full external/Greek audits remain incomplete.
