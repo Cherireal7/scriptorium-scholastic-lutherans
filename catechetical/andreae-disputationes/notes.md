@@ -43,3 +43,7 @@ Structural verification: Pandoc parses without warnings; six thesis sequences (3
 ## 2026-12-07 tranche VII
 
 Disputation VII complete first draft, all 170 theses from canvases 72–89, plus Andreae’s address to the reader at canvas 90. Sequential thesis check passed. Source read directly from images; Greek and technical distinctions preserved. Marginal references needing collation are footnoted, not silently guessed. Full source and KJV audits pending. Next: VIII, Trinity, canvas 91.
+
+## 2026-12-07 — tranches VIII–IX and Wittenberg address
+
+Drafted VIII in full (53 theses, canvases 91–101), IX in full (101 propositions, canvases 102–115), and the entire address to the Wittenberg students (115–119). Continuous numbering checks pass. All 672 source JPGs are now present. Source/linguistic and KJV audits remain pending; completion here means first draft only. VIII.45 preserves the source's surprising `non omnimodo simplicissime unam` with a note; IX.43 corrects the duplicated printed 44 with a note. IX.88 Matthew chapter remains provisional. Next: X begins on canvas119, thesis3 continues120. No later text or front matter should be treated as translated yet.
