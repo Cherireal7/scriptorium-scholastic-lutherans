@@ -22,7 +22,7 @@ Montbéliard: At the press of Jakob Foillet, at the expense of Wendelin Humm. In
 
 When the theological disputations of the reverend and most distinguished Dr. Jakob Andreae, which he proposed in the University of Tübingen for the benefit of studious youth, had been collected and were to be brought together and arranged in one volume, friends wished to issue and publish them with some preface of mine. I was unwilling to oppose disagreeably good and godly men with whom I enjoy no ordinary intimacy and a union of minds in agreement upon one and the same doctrine of religion. He published them at intervals because of frequent journeys on most serious ecclesiastical affairs; nevertheless they are very numerous and concern almost all parts of heavenly doctrine. In them he comprehended theological topics in theses, setting forth the essential force and weight of the matters in a vivid outline to be viewed before the eyes. Nor did he treat only easier and commonplace subjects, but also very many others, especially the usual and principal controversies of these times: concerning Christ's person, his incarnation, the personal union of the two natures, the true and real communication of attributes, the omnipresence of the man Christ, the Lord's Supper, the Trinity, etc. In these he illuminated these most profound subjects, which others had entangled and perverted, and confirmed them by testimonies of Holy Scripture. Therefore I judge that they are now being published in collected form by a good and useful plan and may profitably be read by studious youth. They will experience progress and no small increase in their studies.
 
-But although I have sworn allegiance to the words of no master, nevertheless I confess before God and his entire Church that I embrace in every respect the agreement of the orthodox Church comprehended first of all in Holy Scripture, <!-- Source: canvas 8 --> then in the Apostles', Nicene, and Athanasian Creeds, likewise in the Augsburg Confession and its Apology, the Württemberg Confession and its Apology, and now most recently in the Formula of Concord, among whose authors Dr. Jakob Andreae was a principal figure. I have also publicly attested this by my own handwritten subscription. And according to this norm I wish all my writings, whatever their quality, especially the *Theological Compendium*, first published in 1573 and afterward enlarged in 1578, to be understood, if anywhere I have spoken less properly, fittingly, or clearly. I labored alone, when I did not abound in leisure but was occupied with an interconnected succession of academic and ecclesiastical labors; and indeed both editions were written and published before the Formula of Concord appeared. Had it existed then, I would not have been ashamed even to transcribe very much from it word for word. For just as I think with Christ's true Church, so I desire also to speak with it, nor am I self-willed. I also reject the matters, opinions, and expressions rejected and condemned in it. And in this Concord Dr. Jakob and I were always of one mind and lived in agreement. Thus I also presented my *Compendium* to him to read and examine before it was printed, and he approved it, as he testified in his own handwriting, which I still have, writing in these words:
+But although I have sworn allegiance to the words of no master, nevertheless I confess before God and his entire Church that I embrace in every respect the agreement of the orthodox Church comprehended first of all in Holy Scripture, <!-- Source: canvas 8 --> then in the Apostles', Nicene, and Athanasian Creeds, likewise in the Augsburg Confession and its Apology, the Württemberg Confession and its Apology, and now most recently in the Formula of Concord, among whose authors Dr. Jakob Andreae was a principal figure. I have also publicly attested this by my own handwritten subscription. And according to this norm I wish all my writings, whatever their quality, especially the *Theological Compendium*, first published in 1573 and afterward enlarged in 1578, to be understood, if anywhere I have spoken less properly, fittingly, or clearly. I labored alone, when I did not abound in leisure but was occupied with an interconnected succession of academic and ecclesiastical labors; and indeed both editions were written and published before the Formula of Concord appeared. Had it existed then, I would not have been ashamed even to transcribe very much from it word for word. For just as I think with Christ's true Church, so I desire also to speak with it, nor am I self-willed (αὐθάδης). I also reject the matters, opinions, and expressions rejected and condemned in it. And in this Concord Dr. Jakob and I were always of one mind and lived in agreement. Thus I also presented my *Compendium* to him to read and examine before it was printed, and he approved it, as he testified in his own handwriting, which I still have, writing in these words:
 
 > Most distinguished Doctor, I have examined your writing as far as my health permitted, and have diligently read the passages involving controversy. I see that in all these the doctrine of our churches is recounted. If slanderers wish to find fault with anything, the remedy will be ready. For nothing is safe against their bite. Fare well and happily.
 >
@@ -58,23 +58,23 @@ But because through the effective power of the Paraclete, the Holy Spirit, many 
 
 And certainly Satan did not labor in vain in this way either. For not a few, abandoning the apostles' simple doctrine—as the speech of truth is simple—lent their ears to false teachers and passed over into their camp, but at the cost of the eternal salvation of their souls. For he who perseveres to the end also in sound doctrine will be saved.
 
-But just as Satan is perpetually like himself and never changes his perverse and abandoned disposition, any more than a wolf changes its nature, so that endeavor of his has continued from that time even to our own. For after Christ, seated at the right hand of the majesty of the almighty Father and thirsting for nothing but men's salvation, restored to the world through the work of the reverend Dr. Martin Luther that deposit which had been covered with human traditions as with filthy mire, with what forces, by the immortal God, did that rejoicer in evil, Satan, oppose himself to it! He strove either to suppress it or to befoul it again with human inventions, so that no one, or at least fewer people, might attain the knowledge of Christ the Savior, in which eternal life consists. [John 17.] Hence in our Germany and elsewhere also—for to these places too that saving deposit had been carried by means of the august Augsburg Confession, as though in a most precious casket of Christ's ministry—there have been so many horrible persecutions that not even the Turk himself, Christ's denier and blasphemer, could exercise greater ones. They have been prolonged to this very day for this end, that people might be deterred from embracing it. Thus everywhere many threats have also been issued, by which miserable people are forbidden under penalty of life and death even the sight of that deposit—I mean the reading of the Holy Bible, which Christ himself nevertheless commands his own—and indeed, after the example of Antiochus, the most cruel enemy of God's people, <!-- Source: canvas 13 --> it is outright cast into the fire. But through persecutions Satan so far fails to harm the Church that he makes it fruitful and waters it with the martyrs' blood, just as with manure and a kind of rich nourishment, as St. Augustine writes somewhere. Hence arose these little verses:
+But just as Satan is perpetually like himself and never changes his perverse and abandoned disposition, any more than a wolf changes its nature, so that endeavor of his has continued from that time even to our own. For after Christ, in the last days of this world, seated at the right hand of the majesty of the almighty Father and thirsting for nothing but men's salvation, restored to the world through the work of the reverend Dr. Martin Luther that deposit which had been covered with human traditions as with filthy mire, with what forces, by the immortal God, did that rejoicer in evil (ἐπιχαιρέκακος), Satan, oppose himself to it! He strove either to suppress it or to befoul it again with human inventions, so that no one, or at least fewer people, might attain the knowledge of Christ the Savior, in which eternal life consists. [John 17.] Hence in our Germany and elsewhere also—for to these places too that saving deposit had been carried by means of the august Augsburg Confession, as though in a most precious casket of Christ's ministry—there have been so many horrible persecutions that not even the Turk himself, Christ's denier and blasphemer, could exercise greater ones. They have been prolonged to this very day for this end, that people might be deterred from embracing it. Thus everywhere many threats have also been issued, by which miserable people are forbidden under penalty of life and death even the sight of that deposit—I mean the reading of the Holy Bible, which Christ himself nevertheless commands his own—and indeed, after the example of Antiochus, the most cruel enemy of God's people, <!-- Source: canvas 13 --> it is outright cast into the fire. But through persecutions Satan so far fails to harm the Church that he makes it fruitful and waters it with the martyrs' blood, just as with manure and a kind of rich nourishment, as St. Augustine writes somewhere. Hence arose these little verses:
 
 > In blood the Church was founded; in blood it began;
 > In blood it grew; in blood shall be its end.
 
-Therefore he returns to his old refuge, again sending forth false teachers who lay snares for men's salvation by their covert and corrupt errors. They have their various colors with which to coat the errors they are to disseminate. For now, to possess the minds of the simple all the more easily, they use the speech and writings of Christ himself, the prophets and apostles, the teachers of the ancient Church, and even Luther himself—although certain modern petty teachers would long since gladly have seen both his writings and his name utterly extinguished, which they have also attempted. In this they imitate their master Satan, who, seeking to seduce Christ when he bore the form of a servant, assailed him with the prophetic voice of David quoted in a corrupted and mutilated form. Thus it is reported of the hyena that, when about to devour dogs or men, it first learns to imitate the voice of people known to them; by it, having drawn them near barns and houses, it is accustomed to leap from ambush at night, seize them, and tear them apart. Christ's voice as their shepherd is known to his little sheep. The apostles' doctrine is known to Christians by God's singular benefit in this light of the Gospel. Known also are the articles of faith incomparably illuminated from it by Dr. Luther. What wonder, then, that false teachers also imitate the voice of all these, but with a certain deceit and cunning of their own, so that they may all the more easily impose upon the unwary, while they sound those words either incompletely or in another and altogether different sense?
+Therefore he returns to his old refuge, again sending forth false teachers who lay snares for men's salvation by their covert and corrupt errors. They have their various colors with which to coat the errors they are to disseminate. For now, to possess the minds of the simple all the more easily, they use the speech and writings of Christ himself, the prophets and apostles, the teachers of the ancient Church, and even Luther himself—although certain modern petty teachers would long since gladly have seen both his writings and his name utterly extinguished, which they have also attempted. In this they imitate their master Satan, who, seeking to seduce Christ in the wilderness when he bore the form of a servant, assailed him with the prophetic voice of David quoted in a corrupted and mutilated form. Thus it is reported of the hyena that, when about to devour dogs or men, it first learns to imitate the voice of people known to them; by it, having drawn them near barns and houses, it is accustomed to leap from ambush at night, seize them, and tear them apart. Christ's voice as their shepherd is known to his little sheep. The apostles' doctrine is known to Christians by God's singular benefit in this light of the Gospel. Known also are the articles of faith incomparably illuminated from it by Dr. Luther. What wonder, then, that false teachers also imitate the voice of all these, but with a certain deceit and cunning of their own, so that they may all the more easily impose upon the unwary, while they sound those words either incompletely or in another and altogether different sense?
 
 But they also use another color, to win over people's minds to themselves in great numbers and insinuate themselves among them.
 
-For in their sermons and writings they make a show with novel expressions, allegories, comparisons, and the sayings of the most learned philosophers and orators. They do so not to explain or illuminate things already contained in that deposit of the Holy Bible—in which way some use of them could still be allowed in the Church—but to smear these over their utterly new and preconceived pernicious doctrines and administer them to the less prudent like love potions, which harm minds and have the power to produce frenzy. In this way they sweep the eminent and more learned into a certain extraordinary admiration of themselves; the simpler, on the contrary, they insult, just as the Jews of old exulted in their patriarchs against Christ. Thus false teachers make much of these philosophers and orators, and physicians too, whom they have on their side. Hence not undeservedly that most ancient ecclesiastical writer called philosophers the patriarchs of heretics, <!-- Source: canvas 14 --> although even now the sounder among them are far from pleased if the principles of their sciences are extended beyond their proper limit. For even a craftsman has learned modestly to keep himself within the bounds of his art, and it is commonly said that the cobbler should not go beyond the shoe. What Satan achieves by this method is evident even from the Church's lot in earlier times. For when theologians began teaching in the Church as philosopher-theologians, with their mixed and diluted theology, and preached the opinions and principles of philosophers and orators—such as Aristotle, Plato, Socrates, Cicero, and others—rather than Christ's own voice, was not that deposit, and in it even Christ himself, at last almost buried and lost? Who does not know that errors are insinuated into people expecting nothing of the kind? Thus even today how many are found whom no cruelty of persecutions could frighten away from professing the Gospel, yet who, when they have imbibed some poison of error, are turned to such frenzy—although they imagine in it some extraordinary steadfastness of their own—that they prefer to suffer anything rather than renounce that error, however gross! Nor is this so surprising, because these inventions arise from the acuteness of human ingenuity and therefore are also more plausible to human reason, adhering more readily and tenaciously than those things which oppose it. Such are Christ's doctrines, requiring not any acuteness of reason but the simplest faith. Hence the apostle himself prescribes that reason be led captive when it wishes to oppose Christ's doctrine. He also admonishes the Colossians not to allow themselves to be deceived by vain philosophy. But it becomes vain if it rashly breaks into theology and there presumes to lord it over the Lord of nature himself, prescribe to heavenly wisdom, and reform it. On the contrary, all are proclaimed blessed who, beyond and against all human senses, simply believe God speaking and his revealed Word.
+For in their sermons and writings they make a show with novel expressions, allegories, comparisons, and the sayings of the most learned philosophers and orators. They do so not to explain or illuminate things already contained in that deposit of the Holy Bible—in which way some use of them could still be allowed in the Church—but to smear these over their utterly new and preconceived pernicious doctrines and administer them to the less prudent like love potions, which harm minds and have the power to produce frenzy. In this way they sweep the eminent and more learned into a certain extraordinary admiration of themselves; the simpler, on the contrary, they insult, just as the Jews of old exulted in their patriarchs against Christ. Thus false teachers make much of these philosophers and orators, and physicians too, whom they have on their side. Hence not undeservedly that most ancient ecclesiastical writer called philosophers the patriarchs of heretics, <!-- Source: canvas 14 --> although even now the sounder among them are far from pleased if the principles of their sciences are extended beyond their proper limit. For even a craftsman has learned modestly to keep himself within the bounds of his art, and it is commonly said that the cobbler should not go beyond the shoe. What Satan achieves by this method is evident even from the Church's lot in earlier times. For when theologians began teaching in the Church as philosopher-theologians, with their mixed and diluted theology, and preached the opinions and principles of philosophers and orators—such as Aristotle, Plato, Socrates, Cicero, and others—rather than Christ's own voice, was not that deposit, and in it even Christ himself, at last almost buried and lost? What errors were not instilled into people expecting nothing of the kind? Thus even today how many are found whom no cruelty of persecutions could frighten away from professing the Gospel, yet who, when they have imbibed some poison of error, are turned to such frenzy—although they imagine in it some extraordinary steadfastness of their own—that they prefer to suffer anything rather than renounce that error, however gross! Nor is this so surprising, because these inventions arise from the acuteness of human ingenuity and therefore are also more plausible to human reason, adhering more readily and tenaciously than those things which oppose it. Such are Christ's doctrines, requiring not any acuteness of reason but the simplest faith. Hence the apostle himself prescribes that reason be led captive when it wishes to oppose Christ's doctrine. He also admonishes the Colossians not to allow themselves to be deceived by vain philosophy. But it becomes vain if it rashly breaks into theology and there presumes to lord it over the Lord of nature himself, prescribe to heavenly wisdom, and reform it. On the contrary, all are proclaimed [blessed] who, beyond and against all human senses, simply believe God speaking and his revealed Word.[^dedication-blessed]
 
 From all these things it appears how very necessary that admonition of the holy apostle is to this day. Hence Christ, the best and greatest, perpetually exercising fatherly care for his Church, always raises up, not indeed apostles any longer, but truly apostolic men, who, succeeding the holy apostles in that same apostolic solicitude—which is also true succession pleasing to God—are vigorous admonishers that the deposit be diligently guarded lest it suffer any harm anywhere.
 
 Among the very many of these, comprehended in the Book of Christian Concord, Dr. Jakob Andreae also is deservedly numbered. For he too labored tirelessly, both by voice and by writings, to guard that deposit. At least a few things concerning his disputations must now be said from our position also, after Dr. Jakob Heerbrand, easily one of the most excellent theologians of our age, to be honored as teacher and father, has most gravely and godly admonished concerning them in a special preface.
 
 Our Dr. Jakob wrote, proposed, and published them, and wished them often to be examined in disputation over many days, precisely for this end, that that deposit, that is,
-<!-- Source: canvas 15 --> Christ's ministry with all its parts, might remain pure for the Church. But when he opposed some of them to the disputations of the adversaries, he by no means offended against our apostle's exhortation in this. For he wrote them in such a way that he laid as the foundations of his assertions and refutations, not the rules and principles of human philosophy—which deservedly lose all the praise and name of knowledge if they are extended beyond what is proper and are to establish a new kind of doctrine foreign to that of the prophets, Christ, and the apostles. Yet very many of these are introduced into the Church today: that every body is only in one place; that the finite is not capable of the infinite; that nothing is in the intellect which was not previously in the senses; that mother nature rules over and presides over her son; that there is no living body without blood; and whatever others there are which are nevertheless rashly opposed to Christ, the Lord of nature, to empty out the truth of his words and his majesty. But our Dr. Jakob's disputations by no means serve these things. Rather, they have as their foundations the clear voice of Christ alone, which alone ought also to be heard and rule in the Church; all other teachers, whoever they may be, ought to serve it.
+<!-- Source: canvas 15 --> Christ's ministry with all its parts, might remain pure for the Church. But when he opposed some of them to the disputations of the adversaries, he by no means offended against our apostle's exhortation in this. For he wrote them in such a way that he laid as the foundations of his assertions and refutations, not the rules and principles of human philosophy—which deservedly lose all the praise and name of knowledge if they are extended beyond what is proper and are to establish a new kind of doctrine foreign to that of the prophets, Christ, and the apostles. Yet very many of these are introduced into the Church today: that every body is only in one place; that the finite is not capable of the infinite; that nothing is in the intellect which was not previously in the senses; that mother nature rules over and presides over her son; that there is no living body without blood; and whatever others there are which are nevertheless rashly opposed to Christ, the Lord of nature, to empty out the truth of his words and his majesty. But our Dr. Jakob's disputations by no means pride themselves on these things. Rather, they have as their foundations the clear voice of Christ alone, which alone ought also to be heard and rule in the Church; all other teachers, whoever they may be, ought to serve it.
 
 But because these disputations, especially the older ones, had long ceased to be obtainable, and the adversaries were moreover bringing theirs into the light again in repeated printings, many therefore thought it useful that all these should be published in one volume, and the author himself was also repeatedly asked to do so. But an unforeseen death—though not unexpected by him—snatched him away, so that he himself could not satisfy the expectation and desire of many in this matter. Therefore I thought that I should devote some of my labor to handing down this work faithfully to Christ's Church and all posterity. I too had been asked by many, since I had heard him not only as a student at the university, but afterward also for six years as pastor in the neighboring parish of Lustnau; and doubtless on that account I would have collected them all the more diligently, as indeed almost all were at hand with me.
 
@@ -84,7 +84,7 @@ This also moved me: our Dr. Jakob at Baden—where, in the presence also of my m
 
 Because our Dr. Jakob also rendered very great service, both in person and by his writings, to these churches of ours—of which God willed me to be superintendent by a most unexpected call, now in its tenth year, in which the same God has also preserved me hitherto by his powerful and most wonderful protection—and never except when lawfully called, we deservedly render him this gratitude: that, although he himself is dead, these disputations of his may nevertheless rise again, as it were, from our printing house here.
 
-He himself indeed seemed to have been confounded in the colloquy held here; so it was immediately proclaimed publicly by a skulker in a most empty little pamphlet, yet falsely, by God's benefit. For was it not an excellent stratagem to have brought the adversaries' errors, so horrible, into the light, so that if they are ever still publicly convicted of them, they themselves are ashamed of them and dare not confess them openly and fearlessly? They do not blush to defame its proceedings as lying, although these contain nothing of theirs which they themselves had not previously professed both by voice and pen. In this they themselves, most mendacious, spare not at all the most praiseworthy name of my most illustrious prince, under which nevertheless those proceedings were published. Excellent Christians, to be sure: double-hearted, deceitful, placing their hope in a lie—such are the commendations with which the Holy Spirit adorns men of that sort. David certainly speaks otherwise: “I believed, therefore have I spoken.” Again: “I will speak of thy testimonies also before kings, and will not be ashamed.” Otherwise also John the Baptist, whom they by no means imitate in this: “He confessed, and denied not.” But those weathercock confessors, forsooth, both wish and wait for a breeze more favorable to their confession, and also greater applause from the people, before they profess it candidly.
+He himself indeed seemed to have been confounded in the colloquy held here; so it was immediately proclaimed publicly by a skulker in a most empty little pamphlet, yet falsely, by God's benefit. For was it not an excellent stratagem to have brought the adversaries' errors, so horrible, into the light, so that if they are ever still publicly convicted of them, they themselves are ashamed of them and dare not confess them openly and fearlessly? They do not blush to defame its proceedings as lying, although these contain nothing of theirs which they themselves had not previously professed both by voice and pen. In this they themselves, most mendacious, spare not at all the most praiseworthy name of my most illustrious prince, under which nevertheless those proceedings were published. Excellent Christians, to be sure: double-hearted, deceitful, placing their hope in a lie—such are the commendations with which the Holy Spirit adorns men of that sort. David certainly speaks otherwise: “I believed, therefore have I spoken.” Again: “I will speak of thy testimonies also before kings, and will not be ashamed.” Otherwise also John the Baptist, who in this was certainly no reed: “He confessed, and denied not.” But those fine little confessors, forsooth, both wish and wait for a breeze more favorable to their confession, and also greater applause from the people, before they profess it candidly.
 
 But I judged, most illustrious Prince, most gracious Lord, that these disputations should be published under Your Highness's most august name and dedicated with this preface—unpolished indeed in its style of speech, but, I trust, not unlearned in confession and true faith in Christ. First, because Your Highness now bears the care and administration of that electorate whose duke and elector was that Augustus, august both in name and in fact, most worthy of everlasting remembrance among all sincere Lutherans—as they call us, and of that name we are by no means ashamed.
 
@@ -108,7 +108,7 @@ How highly this duke and prince esteemed our Dr. Jakob, I hope it will not be di
 
 Since this prince, so great and so religious, and so provident and indefatigable in propagating heavenly doctrine, held our Dr. Jakob in such esteem, whatever others may otherwise have thought of him and his labors, I conceive the best hope concerning Your Highness that you too will not reject this work of his. For in it you will find no other doctrine than that of the AUGSBURG CONFESSION, repeated incorruptly in the Book of CONCORD against its falsifiers, to which alone also our godly emperors have on several occasions granted public and perpetual peace and confirmed it with their seals.
 
-Dr. PHILIP too once professed it. His Loci—but those EARLIER ones, WHICH Dr. LUTHER once adorned with his great commendation—our Dr. Jakob formerly explained in his commentaries, and afterward reduced most of them to these forms of disputations. But if certain other matters have also been added beyond those Philippian loci, and sound somewhat different from the opinion which Dr. Philip published in his writings in his last years, thus changing his earlier opinion—as the adversaries themselves also so anxiously appeal to him—it is not so much our Dr. Jakob, constant in Dr. Luther's doctrine to his last breath, as Dr. Philip himself who comes to be blamed. For, suffering something human, contrary to that foregoing admonition of the holy apostle, with new, obscure, and equivocating expressions, contrary even to his own earlier
+Dr. PHILIP too once professed it. His Loci—but those EARLIER ones, WHICH Dr. LUTHER once adorned with his great commendation—our Dr. Jakob formerly explained in his commentaries, and afterward reduced most of them to these forms of disputations. But if certain other matters have also been added beyond those Philippian loci, and sound somewhat different from the opinion which Dr. Philip published in his writings in his last years, thus changing his earlier opinion—as the adversaries themselves also so anxiously prove—it is not so much our Dr. Jakob, constant in Dr. Luther's doctrine to his last breath, as Dr. Philip himself who comes to be blamed. For, suffering something human, contrary to that foregoing admonition of the holy apostle, with new, obscure, and equivocating expressions, contrary even to his own earlier
 <!-- Source: canvas 18 --> opinion, he wished to employ phrases and principles of knowledge falsely so called; I add also that he wished to lean more upon men's favor and authority than upon the clear, truthful, and omnipotent voice of Christ alone. Yet these things are said with neither hatred nor reproach toward Dr. Philip, a man otherwise most deserving of the Church and school. For Aaron too, the high priest of God's people, driven thus by the people in the absence of their leader Moses, fell more shamefully. Philip himself also, writing concerning his Loci, wishes pardon to be granted him if any error is in them, etc. But these things are written so that we may test the spirits and not depend simply upon the authority of any man, even the most learned. Augustine too was unwilling to be oppressed by such authority, but wished to read others' books in such a way that he himself would accept what agreed in them with the sacred canonical books, and, with their good leave, reject what was otherwise.
 
 Our Dr. Jakob is scourged under the name of UBIQUITY, which the adversaries have fastened upon our men as something monstrous. But Your Highness will find none in this work other than that of which our Christ himself and his apostles were the clearest teachers. For Christ promises his omnipresence in these words: WHERE two or three are gathered in his name, THERE he will be in their midst. Again: “Lo, I am with you”—he is speaking with the apostles, soon to be scattered throughout the whole world—“even unto the end of the world.” In these promises—as Dr. Philip himself also once wrote—THERE IS NO NEED TO TEAR THE DIVINITY AWAY FROM THE HUMANITY. For, as Dr. Luther writes on Ecclesiastes: “Christ is outside place, against those who confine him to a place, although he is EVERYWHERE. For the Word of God is not separated from the flesh. Where God is, THERE ALSO IS THE FLESH OF CHRIST. But God is everywhere; therefore CHRIST TOO IS EVERYWHERE.” Thus our apostle, after Christ's ascension, proclaims his exaltation and majesty in such a way that he writes that Christ fills all things in all. On these words of the apostle Dr. Luther left this explanation in the margin:
@@ -121,9 +121,9 @@ Our Dr. Jakob is scourged under the name of UBIQUITY, which the adversaries have
 
 And these words of Luther have been expunged from corrupted editions of his Bibles by a certain impious sacrilege, through satanic hatred of the majesty of the man Christ. But our godly Luther wished in them not only to ascribe to Christ his due honor, to which he has been exalted also as man and Mary's son, but also to leave to us his members the greatest consolation for all posterity. For how great, I ask, is this
 
-<!-- Source: canvas 19 --> consolation of Christians, by which they can be of the most courageous spirit, whether they are to be drowned in waters beneath the earth or burned in fire above it—for by such kinds of punishment the world has long been accustomed to rage against Christ's sincere confessors—while they themselves know for certain that they have their brother and Lord as ruler, most intimately present to themselves and to all creatures, who also penetrates the inmost groanings of our hearts in person!
+<!-- Source: canvas 19 --> consolation of Christians, by which they can be of the most courageous spirit, whether they are to be drowned in waters beneath the earth or burned in fire above it—for by such kinds of punishment the world has long been accustomed to rage against Christ's sincere confessors—while they themselves know for certain that they have their brother and Lord as ruler, most intimately present to themselves and to all creatures, who also beholds the inmost groanings of our hearts in person!
 
-But that this work, most illustrious Prince and most gracious Lord, will not displease Your Highness, I infer also from this: as the histories printed at the last fair testify, Your Highness, having undertaken the restoration of that deposit once again corrupted, employs the labor of such men as had our Dr. Jakob as their teacher along with me. I mean Dr. Aegidius Hunnius and Dr. Georg Mylius. The former has for many years been very familiar to me and is now joined to me by a most delightful bond of brotherhood and intimate union in Christ. But the memory of the latter, as also of Dr. Martin Mirus and Dr. Nikolaus Selnecker—who now enjoys eternal blessedness with his most godly father of the fatherland and most ardent lover of Christ, Duke Augustus—is held sacred and gratefully among us whenever we recall that saying of David. May this also, I pray, shine IN OUR COURT: “The Lord wonderfully guides his saint.” For those abandoned for a little while he soon gathers again with great mercies.
+But that this work, most illustrious Prince and most gracious Lord, will not displease Your Highness, I infer also from this: as the histories printed at the last fair testify, Your Highness, having undertaken the restoration of that deposit once again corrupted, employs the labor of such men as had our Dr. Jakob as their teacher along with me. I mean Dr. Aegidius Hunnius and Dr. Georg Mylius. The former has for many years been very familiar to me and is now joined to me by a most delightful bond of brotherhood and intimate union in Christ. But the memory of the latter, as also of Dr. Martin Mirus and Dr. Nikolaus Selnecker—who now enjoys eternal blessedness with his most godly father of the fatherland and most ardent lover of Christ, Duke Augustus—is held sacred and gratefully among us whenever we recall that saying of David. And may this be so more often IN OUR COURT also: “The Lord wonderfully guides his saint.” For those abandoned for a little while he soon gathered again with great mercies.
 
 But we greatly congratulate those churches that Christ, having pity on them, certainly wills his DEPOSIT to be preserved intact THERE, WHERE first of all it shone forth after the filth of human traditions, and FROM WHERE it shone around into almost the whole world through the most faithful ministry of Luther, the man of God. Accordingly Satan lays such great snares for that place especially, above others, but by God's grace hitherto in vain.
 
@@ -140,6 +140,8 @@ May our almighty Jesus Christ bring this to pass for the eternal salvation of Yo
 Most humbly honoring Your Highness:
 
 M. Kaspar Lutz, Court Preacher and Superintendent.
+
+[^dedication-blessed]: The printed sentence lacks a predicate after “are proclaimed” (*praedicantur*). “Blessed” is supplied from the sense of the contrast and marked as supplied.
 
 [^dedication-theonine]: “Theonine teeth” is the classical expression for malicious or slanderous criticism; the source's image is retained.
 
@@ -251,7 +253,7 @@ He did not suffer men's deceptive error to wound you,
 Nor that harmful error to gnaw away your office.  
 He drove the ravaging enemies from the Lord's estate  
 And with the sword's point drove off the dreadful boars.  
-The sword was fashioned in the field of the saving Word;  
+The sword was fashioned in the fire of the saving Word;\
 But the craftsman was the almighty and one Trinity.  
 This is clear and easy to see for whoever with unclouded eyes  
 Shall behold and read through this book,  
@@ -9500,7 +9502,7 @@ A little later, fol. 281B:
 
 **29.** For what they clamor about concerning its natural, physical, local, and circumscribed presence, its local entrance into the mouths of the faithful, and Capernaumite butchery in this sacred banquet, are inventions of the human brain, not divine oracles, and have long since been refuted a thousand times by our men. For the manner of this presence is not natural, physical, or circumscribed, but heavenly and divine.
 
-**30.** Therefore, since no necessity, and especially not the analogy of faith, commands us to depart from the simple meaning of the words of Christ's testament, we godly affirm that the literal expression must be steadfastly retained and asserted.
+**30.** Therefore, since no necessity, and especially not the analogy of faith, commands us to depart from the simple meaning of the words of Christ's testament, we godly affirm that τὸ ῥητόν, the literal expression, must be steadfastly retained and asserted.
 
 **31.** For although the Son of God, conceived by the Holy Spirit and born of the Virgin Mary, assumed a true and natural body in her womb—a body which truly suffered under Pontius Pilate, was crucified, died, and was buried, in which also he rose again the third day, ascended into heaven, and will come from there to judgment; a body in which he had all the properties of a physical body on earth before his death and now has the properties of a glorious or spiritual body, to which our bodies will be conformed in the resurrection; a body which, considered in itself and in the property of its own nature, was therefore always present in only one place—nevertheless, because it is personally united with the Word, which is the right hand of the omnipotent Father, we do not doubt at all that by the power of this omnipotence he can not only make his body present everywhere in a heavenly and supernatural manner, but also in reality accomplishes what he promised according to the words of his testament.
 
@@ -9510,7 +9512,7 @@ A little later, fol. 281B:
 
 **33.** Therefore, when his will is established from the words of Christ's testament, and his power is circumscribed by no limits, no reason can be shown which can shake the faith of the godly.
 
-**34.** But as for the sacramental phrases which the adversaries produce—“Circumcision is the covenant”; “The lamb is the Passover, or passing over, of the Lord”; “The rock is Christ”; “Baptism is the washing of regeneration”; “The ark is YHWH”—that is, “signifies,” or “is a sign of the covenant,” “signifies the passing over,” “signifies Christ,” “signifies regeneration,” “signifies the Lord”: by these they endeavor to defend their opinion, as though similarly bread and wine also merely signified Christ's body and blood. These are asserted by the adversaries with no less ignorance and vanity.
+**34.** But as for the sacramental phrases which the adversaries produce—“Circumcision is the covenant”; “The lamb is the Passover, or passing over, of the Lord”; “The rock is Christ”; “Baptism is the washing of regeneration”; “The ark is יהוה (YHWH)”—that is, “signifies,” or “is a sign of the covenant,” “signifies the passing over,” “signifies Christ,” “signifies regeneration,” “signifies the Lord”: by these they endeavor to defend their opinion, as though similarly bread and wine also merely signified Christ's body and blood. These are asserted by the adversaries with no less ignorance and vanity.
 
 **35.** For when it is said, “Circumcision is the covenant,” circumcision by no means signifies merely the removal of a little piece of skin, but embraces the entire covenant comprehended in the Lord's Word. When this Word is taken away, circumcision is not a sacrament, as may be seen among the Turks and the Jews living among us. [Genesis 17.]
 
@@ -9520,7 +9522,7 @@ A little later, fol. 281B:
 
 **38.** Thus also baptismal water, or its sprinkling, is not Baptism, that is, the washing of regeneration, without God's Word. But when the Word <!-- Source: canvas 535, printed p. 511 --> is added, it is not merely a sign of the washing of regeneration, but is the washing of regeneration itself. [Titus 3; Ephesians 5.]
 
-**39.** Thus nowhere is it read as written, “The ark of the testimony is YHWH,” so as to require the Zwinglian interpretation, “The ark signifies the Lord.”
+**39.** Thus nowhere is it read as written, “The ark of the testimony is יהוה (YHWH),” so as to require the Zwinglian interpretation, “The ark signifies the Lord.”
 
 **40.** Nor did the Israelites address the ark by this name, but the Lord himself, who promised his particular presence in this place where the ark had been set. [Numbers 10.]
 
@@ -9530,9 +9532,9 @@ A little later, fol. 281B:
 
 **43.** Likewise they themselves have long since begun to be ashamed of what Zwingli displayed like a Gordian knot: “The flesh profits nothing; therefore in the Lord's Supper it is neither present nor offered to be eaten with the mouth.”
 
-**44.** For when they perceived that “Christ's flesh profits nothing” sounded exceedingly harsh, they ceased pressing this argument further. Likewise also that saying, “Whatsoever is born of the flesh is flesh,” which the Zwinglians also interpreted of Christ's flesh, not without horrible blasphemy.
+**44.** For when they perceived that “Christ's flesh profits nothing” sounded exceedingly harsh, they cease pressing this argument further. Likewise also that saying, “Whatsoever is born of the flesh is flesh,” which the Zwinglians also interpreted of Christ's flesh, not without horrible blasphemy.
 
-**45.** Therefore, when they saw themselves driven from all the defenses of their error, they preached at length concerning spiritual eating, which is nothing other than believing in Christ the Savior, that he delivered his flesh unto death for us.
+**45.** Therefore, when they saw themselves driven from all the defenses of their error, they preach at length concerning spiritual eating, which is nothing other than believing in Christ the Savior, that he delivered his flesh unto death for us.
 
 **46.** But Christ did not institute this at the Last Supper, since it ought to be continual among the truly godly in all places and times, and thus also in all their outward banquets.
 
@@ -9550,7 +9552,7 @@ A little later, fol. 281B:
 
 **52.** Rather, we understand the presence and operation by which Christ confirms the faith of the godly in the use of this sacrament and judges impenitent hypocrites.
 
-**53.** Since this seems absurd and impious to the adversaries—namely, that the most holy body should be received by profane men with an impure bodily mouth—they wickedly accuse our men of a Capernaumite butchery of Christ's flesh.
+**53.** Since this seems absurd and impious to the adversaries—namely, that the most holy body should be received by profane men with an impure bodily mouth—they wickedly accused our men of a Capernaumite butchery of Christ's flesh.
 
 **54.** For they know no other manner of this real presence than that gross, physical, and local one which, contrary to the testimony of their own conscience, they impute to our men.
 
@@ -9606,7 +9608,7 @@ A little later, fol. 281B:
 
 **78.** But let the express testimonies of Scripture suffice for our faith, which openly attribute this majesty to Christ according to his human nature.
 
-**79.** These admit no Zwinglian or Calvinian *alloiōsis*, or interchange of names, by which one nature is taken for the other. This is not merely a human invention but a diabolical fiction, by which Christ's humanity is not only stripped of its majesty and deposed from God's right hand, but the hypostatic union also is openly dissolved and removed.
+**79.** These admit no Zwinglian or Calvinian ἀλλοίωσις (*alloiōsis*), or interchange of names, by which one nature is taken for the other. This is not merely a human invention but a diabolical fiction, by which Christ's humanity is not only stripped of its majesty and deposed from God's right hand, but the hypostatic union also is openly dissolved and removed.
 
 <!-- Source: canvas 539, printed p. 515 -->
 
@@ -9660,7 +9662,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **101.** Therefore no thought of the flesh or human nature is necessary; indeed, it must be entirely removed in the religious adoration of God and the divine nature, even in Christ himself, since this honor is due to God alone. [In the Assertion against Jakob Andreae's Last Writing, printed at Geneva in the year etc. 85; ibid., p. 38. Horrible and Nestorian blasphemy.]
 
-**102.** But when Christ, insofar as he is man, is said to be invoked with religious adoration, they openly and shamelessly affirm with blasphemous mouth that this takes place through *antidosis*, that is, through an attribution of words, and that in word or verbally these actions receive appellations of this kind. [Ibid., p. 24.]
+**102.** But when Christ, insofar as he is man, is said to be invoked with religious adoration, they openly and shamelessly affirm with blasphemous mouth that this takes place through ἀντίδοσις (*antidosis*), that is, through an attribution of words, and that in word or verbally these actions receive appellations of this kind. [Ibid., p. 24.]
 
 **103.** “For no creature,” writes Daneau in a booklet recently issued from the Genevan school, “can or ought to be religiously adored, whether it subsists in itself, or has its hypostasis in another, or is united or joined to any other nature or thing. But Christ's flesh, even united to the deity of the Logos and remaining and considered in the union itself, is nevertheless always a creature. Therefore Christ's flesh, even joined to the deity of the Logos and subsisting, remaining, and considered in its union, ought not and cannot be religiously adored, and consequently neither is it itself an object of religious adoration.” [Ibid., p. 55. Note well: these are Daneau's very blasphemous words.]
 
@@ -9674,7 +9676,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **107.** For no one suddenly becomes utterly wicked; rather, Satan leads his own by stages until they are plunged into the depths of ungodliness.
 
-**108.** Dr. Luther foretold nearly sixty years ago that this would happen: that through the sacramentarians Satan begins with lighter matters but strives toward this, that at length they will deny that Christ is God. We must confess, not without groaning, that this has long since been fulfilled with the eternal ruin of very many souls. [Dr. Luther, in the second part Against the Heavenly Prophets and in the Larger Confession concerning the Lord's Supper.]
+**108.** Dr. Luther foretold nearly sixty years ago that this would happen: that through the sacramentarians Satan begins with lighter matters but strives toward this, that at length they will deny that Christ is God.[^supper1585-108] We must confess, not without groaning, that this has long since been fulfilled with the eternal ruin of very many souls. [Dr. Luther, in the second part Against the Heavenly Prophets and in the Larger Confession concerning the Lord's Supper.]
 
 **109.** Therefore let no one suppose that he sails in harbor and has overcome all the dangers of impious doctrine if he has escaped the yoke of the Roman Antichrist.
 
@@ -9691,6 +9693,9 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 **115.** Therefore whoever wishes to provide for the eternal salvation of his soul should know that he must most earnestly shun the impious and blasphemous doctrine of the Jesuits, Calvinists, and Zwinglians concerning Christ, by which all the articles of the Apostles' Creed concerning Christ are corrupted.
 
 **116.** Nevertheless, not only their folly but also their extreme ungodliness will at length be manifest to all. And—as we especially hope, and desire and implore with fervent prayers—our Lord Jesus Christ, by his glorious coming, will demonstrate to those blasphemous men that his majesty, to which he has been exalted according to the flesh, is not something created, but God's very own majesty, really communicated to him by the Father.
+
+
+[^supper1585-108]: The source prints *negaturi, quod Christus non sit Deus*, literally “deny that Christ is not God.” The additional *non* reverses the sense required by the surrounding argument; the intended sense is rendered above, with the printed irregularity recorded here.
 
 # Disputation XXXVI: On Confirmation
 
@@ -9718,7 +9723,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **10.** so we not only refuse to acknowledge that later confirmation as apostolic, since it does not agree with the former, from which it has departed by a double octave, but condemn and abhor it as blasphemous.[^xxxvi-10]
 
-[^xxxvi-10]: The Greek musical expression *dis dia pasōn*, “a double octave,” expresses the great distance between the two practices.
+[^xxxvi-10]: The Greek musical expression δὶς διὰ πασῶν (*dis dia pasōn*), “a double octave,” expresses the great distance between the two practices.
 
 **11.** For we affirm that thrusting it upon the Church under the name of a sacrament is remarkable rashness, since it has no visible sign expressed by the Lord's Word and lacks a divine command and promise.
 
@@ -9764,7 +9769,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **30.** It is plainly idolatrous that the pontiff, with bowed head, greets the chrism three times, saying: “Hail, holy chrism. Hail, holy chrism. Hail, holy chrism.”
 
-**31.** For if every creature of God is good when received with thanksgiving, this incantation cannot be recited without the greatest blasphemy against the divine name. By it the masked bishop affirms with blasphemous mouth that he drives the entire host of the Devil out of the oil, as though it were filled with it. [1 Timothy 4.]
+**31.** For if every creature of God is good when received with thanksgiving, this prayer cannot be recited without the greatest blasphemy against the divine name. By it the masked bishop affirms with blasphemous mouth that he drives the entire host of the Devil out of the oil, as though it were filled with it. [1 Timothy 4.]
 
 **32.** And adoption as God's children comes to us through Baptism, not through this oil, on account of Christ, who is also the sole propitiation, not only for our sins, but also for the sins of the whole world. [1 John 2.]
 
@@ -9782,7 +9787,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **38.** Nor need they produce for us the testimony of antiquity to confirm this execrable impiety, since many of the writings are spurious and supposititious, proceeding from the same spirit who did not fear to commit the crime of forgery in the decrees of the Nicene Synod to establish the Roman Antichrist's primacy.
 
-**39.** And even if ecclesiastical writers sometimes mention oil, which they restored in the Church through misguided emulation, without God's Word and without the miracles performed through the apostles, nevertheless nowhere do they mention horrible exorcisms, nowhere ridiculous salutations of the oil, nowhere those magical incantations. If these were removed, even the papists themselves would not esteem that anointing highly.
+**39.** And even if ecclesiastical writers sometimes mention oil, which they retained in the Church through misguided emulation, without God's Word and without the miracles performed through the apostles, nevertheless nowhere do they mention horrible exorcisms, nowhere ridiculous salutations of the oil, nowhere those magical incantations. If these were removed, even the papists themselves would not esteem that anointing highly.
 
 **40.** That they also have nothing certain concerning this fictitious sacrament of theirs is evident even from this: that the scholastic doctors themselves disagree sharply among themselves.
 
@@ -9796,7 +9801,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **43.** Others hold that it was instituted by the apostles; others, not by the apostles but by the Church or the Council of Meaux. [Gabriel Biel, on Sentences, book 4, distinction 7; Bonaventure, Sentences, book 4, distinction 7, question 1.]
 
-**44.** Therefore, since by the testimony of the papal doctors themselves, even the seraphic ones, nowhere in Scripture is it read where and when Christ instituted this falsely named sacrament of confirmation, and since they simultaneously confess that neither Christ nor the apostles used either the matter or the form which our papists use, but only the laying on of hands, which, according to St. Augustine's testimony, was nothing other than prayer, all truly faithful followers of Christ act godly and holily who shun and detest this mark of the beast. [Augustine, On Baptism against the Donatists, book 3, chapter 16.]
+**44.** Therefore, since by the testimony of the papal doctors themselves, even the seraphic ones, nowhere in Scripture is it read where and when Christ instituted this falsely named sacrament of confirmation, and since they simultaneously confess that neither Christ nor the apostles used either the matter or the form which our papists use, but only the laying on of hands, which, according to St. Augustine's testimony, was nothing other than prayer, all truly faithful followers of Christ act godly and holily who shun and detest this mark of the beast. [Augustine, On Baptism against the Donatists, book 3, chapter 26.]
 
 **45.** And we do not doubt that those are open and manifest deniers of evangelical doctrine, and thus of our Lord Jesus Christ, who after knowledge of him receive this mark and offer their children, as to the god Moloch, to be tormented eternally with devils and condemned idolaters, so far as lies in them.
 
@@ -9850,7 +9855,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 <!-- Source: canvas 551, printed p. 527 -->
 
-**21.** This same faith also makes the distinction between servile and filial fear. Servile fear is terror without faith, which in reality flees from God. But filial fear is terror by which a man grieves that he has offended God, yet does not flee from him, but seeks him in confidence in the Mediator and approaches him in full assurance of faith, seeking and receiving the forgiveness of sin.
+**21.** This same faith also makes the distinction between servile and filial fear. Servile fear is terror without faith, which in reality flees from God. But filial fear is terror by which a man grieves that he has offended God, yet does not flee from him, but seeks him in confidence in the Mediator and approaches him in πληροφορία, full assurance, of faith, seeking and receiving the forgiveness of sin.
 
 **22.** But these things are learned more rightly in exercises of godliness and in true temptations than apprehended in disputations.
 
@@ -10042,7 +10047,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **20.** This anointing is the very Spirit of Christ, whom God has sent into our hearts, as it is written: “Because ye are sons, God hath sent forth the Spirit of his Son into our hearts, crying, Abba, Father.”
 
-**21.** Since Christ received him without measure, he is called preeminently Christ, Messiah, the Anointed. Concerning him Isaiah says: “The Spirit of the Lord is upon me, because he hath anointed me.” And Daniel: “And let the Holy of holies be anointed.” [John 3; Isaiah 61; Daniel 9.]
+**21.** Since Christ received him without measure, he is called κατ’ ἐξοχήν, preeminently, Christ, Messiah, the Anointed. Concerning him Isaiah says: “The Spirit of the Lord is upon me, because he hath anointed me.” And Daniel: “And let the Holy of holies be anointed.” [John 3; Isaiah 61; Daniel 9.]
 
 **22.** By his passion and death he obtained this anointing for us, so that we may truly be called the anointed and the christs of God, according to that saying: “Touch not mine anointed.” [Psalm 105.]
 
@@ -10052,7 +10057,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **25.** For when the Word is preached, the Messiah, the Holy of holies, is present and applies his holiness through the power of his Spirit, by whose power his flesh also has been made life-giving.
 
-**26.** He confirms the same anointing in the elect through the sacraments, while he himself, present, communicates himself to believers, in whom, as members, they also become partakers of his anointing.
+**26.** He confirms the same anointing in the elect through the sacraments, while he himself, present, communicates himself to believers, in Christ, as members, they also become partakers of his anointing.
 
 **27.** Although this is necessary at every time, it must especially be practiced and by no means interrupted when one must depart from this life into the heavenly and eternal tabernacle.
 
@@ -10074,7 +10079,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **35.** But just as ministers must be called in time so that they can teach the sick person, so they ought by no means to prove reluctant to assist the sick with consolation, which is no insignificant part of their ministry and is exceedingly salutary.
 
-**36.** Those who refuse ministers access, as though they brought certain death into the house when called to a sick person, breathe out the dregs of popery.
+**36.** Those who dread the approach of ministers, as though they brought certain death into the house when called to a sick person, breathe out the dregs of popery.
 
 **37.** Far more intolerable than these are those who think that the sick must be treated so delicately that they carefully guard against letting an unconsidered mention of death escape them and frighten the sick.
 
@@ -10084,7 +10089,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **40.** This fear demonstrates the vanity of the papal anointing and shows that they are devoid of the true anointing, since they cannot even endure the devil's name without fear.
 
-**41.** On the contrary, since godly people are certain through the true anointing that <!-- Source: canvas 561, printed p. 537 --> the devil is a mere specter and that all power has been taken from him, they not only do not dread his name but even taunt him as a defeated enemy in the full assurance of the Spirit. [John 16.]
+**41.** On the contrary, since godly people are certain through the true anointing that <!-- Source: canvas 561, printed p. 537 --> the devil is a mere specter and that all power has been taken from him, they not only do not dread his name but even taunt him as a defeated enemy in the πληροφορία, full assurance, of the Spirit. [John 16.]
 
 **42.** Therefore, when the godly and faithful have gathered at the bedside of the sick, and, with the minister of the Church leading, the sick person's salvation has been commended to God in godly prayer and confirmed by the sacrament of the Lord's Supper, let the sick person by no means doubt that he has been anointed sufficiently and more than sufficiently.
 
@@ -10220,7 +10225,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **54.** For in Christ we are all one, whether a husband has had three or four wives succeeding one another through death, or only one. [Galatians 3.]
 
-**55.** Nor do the sacraments conflict with one another, so that participation in one brings deprivation of another.
+**55.** Nor do the sacraments conflict with one another, so that κοινωνία, participation, in one brings deprivation of another.
 
 **56.** And because of incontinence the apostle exhorts each man to have his own wife, whether she is his first, second, or third, and this without any distinction of office or calling. [1 Corinthians 7.]
 
@@ -10306,9 +10311,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **13.** In this matter honorable and godly children, according to the doctrine of the Fourth Commandment, have always rendered their parents reverence and obedience worthy of the labors of their upbringing.
 
-**14.** Conversely, accursed children, despising God's command, have been ungrateful to their parents and, by contracting marriages against their will, have troubled them and inflicted no slight insult upon them. Such were Esau and others like him. [Genesis 27.][^xl-14]
+**14.** Conversely, accursed children, despising God's command, have been ungrateful to their parents and, by contracting marriages against their will, have troubled them and inflicted no slight insult upon them. Such were Esau and others like him. [Genesis 21.][^xl-14]
 
-[^xl-14]: The small marginal chapter number is provisionally read as 27; the accounts of Esau's marriages also appear in Genesis 26 and 28.
+[^xl-14]: The source margin reads Genesis 21. The accounts of Esau's marriages occur in Genesis 26 and 28.
 
 **15.** But this disobedience and detestable obstinacy of children conflicts not only with the Holy Scriptures and the examples of the godly; it also contradicts the civil laws, which strictly demand children's reverence <!-- Source: canvas 570, printed p. 546 --> and obedience toward their parents in entering marriages.
 
@@ -10328,7 +10333,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **23.** For just as no one ought to separate those whom God has joined, so God has permitted those whom the devil has joined to be separated, notwithstanding the promise made.
 
-**24.** For if a daughter's vow made to God without her father's knowledge is not binding, and if, upon her father's protest and contradiction, the daughter is released from the vow by the divine Word, how much less ought a promise made to a man to be valid when parental judgment rightly corrects it? [Numbers 30.]
+**24.** For if a daughter's vow made to God without her father's knowledge is not binding, and if, upon her father's protest and contradiction, the daughter is released from the vow by the divine Word, how much less ought a promise made to a man to be valid when parental judgment rightly corrects it? [Numbers 30.][^xl-24]
+
+[^xl-24]: The source prints *ignorante parte*, literally “without the party knowing,” followed by *contradicente patre*, “with the father objecting.” The translation reads the first *parte* as a transposition of *patre*, “father,” in accordance with the context.
 
 **25.** And it is a matter of the worst example, by no means tolerable in a commonwealth, if by deceit and fraud the consent of an age not yet mature is unlawfully extorted without the parents' knowledge.
 
@@ -10464,7 +10471,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 [^xl-86]: This conclusion is misnumbered “66” in the source.
 
-**87.** And since the Holy Spirit is the closest bond of the marriage of the godly, sympathy toward a godly spouse afflicted with ill health will prevail more through God's grace than the passion of lust, which godly prayers and a temperate manner of living restrain.
+**87.** And since the Holy Spirit is the closest bond of the marriage of the godly, sympathy (συμπάθεια) toward a godly spouse afflicted with ill health will prevail more through God's grace than the passion of lust, which godly prayers and a temperate manner of living restrain.
 
 **88.** Therefore let the magistrate not readily admit a dispensation in such a case, which the wicked could abuse to satisfy their lust.
 
@@ -10482,7 +10489,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **95.** Therefore also, when the commonwealth of Israel had been established by laws, the Lord corrected it by a most severe law when he prohibited anyone from taking a wife's sister, which he had previously tolerated in the holy patriarch Jacob. [Leviticus 18.][^xl-95]
 
-[^xl-95]: The source prints *uxorem sororis*, literally “the wife of a sister,” apparently reversing *sororem uxoris*, “a wife's sister.” The reference to Jacob and Leviticus 18 determines the intended relationship; this requires source collation.
+[^xl-95]: The source prints *uxorem sororis*, literally “the wife of a sister,” apparently reversing *sororem uxoris*, “a wife's sister.” The reference to Jacob and Leviticus 18 determines the intended relationship; the printed reading is confirmed on canvas 576.
 
 **96.** And Christ says: “From the beginning it was not so,” but they were two—two, I say—in one flesh. [Matthew 19.]
 
@@ -10496,7 +10503,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **101.** But when the papists number matrimony not only among the sacraments but even among the sacraments of the New Testament, they err doubly in this.
 
-**102.** For this holy covenant of conjugal love was consecrated by God himself not in the New Testament, but before the first-formed ones, our first parents, sinned. [Genesis 2; Matthew 5 and 19.]
+**102.** For this holy covenant of conjugal love was consecrated by God himself not in the New Testament, but before the first-formed ones (πρωτοπλάσται), our first parents, sinned. [Genesis 2; Matthew 5 and 19.]
 
 **103.** But although it is God's work and a divine ordinance, and therefore also a sign of a sacred thing, it must not on that account be numbered among the sacraments.
 
@@ -10524,7 +10531,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **113.** This reason alone was sufficient for the Greek Church to separate itself from the Roman and never to approve this mark of Antichrist. Among them the marriages of priests also, according to the apostle's doctrine, are free to all and permitted to priests as well.
 
-**114.** Nor is it an obstacle that they have suffered some human failing concerning the second marriages of priests, provided that a testimony of apostolic doctrine and practice remains in those churches against the doctrine of devils introduced by the Roman pontiffs.
+**114.** Nor is it an obstacle that they have suffered some human failing concerning the second marriages of priests, provided that a testimony of apostolic doctrine and practice (πράξεως) remains in those churches against the doctrine of devils introduced by the Roman pontiffs.
 
 **115.** But especially to be condemned are the Encratites and the Tatianists, who condemned marriages instituted by God as a profane manner of life conflicting with true holiness.
 
@@ -10562,7 +10569,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **130.** But if matrimonial cases belong solely to the bishops' court because the spiritual marriage between Christ and the Church is signified by the marriage of male and female, in the same manner only bishops and sacrificing priests will be permitted to cultivate fields and prune vineyards, since Christ's closest bond with the faithful is foreshadowed by vines and branches, by a field and seed, and therefore by agriculture.
 
-**131.** Therefore, just as in other matters pertaining to God's worship a godly magistrate with his subjects godly separates himself from the priests' doctrine and the divine worship which they hand down, so also he ought to retain his right in examining and adjudicating matrimonial cases, etc.
+**131.** Therefore, just as in other matters pertaining to God's worship a godly magistrate with his subjects godly separated himself from the priests' doctrine and the divine worship which they hand down, so also he ought to retain his right in examining and adjudicating matrimonial cases, etc.
 
 # Disputation XLI: On Predestination
 
@@ -10584,7 +10591,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **6.** For the Law does not terrify, accuse, and condemn in order to take the hope of eternal life away from wretched sinners, but so that, despairing of their own powers and human righteousness, they may seek it in Christ and retain it with the firmest confidence in divine mercy.
 
-**7.** Therefore the doctrine of predestination must be treated and taught so that it increases consolation and confirms the hope of godly people, which rests upon faith as its substance, or its firmest foundation, and by no means puts its possessors to shame.
+**7.** Therefore the doctrine of predestination must be treated and taught so that it increases consolation and confirms the hope of godly people, which rests upon faith as its substance (ὑποστάσει), or its firmest foundation, and by no means puts its possessors to shame.
 
 **8.** But a careful distinction must be made between God's foreknowledge or providence and predestination or election. Confusing these not only disturbs the doctrine of election but also takes all consolation away from the godly.
 
@@ -10632,7 +10639,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **29.** This book is sealed and cannot be opened by any human being except him to whom the key of David has been given upon his shoulder, who opens and there is no one who shuts, and shuts and there is no one who opens. “No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him.” [Isaiah 22; John 1.]
 
-**30.** Therefore whoever desires to learn God's election must hear Christ. God the Father says from heaven: “Hear ye him.” Taking every thought of ours captive into obedience to him, let us by no means allow our thoughts to wander outside his Word. [Matthew 17; 2 Corinthians 10.]
+**30.** Therefore whoever desires to learn God's election must hear Christ. God the Father says from heaven: “Hear ye him.” Taking every thought (πᾶν νόημα) of ours captive into obedience to him, let us by no means allow our thoughts to wander outside his Word. [Matthew 17; 2 Corinthians 10.]
 
 **31.** He openly affirms that it is not the will of the Father in heaven that one of these little ones should perish.
 
@@ -10648,7 +10655,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **37.** But the cause of this error and ungodliness is that, considering God's foreknowledge wrongly, they confuse it with predestination or election, as though it imposed upon created things a necessity by which they are driven to sins.
 
-**38.** For Holy Scripture is so far from teaching that people sin necessarily in order to preserve God's foreknowledge that it does not hesitate to attribute repentance to God, speaking in human terms, although this seems especially to conflict with his nature. Jeremiah 18: “At what instant I shall speak concerning a nation, and concerning a kingdom, to pluck up, and to pull down, and to destroy it; if that nation repent of its evil, against which I have spoken, I also will repent of the evil that I thought.”
+**38.** For Holy Scripture is so far from teaching that people sin necessarily in order to preserve God's foreknowledge that it does not hesitate to attribute repentance to God, speaking in human terms (ἀνθρωποπαθῶς), although this seems especially to conflict with his nature. Jeremiah 18: “At what instant I shall speak concerning a nation, and concerning a kingdom, to pluck up, and to pull down, and to destroy it; if that nation repent of its evil, against which I have spoken, I also will repent of the evil that I thought.”
 
 **39.** By these words he demonstrates that both things displease him perfectly and wholly: both that people sin and that they perish. He wills them neither secretly nor openly to sin or perish, but to repent and live.
 
@@ -10724,7 +10731,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 [^xli-70]: The source reads *iustitiam … in iniustitia detinentes*, “holding righteousness in unrighteousness,” rather than the usual wording about holding the truth in unrighteousness.
 
-**71.** But the Gentiles, who did not follow after righteousness, apprehended righteousness, namely the righteousness which is of faith. For, regarding the depravity of human nature and the imperfection of virtues and works, and despairing of their own righteousness, they do not violently reject the Holy Spirit's instrument, namely the preaching of God's Word, but trust in the righteousness of Christ alone, who died and rose again for us. [Romans 10.][^xli-71]
+**71.** But the Gentiles, who did not follow after righteousness, apprehend righteousness, namely the righteousness which is of faith. For, regarding the depravity of human nature and the imperfection of virtues and works, and despairing of their own righteousness, they do not violently reject the Holy Spirit's instrument, namely the preaching of God's Word, but trust in the righteousness of Christ alone, who died and rose again for us. [Romans 10.][^xli-71]
 
 [^xli-71]: The source's marginal reference is Romans 10; the opening language echoes Romans 9:30.
 
@@ -10762,7 +10769,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **88.** But a godly mind readily penetrates and overcomes all these absurdities and obstacles when it thinks nothing of God's absolute decree but regards the will revealed in the Word.
 
-**89.** But when the advocates of the perverse doctrine concerning predestination made in God's absolute decree have been admonished concerning this ungodliness and the absurdities following from it, they usually reply that these things ought not to be related to the people at any time and place, but soberly and prudently, and ought to be proposed at their proper time, when the people have been well established in the remaining parts of doctrine.
+**89.** But when the advocates of the perverse doctrine concerning predestination made in God's absolute decree have been admonished concerning this ungodliness and the absurdities following from it, they usually reply that these things ought not to be related to the people indiscriminately at every time and place, but soberly and prudently, and ought to be proposed at their proper time, when the people have been well established in the remaining parts of doctrine.
 
 **90.** They follow the custom of the blinded Jews, who, according to Jerome's testimony, forbade the common people for a time to read certain passages of the prophets.
 
@@ -10816,7 +10823,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **114.** For although a person hears God's Word for a long time and a preacher teaches for a long time, nevertheless neither can the teacher give faith to the hearer nor can the person hearing awaken it in himself by his own powers.
 
-**115.** But let the third be present, who is in the midst of two or three, that is, even in a Church gathered into a very small number, where one can teach and another hear, where teaching and hearing take place. He through his Holy Spirit converts the hearts of hearers and often also instructs teachers through hearers in mutual conversation.
+**115.** But a third comes, who is in the midst of two or three, that is, even in a Church gathered into a very small number, where one can teach and another hear, where teaching and hearing take place. He through his Holy Spirit converts the hearts of hearers and often also instructs teachers through hearers in mutual conversation.
 
 **116.** As the apostle writes concerning himself to the Romans: “I long to see you, that I may impart unto you some spiritual gift, to the end ye may be <!-- Source: canvas 591, printed p. 567 --> established; that is, that I may receive common consolation among you through the mutual faith both of you and me.” [Romans 1.]
 
@@ -10862,7 +10869,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **134.** But God requires this outward obedience of running, willing, and hearing God's Word as a schooling toward Christ, which nevertheless will never effect a person's conversion.
 
-**135.** But just as after the fall of the first parents there remained in human nature the ability to hear the secular discourses of wise men, which nevertheless are not an instrument for conversion, so also a person by his remaining powers can approach the assembly of the called and hear the preaching of God's Word, which is the instrument of the Holy Spirit, or stop his ears, meditate upon it, or reject it entirely.
+**135.** But just as after the fall of the first parents there remained in human nature the ability to hear the secular discourses of wise men, which nevertheless are not an instrument for conversion, so also a person left to his own powers can approach the assembly of the called and hear the preaching of God's Word, which is the instrument of the Holy Spirit, or stop his ears, meditate upon it, or reject it entirely.
 
 **136.** And just as those who hear and meditate upon the Lord's Law can attribute nothing to themselves—not even that little portion of which Erasmus speaks—in assenting to the divine promises, but that entire assent is the work and gift of the Holy Spirit alone in us, so also those who do not approach the assembly of the called, who neither hear God's Word nor meditate upon it, can charge all the blame for their destruction to themselves alone, and nothing to God, without considering any hidden decree of God made concerning their damnation, of which they falsely accuse God.
 
@@ -10882,7 +10889,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 [^xli-142]: The Latin relative *qui* makes the precise attachment of “which deformed human nature” awkward after the reference to both the devil and perverted human nature. The causal contrast is retained; the syntax requires collation.
 
-**143.** Therefore the error of those who affirm that people saying the vessels of wrath are prepared by themselves are no less foolish than someone who affirms that a vessel is fashioned not by a potter but by itself is gross and palpable. [Beza, in his annotations on Romans, chapter 10.][^xli-143]
+**143.** Therefore the error of those who affirm that people saying the vessels of wrath are prepared (καταρτίζεσθαι) by themselves are no less foolish than someone who affirms that a vessel is fashioned not by a potter but by itself is gross and palpable. [Beza, in his annotations on Romans, chapter 10.][^xli-143]
 
 [^xli-143]: The printed marginal reference reads Romans 10; the discussion of vessels is in Romans 9.
 
@@ -10920,7 +10927,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **160.** Therefore they say that Baptism is only a sign of regeneration, which God works in the baptized person not immediately but only after many years.
 
-**161.** Against this error we establish with certainty that all baptized infants are truly regenerated and grafted into Christ through this washing of regeneration. [Galatians 3.]
+**161.** Against this error let us establish with certainty that all baptized infants are truly regenerated and grafted into Christ through this washing of regeneration. [Galatians 3.]
 
 **162.** But that, when they have grown up, they lose this grace of the Holy Spirit received in Baptism by committing sins against conscience, let them attribute not to God's hidden decree but to their own malice, through which they have fallen from God's grace.[^xli-162]
 
@@ -10932,7 +10939,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 <!-- Source: canvas 595, printed p. 571 -->
 
-**165.** No less pernicious is the error flowing from this perverse opinion concerning God's hidden decree, when they affirm that, because God's gifts are without repentance, those whom God has once deemed worthy of his saving grace do not lose the Holy Spirit through sins against conscience, but God's hidden seed remains in the elect like a spark of fire in the ashes.
+**165.** No less pernicious is the error flowing from this perverse opinion concerning God's hidden decree, when they affirm that, because God's gifts are without repentance (ἀμεταμέλητα), those whom God has once deemed worthy of his saving grace do not lose the Holy Spirit through sins against conscience, but God's hidden seed remains in the elect like a spark of fire in the ashes.
 
 **166.** For David truly lost the Holy Spirit through adultery, whose grace the Lord granted him anew through Nathan's preaching of repentance.
 
@@ -10944,7 +10951,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **170.** And Christ testifies that, after an unclean spirit has been expelled, a person can become the lodging of seven worse spirits.
 
-**171.** Therefore God's gifts, as far as he is concerned, are always without repentance, since the divine nature is immutable and is not changed like man, but remains perpetually the same and consistent with itself.
+**171.** Therefore God's gifts, as far as he is concerned, are always without repentance (ἀμεταμέλητα), since the divine nature is immutable and is not changed like man, but remains perpetually the same and consistent with itself.
 
 **172.** His immutable will is that all believe the Gospel and that those who believe be saved. [Mark 16.]
 
@@ -10998,7 +11005,7 @@ Since the most august name of Christ has been preserved in the kingdom of Israel
 
 **10.** Therefore the ministry of the Gospel has been instituted and ordained, by which people are called to the acknowledgment of Christ and through which the Holy Spirit is efficacious.
 
-**11.** Therefore the error of the Schwenckfeldians must be condemned. They affirm that the Logos through his Spirit works the acknowledgment of God in believers in such a way that they judge the instruments not only unnecessary but also insulting to God; he is not efficacious through them but works the conversion of the elect without any instrument.
+**11.** Therefore the error of the Schwenckfeldians must be condemned. They affirm that the Logos (λόγος) through his Spirit works the acknowledgment of God in believers in such a way that they judge the instruments not only unnecessary but also insulting to God; he is not efficacious through them but works the conversion of the elect without any instrument.
 
 **12.** False and erroneous also is the opinion of the Jews of our age by which they promise themselves a Christ who will lead the Jewish people, dispersed throughout the whole world, back to the land promised to their fathers and compensate for the miseries of an exile of fifteen hundred years with pleasures of every kind.
 
@@ -11116,7 +11123,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **29.** In this manner Muhammad also claims his own part in the fulfillment of Paul's prophecy, in his own way.
 
-**30.** Nevertheless, the wicked man and son of perdition who is the adversary of whom the apostle speaks must not be sought in that assembly where scarcely any trace of the Christian religion remains.
+**30.** Nevertheless, the wicked man and son of perdition who is the adversary (ἀντικείμενος) of whom the apostle speaks must not be sought in that assembly where scarcely any trace of the Christian religion remains.
 
 **31.** Rather, he will exercise his dominion in God's temple, that is, in God's true Church, which is and remains Christ's Church and bride, where all things left intact <!-- Source: canvas 603, printed p. 579 --> in God's Word have been contaminated and corrupted by his opinions and tyranny.
 
@@ -11158,11 +11165,11 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **49.** With this lust for ruling confirmed in the Roman pontiff, God's temple in which he sits, that is, the Church spread far and wide, has been filled with countless errors and more than abominable idol-madness, the merit of Christ alone being obscured.
 
-**50.** And when, by a misguided imitation of the Jews, he assumed for himself the role of high priest in the Church without any evangelical authority, as with all other things, so especially he converted the instituted sacrament of Christ's most holy body and blood into a propitiatory sacrifice for the sins of the living and the dead. This world has seen no greater abomination than that.
+**50.** And when, by a misguided imitation (κακοζηλία) of the Jews, he assumed for himself the role of high priest in the Church without any evangelical authority, as with all other things, so especially he converted the instituted sacrament of Christ's most holy body and blood into a propitiatory sacrifice for the sins of the living and the dead. This world has seen no greater abomination than that.
 
 **51.** To commend it to the inexperienced multitude, he adorned it, according to Daniel's prophecy and John's Revelation, with gold, silver, purple, fine linen, pearls, and splendid things of that kind.
 
-**52.** While by this he professes to celebrate the remembrance of Christ's death, the evil spirit, the man of sin and son of perdition, has led all spectators away from confidence in Christ's death alone to confidence in their own works and merits.
+**52.** While by this he professed to celebrate the remembrance of Christ's death, the evil spirit, the man of sin and son of perdition, has led all spectators away from confidence in Christ's death alone to confidence in their own works and merits.
 
 **53.** For not the merit of Christ's work alone, but the work of the sacrificing priest, contrary to the merit of Christ's death, was commended as propitiatory for the sins of the living and the dead.
 
@@ -11198,17 +11205,17 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **68.** But although the authority of godly bishops must be diligently preserved, nevertheless no one is permitted to rule in the Church at his own discretion.
 
-**69.** But since, according to their gifts, some are subject to others in ecclesiastical office, unless this authority remains safe and sound for the ministers of the Church, no less danger must be feared from that disorder and anarchy than the Church has experienced under pontifical tyranny.
+**69.** But since, according to their gifts, some are subject to others in ecclesiastical office, unless this authority remains safe and sound for the ministers of the Church, no less danger must be feared from that disorder (ἀταξία) and anarchy (ἀναρχία) than the Church has experienced under pontifical tyranny.
 
 **70.** Therefore, just as the pontiff's arrogance and tyranny are deservedly condemned because he cast the magistrate down from his position so that he might not examine religion, so also the rashness of the magistrate must be condemned when he so subjects the Church's ministers to himself that he strips them of all authority, seizes for himself the things belonging to ecclesiastical office, and excludes the Church's ministers from all judgment and examination in ecclesiastical cases and those pertaining to ministers.
 
 **71.** We see this happen where magistrates, out of hatred for the episcopal name, arrange matters in the Church at their own discretion contrary to the Church's custom, judge ministers, and, without lawful examination, of which theologians are entirely despoiled, now reject and now receive them.
 
-**72.** But the middle way, most pleasing to God, is that by which the chief judge and chief priest—that is, the magistrate of each place, who is reckoned in the place of the Church's elders whom the primitive Church had as guardians of public discipline, and the bishop of the Church—joined together, combine their <!-- Source: canvas 608, printed p. 584 --> labors in ecclesiastical affairs, so that the remaining ministers of the Church are kept in their duty, purity of doctrine and public discipline are preserved, and ecclesiastical goods are not profaned but preserved for God's worship, the support of the Church's ministers, schools, and the poor, and public, lawful, and necessary uses.
+**72.** But the middle way, most pleasing to God, is that by which the chief judge and chief priest—that is, the magistrate of each place, who is reckoned in the place of the Church's elders whom the primitive Church had as guardians of public discipline, and the bishop of the Church—joined together, combine their <!-- Source: canvas 608, printed p. 584 --> labors in ecclesiastical affairs, so that the remaining ministers of the Church are kept in their duty, purity of doctrine and public discipline are preserved, and ecclesiastical goods are not profaned but applied to God's worship, the support of the Church's ministers, schools, and the poor, and public, lawful, and necessary uses.
 
 **73.** But by a bishop we understand not a mitred and masked creature of the Roman pontiff or Antichrist, but a godly and learned man, adorned with the remaining virtues necessary for the administration of the Church, the principal minister of the Church in each province or distinguished city, such as ecclesiastical history and the holy ecumenical councils teach existed in the primitive Church.
 
-**74.** For in this manner the magistrate, not exceeding the measure and limits of his office, will clear himself of the charge of meddling in another's oversight and the things contained under it; and the Church's ministers will be entirely freed from the suspicion of seeking dominion. For the former, because of the bishops' admonitions and inspections, will by no means dare to profane the Church's goods; and the latter, kept in their duty by the authority of the magistrate present, will not dare to establish anything at their own discretion.
+**74.** For in this manner the magistrate, not exceeding the measure and limits of his office, will clear himself of the charge of meddling in another's oversight (ἀλλοτριοεπισκοπίας) and the things contained under it; and the Church's ministers will be entirely freed from the suspicion of seeking dominion. For the former, because of the bishops' admonitions and inspections, will by no means dare to profane the Church's goods; and the latter, kept in their duty by the authority of the magistrate present, will not dare to establish anything at their own discretion.
 
 # Disputation XLIV: On the Resurrection of the Dead
 
@@ -11284,7 +11291,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **30.** Therefore also the power of Christ the man is not some intermediate power between God's and the saints', but the same divine omnipotence which Christ himself is according to the divine nature, and which according to the <!-- Source: canvas 611, printed p. 587 --> human nature he has from the personal union. This has happened to none of the saints, and in this manner this man alone is omnipotent.
 
-**31.** Whoever denies the real communion of this in Christ in the manner explained denies Christ's true ascension into heaven and his sitting at the right hand of God's power and majesty, and indeed Christ himself, who is our life and salvation.
+**31.** Whoever denies the real communion (κοινωνία) of this in Christ in the manner explained denies Christ's true ascension into heaven and his sitting at the right hand of God's power and majesty, and indeed Christ himself, who is our life and salvation.
 
 # Disputation XLV: On Calamities, the Cross, and True Consolations
 
@@ -11448,7 +11455,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **30.** If it turns out otherwise, nothing has happened beyond the nature and proper character of hope, which concerns not certain things but only possible things. [Cardinal Hosius, *On Heresies*, book 1.]
 
-**31.** But since theological hope does not put to shame, according to the apostle Paul, and rests upon faith as its substance, we know that this doctrine must be detested which commands us to doubt God's grace toward us in our prayers because of our infirmity and indisposition. [Romans 5; Hebrews 11.]
+**31.** But since theological hope does not put to shame, according to the apostle Paul, and rests upon faith as its substance (ὑποστάσει), we know that this doctrine must be detested which commands us to doubt God's grace toward us in our prayers because of our infirmity and indisposition. [Romans 5; Hebrews 11.][^xlvi-31]
+
+[^xlvi-31]: The source prints *eaque fides … nitatur*, which grammatically makes faith rest upon hope. The translation follows the apparent intended construction, with hope resting upon faith, as in XLI.7; it does not silently reproduce the printed reversal.
 
 **32.** For in the regenerate there is never such perfection of human nature or such a disposition as the divine law requires.
 
@@ -11456,9 +11465,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **34.** Therefore we must pray from faith, not only that general faith by which we believe that there is remission of sins in the Church, but also that particular faith by which each truly penitent person firmly establishes that his sins have been forgiven to him—to him—for Christ's sake, without any regard to our indisposition or infirmity.
 
-**35.** Whoever does not pray with this particular faith must know that he will not only obtain nothing but has also inflicted a most grievous insult upon God, whose promise he does not believe, looking more to his own indisposition than to God's grace and Christ's merit.
+**35.** Whoever does not pray with this particular faith must know that he will not only obtain nothing but also inflicts a most grievous insult upon God, whose promise he does not believe, looking more to his own indisposition than to God's grace and Christ's merit.
 
-**36.** Vain babbling also must be condemned, by which prayers composed in fixed words are recited not so that people may ask something from God, but so that by this work of recitation they may merit something before God.
+**36.** Vain babbling (βαττολογία) also must be condemned, by which prayers composed in fixed words are recited not so that people may ask something from God, but so that by this work of recitation they may merit something before God.
 
 **37.** Of this kind are the prayers of monks and nuns, by whom the Psalter, not understood by most of them, is chanted daily in an unknown language.
 
@@ -11504,15 +11513,15 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **57.** But greater still is the folly and impiety which teaches that images must be venerated with the same kind of worship with which the things themselves, whose images they are, are worshiped.
 
-**58.** Thus they worship the image of the Crucified with the worship of *latreia*, those of the saints with *douleia*, and that of the blessed Virgin Mary with *hyperdouleia*.
+**58.** Thus they worshiped the image of the Crucified with the worship of *latreia* (λατρεία), those of the saints with *douleia* (δουλεία), and that of the blessed Virgin Mary with *hyperdouleia* (ὑπερδουλεία).
 
-**59.** But just as the distinction between *latreia* and *douleia* is vain—
+**59.** But just as the distinction between *latreia* (λατρεία) and *douleia* (δουλεία) is vain—
 
-**60.** (For *douleia* is attributed to God no less than *latreia*, as it is written: “Ye cannot serve God and mammon.”) [Matthew 4.][^invocation-matt4]
+**60.** (For *douleia* (δουλεία) is attributed to God no less than *latreia* (λατρεία), as it is written: “Ye cannot serve God and mammon” (οὐ δύνασθε θεῷ δουλεύειν καὶ μαμμωνᾷ).) [Matthew 4.][^invocation-matt4]
 
 **61.** So also the worship of images is nothing other than idolatry and a horrible abomination in God's eyes.
 
-**62.** For although they deny that they adore statues, they are convicted of vanity by the distinctive usage of the Hebrew language. Among the Hebrews the word *tishtachaveh* (which the Latins translate “Thou shalt adore”) denotes not merely speech directed to a statue, but every honor rendered to an image in its presence, whether with uncovered head, bent knees, or prostrate body. [Exodus 20.]
+**62.** For although they deny that they adore statues, they are convicted of vanity by the distinctive usage of the Hebrew language. Among the Hebrews the word תשתחוה (*tishtachaveh*) (which the Latins translate “Thou shalt adore”) denotes not merely speech directed to a statue, but every honor rendered to an image in its presence, whether with uncovered head, bent knees, or prostrate body. [Exodus 20.]
 
 **63.** Nor is their excuse less frivolous when they say that this honor is rendered not to the image, but to the one whom the image represents.
 
@@ -11528,9 +11537,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **69.** For his prayers are ours. Since he was heard on account of his reverence, as the apostle says, let us not doubt at all that we too have our petitions, if we flee to God the Father in confidence in Christ's merit. [Hebrews 5; 1 John 4.]
 
-[^invocation-matt4]: The source cites Matthew 4; the quoted saying is Matthew 6:24. Its Greek verb, *douleuein*, supplies the connection with *douleia* in the argument.
+[^invocation-matt4]: The source cites Matthew 4; the quoted saying is Matthew 6:24. Its Greek verb, *douleuein*, supplies the connection with *douleia* (δουλεία) in the argument.
 
-[^invocation-gulia]: The source's “Gulia” and “Hypergulia” parody *douleia* and *hyperdouleia*; the author's own explanation, “folly upon folly,” follows.
+[^invocation-gulia]: The source's “Gulia” and “Hypergulia” parody *douleia* (δουλεία) and *hyperdouleia* (ὑπερδουλεία); the author's own explanation, “folly upon folly,” follows.
 
 # Disputation XLVII: On Civil Magistrates and the Dignity of Political Affairs
 
@@ -11636,7 +11645,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **49.** The other kind of vengeance departs from the divine order; we call it private. This occurs when, inflamed by anger, hatred, or our own fury, without the laws commanding it, we take up arms and serve our own resentment, not the ordinance, in putting others to death.
 
-**50.** This is no more excusable before God; rather, the atrocity of the injury is increased when some appearance of right is put forward as a pretext.
+**50.** This is less excusable before God; rather, the atrocity of the injury is increased when some appearance of right is put forward as a pretext.[^xlvii-50]
+
+[^xlvii-50]: The source prints *iuris atrocitas*, literally “the atrocity of right/law.” The translation understands *iniuriae*, “injury,” as the intended reading in this contrast between private vengeance and its pretext of right; the printed anomaly is not silently suppressed.
 
 [^magistrates-chronicles]: The source cites 2 Chronicles 20; the saying concerning God's judgment occurs in 2 Chronicles 19:6.
 
@@ -11654,7 +11665,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **55.** The same reasoning applies to ecclesiastical government, in which there are no fewer most dangerous confusions.
 
-**56.** Thus in marriage also there are many cruel husbands and parents without natural affection, neglectful of their children, although marriage nevertheless is and remains a manner of life pleasing to God.
+**56.** Thus in marriage also there are many cruel husbands and parents without natural affection (ἄστοργοι), neglectful of their children, although marriage nevertheless is and remains a manner of life pleasing to God.
 
 **57.** This confusion of all orders in the world's old age, on account of Satan's wrath, is far greater than it was.
 
@@ -11744,7 +11755,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **96.** Hence princes who allow themselves to be falsely persuaded that this concern has nothing to do with them not only err, but will also render a most severe account to God.
 
-**97.** Hence also it is understood how great is the dignity of jurists. As practitioners, from the responses of wise men and from laws enacted with exact diligence and prior deliberation, they teach concerning all the duties of magistrates, the governance of civil conduct, the defense of peace, judicial or praetorian office, severity, equity, and household management.
+**97.** Hence also it is understood how great is the dignity of jurists. As practitioners, from the responses of wise men and from laws enacted with exact diligence and prior deliberation, they teach concerning all the duties of magistrates, the governance of civil conduct, the defense of peace, judicial or praetorian office, severity, equity (ἐπιείκεια), and household management.
 
 **98.** It is also their duty to recall kings and princes, and indeed all magistrates, from unbounded desires to reverence for the laws, lest they do anything contrary to divine law and the law of nature and defend themselves by the authority of their office.
 
@@ -11754,7 +11765,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **101.** For God teaches us that in these there are justice and equality. If men sin against this equality, they should not doubt at all that they are not only unjust but also subject to a curse.
 
-**102.** And contracts continually remind us of love for our neighbor, that we should love him as ourselves and not defraud him in contracts for the sake of our own advantage.
+**102.** And perpetual contracts remind us of love for our neighbor, that we should love him as ourselves and not defraud him in contracts for the sake of our own advantage.
 
 **103.** But which contracts are just, which are to be approved, and in which that equality is preserved which the wise and just jurist judges should be effected, can be understood from the sources of legal teaching.
 
@@ -11772,15 +11783,15 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **1.** In the preceding disputations we have set forth the doctrines peculiar to the Church concerning God and eternal things, sin, the law, the Gospel, grace, justification, good works, the sacraments, the cross and afflictions of the Church, true invocation, and civil life. Now we shall dispute concerning another rank of works, which are placed far below <!-- Source: canvas 630, printed p. 606 [misprinted 706] --> the doctrine and works treated in the preceding disputations: namely, ceremonies instituted in the Church by human authority.
 
-**2.** At the outset a great distinction among them presents itself: some are useful, some have been introduced for the sake of good order, and some are altogether superstitious and ungodly.
+**2.** At the outset a great distinction among them presents itself: some are useful, some have been introduced for the sake of good order (εὐταξία), and some are altogether superstitious and ungodly.
 
 **3.** As concerns the first kind: just as in schools the hours and subjects of lessons are apportioned and there are classes of learners, so in the Church's public assemblies human nature requires some order.
 
 **4.** Thus it is necessary to determine both place and time, so that both teachers and hearers may prepare themselves for hearing God's Word and using the sacraments.
 
-**5.** And the very administration of sacred things will not lack its own order, which both the majesty of divine things and the godliness of the faithful commend.
+**5.** And the very administration of sacred things does not lack its own order, which both the majesty of divine things and the godliness of the faithful commend.
 
-**6.** But certain things have been established in the Church for the sake of good order, to serve the majesty of heavenly things and their administration. Concerning these the apostle says: “Let all things be done in order and decently.”
+**6.** But certain things have been established in the Church for the sake of good order (εὐταξία), to serve the majesty of heavenly things and their administration. Concerning these the apostle says: “Let all things be done in order and decently (εὐσχημόνως).”
 
 **7.** Besides these two kinds, a third presents itself: human traditions which are altogether ungodly and conflict with God's manifest Word.
 
@@ -11816,7 +11827,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 <!-- Source: canvas 632, printed p. 608 -->
 
-**23.** For although certain works truly are indifferent, neither commanded nor prohibited by God's law—for example, not eating meat, wearing ordinary clothing or monks' clothing—nevertheless superstition readily attaches itself to them, by which they are defiled and corrupted with depraved opinions.
+**23.** For although certain works truly are indifferent (ἀδιάφορα), neither commanded nor prohibited by God's law—for example, not eating meat, wearing ordinary clothing or monks' clothing—nevertheless superstition readily attaches itself to them, by which they are defiled and corrupted with depraved opinions.
 
 **24.** Therefore laws concerning adiaphora to which pernicious errors are attached must be opposed by teaching.
 
@@ -11824,7 +11835,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **26.** The chief error, however, is what many have taught and is still taught in the papal Church: that fasts instituted by the Church and similar exercises merit remission of sins, of guilt and punishment. This opinion conflicts with Christian faith.
 
-**27.** Following Paul's example, this error must therefore be vigorously resisted, so that the honor due to Christ alone may remain inviolate, whose obedience alone merits remission of sins for us.
+**27.** Following Paul's example, this error must therefore be vigorously resisted, so that the honor due to Christ alone may remain inviolate, whose obedience alone merited remission of sins for us.
 
 **28.** But we must diligently beware of the doctrinal snares laid by those who, even though they concede most fully that these works not commanded by God do not merit remission of sins, nevertheless count them among those works by which God is worshiped, and on that account regard them as pleasing to God.
 
@@ -11858,11 +11869,11 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **42.** And because error is fruitful, after the opinion of necessity had possessed men's minds by gradually departing from God's Word, not only were Mosaic ceremonies, which were shadows of Christ's body, introduced into sacred rites to obscure his majesty, but Christ's kingdom also was altogether transformed into a polity like that of the Jews.
 
-**43.** This itself is nothing other than the papal hierarchy, by which one man has been placed over the Church as high priest, followed by ranks of priests together with a sacrifice, instituted by human authority in misguided imitation of the Mosaic sacred rites.
+**43.** This itself is nothing other than the papal hierarchy, by which one man has been placed over the Church as high priest, followed by ranks of priests together with a sacrifice, instituted by human authority in misguided imitation (κακοζηλία) of the Mosaic sacred rites.
 
 **44.** Hence the pope, as high priest, was given power to institute ceremonies and laws prohibited and condemned by the divine commandment.
 
-**45.** Thus the power of bishops—or rather their tyranny—was gradually increased and established, by which they arrogate to themselves the power of establishing new traditions, a power condemned in the Gospel.
+**45.** Thus the power of bishops—or rather their tyranny—was gradually increased and established, by which they arrogated to themselves the power of establishing new traditions, a power condemned in the Gospel.
 
 **46.** In this way the Roman pontiffs have attempted not so much to increase divine worship as to establish and enlarge their own power.
 
@@ -11892,7 +11903,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **58.** For in this way people, led away from human traditions, learn the acts of worship more pleasing to God which are commanded in God's Word.
 
-**59.** Therefore the new papist orators must be gravely rebuked. They understand these evils, yet have nevertheless learned by marvelous sophistry to embellish human traditions and establish the errors concealed beneath them.
+**59.** Therefore the new papist orators must be gravely rebuked. They understand these evils, yet have nevertheless learned by marvelous sophistry to embellish human traditions and establish foul errors beneath them.
 
 **60.** Meanwhile, however, we by no means condemn the fact that some indifferent rites still remain in the reformed churches.
 
@@ -11904,11 +11915,11 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **64.** Therefore, apart from a case of offense, it is permissible to transgress these traditions without sin.
 
-**65.** But equitable qualifications and mitigations which do not relieve consciences are sought in vain amid so great a variety of traditions.
+**65.** But equitable qualifications (ἐπιείκειαι) and mitigations which do not relieve consciences are sought in vain amid so great a variety of traditions.
 
 **66.** Rather, the opinion of righteousness and necessity must expressly be rejected by the authority of the apostles' divine utterance.
 
-**67.** And the teaching by which the people are instructed that rites of this sort were introduced for good order is sufficient.
+**67.** And the teaching by which the people are instructed that rites of this sort were introduced for good order (εὐταξία) is sufficient.
 
 **68.** And we say that insolent people sin who transgress such rites in the reformed churches with offense.
 
@@ -12030,7 +12041,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **44.** First, through the blood of Christ, God's Son, he taught us to recognize the magnitude of his wrath, how horribly he is angry at sin, which could be expiated by the death and blood of no man, however holy, but only of God's Son.
 
-**45.** Hence also the perfection of his righteousness is seen, because he willed that there should be room for his mercy and forgiveness only through the intervention of so great a ransom.
+**45.** Hence also the perfection of his righteousness is seen, because he willed that there should be room for his mercy and forgiveness only through the intervention of so great a ransom (λύτρον).
 
 **46.** Then he declared his righteousness in the same Christ, because outside him he will regard or reckon no one as righteous.
 
@@ -12044,13 +12055,13 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **51.** But when he says that man is justified before God through faith in Christ, according to Hebrew usage the word “to be justified” means to be pronounced righteous and absolved from sins on account of the imputation of another's righteousness.
 
-**52.** For it is a forensic word taken from civil judgments, known and customary in the prophets and Holy Scripture. “Woe,” says the prophet, “unto thee that justifiest the wicked for reward.” Likewise Solomon: “He that justifieth the wicked, and he that condemneth the just, even they both are abomination to God.” [Isaiah 5; Proverbs 17.]
+**52.** For it is a forensic word taken from civil judgments, known and customary in the prophets and Holy Scripture. “Woe,” says the prophet, “unto you that justify the wicked for reward.” Likewise Solomon: “He that justifieth the wicked, and he that condemneth the just, even they both are abomination to God.” [Isaiah 5; Proverbs 17.]
 
 **53.** But by this doctrine of justification by faith neither the law itself nor its use is abolished; rather, it is confirmed.
 
 **54.** For because God was unwilling to forgive sinners unless satisfaction were first made to the law, by this very fact the law is shown to be good and holy.
 
-**55.** Furthermore, we are justified and sanctified by Christ's blood for this end, that we may live according to the divine law, which is the norm of our thoughts, words, and deeds, since in this life we receive only the firstfruits of the Spirit, until in the other life we receive the tithes and possess eternal righteousness. [Daniel 9.][^romans-synopsis-tithes]
+**55.** Furthermore, we are justified and sanctified by Christ's blood for this end, that we may live according to the divine law, which is the norm of our thoughts, words, and deeds, since in this life we have received only the firstfruits of the Spirit, until in the other life we receive the tithes and possess eternal righteousness. [Daniel 9.][^romans-synopsis-tithes]
 
 <!-- Source: canvas 641, printed p. 617 -->
 
@@ -12158,7 +12169,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **105.** For it does not follow that, just as death is the wages and reward of sin, so eternal life is the reward or wages of the righteousness of our works.
 
-**106.** For the wages of sin is indeed death, which according to the righteousness of the law is owed to all sinners as a reward; but eternal life, says the apostle, is *charisma*, grace or a free gift in Christ Jesus our Lord.
+**106.** For the wages of sin is indeed death, which according to the righteousness of the law is owed to all sinners as a reward; but eternal life, says the apostle, is χάρισμα (*charisma*), grace or a free gift in Christ Jesus our Lord.
 
 **107.** Therefore, just as a woman is free when her husband has died and may marry whom she wishes, so those who have been delivered through Christ from the law's tyranny and curse and have married Christ are bound to order their thoughts, words, and all the ways of their life according to his will as their husband. [Chapter 7.]
 
@@ -12220,7 +12231,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **135.** Rather, it is attributed to the entire person, because truly the Son of God in the assumed human nature, that is, Christ, God and man, accomplished this.
 
-**136.** Therefore the Zwinglian *alloeosis* must be condemned. Through an invented exchange of names and a verbal communication of attributes, it teaches that by “Son of God” we should understand the human nature when it is said: “The Son of God died for us,” that is, “The human nature died for us.”
+**136.** Therefore the Zwinglian ἀλλοίωσις (*alloeosis*) must be condemned. Through an invented exchange of names and a verbal communication of attributes, it teaches that by “Son of God” we should understand the human nature when it is said: “The Son of God died for us,” that is, “The human nature died for us.”
 
 **137.** For unless in suffering and death the Son of God is thus truly said to have suffered and died, according to the express words of the Apostles' Creed, we have been neither redeemed nor justified.
 
@@ -12298,7 +12309,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **173.** This is the sum of the doctrine of the apostolic, catholic, and ancient Roman primitive faith, planted by the apostles themselves, concerning the justification of sinful man before God. Whoever rests in it will be saved; but whoever teaches the contrary and perseveres in it is, according to the apostle's severe admonition, anathema.
 
-**174.** With this justifying faith love is joined as though by a marriage bond, from which all the duties and works of love proceed. [Chapter 12.]
+**174.** With this justifying faith love is joined as though by a marriage bond, from both of which all the duties and works of love proceed. [Chapter 12.]
 
 **175.** This faith makes the bodies of the faithful a living sacrifice, holy, acceptable to God, the reasonable worship of God.
 
@@ -12382,11 +12393,13 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **9.** The sacraments do not benefit transgressors of the divine will unless they are reconciled to it. In this respect, from the work performed, with regard to the user, they not only do not relieve guilt, but even increase it, terrify, and condemn.
 
-**10.** Although Jews and Gentiles are equal in this—divisions in which the entire human race is comprehended—nevertheless they differ greatly in that God's oracles were entrusted to the Jews. From them the Gentiles ought to have sought a fuller knowledge of God and joined themselves to this people, who were known to them at all times.
+**10.** Although Jews and Gentiles are equal in this—divisions in which the entire human race is comprehended—nevertheless they differ greatly in that God's oracles were entrusted to the Jews. From them the Gentiles ought to have sought a fuller knowledge of God and joined themselves to this people, to whom God was known at all times.[^l-10]
+
+[^l-10]: In the compressed phrase *quibus omnibus temporibus notus fuit*, the translation takes God as the implied subject and the Jews as the antecedent of *quibus*.
 
 **11.** Since, therefore, all have sinned and fall short of God's glory, the apostle rightly concludes from the most firm testimonies of Holy Scripture, that is, the Old Testament, that those to be saved are justified freely through God's grace and through the redemption which is in Jesus Christ. God set him forth as reconciler, through faith, with the intervention of his blood, to show his righteousness for the remission of past sins, that he might be just and the justifier of him who is of faith in Jesus.
 
-**12.** Against this Pauline assertion, as against very many others, that adversary, the Roman pontiff, through the sworn fathers of his petty council, without any regard for the apostle's express words, the analogy of the whole faith, or finally the foundation of Christian religion, affirmed the contrary in his decrees: “If anyone,” he says, “shall say that men are justified either by the imputation of Christ's righteousness alone or by remission of sins alone, to the exclusion of grace and love which is poured forth in their hearts through the Holy Spirit and inheres in them; or even that the grace by which we are justified is only God's favor, let him be anathema.” [Session 6, canon 11.]
+**12.** Against this Pauline assertion, as against very many others, that adversary (ἀντικείμενος), the Roman pontiff, through the sworn fathers of his petty council, without any regard for the apostle's express words, the analogy of the whole faith, or finally the foundation of Christian religion, affirmed the contrary in his decrees: “If anyone,” he says, “shall say that men are justified either by the imputation of Christ's righteousness alone or by remission of sins alone, to the exclusion of grace and love which is poured forth in their hearts through the Holy Spirit and inheres in them; or even that the grace by which we are justified is only God's favor, let him be anathema.” [Session 6, canon 11.]
 
 And again: “If anyone shall say that man is absolved from sins and justified because he certainly believes himself absolved and justified; or that no one is truly justified unless he believes himself justified, and that by this faith alone absolution and justification are accomplished, let him be anathema.” [Session 6, canon 14.]
 
@@ -12396,7 +12409,7 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 1. Through works by which a man is prepared to obtain the grace of justification. [Session 6, canon 9.]
 2. Through infused and inherent love and grace of the Holy Spirit. [Canon 11.]
-3. Through the propitiatory sacrifice of the Mass. [Session 22, canon 2.]
+3. Through the propitiatory sacrifice of the Mass. [Session 22, canon 3.]
 4. By the good works of the regenerate: fasting, prayer, almsgiving. [Session 6, canon 24.]
 5. By canonical satisfactions. [Session 14, canon 14.]
 6. By the suffrages of the living for the dead.
@@ -12412,7 +12425,7 @@ Yet they impiously affirm that by all these ways nothing is detracted from God's
 
 **14.** This doctrine concerning the righteousness of faith is by far the most ancient of all. Through it not only Abraham and David, but all the saints at all times, beginning with our first parents Adam and Eve, were pleasing and acceptable to God.
 
-**15.** The sacraments of the Old Testament, circumcision and sacrifices, were seals of this righteousness, just as Baptism and the Lord's Supper are in the New Testament.
+**15.** The sacraments of the Old Testament, circumcision and sacrifices, were seals (σφραγῖδες) of this righteousness, just as Baptism and the Lord's Supper are in the New Testament.
 
 **16.** From this it is established that the sacraments do not benefit by the work performed without the faith of those receiving them. And just as many circumcised in the flesh were not Jews, so many baptized persons are said to be in the body of the Church like ulcers and corrupt humors, on account of their outward profession of faith, of whose power they have nothing in their heart.
 
@@ -12460,13 +12473,13 @@ Yet they impiously affirm that by all these ways nothing is detracted from God's
 
 **35.** Since, therefore, believers have received so great a benefit from God, they are in turn bound as debtors chiefly to two things. One is that henceforth they live no longer according to the flesh's desires, but according to the Holy Spirit's direction. The other is that they patiently bear afflictions sent by God's good will, through which he reminds us of sin's magnitude, tames the flesh, and prepares us to enter the kingdom of heaven. With its perpetual glory the afflictions of the present and most brief time can in no way be compared.
 
-**36.** But as is the firmness of faith, so also is the certainty of hope. Therefore we who have received the firstfruits of the Spirit certainly and undoubtedly expect also the tithes of the heavenly kingdom.[^romans-summary-tithes]
+**36.** But as is the firmness of faith, so also is the certainty of hope. Therefore we who receive the firstfruits of the Spirit certainly and undoubtedly expect also the tithes of the heavenly kingdom.[^romans-summary-tithes]
 
-**37.** For the most certain substance of this hope is faith: not merely knowledge of history, but also most certain and firm confidence, by which we believe ourselves elected in Christ to eternal happiness, just as we have been called through the preaching of the Gospel, so that, justified through faith in Christ, we may become partakers of eternal glory.
+**37.** For the substance (ὑπόστασις) of this most certain hope is faith: not merely knowledge of history, but also most certain and firm confidence, by which we believe ourselves elected in Christ to eternal happiness, just as we have been called through the preaching of the Gospel, so that, justified through faith in Christ, we may become partakers of eternal glory.
 
 **38.** And this certainty in God's children is so great, the Holy Spirit inwardly strengthening their hearts, that they are persuaded that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, nor height, nor depth, nor any other creature can separate them from God's love which is in Christ Jesus our Lord.
 
-**39.** The fathers of the Council of Trent have attempted not only to undermine this full assurance of faith and certainty of Christian hope, but also openly condemned it under the thunderbolt of anathema in the following canons, whose words sound thus: “If anyone shall say that for every man to obtain remission of sins it is necessary that he believe certainly, without any hesitation arising from his own infirmity and indisposition, that his sins have been forgiven him, let him be anathema.” [Session 6, canon 13.]
+**39.** The fathers of the Council of Trent have attempted not only to undermine this full assurance (πληροφορία) of faith and certainty of Christian hope, but also openly condemned it under the thunderbolt of anathema in the following canons, whose words sound thus: “If anyone shall say that for every man to obtain remission of sins it is necessary that he believe certainly, without any hesitation arising from his own infirmity and indisposition, that his sins have been forgiven him, let him be anathema.” [Session 6, canon 13.]
 
 And again: “If anyone shall say that man is absolved from sins and justified because he certainly believes himself absolved and justified; or that no one is truly justified, and that by this faith alone absolution and justification are accomplished, let him be anathema.” [Canon 14.][^romans-summary-trent39]
 
@@ -12494,13 +12507,13 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 **50.** God seals this grace of election in believers through the Spirit of adoption, according to that saying: “As many as are led by the Spirit of God, they are the sons of God.” Therefore they are confirmed not by human conjecture but by the living and true testimony of the Holy Spirit.
 
-**51.** But that the ungodly are condemned: the cause of this condemnation is not some hidden decree of the divine majesty, but men's impiety and unbelief, by which they do not seek God's grace and cruelly persecute it in others. These the Lord will cast away by a most righteous judgment.
+**51.** But that the ungodly are condemned: the cause of this condemnation is not some hidden decree of the divine majesty, but men's impiety and unbelief, by which they do not seek God's grace and cruelly persecute it in others. These the Lord has cast away by a most righteous judgment.
 
 **52.** Therefore those do not attain the holy apostle's meaning and depart utterly, as the saying goes, from the truth, who falsely affirm, with the greatest insult to God and loss of consolation for the godly, that vessels of wrath are prepared by God.
 
 **53.** For by nature we are all vessels of wrath, prepared thus not by God but by the fault of our first parents—or rather corrupted. Therefore the apostle says that God bears vessels of wrath with great longsuffering, not that he made them such; they were fitted for destruction by themselves, not by God.
 
-**54.** Therefore the statement must be detested which some do not fear to affirm: that those who say vessels of wrath are fitted by themselves speak no less absurdly than one who said that some vessel is fashioned not by a potter but by itself.
+**54.** Therefore the statement must be detested which some do not fear to affirm: that those who say vessels of wrath are fitted (καταρτίζεσθαι) by themselves speak no less absurdly than one who said that some vessel is fashioned not by a potter but by itself.
 
 **55.** For clay, devoid of form, honor, and dishonor, is shaped at the potter's discretion and cannot change itself. But man in the beginning had the principle of both in himself, namely the will, by which he could deform himself.
 
@@ -12554,7 +12567,7 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 **76.** The sacrifices of the New Testament which can be offered to God by believers are most pleasing: those truly faithful to Christ are a living sacrifice, holy, acceptable to God, reasonable worship, who do not conform themselves to the pattern of this age but are transformed by the renewing of their mind according to God's good pleasure.
 
-**77.** For there was, is, and will be only one propitiatory sacrifice for <!-- Source: canvas 663, printed p. 639 --> the sins of the living and the dead: not indeed that crime of the Mass which the oft-mentioned council attempts to thrust upon us as sufficient for the living and the departed, for sins, punishments, satisfactions, and other necessities, but Christ's suffering and death. The sacrifices in the Old Testament were types and figures of it, and in the New the Eucharist is its memorial. And just as in the New Testament there is only one propitiatory sacrifice, so also there is only one priest according to the order of Melchizedek, having no successor in the priesthood, but ministers, stewards of the mysteries of the kingdom, apostles, pastors, teachers. [Session 22, canon 3.]
+**77.** For there was, is, and will be only one propitiatory sacrifice for <!-- Source: canvas 663, printed p. 639 --> the sins of the living and the dead: not indeed that crime of the Mass which the oft-mentioned council attempts to thrust upon us as sufficient for the living and the departed, for sins, punishments, satisfactions, and other necessities, but Christ's suffering and death. The sacrifices in the Old Testament were types and figures of it, and in the New the Eucharist is its memorial (μνημόσυνον). And just as in the New Testament there is only one propitiatory sacrifice, so also there is only one priest according to the order of Melchizedek, having no successor in the priesthood, but ministers, stewards of the mysteries of the kingdom, apostles, pastors, teachers. [Session 22, canon 3.]
 
 **78.** From this it follows that the papist sacrificing priests who are hired to offer for the sins of the living and the dead are not Christ's servants but the devil's ministers, insulting and blasphemous toward both Christ's priesthood and his sole and most perfect sacrifice. They detract from its merit by their invented offering and substitute their own work in its place.
 
@@ -12576,7 +12589,7 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 **86.** Among the other differences between the New and Old Testaments, this is not the least: in the New, salvation is nearer to us, the Redeemer having been bestowed, than in the Old, where the Son of Man was only foreshadowed through the Mosaic sacred rites. Now, truly placed at the right hand of God the Father almighty, the redemption of the human race having been accomplished, he governs and administers all things most fully.
 
-**87.** We must not dispute with minute precision with those weak in faith, much less quarrel with them, but bear their weakness until, instructed in a spirit of gentleness and with simple speech, they themselves recognize and lay it aside. [Romans 14.]
+**87.** We must not dispute with minute precision (ἀκριβῶς) with those weak in faith, much less quarrel with them, but bear their weakness until, instructed in a spirit of gentleness and with simple speech, they themselves recognize and lay it aside. [Romans 14.]
 
 **88.** The apostle has condemned the opinion concerning a good intention, as they call it, by which, without God's express Word, with a hesitating conscience, God is vainly worshiped by works devised by men.
 
