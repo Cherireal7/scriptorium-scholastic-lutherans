@@ -10155,7 +10155,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **21.** The same custom was retained also in Cyprian's time. As he reports, a bishop was substituted in the deceased man's place when he was elected by the vote of all the people. [Cyprian, book 1, epistle 5.]
 
-**22.** For the people, obeying the Lord's precepts and fearing God, ought—as the same Cyprian affirms—to separate themselves from a sinful ruler and not mingle themselves with the sacrifices of a sacrilegious priest, since they themselves especially have the power either to elect priests or to reject the unworthy. [The same, epistle 4.]
+**22.** For the people, obeying the Lord's precepts and fearing God, ought—as the same Cyprian affirms—to separate themselves from a sinful ruler and not mingle themselves with the sacrifices of a sacrilegious priest, since they themselves especially have the power either to elect priests or to reject the unworthy. [The same, epistle 4.][^xxxix-cyprian]
+
+[^xxxix-cyprian]: The passage is Cyprian, Letter 67.3 (Latin text in Gwatkin, *Selections from Early Christian Writers*, selection 58: https://www.katapi.org.uk/EarlyWriters/EarlyCWritersBySel.php?No=58). Andreae’s excerpt omits *dignos*, “worthy,” before “priests”; this translation follows his printed excerpt. The historical book-and-letter numbering is retained.
 
 **23.** But since the inexperienced multitude, because of weakness of judgment and because it sometimes indulged its passions too much, elected now one man and now another, and sometimes men exceedingly inexperienced and wholly unsuitable for this exalted office, the election passed to the magistrate of each place, who represents all the people in other civil matters also, by the authority entrusted to him.
 
@@ -10173,7 +10175,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **30.** Nevertheless, following apostolic doctrine, we recognize as necessary [only] those orders which the apostolic writings commend to us, namely presbyters, teachers, and pastors.[^xxxix-30]
 
-[^xxxix-30]: The printed construction begins *Non tamen* but supplies no corresponding *nisi*. “Only” supplies the restriction required by the ensuing list and argument; the defective syntax requires collation.
+[^xxxix-30]: The scan confirms *Non tamen* without a corresponding *nisi*. “Only” supplies the restriction required by the ensuing list and argument; the defective printed construction is not reproduced literally.
 
 **31.** For as regards deacons, we read that they presided not chiefly over doctrine or the administration of the sacraments, but over the distribution of the Church's goods.
 
@@ -10253,7 +10255,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **68.** Although the ecclesiastical ministry is worthy of all honor and reverence, as the apostle admonishes that those who rule well in word and doctrine are worthy of double honor, [1 Timothy 5.][^xxxix-68]
 
-[^xxxix-68]: The marginal reference appears as “1. Tim. 15.” The cited passage is 1 Timothy 5:17.
+[^xxxix-68]: The scan confirms the printed marginal reference “1. Tim. 15.” The cited passage is 1 Timothy 5:17.
 
 **69.** Nevertheless it must not be numbered among the sacraments, which seal the promises of the Gospel equally to all the godly.
 
