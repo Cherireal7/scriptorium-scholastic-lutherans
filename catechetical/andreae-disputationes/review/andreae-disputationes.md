@@ -6208,3 +6208,371 @@ To him, together with the Father and the Holy Spirit, be praise, honor, and glor
 [^another-original-93]: Printed “91”; the sequential number 93 is restored.
 
 [^another-original-96]: The source reads *non decimas*, “not the tithes.” This unusual contrast is retained for source collation rather than replaced with an inferred expression such as “not the fullness.”
+
+# Letter to Achatius Hohenfelder
+
+<!-- Source: canvas 394, printed p. 370 -->
+
+To the magnificent gentleman, most distinguished in nobility of birth, virtue, learning, prudence, and authority, Lord Achatius Hohenfelder, lord in Achtersam and Almeck, etc., his lord: Jakob Andreae, Doctor, sends greetings.[^hohenfelder-places]
+
+How dear to your heart is the sincere and uncorrupted doctrine of the Gospel, most noble and excellent sir, you have made known to all by very many outstanding proofs. For after that most pestilential breed of false teachers called Flacians had begun, by God's permission, to disturb certain churches in Upper Austria which had been godly and rightly established even among you, you resisted their most wicked endeavors by lawful means, as far as could be done, to the utmost of your ability, together with other lords and nobles who think rightly and godly concerning religion.
+
+Although it is the duty of a godly and Christian magistrate to oppose them by the authority of his office and not grant them a place for teaching, nevertheless, in your wisdom you rightly judged that the most effective and best remedy is to set over the Church, as its guardians, sincere and learned teachers armed against them with an accurate, true, proper, and wholly uncorrupted exposition of Holy Scripture, through whom they may be driven most effectually and suitably from God's sheepfold.
+
+For however much a godly magistrate acts toward them with the greatest clemency and without cruelty, he nevertheless cannot prevent the expelled false teachers, on the one hand, from accusing him of persecution unworthy of a Christian magistrate, or some of the unlearned common people, on the other, from being moved by misplaced compassion and silently thinking within themselves that these men are being wronged.
+
+Therefore, since the readiest way of overcoming and driving away false and perverse teachers is to demonstrate their errors from the Lord's Word and refute them solidly, in your outstanding piety you have diligently labored to have such pastors set over your churches as are able to exhort by sound doctrine and convince the gainsayer.
+
+For this reason, when the renowned church at Linz had lost its faithful minister, you not only diligently considered a suitable successor together with the other excellent men appointed for this purpose, but, not at all deterred by the distance and hardships of the journey, <!-- Source: canvas 395, printed p. 371 --> you yourself did not refuse to bring the most accomplished Master Thomas Spindler, son-in-law of Lord Johann Brenz of godly memory, a man who had deserved exceedingly well of God's Church, together with his wife and children. You rendered them such services of true piety and kindness that, now that Spindler rests in the Lord, they are everywhere proclaimed not only by his surviving wife and children but by the whole family and kin of Brenz. You ought not in the least to doubt that you will have a most generous and beneficent rewarder in heaven, where your reward is laid up.
+
+Since, therefore, Master Eberhard Bidenbach the younger, son of the most distinguished Lord Doctor Eberhard, Abbot of Bebenhausen, whom you had seen with his father at Bebenhausen, had decided to travel down into Austria to see the churches, it seemed good to give him this public testimony, so that he might not be wholly among strangers. By it he would not only become better known to you, but you too might have grounds to commend him to others, so that he may experience their favor and goodwill also. For I can truly testify concerning him that, not only following the example of his father, a most excellent man, but of his own accord, disposition, and will—with the Lord's Spirit doubtless impelling him—he chose for himself the study of sacred theology. In this he has not only made happy progress under the Holy Spirit's guidance, but has joined to singular application and diligence a piety accompanied by modesty and innocence of life. And lest anyone suppose this testimony purchased by favor, he has publicly given in our school outstanding proofs of his progress in the study of Holy Scripture and of the gifts with which the Lord has adorned him. For in the controversy concerning the most difficult doctrine of all, which in our time greatly exercises God's Church—namely, concerning the person and two natures in Christ, and likewise concerning the Lord's Supper—he served as respondent in a public disputation for two whole days, with the praise and approval of the doctors, his teachers, and the hearers in our university.
+
+Likewise, he resolved publicly to undertake the defense, with the same skill as before, of our churches' confession concerning original sin—which is the Holy Spirit's doctrine—against the manifold errors of the Flacians.
+
+For although they continually seek new colors with which they attempt to paint their gross and palpable errors and force them upon unlearned men, nevertheless what St. Paul wrote concerning the heretics of his age is fulfilled in them from day to day: that at length their folly becomes manifest to all. [2 Timothy 3.]
+
+Since, therefore, this excellent young man is wholly free and exempt from those errors and abhors with all his heart every perverse and fanatical opinion, <!-- Source: canvas 396, printed p. 372 --> I trust that he will be commended to you also, not only on account of his father, a most excellent man, but also on account of his own virtues. This I wished to ask of you and other good men in this brief letter. Fare well and prosper.
+
+Tübingen, August 22, 1586.
+
+[^hohenfelder-places]: The printed place names are transcribed provisionally as *Achtersam* and *Almeck*; their historical spellings require bibliographical collation.
+
+# Disputation XX: Another Disputation on Original Sin
+
+1586\. Respondent: Master Eberhard Bidenbach of Bebenhausen.
+
+**1.** In our age there are chiefly three kinds of men who grievously disturb the churches professing the Augsburg Confession: Jesuits, Calvinists, and Flacians.
+
+**2.** For although there are more sects, they are easily comprehended under these, from which they have in part sprung and with which they in part openly agree. Among their number are the Antitrinitarians, the new Arians, the Schwenckfeldians, and the Anabaptists, subdivided into very many sects.
+
+**3.** For error is fruitful and continually begets new errors.
+
+**4.** Although Satan draws their heads in different directions, and they disagree among themselves and contend fiercely, nevertheless, like Samson's foxes, they are joined by their tails and united with one mind to disturb the true Church. [Judges 15.]
+
+**5.** It has seemed good to warn the studious youth anew against the Flacians' most pernicious and blasphemous error chiefly for this reason: that new hearers continually come to us, and not a few from our school are called to those places where that filthy flood still prevails to the loss of very many souls and grievously disturbs well-established churches.
+
+**6.** Its author fell into this error, by God's permission, through his zeal for wrangling and contention.
+
+**7.** Nor do we judge that errors should be mixed together which not only have different authors but also differ from one another in reality.
+
+**8.** For the Manichaeans worshiped two unbegotten gods, natural in themselves and eternal, one opposed to the other: the one good, whom they called light, and the other evil, whom they named darkness. They asserted that man's soul was a part of the former and his body a part of the latter.
+
+**9.** Since Flacius cries out that he has nothing in common with these monstrous errors, inasmuch as he taught one eternal God, the principle and author of all good and evil things as regards substance, and complains that he is unjustly burdened with <!-- Source: canvas 397, printed p. 373 --> these heretics' name, we readily acknowledge in him a new heresy. From him his disciples and the defenders and propagators of this error are deservedly called Flacians.
+
+**10.** For although in previous years sincere teachers of the churches were also burdened with this name when they opposed and resisted secret Calvinists and the patrons of certain other papal errors—the Calvinists lurking everywhere having attempted in this way to make them hateful to many—nevertheless this author's manifest error concerning original sin, which he obstinately attempted to defend, has easily freed from that disgrace all who by no means assent to this error.
+
+**11.** Flacius's error or heresy is this: original sin is not something inhering in man's nature after the fall, but man's very substance, so that in the unregenerate no distinction is to be admitted between man and original sin. Rather, without any distinction, man himself—that is, his substance, nature, and essence—is original sin. This error or heresy is new, never previously heard in God's Church, and therefore must be designated and condemned by the name *Flacianism*, from Flacius Illyricus, as its particular champion, just as Arianism was introduced by Arius. [*Orthodox Confession*, fols. 326, 330, 313; also in the dedicatory epistle, a.7.6.3.][^xx-11]
+
+**12.** For although the greatness of original sin can neither be sufficiently understood nor explained, nevertheless it is not so great as to remove the distinction between God's works and the Devil's and confuse them.
+
+**13.** For after the fall man remained God's work. God not only acknowledged him, however corrupted, as his creature, but also loved us, although we were his enemies. [John 3; Romans 5; 1 John 4.]
+
+**14.** Thus the posterity propagated from our first parents, however corrupted in soul and body and in all inward and outward powers, was not altogether rejected by God. Rather, from God's infinite love and mercy, although all alike were by nature children of wrath, it received the promise concerning the woman's seed who would crush the serpent's head and redeem the human race. [Ephesians 2; Genesis 3; Psalm 130.]
+
+**15.** Therefore, although man lost God's image, in which he was created in the beginning, nevertheless he remained God's creature and work.
+
+**16.** Thus after the fall not only the accidents in man were corrupted, but man's substance itself also—yet not *according to substance*.
+
+**17.** For corruption according to substance is the abolition of the substance itself, by which the thing no longer exists.
+
+<!-- Source: canvas 398, printed p. 374 -->
+
+**18.** But the corruption of man's substance according to accident takes place in this way: the substance itself is not utterly abolished; rather, while it remains, nothing sound that has survived the fall is found in all man's powers, according to that saying of Paul: “I know that in me (that is, in my flesh,) dwelleth no good thing.” [Romans 7.]
+
+**19.** Thus, although in spiritual matters man's mind is utterly blind and his will turned away from God and hostile to him, and consequently they are spiritually dead, nevertheless the substance of reason and will, which are essential powers of the soul, as also the senses, have not been utterly abolished, nor has a new substance been created by the Devil.
+
+**20.** Therefore these are not merely monstrous doctrines but also impious and blasphemous against God, when Flacius Illyricus, removing and denying the distinction between human nature and original sin in unregenerate men, writes: “Original sin is the soul itself, the heart itself”; “Original sin is man's new substance, the former having been destroyed”; “Sin is the essential form of the old individual”; “Original sin is the chief part of the soul, but an evil part”; “Original sin is the chief part of the heart”; “Original sin is not an accident or accidental corruption, nor can it be separated from the substance.” All these things openly and manifestly conflict not only with Holy Scripture but also with the orthodox consensus of the whole ancient Church. [*Orthodox Confession*, fol. 318; second part of the *Key to Scripture*, fol. 488; in the booklet *Know Thyself*, p. 91; dedicatory epistle, 3.7.8.2; *Confession*, fol. 20 and following, up to 305.][^xx-20]
+
+**21.** It is an error so gross and manifest that it cannot be defended not only theologically but even philosophically, whence the terms *substance* and *accident* are taken.
+
+**22.** For since, according to the philosophers, every substance created by God subsists of itself, not needing another in order to exist, whereas original sin neither subsists nor can subsist of itself, it is manifest to all that original sin can neither be called nor be a substance.
+
+**23.** But that is and is called an accident which is neither the substance nor a part of a thing's substance, but can be present in or absent from the substance without its corruption, that is, without its substantial abolition.
+
+**24.** Therefore it is manifest that the name *accident*, and the thing itself signified by this name, apply to original sin.
+
+**25.** For Adam, who existed before the fall, before his nature had been corrupted by sin, remained the numerically same Adam after the fall also, as regards substance.
+
+<!-- Source: canvas 399, printed p. 375 -->
+
+**26.** In the same way, the numerically same Adam, and no other, will rise again on the last day after he has laid aside original sin.
+
+**27.** From this it follows that this doctrine of the Flacians concerning original sin must be rejected from the schools as manifestly absurd. In it, through the confusion and corruption of the terms and definitions of an art or discipline, things otherwise manifest and clear are miserably entangled and obscured.
+
+**28.** In the theological school this doctrine is both intolerable, since by it almost all parts of Christian doctrine are corrupted and utterly overturned, and horribly blasphemous against God.
+
+**29.** For since it was not the Devil but God who not only created Adam from the dust of the earth and Eve from Adam's rib but also still creates the souls and bodies of individual men through natural propagation, if no distinction is admitted between propagated human nature and original sin, but they are simply the same thing, it is manifest that either God is made the author of sin or the Devil the creator of all men begotten and propagated from Adam and Eve.
+
+**30.** Either of these is not only absurd but also manifestly impious and blasphemous.
+
+**31.** For sin conflicts with God's nature; God never willed it, does not will it, and never will will it. [Psalm 5.]
+
+**32.** The Devil also is the creator of no substance, but only the corrupter and disfigurer of substances and things created by God.
+
+**33.** Therefore whatever Flacius brings forward from Scripture to establish his heresy consists of mere deceptions, by which the Holy Spirit's words are openly dragged into a foreign sense and falsely accommodated to this error.
+
+**34.** Even those moderately instructed can very easily detect this, provided only that the true and genuine sense of the testimonies of Holy Scripture is carefully observed.
+
+**35.** Therefore, when the Apostle says, *hamartia estin anomia*, “sin is lawlessness,” he by no means says that human nature corrupted by original defect is *lawlessness*. Rather, all Holy Scripture testifies that it merely suffers from lawlessness, on account of which alone it is also accused and condemned by God and his law. [1 John 2.][^xx-35]
+
+**36.** For although human nature conflicts with God's law, nevertheless it <!-- Source: canvas 400, printed p. 376 --> and its Creator, considered simply, are opposed neither contrarily nor contradictorily, but only relatively, as creature and Creator.
+
+**37.** But because lawlessness rules in all its parts and powers, man is opposed to God and his law as contrary to God and conflicts with him, not simply insofar as he is God's creature, but because of the lawlessness existing in nature, and thus in a qualified sense, according to that saying of the Apostle: “I find another law in my members, warring against the law of my mind.” [Romans 7.]
+
+**38.** Thus human nature propagated from sinful parents is said to be hostile to God, but not to be enmity. For to be hostile to God is one thing, and to be enmity itself another.
+
+**39.** For the latter signifies the defect itself, whereas the former signifies the person suffering from the defect. In this way the person is distinguished and differentiated from the defect.
+
+**40.** Nor does St. Paul call unbelievers darkness and believers light simply and without qualification when he says: “Ye were sometimes darkness, but now are ye light in the Lord.” [Ephesians 5.]
+
+**41.** For just as he understands the former as blind or blinded, so he wished to call the latter enlightened through the true light, which is Christ himself. As Christ explains: “Light is come into the world, and the world loved darkness rather than light.” [John 8; John 3.][^xx-41]
+
+**42.** Thus Jeremiah says that Judah's sin is written with an iron pen in their heart, so that he marks a distinction between sin and the heart, since the heart is one thing and what is written in the heart another. [Jeremiah 17.]
+
+**43.** In the same manner the Epistle to the Hebrews calls sin *euperistaton hamartian*, sin surrounding us or clinging most tenaciously to us; it does not call man himself sin. And Paul says to the Romans: “I find by the law that, when I would do good, evil is attached to me.” [Hebrews 12; Romans 7.][^xx-43]
+
+**44.** And all Holy Scripture testifies that God hates sin. “Thou art not a God that hath pleasure in wickedness,” says the Psalmist. But he loved men, according to these sayings: “God so loved the world,” that is, the whole human race; “When we were enemies, we were reconciled.” Again: “Herein is the love of God, not that we loved him, but that he loved us.” [Psalm 5; John 3; Romans 7; 1 John 4.][^xx-44]
+
+**45.** For although we were by no means worthy of God's love, since we were his enemies, nevertheless he did not altogether reject us as his creature and work, but loved us in his beloved Son, for whose sake he pronounced us worthy of love. [Romans 5; Ephesians 1.]
+
+[^xx-11]: The compact marginal references, including “313” and the epistle's signature sequence, are provisional transcriptions requiring collation with Flacius's editions.
+
+[^xx-20]: The crowded marginal bibliography is retained provisionally. In particular the dedicatory-epistle signatures and the final folio sequence require collation with the cited editions.
+
+[^xx-35]: The source prints “1 John 2”; the quoted Greek is 1 John 3:4.
+
+[^xx-41]: The source says “the world loved darkness,” rather than John 3:19's “men loved darkness.”
+
+[^xx-43]: The wording of the Romans quotation follows the printed Latin, including “by the law” and “attached to me.”
+
+[^xx-44]: The source prints “Romans 7” beside language from Romans 5:10. Its wording “Herein is the love of God” is likewise retained.
+
+<!-- Source: canvas 401, printed p. 377 -->
+
+**46.** Although the Lord does not abandon his work in the propagation and preservation of the human race because of nature's corruption, nevertheless God is neither the author nor the patron of sin, which is from the Devil. [John 8.]
+
+**47.** Thus through Christ and in Christ God redeemed sinful men from their sins; he did not redeem sin itself.
+
+**48.** And elect men will rise again to eternal life, not others but the same who were sinners and died, freed from all sins; but sin itself, or the defect inhering in nature, will not rise again.
+
+**49.** For although the body which was sown a natural body will rise a spiritual body, nevertheless, just as not another soul but the numerically same soul is joined to its own proper body, so the body also will be numerically the same in respect of its substance, although adorned with spiritual gifts, according to that saying of the Apostle: “We must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad.” [1 Corinthians 15.][^xx-49]
+
+**50.** And Christ himself was made like his brethren in all things, sin excepted. After the fall he assumed into the unity of his person human nature—that is, true man from the substance of the blessed Virgin, of the same species as our nature—but not the sin inhering in nature. Hence we are also called his brethren according to the flesh: flesh of his flesh, and bone of his bones. [Hebrews 3; Ephesians 5; Hebrews 2.][^xx-50]
+
+**51.** God also acknowledges as his work and creature not only condemned angels but also condemned men placed in hell. He neither condemned nor hated them insofar as they are his work, but hates them because they have deserted their Creator.
+
+**52.** Sin, therefore, is the cause of the condemnation of men and evil angels, because sin is a horrible disfigurement of God's work, so that he cannot love it but pursues it with hatred until it is freed from sin, or absolved from it and justified.[^xx-52]
+
+**53.** But when man is regenerated and renewed by the Holy Spirit in Baptism through the Word, no new substance is created in respect of either soul or body. Rather, guilt is first removed, so that, although sin remains in corrupted nature, it is nevertheless not imputed to him unto wrath and condemnation; instead, God acknowledges and loves the baptized person as his son and regenerates him through his Spirit.
+
+**54.** Therefore in sinful man there are not two substances but only one, <!-- Source: canvas 402, printed p. 378 --> created by God, which consists of soul and body as its substantial parts. In it sin is present not as a new substance infused by the Devil, but as an accident inhering in a subject created by God, penetrating and corrupting it like leprosy, so that *nothing sound* is found in the flesh, that is, in the whole unregenerate man, or insofar as he is not regenerate. [Romans 7.]
+
+**55.** And when sinful man is converted to God through true repentance, he is not transformed into a new substance which did not previously exist, as Flacius falsely asserts; rather, the substance once created by God rises from the death of corruption to spiritual life. [In the second part of the *Key*, fol. 496 and the following; he repeats this several times.]
+
+**56.** Since, therefore, original sin was not founded or created by God, but introduced into the world with the Devil as its author, the doctrine of the Flacians is downright madness. They contend that man's very substance is and is called original sin itself in such a way that they admit no distinction between corrupted nature and original sin, nor grant that sin is an accident of nature.
+
+**57.** John confirms this in plain words in his canonical epistle, saying: “He that committeth sin is of the devil; for the devil sinneth from the beginning.” And Christ says: “When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.”
+
+**58.** Nor is there any reason for them to attempt to cloak and cover this foul error with Luther's authority. [Dedicatory epistle, 3.7.8.2; *Orthodox Confession*, fol. 45 and following.][^xx-58]
+
+**59.** For although it cannot be denied that Luther said and wrote not once but often that man himself is original sin, and consequently *nothing* but sin; that we have not only been conceived in corrupt concupiscence, but that *the seed itself* from which we were formed by God is corrupt; nevertheless, against that foul error of Flacius, he also everywhere carefully and accurately distinguishes corrupted nature itself from its corruption, which is original sin, lest God's works and the Devil's be confused, and what is God's be attributed to the Devil, or what is the Devil's to God.
+
+**60.** Nor is the statement “Man himself is sin” in itself either impious or absurd.
+
+**61.** For just as in actual sins the human powers created by God always concur—without these, sins are not actually perpetrated, but it is the powers themselves which sin because of the inhering defect—so original sin, as the fountain of all actual sins, has never existed without man or without his substance, nor will it ever exist thus.
+
+<!-- Source: canvas 403, printed p. 379 -->
+
+**62.** Therefore, just as actual sins are not said to be perpetrated separately from human powers, since accidents of themselves do nothing, but actions are attributed to the human powers themselves, which are effective—as adultery is called the act or abuse, with another man's wife, of the powers created by God for the propagation of the human race, and the abuse of theft is an act of the hands in handling another's property against the owner's will, where man's powers or actions enter into the definition of either sin and of theft—so also, since original sin neither exists nor can be understood without nature, of which it is the horrible corruption and on account of which there is nothing sound in man's entire substance, Luther rightly called it essential, personal, natural, and substantial sin. He did this to show the greatness of this sin and corruption, which in this life can never be sufficiently magnified or perfectly understood. [In the *Church Postil*, on the day of the Circumcision; also German volume 1, fol. 82.][^xx-62]
+
+**63.** But he did not do this absolutely. On this point Flacius, shamefully deluded, abused Luther's words against his intention and explicit explanation, as though Luther removed every distinction between nature and corruption. Rather, as he expressly explains himself, he called original sin essential, substantial, natural, and personal in comparison with actual sins: so that, just as nature's actions concur in actual sins, so in original evil man's very nature and substance are included, in such a way that not so much sin—that is, corruption—as nature itself is called the fountain and origin of sins, according to that saying of Christ: “Out of the heart proceed evil thoughts, murders, adulteries, thefts, fornications, false witness, revilings.” [Matthew 15.][^xx-63]
+
+**64.** But the heart is not simply the fountain and root of all actual sins insofar as it was created by God, with every distinction between nature and corruption removed, but insofar as it has been corrupted through the Devil's persuasions and turned away from God's law.
+
+**65.** Therefore almost all Flacius's arguments and proofs of this kind, drawn from the testimonies alleged from Scripture, must be referred to the fallacies and sophistries which the schools call equivocation and passing from a statement made in a qualified sense to a statement made absolutely.
+
+**66.** By this doctrine the goodness of nature is by no means celebrated as though nature were good and wholly uncorrupted, when it is said that nothing sound is found in it, that it is entirely corrupt and worthy of God's wrath and eternal condemnation, even if no evil thought, word, or deed had ever proceeded from it.
+
+[^xx-49]: The marginal reference concerns the natural and spiritual body; the closing quotation is 2 Corinthians 5:10.
+
+[^xx-50]: The source's first marginal reference appears as “Hebrews 3”; the language of likeness to the brethren is Hebrews 2:17. The later “Hebrews 2” is retained separately.
+
+[^xx-52]: The Latin shifts from sin to God's disfigured work in the pronoun *id*. The rendering retains this movement; the clause does not say that sin itself is justified.
+
+[^xx-58]: The marginal dedicatory-epistle signature sequence is provisional and requires collation.
+
+[^xx-62]: The printed reference to the German volume appears as fol. 82; the abbreviated edition reference requires collation. The source's repetitive phrase “either sin and of theft” is retained.
+
+[^xx-63]: The quotation retains the printed order and renders *convicia* as “revilings,” rather than substituting the KJV's “blasphemies.”
+
+<!-- Source: canvas 404, printed p. 380 -->
+
+**67.** By this same doctrine nothing is ascribed to human powers in unregenerate men in conversion to God, since we say that because of this sin men are spiritually dead and are not capable of thinking anything good of themselves. [Ephesians 2; 2 Corinthians 3.]
+
+**68.** Much less is the merit of our Lord and Savior Jesus Christ diminished. To him alone, and to no other, the entire ground of our salvation is claimed and ascribed without division. Without our powers or works, he restored us, who were spiritually dead, from the death of sin to life.
+
+**69.** Through the Holy Spirit he begins to restore in us, even in this life, God's image, lost through our first parents' fall, as it is written: “Which is renewed unto knowledge and the image of him that created him.” [Colossians 3.][^xx-69]
+
+**70.** For God's image was not a substantial part of man, upon the loss of which man would no longer be man. Rather, it belonged to the substance of righteous and holy man; when it was lost, he was no longer righteous or holy.
+
+**71.** Therefore God's image in man was a gift which man could lose through the powers of free will and recover through the grace and power of the Holy Spirit.
+
+**72.** Thus *old man*, *flesh*, and similar expressions are equivalent in Scripture. Like *new man*, however, they by no means signify a new substance in man. Rather, while the substance is one and the same, *old man* and *new man* express man's twofold condition: the one of sin, the other of righteousness and holiness, both of which are present together and at the same time in the regenerate in this life.
+
+**73.** For the old man, or flesh, insofar as it is regenerated, is not perfect in this life, but regeneration or renewal is only begun; insofar as man is not regenerate, it always opposes the Spirit with its lusts. [Galatians 5; Romans 8.][^xx-73]
+
+**74.** Therefore the old man, that is, human nature insofar as it is corrupted and not yet regenerate, must always be mortified. But the new man, that is, the same substance and nature insofar as it has begun to be renewed through the Holy Spirit, must be quickened, because it has risen and come to life again in Christ.
+
+**75.** In this way each godly and faithful man is, because of this perpetual spiritual conflict, as though two men, so that the regenerate man must fight against himself as a most pernicious enemy no less than against external enemies, the Devil and the world.
+
+<!-- Source: canvas 405, printed p. 381 -->
+
+**76.** When all these things are rightly considered, even those moderately instructed easily understand that this monstrous and prodigious doctrine of the Flacians concerning the substance of sin rests on no reason or foundation of truth, but was introduced into God's Church by the Devil. Its author, refuted in this life both by writings and by speech and formal colloquies, will, unless he repented at his life's last breath, have to render a most severe account before God's tribunal to our Lord Jesus Christ, the righteous Judge.
+
+**77.** We must diligently pray that the Lord everywhere deliver the churches from his disciples and followers, as disturbers of peace and truth who are driven not by a good spirit but by an evil and turbulent one.
+
+[^xx-69]: The quotation follows the source's “unto knowledge and the image,” rather than substituting the KJV's “in knowledge after the image.”
+
+[^xx-73]: The Latin's grammatical transitions among flesh, regeneration, and man are compressed; the rendering retains the distinction between begun renewal and the remaining resistance of the flesh.
+
+# Disputation XXI: On the Law
+
+## Question
+
+Since no people on earth has ever lived without law, yet the variety and dissimilarity of laws is very great, it is most worthy of inquiry which is the most perfect of all.
+
+**1.** They define law generally as doctrine which prescribes what must be done and what must be omitted.
+
+**2.** They also rightly divide it into natural, divine, and human laws.
+
+**3.** For although the law of nature written in the hearts of individuals is the same as the written divine law, nevertheless it is evident that the former is as it were a shadow of the latter, because of the corruption of human nature which we have derived from our first parents.
+
+**4.** It has two parts: one concerns the knowledge and worship of God, and the other relates to duties to be rendered to our neighbor.
+
+**5.** For since human nature has not been extinguished and destroyed, but its substance has remained, though corrupted, some knowledge of God has also remained in it: namely, that there is a God, eternal, good, wise, and just. This renders all peoples inexcusable, as the Apostle testifies. [Romans 1.]
+
+<!-- Source: canvas 406, printed p. 382 -->
+
+**6.** Thus also, as regards civil life and human conduct, some distinction between honorable and shameful things has remained. With conscience as witness and no one dictating it, this binds man to this law: “All things whatsoever ye would that men should do to you, do ye even so to them.” [Matthew 7.]
+
+**7.** To renew and clarify this law, the divine law was uttered by God's mouth on Mount Sinai, the most perfect of all laws. By it the highest perfection of the virtues is taught, and not only actions and thoughts conflicting with the divine law but also depraved and corrupted nature itself is condemned, even if no evil action or unjust thought has been added.
+
+**8.** Its chief parts are three: moral, ceremonial, and judicial or forensic.
+
+**9.** The moral law contains the precepts of the Decalogue, in which are most completely comprehended the things prescribed throughout the prophetic books concerning the true worship of God and the duties of love.
+
+**10.** Since it is a clarification and illumination of the law of nature, it binds all men, in all places and times, as an immovable testimony of the divine will.
+
+**11.** Its use is threefold. The first is civil: that all men, even the unregenerate, should be restrained by this discipline. Concerning this the Apostle says: “The law is not made for a righteous man, but for the lawless.” [1 Timothy 1.]
+
+**12.** Another use, and the chief use of the renewed law, is to show sin, to accuse, terrify, and condemn all men in this corruption of nature, so that, despairing of our own righteousness, we may seek an alien righteousness in Christ. [Romans 3, 4, 7, 8; Galatians 3.][^xxi-12]
+
+**13.** The last concerns the regenerate: that it should teach the definite works in which God wills us to exercise obedience. [Psalm 119.]
+
+**14.** For although the regenerate, insofar as they are regenerate, are led by God's Spirit, who is the most perfect law, showing what must be done and what omitted, nevertheless, since regeneration is not perfect in this life and human reason easily errs when it is not continually governed by God's Word, there is need not only of law but sometimes also of blows and punishments, as the examples of the saints teach. [Romans 8; Psalm 119; 2 Corinthians 12.]
+
+**15.** On this point the Antinomians err most grievously: arguing from the condition of perfect regeneration, they have altogether abolished the third use of the law among the regenerate.
+
+**16.** For when, after the resurrection, nature has laid aside the root of sin, the defect inhering in nature and fountain of all evil desires and actions, then at last we shall be freed not only from guilt and condemnation but also from the law's exaction, serving God of our own accord and most freely.
+
+**17.** Ceremonial laws, however, are so called from the outward rite. <!-- Source: canvas 407, printed p. 383 --> They pertained to the Levitical priesthood and are divided by some into sacrifices, sacraments, sacred rites, and observances. They were most exactly defined and most strictly prescribed by the Lord's Word: especially what kinds of sacrifices were to be offered, in what place and at what time, by what persons and with what rite, and how all things contained in them were to be performed.
+
+**18.** With the Apostle Paul we affirm that they were types and shadows of Christ's sacrifice, as it is written: “The law contains a shadow of good things to come, not the very image.” And again: “Which are a shadow of things to come; but the body is of Christ.” [Hebrews 10; Colossians 2.]
+
+**19.** Their use lasted until Christ had been born and, through the offering of his own body, by one single and most perfect sacrifice, sanctified those who were to be perfected, having obtained eternal redemption. [Hebrews 7, 9, 10.]
+
+**20.** The sign of this abrogation was the rending of the temple veil from bottom to top at the time of Christ's passion. By it was signified that through Christ access into the Holy of Holies lay open to all who truly repent and believe. [Matthew 27.][^xxi-20]
+
+**21.** Therefore, while the Jews retain these ceremonies, they do not observe God's commandment but follow their own dreams and worship God in vain by observing them. [Matthew 5.][^xxi-21]
+
+**22.** The papists act more perversely. While falsely persuading the people that they celebrate sacred rites handed down by Christ, they introduce a shadow of Mosaic ceremonies, by which the sacraments in the New Testament are not illuminated but obscured.
+
+**23.** For the shadow of which the Apostle speaks does not signify that which is joined to a body and perpetually follows it. Rather, it is a comparison drawn from painters, who commonly sketch with charcoal or some cheap color what they afterward depict in living colors.
+
+**24.** Hence St. Paul writes that the Jews placed under the law's ceremonies were as children under the elements of the world and in bondage, until through Christ they were freed not only from these ceremonies but also from the curse of the whole law. [Galatians 4.]
+
+**25.** When the burden of very many ceremonies had been removed, he bound together the fellowship of the new people with only two sacraments: to use Augustine's words, very few in number, very easy in observance, and most excellent in signification.
+
+**26.** From this it is gathered that ceremonial laws were an obscure preaching of the Gospel which foreshadowed Christ. To this the prophets' sermons were added as a light, commending to God's people the Messiah's future sacrifice.
+
+[^xxi-12]: The first chapter number in this crowded marginal sequence is provisionally read as 3; the remaining numbers are 4, 7, and 8.
+
+[^xxi-20]: The source says “from bottom to top,” reversing Matthew 27:51's “from the top to the bottom.” Its wording is retained.
+
+[^xxi-21]: The source's marginal reference appears as “Matthew 5”; compare Matthew 15:9.
+
+**27.** Although their faith was not as explicit as either the <!-- Source: canvas 408, printed p. 368 [384] --> prophets' or ours, nevertheless we do not in the least doubt that, because they observed this worship prescribed by God, they were saved as children.
+
+**28.** For although, like a child under guardians, they did not perfectly know their own goods, nevertheless they were lords and heirs of all, as St. Paul says. [Galatians 4.]
+
+**29.** Hence St. Augustine writes that through some who knew and some who did not know, it was foretold that what has been taking place from Christ's advent until now and thereafter would come to pass. [Augustine, *City of God*, book 7, chapter 32.]
+
+**30.** The use of these ceremonies was very necessary, so that the Jewish people might not only be distinguished from other nations and peoples, but also kept in their duty, lest they contaminate themselves with the nations' idolatry and mingle divinely instituted sacred rites with human traditions.
+
+**31.** Nor did they merely signify God's grace, as the scholastic theologians falsely supposed, but they truly conferred it upon those who used the sacraments in faith.
+
+**32.** For the grace of the Old and New Testaments is the same: namely, forgiveness of sins for the sake of Christ's sacrifice alone, which the sacrifices of the Old Testament foreshadowed and which was fulfilled in the New.
+
+**33.** But the priests did not confer this very grace *ex opere operato*, by the work performed, without the people's faith, but through faith, by which they knew both that God had commanded these sacrifices and that this worship was approved by God, in which Christ's sacrifice was concealed.
+
+**34.** So that these things might be done in faith, God carefully provided through the ceremonial laws that they should not be mixed with human traditions.
+
+**35.** The priests' impiety and avarice did not harm them, provided that the sacrifices, offered by the people even with implicit faith, were duly performed according to Moses' precepts.
+
+**36.** Although Christians are not bound by these ceremonial laws, it must not therefore be judged that they have no use.
+
+**37.** For since the chief point of evangelical doctrine is Christ's sacrifice accomplished on the cross, on which all our salvation, life, and righteousness depend, a comparison of the Old Testament sacrifices confirms our faith in it, when we see how exactly it corresponds to them in all things.
+
+**38.** And since a people cannot live without ceremonies, Christ left their use entirely free to his Church. They can be established and abolished according to the circumstances of times, places, and persons, <!-- Source: canvas 409, printed p. 385 --> insofar as they are seen either to benefit or to harm God's Church.
+
+**39.** Only let the opinion that they constitute worship or are necessary be kept far from them, lest either a snare be laid upon consciences or they be turned into idolatry.
+
+**40.** But those who introduced the sacrifice of the Mass in imitation of the Old Testament sacrifices were equally ignorant of the force of both the Old and the New Testament.
+
+**41.** For no Christian doubts that the Old Testament sacrifices signified Christ's sacrifice accomplished on the cross.
+
+**42.** As for those sacrifices which were of thanksgiving, called *eucharistic*, the Apostle teaches that in the New Testament they are spiritual, when he bids us offer ourselves and our bodies to God as a living sacrifice, holy and acceptable to God, and as reasonable worship. [Romans 12.]
+
+**43.** Judicial laws among the people of Israel were divine ordinances to which the civil magistrate was compelled to conform both judgments and punishments for the preservation of outward discipline and public peace and tranquility.
+
+**44.** God adapted these to the condition of this most uncultivated and obstinate people.
+
+**45.** They prescribed concerning the profanation of the divine name, disobedience toward parents, quarrels and homicide, marriage, adultery, fornication, damage done, perjury, inheritances, and similar cases.
+
+**46.** Although God's forensic law too was most perfect, nevertheless God subjected no people other than the Israelites to the forensic laws enacted for the people of Israel.
+
+**47.** These also lasted only as long as Israel's polity was preserved.
+
+**48.** But after the Jewish people was rejected and their polity overthrown, individual kingdoms and peoples were permitted to use their own laws, provided that these were not contrary to the law of nature.
+
+**49.** For the Gospel does not abolish civil polities, but preaches concerning the remission of sins, which preaching belongs properly to the Gospel.
+
+**50.** Hence St. Paul says: “Let every soul be subject unto the higher powers. For there is no power but of God.” And St. Peter: “Submit yourselves to every ordinance of man for the Lord's sake,” whether to the king or to governors. [Romans 13; 1 Peter 2.]
+
+**51.** But if the civil magistrate maintains unjust laws, a Christian must bear them so long as he himself is not compelled to do evil.
+
+<!-- Source: canvas 410, printed p. 386 -->
+
+**52.** True believers do not oppose these through rebellion, but submit through godly suffering, as it is written: “Let servants be subject to their masters with fear, not only to the good and gentle, but also to the perverse. For this is the grace of God, if anyone for God's sake endures troubles, afflicted with evils undeservedly.” [1 Peter 2.][^xxi-52]
+
+**53.** Therefore the Anabaptists act seditiously when they attempt, after abolishing civil ordinances, to force Mosaic forensic laws upon Christians for conscience's sake.
+
+**54.** For since the Apostle Paul commands us for conscience's sake to obey the magistrate of each place, whom the laws appoint, he would certainly also have commanded this if it were not lawful to live with a good conscience according to each people's laws, provided, as has been said, that they do not conflict with the law of nature.
+
+**55.** For civil laws bring no danger to any Christian man's eternal salvation.
+
+**56.** Those which are honorable, agreeing with the law of nature and therefore with the divine law, will the same thing that the Holy Spirit commands.
+
+**57.** But as for those which conflict with nature and the divine will, since it is not within a private man's power to change them, provided that he himself does not assent but bears their cruelty, not even in this way is he made guilty before God.
+
+**58.** For it is not the man who bears the unjust punishments of evil laws who is unjust, but the man who maintains them or allows himself to be drawn by them from the way of righteousness.
+
+**59.** But justification before God is denied to all laws, both divine and human.
+
+**60.** The ceremonial law is also comprehended in this number.
+
+**61.** For although it was in part evangelical preaching, nevertheless, since it did not possess Christ, the reality itself, of whom the ceremonies were a shadow and whom they signified from afar, they could not justify men, as it is written: “The blood of bulls and of goats cannot take away sins.” On that reasoning, those who sacrificed more would also have been more reconciled to God.
+
+**62.** But the blood of Jesus Christ, the Son of God, cleanses us from all sin. This is the promise proper to the Gospel and the bestowal proper to the New Testament.
+
+[^xxi-52]: The quotation follows the printed Latin's wording, including “the grace of God” and “for God's sake,” rather than replacing it with the KJV text of 1 Peter 2:18–19.
