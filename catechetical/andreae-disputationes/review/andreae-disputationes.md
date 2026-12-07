@@ -5618,3 +5618,225 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 **6.** For after the fall Adam remained, as regards substance, essence, and nature, that same Adam who was created by God before the fall.
 
 [^image-respondent]: The marginal respondent entry reads “Israël Wielandt.” The surname is provisionally normalized as Wieland; the printed year is abbreviated “71.”
+
+<!-- Source: canvas 365, printed p. 341 -->
+
+**7.** Just as no other Adam in respect of substance and essence will rise from the dead than he who was created in God's image in the beginning and after the fall was horribly corrupted and transformed into Satan's image. To this effect Job speaks: “Whom I shall see for myself, and mine eyes shall behold, and not another.”
+
+**8.** But this corruption is a miserable and horrible deformation of human nature, on account of which, from the sole of the foot to the crown of the head, there is nothing sound in man's whole nature, whether you consider the powers of the body or the faculties of the soul. Lamenting this misery, the Apostle says: “For I know that in me (that is, in my flesh,) dwelleth no good thing.”
+
+**9.** This corruption of human nature and horrible destruction of God's image has not merely darkened man's mind in heavenly things but utterly blinded it, so that it is entirely ignorant of the return to the eternal homeland for which man was created in the beginning, as it is written: “The natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned.”
+
+**10.** The will also, a substantial faculty of the soul, has not been corrupted in such a way that it is indeed turned away from God yet still remains intact in its nature, just as a man bound hand and foot has his powers intact but cannot use them because of his bonds or fetters. Rather, Holy Scripture teaches that it is so depraved that in things pertaining to eternal salvation it of itself wills nothing good, but wills what is evil and delights in it.
+
+**11.** This blindness of mind and turning of the will away from good and toward evil are followed by the obstinacy of all the powers of soul and body, which opposes the divine law.
+
+**12.** Therefore those err who teach that man's reason is like a blank tablet on which nothing good or evil has been written.
+
+**13.** Those also err who say that reason in all things inclines only toward what is best.
+
+**14.** For although in matters pertaining to civil life reason sees and judges something—a vestige of God's image and perfection remaining from the first creation, lest the substance itself seem to have been reduced entirely to nothing—nevertheless because of the inherent defect this is not good, that is, it is by no means pleasing to God. When reason desires by it to strive toward that true blessedness, it falls away from it in two ways: both because it is ignorant of the true good and because, on account of the mind's blindness, it embraces an apparent good in its place.
+
+<!-- Source: canvas 366, printed p. 342 -->
+
+**15.** But the cause of this horrible destruction is in no way God, who on account of this corruption and depravity of nature hates man, who was created by the Lord in God's image in the beginning. Rather, man himself, under no hidden divine compulsion or will but by his own entirely free will, turned himself away from the highest good, God the best and greatest, deceived by the old serpent, whose slander he preferred to God's clear Word.
+
+**16.** Therefore just as man could credit no one but God alone both for his existence and for being good, righteous, and holy, so he can ascribe his corruption to no one but himself and the Devil. Ensnared by Satan's treachery, he brought destruction upon himself by his own fault.
+
+**17.** Nor indeed, because Satan incited man to sin, must he be called the creator of corrupted human substance.
+
+**18.** For this honor is attributed to God alone, that he is called the Creator of all things which subsist of themselves, just as he is also the sole author of wisdom, righteousness, and goodness.
+
+**19.** And it is rightly said: just as God is not the author of sin, so Satan is not the creator of substance but the depraver and corrupter of the substance created by God.
+
+**20.** We do not contract this corruption of nature by imitation, but it is a hereditary evil which we receive from our parents, inhering in the mass of human nature and in the seed at conception itself, as the Psalmist says: “Behold, I was conceived in iniquities; and in sins did my mother conceive me.” [Psalm 51.][^image-20]
+
+**21.** To magnify it, so that the greatness of Christ's benefit might be understood, certain teachers of the Church in our age call man's heart itself, or the rational soul, this sin, just as we say that a very humane man is humanity itself.
+
+**22.** But in the use of this expression a careful distinction must be made between man's heart, man's soul, and sin, lest we either make God the author of sin, who is the Creator of the rational soul and human heart, but in no way of sin, or constitute the Devil the creator of some substance, who is the destroyer of God's image in the noblest creature.
+
+**23.** We must also soberly understand the ecclesiastical writers' reference, in describing this evil, to the example of the half-dead man whom the Samaritan restored to his former health. This must be referred no further than to man's substance itself, which has not been altogether abolished by sin, and to those things which have in some measure been left to reason's judgment.
+
+<!-- Source: canvas 367, printed p. 343 -->
+
+**24.** For man is half dead and half alive on account of sin, in that his substance and the powers of his soul as regards external things have not been utterly extinguished or destroyed.
+
+**25.** But in spiritual things, as man is blind, so he is not half dead but altogether dead, with the Apostle as witness, who says: “And you, being dead in your sins and the uncircumcision of your flesh, hath he quickened together with him.” [Colossians 2.]
+
+**26.** But the expressions differ greatly from one another when it is said, “Man's substance is corrupted,” and “Man is corrupted according to substance.” For the latter manner of speaking indicates that human nature has been altogether destroyed and extinguished; but the former expression, rightly understood, indicates that human nature has not been utterly abolished but depraved.
+
+**27.** The equivocal use of the term “nature” must also be carefully observed when it is said: “Man's nature remained intact, the accidents being corrupted.”
+
+**28.** For since Holy Scripture considers nature not of itself but as it was created good by God or depraved through sin, after the fall the term “nature” signifies not simply essence but substance together with accidents. This is said to have been corrupted through sin, when ignorance and unrighteousness succeeded in place of righteousness and truth. The integrity of this nature could be restored by no man's powers, but only by Christ's merit and power.
+
+**29.** But the Son of God descended from heaven not on account of an accident but on account of the substance, in order to free the substance of human nature from the accident—or, to speak with St. Paul, the evil which is present with us—on account of which the substance, that is, man, who had previously been created in God's image, would have had to be cast into the eternal fire of hell. As it is said in the Nicene Creed: “Who for us men and for our salvation came down from heaven.” [Romans 7; Hebrews 12.]
+
+**30.** By this doctrine his own honor is attributed to Christ the Mediator and Redeemer, who revives and restores to eternal life not a man different in essence and substance from him who was created in God's image, but the same man in essence, altogether spiritually dead after the fall.
+
+**31.** Nor is original sin and evil in any way diminished. This evil, adhering to the nature created by God, is greater than any man's mind can understand or tongue express.
+
+**32.** To Satan also is ascribed not the creation of any substance but the horrible depravity and corruption of the creature, of which he himself is the author, but the creator of no substance.
+
+<!-- Source: canvas 368, printed p. 344 -->
+
+**33.** For just as a disease is not a slight thing, but such an accident as kills a man unless the physician's care intervenes, so sin is a disease which utterly deprives man, created for eternal life, of that life, unless it is expelled by the medicine of Christ alone, who is the sole physician of souls infected with the disease of sin.
+
+**34.** But as regards the expressions of Holy Scripture by which depraved human nature is called a generation of vipers, an evil tree, a wild vine, Satan's planting and son, leaven, a stony heart, darkness, and by which it speaks of cutting out the stony heart and creating a new one, all these things together are said not simply and absolutely of human nature, but by metaphor, on account of the adhering or accidental defect inhering in our nature. They must by no means be understood of a new substantial form of man, whereby Satan would impiously be constituted the creator of a new substantial form.
+
+**35.** Since the matter itself is established in this way—that sin is neither man's essence nor a part of his essence, nor some positive accident created by God, in respect of the good to which it is opposed by privation, but an accident or adhering defect lodged in human nature, on account of which human nature is most justly sentenced to eternal death, and which does not utterly destroy human nature but horribly corrupts it—it belongs to godliness, according to the Apostle's admonition, not to contend about words, which, as the same Apostle testifies, profits nothing but the subversion of the hearers.
+
+**36.** And those who care not only for the peace and tranquillity of the Church but also for their own salvation should, since the Apostle admonishes us to abstain from every appearance of evil, judge that expressions which they see breeding disputes must also be cast aside.
+
+**37.** For since the Apostle does not blush to write that if meat makes his brother stumble, he will never eat flesh, lest he be a stumbling block to his brother, why should the same not also be done by those who through unusual expressions seem not only to disturb the Church's peace but also to introduce foul and condemned errors?
+
+**38.** If they are unwilling to be guilty of these, let them with St. Augustine retain their meaning and correct their language.
+
+[^image-20]: The source follows the Latin Psalm wording, using “conceived” in both clauses and plural “iniquities” and “sins”; these are retained rather than replaced by the KJV wording.
+
+<!-- Source: canvas 369, printed p. 345 -->
+
+# Disputation XVII. On Human Powers, or Free Will
+
+1571\. Master Jakob Schopper, preacher at Biberach.[^xvii-heading]
+
+## Proposition I
+
+**1.** Since the consideration of free will in man is not single but fourfold, we shall first indicate its different conditions before defining what it is.
+
+**2.** For although the subject is one, namely the soul in respect of its faculties of intellect and will, nevertheless on account of man's mutability his faculty of choice is variously disposed.
+
+**3.** For in the beginning, when man was created perfect in God's image, his faculty of choice also was perfect, so that he rightly understood both God and the things created by God, and his will was subjected to no servitude except to God alone. God required this service of him freely, and man could render it without any inward impediment, as it is written: “He himself made man from the beginning, and left him in the hand of his counsel.” [Ecclesiasticus 16.][^xvii-3]
+
+**4.** But after man departed from God through sin, he lost the freedom of this faculty of choice toward good but retained it toward evil, sinning not unwillingly or under compulsion but willingly, thus becoming sin's servant and Satan's slave, so that on account of this inward corruption in spiritual things he neither wills nor can perform anything good.
+
+**5.** But in respect of the restoration which comes to man in this life through the indwelling Holy Spirit, since it is not complete but remnants of sin still remain in nature, it is partly free and partly enslaved.
+
+**6.** When this imperfection, together with the innumerable other infirmities by which human nature was oppressed, has been removed through death, not only will the perfection of the faculty of choice lost through the fall of the first parents be restored, but it will also be confirmed by God's grace, so that it may never again fall away from that perfection.
+
+**7.** Therefore, leaving aside two of these, we shall examine the condition of human choice set forth in the second and third places, so that we may understand what it can accomplish in <!-- Source: canvas 370, printed p. 346 --> divine things without the aid of God's grace, before it has been freed through the Son of God and changed through the indwelling Holy Spirit.
+
+**8.** Here a careful distinction must be made between the subject itself and the powers said to inhere in the subject. Their confusion brings obscurity to this disputation.
+
+**9.** For intellect and will are substantial faculties of the soul, which differ from other natural things in this also, as in many other respects: that they were so created by God that they can be directed not only toward one action but toward contrary actions.
+
+**10.** Thus the human intellect has true and false set before it, but the will good and evil, life and death, as it is written: “See, I have set before thee this day life and good, and death and evil.” [Deuteronomy 30.]
+
+**11.** Since these faculties of the soul are man's very soul and its substantial parts, so to speak, therefore while the soul remains, the essential faculties themselves also remain.
+
+**12.** Therefore, just as the first man was made a living soul, which he also remained after the fall, so that he is an animate creature, so he also retained the faculty of choice, that is, intellect and will, which belong to the soul's essence. If these were abolished, the soul itself would also be utterly extinguished.
+
+**13.** But if in each subject, intellect and will, we consider the perfection of the powers created together with it, a horrible corruption occurred in the first man in respect of both, while the substance meanwhile remained.
+
+**14.** For even in external things the darkness of intellect under which human nature labors is very great, so that even in external matters subject to reason truth can be discerned only with difficulty, which Democritus used to say was sunk in a well. The differences of opinions in every kind of life and profession demonstrate this, where it may be seen that this remaining light of nature is more brilliant in one person than in another.
+
+**15.** But in divine things, that is, in the true and saving knowledge of the divine essence and will, human nature is altogether blind.
+
+**16.** Thus also the will, following in some measure the distinction between honorable and shameful things in external matters which the remaining light of the human intellect supplies, can in some fashion rule and govern itself. Yet, <!-- Source: canvas 371, printed p. 347 --> unless God prevents it, Satan can with the slightest motion stir and draw it to his will.
+
+**17.** But as regards the highest good and the perfect service of it that is pleasing to God, it has become God's enemy, which also hates God's law and neither wills nor can fulfill it.
+
+**18.** But just as man's will, which is a substantial faculty of the soul, concurs in every civil action, so it also concurs in every action of the Holy Spirit whereby he effects something good through man.
+
+**19.** And this is according to the character of its nature and essence, which is an active power, by which very thing it also differs from a log and a stone.
+
+**20.** For a log or stone is simply and by its nature something passive, not active, which, when thrown by another, does nothing of itself.
+
+**21.** But man's will, although in respect of grace coming from outside it is also something passive, nevertheless in its own nature, in respect of its essence created by God, is and perpetually remains an active power.
+
+**22.** But since this natural active power, which belongs substantially to the soul, differs greatly from that bestowed power whereby the powers of intellect and will as regards truth and goodness are restored through the Holy Spirit, a careful distinction must also be made between them. Their confusion entangles the disputation concerning free will.
+
+**23.** Hence Dr. Luther demonstrates that the scholastics erred, who, confusing these powers—namely the substantial power of the soul, which is the will, and the gift of the Holy Spirit in it, which is to will good—dispute not about willing but about willing good, and wrongly reckon this willing good among the natural endowments which they falsely teach remained intact after the fall.
+
+**24.** For willing itself, that is, the will, a substantial faculty of the soul, remains in man even after the fall.
+
+**25.** But the Holy Spirit does not move this will in such a way that it assents by its own powers, either intact or still retaining some part of the powers of perfection.
+
+**26.** Rather, just as the intellect in spiritual things, obscured by darkness, needs an external light to dispel the darkness before man understands anything in heavenly matters—as the Apostle testifies that the spirit of our mind must be renewed—so also our will must first be reformed and restored through the Holy Spirit before it wills anything good in spiritual things.
+
+<!-- Source: canvas 372, printed p. 348 -->
+
+**27.** Therefore in this respect, namely as regards grace, the human will, remaining by its nature an active power, is merely passive.
+
+**28.** Luther's entire disputation, in which he demonstrates that man's faculty of choice is enslaved and Satan's captive, pertains to this consideration of the human will.
+
+**29.** But the new movement of our will in conversion itself, whereby it wills good, is not the power of the substantial faculty of the soul which is called will, but something in it, namely the work of the Holy Spirit, who works this willing in our will. Yet this is also said to belong to man, because not only God but also man wills.
+
+**30.** But man does not have this willing from himself; rather, in conversion he receives it from God as a free gift.
+
+**31.** Therefore just as it is not of him that wills or runs but of God who has mercy—for man cannot will good before his will has been renewed through the Holy Spirit—so also, unless man wills when God displays his effective will in the renewal of our will, no conversion of man would ever occur.
+
+**32.** Hence it is also understood that man's conversion is not compelled and violent, occurring while man resists this movement of the Holy Spirit.
+
+**33.** For although the Holy Spirit finds a resisting nature, on account of which a person is worse than a log and a stone, nevertheless he does not compel or violently drag this resisting will.
+
+**34.** For the will does not admit compulsion. What someone does under compulsion cannot be said to have been done willingly.
+
+**35.** Rather, he makes the unwilling willing and restores the powers which human nature lost in the first fall.
+
+**36.** But because the restoration of man's powers in this life is not perfect, and evil still adheres in the flesh of the regenerate and is put off only through death, there is a great struggle in man's conversion in respect of his will, which is partly regenerate and partly unregenerate. Insofar as it is regenerate it assents; insofar as it is unregenerate it still resists.
+
+[^xvii-heading]: The marginal entry reads “M. Iacob. Schopperus conciona. Biberacen.” The name and office are provisionally expanded here; the source does not explicitly repeat “respondent.”
+
+[^xvii-3]: The printed marginal chapter is 16; the quoted passage is Ecclesiasticus 15:14.
+
+**37.** And this is the perpetual conflict of flesh and spirit, not that in which the whole man, who according to his first birth is flesh, resists the Holy Spirit—for in such men no conversion has yet occurred—but that in which man himself is at variance with himself, being both flesh and spirit. <!-- Source: canvas 373, printed p. 349 --> On one side the Holy Spirit fosters and confirms the new movements which he has kindled and created; on the other the evil spirit endeavors to strengthen nature's defect, lest the man surrender himself in obedience to the regenerating Spirit. These things are understood only by those who have experienced temptation.
+
+**38.** Hence also it is understood how the human will concurs in man's conversion. For in respect of grace which comes and precedes, it is merely passive as a subject, because all powers by which it could prepare itself for grace or accept grace offered to it have been extinguished.
+
+**39.** But in respect of its nature or essence, which is an active power, it concurs actively in this way: while it hears and meditates upon God's Word, which is the Holy Spirit's instrument in man's conversion. A stone and a piece of wood cannot do this.
+
+**40.** For although it can neither understand that Word nor assent to it by its own powers—indeed, both reason and will, on account of nature's depravity, abhor it and by their own nature oppose it, as it is written, “The carnal mind,” that is, the will of the unregenerate man, “is enmity against God,” and “The natural man receiveth not the things of the Spirit of God”—nevertheless, since the Holy Spirit is present in this very hearing and meditation upon the Word, through this very preaching and hearing of God's Word as a divinely appointed instrument and means he illuminates by his grace the intellect of the hearer of God's Word and changes the will, so that the hearer begins both to understand God's Word preached and heard and to assent to it, as it is written: “While Peter yet spake these words, the Holy Ghost fell on all them which heard the word.”
+
+**41.** By this doctrine no power at all is ascribed to the human will whereby of itself and by its own powers it could either understand God's Word or assent to it. Nor is it stripped of its natural activity, whereby in hearing God's Word it differs from a log and a stock, in which there is no will. Nor is a violent seizure imagined, but the divinely instituted order is observed, which commands us to hear and meditate upon God's Word, a thing still placed within our capacity and the powers of natural choice. And the work of the Holy Spirit alone is proclaimed, who works both to will and to do according to his will.
+
+**42.** But here Satan's fiery darts concerning God's predestination must be removed as far as possible. By them he endeavors either to deter us from hearing the Word or to make our meditation sluggish, teaching that hearing is superfluous unless you are included among the predestined. <!-- Source: canvas 374, printed p. 350 --> Against them the promises of the Gospel must be set, which, being universal, exclude no one from access to God's grace.
+
+**43.** For Christ earnestly calls all without exception to himself, not excluding some by a hidden will, when he says: “Come unto me, all”—not, “who are predestined,” but—“ye that labour and are heavy laden, and I will give you rest.” “As I live, I have no pleasure in the death of the wicked.” God “will have all men to be saved, and to come unto the knowledge of the truth.”
+
+**44.** Therefore let no one dispute with himself whether he is elect in God's hidden counsel, nor in this struggle indulge the weakness, or rather wickedness, of his own nature. Rather, let him regard the revealed God, who earnestly calls all sinners to himself and wills their salvation, and, now strengthened in every way by the Holy Spirit's aid, let him resist not God's Word but unbelief, lest he shake off God's Word and the Holy Spirit's grace anew.
+
+**45.** In this way the Holy Spirit's prevenient grace and aid are magnified and our diligence sharpened, lest we either neglect or despise God's grace or insolently resist it.
+
+**46.** But what is said in the Psalm, “Create in me a clean heart, O God,” and in the Prophet, “I will take the stony heart out of their flesh, and will give them an heart of flesh,” must be understood not of the creation of a new substance but of the renewal of the same, as the Apostle clearly testifies: “Be renewed in the spirit of your mind.” For the renewal of the spirit of our mind is not the creation of another spirit or soul, but its purification and cleansing from the stain and defect of sin.
+
+**47.** And he rightly uses the term “creation” when the Prophet wishes to teach that something new is created by the Spirit of the Lord and bestowed upon man which previously did not exist in the heart and spirit of sinful man.
+
+**48.** These are new movements and bestowed dispositions of the Holy Spirit, which the scholastics call infused dispositions, but St. Paul calls gifts, bestowed not by any merit of man but by God's grace alone.
+
+**49.** Therefore in the unregenerate sinner the soul remains with its faculties of intellect, will, and sense, but corrupted through sin in respect of its powers toward good. In it, through regeneration, no new substance is created, but the former is renewed, ignorance being removed from the intellect and obstinacy from the will. In their place succeed the true knowledge of God and the obedience of living according to God's will expressed in the divine law.
+
+<!-- Source: canvas 375, printed p. 351 -->
+
+**50.** Since these things are not in their highest degree but only begun, as long as we live this life they are joined with a perpetual struggle.
+
+**51.** For this reason we have continual need of God's Word and the exercise of the Sacraments, through which the Holy Spirit, present, is effective in the souls of believers. Having received the firstfruits of Christ's Spirit, they fight against the Devil and the infirmities of the flesh until through death the root of sin has been utterly extinguished, and in the resurrection of the flesh nature, freed from Satan's bondage and all defects, has been confirmed by God's grace so that it can sin no more. To this God, triune and one, be praise and glory forever. Amen.
+
+# Disputation XVIII. Against the Council of Trent, on Original Sin
+
+1589\. Respondent: Master Christoph Hotzer of Stuttgart.[^xviii-heading]
+
+## Thesis I
+
+**1.** After the disputation hitherto concerning the authority of Holy Scripture and human traditions, let us now approach the disputed articles in which the papal Council of Trent accuses the churches of the Augsburg Confession of very many errors and strikes them with an anathema, but a powerless thunderbolt.
+
+**2.** Their own writings testify that the scholastics held various opinions concerning original sin, mutually destroying one another. Some of them said that it is a mere privation of original righteousness, not a positive depravity or defect inhering in nature. Others asserted that the tinder of sin is like a diseased quality which inclines the sensitive appetite, and through it the will and human reason, free from all corruption and intact, toward evil. <!-- Source: canvas 376, printed p. 352 --> Others held that it is merely guilt on account of Adam's fall, without any defect inhering in nature, and therefore the least of all sins.
+
+**3.** But because the greatness of Christ's benefit, who redeems us from all sins, cannot be known unless the greatness of original sin is also understood, its character must be diligently learned.
+
+**4.** This must be drawn not from human and philosophical speculations but from Holy Scripture, which contains an accurate description of the greatness of this disease.
+
+**5.** But the Council rightly affirms that original sin, which is the soul's death, was transmitted to posterity not by imitation but by propagation, and is proper to each person, as it is written: “We are by nature the children of wrath.” Ephesians 2.
+
+**6.** But lest we fall into the gross and detestable error of the Flacians, the Holy Spirit in the sacred writings carefully distinguishes human nature after the fall, which, considered of itself as God's work, is good, from the defect inhering in nature, lest either God be constituted the author of sin or the Devil the creator of the substance of human nature, and the Devil's works be mingled with God's works.
+
+**7.** For in the beginning man was created in God's image. Therefore his nature was intact, conforming in will, mind, heart, and the remaining powers, without any disorder, corruption, or rebellion, in all things to the rule of righteousness in God which was afterward promulgated through the law. [Genesis 1.]
+
+**8.** Therefore our first parents were not utterly extinguished after sin, but in respect of substance Adam and Eve were and remained the same as they had been before the fall. But while their substance remained, from righteous, holy, and intact they became unrighteous, sinful, and corrupted. This corruption is not the substance itself but in the substance, and thus a horrible deformation of the substance itself, on account of which the substance itself became hateful to God and worthy of eternal destruction.
+
+**9.** Hence human reason, having lost the light implanted in it through creation, became blind. It does not receive the things of the Spirit of God, but they are all foolishness to it. And the will is hostile to God, so that the whole man of himself and by his natural powers is not sufficient to think anything. [1 Corinthians 2; Romans 8.]
+
+**10.** This evil extends so widely in nature that it cannot be perfectly known by us, as it is written: “Man's heart is depraved and unsearchable.” Likewise: “In me (that is, in my flesh,) dwelleth no good thing.” [Jeremiah 17; Romans 7.][^xviii-10]
+
+[^xviii-heading]: The marginal entry reads “M. Christ. Hotzer, Stutgard.” The forename and place have been provisionally expanded.
+
+[^xviii-10]: The Jeremiah quotation is translated from the source's Latin, “*Pravum est cor hominis & imperscrutabile*,” rather than substituted with the longer KJV wording.
