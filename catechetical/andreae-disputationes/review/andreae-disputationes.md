@@ -5840,3 +5840,371 @@ After the disputation concerning the most holy Trinity and Christ's person, huma
 [^xviii-heading]: The marginal entry reads “M. Christ. Hotzer, Stutgard.” The forename and place have been provisionally expanded.
 
 [^xviii-10]: The Jeremiah quotation is translated from the source's Latin, “*Pravum est cor hominis & imperscrutabile*,” rather than substituted with the longer KJV wording.
+
+**11.** But that it is altogether and truly sin, worthy of eternal death, is evident <!-- Source: canvas 377, printed p. 353 --> from this: that it conflicts with God's law, according to that saying of John: “Sin is the transgression of the law.” [1 John 3.]
+
+**12.** For since the law requires not only sound, perfect, and holy thoughts, words, and deeds but also an intact nature, the matter itself demonstrates that not so much nature's works as nature itself conflicts with God's law on account of the lack of this integrity.
+
+**13.** But it conflicts with God's law not insofar as it is nature created by God, but insofar as it has been corrupted and deformed by the Devil through sin.
+
+**14.** For just as the power of thinking, speaking, and acting is and always remains God's work, while the wickedness and depravity of these is the Devil's work, these two concurring in all actual sins, so human nature with all its natural powers and faculties is God's work and remains so even in condemned sinners, nor does it ever become the Devil's work. With it, in man's conception and birth, concur wickedness and the defect inhering in it, inspired by the Devil, which renders nature itself also sinful, that is, contaminated, on account of which it becomes worthy of God's hatred and eternal wrath.
+
+**15.** But in this disputation the papists' rule is utterly false: “Nothing properly has the character of sin unless it is voluntary,” that is, done by one who knows and wills it.
+
+**16.** For this rule belongs to the civil court, where it has its place, and involuntary acts either are not held to be sins or are not punished equally with voluntary ones.
+
+**17.** But in infants it suffices for lawlessness that human nature does not correspond to the righteousness which is in God and to his holiness, before whom nothing polluted can stand.
+
+**18.** This rule must be opposed to all the specious thoughts of human philosophy, for the Holy Spirit so magnifies the greatness of this sin that human thought cannot attain to it. [Job 14; Romans 7; Genesis 6.]
+
+**19.** Therefore it must be established that original sin is by no means the least but, considered in its own manner, the greatest of all sins in God's eyes, because all actual sins are included in it, and original sin itself, inhering in nature until death, produces and works them as their fountain and origin. As it is written in Romans 7: “Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me.”
+
+**20.** Hence Christ says: “Except a man be born of water and of the <!-- Source: canvas 378, printed p. 354 --> Spirit, he cannot enter into the kingdom of heaven.” [John 3.][^xviii-20] This statement embraces not only adults but equally infants with them, and thus the whole human race.
+
+**21.** But just as the Council rightly asserts that original sin can be removed neither by the powers of human nature nor by any other remedy than the merit of the one Mediator, our Lord Jesus Christ, who reconciled us to God in his blood, being made unto us righteousness, sanctification, and redemption, so it conflicts with all Holy Scripture when it asserts that through the grace of our Lord Jesus Christ conferred in Baptism not only is the guilt of this sin remitted, but the whole of that which has the true and proper character of sin is removed, and strikes with an anathema those who teach that it is merely not imputed to the baptized.
+
+**22.** Likewise that addition in the Council's decree is also justly condemned: that God hates nothing in the regenerate, because there is nothing of condemnation in them.
+
+**23.** For although God neither hates nor condemns them because they have been engrafted into Christ through Baptism, nevertheless he always hates sin, as it is written: “For thou art not a God that hath pleasure in wickedness.” [Psalm 5.]
+
+**24.** But from the fact that God does not impute sin still inhering in nature, it does not follow that in its own nature it is not and does not remain sin as long as man carries it about.
+
+**25.** For the guilt of sin is one thing, the substance of sin another. Therefore when guilt has been removed, the defect inhering in nature is not immediately also removed.
+
+**26.** For guilt regards not sin itself but the man who has become guilty on account of sin. When it is remitted, the man himself, not sin, is freed from it.
+
+**27.** Just as Christ also died not to free sin from guilt, but to free man from sin and guilt alike: from the latter through Baptism, but from the former when man, having died, rises righteous and holy without any sin.
+
+**28.** And although through Baptism renewal also occurs, whereby the Holy Spirit purges away the remnants of sins, nevertheless in this life it is only begun and therefore not perfect, as the examples and complaints of the saints, and thus experience itself, demonstrate. Romans 7. [Romans 6, 7; Galatians 5.]
+
+**29.** But the fault does not lie in Christ's grace or merit, as though it were so weak that it could not suddenly remove all sin in Baptism. Rather, it has thus seemed good to God that in this life we should struggle <!-- Source: canvas 379, printed p. 355 --> with the remnants of sin, so that it may be for us a perpetual school of learning humility before God, exercising faith, and kindling true invocation in us, until we have utterly put off the body of sin. [Romans 6.]
+
+**30.** Therefore what the Council affirms, that there is nothing in the regenerate which God hates, is manifestly false.
+
+**31.** For no one is so deprived of sense as to call the evil concerning which the Apostle complains so greatly in Romans 7 a thing good, pure, holy, pleasing to God, or conformed to the divine law, since, as the Apostle testifies, it perpetually fights against the law of the mind and lusts against the Spirit even in the elect and truly regenerate. [Romans 7; Galatians 5.]
+
+**32.** Hence all who are truly godly and understanding see that between us and the papists there is not an empty dispute about words, but a controversy concerning by far the greatest matter of all, in which Christ's glory and men's eternal salvation are at stake. This consists in the true knowledge of sin and Christ; if these are unknown, our entire righteousness before God and the way of obtaining salvation are also unknown.
+
+**33.** Therefore the Devil's snares in this papal decree must be diligently recognized and observed. For they so greatly press and inculcate in this article that those regenerated through Baptism are pure, innocent, and immaculate, in whom there is no longer anything God hates, so that they may afterward build upon it and establish their horrible and manifest errors concerning righteousness before God, the perfect fulfillment of the law, the merits of good works, and satisfactions for sins, which they set against God's judgment and by which they merit eternal life, as the decrees and canons in the following articles manifestly teach.
+
+**34.** Therefore, lest godly minds be deceived by their outcries, in which they clamor that we detract from Christ's grace and merit and from Baptism's power, as though we preached a half-redeemer, so weak that he could remove only guilt but not the whole sin itself, they must be warned concerning these snares.
+
+**35.** For we openly teach that Christ has truly freed us not only from the guilt of sin but also from sins themselves, so that not only are they not imputed to us, but we are also eternally free from this disease.
+
+**36.** Yet we do not therefore teach, against the clear prophetic and apostolic testimonies, that this disease is utterly removed immediately in Baptism, because neither Christ nor the Prophets nor the Apostles taught this. Rather, we affirm that the remission of sins received in Baptism is obtained, so that on account of Christ's obedience they are not imputed but covered.
+
+<!-- Source: canvas 380, printed p. 356 -->
+
+**37.** He frees us utterly from them when, the body having been committed to burial, the new man rises without any sin.
+
+**38.** By this doctrine Christ is not constituted a half or weak Redeemer, but all the honor of redemption is attributed to him in its entirety, and it is asserted that he has freed us from all our sins by his blood. [Psalm 130; 1 John 1; Colossians 1.]
+
+**39.** Meanwhile, however, the Church must be rightly instructed concerning the inherent evil which Paul openly affirms inheres in nature even after Baptism has been received. Romans 6, 7, 8.
+
+**40.** Therefore the Council also palpably errs in this when it asserts that the catholic Church has never understood this evil inhering in nature to be called sin because it is truly and properly sin in the regenerate, but that it is called sin because it is from sin and inclines to sin, and that if anyone thinks otherwise, he is anathema.
+
+**41.** For this original defect is truly and properly sin, and thus the fountain and mother of all actual sins. “Out of the heart,” says Christ, “proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies.” [Matthew 15.]
+
+**42.** And this anathema strikes not only the Fathers and teachers of the ancient Church, but especially the Apostle Paul. He not only repeatedly calls this evil in the regenerate sin, Romans 6–8, but also describes it in such a way that he openly attributes to it the things which properly belong to sin, when he says: “In my flesh dwelleth no good thing.” “When I would do good, evil is present with me.” “The evil which I hate, that do I.” “I see another law in my members, warring against the law of my mind.” “I had not known lust, except the law had said, Thou shalt not covet.” Galatians 5: “The flesh lusteth against the Spirit.”[^xviii-42] All and each of these attributes openly demonstrate that original sin remaining in the baptized is truly an evil thing conflicting with God's law and will, and thus most properly sin.
+
+**43.** Thus although original sin is at once the effect and cause of sin—indeed the effect of the actual sin of the first parents and the cause of actual sins in their posterity—nevertheless nothing prevents it from also being truly sin of itself and by its own nature. For it is not good but evil, nor a mere absence of the righteousness which ought to be present, but an evil disposition conflicting with the holiness of the Lord's law, worthy of wrath and eternal death.
+
+**44.** By this decree of the Council of Trent no less wrong is also done to the catholic Church.
+
+[^xviii-20]: The source says “kingdom of heaven,” whereas John 3:5 in the KJV has “kingdom of God.”
+
+[^xviii-42]: The source's “The evil which I hate, that do I” combines the wording of Romans 7:15 and 7:19; the combined form is retained.
+
+<!-- Source: canvas 381, printed p. 357 -->
+
+**45.** For although the Fathers rightly contend that the concupiscence remaining in the regenerate is not sin, nevertheless it is manifest that they understand this not simply but in respect of guilt. As Augustine openly testifies when he says: “For this is not to have sin: not to be guilty of sin.” [Augustine, to Valerius, book 2, chapter 24.] The same: “The concupiscence which remains in the regenerate after Baptism is not called sin in the same way in which it makes one guilty.” [Against Julian, book 2.]
+
+**46.** Just as the same sin is also called by the Apostle condemning and not condemning in different respects.
+
+**47.** For when it is resisted through the Holy Spirit, it does not condemn, as it is written: “There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh.” [Romans 8.]
+
+**48.** But when it is not resisted but reigns, it condemns, as it is written: “Let not sin therefore reign in your mortal body, that ye should obey it in the lusts thereof.” [Romans 6.]
+
+**49.** Since these things are so in Holy Scripture, the answer to what the Council produces to establish its error is easy.
+
+**50.** For although the baptized have become beloved by God, nevertheless they are not therefore without any sin, pure and clean, nor is there nothing in them which God hates.
+
+**51.** For the law of sin fighting against the law of the mind is remitted in Baptism, but not ended, as Augustine says. Likewise: “It has not been abolished in such a way that there is no innate concupiscence in the flesh, but so that what was in him while living should not harm him when dead.” [Augustine, against Julian, book 5, chapter 5.] Likewise: “The answer is that the concupiscence of the flesh is remitted in Baptism not so that it does not exist, but so that it is not imputed. Although its guilt has now been discharged, nevertheless it remains until all our infirmity is healed.” [Augustine, to Valerius, book 1, chapter 25.]
+
+**52.** And since the Apostle so often admonishes us to put off the old man and put on the new, it is manifest that this has not been utterly completed and perfected in Baptism.
+
+**53.** For one who is renewed day by day has not yet been wholly renewed.
+
+**54.** Nor is original sin utterly extinguished in the baptized because in Baptism we have died to sin.
+
+**55.** For we have died to sin not simply, but in Christ.
+
+**56.** And thus Paul says that we are dead to sin because we have been released from the guilt of sin, which on account of Christ is not imputed and can no longer be condemned.[^xviii-56]
+
+**57.** But the mortification which Christ's Spirit works in the baptized, since it is only begun in Baptism, endures in us as long <!-- Source: canvas 382, printed p. 358 --> as in the flesh we sojourn away from the Lord, as the Apostle exhorts us to perpetual mortification of the flesh.
+
+**58.** Thus remaining concupiscence, when resisted, cannot indeed harm man, but it is not therefore removed from the number of sins.
+
+**59.** For just as adultery, after it was remitted to the penitent David through Christ, could no longer harm him, yet in the deed remained properly sin, namely conflicting with God's law, so original evil, although it cannot harm the baptized who resist it, nevertheless remains and is properly sin, from which all the saints pray to be freed. Psalm 32; Romans 7.
+
+**60.** But that God does not hate sin in the regenerate is not because it is unworthy of God's hatred, or because all its foulness and stain have been utterly removed, but because, remaining in nature, it is covered by Christ's blood.[^xviii-60]
+
+**61.** For if sin had been utterly removed in the regenerate, infants born of baptized parents would not contract true original sin from them, but the parents would transmit to them such concupiscence as was not truly sin. Therefore they would also have no need of regeneration. To affirm this would be not only absurd but altogether impious.
+
+**62.** Therefore, since the Council of Trent not only diminishes original sin in the regenerate but also openly denies it against the most manifest testimonies of Holy Scripture, it is manifest to all that its doctrine is blasphemous against God himself and must be detested by all godly men.
+
+**63.** Through it the Roman beast has laid a foundation for building up and propagating the Pharisaic righteousness introduced into the Church under the papacy by the power of darkness, when it teaches that sinful man, according to Christ's Gospel, is by no means justified before God by an alien righteousness imputed through faith, but by his own righteousness inhering in a nature clean, pure, and without any stain after the reception of Baptism, by which he merits the remission of sins and eternal life, as the disputation concerning justification by faith will openly demonstrate.
+
+[^xviii-56]: The source's passive “*nec damnari potest amplius*” is retained. Its grammatical reference is compressed and requires collation; the surrounding argument concerns release from condemning guilt.
+
+[^xviii-60]: The source here says that God “does not hate sin in the regenerate,” after distinguishing in theses 23–24 between hatred of sin and non-imputation to the person. The wording is retained, together with the explanation which follows.
+
+<!-- Source: canvas 383, printed p. 359 -->
+
+# Disputation XIX: Another Disputation on Original Sin
+
+1584\. Respondent: Master Andreas Osiander.
+
+## Thesis I
+
+**1.** The profession of physicians teaches by analogy that the true doctrine and knowledge of original sin is not only useful but also very necessary.
+
+**2.** For just as medical treatment is not only useless but even harmful when the actual disease is unknown, so also, unless the spiritual disease is rightly known, the greatness of the benefit and spiritual medicine which is found in Christ alone, the sole physician of our souls, is unknown.
+
+**3.** But knowledge of it is not born with us.
+
+**4.** For although wise philosophers saw great disorder in human nature, nevertheless they were utterly ignorant of the greatness of this disease, whence it came and how great it was.
+
+**5.** They dispute especially concerning the conflict of reason and the affections, since some ray of knowledge and wisdom concerning external things remained in man's mind after the fall of the first parents.
+
+**6.** Hence that common saying of the scholastic theologians, adapted from misunderstood philosophy to theology and spiritual things: “Reason always inclines toward what is best.” Yet reason, no less than disordered affections, most fiercely fights against God's Word and will in spiritual things and inclines toward what is worst.
+
+**7.** Thus also in the Church itself, the examples of those who sat at the Church's helm teach how great an ignorance prevailed in the time of the New and Old Testaments.
+
+**8.** Hence that blindness of mind is manifest: that they supposed satisfaction was made to God by outward obedience and his law perfectly fulfilled if someone were truly commended for civil righteousness. Against this Christ pronounces: “Except your righteousness shall exceed the righteousness of the scribes and Pharisees, ye shall in no case enter into the kingdom of heaven.” [Matthew 5.]
+
+**9.** But true knowledge of this evil must be sought only from God's indubitable Word, according to that saying of the Apostle: “I had not known lust, except the law had said, Thou shalt not covet.” [Romans 7.]
+
+<!-- Source: canvas 384, printed p. 360 -->
+
+**10.** But this defect is hereditary, not contracted by imitation but born with us. Nor is it a sin which is perpetrated, but one which is born and inheres in human substance and nature before man thinks, says, or does anything evil.
+
+**11.** Its cause is our first parents, who, deceived by the Devil, through transgression of the divine law not only corrupted their own nature but contaminated all their posterity as with a hereditary leprosy, so that men are neither conceived nor born without that sin, according to that saying of the Psalm: “I was conceived in sins; and in sins did my mother conceive me.” [Genesis 3; Romans 5; Psalm 51.][^another-original-11]
+
+**12.** But original sin is such a corruption of human nature and of all the outward and inward powers of soul and body that not only has nothing sound or uncorrupted remained in them, but man is altogether spiritually dead, as the Apostle testifies, so that we are not sufficient to think anything good of ourselves. [Ephesians 2.]
+
+**13.** Hence it is recognized how great this disease is: namely, its greatness can neither be conceived by any man's mind nor expressed by anyone's tongue.
+
+**14.** This is the fountain and origin of all actual sins, according to that saying: “The imagination of man's heart is evil from his youth.” [Genesis 8.]
+
+**15.** The primary seat of this sin is in the heart, as Christ testifies when he says: “Out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies.” [Matthew 15.]
+
+**16.** Against this David prays in the Psalm: “Create in me a clean heart, O God; and renew a right spirit within me.”
+
+**17.** Although this sin is not an external action and is not perpetrated in deed like actual sins, but inheres in nature, nevertheless its condition is such that on account of it those conceived and born in this sin are worthy of eternal death and hellfire.
+
+**18.** Nor can the Lord therefore be accused of any injustice. For since the Lord created our first parents in freedom of choice and is not the cause of their fall, but death is sin's just and due wages, whose effect is also the miserable corruption and thus destruction of nature itself, created by God in holiness and righteousness, God according to his infinite perfection and most holy will most justly avenges this very violation of his work with eternal death and hellfire. [Genesis 1, 2, 3; Romans 6.]
+
+[^another-original-11]: The source has “in sins” and “conceived” in both clauses of the Psalm quotation. Its wording is retained.
+
+**19.** From this it is manifest how necessary Baptism is for infants, even those born of <!-- Source: canvas 385, printed p. 361 --> godly parents. Through it they are regenerated and renewed, engrafted into Christ's body, which is the Church, and made participants in his merits. [Titus 3; John 3; 1 John 1.]
+
+**20.** For they do not receive godliness from godly parents by carnal birth as an inheritance, in the same way as they contract the defect from them at their very conception, as it is written: “To them gave he power to become the sons of God: which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.” [John 1.]
+
+**21.** Therefore those act godly who in a case of necessity, when ministers are absent, have infants baptized by a man or woman who is present.
+
+**22.** For although God's grace is not so bound to the Sacraments that God cannot save without them, nevertheless, because the Lord did not define a fixed time for receiving Baptism as we read was done concerning circumcision, godly parents therefore commend their godliness to God by this action, by which they testify how highly they esteem the Lord's covenant made with us in Christ and through Christ.
+
+**23.** But error concerning the doctrine of original sin occurs in two ways: some turn too far to the left, others too far to the right.
+
+**24.** For those who so diminish original sin as to say that it is only guilt arising from another's offense, namely that of the first parents, and not a horrible defect inhering in nature, contaminating it and making it abominable before God, we say wander far from the truth.
+
+**25.** For although guilt flows from the first parents into all men, on account of whose fall their entire posterity is worthy of eternal death, nevertheless the nature of their posterity is not without defect, being corrupted only by imitation. Rather, the nature of all and each who descend from the first parents by carnal birth is in itself so corrupted that they are sentenced to eternal death not only in respect of the sin of the first parents but also on account of this defect inhering in nature.
+
+**26.** Therefore the Anabaptists err horribly when they teach that infants are born without sin and therefore also have no need of Baptism, which is the washing of regeneration and renewal in the Holy Spirit. [John 3; Ephesians 5; Titus 3.]
+
+**27.** This is necessary for all descended from Adam without regard to age, according to that saying of Christ: “Except a man be born of water and of the Spirit, he shall not enter into the kingdom of heaven.” [John 3.][^another-original-27]
+
+**28.** For those err horribly who compare original sin after Baptism <!-- Source: canvas 386, printed p. 362 --> to tinder which easily catches the fire of sins, but is not sin if it produces no fruit from itself.
+
+**29.** For God hates and detests this corruption of nature not only as sin conflicting with and contrary to God's law itself, but also as the fountain of other sins.
+
+**30.** It is removed through Baptism not in such a way that it is no longer sin in the baptized, holy, and regenerate, but so that it is not imputed.
+
+**31.** From this the error of the Pelagians is plain. They contend that human nature even after the fall of the first parents is intact and uncorrupted, and indeed good and pure in spiritual things as regards its natural powers.
+
+**32.** Therefore they taught that man without grace, by the powers of unregenerate nature, can fulfill God's law, but can satisfy it more easily through grace.
+
+**33.** For so great is the perfection of the divine law, and on the other hand the corruption still inhering in human nature even in the regenerate, that on account of the greatness of this disease we cannot recognize how far we fall short of that perfection of the divine will expressed in the law, according to that saying of the Psalm: “Who can understand his errors? cleanse thou me from secret faults,” O Lord. [Psalm 19.]
+
+**34.** But far grosser is the error of the Gentiles, who, extolling the light of reason, were ignorant of the greatness of the blindness in man's mind, according to that saying of the Apostle: “Ye were sometimes darkness, but now are ye light in the Lord.” Likewise that saying of Christ: “If therefore the light that is in thee be darkness, how great is that darkness!” [Ephesians 5; Matthew 6.]
+
+**35.** Therefore in knowing and judging divine things, the more human reason and intellect strive to approach God by their own powers, without the light of God's Word and the Spirit of the Lord going before them, the farther they recede from him.
+
+**36.** Similarly also we condemn the heresy of the Semipelagians, who teach that man's nature after the fall is not utterly corrupted but half alive like a wounded man, and that some good powers remain in it, so that of itself in spiritual things it can begin, work, or cooperate in something good.
+
+**37.** By this doctrine the merit, honor, and glory of our Lord and Savior Jesus Christ are diminished, and it openly conflicts with Scripture, which testifies that man after the fall is spiritually dead. [Ephesians 2.]
+
+<!-- Source: canvas 387, printed p. 363 -->
+
+**38.** Thus those have not known the greatness of this evil who teach that original sin is only like a spot on the face or a color on a wall, which corrupts neither face nor wall but merely stains them while the integrity of both is preserved.
+
+**39.** Indeed, if the matter can be explained by any comparison, it is like leprosy, which corrupts the whole body. So also this original defect corrupts the whole human nature so horribly that it is rightly called an unspeakable evil.
+
+**40.** But since the ancient orthodox ecclesiastical writers call nature good in respect of its Creator even after the fall of the first parents, and the Flacians variously and craftily play upon the term “nature,” its equivocal use must be accurately and diligently explained.
+
+**41.** For sometimes it signifies substance insofar as it subsists of itself, was created by God, and has been propagated after the fall of the first-formed parents.
+
+**42.** At other times it signifies the inclination of the substance of created things, according to the common saying: “You may drive out nature with a pitchfork, yet it ever returns.”
+
+**43.** Therefore when we distinguish man's nature from original sin, we use the term “nature” not in the latter but in the former signification.
+
+**44.** But because corruption inheres in human nature from conception until death and is not utterly separated from it in this life, therefore we never say that it is absolutely good before God.
+
+**45.** But lest God's and the Devil's works be confused, or God be constituted the author of evil, human nature is called good insofar as it is from God, who commits no evil of fault, but evil insofar as it has been corrupted and deformed by the Devil.
+
+**46.** Whoever teaches concerning original sin in this manner by no means proclaims human nature after the fall good, nor diminishes the original defect or Christ's merit.
+
+**47.** Next, certain perverse teachers turn too far to the right: especially the Manichaeans, who falsely teach that original sin is something substantial and essential breathed into human nature by the Devil and mingled with it, as wine and poison are mixed.
+
+**48.** For sin, whether original or actual, is nothing subsisting of itself and in itself, but always inheres in another.
+
+<!-- Source: canvas 388, printed p. 364 -->
+
+**49.** Nor can Satan create substances, but only corrupt them by divine permission.
+
+**50.** Therefore it is evident that the Flacians have lost common sense together with reason. Seized by an enthusiast error, they deny that original sin is an accident and contend, to so great a disturbance and offense of God's Church, that it is rightly called substance properly and without any distinction of nature and corruption. Yet they are unwilling to be counted among the Manichaeans.
+
+**51.** They are worse than these in this respect: that the Manichaeans said something substantial and essential had been infused into human nature by the Devil, whereas the Flacians, denying this, vehemently contend that God's very creature, created by him, without any distinction between substance and corruption, is this very evil.
+
+**52.** Therefore they are rightly called not new Manichaeans but Flacians, because this new and monstrous opinion has recently been thrust into God's Church and was previously unheard of. It refutes itself by its palpable absurdity.
+
+**53.** For it strikes against all parts of Christian doctrine and conflicts with the things contained in godly and Christian catechesis.
+
+**54.** For the divine law accuses not nature simply, nor anything substantial in nature, but nature itself, created by God, on account of something else, either inhering in nature or perpetrated by nature, that is, by man himself.
+
+**55.** “Your iniquities have separated between you and your God, and your sins have hid his face from you, that he will not hear,” says the Prophet Isaiah. [Isaiah 59.]
+
+**56.** Nor indeed are the Flacians so stupid that, because this seems to be said only of actual sins, they should exempt and free original sin from the same charge, as though it made no separation between us and God. Rather, it is especially accused as the fountain and root of all sins, and thus a most savage beast, being the author and leader of this separation between God and men.
+
+[^another-original-27]: The source says “shall not enter into the kingdom of heaven,” preserving its variation from John 3:5's “cannot enter into the kingdom of God.”
+
+**57.** Thus idolatry, unbelief, blindness, and profanation of the divine name and of the Sabbath, inhering in nature and born with us; implanted and inborn disobedience and obstinacy; murder, adultery, fornication, theft, perjury, and innate evil concupiscence forbidden in the Decalogue—all together are sins which separate God from us and hide his face from us. Yet we are not simply <!-- Source: canvas 389, printed p. 365 --> these sins. Rather, these sins neither exist nor arise without us, but partly inhere in our nature and partly are perpetrated by us; on their account man is accused, judged, and condemned by the divine law.
+
+**58.** Likewise, all the articles of the Apostles' Creed oppose and contradict this gross and novel error.
+
+**59.** For when we believe and confess that God the Father, Creator of heaven and earth, has created us men even after the fall, by that very fact we also confess that our nature—however corrupt, yet God's work, not the Devil's, and acknowledged by God as the work of his hands—is not simply original sin, without any distinction between nature and corruption, or the defect inhering in it.
+
+**60.** For God neither created nor made original sin; the Devil alone is the author and creator of sin, as it is written: “When he speaketh a lie, he speaketh of his own: for he is a liar, and the father of it.” [John 8.]
+
+**61.** Just as Adam was created from the dust of the earth and Eve from Adam's rib, so we, created from human seed, are creatures not of the Devil but of God, as it is written: “It is he that hath made us, and not we ourselves.” Again: “Thine hands have made me and fashioned me together round about. Thou hast poured me out as milk and curdled me like cheese; thou hast clothed me with skin and flesh, and knit me together with sinews.” [Psalm 101; Job 10.][^another-original-61]
+
+**62.** Thus the Son of God assumed not sin but true human nature, of one species with ours, without sin; hence he is truly and rightly called our brother. [Psalm 28; John 20.][^another-original-62]
+
+**63.** Thus the Son of God delivered from all sins not sin but sinful man and his own creature, whom he still acknowledges as his creature, as it is written: “And he shall redeem Israel from all his iniquities.” [Psalm 130.]
+
+**64.** Thus the Holy Spirit sanctifies not sin but sinful man. Nor does he remit sins to sin, but to sinful man.
+
+**65.** Thus we believe in the resurrection of the flesh, or of man, who is God's creature, not of original sin.
+
+**66.** For the numerically same man who died and was buried will rise again without sin; sin itself will not rise again.
+
+**67.** The Lord's Prayer also confirms the same thing, in which Christ taught us to pray: “And forgive us our debts.” Here Christ plainly distinguishes the man who is a debtor, or sinner, from the debt, or sin.
+
+**68.**[^another-original-68] No less plainly does Baptism, instituted by Christ, support us: <!-- Source: canvas 390, printed p. 366 --> in it sin, not man, is drowned, and man is washed or cleansed from sins, not sin itself.
+
+**69.** Likewise, Christ's testament manifestly conflicts with that error, since it plainly testifies that Christ's body was given *for us* and his blood shed *for us for the remission of sins*, whether you call the sin original or actual.
+
+**70.** Here a distinction is plainly established between *us* and *sin*, from which Christ has delivered us by his body and blood.
+
+**71.** Finally, this error of the Flacians concerning the substance of sin also conflicts with the sixth part of the Catechism, concerning absolution, when it is said: “I, a minister of the Church, absolve thee from *thy sins*, in the name of the Father, and of the Son, and of the Holy Spirit.”
+
+**72.** For it is not sin itself but sinful man who is absolved and pronounced free *from sins*.
+
+**73.** From all these things it is evident that the Flacians' error concerning the substance of sin is downright madness, since they are unwilling to admit any distinction whatever between corrupted nature and the corruption which is original evil.
+
+**74.** The chief cause of this error is that they always consider how this corruption acts not without nature, by itself, as though separated from nature, but through human nature; indeed, nature itself perpetrates all actual sins because of the corruption which inheres in it.
+
+**75.** Hence they perversely conclude that there is no difference between corrupted nature, which is the cause, fountain, and origin of all evil thoughts, words, and deeds, and the defect of nature.
+
+**76.** Here they fail to notice the fallacy of passing from a statement made in a qualified sense to a statement made absolutely.
+
+**77.** For human nature is not the cause, fountain, and origin of evil actions absolutely, but in a qualified sense, that is, because of the defect inhering in nature, which properly is the cause of sin and the work of the Devil, not of God: namely, that miserable destruction and corruption of human nature described above.
+
+**78.** Therefore this error of the Flacians concerning original sin can be defended with no appearance of truth, either philosophically or theologically.
+
+**79.** For if we discuss it theologically, the words *substance* and *accident* are not found in the Holy Bible concerning this subject, since nowhere in Holy Scripture do we read: “Sin is a substance or an accident.”
+
+[^another-original-61]: The source prints “Psalm 101”; the quotation is Psalm 100:3 in current English numbering. The Job quotation is retained in its printed form, which omits “bones.”
+
+[^another-original-62]: The marginal reference appears as “Psalm 28.” The language about brethren is found in Psalm 22:22; the printed reference is retained here for collation.
+
+[^another-original-68]: Printed “78”; the sequential number 68 is restored.
+
+<!-- Source: canvas 391, printed p. 367 -->
+
+**80.** But if it is discussed philosophically, the definition or description of substance by no means applies to original sin, since substance is defined as a being which subsists of itself, needing no other thing in order to exist. This can in no way be attributed to original sin.
+
+**81.** For original sin is not a being subsisting of itself, but needs another in order to exist: namely, God's creature, in which it is.
+
+**82.** There are, however, only two intelligent creatures in which sin inheres and subsists: namely, the angelic and the human.
+
+**83.** For when the penalty of death is exacted from animals that kill men, as though they were sinners or guilty, this is said to be done rather with regard to the men to whose care they have been entrusted, so that they should be guarded in such a way as not to harm others.
+
+**84.** An accident, however, is that which is present or absent without the corruption of its subject.
+
+**85.** The thing itself teaches that this agrees with original sin in every respect.
+
+**86.** In this controversy, too, the *homonymy*, or equivocation, of the word *corruption* must be carefully noticed.
+
+**87.** For one kind of corruption is substantial, by which a thing created by God is utterly destroyed. The philosophers call this a movement from *being* to *non-being*.
+
+**88.** Another is accidental, by which a thing is not so corrupted that it altogether ceases to exist, but, while its substance remains, it is deformed in quality.
+
+**89.** Thus we say that Adam and Eve were corrupted after committing sin, not that after the fall they were altogether reduced to nothing and that other bodies and other souls were created by God.
+
+**90.** For Adam, who was created by God in the beginning in true righteousness and holiness, remained the *numerically same* Adam even after the fall. Nor was he a new or different Adam in substance, but that very same Adam.
+
+**91.** Yet Adam differed from himself in quality: before the fall he was godly, righteous, and holy; after the fall, however, ungodly, unrighteous, profane, and no longer holy but a sinner.
+
+**92.** When original sin is distinguished from the substance and essence of man, something in man is not said to sin in such a way that man himself is exempted and excluded from sin of this kind.
+
+**93.**[^another-original-93] For whatever good or evil there is, man, whether good or evil, possesses and performs it.
+
+**94.** And just as sin, whether original or actual, neither exists nor subsists of itself, but only in angelic or human nature, so <!-- Source: canvas 392, printed p. 368 --> original sin also accomplishes nothing of itself, apart from man; rather, man, contaminated by original sin, commits actual sin.
+
+**95.** Therefore, when the Apostle Paul says, “If I do that I would not, it is no more I that do it, but sin that dwelleth in me,” this is not to be understood as though original sin accomplished something without Paul, but that it happens against Paul's will, *insofar as* his nature has been regenerated. [Romans 7.]
+
+**96.** For regeneration is not perfect in this life, but only begun. And we have received only the firstfruits of the Holy Spirit, not the tithes. [Romans 8; Ephesians 3.][^another-original-96]
+
+**97.** Therefore there is a perpetual conflict of flesh and Spirit in every regenerate man, as though there were two men, flesh and Spirit, as the Apostle testifies: “The flesh lusteth against the Spirit, and the Spirit against the flesh: and these are contrary the one to the other: so that ye cannot do the things that ye would.” [Galatians 5.]
+
+**98.** In this way the Apostle admonishes us to mortify the old man and put on the new: not because there exist two men differing in substance, but because one and the same man is partly regenerate and partly unregenerate. [Ephesians 4.]
+
+**99.** For whereas the other, actual sins consist in actions, whether internal or external, original sin consists not in action but in the nature, substance, and essence of man.
+
+**100.** Therefore, in defining the distinction between original and actual sins, Luther could not explain original evil otherwise or more suitably than through these terms: that it should be called a sin of nature, an essential sin, and a sin of the person, since it is not an internal or external action, but is in man's very nature or essence, which it corrupts.
+
+**101.** But it by no means follows from this that man's corrupted nature itself, with no distinction established between corruption and corrupted nature, is properly original sin itself.
+
+**102.** For as far as God's work is removed from and differs from the Devil's work, so far also does human nature—which is God's work even after the fall, in corrupted men—differ from corruption itself, which is the Devil's work.
+
+**103.** From this it can be understood how necessary it is to contradict this error concerning the substance of sin, lest a confusion of God's work and the Devil's be introduced.
+
+**104.** For so great is Satan's fury, and so great the frivolity and inconstancy of human nature, that there is no error, however gross, which, if it has obtained eloquent <!-- Source: canvas 393, printed p. 369 --> advocates and defenders well versed in fallacies, cannot easily lead very many into it under some appearance of truth.
+
+**105.** This must also be admitted concerning this gross error. Thus it would be astonishing that even one, or several, learned men could fall into this error, or persevere in it after being admonished and refuted, were we not reminded by that saying of the Apostle that the evil spirit is powerful in the children of disobedience and blinds the minds of unbelievers. [Ephesians 2; 2 Corinthians 4.]
+
+**106.** Walking on the royal road, we follow what Holy Scripture dictates, as in the other parts of doctrine, so that we distinguish God's work from the Devil's and celebrate God's goodness in human nature in such a way that we neither prove blasphemous against God himself by confusing nature with corruption itself, nor diminish original evil, nor attribute anything in spiritual matters to the human powers of unregenerate man; and in this way Christ's honor may remain inviolate.
+
+**107.** For these three things especially must be observed in this disputation concerning original sin: namely, first, that we retain the distinction between God's creature and its corruption, between God's work and the Devil's, not only in our first parents but also after the fall in all other men corrupted by original sin.
+
+**108.** Next, that we do not diminish original evil; for when it is diminished, Christ's benefit is also diminished.
+
+**109.** Finally, that the greatness of Christ's merit be celebrated. He alone, and no other, has raised us to spiritual life when we were spiritually dead through original sin. By his Spirit nature is renewed, and all thoughts, words, and deeds which God approves are brought about in the elect.
+
+To him, together with the Father and the Holy Spirit, be praise, honor, and glory forever. Amen.
+
+[^another-original-93]: Printed “91”; the sequential number 93 is restored.
+
+[^another-original-96]: The source reads *non decimas*, “not the tithes.” This unusual contrast is retained for source collation rather than replaced with an inferred expression such as “not the fullness.”

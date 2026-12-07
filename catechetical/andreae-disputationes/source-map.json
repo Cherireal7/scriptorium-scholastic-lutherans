@@ -212,8 +212,14 @@
   {
     "title": "Disputatio Contra Concilium Tridentinum, De Peccato Originis.",
     "first_canvas": 375,
+    "last_canvas": 382,
+    "status": "first_draft_complete_audit_pending"
+  },
+  {
+    "title": "Alia Disputatio De Peccato Originis. (1584)",
+    "first_canvas": 383,
     "last_canvas": 393,
-    "status": "in_progress"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Magnificio Viro ... Domino Achatio Hohenfeldero ... Iacobus Andreae D. Salutem.",

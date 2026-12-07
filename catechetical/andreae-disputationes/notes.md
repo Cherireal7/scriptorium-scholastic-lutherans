@@ -79,3 +79,5 @@ XV fully drafted through168, canvases319–344. Continuous sequence1–168 verif
 XVI completed first draft1–122, canvases344–363. Contiguous sequence verified. Repeated opponent quotations and all nine arguments preserved. XVI43 damaged/awkward Damascene wording provisionally rendered with note;90 source Philippians2 ending differs from KJV, retained. Unnumbered image-of-God disputation heading/preface/1–6 drafted364; NEXT7 begins365. All audits pending.
 
 Image-of-God disputation38 and XVII free-will51 fully drafted, canvases364–375; sequences verified. XVIII heading and1–10 drafted375–376. NEXT11 begins376 continues377. XVII3 source marginal Ecclesiasticus16 for15:14 noted. XVIII respondent Hotzer provisional. All source/KJV audits pending.
+
+XVIII complete first draft63 theses375–382; XIX complete109 theses383–393, including doxology. Both number sequences verified. Contents21 confirms XIX separate from XVIII; library range split accordingly. XIX68/93 printed78/91 restored with notes;61/62 marginal Psalms and96 non decimas retained for collation. XVIII56/60 unusual assertions retained with notes. NEXT dedication394–396, then XX396–405. All audits pending.
