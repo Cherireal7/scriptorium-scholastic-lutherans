@@ -9514,3 +9514,207 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 **9.** For God's true Church recognizes two parts of true repentance: namely contrition, that is, true recognition of sin, by which a man, knowing that he has offended God, grieves from the heart; and faith, which is trust in God's mercy promised and imparted on account of Christ the Mediator. By this we firmly believe that he freely saved us, not from works of righteousness which we had done, but according to his mercy. When this conversion to God has taken place, we bring forth fruits worthy of repentance, by which we demonstrate our conversion before men and begin a new obedience. [Titus 3; Luke 3.]
 
 **10.** And since man's whole life is nothing other than continual repentance, we do not greatly contend if some, counting the fruits together with conversion to God, establish three parts of repentance: contrition, faith, and new obedience.
+
+**11.** For the former division regards the time at which a man who has fallen from God's grace <!-- Source: canvas 550, printed p. 526 --> is restored to it.
+
+**12.** But the latter embraces the whole course of life, in which we strive toward God, that, entirely delivered from sins, we may always live before him in perfect righteousness.
+
+**13.** But in order that the sorrow of contrition may be sharpened, the recognition of sin which produces it, if it is true, must be conceived from sermons concerning God's wrath against sin, from the public and private calamities of the human race, and most of all from the death of the Son of God, who had to become a sacrifice for the sins of the whole world.
+
+**14.** But not only outward offenses must be acknowledged; inward uncleanness also must be lamented: namely doubt concerning God, complacency, admiration of ourselves, pride, contempt of others, malevolence, envy, the flames of wicked love, and other vicious affections.
+
+**15.** Above all, wicked complacency must be driven from men's minds, by which men indulging their vices nevertheless promise themselves God's grace.
+
+**16.** Therefore the preaching of the Law is very necessary not only for open and manifest despisers of God's wrath, but also for truly godly men, on account of the disease inherent in nature, so that, strengthened by the Holy Spirit's continual help, they may endeavor to guard themselves against falls and repress their corrupt nature.
+
+**17.** From this it is evident how not only absurd but also destructive is the opinion which asserts that the Law ought not to be taught in the Church of the faithful. It was therefore preached through the fathers, then revealed with a terrible voice on Mount Sinai, and continually repeated through the prophets, Christ, and the apostles, that we might know it to be God's eternal and immutable judgment, declaring his wrath against sin.
+
+**18.** But because the preaching of the Law and God's wrath produces despair, and no conversion to God would take place unless consolation were added, therefore the other part of repentance is also necessary, namely faith, which maintains that our sins are forgiven on account of the Son of God.
+
+**19.** This is not merely knowledge of the Law or of history, but trust in God's mercy, by which each person believes for himself that his sins are truly forgiven by God freely on account of Christ, that is, not on account of our worthiness or our merits.
+
+**20.** This makes the distinction between the contrition of Judas and of Peter. For because faith did not accompany Judas's contrition, overwhelmed by terrors he rushed into eternal destruction. But faith accompanied Peter's contrition; therefore he revived from his immense sorrows.
+
+<!-- Source: canvas 551, printed p. 527 -->
+
+**21.** This same faith also makes the distinction between servile and filial fear. Servile fear is terror without faith, which in reality flees from God. But filial fear is terror by which a man grieves that he has offended God, yet does not flee from him, but seeks him in confidence in the Mediator and approaches him in full assurance of faith, seeking and receiving the forgiveness of sin.
+
+**22.** But these things are learned more rightly in exercises of godliness and in true temptations than apprehended in disputations.
+
+**23.** Doubt must by no means be nourished in men's minds, by which, remaining perpetually suspended and uncertain, they do not dare confidently to promise themselves God's grace.
+
+**24.** For God therefore revealed his will through the preaching of the Gospel and sealed his promises through the sacraments, that the faithful might not doubt it at all.
+
+**25.** Nor should consideration of our unworthiness, weakness, and lack of disposition stand in the way of this confidence.
+
+**26.** For Christian faith rests not upon our worthiness, but upon the worthiness and merit of Christ alone, which is wholly ours through faith. He was born, suffered, and died not for himself but for us.
+
+**27.** Therefore we fearlessly affirm that those who teach and confirm this papal doubt, so far as lies in them, overthrow Christian faith and religion from their foundations and render them entirely useless.
+
+**28.** Likewise also particular election ought not to draw the minds of the godly away from this confidence, since it is to be sought only in the universal promises of grace revealed through Christ.
+
+**29.** Likewise all the godly must condemn the papal doctrine concerning repentance, by which they have taught that it is wholly divided into contrition, auricular confession, and satisfaction, and that by the sorrow of contrition, the blush of confession, and the labor of satisfaction, satisfaction is made to God for sins committed and man is reconciled to him.
+
+**30.** For our sorrow, which we conceive from the recognition of sin, does not compensate for the pleasure of sin which men have experienced in their sins; rather, Christ's sorrow does, concerning which it is written: “Surely he hath borne our griefs, and carried our sorrows: he was wounded for our iniquities, and bruised for our offenses.”
+
+**31.** Nor does our shame before the priest in confession cover our <!-- Source: canvas 552, printed p. 528 --> shamelessness, by which we did not fear to sin in God's sight, but Christ's shame does. Concerning this the same prophet says: “He hath no form nor comeliness; we saw him, and there was no appearance; we desired him despised.”[^xxxvii-31]
+
+[^xxxvii-31]: The source's compressed quotation ends *desideravimus eum despectum*. Its unusual wording is retained provisionally; it requires collation against the Latin biblical version being cited.
+
+**32.** Nor does our satisfaction imposed by the sacrificing priest, such as fasting, prayer, and almsgiving, satisfy the Father for our sins, but Christ's passion and death do. As it is written: “The Lord hath laid on him all our iniquities. The chastisement of our peace was upon him; and with his stripes we are healed.” Likewise: “He is the propitiation for our sins: and not for ours only, but also for the sins of the whole world.” [Isaiah 53; 1 John 2.]
+
+**33.** Therefore it is a destructive error, to be entirely uprooted from men's minds, that the sorrow of contrition—or, as they themselves say, of attrition if contrition is not complete—blots out sins before God. By this the merit of Christ's passion is diminished.
+
+**34.** Godly minds must also be delivered from the miserable torture chamber of consciences produced by auricular confession, by which each person was enjoined, as a necessity for eternal salvation, to enumerate before a priest all the sins of which he is conscious, with their circumstances.
+
+**35.** Just as this lacks a divine command, so it is also impossible, according to that saying: “Who can understand his errors?” [Psalm 19.]
+
+**36.** And those greatly err who, deceived by the analogy of bodily diseases, deny that diseases of the soul can be cured unless they are disclosed with their circumstances to a minister of the Church, since the reason for the difference is manifest.
+
+**37.** For since particular remedies are applied to particular diseases, knowledge of the individual diseases is necessary for the physician.
+
+**38.** But for the death of the soul one sole and common medicine and plaster has been prepared: Christ's death, whose blood cleanses us from all sin. [1 John 1; Colossians 1.]
+
+**39.** Meanwhile we by no means deny that godly confession has a salutary use; one form is public, another private.
+
+**40.** By public confession we understand not only that in which, in each public assembly, with the minister of the Church leading, a serious confession of sins is made to God by all, but also that in which the faithful, assembling in a solemn fast to avert the public calamities by which they are oppressed, publicly confess their sins and sought the forgiveness of sins and mitigation of punishments.
+
+**41.** Private confession likewise is also twofold. For either those who approach the Lord's Supper privately confess their sins to the minister of the Church, <!-- Source: canvas 553, printed p. 529 --> or private persons are reconciled with private persons by whom they have been offended or whom they have offended.[^xxxvii-41]
+
+[^xxxvii-41]: The source prints this paragraph as “43,” then continues with 42 and 43. The first number has been restored to 41 without omitting any text.
+
+**42.** Although the former confession, made to a minister of the Church, must by no means be urged as a divine command, nevertheless it is very salutary for raising troubled consciences and instructing the unlearned.
+
+**43.** And the custom of seeking absolution is a testimony to this article: that the fallen who amend themselves are received by God and ought to be received by the Church.
+
+**44.** In requiring it, pastors ought to employ such moderation that it is not turned into a torture chamber of consciences.
+
+**45.** But the latter is commended by Christ himself, who commands you to leave your gift before the altar and first be reconciled to your brother before performing sacred rites.
+
+**46.** To this also a promise is added: “Whatsoever ye shall loose on earth shall be loosed in heaven.”
+
+**47.** But three things must be considered in seeking absolution. First, each person should lament his falls and confess himself liable to God's wrath. Next, they should ask that the voice of the Gospel be applied to them, by which they may console themselves and rouse faith. Finally, they should also profess an intention that is by no means hypocritical, by which they intend to bring forth fruits worthy of repentance.
+
+**48.** Satisfaction was an ancient custom in the Church, where the fallen who had defected from the Gospel through fear of punishments, or had been defiled by murder or manifest lusts, were not received unless they had first been chastised.
+
+**49.** At first this was observed for the sake of example, so that others, admonished, might govern their conduct more diligently; and also so that their minds might be tested, whether they were sincerely returning to the Church.
+
+**50.** And the whole matter was a rite of outward order, not pertaining to conscience or the forgiveness of sins.
+
+**51.** For those truly contrite through recognition of their sins and raised up by faith in the promises of the Gospel had already been truly absolved from their sins before God by the divine judgment and reconciled to him.
+
+**52.** But lest others sin by their example, some severity was employed in testing their repentance.
+
+**53.** But the impenitent and those persisting in their sins were excluded from the common fellowship, and God's wrath was announced to them.
+
+<!-- Source: canvas 554, printed p. 530 -->
+
+**54.** And this was not ineffective, but the punishments followed which that denunciation threatened.
+
+**55.** That custom is by no means to be disapproved which the primitive Church observed according to apostolic admonition under the raging tyranny of the Roman emperors and also enlarged by its own traditions.
+
+**56.** Nevertheless, since it was a matter purely of outward order for preserving public discipline, we by no means think that this part of ecclesiastical discipline is neglected by those who entrust this whole matter to the severity of a godly magistrate.
+
+**57.** For the councilors of each place are truly those elders whom apostolic doctrine had set over the churches everywhere under tyrants, at a time when the profane magistrate by no means reckoned as crimes those things which are most severely punished by the authority of a Christian magistrate.
+
+**58.** But as for their supposing that this takes place without true repentance, the same may no less truly be affirmed concerning ecclesiastical penalties, which the wicked can fulfill without serious repentance.
+
+**59.** Therefore we judge that provision is most rightly made for the churches, also according to the apostles' doctrine, and thus for public discipline, if the severity of the magistrate and councilors is joined with the salutary admonitions of a godly pastor. Let them retain the mixed multitude in its duty no less by their own example than by the severity of punishment; God alone rules over their souls and consciences.
+
+**60.** In this manner we judge that satisfaction is made to God and the Church, and much more so than if tribunals are established which are not commanded by the Lord's Word, whose censure commonly troubles the doves while neglecting those who do greater harm by their example and authority.
+
+**61.** But that the monks, either ignorant of this custom of the ancient Church or deliberately wishing to be ignorant, have changed this part of public discipline into a torture chamber of consciences, we judge by no means tolerable in the Church.
+
+**62.** For they defined satisfactions by works not owed, by which they taught that either the punishments of purgatory or other temporal punishments are redeemed: since God is merciful, he indeed remits guilt on account of Christ, but changes eternal punishment into the temporal punishment of purgatory. Part of these punishments is remitted by the power of the keys, but part must be redeemed by satisfactions.
+
+**63.** This false opinion of theirs conflicts with the principal article of Christian faith and religion <!-- Source: canvas 555, printed p. 531 --> concerning the redemption of the human race accomplished through the Son of God.[^xxxvii-63]
+
+[^xxxvii-63]: The source appears to repeat “62” at this paragraph; the evident sequence is restored to 63.
+
+**64.** For Christ did not deliver us from the guilt of sin in such a manner as to leave its punishment, wholly or partly, to be redeemed by our works.
+
+**65.** For since to remove guilt is to appease God's wrath, and eternal death is nothing other than experiencing God's horrible and ineffable wrath, we must know that guilt and eternal death are removed together on account of Christ, not on account of any compensation of ours. As it is written: “The sting of death is sin; but thanks be to God, which giveth us the victory through our Lord Jesus Christ.” Likewise: “O death, I will be thy death.” [1 Corinthians 15; Hosea 13.]
+
+**66.** And it is plainly absurd that they invent that temporal punishments of sins are remitted on account of works not owed, concerning which it is said: “In vain do they worship me with the commandments of men.” [Matthew 15.]
+
+**67.** But that the Lord, after forgiveness of sins and reconciliation with him, also exercises his elect through temporal punishments: we must know that these are by no means compensations for sins committed.
+
+**68.** For there are other reasons why God inflicts them, namely that the elect may be admonished concerning the sin inherent in the flesh, an evil which the Church alone rightly understands. Since the Devil rages furiously against it, God wills through recognition of our weakness and through afflictions to lay down our confidence in ourselves and to kindle prayer.
+
+**69.** These afflictions are testimonies of the doctrine of the Gospel, when the faithful do not succumb in them and through these very things are made like the image of the Son of God. They are testimonies of immortality and future glory, with which they will be recompensed by God's gratuitous mercy.
+
+**70.** Although God often punishes particular sins with particular punishments, as he punished David, Samson, Solomon, Uzziah, Josiah, Nebuchadnezzar, and countless others, nevertheless we must know that punishments can be mitigated through repentance or entirely remitted. As it is written: “If we would judge ourselves, we should not be judged by the Lord.” [1 Corinthians 11.]
+
+**71.** But the sayings produced from Scripture, such as that of Tobit, “Almsgiving delivers from every sin and from death, and will not suffer the soul to go into darkness,” and that of Daniel, “Redeem thy sins by alms, and thine iniquities by mercies toward the poor,” must be understood according to the analogy of faith. [Tobit 4.]
+
+<!-- Source: canvas 556, printed p. 532 -->
+
+**72.** For if almsgiving delivers from every sin, Christ died in vain. [Galatians 2.]
+
+**73.** But if Christ alone delivered us from every sin and death, almsgiving cannot deliver from any sin, and thus not from death. [1 John 1; John 1.]
+
+**74.** Yet almsgiving also delivers from sin when, as an outward virtue, it drives away avarice, which according to the Apostle's testimony is the root of all evils and casts men into various temptations, snares of the Devil, and many foolish and harmful desires, leading them into ruin and destruction.
+
+**75.** Thus also by clemency and beneficence Nebuchadnezzar would have mitigated the temporal punishment which the Lord had inflicted upon him for cruelty. The prophet speaks only of this mitigation. [Daniel 2.][^xxxvii-75]
+
+[^xxxvii-75]: The source prints Daniel 2; the preceding appeal concerning Nebuchadnezzar is associated with Daniel 4. The printed reference is retained.
+
+**76.** Therefore, since the satisfactions of the monks obscure the Law and Gospel and magnify the dignity of human traditions, they must not merely be censured, but severely refuted and driven from God's Church.
+
+**77.** For just as the Law makes all men guilty, and the Gospel absolves all believers from guilt and eternal punishment on account of Christ, so God is worshiped only by works commanded by himself. By these satisfaction is not made for sins, but gratitude toward him and faithfulness toward the neighbor are declared.
+
+**78.** Therefore no one need allow himself to be moved by the papists' clamoring that, when the ceremonies of canonical satisfactions are abolished, discipline is not only relaxed but indescribable harm is also inflicted upon souls. They endeavor to cloak these satisfactions with various pretexts: namely, that they satisfy God's justice, since he is no less just than merciful; and they adorn them with the title of mortification.
+
+**79.** For Christ has most perfectly satisfied God's justice for all believers. He is the end and perfection of the Law, and thus our righteousness, made sin for us so that God's righteousness might be fulfilled in us and we might become in him the righteousness of God, that is, righteous, pleasing, and acceptable to God. [Romans 10; 2 Corinthians 5.]
+
+**80.** And the mortification of the flesh concerning which Holy Scripture preaches is far different from the monks' hypocrisy, with which they adorn their traditions.
+
+**81.** For true and unfeigned mortification is true sorrow in contrition or patience, enduring true afflictions. Concerning this the Apostle says: “Everywhere bearing about in the body the dying of the Lord Jesus Christ.” [2 Corinthians 4.]
+
+<!-- Source: canvas 557, printed p. 533 -->
+
+**82.** But torments voluntarily undertaken without God's command, such as the lacerations of the body which the sacrificing priests of Baal inflicted upon themselves, fall under the rule: “In vain do they worship me with the commandments of men.”
+
+**83.** Meanwhile, nevertheless, we by no means condemn voluntary diligence in restraining the flesh: temperance in food and drink, diligence in labors, keen attention to studies, prayer, and the other duties of one's calling. All these are owed works and virtues concerning which commands have often been given: “Take heed lest your hearts be overcharged,” etc. Likewise: “I bring my body into subjection.”
+
+**84.** While the faithful strive for this, they by no means think that they are making satisfaction to God for sins, but prepare themselves to perform the works of their calling.
+
+# Disputation XXXVIII: On Extreme Unction
+
+1574\. Respondent: M. Paul Vogel, of Gerlingen.
+
+## Theses
+
+**1.** Since sin is committed against God in both ways, when divine worship is instituted without God's Word or when divinely ordained sacred rites are abolished, we shall explain in this disputation what a Christian ought to think concerning the customary anointing which they call extreme unction.
+
+**2.** The scholastic doctors say that this is a sacrament through which both forgiveness of sins and alleviation of bodily infirmity, if expedient, are conferred upon the sick person.
+
+**3.** According to their doctrine it consists of oil consecrated by a bishop and this form of words: “Through this holy anointing and his most gracious mercy, may God pardon you whatever you have sinned through sight, through hearing, smell, taste, and touch.”
+
+**4.** Although they do not confess that this is absolutely necessary for obtaining eternal life, nevertheless they teach that it must not be omitted through contempt or negligence.
+
+**5.** They refer its institution to Christ as its author, who is said to have commanded this to his apostles.
+
+**6.** But what happened to the anointing customary among God's people is what happened to very many other things <!-- Source: canvas 558, printed p. 534 --> by no means blameworthy in their own nature and order: when their circumstances were not properly considered, they contracted some fault through men's perverse opinion or were entirely diverted to a foreign use.
+
+**7.** For as to the evangelist Mark's testimony that the apostles employed oil in curing the sick, they did not proclaim it as a sacrament instituted by Christ, but performed miracles to confirm the doctrine of the Gospel. [Mark 6.]
+
+**8.** Since this gift remained for some time in the primitive Church, so that through miracles God might remedy the faith of the weak, St. James taught that this anointing for the recovery of health ought by no means to be neglected by the sick. [James 5.]
+
+**9.** But after this gift, like very many others, declined, posterity retained the ceremony employed by the ancestors.
+
+**10.** And when it no longer bestowed bodily health upon the sick, it was horribly corrupted and changed to a use most foreign to Christ's will and the apostles' practice.
+
+**11.** For although according to Mark and St. James the apostles applied it to the sick for the recovery of bodily health, the sacrificing priests were carefully enjoined not to confer this holy sacrament of unction upon anyone for whose life any hope remained. [Mark 6; James 5.]
+
+**12.** And the very form of this sacrament devised by the sacrificing priests speaks nothing concerning bodily health, but only concerning forgiveness of sins.
+
+**13.** Since this form has no testimony either of Christ or the apostles or the primitive Church, it ought to be eliminated from God's Church as a human tradition, even if no superstition or ungodliness had been added.
+
+**14.** For it is not in man's power to institute sacraments in God's Church through which God applies the forgiveness of sins to men.
+
+**15.** But to this rashness is also added a magical incantation, by which not simple oil but oil defiled by a magical incantation is set before the sick as an idol.
+
+**16.** For it is first consecrated by the bishop, enchanted by his murmuring, and greeted on the ninth occasion with bent knee, when he says three times: “Hail, holy oil. Hail, holy chrism. Hail, holy oil.” This salutation is nothing other than an idolatrous incantation, to say nothing of the impious exorcism by which God's creature is horribly contaminated. [In the Pontifical, concerning the office of Thursday in the Lord's Supper.][^xxxviii-16]
+
+[^xxxviii-16]: The source reads *nona vice*, “on the ninth occasion.” This unusual specification is retained for comparison with the cited liturgical text.

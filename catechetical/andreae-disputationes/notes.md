@@ -119,3 +119,8 @@ All Cyril extracts527–530 translated, including every separate citation. Audit
 ### Checkpoint: Confirmation complete; Repentance begun
 
 XXXVI all45 complete543–548. Preserve entire papal formulas28–30, including thrice-repeated greeting; 25 restored from printed35;35sourceRev17 retained;42permittendo retained;44Augustine3c16 provisional. XXXVII1–10 complete548–549; next11starts549continues550. 7sourceMatthew13insteadLuke retained.
+
+
+### Checkpoint: Repentance complete, Unction begun
+
+XXXVII84complete548–557; printed41as43and63as62 restored with notes. Audit31Isa53desideravimus eum despectum anomalous preserved;40tense change retained;66Matthew15 smallref provisional;70Josiah retained;75Daniel2retained. XXXVIII1–16complete557–558; next17canvas559.16nona vice retained footnote.
