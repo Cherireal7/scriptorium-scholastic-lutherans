@@ -1,41 +1,54 @@
 #!/usr/bin/env python3
-"""Build the entire working manuscript as clearly labelled review proofs."""
+"""Rebuild matching house-format DOCX/PDF review proofs, without a release claim."""
 from pathlib import Path
-import importlib.util, subprocess, re, hashlib
-root=Path(__file__).resolve().parents[2]
+import hashlib
+import json
+import os
+import subprocess
+import tempfile
+import xml.etree.ElementTree as E
+from xml.sax.saxutils import escape
+
 vol=Path(__file__).resolve().parent
+root=vol.parents[1]
 review=vol/'review'
 master=review/'andreae-disputationes.md'
-stem='Andreae-Collected-Disputations-1593-English-REVIEW-PROOF'
-spec=importlib.util.spec_from_file_location('housebuild',root/'shared/build-mac.py')
-house=importlib.util.module_from_spec(spec);spec.loader.exec_module(house)
-notice='''# Andreae: Collected Theological Disputations
-
-English translation of the Montbéliard edition, 1593.
-
-Scholastic Lutherans — complete first draft for review.
-
-**REVIEW PROOF: full source-fidelity and quotation audits remain in progress. This is not a publication-ready edition.**
-
-Translation prepared with Astra. The first two opening translations were made afresh with the rest of this manuscript. The original prefaces, dedication, index, poem, all fifty indexed disputations, and embedded supplementary texts are included. Editorial notes distinguish source anomalies and unresolved readings. Source page anchors remain in the editable master.
-
-Copyright © 2026 The Scholastic Lutherans translation team. English translation licensed under CC BY-NC-SA 4.0. The sixteenth-century source is in the public domain.
-
-'''
-md=notice+master.read_text()
 build=review/'build';build.mkdir(exist_ok=True)
-body=subprocess.run(['pandoc','-f','markdown+smart','-t','html5','--section-divs','--wrap=none','--toc','--toc-depth=1','--standalone'],input=md,text=True,capture_output=True,check=True)
-if body.stderr: print(body.stderr)
-css=house.CSS+'''\n@page :left {margin-left:.58in; margin-right:.8in;} @page :right {margin-left:.8in; margin-right:.58in;} @page {margin-top:.65in; margin-bottom:.65in; @top-center {content:"Andreae · Review proof · Audit pending";font-family:Palatino,serif;font-size:8pt;}} section.level1 {break-before:right;} h1 {font-size:26pt;} nav#TOC {break-before:right;break-after:page;} nav#TOC ul {list-style:none;padding-left:0;} nav#TOC li {font-size:10pt;margin-bottom:5pt;}'''
-page=body.stdout.replace('</head>','<style>'+css+'</style></head>')
-page=re.sub(r'<title>.*?</title>','<title>Andreae — Complete English Review Proof</title>',page)
-# Keep PDF named destinations within the reader specification's name limit.
-for anchor in set(re.findall(r'id="([^"]+)"', page)):
-    if len(anchor.encode('utf-8')) > 100:
-        short='section-'+hashlib.sha256(anchor.encode()).hexdigest()[:20]
-        page=page.replace('id="'+anchor+'"', 'id="'+short+'"')
-        page=page.replace('href="#'+anchor+'"', 'href="#'+short+'"')
-ht=build/'review-proof.html';ht.write_text(page)
-subprocess.run(['pandoc','-f','markdown+smart','-t','docx','--reference-doc='+str(root/'shared/reference-custom.docx'),'--toc','--toc-depth=1','-o',str(review/(stem+'.docx'))],input=md,text=True,check=True)
-subprocess.run([house.CHROME,'--headless=new','--disable-gpu','--no-pdf-header-footer','--generate-pdf-document-outline','--print-to-pdf='+str(review/(stem+'.pdf')),ht.as_uri()],capture_output=True,check=True,timeout=1200)
-print('Built',stem+'.pdf','and .docx',flush=True)
+stem='Andreae-Collected-Disputations-1593-English-REVIEW-PROOF'
+docx=build/'house-proof.docx'
+subprocess.run(['pandoc',str(master),'-f','markdown+smart','-t','docx',
+    '--reference-doc='+str(root/'shared/reference-custom.docx'),'-o',str(docx)],check=True)
+subprocess.run(['python3',str(vol/'format-proof-docx.py'),str(docx)],check=True)
+soffice='/Applications/LibreOffice.app/Contents/MacOS/soffice'
+with tempfile.TemporaryDirectory(prefix='andreae-proof-') as work:
+    temp=Path(work)
+    profile=temp/'profile'
+    subprocess.run([soffice,'-env:UserInstallation='+profile.as_uri(),'--headless','--terminate_after_init'],check=True,timeout=60)
+    basic=profile/'user/basic/Standard';basic.mkdir(parents=True,exist_ok=True)
+    (basic/'script.xlb').write_text('''<?xml version="1.0" encoding="UTF-8"?><library:library xmlns:library="http://openoffice.org/2000/library" library:name="Standard" library:readonly="false" library:passwordprotected="false"><library:element library:name="Module1"/></library:library>''')
+    (basic.parent/'script.xlc').write_text('''<?xml version="1.0" encoding="UTF-8"?><library:libraries xmlns:library="http://openoffice.org/2000/library" xmlns:xlink="http://www.w3.org/1999/xlink"><library:library library:name="Standard" library:link="false"/></library:libraries>''')
+    E.register_namespace('script','http://openoffice.org/2000/script')
+    macro=E.fromstring((vol/'refresh-proof-fields.xba').read_text())
+    lines=macro.text.splitlines()
+    lines=[('path = "'+docx.as_uri()+'"') if x.startswith('path = ') else x for x in lines]
+    macro.text='\n'.join(lines)
+    (basic/'Module1.xba').write_bytes(E.tostring(macro,encoding='utf-8',xml_declaration=True))
+    config=temp/'fonts.conf'
+    config.write_text('''<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd"><fontconfig>'''+''.join('<dir>'+escape(str(p))+'</dir>' for p in [Path('/System/Library/Fonts'),Path('/Library/Fonts'),Path.home()/'Library/Fonts',Path('/Applications/LibreOffice.app/Contents/Resources/fonts')])+'<cachedir>'+escape(str(temp/'font-cache'))+'</cachedir></fontconfig>')
+    env=dict(os.environ,FONTCONFIG_FILE=str(config))
+    (build/'house-proof.pdf').unlink(missing_ok=True)
+    subprocess.run([soffice,'-env:UserInstallation='+profile.as_uri(),'--headless','--norestore','--nofirststartwizard','macro:///Standard.Module1.Main()'],env=env,check=True,timeout=1200)
+    pdf=build/'house-proof.pdf'
+    if not pdf.exists():raise RuntimeError('LibreOffice did not produce the PDF')
+    text=subprocess.run(['pdftotext',str(pdf),'-'],text=True,capture_output=True,check=True).stdout
+    if 'Update this field in Word or LibreOffice' in text:raise RuntimeError('TOC was not expanded')
+    for ext in ['docx','pdf']:
+        source=build/('house-proof.'+ext)
+        (review/(stem+'.'+ext)).write_bytes(source.read_bytes())
+    record={'manuscript_sha256':hashlib.sha256(master.read_bytes()).hexdigest(),
+            'proof_status':'review; full audit pending',
+            'layout':'Royal; Palatino 11; IM FELL English titles; mirrored margins; recto sections; live running heads; expanded TOC',
+            'pdf_pages':len(text.split('\f'))-1,
+            'outputs':{ext:hashlib.sha256((review/(stem+'.'+ext)).read_bytes()).hexdigest() for ext in ['pdf','docx']}}
+    (build/'proof-manifest.json').write_text(json.dumps(record,indent=2)+'\n')
+    print(json.dumps(record,indent=2),flush=True)
