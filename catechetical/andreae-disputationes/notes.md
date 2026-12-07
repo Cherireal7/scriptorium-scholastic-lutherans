@@ -95,3 +95,5 @@ XXVIII84 theses453–464 complete first draft, sequence verified. Full German Lu
 XXIX55 theses465–471 complete first draft, sequence verified. Patristic and canon-law references15/32/36/38/53 provisional and footnoted. XXX heading/preface/1–7 drafted471; NEXT8 bottom471 continues472. All audits pending.
 
 XXX49 theses471–475 complete first draft, sequence verified. XXX23/33 source AugustineHom13onJohn retained;19 givesHom80. XXX20 source past tense retained;49 koinonia renderedcommunion. XXXI heading/1 drafted475; NEXT2 bottom475 continues476. All audits pending.
+
+XXXI74 propositions475–483 complete first draft, sequence verified. XXXI29 compressed dative flagged;36 unusual wisdom saying retained;41 Augustine reference provisional;66 source double negative negant/nullam preserved and flagged;72/73 misplaced Luke17/Genesis22 retained. XXXII heading/preface/1–12 drafted483–484; NEXT13 at485. XXXII3 printsibidforMark16;10 source kingdomofheaven/again retained. All audits pending.

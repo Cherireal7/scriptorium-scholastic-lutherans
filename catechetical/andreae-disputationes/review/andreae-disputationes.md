@@ -7986,3 +7986,201 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 ## Propositions
 
 **1.** Since the sacraments in general were treated in the preceding disputation, and we are to dispute concerning each individually in order, we shall now treat Baptism, which holds first place among them all.
+
+**2.** Therefore, as regards the name, the Greek *baptismos* <!-- Source: canvas 476, printed p. 452 --> is properly called in Latin a dipping, immersion, or washing, by which people are wetted, washed, and cleansed.
+
+**3.** Its manner differed among the Gentiles and the Jews. The former said that it had the power of purifying people and cleansing or expiating them, whence it was called lustral water; the latter had their baptisteries for those who had touched unclean things, so that they might associate with God's people. For Christians, by this very term a sacred action is signified by which souls are truly washed from their sins before God.
+
+**4.** Therefore Baptism is a sacrament or divinely instituted action in which sinful people are dipped or washed with water in the name of the Father, Son, and Holy Spirit, and baptized into Christ's death for the remission of sins; incorporated into his body, they live by the same Spirit. [Matthew 28; Romans 6.]
+
+**5.** Its parts are two: the element, namely water, appointed by God for this action; and the word of command and promise, by which the Holy Trinity is expressed, who is present in this action and inwardly bestows the spiritual benefit in the hearts of the baptized, so that, believing in Christ, the baptized may enjoy his merit.
+
+**6.** From this it is also understood how great are the majesty and dignity of this sacrament, which the adorable Trinity has deigned not only to sanctify by its name but also to illuminate by its gracious presence.
+
+**7.** For although the minister's person appears lowly, administering water and reciting God's Word, nevertheless God's indubitable Word teaches that through his hand God, the Holy Trinity itself, baptizes, washes, and regenerates.
+
+**8.** Now there is one Baptism, by which Christ's members are incorporated into God's visible Church, according to that saying of the apostle: “One faith, one baptism.” [Ephesians 4.]
+
+**9.** Although there are many things of which Baptism not only admonishes us but which it also confers, nevertheless it has one principal end, defined by Christ's Word: to seal to us the promise concerning the remission of sins, according to that saying of Christ: “He that believeth and is baptized shall be saved.” [Mark 16.]
+
+**10.** For just as circumcision was a *sphragis*, seal, of the righteousness of faith, by which the promise concerning the coming Messiah and his benefits was sealed, so Baptism is also a seal of the righteousness of faith in the New Testament, having succeeded in the place of circumcision, according to that saying of the apostle: “Ye are circumcised with the circumcision made without hands, in putting off the body <!-- Source: canvas 477, printed p. 453 --> of the sins of the flesh by the circumcision of Christ; we are buried with him by baptism.” [Romans 4; Colossians 2.]
+
+**11.** Furthermore, it not only admonishes us that the flesh must be mortified, the old Adam drowned, and the new man restored in us, but, since its power remains perpetual with respect to God, it also accomplishes the same throughout every part of our life.
+
+**12.** Moreover, that immersion reminds us of the Church's afflictions and deliverance which it experiences on earth, in which it raises and sustains itself by the recollection and remembrance of Baptism once received.
+
+**13.** For it is not a bare recollection of past things, but of God's grace once received and truly present in dangers, who never permits his faithfulness to be made void. [Romans 3.]
+
+**14.** Therefore immense consolation is stored up in Baptism, because it reminds us of God's grace, mercy, favor, and protection toward us, and moves and awakens the heart to believe. Although we know that we were born to encounter waves of danger, these are so restrained and governed by divine grace that they cannot overthrow and submerge God's children as they sail upon this sea.
+
+**15.** But God's ordinance and human faith must be carefully distinguished.
+
+**16.** For although the faith of the baptized concurs in the salutary use of the action of Baptism, nevertheless God's action, undertaken in his name and according to God's Word, must not be regarded as invalid if the baptized person is found to be unbelieving.
+
+**17.** For the substance of the sacraments does not depend upon the recipient's worthiness and faith; nor does our unbelief make void God's faithfulness, who cannot deny himself. [Romans 3; 2 Timothy 2.]
+
+**18.** Therefore he is truly baptized who has once been lawfully baptized in the name of the Father, Son, and Holy Spirit, whether he believed at that time or did not believe.
+
+**19.** For Baptism is a testimony concerning God's fatherly will toward us, which he holds perpetually valid.
+
+**20.** If the baptized person has either not rightly understood this will or has fallen away from it after receiving Baptism, there is no need for him to be baptized again; otherwise there would be no end to the repetition of Baptism. Rather, through repentance he must return to God's will once testified in Baptism, which the immutable God, whose gifts and calling are *ametamelēta*, without repentance, as the apostle says, never revokes. [Romans 11.]
+
+**21.** Thus Simon Magus was truly baptized, and the Baptism he received <!-- Source: canvas 478, printed p. 454 --> was not water alone but truly the washing of regeneration, although Simon Magus was neither regenerated nor washed from sins, and upon returning through repentance he was not baptized again. [Acts 8.]
+
+**22.** For although in Baptism there is a mutual obligation and covenant, by which the baptized have bound themselves to perpetual obedience no less than God has bound himself to grace—as it is written, “Baptism, now corresponding to that figure, also saves us, not by putting away the filth of the flesh, but that a good conscience may answer well before God”; or, as the ancient translator has it, “not the putting away of the filth of the flesh, but the inquiry of a good conscience toward God”—nevertheless God's truth does not depend upon our obedience. [1 Peter 3.]
+
+**23.** For just as our whole nature, with all its powers and strength, must first be purified through Christ before it answers God, so also our conscience, which is our handwriting before God against us, becomes good only through Christ's blood and Spirit, so that it can inquire of God concerning his will toward us and ask and hope for all good things from him.
+
+**24.** But those err greatly who, taking all force and power away from the sacraments, are falsely persuaded that regeneration and the washing away of sins are only signified in Baptism, but not conferred.
+
+**25.** For the reality is perpetually joined with the sacramental signs, by which God, present not figuratively but truly, wills to confer his grace upon all who receive the sacraments with true faith.
+
+**26.** And he accomplished this without distinction not only in the sacraments of the New Testament but also in those of the Old, where he conferred and sealed the same grace of God's children, although there through a shadow, here through the body and reality. [1 Corinthians 10; Hebrews 10.]
+
+**27.** Those also err who, inventing a twofold Baptism, namely of water and of the Spirit, ascribe the washing away of sins in Christ's blood and regeneration to the Holy Spirit in such a way that they stubbornly deny that it occurs through immersion or the pouring of water.
+
+**28.** Therefore they also consider it of little or no difference whether a person has been baptized with the Baptism of water or not, provided that he has received the Baptism of the Spirit, which they think has happened to them through enthusiasm.
+
+**29.** Hence, standing as it were midway between the Catholics and Anabaptists, they neither greatly urge the Baptism of infants nor condemn its being conferred, as they themselves say, for the Baptism of the Spirit.[^xxxi-29]
+
+[^xxxi-29]: The compressed ending *Baptismo Spiritus, ut ipsi loquuntur, conferri* is retained closely; the precise force of the dative requires collation.
+
+<!-- Source: canvas 479, printed p. 455 -->
+
+**30.** Although water is by no means absolutely necessary to the Holy Spirit for the washing away of sins and regeneration, since he can accomplish this even without water, nevertheless, since it has thus pleased God to distribute his spiritual gifts to us through bodily things, we ourselves being bodily, we judge it impiety and great sacrilege if people dare to promise themselves his grace while violating and despising the divine ordinance. [John 3.]
+
+**31.** A careful distinction must indeed be made between the sprinkling of the element of water and the Holy Spirit's power, lest we attribute to a creature what belongs to God.
+
+**32.** But conversely we must consider reverently that we ought not, through human rashness and audacity, to tear apart those things which are joined and coupled by the Lord's Word.
+
+**33.** For although God is not so bound to his ordinance that he cannot act when and where he wills according to his most free will, as it is said, “The Spirit bloweth where he listeth,” nevertheless he has so bound us to his ordinance that he does not will despisers of the sacraments also to become partakers of the grace of the sacraments. [John 3.]
+
+**34.** Those also err who think Baptism is only a sign of profession or distinction by which Christians and non-Christians are distinguished.
+
+**35.** The papists also err, who by no means hold Baptism valid unless those things are employed which, added by human authority without God's Word, have been observed in the Church in the course of some centuries after the apostles' times.
+
+**36.** For the substance of Baptism depends upon the word of its Institutor alone; to add anything to it by human authority is to justify wisdom through her children. [Luke 7.][^xxxi-36]
+
+**37.** The Anabaptists also err, who teach that only those whose true and living faith is established are to be baptized, contrary to Christ's express Word, who commanded that all be taught and baptized, but testified that it benefits not all, but believers alone. [Matthew 28; Mark 16.]
+
+**38.** And people would have to be perpetually withheld from Baptism by ministers, since they cannot see who are true believers; or they would have to be baptized with doubtful faith.
+
+**39.** “It does not matter,” says Augustine, “when the integrity of the sacrament is in question, what the person receiving the sacrament believes or with what kind of faith he is imbued. It certainly matters very greatly, but for the way of salvation, not for the question of the sacrament.” [Against the Donatists, book 3, chapter 14.]
+
+<!-- Source: canvas 480, printed p. 456 -->
+
+**40.** The error of the Donatists and Schwenckfeldians is also pernicious, who deny that Baptism administered through wicked ministers is valid.
+
+**41.** “For the water is not profane or adulterated,” says St. Augustine, “over which God's name is invoked, even if it is invoked by profane men and adulterers, because neither the creature itself nor the name itself is adulterated.” The same: “Baptism is of the character of him in whose power it lies, not of him through whose ministry it is given.” [Augustine, On the One Baptism, book 6; the same, On John, Tractate 6.][^xxxi-41]
+
+**42.** Sponsors who answer and promise in the infant's place in Baptism do not belong to Baptism's substance, but remind the Church of Christ's promise, who pledged himself on behalf of infants unable to speak because of their age when he said: “Suffer the little children to come unto me, and forbid them not: for of such is the kingdom of heaven.” [Mark 10.]
+
+**43.** But since they have voluntarily bound themselves to godly, holy, and faithful instruction, let them consider that they render worship most pleasing to God if they take care that infants bereft of their parents are instructed in the true faith and guarded by holy discipline. [On Consecration, Distinction 4, chapter *Vos ante*.]
+
+**44.** Those who think that the form of Baptism prescribed by Christ can be changed after the apostles' example, whom we read to have baptized in Jesus' name, are ignorant of the true and genuine sense of the evangelist's words. [Acts 2.]
+
+**45.** For when we read that people were baptized or were to be baptized in Jesus' name, the evangelist wished nothing else to be understood than what the apostle writes: “As many of us as were baptized into Jesus Christ were baptized into his death.” In this respect we are baptized neither in the Father's name nor in the Holy Spirit's, since only the Son of God the Father died for our salvation, not the Father or the Holy Spirit. [Romans 6.]
+
+**46.** But let us know that it makes no difference whether we are sprinkled with water or immersed, and whether once or three times, since no express word concerning this matter exists, and within one faith differing custom does no harm to the holy Church. [Gregory to Bishop Leander; Distinction 4.]
+
+**47.** Although the ministry of baptizing belongs to the ministers to whom the ministry of the Word has been entrusted, nevertheless, since the sacraments have been given to the Church, which is mistress and which ministers ought to serve rather than rule, just as in a case of necessity anyone who can do so from God's Word is free to teach and console, so everyone is permitted to baptize without distinction of sex.
+
+**48.** And we deny that those baptized in this way ought to be baptized again.
+
+<!-- Source: canvas 481, printed p. 457 -->
+
+**49.** But when in such a case of necessity frightened women affirm that they do not know what they did, ministers ought to baptize the infant presented in the Church without curious investigation.
+
+**50.** Nevertheless, in an assembly of men, just as a woman is to keep silent, so she must not be given authority to baptize. [1 Timothy 2.]
+
+**51.** Concerning Baptism received from heretics outside the Church, when its form and Christ's institution are observed inviolate: although Baptism does not benefit the recipient as long as he remains outside the Church, nevertheless, if he returns to the Church, we judge that he must by no means be rebaptized.
+
+**52.** Those also err perniciously who deny pardon and a return to grace to the baptized when they have fallen after Baptism.
+
+**53.** For Baptism is a perpetual testimony of the divine will toward sinners. Therefore, if, deceived into sin by the weakness of the flesh, Satan's instigation, and the world's enticements, they repent and turn to the Lord, they ought by no means to doubt his grace.
+
+**54.** For Baptism does not entirely remove the concupiscence of the flesh, whose struggle against the Spirit is perpetual even in the elect as long as they live; it takes away only guilt, so that sin is not imputed unto death to the baptized, who can both fall from grace and return to it. [Romans 7; Galatians 5.]
+
+**55.** Therefore the error of the Cathari must also be condemned, who, denying mortification and regeneration after Baptism, imagined a perfection which is not found in the saints as long as they live in this world. For this reason the use of Baptism endures throughout all the days of our life.
+
+**56.** Adiaphora, that is, ceremonies added to Baptism by human authority which can be omitted or observed without offense to the Church, since in their own nature they contain nothing impious, must by no means be condemned outright.
+
+**57.** We also judge that those act wrongly who customarily baptize those not yet born, or those partly born and partly still remaining in the mother.
+
+**58.** For one must first be born before being born again. And when the Church commends the mother together with the infant not yet born to God in its prayers, and the mother herself joins her prayers with the household church, there must be no doubt that the mother together with the infant has been purified from sin and sanctified by Christ's blood.
+
+[^xxxi-36]: The source's unusual application of “justify wisdom through her children” is retained without substituting a more expected argument.
+
+[^xxxi-41]: The compact marginal citation reads provisionally *de unico Baptismo l. 6*; its title and numbering require collation.
+
+**59.** But the most pernicious error of all, and intolerable in God's Church, is that of the Anabaptists, who keep newborn infants from Baptism and teach that those who received Baptism in infancy must renounce it <!-- Source: canvas 482, printed p. 458 --> and be baptized again.
+
+**60.** For since Baptism is the washing of regeneration and renewal in the Holy Spirit, infants conceived and born in sins, flesh of flesh, need this benefit no less than adults. Christ affirms that it is administered through water and the Spirit, that is, through Baptism. [Psalm 51; John 3.]
+
+**61.** Therefore this is not a new thing recently introduced by human authority, but, as St. Augustine testifies, it has been practiced in the Church ever since the apostles' times. [Augustine, On Baptism against the Donatists, book 4, chapter 23.]
+
+**62.** Nor is it an obstacle that they appear incapable of receiving instruction and cannot answer and promise for themselves, as is customary in covenants.
+
+**63.** For the truth and stability of the divine covenant depend upon God, who commanded that the seal of circumcision be applied to infants no less than to adults, so that they might enjoy the covenant's benefit. Those who were alien to it through their uncircumcision had their souls cut off from God's people. [Genesis 17; Romans 4; Genesis 17.]
+
+**64.** And Baptism is required of infants to be saved by the same necessity of divine command by which circumcision was required, since their power and efficacy are one.
+
+**65.** And the Anabaptists, divided among themselves into a great number, err shamefully when they deny that infants are defiled by original sin.
+
+**66.** Those also err who deny that in the action of Baptism there is no action of God in infants by which they are regenerated unto the hope of eternal life.[^xxxi-66]
+
+**67.** For although he does not work faith in infants in the same manner as in adults, nevertheless God knows the manner by which infants themselves become partakers of God's grace working in Baptism, who caused John, while in his mother's womb, to acknowledge Christ in Mary's womb and leap for joy. [Luke 1.]
+
+**68.** Although this is not visible to us and our eyes, nevertheless it must not therefore be regarded as nonexistent.
+
+**69.** But it is not surprising that when they begin to grow up they reveal the disease of the old nature, since through Baptism the disease is not wholly removed, but is not imputed unto death.
+
+**70.** And baptized adults who truly believe can also lose faith and the Holy Spirit and rush into horrible crimes, Satan instigating them and the flesh overcoming the weakness of our spirit.
+
+**71.** It is a human invention, disturbing godly consciences not rightly instructed, that infants who die without Baptism, not through their parents' neglect but through an unforeseen accident, are neither blessed nor miserable with the sensation of <!-- Source: canvas 483, printed p. 459 --> torment, but situated in some intermediate place, where they are neither permitted to enjoy the sight of God nor nevertheless subjected to eternal punishment.
+
+**72.** For God's promise, by which he promised to be the God of the seed of the godly, prevails so greatly that an unforeseen accident does not exclude them from entrance into his kingdom. [Luke 17.]
+
+**73.** Yet we by no means think that Baptism must be postponed even to the eighth day by divine command, since God's kingdom does not come with observation of time, nor are we bound to a fixed time in the New Testament. [Genesis 22.][^xxxi-72-73]
+
+**74.** But godly parents must take diligent and solicitous care lest sin be committed in this matter through our fault.
+
+[^xxxi-66]: The source prints the double negative *negant … nullam esse*, literally “deny … that there is no.” This reverses the expected sense in context. It is retained here and requires source collation rather than silent correction.
+
+[^xxxi-72-73]: The source places Luke 17 beside proposition 72 and Genesis 22 beside 73. The printed placement and chapter numbers are retained for collation.
+
+# Disputation XXXII: Another Disputation on Baptism
+
+## Against the Impious and Blasphemous Doctrine of the Zwinglians and Calvinists
+
+1588\. Respondent: Master Georg Otho of Nördlingen.
+
+Since it has been discovered that very many labor under the error of thinking that the Zwinglians and Calvinists disagree with us in only one article of the Christian religion, namely concerning the Lord's Supper, it has seemed fitting to examine their errors concerning Baptism also in a brief disputation, so that studious youth may understand that in this part of doctrine they profess and propagate more errors, and errors more hideous and intolerable in God's Church.
+
+## Theses
+
+**1.** It is evident from the Lord's Word that Baptism, the other sacrament instituted by Christ, is a washing of regeneration and renewal in the Holy Spirit, in which those born again through water and the Spirit are adopted as God's children and sealed unto the eternal inheritance. As it is written: “Christ loved his church, and gave himself for it; that he might sanctify it, cleansing it with the washing of water by the word.” Again: “According to his mercy he <!-- Source: canvas 484, printed p. 460 --> saved us, by the washing of regeneration, and renewing of the Holy Ghost.” [Ephesians 5; Titus 3.]
+
+**2.** Now Baptism consists of the element and the Word by which Christ instituted this sacrament.
+
+**3.** This Word has two parts. One is Christ's express command: “Baptize all nations in the name of the Father, and of the Son, and of the Holy Ghost.” The other is the promise: “He that believeth and is baptized shall be saved.” [Matthew 28; ibid.][^xxxii-3]
+
+**4.** Baptism has both these things in common with the sacrament of the Lord's Supper, which likewise consists of an outward element and God's Word.
+
+**5.** Hence it has been rightly and truly said: “Let the Word be added to the element, and it becomes a sacrament.”
+
+**6.** But just as Baptism and the Lord's Supper differ in their elements, so also one Word of God is set forth in Baptism and another in the Lord's Supper, by which they differ from one another, and in which the substance of each sacrament is enclosed and comprehended.
+
+**7.** For in Baptism there is water, which has its own particular Word through which its substance, use, and end are explained, by which all are commanded to be baptized and eternal salvation is promised to all who receive Baptism with true faith.
+
+**8.** But in the Lord's Supper Christ ordained not water but bread and wine, which also have their own particular Word of Christ, by which Christians are commanded to eat and drink with the mouth the body and blood of our Lord Jesus Christ delivered to death for us.
+
+**9.** From this it is manifest that these two sacraments differ from one another in matter, form, and end. At the same time it is also known of what parts each consists, namely a heavenly and an earthly thing.
+
+**10.** For Baptism, properly and specifically speaking, consists of water and the Spirit joined by Christ's Word as its essential parts. As it is written: “Except a man be born again of water and of the Spirit, he cannot enter into the kingdom of heaven.” [John 3.]
+
+**11.** Although without the sprinkling of Christ's blood there is no spiritual cleansing from sins, no regeneration and renewal, nevertheless Christ's blood is not regarded as a substantial part of Baptism as it is in the Lord's Supper.
+
+**12.** For the substance and definition of the sacraments must be known from the word of institution belonging to each.
+
+[^xxxii-3]: The source prints “ibid.” after Matthew 28 for the promise quoted from Mark 16; this discrepancy is retained.
