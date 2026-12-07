@@ -5480,7 +5480,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **101.** For when Christ says, “I leave the world,” “Me ye have not always,” they dream that the personal terms “I” and “me” must be understood not of the whole person but of the humanity alone: namely, that Christ's humanity leaves the world and that we do not always have Christ's humanity with us. As though Christ had not spoken of his whole person, in which he was leaving the world in such a manner, not that he would no longer be present to his Church, but that he would no longer visibly converse with the Apostles.
 
-[^xv-90]: These compact Damascene book and chapter references are reproduced from the source and require collation against the cited edition; modern divisions may differ.
+[^xv-90]: The three references are reproduced as printed. The corresponding passages occur in *Exposition of the Orthodox Faith* [III.18 and III.21](https://www.newadvent.org/fathers/33043.htm), and [II.22](https://www.newadvent.org/fathers/33042.htm), respectively, in the standard four-book division. Andreae’s Latin excerpts are retained; the particular Latin edition behind his citations has not been identified.
 
 **102.** In this matter the adversaries are convicted not only of error and impiety but also of malice, when they endlessly accuse our people because, following the example of the ancient teachers of the Church, we use concrete terms for the corresponding abstract terms <!-- Source: canvas 333, printed p. 309 --> and employ “man” for “humanity.” Yet they themselves, most absurdly, sometimes stubbornly contend, whenever it pleases them, that “man” is put for “divinity” in the Scriptures. They will never be able to establish this from the Word of the Lord.
 
@@ -8035,7 +8035,7 @@ Thus far Luther's words.
 <!-- Source: canvas 465, printed p. 441 -->
 
 
-[^xxviii-22]: The marginal epistle number is read as 5 on the scan; collation against Cyprian’s historical edition remains necessary.
+[^xxviii-22]: The marginal reference is book 1, epistle 5. The passage is found in [Cyprian, Epistle 67](https://www.katapi.org.uk/EarlyWriters/EarlyCWritersBySel.php?No=58), in the discussion of choosing a bishop in the presence of the people. The historical book-and-letter numbering is retained; its precise edition has not been identified.
 
 # Disputation XXIX: On the Right of Calling Ministers of the Church
 
@@ -8298,7 +8298,7 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **2.** Therefore, as regards the name, the Greek βαπτισμός (*baptismos*) <!-- Source: canvas 476, printed p. 452 --> is properly called in Latin a dipping, immersion, or washing, by which people are wetted, washed, and cleansed.
 
-**3.** Its manner differed among the Gentiles and the Jews. The former said that it had the power of purifying people and cleansing or expiating them, whence it was called lustral water; the latter had their baptisteries for those who had touched unclean things, so that they might associate with God's people. For Christians, by this very term a sacred action is signified by which souls are truly washed from their sins before God.
+**3.** Its manner differed among the Gentiles and the Jews. The former said that it had the power of purifying people and cleansing or expiating them, whence it was called lustral water; the latter had their baptisteries (βαπτιστήρια) for those who had touched unclean things, so that they might associate with God's people. For Christians, by this very term a sacred action is signified by which souls are truly washed from their sins before God.
 
 **4.** Therefore Baptism is a sacrament or divinely instituted action in which sinful people are dipped or washed with water in the name of the Father, Son, and Holy Spirit, and baptized into Christ's death for the remission of sins; incorporated into his body, they live by the same Spirit. [Matthew 28; Romans 6.]
 
@@ -9088,7 +9088,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 <!-- Source: canvas 514, printed p. 490 -->
 
-**66.** But that power of giving life is not some created power in Christ's flesh, but nothing other than the Logos himself, namely the eternal Word, who is life, able to give life to all things, according to that saying of John the Evangelist: “In him was life.” Likewise: “Ye killed the author of life.” Likewise: “Let the life of Jesus be manifested in your hearts.” To his own loftiness and power the flesh has ascended through the union, as Cyril says. These are his words: “The nature of the flesh itself cannot give life through itself, nor is it understood to exist alone in Christ, but it has joined to itself the Son of God, who is substantially life. Therefore, although Christ calls his flesh life-giving, he attributes the force of giving life not so much to it as to himself, or to his own spirit. For spirit gives life through itself, to whose power the flesh has ascended through the conjunction.” [John 1; Acts 5; 2 Corinthians 5. Cyril, On John, book 4, chapter 24, fol. 210.][^xxxv-66]
+**66.** But that power of giving life is not some created power in Christ's flesh, but nothing other than the Logos (λόγος) himself, namely the eternal Word, who is life, able to give life to all things, according to that saying of John the Evangelist: “In him was life.” Likewise: “Ye killed the author of life.” Likewise: “Let the life of Jesus be manifested in your hearts.” To his own loftiness and power the flesh has ascended through the union, as Cyril says. These are his words: “The nature of the flesh itself cannot give life through itself, nor is it understood to exist alone in Christ, but it has joined to itself the Son of God, who is substantially life. Therefore, although Christ calls his flesh life-giving, he attributes the force of giving life not so much to it as to himself, or to his own spirit. For spirit gives life through itself, to whose power the flesh has ascended through the conjunction.” [John 1; Acts 5; 2 Corinthians 5. Cyril, On John, book 4, chapter 24, fol. 210.][^xxxv-66]
 
 [^xxxv-66]: The source's marginal references read Acts 5 and 2 Corinthians 5, and its third quotation reads “in your hearts.” These are retained as printed; they require comparison with the biblical passages and the cited edition of Cyril during the quotation audit.
 
@@ -9168,7 +9168,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **103.** But at other times it is opposed to an imagination of human thought, such as the Zwinglians and Calvinists invent when through faith they think concerning Christ's body, which nevertheless, outside man's thought, is in no way present.
 
-**104.** In this sense, but falsely, the Zwinglians say that Christ's body was as present to Abraham as it is present to us in the sacrament of the Eucharist. [Beza, in the Calm and Modest Reply to the Arguments of D. B., p. 27.]
+**104.** In this sense, but falsely, the Zwinglians say that Christ's body was as present to Abraham as it is present to us in the sacrament of the Eucharist. [Beza, in the Calm and Modest Reply to the Arguments of Dr. Brenz, p. 27.]
 
 **105.** Against this error we oppose the word “bodily,” by which we signify and teach that Christ's body is truly and really present, distributed, and eaten by the mode of communicated majesty. In this manner it was not present in the sacred rites of the Old Testament, since the Son of God had not yet become incarnate, but had only been foreshadowed through types in respect of his humanity.
 
@@ -9256,7 +9256,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **143.** For with blasphemous mouth they teach that the real presence of Christ's flesh in the Holy Supper of the Lord is neither useful nor necessary for that spiritual refreshment which Christ instituted in this sacred banquet. [In the Orthodox Consensus, α.6, β.5; fols. 125, 164, 126.][^xxxv-143]
 
-[^xxxv-143]: The small marginal signature and folio references are transcribed provisionally and require collation with the cited work.
+[^xxxv-143]: The marginal signatures α.6 and β.5 and folios 125, 164, 126 are confirmed in the scan; comparison with the cited work remains pending.
 
 **144.** This blasphemy alone would suffice to deter all the godly from the impious doctrine of the sacramentarians, who arraign Christ himself and impiously accuse him as though in his testament he had commended to the Church a useless and unnecessary thing. The express words of Christ's testament themselves refute this vanity.
 
@@ -9288,7 +9288,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **158.** Dr. Luther foretold with a prophetic spirit in various passages fifty years ago that this would happen and follow. [Jena edition, volume 3, fol. 79b, “And you should see”; fol. 345b, “Yet although,” etc.; fol. 478, “But I fear,” etc.][^xxxv-158]
 
-[^xxxv-158]: The source supplies short German incipits in the margin: “vnd du solst sehen,” “Doch wiewol,” and “Ich sorge aber.” These are translated above; the folio numerals, especially 345, remain provisional pending bibliographical collation.
+[^xxxv-158]: The source supplies short German incipits in the margin: “vnd du solst sehen,” “Doch wiewol,” and “Ich sorge aber.” These are translated above; the folio numerals 79b, 345b, and 478 are confirmed in the scan. Comparison with the cited Jena edition remains pending.
 
 **159.** And these are the fruits of the Zwinglians' and Calvinists' disputation against the real communication of attributes, or properties, in Christ's person. They turn this into a phrase or manner of speaking and falsely and with blasphemy against Christ contend that it is nothing other than an interchange of names.
 
