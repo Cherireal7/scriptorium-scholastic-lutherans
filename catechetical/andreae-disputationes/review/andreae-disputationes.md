@@ -10057,7 +10057,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **25.** For when the Word is preached, the Messiah, the Holy of holies, is present and applies his holiness through the power of his Spirit, by whose power his flesh also has been made life-giving.
 
-**26.** He confirms the same anointing in the elect through the sacraments, while he himself, present, communicates himself to believers, in Christ, as members, they also become partakers of his anointing.
+**26.** He confirms the same anointing in the elect through the sacraments, while he himself, present, communicates himself to believers, who in him, as members, also become partakers of his anointing.
 
 **27.** Although this is necessary at every time, it must especially be practiced and by no means interrupted when one must depart from this life into the heavenly and eternal tabernacle.
 
@@ -10553,7 +10553,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **124.** As regards the examination of matrimonial cases, we judge that it pertains to that Church. The rule of its judgments is God's Word, to which, like all other things, judgments concerning the confirmation or dissolution of marriages are subject.[^xl-124]
 
-[^xl-124]: The scan confirms *ad eam Ecclesiam pertinere*, “to pertain to that Church.” The demonstrative is retained. The next proposition also allows lawful adjudication by the magistrate; the translation does not harmonize these statements by altering “Church” to “magistrate.”
+[^xl-124]: The scan confirms *ad eam Ecclesiam pertinere*, “to pertain to that Church,” retained here despite the magistrate’s jurisdiction in the next proposition.
 
 **125.** When these are lawfully determined through the magistrate, they are approved by God, however loudly the papists cry that they belong to priests alone, as something spiritual, and not to the civil magistrate.
 
