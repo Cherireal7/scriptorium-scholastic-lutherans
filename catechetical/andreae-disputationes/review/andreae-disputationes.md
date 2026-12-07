@@ -9718,3 +9718,261 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 **16.** For it is first consecrated by the bishop, enchanted by his murmuring, and greeted on the ninth occasion with bent knee, when he says three times: “Hail, holy oil. Hail, holy chrism. Hail, holy oil.” This salutation is nothing other than an idolatrous incantation, to say nothing of the impious exorcism by which God's creature is horribly contaminated. [In the Pontifical, concerning the office of Thursday in the Lord's Supper.][^xxxviii-16]
 
 [^xxxviii-16]: The source reads *nona vice*, “on the ninth occasion.” This unusual specification is retained for comparison with the cited liturgical text.
+
+<!-- Source: canvas 559, printed p. 535 (misprinted 529) -->
+
+**17.** Since therefore it is written, “Flee idols,” this impious anointing of the sacrificing priests must be fled, abominated, and detested by all Christians engaged in their final struggle.
+
+**18.** Yet we by no means prohibit on this account the true anointing, which all the godly must neither despise nor neglect at any time, but especially when they see that they must depart from this life.
+
+**19.** This is that of which the apostle speaks when he says: “Ye need not that any man teach you: but as the same anointing teacheth you of all things, and is truth, and is no lie,” which you have received and which remains in you.
+
+**20.** This anointing is the very Spirit of Christ, whom God has sent into our hearts, as it is written: “Because ye are sons, God hath sent forth the Spirit of his Son into our hearts, crying, Abba, Father.”
+
+**21.** Since Christ received him without measure, he is called preeminently Christ, Messiah, the Anointed. Concerning him Isaiah says: “The Spirit of the Lord is upon me, because he hath anointed me.” And Daniel: “And let the Holy of holies be anointed.” [John 3; Isaiah 61; Daniel 9.]
+
+**22.** By his passion and death he obtained this anointing for us, so that we may truly be called the anointed and the christs of God, according to that saying: “Touch not mine anointed.” [Psalm 105.]
+
+**23.** The faithful received this anointing in Baptism, when they were baptized into the name not only of the Father and the Son but also of the Holy Spirit.
+
+**24.** When it seems either to have been lost or to adhere to us less firmly, it must be renewed and confirmed by the preaching of the Word and the lawful use of the sacraments instituted by Christ.
+
+**25.** For when the Word is preached, the Messiah, the Holy of holies, is present and applies his holiness through the power of his Spirit, by whose power his flesh also has been made life-giving.
+
+**26.** He confirms the same anointing in the elect through the sacraments, while he himself, present, communicates himself to believers, in whom, as members, they also become partakers of his anointing.
+
+**27.** Although this is necessary at every time, it must especially be practiced and by no means interrupted when one must depart from this life into the heavenly and eternal tabernacle.
+
+**28.** For there we need anointing, that is, certainty of God's grace, so that with confidence and the assurance of faith we may approach the throne of grace, since we have a great priest set over the house of God.
+
+**29.** For whoever is uncertain concerning mercy and the free remission of sins cannot possibly die without fear.
+
+<!-- Source: canvas 560, printed p. 536 -->
+
+**30.** For although human boldness can simulate contempt for death, there is nevertheless no tranquility and cheerfulness of heart without the anointing of the Holy Spirit, by which we are assured and sealed concerning God's grace for Christ's sake.
+
+**31.** Since the papistical sacrificing priests partly do not know this assurance of our conscience and partly even openly assail it, what else, I ask, are they doing than adding oil to the furnace by sending their anointed ones to hell?
+
+**32.** And ungodliness deserves a double punishment when it prefers to remain blind in manifest light rather than to render to God the praise of truthfulness.
+
+**33.** Therefore, whenever one or more in the assembly of Christians are afflicted with a serious bodily disease, the first medicine must be sought in the Word of God.
+
+**34.** In this matter sin is committed in more than one way: sometimes ministers are summoned against the wishes of the sick, not to teach, but, without instruction, to administer the Eucharist to someone already on the point of breathing his last; and the ministers of the churches perform their office negligently.
+
+**35.** But just as ministers must be called in time so that they can teach the sick person, so they ought by no means to prove reluctant to assist the sick with consolation, which is no insignificant part of their ministry and is exceedingly salutary.
+
+**36.** Those who refuse ministers access, as though they brought certain death into the house when called to a sick person, breathe out the dregs of popery.
+
+**37.** Far more intolerable than these are those who think that the sick must be treated so delicately that they carefully guard against letting an unconsidered mention of death escape them and frighten the sick.
+
+**38.** Hence also comes the papists' reverence toward devils, whom one is scarcely permitted to name in preaching in a papistical assembly. Instead, one must employ a periphrasis and circumlocution, calling him the Malignant or the Evil One rather than the Devil, lest the papists' hearts be struck with some fear.
+
+**39.** For at the naming of the devil they immediately tremble, making countless signs of the cross, lest perhaps they be carried off by the devil.
+
+**40.** This fear demonstrates the vanity of the papal anointing and shows that they are devoid of the true anointing, since they cannot even endure the devil's name without fear.
+
+**41.** On the contrary, since godly people are certain through the true anointing that <!-- Source: canvas 561, printed p. 537 --> the devil is a mere specter and that all power has been taken from him, they not only do not dread his name but even taunt him as a defeated enemy in the full assurance of the Spirit. [John 16.]
+
+**42.** Therefore, when the godly and faithful have gathered at the bedside of the sick, and, with the minister of the Church leading, the sick person's salvation has been commended to God in godly prayer and confirmed by the sacrament of the Lord's Supper, let the sick person by no means doubt that he has been anointed sufficiently and more than sufficiently.
+
+**43.** Meanwhile, however, the outward anointing which we call medicine, employed to drive away disease, must by no means be neglected. [Ecclesiasticus 38.]
+
+**44.** Yet it must be used not in a disordered manner but in faith: namely, care of the soul must always come first, and its efficacy must be attributed to God's entirely free will.
+
+**45.** For he understands best what is advantageous for us, and according to his will he orders even prolonged illnesses for the salvation of his faithful people. [Romans 8.]
+
+**46.** Thus the mind of the Christian, strengthened for patience, either renders obedience to God in life or cheerfully meets him in death, so that, whether he lives or dies, truly anointed by the Holy Spirit, he belongs to the Lord.
+
+# Disputation XXXIX: On What Is Called the Sacrament of Orders
+
+1574\. Respondent: M. Christoph Bogner, Bavarian.[^xxxix-respondent]
+
+Since the papists count the ecclesiastical ministry in the sixth place among the sacraments, calling it the sacrament of Orders, we shall teach in a few conclusions what ought godly to be thought and believed concerning it.
+
+[^xxxix-respondent]: The abbreviated name in the margin reads “Christ. Bogne. Bavar.” The expanded surname is provisional pending identification.
+
+## Theses
+
+**1.** The ministry of the Church is a divine ordinance by which authority is entrusted to certain persons selected for this purpose to teach the Word of God publicly and administer the sacraments.
+
+**2.** From this it is evident that it is no human invention but a divine institution necessary for the human race.
+
+**3.** For although God could teach the elect without Word and sacraments and strengthen them in faith through the Holy Spirit, nevertheless it pleased God's wisdom to save believers through the foolish preaching of Christ's cross. [1 Corinthians 1.]
+
+**4.** There are chiefly two parts of the ecclesiastical ministry: <!-- Source: canvas 562, printed p. 538 (misprinted 530) --> the preaching of God's Word, that is, the doctrine of Law and Gospel, and the administration of the sacraments.
+
+**5.** No one ought to assume these things for himself by private authority, but he ought to await a lawful call, according to that saying of the prophet: “They ran, and I sent them not.” [Jeremiah 23.]
+
+**6.** Hence St. Paul everywhere in his epistles speaks magnificently of his call, which is necessary not so much for the hearers as for the teachers themselves.
+
+**7.** For the ecclesiastical ministry is full of dangers if teachers strive to perform their office faithfully, and all their consolation consists in the certainty of their call.
+
+**8.** And the people willingly obey those lawfully called and purely preaching God's Word, as teachers sent by God, as it is written: “Obey them that have the rule over you, and submit yourselves: for they watch for your souls.” [Hebrews 13.]
+
+**9.** But since it is disputed to whom the right of calling belongs, it is worthwhile to learn this.
+
+**10.** For God does not always call the ordinary ministers of the Church immediately. Such a call is peculiar to the prophets and apostles, who share it with a few heroic men.
+
+**11.** The godly must therefore have regard to the ordinary and mediate call, without which the ministry is unsuccessful.
+
+**12.** Yet from the time of the apostles onward, no single procedure, alike in every respect, has been observed for it.
+
+**13.** Nevertheless, the procedure is not so diverse that it does not agree most closely as regards the substance of the matter.
+
+**14.** For we read that ministers of the Church were sometimes appointed by bishops, sometimes called by the people, and sometimes by the magistrate.
+
+**15.** Thus St. Paul commands Titus to appoint bishops town by town on the island of Crete. [Titus 1.]
+
+**16.** But when he describes their virtues, he does not attribute all power to Titus alone in such a way that he may act at his own discretion.
+
+**17.** For while, according to the apostle's admonition, he examines the life and conduct of those whom he thinks should be set over the churches, he attributes no small weight to the judgment and testimony of the godly in the Church, upon whose testimony teachers and pastors were admitted.
+
+**18.** And when Matthias was to be called into Judas's place, the apostles themselves did not carry out the election without the Church's prayers. Rather, having cast lots, <!-- Source: canvas 563, printed p. 539 (misprinted 593) --> they commended the sacred matter by their prayers to God's judgment, by which the election was governed. [Acts 1.]
+
+**19.** Posterity afterward followed this custom, and the whole Church in individual provinces and places called bishops and ministers by its votes.[^xxxix-19]
+
+[^xxxix-19]: The source misnumbers this conclusion “16.” The sequence requires 19.
+
+**20.** Thus St. Ambrose, a man of consular rank and still a catechumen, was elected bishop at Milan by the unanimous voice of the people after Auxentius's death, when a grave dissension concerning his successor had arisen among the people. [Rufinus, book 2, chapter 11.]
+
+**21.** The same custom was retained also in Cyprian's time. As he reports, a bishop was substituted in the deceased man's place when he was elected by the vote of all the people. [Cyprian, book 1, epistle 5.]
+
+**22.** For the people, obeying the Lord's precepts and fearing God, ought—as the same Cyprian affirms—to separate themselves from a sinful ruler and not mingle themselves with the sacrifices of a sacrilegious priest, since they themselves especially have the power either to elect priests or to reject the unworthy. [The same, epistle 4.]
+
+**23.** But since the inexperienced multitude, because of weakness of judgment and because it sometimes indulged its passions too much, elected now one man and now another, and sometimes men exceedingly inexperienced and wholly unsuitable for this exalted office, the election passed to the magistrate of each place, who represents all the people in other civil matters also, by the authority entrusted to him.
+
+**24.** Nevertheless, his authority in calling ministers is so limited that judgment concerning doctrine and progress in studies is entrusted chiefly to the ministers of the Church.
+
+**25.** This was indeed also confirmed by the decree of the Council of Nicaea, where it is commanded that bishops ought to be ordained by all those who are in their province. But if this proves difficult, either because of pressing necessity or the length of the journey, three bishops ought to be gathered together, etc.
+
+**26.** Therefore things are done most rightly, and the apostolic rule is observed, when in a matter pertaining to the whole Church each estate performs its office in the election of new ministers of the Church. [Distinction 64, chapter *Episc.*]
+
+**27.** This is fulfilled especially when the people testify concerning innocence of life and conduct, the bishops with their brethren diligently and accurately investigate the doctrine and necessary gifts required for the ministry, and the magistrate governs and assists both by his authority, so that everything is done lawfully.
+
+**28.** We therefore consider it tyranny and a disturbance of the apostolic order <!-- Source: canvas 564, printed p. 540 --> if one man so seizes the right of calling for himself that he excludes the Church from it.
+
+**29.** Yet very many ranks have been introduced into the Church by which ministers are distinguished from one another, such as those commonly enumerated: doorkeepers, readers, exorcists, acolytes, subdeacons, deacons, and priests. To these some add two others among the orders, namely clerical tonsure and the episcopate; others exclude tonsure and add the archiepiscopate.
+
+**30.** Nevertheless, following apostolic doctrine, we recognize as necessary [only] those orders which the apostolic writings commend to us, namely presbyters, teachers, and pastors.[^xxxix-30]
+
+[^xxxix-30]: The printed construction begins *Non tamen* but supplies no corresponding *nisi*. “Only” supplies the restriction required by the ensuing list and argument; the defective syntax requires collation.
+
+**31.** For as regards deacons, we read that they presided not chiefly over doctrine or the administration of the sacraments, but over the distribution of the Church's goods.
+
+**32.** And it must be acknowledged that the lesser orders, without which no access to the higher ones is open to the sacrificing priests, were unknown to the primitive Church.
+
+**33.** They are therefore all the more ridiculous when, without God's Word, they hand over keys to doorkeepers, a book to readers, formulas of exorcisms to exorcists, and candles and a little pitcher to acolytes, as ceremonies to which a hidden power of the Holy Spirit is said to be present, on which account they deserve the name of a sacrament.
+
+**34.** But we by no means recognize in the Church the presbyterate or priesthood which they confer as the highest rank of priestly dignity.
+
+**35.** For Christ by no means consecrated priests to offer his body and blood for the sins of the living and the dead.
+
+**36.** Nor do we read that the apostles did this, or elected or consecrated such successors.
+
+**37.** For we relegate every kind of priesthood to the Old Testament except Christ's eternal priesthood, which does not extend beyond his person, although its efficacy is applied to all believers, according to that saying of the apostle: “Every high priest is ordained to offer gifts and sacrifices.” [Hebrews 8.]
+
+**38.** But after Christ offered himself once for the sins of the whole world and sat down at the right hand of the throne of majesty in the heavens, he constituted all truly believing Christians—whom St. Peter calls a royal priesthood—as priests, who always offer thanksgiving and themselves to God, and gifts to his members scattered on earth. [1 Peter 2.]
+
+**39.** Since the ministers of the churches were the mouth of the faithful <!-- Source: canvas 565, printed p. 541 --> in offering these gifts to God, they also obtained the name of priests, at the same time celebrating the remembrance of the sacrifice in the administration of the Supper.
+
+**40.** Therefore, just as it is the greatest insult to Christ's sacrifice if anyone attempts to offer a sacrifice of reconciliation, so no one can call himself a priest without insulting that same sacrifice if he asserts that he has been consecrated to offer Christ's body and blood anew for the sins of the living and the dead in order to appease God.
+
+**41.** For by one offering he has perfected forever those who are sanctified, having obtained eternal redemption. [Hebrews 9, 10.]
+
+**42.** But we recognize as presbyters those who preside over the Church in word and doctrine, concerning whom the apostle says: “Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine.” [1 Timothy 5.]
+
+**43.** As Siricius rightly says, although this name is derived from old age, it indicates maturity of wisdom rather than grayness of the body. [Distinction 84, chapter *Quisquis*.]
+
+**44.** But as regards the outward ceremony, namely the laying on of hands, which we read that the apostles employed upon those to whom they entrusted the office of teaching and the care of the Church, we also retain and religiously preserve it in our churches.
+
+**45.** When the petitions and prayers of the Church are added to these things, we do not doubt that by divine kindness the gifts of the Holy Spirit are also increased in the teachers of the churches.
+
+**46.** But we reject and condemn the oil of consecration, by which they assert that they imprint an indelible character upon the sacrificing priests, as a human thing lacking apostolic testimony.
+
+**47.** For everything they adduce concerning Aaron's priesthood and priests anointed with oil was abolished after Christ's sacrifice as a part of the Mosaic ceremonies.
+
+**48.** We also recognize as deacons and subdeacons only those who either assist the ministry of the Gospel and the administration of the sacraments, or undertake the care of the poor entrusted to them by the Church according to apostolic doctrine.
+
+**49.** We hold that ministers ought to be set over the churches who can worthily handle sacred things, furnished with the necessary gifts, namely knowledge of the Holy Scriptures and the arts of speaking and teaching, who can both teach and exhort by sound doctrine and refute those who contradict. [1 Timothy 3; Titus 1.]
+
+<!-- Source: canvas 566, printed p. 542 -->
+
+**50.** Nor ought someone who is bound to a wife by the bond of matrimony to be excluded from the ministry of the Church.
+
+**51.** For the apostle requires that a bishop be the husband of one wife, having his children in subjection with all reverence. [1 Timothy 3; Titus 1.]
+
+**52.** For the administration of the household church provides no obscure indication of the man to whom the public Church may safely be entrusted, as the apostle bears witness when he says: “If a man know not how to rule his own house, how shall he take care of the church of God?” [1 Timothy 3.]
+
+**53.** But the reasons by which they exclude a twice-married man—that is, one who takes another wife after the death of his deceased wife—from ecclesiastical office are childish and unworthy of theological seriousness: 1. Because of a defect of the sacrament, since there is no sacrament of unity there, because he has divided his flesh. 2. Because of the prerogative of the sacraments. 3. Because of the sign of incontinence, since he has passed from one woman to another. 4. Because he does not have the face to exhort to widowhood. [Gratian, Distinction 26, chapters *Acutius* and *Una*; Distinction 82, chapter *Proposuisti*.]
+
+**54.** For in Christ we are all one, whether a husband has had three or four wives succeeding one another through death, or only one. [Galatians 3.]
+
+**55.** Nor do the sacraments conflict with one another, so that participation in one brings deprivation of another.
+
+**56.** And because of incontinence the apostle exhorts each man to have his own wife, whether she is his first, second, or third, and this without any distinction of office or calling. [1 Corinthians 7.]
+
+**57.** Indeed, he is so far from exhorting to widowhood according to the papists' opinion that he wishes the younger women to marry, govern the household, and bear children. [1 Timothy 5.]
+
+**58.** But we do not doubt that the doctrine by which Gratian condemns the marriages of priests in his Decree is a doctrine of devils, blasphemous against God and his ordinance. There the marriage of priests and the procreation of children are called a crime, and he therefore judges that married men ought by no means to be admitted to sacred offices, because it is written: “Be ye holy; for I am holy.” Likewise: “They that are in the flesh cannot please God.” [Distinction 82, chapters *Proposuisti* and *Plurimos*; Leviticus 20; Romans 8.]
+
+**59.** Of the same ungodliness is what the same Gratian reports from Innocent: “Since they themselves”—he means priests—“ought to be and to be called the temple and vessels of the Lord, the sanctuary of the Holy Spirit, it is unworthy for them to be enslaved to beds and lusts.”
+
+**60.** For there is true holiness and chastity also in marriage, as Paphnutius rightly said: “Intercourse with one's own spouse is chastity.” <!-- Source: canvas 567, printed p. 543 --> The whole Council of Nicaea approved this judgment as godly and holy and suspended the impious decree concerning the celibacy of priests, by which the world has been filled with unspeakable lusts. [Distinction 31, chapter *Nicaena Synodus*.]
+
+**61.** And it is a diabolical saying that those who live in marriage live in the flesh.
+
+**62.** For to live in the flesh is to indulge the desires of the flesh contrary to God's command and precept, not to obey the divine ordinance.
+
+**63.** Since the Council of Trent confirmed this decree, it is demonstrated, as by a most certain and infallible mark, that it was governed not by the Holy Spirit but by the evil spirit and enemy of truth.
+
+**64.** But as regards ecclesiastical jurisdiction, it is neither greater than nor different from the power of preaching God's Word and administering the sacraments.
+
+**65.** This is attributed in its fullness even to the lowliest pastors, so that they may absolve the penitent from all sins, with absolutely no case reserved.
+
+**66.** And it is an abuse and profanation of ecclesiastical power that the Roman pontiff, assuming power for himself without God's Word, hurls the thunderbolt of excommunication at his discretion against kings, princes, and subjects.
+
+**67.** For excommunication is not the office of one person but pertains to the whole Church, as it is written: “Tell it unto the church: and if he neglect to hear the church,” etc. When one man claims this for himself, he despoils the Church of its right and exercises tyranny in the Church. [Matthew 18.]
+
+**68.** Although the ecclesiastical ministry is worthy of all honor and reverence, as the apostle admonishes that those who rule well in word and doctrine are worthy of double honor, [1 Timothy 5.][^xxxix-68]
+
+[^xxxix-68]: The marginal reference appears as “1. Tim. 15.” The cited passage is 1 Timothy 5:17.
+
+**69.** Nevertheless it must not be numbered among the sacraments, which seal the promises of the Gospel equally to all the godly.
+
+**70.** For the sacraments and their use are common to the Church and its ministers.
+
+**71.** Since, therefore, the ceremony of the laying on of hands, by which the ministry of the Church is entrusted to them with invocation of God's name, pertains only to ministers, we indeed accord the action and rite itself the name of a sacrament, but with the general sense of the word observed, by which we affirm that a sacred thing is performed, not without the bestowal of gifts of the Holy Spirit.
+
+**72.** It is also certain that honorable stipends are owed to ministers of the Church for necessary uses and for exercising hospitality toward the poor.
+
+**73.** For although Christ said, “Freely ye have received, freely give,” the same also said in turn: “The labourer is worthy of his hire.” [Matthew 10.]
+
+<!-- Source: canvas 568, printed p. 544 -->
+
+**74.** But he wished to remind both teachers and hearers of their duty, lest the former make gain from the Gospel, as Simon Magus intended, or the latter starve their teachers to death.
+
+**75.** And it is certain that plunderers and squanderers of ecclesiastical goods will suffer punishment as sacrilegious and ungodly men.
+
+**76.** For things once dedicated to God are owed chiefly to the ministry of the Church. The remainder ought to serve the use of the poor and common necessities, not pleasures and luxury.
+
+**77.** But the plundering of ecclesiastical goods so displeases God that he did not wish even things offered to idols among the Gentiles to be profaned by human audacity, but declared all those wretched who had touched the gold of Toulouse.
+
+**78.** For since they regarded their idols as true gods, he who abominates idols justly punished this insult as having been done to himself as the true God.
+
+**79.** Therefore whoever, whether magistrate or subject, desires to have and retain a blessing upon his household must abstain from plundering the goods of the Church, which is permitted by no law, whether divine or human, imperial or ecclesiastical.
+
+# Disputation XL: On Matrimony
+
+1574\. Respondent: M. Georg Heckel, of Strasbourg.
+
+## Theses
+
+**1.** The papists number matrimony in the last place among the sacraments of the New Testament. How truly they assert this deserves investigation.
+
+**2.** Matrimony is a lawful union by which a man and a woman are joined by a bond dissoluble only through death or adultery, for the propagation of the human race and the avoidance of forbidden lusts.
+
+**3.** Its sole author is God, the best and greatest, who first joined the created male and female and adorned them with his blessing. [Genesis 2.]
+
+**4.** Therefore marriage is honorable before God and men, as the Epistle to the Hebrews says. [Hebrews 13.]
+
+**5.** And this was not after the fall of our first parents Adam and Eve, but while they were still established in the state of innocence.

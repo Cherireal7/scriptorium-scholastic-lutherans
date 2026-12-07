@@ -124,3 +124,8 @@ XXXVI all45 complete543–548. Preserve entire papal formulas28–30, including 
 ### Checkpoint: Repentance complete, Unction begun
 
 XXXVII84complete548–557; printed41as43and63as62 restored with notes. Audit31Isa53desideravimus eum despectum anomalous preserved;40tense change retained;66Matthew15 smallref provisional;70Josiah retained;75Daniel2retained. XXXVIII1–16complete557–558; next17canvas559.16nona vice retained footnote.
+
+
+## Checkpoint: Extreme Unction and Orders completed in draft
+
+Translated XXXVIII 17–46 (canvases 559–561), XXXIX all 79 conclusions (561–568), and XL 1–5 (568). Next: XL 6, beginning at the bottom of canvas 568 and continuing on 569. All remain first drafts awaiting full source audit. Preserved polemic, citations, quotations, and repetitions. XXXIX respondent abbreviated Christ. Bogne. Bavar.: expanded surname provisional. XXXIX 19 printed 16 restored with note; XXXIX 30 defective Non tamen construction has editorially supplied restriction [only], requiring collation. XXXIX 68 marginal 1 Tim. 15 retained in note with intended citation. XXXVIII 41 larvatum rendered mere specter; review nuance. Source page misprints recorded in anchors for canvases 559, 562, 563.
