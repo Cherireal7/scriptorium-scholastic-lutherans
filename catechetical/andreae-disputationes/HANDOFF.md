@@ -73,3 +73,14 @@ House-layout build implemented: half-title, blank verso, title and copyright; li
 Sequential OCR-to-English comparison completed for the title/verso, Heerbrand preface, Lutz dedication, original index and Macler poem. Source scans inspected at 8, 12, 14–19, 21–24. Restored omitted temporal/location phrases in the dedication (last days of this world; wilderness), Greek αὐθάδης and ἐπιχαιρέκακος, and the original John-the-Baptist/reed image. Corrected the rhetorical question about errors, superbiunt (pride themselves), probantibus (prove), intueatur (beholds), pluries (more often), congregavit (past), and the poem's igne (fire, not field). Marked the dedication's supplied “blessed” explicitly: scan 14 lacks the predicate. All original index entries and page references verified visually, including XIII 252 and L 619.
 
 Remaining opening tasks: full scan/margin pass for uninspected 5–7, 9–11, 13, 20; external quotation/citation verification; philological resolution of Macler's final “Mane licet pereas” (existing note remains provisional), and Teutonis arma. Earlier description of Luther's quoted marginal gloss as German was incorrect: this volume prints the passage in Latin (scan 18). Source is preserved in translation. Back binding/blank/digitization matter and I–IV OCR comparison remain pending. No publication-ready claim. Proof must be regenerated after these and the preceding XXXVI–L corrections.
+
+
+### Copy-material audit
+
+Compared OCR for canvases 1–4 and 667–672, and visually inspected all ten scans. Blank leaves, cataloguing marks, title target and spine are accounted for. Enlarged front-cover caption (canvas 1) recovers “In silencio et spe erit fortitudo vestra,” now translated in the appendix; trailing abbreviated name remains explicitly uncertain. Rear-cover opening remains as previously transcribed, with worn remainder unresolved. OCR alone detects virtually none of the binding text.
+
+Checkpoint 83c50a8 produced an 848-page review proof (317 linked footnotes); the subsequent front-cover-caption correction requires another proof refresh. Exhaustive audit remains pending.
+
+XLI.154 pronoun checked on scan 594: masculine quem cannot agree with feminine institutionem. Corrected “it” to “him,” with a note retaining the God/Holy Spirit antecedent ambiguity. This closes that specific pending pronoun item.
+
+Final checkpoint for this audit tranche: regenerated matching 848-page PDF/DOCX with manuscript SHA-256 23b9b1e9ee121912c4fe738fa57cde8aad403fe84860fa13af0a5e0579fff5f5. All 318 footnote definitions are unique and referenced. Visually sampled physical PDF page 785: Hebrew, Greek footnote, running head and page number render legibly without clipping. This is a sample, not full-volume visual approval. Remaining audit work listed above is still open.

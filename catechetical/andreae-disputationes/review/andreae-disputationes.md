@@ -10913,7 +10913,7 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **153.** Nor would deprivation of the birthright have damned the former, just as its acquisition did not save the latter.
 
-**154.** But contempt for the divine promise brought destruction upon Esau and his descendants <!-- Source: canvas 594, printed p. 570 --> the Edomites, a contempt which God did not will. Jacob's faith, however, brought salvation, which God willed and worked in him through the Holy Spirit's instrument, namely paternal instruction. Jacob heard and received it through God's grace, but Esau despised it.
+**154.** But contempt for the divine promise brought destruction upon Esau and his descendants <!-- Source: canvas 594, printed p. 570 --> the Edomites, a contempt which God did not will. Jacob's faith, however, brought salvation, which God willed and worked in him through the Holy Spirit's instrument, namely paternal instruction. Jacob heard and received him through God's grace, but Esau despised him.[^xli-154-pronoun]
 
 **155.** But as regards temptations concerning election, although there is one mass of the whole human race and the same condition as to nature, nevertheless those born of believing parents enjoy a great privilege.
 
@@ -12645,7 +12645,7 @@ The following records features of this particular library copy, rather than addi
 
 <!-- Source: canvas 1 -->
 
-**Front cover.** A worn stamped portrait of Martin Luther, surrounded by ornamental borders. The small Latin caption is partly illegible in the available scan; the name “MARTINE LUT…” remains visible. No conjectural completion is presented as source text.
+**Front cover.** A worn stamped portrait of Martin Luther, surrounded by ornamental borders. The worn Latin caption reads *In silencio et spe erit fortitudo vestra*: “In silence and hope shall be your strength.” It is followed by the abbreviated name “MARTINE LUT…” (Martin Luther). The final extent of the name is not securely legible.
 
 <!-- Source: canvas 2 -->
 
@@ -12686,3 +12686,5 @@ The following records features of this particular library copy, rather than addi
 [^binding-philip]: The opening is also documented on other period bindings; compare the [Herzog August Bibliothek's binding description](https://diglib.hab.de/?catalog=Cat-manuscr&db=mss&id=hl-sb-lub-2f-35&lang=en&list=ms). That parallel does not establish the legibility or complete extent of the inscription on this copy.
 
 [^vii-104refs]: At VII.104 the source prints Matthew 18 and Isaiah 45. The quoted invitations and forgiveness correspond to Matthew 11:28 and Isaiah 43:25; the other references are retained.
+
+[^xli-154-pronoun]: The source uses the masculine relative pronoun *quem*, referring back to God or the Holy Spirit, rather than the feminine *institutionem* (“instruction”). The personal pronoun is therefore retained in English.
