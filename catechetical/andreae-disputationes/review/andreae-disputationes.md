@@ -11096,3 +11096,543 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 **11.** For the minds of the faithful do not wander when they pray, as do those of the pagans, but think upon the true God, who has revealed himself to his Church from the beginning of the world by delivering his Word and sending his Son, our Lord Jesus Christ, as Mediator.
 
 **12.** When a person regards his precept by which he has commanded us to invoke him, he considers it an immense sin not to render worship to God, as it is written: “Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.” [Psalm 50.]
+
+<!-- Source: canvas 616, printed p. 592 -->
+
+**13.** And indeed a truly Christian person, strengthened by the divine promise, does not doubt that God hears the prayers of the faithful, even though they know themselves unworthy of God's grace because of the impurity of their nature and their daily falls.
+
+**14.** For they ask and await all good things from God, trusting not in their own holiness but in Christ's merit alone.
+
+**15.** But since there are two kinds of good things, bodily and spiritual, they ask for none of these against God's will.
+
+**16.** For as regards bodily things, since we do not know what we ought to ask, what profits or harms us, they commit this to the divine will and ask conditionally. [Romans 8.]
+
+**17.** Nor do they doubt that their prayers have been heard, even if according to the flesh they have by no means obtained their desire.
+
+**18.** For they know that this worship is pleasing to God, by which they confess that God is also the giver of bodily benefits and wishes these to be sought from him.
+
+**19.** He also bestows as much as he sees to be sufficient for God's Church in this world to preserve it.
+
+**20.** Meanwhile, in asking for these things, faith in reconciliation ought to be exercised and grow.
+
+**21.** But the nature of spiritual goods is far different. Such are the remission of sins, deliverance from ungodliness and eternal death, and the bestowal of the Holy Spirit and eternal life.
+
+**22.** For God wishes these to be asked without condition, since God's will concerning them has been revealed in the Word, as it is written: “As I live, I have no pleasure in the death of the sinner; but that he turn and live.” [Ezekiel 33.]
+
+**23.** In asking for these things we must look not to our unworthiness or infirmity but to Christ, and firmly establish that God the Father wishes for Christ's sake to receive into grace those who repent.
+
+**24.** On this account the prayers of all peoples who are outside the Church and the true acknowledgment of Christ are condemned, since all alike rest upon confidence in their own worthiness.
+
+**25.** But papistical invocation must be condemned in many ways as contrary to the Word and the revealed divine will.
+
+**26.** For they not only rest upon confidence in human merits, of the living and the dead, but also command people to doubt whether they are heard.
+
+**27.** Since according to their opinion no one can be certain with the certainty of faith <!-- Source: canvas 617, printed p. 593 --> concerning God's grace, whether he is worthy of God's hatred or love. [Ecclesiastes 9.]
+
+**28.** Therefore they condemn and execrate as an abomination before God and spiritual pride the particular faith by which each person firmly establishes concerning himself that he has God favorable toward him. [Cardinal Hosius, *On Heresies*, book 1.]
+
+**29.** Nor do they attribute any certainty to hope other than that by which they believe that what the faithful ask is not impossible.
+
+**30.** If it turns out otherwise, nothing has happened beyond the nature and proper character of hope, which concerns not certain things but only possible things. [Cardinal Hosius, *On Heresies*, book 1.]
+
+**31.** But since theological hope does not put to shame, according to the apostle Paul, and rests upon faith as its substance, we know that this doctrine must be detested which commands us to doubt God's grace toward us in our prayers because of our infirmity and indisposition. [Romans 5; Hebrews 11.]
+
+**32.** For in the regenerate there is never such perfection of human nature or such a disposition as the divine law requires.
+
+**33.** But faith in Christ corrects and covers the infirmity and indisposition present in each person, because he has been appointed by God for our salvation, so that by his perfect obedience the sins of all who believe in him may be covered.
+
+**34.** Therefore we must pray from faith, not only that general faith by which we believe that there is remission of sins in the Church, but also that particular faith by which each truly penitent person firmly establishes that his sins have been forgiven to him—to him—for Christ's sake, without any regard to our indisposition or infirmity.
+
+**35.** Whoever does not pray with this particular faith must know that he will not only obtain nothing but has also inflicted a most grievous insult upon God, whose promise he does not believe, looking more to his own indisposition than to God's grace and Christ's merit.
+
+**36.** Vain babbling also must be condemned, by which prayers composed in fixed words are recited not so that people may ask something from God, but so that by this work of recitation they may merit something before God.
+
+**37.** Of this kind are the prayers of monks and nuns, by whom the Psalter, not understood by most of them, is chanted daily in an unknown language.
+
+**38.** But more absurd are rosaries and things like them, into which both the angelic salutation and the Apostles' Creed have been inserted.
+
+**39.** Yet in these a trace is seen of the godliness of those who, when they recited the Lord's Prayer, confirmed the faith of their invocation by recalling the angelic salutation and the Apostles' Creed.
+
+**40.** Forgetting this and bewitched by the opinion of the work performed, the papists, <!-- Source: canvas 618, printed p. 594 --> falling from true confidence in Christ alone and turning to the work performed, have defiled everything with intolerable idolatry.
+
+**41.** But a far more horrible and exceedingly gross abuse of these things occurs when they are employed for the invocation of dead people.
+
+**42.** For what is more absurd, when you desire to honor some saint living with God in heaven, than to recite to him several Our Fathers, Hail Marys, and Creeds, etc., since he is neither God the Father, nor the Virgin Mary, to whom the angelic salutation was once spoken, nor the eternal Son of God in whom you should trust?
+
+**43.** And vain is the coloring with which they attempt to paint the idolatrous worship of the Virgin Mary, saying that Mary is not invoked but greeted.
+
+**44.** For the angel Gabriel alone was commanded to greet the Virgin Mary and announce to her the incarnation of God's Son.
+
+**45.** And the work of that wondrous conception announced through the angel is now completed. Just as it neither ought nor can be repeated, so also the most chaste Virgin is no longer to be addressed by this salutation, which has attained its end.
+
+**46.** No less vain in this kind of argument is the distinction between intercession and mediation among the papists' doctors, by which they affirm that they invoke the saints not as mediators but only as intercessors.
+
+**47.** For just as, according to the apostle's testimony, there is one Mediator between God and men, the man Jesus Christ, so also Christ is the sole intercessor, according to the same apostle's testimony, who sits at the Father's right hand and intercedes for us. [1 Timothy 2; 1 John 2; Romans 8.]
+
+**48.** And although the saints in heaven pray for us in their own manner and wish us well, nevertheless they do not present themselves to God as intercessors, but declare their affection of love toward us in confidence in our one Mediator and Intercessor, Jesus Christ.
+
+**49.** Indeed, this also is evident: when the papists attribute merits to the saints and teach that the faithful on earth can also enjoy these and that they can be applied to them, by this very act they establish the saints as mediators between God and the faithful living on earth.
+
+**50.** Therefore invocation of the dead is a most vain worship, since it lacks a divine command and promise, according to that saying of Christ and Isaiah: “In vain they do worship me, teaching for doctrines the commandments of men.” [Matthew 15; Isaiah 29.]
+
+**51.** The same worship is also a horrible idolatry, by no means tolerable in God's Church, because it attributes to the saints invoked the power to judge the movements of hearts, which is proper to the omnipotent nature alone.
+
+<!-- Source: canvas 619, printed p. 595 -->
+
+**52.** But what they invent concerning a mirror of divinity the prophet Isaiah openly refutes when he says: “Abraham is ignorant of us, and Israel acknowledgeth us not.” [Isaiah 63.]
+
+**53.** For neither would Christ as man, Mary's son, be worthy of adoration unless he were also the same God, the Son of the Highest. We adore him not in part but wholly, because by his divine nature he knows all things, and according to his human nature, on account of the personal union, all the treasures of wisdom and knowledge dwell in him. Thus he knows all things not only as God but also as man, and as man also judges the recesses of hearts. This majesty belongs to none of the angels, much less to a mere man. [Psalm 105; Colossians 2; John 5.]
+
+**54.** But it is altogether pagan that in the densest darkness of the papacy particular kinds of diseases have been assigned to individual saints, who are invoked to drive them away.
+
+**55.** So also is the guardianship of body and possessions, in which precisely the same idolatry is practiced, with only the names of the idols changed.
+
+**56.** For what Minerva, Neptune, and Bacchus were to the Gentiles, Catherine, Nicholas, and Urban are compelled to supply for the papists.
+
+**57.** But greater still is the folly and impiety which teaches that images must be venerated with the same kind of worship with which the things themselves, whose images they are, are worshiped.
+
+**58.** Thus they worship the image of the Crucified with the worship of *latreia*, those of the saints with *douleia*, and that of the blessed Virgin Mary with *hyperdouleia*.
+
+**59.** But just as the distinction between *latreia* and *douleia* is vain—
+
+**60.** (For *douleia* is attributed to God no less than *latreia*, as it is written: “Ye cannot serve God and mammon.”) [Matthew 4.][^invocation-matt4]
+
+**61.** So also the worship of images is nothing other than idolatry and a horrible abomination in God's eyes.
+
+**62.** For although they deny that they adore statues, they are convicted of vanity by the distinctive usage of the Hebrew language. Among the Hebrews the word *tishtachaveh* (which the Latins translate “Thou shalt adore”) denotes not merely speech directed to a statue, but every honor rendered to an image in its presence, whether with uncovered head, bent knees, or prostrate body. [Exodus 20.]
+
+**63.** Nor is their excuse less frivolous when they say that this honor is rendered not to the image, but to the one whom the image represents.
+
+**64.** For God wills that true worshipers should worship in spirit, not turn themselves toward images, whether carved or painted.
+
+**65.** Nor should we be moved by the fact that resort to statues of the dead has been confirmed by miracles. [John 4.]
+
+**66.** For these are lying signs and wonders, of which the apostle speaks <!-- Source: canvas 620, printed p. 596 --> in his description of Antichrist: “Whose coming,” he says, “is after the working of Satan with all power and signs and lying wonders.” And Christ says: “There shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect.” [Matthew 24.]
+
+**67.** Therefore it is sheer *gulia* and *hypergulia*, that is, folly upon folly, to turn to dead saints, when God the Father calls us all to himself as his dearest children, and Christ the Lord draws us all to himself with his sweetest voice. [Matthew 6; Psalm 50; Matthew 11.][^invocation-gulia]
+
+**68.** For although, because of the corruption of our nature and the sins we have committed, we are unworthy of grace, of God's presence, and of converse with God, nevertheless, since through faith we put on Christ and are presented to the Father adorned with his obedience, let us ask God the Father for both spiritual and bodily benefits with the fullest confidence. Let us be certainly persuaded that we shall be heard no less than Christ himself was heard when he became a sacrifice for us. [Galatians 3; Romans 5; 1 John 4.]
+
+**69.** For his prayers are ours. Since he was heard on account of his reverence, as the apostle says, let us not doubt at all that we too have our petitions, if we flee to God the Father in confidence in Christ's merit. [Hebrews 5; 1 John 4.]
+
+[^invocation-matt4]: The source cites Matthew 4; the quoted saying is Matthew 6:24. Its Greek verb, *douleuein*, supplies the connection with *douleia* in the argument.
+
+[^invocation-gulia]: The source's “Gulia” and “Hypergulia” parody *douleia* and *hyperdouleia*; the author's own explanation, “folly upon folly,” follows.
+
+# Disputation XLVII: On Civil Magistrates and the Dignity of Political Affairs
+
+1575\. Respondent: M. Georg Martius of Augsburg.
+
+## Theses
+
+**1.** Since God's Church, which is called the kingdom of heaven, lives among men in households, commonwealths, and empires, it is worth knowing what we should think concerning empires and commonwealths.
+
+**2.** For ignorance of the dignity of the political order, both formerly and recently, has produced great tumults, by which public peace is disturbed and the Gospel's doctrine concerning the righteousness of faith is obscured.
+
+**3.** Now the political order is something good, beautiful, and welcome to the human race, a singular work of God: namely, that men, united by laws, live in civil society, where a mixed multitude is governed by magistrates who are guardians of discipline, administer judgments, take care that men are rightly taught concerning God, and prohibit Epicurean madness, idols, perjuries, lusts, and bodily injuries; finally, that the commonwealth should be a most orderly school, in which the knowledge of God shines and <!-- Source: canvas 621, printed p. 597 --> the duties of virtue, common defense, and the mutual sharing of other benefits are practiced.
+
+**4.** But we must carefully distinguish between the order divinely instituted and the vices of persons, since often the divine ordinance is blamed on account of the persons.
+
+**5.** For the political order is truly God's work, even if those who hold office are more disturbers than guardians of public discipline.
+
+**6.** This confusion is never so great that it is not also governed and ruled by God, so that it serves his hidden will and the exercise of his justice.
+
+**7.** But it is an immense gift of God when he grants godly emperors, kings, princes, and other magistrates of lower rank and dignity, under whose rule commonwealths flourish.
+
+**8.** Yet even their government is never so peaceful and happy that many calamities are not mingled with it and many vices do not arise.
+
+**9.** For the devil also attempts in various ways to disturb commonwealths, and the weakness of men is great.
+
+**10.** That change of empires brought about through leaders raised up by God never occurs without great disasters; it has generally been followed by the overthrow of great cities and great kingdoms.
+
+**11.** In this matter the Church's wisdom stands out. Looking to the supreme governor of the whole world, and thus of all kingdoms, God the Father of our Lord Jesus Christ, she can bear these miseries patiently and overcome them steadfastly.
+
+**12.** For, instructed by God's Word, she understands and firmly believes that the political order is a good thing, instituted by the eternal God and approved by an express divine utterance, in which much good remains and is preserved by God.
+
+**13.** For as concerns marriage, which is the perpetual union of husband and wife instituted by fixed laws, the magistrate, as guardian of the divine law, armed with the authority of divine laws, upholds which persons may be joined together and in what manner. [Leviticus 10; Matthew 19; 1 Corinthians 7.]
+
+**14.** Political society also is established by these same divine laws.
+
+**15.** For the moral law is that very order of civil society which God himself established and wondrously preserves against all Satan's raging.
+
+**16.** Indeed, from the beginning of the world laws were handed down and often repeated concerning promiscuous lusts and the prohibition and condemnation of unjust killing. Government is expressly ordained by this law: “Whoso sheddeth man's blood, by man shall his blood be shed.” By these <!-- Source: canvas 622, printed p. 598 --> words God instituted the magistrate, who is to put the guilty person to death according to an established order and administer God's judgment. [Genesis 1; Genesis 4 and 9.]
+
+**17.** Now this order is an arrangement of persons and things agreeing with the rule of the divine mind, which shines in us according to the law of nature, where the magistrate presides and subjects and citizens obey, each in his own place.
+
+**18.** Thus there is also a definite order between husband and wife, between father and children.
+
+**19.** Thus there is also a definite order of judgments, where laws set forth and establish the order of duties and contracts.
+
+**20.** This understanding of order is not in beasts; rather, a knowledge of order has been impressed upon man, although some sort of image of it is also seen in certain little animals.
+
+**21.** Yet because of original sin this understanding has been greatly obscured even in man. Hence it has happened that peoples have approved laws or customs conflicting with the divine law.
+
+**22.** Therefore, just as the order of persons, things, magistrates, citizens, laws, judgments, contracts, offenses, and punishments must be preserved, so the norm of this order in a Christian commonwealth must be the eternal law in the divine mind.
+
+**23.** And since Satan rages horribly against this order, the mind must diligently be strengthened by the testimonies of Holy Scripture. It testifies that the magistrate is God's ordinance; that God transfers and establishes kingdoms; that through God kings reign; that a just balance and weight are the Lord's, Proverbs 16; that the judgment exercised is not man's but God's, 2 Chronicles 20; that judgment must be sought, the oppressed aided, and the widow defended, Isaiah 1. These and very many similar sayings confirm that the political order is approved by God. [Romans 13; Daniel 2; Proverbs 8.][^magistrates-chronicles]
+
+**24.** Hence God has honored those established in lawful magistracy with his own name also: “I have said, Ye are gods,” Psalm 82. And he has most strictly forbidden that they, as gods, should be disparaged or cursed. Exodus 22.
+
+**25.** Indeed, he acknowledges not only that they serve God in political duties, but also that kings are nursing fathers and queens nursing mothers to his Church.
+
+**26.** The examples of godly rulers in the Old and New Testaments certainly confirm this. For it is established that Adam, Enoch, Noah, Melchizedek, Abraham, Joseph, Daniel, and Ezra were political rulers; just as it is established concerning godly and holy kings, whose concern was not so much commonwealths and judgments as the Church and true religion.
+
+<!-- Source: canvas 623, printed p. 599 -->
+
+**27.** Nor were the Gentiles so blind that they did not acknowledge that heroic impulses arose in the governors of commonwealths not without divine inspiration.
+
+**28.** For lest the human race perish altogether, Alexander, Scipio, Augustus, and others like them were stirred by God with ardent impulses and aided in their deeds, which they could never have accomplished by human counsels and strength.
+
+**29.** This is a most certain proof of God's presence in preserving commonwealths.
+
+**30.** The same is confirmed by experience, because we see atrocious crimes punished with manifest bodily penalties. This is especially evident concerning murderers, who are at length caught in punishments.
+
+**31.** There are principally two causes of this. One is that God, the righteous judge, wills his wrath against sins to be seen. The other is that he may guard civil society, which would be altogether dissolved unless robberies, tyrannies, and other raging were restrained by him.
+
+**33.** Nor, indeed, must the rule of the divine will be despised because some occasionally escape, who are reserved for eternal judgment. God has also willed to remind men of this by death itself.[^magistrates-no32]
+
+**34.** Finally, since God so often commands prayers to be made for magistrates, that government may remain unshaken and be established, it necessarily follows that it is a good thing and pleasing to God, since we must not pray that sins be established. [Jeremiah 29; Genesis 20, 47; 1 Timothy 2.]
+
+**35.** This must be understood of magistrates not only when they rule their subjects in peace, but also when they wage wars against enemies.
+
+**36.** For although even the wars of godly rulers bring very many evils with them, nevertheless their ends must chiefly be considered: first, that, the enemies having been driven away, God's Church may be preserved; that children born at home may be rightly instructed concerning God and educated in honorable conduct; that young people may safely assemble in schools and the people at sermons; finally, that the doctrine concerning the true God, the name of the Messiah, and the true invocation of God may not be blotted out.
+
+**37.** This God directs and governs, sometimes openly and sometimes secretly, according to his infinite and unsearchable wisdom, now through ungodly men against their own will, now through godly governors and commanders.
+
+**38.** For when Nebuchadnezzar destroys Jerusalem and the temple as the seat of God's true worship, he does not overthrow God's Church, but, purged of idolatry, he spreads it more widely among the Gentiles also, <!-- Source: canvas 624, printed p. 600 --> so that not only Jews but Gentiles also acknowledge, proclaim, and celebrate the God of Israel.
+
+**39.** From all these things it is established that the error of the Anabaptists is not only pernicious but intolerable in a Christian commonwealth. They imagine and contend that a Christian is not permitted to hold magistracy, and they disapprove of judgments, laws, military service, and other political duties, as though these things were sins by their nature and conflicted with the Gospel.
+
+**40.** For just as the Gospel neither abolishes nor disapproves of arithmetic, architecture, or the art of medicine, so it neither abolishes nor disapproves of the political order. Indeed, it commands us to recognize these things as splendid gifts of God, without which this bodily life cannot subsist.
+
+**41.** Nor, indeed, must this error be considered slight, by which the Gospel's doctrine is mingled with the law and thus the light of Holy Scripture is obscured.
+
+**42.** For the Gospel preaches concerning reconciliation with God, inward righteousness, faith, and the true invocation of God.
+
+**43.** But the Anabaptists imagine that the Gospel is a new and barbarous commonwealth in which ownership of things is abolished and everything is made common.
+
+**44.** No better than they are the papist monks, hypocrites who extol solitary places with great praises and commend monastic rites, or rather Epicurean leisure. This is enjoyed by those who neither bear the common labors, which in government are great and various, nor fear the storms by which governors are often horribly afflicted.
+
+**45.** Nor do the prohibitions of vengeance scattered throughout the Gospel oppose this doctrine.
+
+**46.** For God instituted an order so that divine vengeance might be exercised through magistrates.
+
+**47.** Therefore vengeance is twofold. One kind is public and ordered, exercised through magistrates according to a definite order and definite laws.
+
+**48.** This vengeance is part of the political order, which the Gospel by no means prohibits, concerning which it is said: “Vengeance is mine; I will repay.”
+
+**49.** The other kind of vengeance departs from the divine order; we call it private. This occurs when, inflamed by anger, hatred, or our own fury, without the laws commanding it, we take up arms and serve our own resentment, not the ordinance, in putting others to death.
+
+**50.** This is no more excusable before God; rather, the atrocity of the injury is increased when some appearance of right is put forward as a pretext.
+
+[^magistrates-chronicles]: The source cites 2 Chronicles 20; the saying concerning God's judgment occurs in 2 Chronicles 19:6.
+
+[^magistrates-no32]: The source passes from thesis 31 to thesis 33 without an intervening thesis 32. Its numbering is retained here.
+
+<!-- Source: canvas 625, printed p. 601 -->
+
+**51.** In this way even a lawful and ordinary magistrate can sin when, stirred not by love of justice but by a desire for vengeance, he punishes others too harshly.
+
+**52.** From all these things it is established that the Gospel, in prohibiting the magistrate's vengeance, does not abolish magistracy but rather confirms it.[^magistrates-52]
+
+**53.** Nor does it support the Anabaptists' error that wicked men often seize and hold governments, and that there are many vices and confusions in governments.
+
+**54.** For in procreation also many vicious desires arise, on account of which procreation itself must nevertheless not be condemned. It is and remains a divine ordinance, which God also wondrously preserves for the propagation of the human race.
+
+**55.** The same reasoning applies to ecclesiastical government, in which there are no fewer most dangerous confusions.
+
+**56.** Thus in marriage also there are many cruel husbands and parents without natural affection, neglectful of their children, although marriage nevertheless is and remains a manner of life pleasing to God.
+
+**57.** This confusion of all orders in the world's old age, on account of Satan's wrath, is far greater than it was.
+
+**58.** But Christians are not only permitted to perform household and political works; it is also necessary that, according to their calling, they serve civil life in these duties.
+
+**59.** And this not so much for the preservation of civil society and from fear of punishment as for conscience's sake, since God himself has commanded this obedience and most strictly requires it of men. [Romans 13.]
+
+**60.** Therefore the magistrate renders worship most pleasing to God when, according to his calling, he administers judgments, serves in war, accuses an offender in court, pleads a case, and inflicts lawful punishment upon those justly condemned.
+
+**61.** Hence the prophets' most earnest preaching: “Seek judgment, judge the fatherless, plead for the widow,” etc. [Isaiah 1.]
+
+**62.** This was more pleasing to God than the superstitious observance of ceremonies, even those divinely established, as it is written: “I desire not your burnt offerings; seek judgment, judge the fatherless.” And Micah says: “Can the Lord be appeased with thousands of rams? I will show thee, O man, what is good: to do judgment,” etc. And again: “Thus saith the Lord, Execute true judgment; oppress not the widow, the fatherless, the stranger, nor the poor.” [Zechariah 7.]
+
+**63.** Although these things seem not to have the appearance of divine worship in the eyes of hypocrites <!-- Source: canvas 626, printed p. 602 --> who admire nothing besides human traditions, nevertheless, if the dignity of these works is considered, this opinion will readily be driven from men's minds.
+
+**64.** For men were created for society so that they might teach one another concerning God; its bonds are magistrates, laws, and political duties.
+
+**65.** Then in this society confession shines forth, by which individuals testify what they think concerning God, and that on account of God's judgment they profess true things and do just things.
+
+**66.** And since household and commonwealth are full of hardships and immense dangers, the elect, their nature burdened with these difficulties, are thereby reminded of faith and the invocation of God.
+
+**67.** In this way household and political labors are worship of God when they are directed toward this end, that obedience may be rendered to God.
+
+**68.** Finally, in these labors are exercised love toward one's neighbor, patience, and godliness in retaining possession of true doctrine concerning God. In this way household and political labors become sacrifices by which God declares himself honored.
+
+**69.** Their dignity is more clearly seen when political and monastic life are compared.
+
+**70.** For political duties have been commanded by God so that confession may shine in civil society, the neighbor may be served, and possession of heavenly doctrine may be defended.
+
+**71.** But the occupations of hermits, of the sort our age produces, reject a lawful calling and do not render the obedience they owe to society. In this way they also flee the exercises of faith, invocation, and confession.
+
+**72.** Hence also the distinction between a Christian and a profane soldier is seen.
+
+**73.** For the Christian soldier fights in the battle line and supports his arms by invoking God.
+
+**74.** Thus the profane man brings only his own counsels and prudence to the government of the commonwealth; but the godly Christian joins his prayers with prudence.
+
+**75.** Furthermore, the Gospel does not command that our commonwealths be governed by Moses' judicial laws. Nor does it establish any new bodily commonwealth.
+
+**76.** But it commands us to obey existing magistrates and laws, provided these do not conflict with the law of nature.
+
+<!-- Source: canvas 627, printed p. 603 -->
+
+**77.** Therefore the error of Müntzer and those like him must be condemned. They contended that Christians ought to judge judicial controversies according to the Mosaic laws, and that the Roman law which we use in court ought to be abolished.
+
+**78.** For it makes no difference to the Church that peoples use different laws in external and bodily matters.
+
+**79.** Nor does God disapprove of severity when offenses are punished even more severely than was commanded in the Mosaic law, since our sins, by God's judgment, deserve death.
+
+**80.** But we judge that mitigation of punishments for offenses upon which God inflicts capital punishment is by no means approved by him, when by such mitigations license to sin is fostered and increased in atrocious offenses.
+
+**81.** The magistrate, indeed, is most worthy of all honor; we must also pray diligently for him, and for conscience's sake obey him and his laws.
+
+**82.** Nevertheless, when kings or princes command us to act contrary to God's commandments, we must not obey; rather, God's commandment must be preferred. [Acts 5.]
+
+**83.** We judge that this must also be understood concerning the decrees and mandates of pontiffs, when, relying upon their power in the Church—which they attribute to themselves in greater measure than God permits—they command things contrary to faith and the divine will.
+
+**84.** For just as the political magistrate is guardian of the laws, so he himself should be the first to obey the laws and stoutly defend their authority, for which purpose he has been armed with the sword by God.
+
+**85.** In like manner God has permitted bishops no tyranny in the Church, but has subjected teachers together with their hearers to his Word.
+
+**86.** Here also the difference between the teacher of the Gospel and the magistrate appears.[^magistrates-86]
+
+**87.** For the teacher of the Gospel sets forth God's Word and administers the sacraments, through which God calls the hearers to eternal life. And he restrains by the Word alone, threatening the obstinate with God's wrath.
+
+**88.** But the magistrate is guardian of outward discipline and peace, and, armed with the sword, restrains transgressors of the laws and punishes the obstinate with lawful bodily penalties.
+
+**89.** By the term discipline, however, we understand both tables of the Decalogue.
+
+**90.** For he is not merely a guardian of peace, like a herdsman, but also serves God's glory by not permitting perjuries and Epicurean madness to run rampant among God's people.
+
+[^magistrates-52]: The source expressly reads “the magistrate's vengeance.” In light of theses 48–51, the reference appears to be to the magistrate's personal, vindictive abuse of his office, rather than lawful public punishment; the wording has not been silently changed.
+
+[^magistrates-86]: Printed “68”; the sequence requires 86.
+
+<!-- Source: canvas 628, printed p. 604 -->
+
+**91.** Therefore not only godly kings in Judah but also kings of other nations, after they learned true doctrine concerning God, prohibited insults against the true God, as Nebuchadnezzar, Darius the Mede, and others did.
+
+**92.** From this it is understood that it is not foreign to the office of kings and princes that they themselves also inspect the churches and take care that they are rightly taught, so that men's minds may be inclined to the true invocation of God and other duties of godliness; and that they prohibit the worship of idols and the teaching and confirmation of false opinions conflicting with the Gospel, by whatever kind of men these are spread.
+
+**93.** Therefore magistrates act neither beyond nor against their office, but godly and honorably, when, bishops being inactive and opposing the Gospel, they remove from the Church the pope's pagan doctrine, the pagan rites of invoking the dead, and the horrible profanations of the Lord's Supper.
+
+**94.** For since God himself imparts his own name to magistrates and wills them to be called gods on earth, how can they rightly be called God's deputies if they neither acknowledge the Lord God themselves nor take care that he is acknowledged by others?
+
+**95.** For this reason also the godly magistrate, as a member of the Church, should not allow himself to be excluded from judging controversies concerning doctrines, which he has in common with all Christ's other members, as it is written: “Beware of false prophets.” And: “If an angel from heaven preach another gospel, let him be accursed.”
+
+**96.** Hence princes who allow themselves to be falsely persuaded that this concern has nothing to do with them not only err, but will also render a most severe account to God.
+
+**97.** Hence also it is understood how great is the dignity of jurists. As practitioners, from the responses of wise men and from laws enacted with exact diligence and prior deliberation, they teach concerning all the duties of magistrates, the governance of civil conduct, the defense of peace, judicial or praetorian office, severity, equity, and household management.
+
+**98.** It is also their duty to recall kings and princes, and indeed all magistrates, from unbounded desires to reverence for the laws, lest they do anything contrary to divine law and the law of nature and defend themselves by the authority of their office.
+
+**99.** For the passage in Samuel does not grant princes unlimited license <!-- Source: canvas 629, printed p. 605 --> to seize whatever they wish from the possessions of citizens, but speaks of revenues necessary for royal dignity and the defense of subjects.
+
+**100.** As concerns questions about contracts, it is certain that they are part of the political order and good things ordained and approved by God, upon which a most beautiful image of God's judgment and will has been impressed.
+
+**101.** For God teaches us that in these there are justice and equality. If men sin against this equality, they should not doubt at all that they are not only unjust but also subject to a curse.
+
+**102.** And contracts continually remind us of love for our neighbor, that we should love him as ourselves and not defraud him in contracts for the sake of our own advantage.
+
+**103.** But which contracts are just, which are to be approved, and in which that equality is preserved which the wise and just jurist judges should be effected, can be understood from the sources of legal teaching.
+
+**104.** Their one and most certain rule was handed down by Christ: “Whatsoever ye would that men should do to you, do ye even so to them.” Contracts not conflicting with this must be regarded as lawful and approved by God.
+
+**105.** But the care of learning and schools is a matter most worthy of kings and princes, and belongs especially to their office. In these, the learning and arts necessary to the Church and commonwealth are taught.
+
+**106.** For from schools come suitable ministers of the Church and wise and understanding governors of commonwealths. When these schools are overthrown, the churches together with the commonwealth are placed in the utmost danger.
+
+# Disputation XLVIII: On Human Ceremonies in the Church
+
+1575\. Respondent: M. Tobias Bruno of Augsburg.
+
+## Propositions
+
+**1.** In the preceding disputations we have set forth the doctrines peculiar to the Church concerning God and eternal things, sin, the law, the Gospel, grace, justification, good works, the sacraments, the cross and afflictions of the Church, true invocation, and civil life. Now we shall dispute concerning another rank of works, which are placed far below <!-- Source: canvas 630, printed p. 606 [misprinted 706] --> the doctrine and works treated in the preceding disputations: namely, ceremonies instituted in the Church by human authority.
+
+**2.** At the outset a great distinction among them presents itself: some are useful, some have been introduced for the sake of good order, and some are altogether superstitious and ungodly.
+
+**3.** As concerns the first kind: just as in schools the hours and subjects of lessons are apportioned and there are classes of learners, so in the Church's public assemblies human nature requires some order.
+
+**4.** Thus it is necessary to determine both place and time, so that both teachers and hearers may prepare themselves for hearing God's Word and using the sacraments.
+
+**5.** And the very administration of sacred things will not lack its own order, which both the majesty of divine things and the godliness of the faithful commend.
+
+**6.** But certain things have been established in the Church for the sake of good order, to serve the majesty of heavenly things and their administration. Concerning these the apostle says: “Let all things be done in order and decently.”
+
+**7.** Besides these two kinds, a third presents itself: human traditions which are altogether ungodly and conflict with God's manifest Word.
+
+**8.** But since human nature greatly delights in the multitude and variety of ceremonies and therefore continually adds something to those which are not indeed ungodly but are not particularly useful, so that they have neither measure nor number, and very many superstitious opinions are added, so that they are judged to be either special exercises of godliness or worship of God, the minds of the godly must be fortified against manifold errors.
+
+**9.** But the traditions which they call those of the Church, which were established by men, must carefully be distinguished from the civil laws treated in the preceding disputation.
+
+**10.** For civil laws instituted for the common defense of peace and the tranquility of governments must necessarily be observed, not only because of the punishment to be inflicted upon transgressors by the magistrate, but also for conscience's sake.
+
+**11.** But the case is different with traditions in the Church, which, apart from a case of offense, can be omitted and left unobserved.
+
+**12.** Since political men who do not love the Gospel take very great offense at this and complain dramatically that the authority of laws is undermined when some human traditions in the Church are relaxed, and loudly proclaim that the example <!-- Source: canvas 631, printed p. 607 --> is pernicious, it is necessary that there be certain and entirely unambiguous teaching in the Church concerning these traditions and their observance, so that the distinction between necessary acts of worship of God and invented superstitions may be seen.
+
+**13.** For although many abuse the doctrine of Christian liberty, nevertheless the doctrine divinely handed down must be expounded purely and sincerely, and abuses, whatever their kind, must be censured.
+
+**14.** Just as those must also be gravely and severely rebuked who, indulging their desires under the pretext of liberty, deter temperate people from the Gospel by their vicious conduct.
+
+**15.** At the outset, therefore, we affirm that people sin who obey laws or edicts commanding acts contrary to God's commandments, whether those laws have been promulgated by bishops, kings, or other magistrates.
+
+**16.** Of this kind are the edicts of pontiffs and kings: that the people should not hear, read, or learn the Gospel's pure doctrine; that they should attend the manifold profanation of the Lord's Supper and invoke saints; that priests should abstain from marriage; and innumerable other things like these.
+
+**17.** For just as Eve sinned by obeying the devil's voice, so those also sin who prefer ungodly laws to God's commandment and allow true invocation to be wrested from them.
+
+**18.** But that tyranny must be detested by which idolatrous worship, errors, and abominable lusts are established, and godly and honorable people are killed when they violate some ungodly law.
+
+**19.** For although servitude of bodies and possessions must be borne, and the calamities produced by negligence or harshness in civil government must be endured, nevertheless servitude of consciences must by no means be borne. It hinders true invocation and drives countless multitudes of people either into Epicurean contempt for God or into despair.
+
+**20.** Horrible is the saying of Pighius, no insignificant champion of the papists' abomination, who dares to affirm in the Church that a priest sins less by polluting himself with fornication than by marrying a wife.
+
+**21.** This impiety arose from the human law concerning priestly celibacy. While they wish to establish it, by God's just judgment they continually fall into greater and more grievous darkness and blasphemies.
+
+**22.** The doctrine concerning adiaphora must also be diligently retained, lest a window be opened to the snares of human traditions.
+
+<!-- Source: canvas 632, printed p. 608 -->
+
+**23.** For although certain works truly are indifferent, neither commanded nor prohibited by God's law—for example, not eating meat, wearing ordinary clothing or monks' clothing—nevertheless superstition readily attaches itself to them, by which they are defiled and corrupted with depraved opinions.
+
+**24.** Therefore laws concerning adiaphora to which pernicious errors are attached must be opposed by teaching.
+
+**25.** Hence it is also beneficial for retaining Christian liberty, and godly, to set forth examples, lest minds be imbued with a false conviction.
+
+**26.** The chief error, however, is what many have taught and is still taught in the papal Church: that fasts instituted by the Church and similar exercises merit remission of sins, of guilt and punishment. This opinion conflicts with Christian faith.
+
+**27.** Following Paul's example, this error must therefore be vigorously resisted, so that the honor due to Christ alone may remain inviolate, whose obedience alone merits remission of sins for us.
+
+**28.** But we must diligently beware of the doctrinal snares laid by those who, even though they concede most fully that these works not commanded by God do not merit remission of sins, nevertheless count them among those works by which God is worshiped, and on that account regard them as pleasing to God.
+
+**29.** For only those works are worship of God which God has commanded and by which he has testified that he is worshiped.
+
+**30.** But concerning human traditions and commandments Christ cries: “In vain they worship me with the commandments of men.” And the apostle affirms that things which he himself calls doctrines of devils have an appearance of godliness; of this kind are the prohibition of marriage and of foods. [Matthew 15; 1 Timothy 4.]
+
+**31.** And examples testify that God is horribly angry at human audacity which invents new acts of worship in the Church.
+
+**32.** This sin is all the graver because men do not understand it, love their own inventions, and adorn them with many pretexts; admiration for them is accompanied by various forms of frenzy.
+
+**33.** Therefore the doctrine concerning the true worship of God must be held fast tenaciously in the Church: namely, that worship of God is a work commanded by God, by which God declares that he is honored.
+
+**34.** And it must be done with this end, that God may be obeyed and God may be celebrated.
+
+**35.** And this from faith in Jesus Christ, which faith must shine before all these works, lest what belongs to Christ alone be ascribed to our works.
+
+<!-- Source: canvas 633, printed p. 609 -->
+
+**36.** But far more grossly do those hypocrites err who imagine that the works of human traditions are better and more pleasing to God than those which the Decalogue commands.
+
+**37.** With this conviction they have preferred monasticism to ecclesiastical government, the commonwealth, and marriage.
+
+**38.** But an especially dangerous error occurs when hypocrites imagine that observance of such traditions is necessary even apart from a case of offense.
+
+**39.** This opinion subsequently gave birth to other errors no less pernicious, so that transgressors of human traditions were condemned as deserters of the Church, seditious persons, and schismatics.
+
+**40.** Therefore it is not only salutary but also very necessary that this opinion be severely rebuked in the Church; otherwise pernicious discords will arise in the Church on account of dissimilarity of rites.
+
+**41.** To this pertain the apostle's admonitions: “Let no man therefore judge you in meat, or in drink.” Likewise: “Wherefore if ye be dead with Christ from the rudiments of the world, why, as though living in the world, do ye make decrees? Touch not; taste not.” And again: “Stand in the liberty into which Christ hath called you, and be not entangled again with the yoke of bondage.” [Colossians 2; Galatians 4; Galatians 5.]
+
+**42.** And because error is fruitful, after the opinion of necessity had possessed men's minds by gradually departing from God's Word, not only were Mosaic ceremonies, which were shadows of Christ's body, introduced into sacred rites to obscure his majesty, but Christ's kingdom also was altogether transformed into a polity like that of the Jews.
+
+**43.** This itself is nothing other than the papal hierarchy, by which one man has been placed over the Church as high priest, followed by ranks of priests together with a sacrifice, instituted by human authority in misguided imitation of the Mosaic sacred rites.
+
+**44.** Hence the pope, as high priest, was given power to institute ceremonies and laws prohibited and condemned by the divine commandment.
+
+**45.** Thus the power of bishops—or rather their tyranny—was gradually increased and established, by which they arrogate to themselves the power of establishing new traditions, a power condemned in the Gospel.
+
+**46.** In this way the Roman pontiffs have attempted not so much to increase divine worship as to establish and enlarge their own power.
+
+**47.** But it is no slight crime to tempt God, which Peter affirms is done by those who wished to burden the Gentiles with Mosaic ceremonies. [Acts 15.]
+
+<!-- Source: canvas 634, printed p. 610 -->
+
+**48.** How great, then, is that sin when human traditions are forcibly thrust upon the Church under the opinion of necessity and divine worship?
+
+**49.** For this is to prefer human wisdom to divine wisdom, than which nothing more abominable can be conceived.
+
+**50.** Since human nature is prone to this sin, all the greater diligence must be employed to keep ourselves within the bounds of God's express Word.
+
+**51.** Because these are hidden evils which political wisdom cannot see or judge, they must be diligently considered in the Church, so that, warned, we may subject ourselves to God's Word and not allow ourselves to be governed by our own opinions.
+
+**52.** An exact consideration of this error is also useful so that we may judge rightly concerning the discords which follow the opinion that human traditions are necessary.
+
+**53.** But not only the impiety but also the more than Neronian cruelty of the Roman pontiffs is manifest, because they kill godly priests for violating unjust human traditions.
+
+**54.** All these things must by no means be concealed, covered over, or excused, but gravely rebuked.
+
+**55.** This is done partly by God's express Word, which is set against human traditions.
+
+**56.** Partly by example: after the doctrine concerning true acts of worship has been diligently taught, it will be useful to show an example of Christian liberty by omitting such traditions. Unless this liberty is seen, the superstitious opinion clings more tenaciously to men's minds.
+
+**57.** Both the apostolic writings and ecclesiastical histories testify that St. Paul and the holy fathers did this.
+
+**58.** For in this way people, led away from human traditions, learn the acts of worship more pleasing to God which are commanded in God's Word.
+
+**59.** Therefore the new papist orators must be gravely rebuked. They understand these evils, yet have nevertheless learned by marvelous sophistry to embellish human traditions and establish the errors concealed beneath them.
+
+**60.** Meanwhile, however, we by no means condemn the fact that some indifferent rites still remain in the reformed churches.
+
+**61.** For since all the actions of life must be arranged according to some order, such order especially befits the Church and public assemblies.
+
+**62.** And to this pertains that saying of the apostle: “Let all things be done decently and in order.” By these <!-- Source: canvas 635, printed p. 611 --> words he not only commends order but also requires special care in adorning that order.
+
+**63.** But diligent care must be taken lest an opinion of righteousness, worship, necessity, or other errors be added. Rather, the Church should often be admonished concerning Christian liberty.
+
+**64.** Therefore, apart from a case of offense, it is permissible to transgress these traditions without sin.
+
+**65.** But equitable qualifications and mitigations which do not relieve consciences are sought in vain amid so great a variety of traditions.
+
+**66.** Rather, the opinion of righteousness and necessity must expressly be rejected by the authority of the apostles' divine utterance.
+
+**67.** And the teaching by which the people are instructed that rites of this sort were introduced for good order is sufficient.
+
+**68.** And we say that insolent people sin who transgress such rites in the reformed churches with offense.
+
+**69.** Therefore those who are peaceable by nature and understand that they were born for society devote every effort to aiding and fostering the Church and preserving honorable and useful rites.
+
+**70.** Thus the sequence of festival days was not instituted rashly, since not all the histories can be recounted in one day. Rather, it is more convenient to set forth one part at one time and another at another, according to the sequence of the history.
+
+**71.** And when the distribution of times agrees with the events, it is not only more pleasing but also aids memory.
+
+**72.** Not only do men observe this sequence, but God himself also observed the order of certain festivals in his wondrous deeds.
+
+**73.** Thus Christ was crucified and rose at the same time of year at which God willed the lamb to be slain.
+
+**74.** And just as on the fiftieth day after the departure from Egypt the law was promulgated from Mount Sinai with manifest testimony, so on the fiftieth day after Passover the Holy Spirit was given with manifest testimony.
+
+**75.** Therefore, since from the departure from Egypt all the way to this year 1575 God himself and our Lord Jesus Christ, the prophets, and indeed the entire Church have assigned the days of Passover and Pentecost to certain sacred actions, it befits all the godly to preserve this agreement of God and the Church and to join themselves to this honorable assembly.
+
+**76.** For it is necessary that the Gospel be taught and heard, which cannot be done without order and discipline.
+
+**77.** For if a godly head of household acts rightly when he prescribes for his household a definite <!-- Source: canvas 636, printed p. 612 --> order for the exercise of godliness, so that the children read something and recite their prayers morning and evening—an order which the children are not at liberty insolently to neglect or overturn—how much more must this be religiously observed in public assemblies!
+
+# Disputation XLIX: Synopsis of St. Paul's Epistle to the Romans
+
+1585\. Respondent: M. Heinrich Efferhen of Schorndorf.[^romans-synopsis-respondent]
+
+## Propositions
+
+**1.** Although the doctrine of the justification of sinful man before God through faith alone in Christ has been handed down throughout the books of the Old and New Testaments, nevertheless nowhere has it been treated and explained so exactly as by St. Paul in the Epistle to the Romans.
+
+**2.** Its sum is this: sinful man is justified before God through faith alone in Christ, that is, absolved from sins and, through the imputation of Christ's righteousness, pronounced and reckoned righteous without works, notwithstanding that in this life the root and remnants of sins and unrighteousness still cling to his nature.
+
+**3.** The apostle employs a most exact method in elucidating and confirming it. In this he first demonstrates that the entire human race is subject to sin, wrath, and the divine curse. [Chapter 1.]
+
+**4.** He divides all men into two classes, namely Greeks or Gentiles and Jews.
+
+**5.** For although the Greeks or Gentiles—whom he collectively includes under the name Greeks, because these were nearer to the Jews by reason of Palestine, and under the empire and monarchy of the Greeks their language had also spread—had some knowledge of God, and indeed enough to render them inexcusable before God, as the apostle testifies, nevertheless, because they held the truth in unrighteousness, and although through created things they understood God's invisible things, his everlasting divinity and power, that God is eternal and omnipotent, yet did not glorify him as God, this knowledge of God was by no means saving for them.
+
+**6.** For God is not glorified except according to his Word, which the Lord preserved in Abraham's posterity until the times of the Messiah.
+
+[^romans-synopsis-respondent]: The respondent's surname is provisionally read from the print as “Efferhen”; identification remains to be verified.

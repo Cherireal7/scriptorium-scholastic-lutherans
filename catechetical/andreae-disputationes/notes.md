@@ -149,3 +149,10 @@ XLII32complete596–599; XLIII74complete599–608; XLIV1–17done608–609. Next
 ## Checkpoint: Resurrection and Calamities complete in draft
 
 XLIV31complete608–611; XLV40complete611–614; XLVI1–12complete615. Next XLVI13canvas616. XLIV21–23 no physical place/physical body claims carefully preserved as distinct from earlier same-body claim;30divine omnipotence Christ is/has preserved. XLV13secundum cursum terrae rendered course of earthly affairs note;17Romans variant all guilty;23Jer30lest seem innocent;31Christian philosophy syntax contextual;37philosophers cannot calm submit nofaith. XLVI1575JohannBerlocherBavarian;9Psalm109small marginal provisional. Full audit and exports pending.
+
+### Continuation: Invocation, Magistrates, Ceremonies; Romans begun
+- XLVI complete, 69 theses (615–620); XLVII complete, 105 paragraphs numbered 1–106 with source omission of 32 (620–629); XLVIII complete, 77 propositions (629–636). XLIX through 6 on canvas 636. Next: XLIX 7, canvas 637.
+- XLVI 60 source Matthew 4 retained, noted against Matthew 6:24; 62 Hebrew transliterated tishtachaveh (verify exact printed form); 67 Gulia/Hypergulia parody retained with explanation; 68–69 source 1 John 4 retained; 53 small Psalm 105 provisional. XLVI 28/30 Hosius On Heresies 1; 47 source's 'same apostle' with 1 John retained.
+- XLVII respondent Georg Martius Augsburg provisional; 13 source Leviticus 10 retained; 16 small Genesis 1;4;9 retained; 23 2 Chronicles 20 retained with note; source skips 32; 52 magistrate's vengeance retained with interpretive note; 86 printed 68 restored; 97 syntax of laws enacted with counsel translated fully, review; 102 perpetui rendered continually (possible print perpetui for perpetuo).
+- XLVIII respondent Tobias Bruno Augsburg provisional; canvas630 printed706; 41 Colossians/Galatians wording and citations retained; 43 kakozelia misguided imitation; 65 epieikeiai equitable qualifications; 74 Sinai/Pentecost chronological assertion retained.
+- XLIX respondent surname provisionally Efferhen; verify against scan/identity. Full-volume source and quotation audit still pending; front matter still pending. No final exports yet.
