@@ -6576,3 +6576,366 @@ Since no people on earth has ever lived without law, yet the variety and dissimi
 **62.** But the blood of Jesus Christ, the Son of God, cleanses us from all sin. This is the promise proper to the Gospel and the bestowal proper to the New Testament.
 
 [^xxi-52]: The quotation follows the printed Latin's wording, including “the grace of God” and “for God's sake,” rather than replacing it with the KJV text of 1 Peter 2:18–19.
+
+# Disputation XXII: On Counsels
+
+<!-- Source: canvas 411, printed p. 387 -->
+
+1572\. Respondent: Bernard Steiner.[^xxii-date]
+
+**1.** Those who distinguished the doctrine of Law and Gospel by the names *old law* and *new law* followed the Hebrews, among whom *torah* signifies doctrine in general.
+
+**2.** And the Law is rightly called old because it was given to man before the fall, prior to the doctrine of the Gospel.
+
+**3.** The Gospel, however, is new doctrine because it was set forth after the promulgation and transgression of the Law in Paradise, to raise up our fallen first-created parents.
+
+**4.** Yet it is called new not so much with regard to time and the revelation of the divine will as with regard to fallen man himself. To him this came as something truly new and unexpected: that, contrary to the explicit sentence of death which had been pronounced, he could rise again to life.
+
+**5.** But the scholastic doctors wandered far from the mark of truth. Not rightly understanding the doctrine of Law and Gospel, they confused these two principal parts of heavenly doctrine.
+
+**6.** Deceived by the word *law*, they taught that the law, both new and old—to use their phrase—is not different doctrines, but differs only in this: that the new law is more perfect than the old, leading nearer to God, since it is the law of love. [Thomas Aquinas, *Prima Secundae*, question 107, article 1.]
+
+**7.** Yet the old law, which is also properly called Law, is a law of love, and indeed of the most perfect love, according to this saying: “Thou shalt love thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength, and thy neighbour as thyself.” [Deuteronomy 6; Leviticus 19.]
+
+**8.** But the law—if the doctrine of the Gospel may be so called—is rightly called by St. Paul the law of faith, when he says: “Where is boasting then? It is excluded. By what law? of works? Nay: but by the law of faith.” Romans 3. [Romans 3.]
+
+**9.** Therefore all heavenly doctrine is most rightly divided, according to the Apostle Paul, into the law of faith and the law of works.
+
+**10.** And as greatly as works and faith differ, so greatly the new law and the old law are rightly said to differ.
+
+**11.** For the Law is doctrine prescribing what must be done and what must be omitted according to God's will.
+
+**12.** The Gospel, however, is doctrine which teaches not what must be done, <!-- Source: canvas 412, printed p. 388 --> but what we must believe and what has been done for our salvation through Christ, the Savior of the world, whose work—that is, his entire obedience—is imputed through faith to all who truly believe.
+
+**13.** Therefore all the scholastic theologians err, together with the doctors whom they have followed on this point, when in Paul's disputations concerning justification they refer the word *grace* not to the remission of sins and imputation of an alien righteousness, but to the benefit of renewal which follows true faith in Christ.
+
+**14.** For when the Apostle Paul writes, “By grace ye are saved,” he signifies the same thing that he says elsewhere: “Being justified freely by his grace through the redemption that is in Christ Jesus.” And again: “But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness.” [Ephesians 2; Romans 3, 4.]
+
+**15.** Here justification signifies not regeneration but absolution from sins.
+
+**16.** Although in order this justification precedes renewal, which is begun in believers through the indwelling Holy Spirit, nevertheless in time they are simultaneous.
+
+**17.** For when the elect are endowed with faith, they are also regenerated through the indwelling Holy Spirit.
+
+**18.** But all consolation consists not in the grace of indwelling but in the grace of absolution, since in the gravest temptations we look not at what is in us, but at what Christ outside us did and suffered for us unto perfect fulfillment, before we were born again.
+
+**19.** For although in this struggle we overcome through the power of Christ's indwelling Spirit, without whose grace we cannot resist the Devil, nevertheless faith raises itself up not by considering the virtues which the Holy Spirit effects in the regenerate, but by contemplating Christ's merit alone.
+
+**20.** The scholastic theologians did not accurately observe this difference between Law and Gospel, nor the *homonymy* of the word *law*, which properly signifies doctrine teaching what we ought to do or omit. They therefore supposed that counsels were handed down by Christ, which they falsely regarded as belonging not to the Law but properly to the doctrine of the Gospel, which they called the new law.
+
+**21.** Although they mention several falsely named evangelical counsels, namely:
+
+1. Poverty.
+2. Self-denial, or obedience.
+3. Chastity.
+4. Not returning evil for evil.
+5. Patience.
+6. Supererogation in works of mercy.
+7. Restraining oaths and <!-- Source: canvas 413, printed p. 389 --> idle words.
+8. Avoiding the occasion of sinning.
+9. Acting prudently, lest we become hypocrites.
+10. Doing what you teach.
+11. Not being anxious about sustenance.
+12. Fraternal correction.
+
+Nevertheless, we propose only three for examination: concerning poverty, chastity, and obedience. From these the others too can afterward easily be judged.
+
+**22.** First of all, concerning the counsel of poverty, which they define as a voluntary abandonment of possessions undertaken for the sake of divine worship, with no necessity of confession or vocation pressing upon one: it both conflicts with the testimonies of Scripture and by no means corresponds to their own manner of life.
+
+**23.** For according to Scripture, abandonment of possessions must take place chiefly for two reasons if it is to be approved by God.
+
+**24.** One is the necessity of confession: when circumstances require it, all things must be forsaken for the sake of true confession of Christ and of the truth, before which nothing must be preferred.
+
+**25.** This belongs not to counsel but to a most strict divine commandment, which is found in Matthew 16: “If any man will come after me, let him deny himself, and take up his cross, and follow me.” And Luke 14: “If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.”
+
+**26.** The other is vocation, when someone is called to govern God's Church. Concerning this, Deuteronomy 33 says: “Who said unto his father and to his mother, I know you not, and unto his brethren, I acknowledge them not, and they knew not their own children: these kept thy word and preserved thy covenant.” And Christ: “One thing yet thou lackest: sell all whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven: and come, follow me.” Matthew 19.[^xxii-26]
+
+**27.** This too is not voluntary—that is, undertaken without God's precept, by counsel alone—but imposed by divine commandment. It also warns of the dangers to be expected by all sincere teachers of the Church.
+
+**28.** Therefore, outside the case of the First Table, or of confession or vocation, if anyone does not provide for his own, he denies the faith and is worse than an unbeliever. 1 Timothy 5.
+
+**29.** But poverty undertaken without this necessity, with the opinion that it constitutes divine worship, is superstitious and by no means to be praised, but blamed.
+
+**30.** Occasion for it was provided in the primitive Church by the examples of godly men who, because of persecutions, sought retreats, removed from human gatherings all the days of their life.
+
+<!-- Source: canvas 414, printed p. 390 -->
+
+**31.** Others afterward imitated them and devised a peculiar manner of life which, in their opinion, was more pleasing to God because of contemplation than the active manner of life.
+
+**32.** But since we have been placed in this world chiefly for fellowship, and not for contemplation alone, so that as members of one body we may serve one another, contemplation of divine things must be undertaken in such a way that it serves God's Church. Hermits devoted to perpetual seclusion have not done this, except those whose studies, committed to writing, the Church has enjoyed. [Romans 12; 1 Corinthians 12; Ephesians 4.]
+
+**33.** At length impiety was added: through a false persuasion some supposed that it was of greater merit to renounce lawful and inherited possessions and sustain themselves by begging than to administer a household or commonwealth. This conflicts with the precepts of the First and Second Tables.
+
+**34.** For by the merit of Christ alone, and no other, we are received into grace by God, not because of the abandonment of an inheritance. When this grace has been freely purchased and obtained as a pearl, the field must be sold. [Isaiah 55; Matthew 11 and 13.][^xxii-34]
+
+**35.** But it is hypocrisy and an outstanding lie on the part of monks to say that they sell and leave all things, since they live on things given by others or acquired by themselves.
+
+**36.** For while they eat, drink, clothe themselves, and have lodging, they neither sell nor leave all things, but possess and use all things.
+
+**37.** They mock God and men alike: when, laboring under extreme poverty, with no possessions left or expected from parents or relatives, they undertake the monastic life, they declare that they sell and leave all things and profess voluntary poverty, while living securely and idly in the greatest abundance on others' possessions.
+
+**38.** For when Christ commands the sale of one's own possessions, he teaches much more that the possessions of others and common possessions must be relinquished.
+
+**39.** Therefore we must leave this life and neither eat nor drink, if Christ's words are to be understood according to the monks' opinion.
+
+**40.** For the things we use are either our own, in which case they have not been relinquished, or another's, in which case not only do we not leave all things, but we also steal what belongs to others.
+
+**41.** Thus chastity too belongs not to counsel, but is most strictly commanded by God. It is either conjugal fidelity or the purity of celibate life in those who are suited to celibacy because of immature age or who are endowed with a singular gift.
+
+[^xxii-date]: The worn marginal year is provisionally read as 1572; it requires collation. The respondent's printed surname is *Steiner*.
+
+[^xxii-26]: The quotations retain the source's shifts of person and number in Deuteronomy 33 and its combined Gospel wording under the reference “Matthew 19.”
+
+[^xxii-34]: The Latin puts the pearl's being freely purchased and obtained before the field's being sold. This unusual order and the mixing of the field and pearl images are retained.
+
+<!-- Source: canvas 415, printed p. 391 -->
+
+**42.** For it is God's commandment, which concerns all men: “To avoid fornication, let every man have his own wife.” [1 Corinthians 7.]
+
+**43.** It is not commanded that all should be married, but that those who cannot contain themselves should know that they were born for marriage and are called to it not by human counsel but by divine commandment.
+
+**44.** Here no distinction must be made between laymen and priests, since the divine precept concerns the latter no less than the former.
+
+**45.** Therefore the hypocrites' reasonings by which they exclude ministers of the churches from marriage are vain: namely, that they bear the Lord's vessels, that is, ought to be ready at every hour to administer the sacraments.
+
+**46.** For marriage is not a polluted manner of life, but divinely instituted and therefore holy. It by no means conflicts with the ecclesiastical ministry, and is numbered among a bishop's adornments. “A bishop,” says the Apostle, “must be the husband of one wife.”
+
+**47.** St. Paul did not intend this to be understood of an ecclesiastical benefice, as some make sport in divine and serious matters, but of a true and lawful wife, when he adds: “One that ruleth well his own house, having his children in subjection with all gravity.”
+
+**48.** And lest anyone understand what he says about children of spiritual children, that is, hearers of the Gospel, Paul adds: “For if a man know not how to rule his own house, how shall he take care of the church of God?”
+
+**49.** Therefore the commandment concerning priestly celibacy is not a divine ordinance but Satan's precept. By it, against God's express Word, a pitiable torture of consciences has been introduced into Christ's Church, and the Christian world has been filled with horrible, unspeakable lusts exceeding even those of Sodom.
+
+**50.** To this also must be referred that saying of Daniel concerning a mark of Antichrist: “He shall not regard the desire of women.” By these words not chastity but Sodomitic lusts are understood. [Daniel 11.]
+
+**51.** And the Apostle's words are plain concerning spirits of error, speaking lies in hypocrisy, forbidding marriage, which he calls the doctrine of devils. [1 Timothy 4.]
+
+**52.** Nor can they evade this by affirming that it lies within each person's free will and power, before he undertakes the Church's ministry, to vow the preservation of chastity in celibacy, and that in this way no one is compelled.
+
+**53.** For this law has been imposed upon the ecclesiastical order not only without God's Word <!-- Source: canvas 416, printed p. 392 --> but also against God's express Word. By this law, against all divine right, men otherwise suitable in all respects are excluded from the ministry unless they have made this impious and satanic vow.
+
+**54.** The Greek Church has steadfastly rejected this tyranny of the Roman pontiff. In it, according to the apostles' doctrine and examples, the Church's ministers were and still are married. It answered the Roman pontiff: “We firmly believe your supreme power over your subjects. We cannot endure your supreme pride. We cannot satisfy your avarice. The Devil be with you, for God is with us.” [The Greeks' answer given to the Roman pontiff John 23.][^xxii-54]
+
+**55.** Nor did St. Paul advise anyone to vow perpetual chastity in virginity; rather, he most diligently dissuaded from it when he said: “And this I speak for your own profit; not that I may cast a snare upon you, but for that which is comely, and that ye may attend upon the Lord without distraction.”
+
+**56.** For the Apostle knew both the Devil's arts and the weakness of human nature, which always strives after forbidden things. If these were free, they would not be greatly desired. Here Satan's spur concurs with the weakness of the flesh.
+
+**57.** Therefore, when he counsels virginity, he speaks not of a vow, which he calls a snare, but of a firm purpose, which nevertheless may be changed when necessity presses. “He that standeth stedfast in his heart,” he says, “having no necessity, but hath power over his own will, and hath so decreed in his heart that he will keep his virgin, doeth well.”
+
+**58.** He more plainly explains that this freedom must be preserved in that purpose when he says: “So then he that giveth her in marriage doeth well.”
+
+**59.** But his addition, “He that giveth her not in marriage doeth better,” must not be understood to mean that virginity is more pleasing to God than marriage.
+
+**60.** For, as St. Peter testifies, “God is no respecter of persons: but in every nation he that feareth him, and worketh righteousness, is accepted with him.” And St. Paul: “There is neither Jew nor Greek, there is neither bond nor free: for ye are all one in Christ Jesus.” So also there is neither virgin nor wife; rather, if both believe, they are equally pleasing and acceptable to God for Christ's sake. [Acts 10; Galatians 3.]
+
+**61.** Therefore, when the Apostle says that he does better who does not give his daughter in marriage, this must be referred to the present necessity, as the Apostle explains himself: “Nevertheless,” he says, “such shall have trouble in the flesh.” Here also many hindrances occur, so that married persons are sometimes less ready for the invocation <!-- Source: canvas 417, printed p. 393 --> of the divine name. Celibates are largely free from these, if, adorned with a particular gift of the Holy Spirit, they are suited to celibacy.
+
+**62.** Yet married persons too have most excellent exercises of the virtues, of faith, love, and charity, joined with true groanings to God, so that celibates cannot exalt themselves above them.
+
+**63.** But no human laws and no monastic vows have force against the divine ordinance. To it all human laws and all vows must yield.
+
+**64.** And that formulation of monastic vows by which chastity in virginity is promised insofar as human frailty permits is a mockery before God and men.
+
+**65.** This exception has produced such shamelessness in some that they have not feared to affirm that fornication does not conflict with the vow of chastity, since they promised it under this condition: namely, insofar as human frailty permits.
+
+**66.** And this was Satan's design in this demonic doctrine: under the pretext of chastity, to fill the whole world with unspeakable lusts through the impious vow of perpetual virginity.
+
+**67.** For those bound by vow to perpetual virginity also had to abstain perpetually from marriage. From it they were barred, especially in monasteries, not only by laws but also by tyranny surpassing that of the Turks.
+
+**68.** Since marriage is the sole divinely ordained remedy against forbidden lusts in those who cannot contain themselves, what could this law of perpetual celibacy produce but horrible debaucheries and abominable lusts?
+
+**69.** The vow of obedience also: what else was it but a promise by which reverence, observance, and compliance in all lawful and honorable things are promised to an abbot or abbess or deputy?
+
+**70.** If these works are pleasing and acceptable to God, and therefore most excellent, what else is this than observance of the Fourth Commandment? To its obedience all Christians are bound in Baptism.
+
+**71.** But if human traditions are prescribed in which God's worship is made to consist, not only is God worshiped in vain by them, but with horrible impiety he is the more offended the greater the reverence and veneration with which they are observed.
+
+**72.** From all these things it is evident that those utterly <!-- Source: canvas 418, printed p. 394 --> ignore the distinction between Law and Gospel who place evangelical counsels in things divinely commanded in the Law, in which counsel can have no place.
+
+**73.** Therefore, when vows are made concerning either things previously commanded by God or things introduced by men without God's Word for the sake of peculiar worship, it is certain that men err and sin in either case.
+
+**74.** For in things divinely commanded, not counsel but obedience is necessarily required. But by human commandments God is worshiped in vain.
+
+**75.** It is impiety, the greatest idolatry, and a denial of the Christian faith if merit for the remission of sins and eternal life is placed in these things, whether wholly or partly.
+
+**76.** The same reasoning applies to the remaining falsely named evangelical counsels.
+
+**77.** For just as public vengeance according to the laws is most strictly commanded to magistrates, so private vengeance is forbidden to all who do not exercise the magistracy. Under this is comprehended patience under injuries, so that we do not repay evil for evil.
+
+**78.** But since no one performs as many works of mercy as the universal law of love requires of us, we can perform none of these works by way of supererogation.
+
+**79.** Restraining oaths, lest Christ be offended by our frivolity and idle words, is commanded to all by God's express Word.
+
+**80.** In the same way, occasions of sinning must be avoided and hypocrisy shunned.
+
+**81.** And it is astonishing to place within the counsel and discretion of the teacher whether he himself should do what he teaches others.
+
+**82.** The prophetic and apostolic Scriptures teach also that anxiety about sustenance is not only forbidden, but must be shunned as idolatry.
+
+**83.** And it is Christ's ordinance to observe the stages of admonition in fraternal correction. If anyone transgresses these, let him not doubt that he has passed beyond the bounds of the divine precept and sinned against the law of love.
+
+[^xxii-54]: The historical attribution and numeral in the marginal reference are transcribed as printed and require bibliographical verification; the translation does not endorse the letter's authenticity.
+
+# Disputation XXIII: On the Gospel
+
+<!-- Source: canvas 419, printed p. 395 -->
+
+After disputing concerning the Law and falsely named counsels, we now propose for examination the truth concerning the Gospel also.
+
+1572\. Respondent: Master Jakob Andreae, the son.[^xxiii-respondent]
+
+**1.** *Evangelium* is a Greek word which in Latin means glad tidings.
+
+**2.** And because nothing ought to be more joyful or welcome to men than God's grace and favor, which the apostolic doctrine announces, it is called Gospel without qualification and *preeminently*.
+
+**3.** Although by the name *Gospel* sometimes not only Christ's entire doctrine but also the history of his whole life is signified, nevertheless properly it is doctrine which announces to sinners terrified by the voice of the Law the remission of sins, God's grace and favor, freely—not because of preceding works which we have done, but because of Christ's obedience alone, rendered for us throughout his entire life.
+
+**4.** Therefore this *homonymy* of the word *Gospel* must be carefully noted, lest what belongs properly to the Gospel be confused with the doctrine of the Law, whereby the entire doctrine concerning Christ's benefit is obscured.
+
+**5.** But the distinction between Law and Gospel is manifest, and must be carefully observed as a light in all the prophetic and apostolic writings.
+
+**6.** For the Law has been implanted in our nature by God from our birth, and from it arise the precepts concerning morals which they call precepts of the law of nature.
+
+**7.** The Gospel, however, is not born with us, but is a mystery unknown to all men, even the wisest according to the flesh, until it is revealed through the Holy Spirit.
+
+**8.** Next, the Law demands of men perfect obedience, <!-- Source: canvas 420, printed p. 396 --> contaminated neither by any defect of nature nor by evil thoughts, which is impossible for human nature after the fall. [Deuteronomy 6; Romans 8.]
+
+**9.** But the Gospel shows this very obedience not in us but in Christ, rendered for us, which is imputed to us through faith for righteousness, and by which we also satisfy God's Law. [Romans 3; Galatians 3.]
+
+**10.** For although new obedience is begun in believers through the grace of the indwelling Holy Spirit, nevertheless, because they cannot lay aside the innate and inhering defect of nature, this obedience cannot be set against God's judgment because of its imperfection. It itself needs God's grace, lest the works done be rejected because of that imperfection.
+
+**11.** Moreover, the Law has a promise of life, but on the condition that the Law be fulfilled: “If thou doest these things, thou shalt live in them”; and it threatens death to transgressors. [Galatians 3; Luke 10; Deuteronomy 28.]
+
+**12.** And because all its promises are conditional, they leave consciences in perpetual doubt, since no one perfectly fulfills God's Law.
+
+**13.** But the Gospel's promise does not have this condition attached, that the Law be fulfilled by us; rather, it promises eternal life freely to all who truly believe in Christ, not because of our worthiness.
+
+**14.** For the goodness and *love toward mankind* of God our Savior appeared: not by works done in righteousness which we performed, but according to his mercy he saved us. [Titus 3.]
+
+**15.** The Law preaches repentance and the true recognition of sins. [Romans 3.]
+
+**16.** But the Gospel teaches concerning Christ's works, benefit, and merits. Making satisfaction to the Father for all our sins, original and actual, he reconciled the Father to us.
+
+**17.** The Law does not comfort terrified consciences, but casts them down by its threats, showing God's just wrath against sins, so that man may utterly despair of his own righteousness, according to that saying of the Apostle: “As many as are of the works of the law are under the curse.” And again: “The law worketh wrath.” [Galatians 3; Romans 4.]
+
+**18.** But the Gospel brings the sweetest and firmest consolation to troubled consciences, announcing the reconciliation accomplished through Christ, which is followed by peace and joy in the Holy Spirit: “Being justified by faith, we have peace with God through our Lord Jesus Christ.” [Romans 5.]
+
+<!-- Source: canvas 421, printed p. 397 -->
+
+**19.** Although the Spirit, by whose power the apostles and their successors taught the Gospel, also reproves the world, nevertheless this reproof of the Holy Spirit is not proper to the Gospel but belongs to the preaching of the Law.
+
+**20.** For human nature is so constituted that neither doctrine, Law or Gospel, is salutary without the other.
+
+**21.** For the doctrine of the Law, unless the Gospel follows, brings nothing but despair.
+
+**22.** But the doctrine of the Gospel, unless it has the Law as its forerunner, by which the hearts of the impenitent are struck and broken, would produce vain boasters of God's grace. Concerning them the Apostle says: “If the truth of God hath more abounded through my lie unto his glory, let us do evil, that good may come.” [Romans 3.][^xxiii-22]
+
+**23.** Therefore whatever shows sin and preaches God's wrath and death must be referred to the doctrine of the Law, whether found in the books of the Old or New Testament.
+
+**24.** But whatever comforts and raises up, preaching God's grace and favor, the remission of sins bestowed through Christ, and the attainment of eternal life, belongs wholly and properly to the Gospel, whether read in the prophetic or apostolic writings.
+
+**25.** Therefore, when Christ says in Luke 24, “Repentance and remission of sins must be preached in Christ's name among all nations,” he did not intend to define what the Gospel properly is, but comprehended the sum of the doctrine by which men are brought to God.
+
+**26.** But the preaching of repentance cannot take place without the Law, by which the Law's perfection is explained, and human nature, not corresponding to the Law's perfection, is convicted of sin, accused, and condemned.
+
+**27.** True terrors, however, are aroused not by human reason but by the Holy Spirit's judgment. Through the preaching of the Law he accuses consciences and prepares them for the doctrine of grace.
+
+**28.** In this respect the Law is not inaptly compared to a plow, which cuts the furrows of the human heart and prepares the soil, so that by the same power it may receive the seed of grace promised and bestowed in Christ through the Gospel.
+
+**29.** Although this doctrine of the Gospel seemed new to the Gentiles when it was announced through the apostles, nevertheless it is the most ancient of all.
+
+[^xxiii-respondent]: The marginal abbreviation *F.* is rendered “the son”; identification beyond the printed name requires collation.
+
+[^xxiii-22]: The source combines Romans 3:7 and 3:8, retaining the first-person claim and the proposed inference as a continuous quotation.
+
+**30.** For immediately in Paradise, after our first parents' fall, it was announced through the Son of God himself: “The woman's seed”—<!-- Source: canvas 422, printed p. 398 --> which is Christ, the Son of God and Mary—“shall crush the serpent's head.” By this promise the holy fathers sustained themselves down to Abraham. [Genesis 3; Galatians 3.]
+
+**31.** This promise was afterward renewed to Abraham, Isaac, and Jacob. Repeated many times through the prophets and illuminated by their preaching, it was preserved until Christ's advent. [Genesis 22, 26, 28.]
+
+**32.** Therefore it is a most pestilential error, overturning the foundation of our eternal salvation and born from ignorance of the antiquity of evangelical doctrine, when some affirm that the patriarchs were saved by the law of nature, the Jews by Moses' law, and we by our law, which they call new.
+
+**33.** For as the Apostle teaches: “There is one faith, one Lord.” And: “Christ today, yesterday, and forever.” And: “The Lamb was slain from the foundation of the world.” [Ephesians 4; Hebrews 13; Revelation 13.][^xxiii-33]
+
+**34.** But the doctrine of the Gospel handed down through the apostles is far more luminous than that contained in the prophetic writings.
+
+**35.** For although the prophets themselves also preached splendidly concerning Christ, as St. Peter says, “To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins,” nevertheless in comparison with the apostles' doctrine their promises were somewhat more obscure. [Acts 10.]
+
+**36.** But after John pointed to Christ with his finger, saying, “Behold the Lamb of God, which taketh away the sins of the world,” and Christ sat down at the right hand of God's power and majesty in the heavens, the sun, placed as it were in the midst of heaven, gave the clearest light to the whole world. Consequently, “now is our salvation nearer than when we believed.” [John 1; Ephesians 4; Hebrews 1; Romans 13.][^xxiii-36]
+
+**37.** Nor is this contradicted by St. Paul's saying that this mystery was hidden from ages and generations, but is now made manifest to his saints, to whom God wished to make known what are the riches of the glory of this mystery among the Gentiles, which is Christ in us, the hope of glory. [Colossians 1.]
+
+**38.** For the Lord begrudges eternal life to no one. Concerning this the same Apostle testifies: “God will have all men to be saved, and to come unto the knowledge of the truth.” [1 Timothy 2.]
+
+**39.** And at all times he adorned the people who were guardians of heavenly doctrine with singular glory and astonishing miracles. Through these, God's doctrine and worship were made illustrious throughout the whole world, as the histories of the four monarchies demonstrate.
+
+<!-- Source: canvas 423, printed p. 399 -->
+
+**40.** Therefore the saying in the Psalm, “He hath not dealt so with every nation, and he hath not made known his judgments unto them,” must chiefly be referred to the public ministry, which existed only among the people of Israel. Nevertheless, access to this people lay open to all peoples, whom the Lord invited in various ways. [Psalm 147.][^xxiii-40]
+
+**41.** Just as the Gospel's promises are gratuitous, not having attached to them the condition that the Law be fulfilled by us, so also it must be carefully observed that they are universal.
+
+**42.** For Christ, the Son of God, says not feignedly but earnestly: “Come unto me, all ye that labour and are heavy laden, and I will give you rest.” He confirmed this with an oath: “As I live, saith the Lord, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live.” [Matthew 11; Ezekiel 33.]
+
+**43.** Therefore the ungodly outside the commonwealth of Israel have no reason to accuse God's hidden and secret decree, since they perish through their own fault, having mocked both the Jews and God's worship together with them.
+
+**44.** Thus Cicero has no excuse. Devoted to a multitude of gods and their profane worship, he despised the Jews' God and with blasphemous mouth called their religion a barbarous superstition. [Cicero, in the oration *For Flaccus*.]
+
+**45.** Others also experienced the same just judgment of God, bewitched by a vain opinion of human wisdom so that they did not magnify God's wisdom among the people of Israel.
+
+**46.** In the same way, in our age neither the Turks nor other unbelieving peoples have a just excuse before God, since some knowledge of divine worship is implanted in us: namely, that there is a God and that he must be worshiped, yet they are not concerned to seek him. [Romans 1.]
+
+**47.** Nor is anything thereby attributed to human effort.
+
+**48.** For we are speaking of the public ministry, not of human powers and what they can accomplish in divine matters.
+
+**49.** And the Gentiles could have approached the true worship of God, which was not obscure in the world but was continually made illustrious, just as we read that proselytes were made.
+
+**50.** But that they should have faith in the Lord is the work of God alone, which he accomplishes through the ministry of the Word. To this he calls back all men, and promises salvation to those who learn from the Father. [1 Thessalonians 3; Romans 10; John 5.][^xxiii-50]
+
+**51.** Therefore the Gospel's promise is not only gratuitous but also <!-- Source: canvas 424, printed p. 400 --> universal, and by it each person ought certainly to conclude that God earnestly wills his salvation.
+
+**52.** Although we cannot comprehend within the measure of our reason and judgment why God enlightens one but leaves another to his own desires—concerning which St. Paul says, “O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out!”—nevertheless we must not doubt that it is a fiery dart of Satan by which he calls not only those outside the Church, but sometimes even the elect, by God's permission, away from God's revealed will to his secret counsel. [Romans 11.]
+
+**53.** For all are called to God's will revealed in the Gospel, nor ought we to invent contrary wills in God.
+
+**54.** For God's will is one, constant and immutable. By it he declares that he receives into grace all who repent and believe, but will eternally destroy the impenitent and those who do not obey his Gospel.
+
+**55.** Therefore, without scrutinizing God's secret will, lest we be overwhelmed by the glory of his majesty—that will according to which the Lord deals with individuals, indeed most freely, yet never unjustly or in conflict with the Gospel's universal promises, which are earnest, not fictitious or feigned—we call everyone back to the ministry of the Gospel's Word, whether penitent or still impenitent. We do so not with doubtful hope but with most certain faith that those who earnestly seek him in the ministry, aided by the Church's prayers, will also find his grace, according to his promises, which cannot deceive: “Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.” And again: “How much more shall your heavenly Father give the Holy Spirit to them that ask him?” [Luke 11.]
+
+To him be praise and glory forever. Amen.
+
+[^xxiii-33]: The source abbreviates Hebrews 13:8, puts “today” before “yesterday,” and omits “the same”; this form is retained.
+
+[^xxiii-36]: The source has “sins” in the plural in its quotation of John 1:29.
+
+[^xxiii-40]: The quotation follows the source's “every nation” and “hath not made known,” rather than substituting the wording of the KJV.
+
+[^xxiii-50]: The compact marginal references are transcribed as printed. The reference to learning from the Father is John 6:45, although the margin prints “John 5.” The Thessalonians reference requires collation.
+
+# Disputation XXIV: On Justification
+
+<!-- Source: canvas 425, printed p. 401 -->
+
+1572\. Respondent: Master Polycarp Leyser of Winnenden.
+
+**1.** St. Paul does not contradict himself when he most strictly exhorts Timothy to charge his hearers and their teachers, set over the churches everywhere, before the Lord, *mē logomachein*, not to pursue battles over words, and in turn admonishes him to preserve the *hypotypōsis*, that is, the form of sound words which he heard from the Apostle. [2 Timothy 2; 2 Timothy 1.]
+
+**2.** For he carefully teaches how we must sail between two rocks so that the purity of heavenly doctrine may be preserved uncorrupted and inviolate.
+
+**3.** For just as, according to the same Apostle's testimony, *battles over words* profit nothing but serve only to subvert hearers who, unable to judge such controversies, fall into doubt concerning doctrine which they previously held as plain, simple, and clear, so, conversely, unless the form of sound words is retained, at length we also lose the truth of the things themselves. [2 Timothy 2.]
+
+**4.** Therefore, if there is agreement concerning the matter, we must not wrangle hatefully over words, lest we also lose the things themselves.
+
+**5.** For things were not given for the sake of words, but words for the sake of things, by which we explain the meaning of our mind.
+
+**6.** Nor is that license to be praised or tolerated by which inventors of new phrases entangle the simple meaning of truth and render it doubtful.
+
+**7.** And to this belongs that saying of the Apostle: “If meat make my brother to offend, I will eat no flesh while the world standeth.” [1 Corinthians 8.]
+
+**8.** Since, therefore, each language has its own idiom, this must be carefully observed.
+
+**9.** For it is the most faithful guardian of every profession and discipline, which confusion disturbs after the manner of the builders of the tower of Babylon.
+
+**10.** This must be observed in all other languages, but especially in the sacred language, which belongs properly to the Holy Spirit.
+
+**11.** For although the use of all languages is a gift of the Holy Spirit, nevertheless we especially call that language sacred in which the origin and propagation of the Christian religion have been recorded.
