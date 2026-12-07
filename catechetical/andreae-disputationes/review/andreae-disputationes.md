@@ -2808,3 +2808,251 @@ Drawn not from the pools of the sophists, but from the clearest fountains of Isr
 [^x-supper165]: The source prints 2 Corinthians 4; the passage is 2 Corinthians 2:15–16.
 
 [^x-supper168]: The source misprints 268; the consecutive number 168 is restored.
+
+<!-- Source: canvas 186, printed p. 162 -->
+
+# A Writing of Dr. Martin Luther on Transubstantiation
+
+*Wittenberg edition, volume 5, second part, folio 228. A table discourse.*[^luther-heading]
+
+Since Your Electoral Grace also desires that I write down the table discourse which I recently gave concerning the lousy article of transubstantiation, I will hereby have done so, approximately as follows.
+
+I wondered why they wished to impose such an article when they did not hold to it themselves. For although the Decretals state, “The bread and wine being transubstantiated into Christ's body by divine power,” nevertheless they soon afterward departed from the word “transubstantiated,” which undoubtedly came into the Church from those coarse blockheads, the Thomists. It means, as I have always said and still say, “the conversion of bread into Christ's body,” that is, the substance of the bread is changed into Christ's body, just as food is changed into my flesh and blood.
+
+Now, since some thought it saying too much that Christ's body and blood should daily, throughout the whole world, take so much bread and wine into themselves by transformation, he might at last become so fat and large that heaven and earth would be too cramped for him, whereas his body is now glorified and can neither increase nor decrease. Therefore they invented something else and cut the natural meaning out of the word “transubstantiation”—yet did not dare remove the word itself—and stitched another into it: namely, that it should mean “annihilation,” so that the text would read, “The bread and wine being annihilated into Christ's body”; the bread becomes nothing, so that Christ's body is there.
+
+In the end this too failed to please. For others likewise thought it wrong that there should be an annihilation in the sacrament, and they stitched another meaning into the poor word “transubstantiation.” Transubstantiation was to mean the same as “cessation” or “ceasing,” so that the text would read: “Transubstantiated,” <!-- Source: canvas 187, printed p. 163 --> that is, “the bread and wine ceasing to be, and Christ's body succeeding”; the bread is to cease in its substance and make room for Christ's body.
+
+Although this is nothing other than that same annihilation, nevertheless, out of respect for the Decretals, they were unwilling to remove the word “transubstantiation,” and yet rejected its natural meaning; that is, they retained no transubstantiation.
+
+And the worst of it is that such empty prattle comes from and is founded upon philosophy—indeed, upon false and misunderstood philosophy. For Aristotle says in the sixth book of the *Metaphysics*, if I remember correctly: “For an affirmative proposition the conjunction of the extremes is required; for a negative proposition, their separation,” etc. That is: when two words signify or speak of one thing, they must be joined together, etc., as, “God is man.” They have made this text mean: “The subject and predicate supposit for the same thing.” I leave that untranslated for them; but the meaning is that the two, subject and predicate—that is, the things signified—must be one thing. Thus, “This is my body”: here “this” cannot mean bread, because “body” means a body; therefore “this” must also mean a body. Thus, “This is my body”: “This”—understand, “my body”—“is my body.” Here, under the word “this,” the bread must disappear or be transubstantiated, according to such lofty art.
+
+But if Aristotle had heard this while alive, he would have said, “What devil has brought such great asses to my book? The blockheads do not even know what I call substance, subject, or predicate.” And that is true.
+
+Thus they have also used such false philosophy in the article of the incarnation. For example, when I say, “This man is God,” and “Mary's child is the Creator of the world,” or “This is my beloved Son,” etc., they will not let such language stand—that God and man, or Mary's child and the Creator, are one thing. Rather, they say, and supposedly much better: “The man is God,” that is, “The <!-- Source: canvas 188, printed p. 164 --> Son of God sustaining the human nature is God.” Because subject and predicate must supposit for the same thing: “This Son of God sustaining the human nature in his childhood is the Creator of the world.” This is supposed to be excellent speech and to be called a defense of the Christian faith from philosophy. But if Christ's humanity were as hidden or unknown as the substance of bread under its form, according to this kind of philosophy it would have had to disappear and let itself be transubstantiated just as the bread does; for the mode of speech and rule of speaking are the same, and Eutyches's belief—indeed, the Jews' belief—would remain.
+
+But now that Christ's humanity is known and present, they patch up the words “man,” “this child,” etc., with this addition, “sustaining the human nature,” which is a very awkward expression, one which cannot be taught or spoken to the people, and unchristian besides. For it denies that the Son of God is man in the first act, but invents his sustaining a human nature as though in the second act, which is a most heretical statement. Such monstrosities have been taught by those who now wish to make us heretics. Therefore we remain with the common manner of speaking, in which the extremes are joined: “The man is God.” Man and God are one thing. For that is what it means when I wish to render “The man is God” into German.
+
+[^luther-heading]: The printed reference is abbreviated “Tom. V Witt. 2. fol. 228”; “Collation rede” is rendered “table discourse.” The salutation “E. F. G.” is expanded as “Your Electoral Grace.” Bibliographical and addressee identification remain to be collated.
+
+<!-- Source: canvas 188, printed p. 164 -->
+
+# Letter to Andreas Pouchenius
+
+To the reverend and most illustrious man, distinguished in godliness and learning, Master Andreas Pouchenius, most vigilant pastor and superintendent of the church of Lübeck, his honored friend and brother in Christ: Dr. Jakob Andreae sends greetings in Christ.
+
+Such is the nature of prophecies that they are not easily understood before they are fulfilled. We have experienced the same in Luther's predictions. More than fifty years ago, when he engaged the Zwinglians, he wrote that they would at last go so far as openly to deny that the man Jesus Christ is God. For to human reason the proposition “The man is God” seems as absurd as the assertion “The bread is Christ's body.” And because they deny the latter, he predicted that they would soon deny the former also. <!-- Source: canvas 189, printed p. 165 --> Yet which of us, I ask, would ever have believed this would happen? But in our time this is fearlessly affirmed not only by those who have passed from the Calvinist fellowship into Arianism and Mohammedanism; the leaders and standard-bearers of the Zwinglian and Calvinist errors, who are ashamed of these disciples because of their horrible apostasy, are now also beginning openly to profess and defend it, together with their associates in this impiety, the Jesuits. [Luther, in the second part of *Against the Heavenly Prophets*.]
+
+They count among figurative propositions the statement concerning Christ the man: “This man is God.” Moreover, they add that, if the proper meaning of the word “man” is retained, no power of God can make the statement true and real, because disparate species cannot be predicated of one another except in name and words. Therefore they teach that the word “God” must be substituted for the word “man,” so that subject and predicate supposit for the same thing, as the Jesuits speak with their Thomas; and that this is the meaning: “The Son of God, who sustains and bears the human nature, is God.” Is this not openly to deny that the man is God? [In the *Orthodox Consensus*, fol. 15b, 122a; Danaeus; the Bremen theologians; the Jesuits of Ingolstadt and Mainz.][^pouchenius-margin]
+
+Your son, Master Andreas, has undertaken to refute this impiety in a public disputation. He understands this controversy very well and plainly sees what Satan is ultimately striving for and what he has long sought under the dispute against ubiquity and the real communication of attributes: namely, to strip Christ of divinity and all his majesty and finally set a mere man before God's Church. Very many have hitherto failed to observe this, and therefore thought it superfluous to contend with our adversaries concerning it. But just as the highest consolation is laid up for us in the universal presence of Christ the man, by which he has all creatures subject to himself and is most immediately present everywhere even as man, so it possesses no less illustrious testimonies from Holy Scripture, expressed in the article of the Apostles' Creed concerning his session at God's right hand. All the godly must defend this with no less diligence and zeal than his special and gracious presence in the Church, which always presupposes that universal presence, lest we invent a descent of Christ the man in the Church's Word and sacraments, which the Sacramentarians wickedly attribute to us. Luther treats this at length in the sermon on the sacrament against the enthusiasts published in 1526; likewise in the *Great Confession concerning the Lord's Supper*, and in the book *On the Words of Christ's Testament*. [Ephesians 1 and 4; Psalm 8; Hebrews 1; Psalm 110.]
+
+Since, therefore, this malignant spirit has long tried to creep also into your Saxon churches as though through underground tunnels, and you have hitherto resisted these efforts bravely and steadfastly by the Lord's Spirit and his Word, I sincerely rejoice with the Church <!-- Source: canvas 190, printed p. 166 --> and with you that in the same cause you will have your son as a faithful defender, who knows their evil arts, frauds, and deceptions, and can confront and thoroughly refute them. May the Lord Jesus Christ, exalted to the right hand of almighty power and the majesty proper to God not merely in name or words, but really, preserve you, together with your son and his other faithful ministers, safe and unharmed for as long as possible, to the glory of his name and the salvation of the Church. Amen. December 14, 1585.[^pouchenius-date]
+
+[^pouchenius-margin]: The compact marginal references to the *Orthodox Consensus* are provisionally read “fol. 15b, 122a”; the folio figures require further collation.
+
+[^pouchenius-date]: The year is abbreviated in the source as “&c. 85,” expanded here as 1585.
+
+# Dr. Jakob Andreae to the Studious Youth at the University of Tübingen
+
+Greetings.
+
+Since our forefathers appointed the present season for the commemoration of the incarnation of the Son of God, in which that wonderful union of the two natures, divine and human, in Christ is celebrated, we too shall devote the academic holidays to considering it, instituting a peaceful comparison, to God's glory, our salvation, and the confirmation of true and sincere faith. For since the enemy of the human race does not cease through his instruments to attack this mystery, which ought to be adored, by whatever arts he can, and to lead people away from its true knowledge and faith into pernicious and foul errors, we judge it our duty to fortify studious youth with the Lord's Word against Satan's various devices and snares, lest through our fault even a single little soul perish.
+
+The occasion was provided by theses printed at Geneva which an unlearned man, Eusebius Cleber, the wolf of the church of St. Gallen, who calls himself its pastor, composed. We wished to place these first in their entirety, so that the godly reader might see that, as befits Christians and sincere professors of Holy Scripture, we deal candidly with that wretched man, adding nothing to his theses or taking anything away, attributing nothing falsely to the author's opinion or corrupting it, and submitting the whole matter to the judgment of the fair-minded reader. Although many good and learned men judged that this unlearned and foolish man was by no means worthy of this answer, as it is written, “Answer not a fool according to his folly,” lest he seem wise to himself, nevertheless, because the Genevan theologians arranged for this disputation of his to be printed in order to adorn and propagate their error, it seemed right, according to the saying of the same most wise king, to answer a fool according to his folly, lest the Genevans also seem wise to themselves.[^tubingen-proverbs]
+
+<!-- Source: canvas 191, printed p. 167 -->
+
+But I hope that studious young men will receive no contemptible benefit if, after a careful comparison of the theses has been made, they diligently observe what each side's opinion or judgment is, and on what arguments, reasons, and foundations each rests; and, the danger to eternal salvation having been demonstrated, they are godly admonished which judgment each should henceforth embrace.
+
+May the Lord Jesus Christ our Savior be present with us by the grace of the Holy Spirit, so that, the truth having been illuminated by peaceful comparison, those who err may be recalled to the way, and all the godly confirmed in the true knowledge of Christ. Amen.
+
+[^tubingen-proverbs]: The source attaches “lest he seem wise to himself” to the prohibition on answering a fool; Proverbs 26:4–5 attaches that reason to the command to answer. The source's wording is retained.
+
+<!-- Source: canvas 191, printed p. 167 -->
+
+# Eusebius Cleber's Disputation on the Personal Union of the Two Natures in Christ
+
+**1.** Since the true and genuine definition and nature of natural mixture—namely, what it is and what kind of thing it is—has been asserted and established from Aristotle himself in the preceding theses, behold, it is also permissible for me, as for any Christian, to inquire into the true and simple definition and explanation of the personal union in Christ, which is not natural but rather supernatural, according to Holy Scripture and by comparing natural mixture with that supernatural and personal union.
+
+For Christ himself exhorts us to this, and Paul with him: “Search the scriptures”; “Give attendance to reading.” [John 5; 1 Timothy 4.]
+
+**2.** Therefore in this very mournful age of ours the question and controversy concern whether that personal union, namely, of the two most different natures in Christ, is some natural mixture or a bare juxtaposition; and, conversely, what that personal union is and what kind of thing it is, namely, the union of the divinity with the human nature. We shall teach and rehearse this by sure reasons and the authority of Holy Scripture.
+
+**3.** Therefore, although the personal union consists of two natures, we utterly deny that it is a natural mixture.
+
+**4.** For just as the divine nature, the Word himself, namely, the person, is by no means mixed with the assumed human nature, so neither is the human nature mixed with the divine.
+
+**5.** Rather, with the difference between the two most different natures preserved, those two natures are so far from being mixed with one another that <!-- Source: canvas 192, printed p. 168 --> all the essential properties of each nature, however many they are, must instead be preserved and retained forever, and must never be mixed together in any way or manner whatsoever.
+
+**6.** Furthermore, no union or commixture of those two natures in Christ must ever be imagined or conceded in which, from the two natures as from two things either intact or corrupted, some third, singular, mixed kind is constituted, which is neither perfectly divine nor perfectly human, but has coalesced, partly from the divine and partly from the human nature, into some one peculiar mixed substance and nature.
+
+**7.** We readily concede that this happens in natural things, since both natural reasoning and daily experience itself testify to it: namely, when qualities are weakened and mutually corrupted to some extent within themselves, some third mixed thing results.
+
+**8.** But to believe or teach this concerning Christ and his personal union we most freely pronounce to be blasphemous and by no means orthodox.
+
+**9.** For the person of the Word, or the deity with its essential properties, can never in any manner—however subtle that manner is imagined to be—be altered, weakened, mixed, or changed, since God and the Word himself is by his nature immutable. For he is God and is not changed. Malachi 3. For he remained what he was, and when he willed assumed what he had not always been.
+
+**10.** But although the human nature, after the union had been effected, was subject to death and sufferings of every kind, as the prophet Isaiah testifies in chapter 53—“He,” he says of Christ, “was wounded for our transgressions, he was bruised for our iniquities”—nevertheless this human nature did not mix even the least of its essential parts and properties with the divinity, much less lose them. Such distinctions are these: being eternal and being made in time; being finite and infinite; and whatever things are essentially similar to these.
+
+**11.** For the finite with the infinite, or the infinite with the finite, are never mixed, nor can they be mixed, in any way.
+
+**12.** Nevertheless it is true and most orthodox, and must in every way be most firmly believed, that although the Word is immense and infinite, nevertheless the finite and circumscribed substance of the humanity has been assumed into the unity of the person by the person of the Word, truly, substantially, <!-- Source: canvas 193, printed p. 169 --> ὑποστατικῶς, hypostatically, and thus really, supernaturally, and personally.
+
+**13.** But if, on account of that personal union, any mixture or equalization of the natures, namely, of the divine with the human, had taken place at the time of the incarnation, whether it be called partial or total, then surely this union or real communication of properties would have to be called and believed not supernatural or wonderful, but rather natural and physical.
+
+**14.** Accordingly, whoever establishes or believes any essential and real communication of the divine essential properties into the humanity itself believes and teaches concerning Christ's person and his two natures not theologically but physically, not supernaturally but naturally, and indeed according to the capacity of human reason.
+
+**15.** But this is the most wonderful of all unions, above all to be adored and revered—indeed, the miracle of miracles: that it is personal, and a preeminently real and unique union of divinity with humanity has been effected, while the essential properties of both natures remain safe, whole, and uncorrupted, by no means mixed or confused with one another.
+
+**16.** Therefore whoever asserts and defends any real communication of all the essential divine properties as given to the humanity certainly does not teach the mystery of the incarnation with Paul, and by no means believes that the mystery is so great and wonderful, namely, that God was manifested in the flesh. For human reason itself, instructed by the example of mixture or physical communication, can grasp and understand what such a thing is and what kind of thing it is, since, according to their opinion, it would be very similar to a natural union, if not in all respects, at least in many or even most.
+
+**17.** Therefore the divine nature has not been mixed with the human either essentially or accidentally, or in any other manner whatsoever they may invent.
+
+**18.** Yet that they believe and teach such a commixture is more than sufficiently attested by both their words and their writings.
+
+**19.** For whoever establishes a real communication of the divine essential properties with the human nature, what else does he do than mix, equalize, and confuse divinity with humanity, Creator with creature, infinite with finite?
+
+**20.** Although they complain gravely and bitterly about us <!-- Source: canvas 194, printed p. 170 --> that we falsely attribute a physical communication to them, and do so in order to accuse us of acting contrary to the testimony of our conscience, nevertheless, if those men's words and discourses are weighed and examined by the test of natural mixture and personal union, the Christian and circumspect reader and judge will find nothing else than that their protest is diametrically opposed to their own sayings, writings, and deeds, and is nothing but a feigned and affected complaint by which they wish to deceive the simple and inexperienced.
+
+**21.** For does he not mix the divine nature with the human who asserts that the human nature is equally infinite, everywhere present, and immense as the divine itself, in whatever manner, subtle or gross, they may invent and reinvent its occurrence according to their contrived measure?
+
+**22.** Therefore let them correct their language and writings and learn to speak with Holy Scripture, if only they seriously desire their conscience to be rightly cleansed.
+
+**23.** But by making distinctions, as they customarily do, and indeed almost endlessly, they try to conceal and defend their error: that this mixture or real communication of deity with humanity does not inhere in the humanity essentially, which they are compelled to concede even unwillingly; nor simply accidentally, but as though accidentally, or in some other manner unknown to me, which nevertheless is unsearchable.
+
+**24.** But, I ask, what else is this than some general evasion and covering, not only for this error, invented a few years ago apart from and contrary to all Scripture, which even its authors themselves dare neither name nor explain, but also for very many other errors which follow it?
+
+**25.** Concerning the deity, since it alone is infinite in essence, as also concerning Christ's person, it is truly and rightly asserted and believed that it alone fills all things and is essentially and really present to all things, namely, by its infinity and thus in an ineffable and unsearchable manner. Christ, as St. Augustine excellently teaches in Letter 57, is everywhere in that he is God, but in heaven in that he is man. Therefore being everywhere and being in heaven are very different, contrary to those for whom heaven is everywhere. Yet even in saying that God is diffused everywhere, carnal thinking must be resisted and the mind recalled from bodily senses, lest we believe that God is diffused throughout all things as though by spatial magnitude, as smoke, air, or this light is diffused. For every magnitude of this kind is smaller in its part than in its <!-- Source: canvas 195, printed p. 171 --> whole, which no one ought to assert or believe of the divinity. For since it is immense and infinite, wherever it is, it is wholly present essentially, filling all things not by mass or quantity but by its essential presence. Isaiah 66; Jeremiah 23.
+
+**26.** But to assert this concerning his humanity, which, whether you consider it separately or united, is known to be finite in its circumscribed substance, or to ascribe to it any such manner of omnipresence whatsoever, which is proper to the deity alone—what else, I ask, is this than to mix deity with humanity both in name and in reality? May this be far, far from us.
+
+**27.** Therefore, just as that manner of the ubiquitarian presence of Christ's flesh has been most ignorantly fabricated by them to be a common evasion and covering for many errors, so it can in no way be either natural or supernatural, however subtle and miraculous they pretend it to be.
+
+**28.** We are indeed willing and ready to bring our reason captive into obedience to faith and Christ's person. But far be it that we admit as truth a human fiction thrust upon us by them as an article of faith, when it is refuted by the foundation of Christian faith.
+
+**29.** Yet we cannot altogether deny that we read that even holy and orthodox Fathers have once and again used, or rather misused, the word “mixture.”
+
+**30.** Erasmus himself also noted and observed this in the preface to the third book of St. Irenaeus, although he did not sufficiently understand this controversy.
+
+**31.** For he observes that in chapter 21 Irenaeus wrote that the Son of Man was commingled with the Word of God, as also St. Augustine in Letter 3. For just as the former writes that the Son of Man was commingled with the Word of God, so the latter asserts that God was mingled with man.
+
+**32.** But who does not see and understand, kind and fair-minded reader, that these men used the word “mixture” and “commixture” not properly but καταχρηστικῶς, by an extended use of language?
+
+**33.** Surely, if those innovators are permitted in their bad cause to interpret their own words and invent and reinvent their expressions, why should the same not have been permitted to those great men who rendered such excellent service to the Church?
+
+**34.** Therefore Augustine has most clearly explained in countless places in what sense he wishes that expression to be understood and what he thinks concerning Christ's person and natures, <!-- Source: canvas 196, printed p. 172 --> which has for many years been very well known to the entire true catholic Church.
+
+**35.** Thus he very often writes: “As soul and body are one man, so also God and man are one Christ,” and this not by confusion or mixture, but by assumption, and that personal and real. [St. Augustine.]
+
+**36.** Therefore it is truly remarkable that the Ubiquitarians so often deny a mixture or physical communication of the divine properties into the humanity, yet are not ashamed, even in their public document which they regard as preeminently authoritative above all others, to cite Luther's very words and authority. They acknowledge that he wrote that the two natures are mixed not into one substance but into one person. Indeed, they also falsely boast that the orthodox of the ancient Church often used the word “mixture” in a good sense, before and after the Council of Chalcedon.
+
+**37.** This, indeed, if we press the words, cannot be denied. Yet they wrote this in a new sense, as the adversaries themselves are compelled to confess even unwillingly.
+
+**38.** Nevertheless, by no means in such a sense as the Ubiquitarians invented a few years ago.
+
+**39.** Therefore it is vain for the Ubiquitarians to defend their ubiquity, fabricated and invented by themselves, by this or any other argument, or by the authority of this or that person.
+
+**40.** For St. Augustine's and the other Fathers' mind and words were far different, indeed entirely different, from those of these men now, especially in this age of ours. Anyone who has so much as greeted the Fathers' writings from the threshold will testify to this.
+
+**41.** For in this cause, as also in most other theological controversies, τὸ ῥητόν, the wording, of the Fathers must not be pressed so pedantically, but diligently referred to the writer's intention, end, and aim.
+
+## Second Part of This Disputation: Whether the Personal Union Is a Juxtaposition
+
+**1.** Just as we believe that the personal union of the Word's divinity with the humanity is utterly foreign to every mixture and equalization of one nature <!-- Source: canvas 197, printed p. 173 --> with the other, and that such mixture is in every respect contrary to Christ's person, so also it is utterly alien to our faith and religion to believe or teach that the union of the two natures in Christ is some bare and simple juxtaposition.
+
+**2.** For we rightly and necessarily complain that our adversaries inflict a remarkable and intolerable injury upon us. They declaim and shout about us until they are hoarse; indeed, they write and teach concerning us, privately and publicly, secretly and openly, that for us the hypostatic union is nothing other than the gluing together of two boards or two planks.
+
+**3.** But who is so blind as not to understand that all this is sheer and shameless slander?
+
+**4.** For this gluing together, as of two planks, is not even some natural mixture or conjunction, but a bare and mere juxtaposition.
+
+**5.** But who among us has been so ignorant or unbelieving that he has ever dared to define the personal union of the two natures in Christ by a juxtaposition or gluing together of this kind—indeed, even to compare it with such a thing?
+
+**6.** Certainly the union or gluing together of two boards constitutes neither a natural or essential unity nor some third mixed thing. Therefore no one ought to compare it with the union of Christ, which surpasses every natural composition by an exceedingly great distance.
+
+**7.** Accordingly, it is shameful to wish to invent or establish any likeness, and indeed such a likeness, between disparate or heterogeneous things. For things brought together and compared with one another, Cyril witnesses, are of the same nature; yet they admit comparison not from their essence but from the accidents by which they differ. “For surely,” says Cyril, “whoever compares things naturally different will seem ridiculous, as if someone contended that the sun was brighter than wood. For since heterogeneous things are joined by no common nature, they cannot be compared with one another, nor can one be called like the other. For no one would rightly compare a man to an ass or a sheep, but a man to a man and a sheep to a sheep. For comparisons are customarily made within the same species; and although things differing in species sometimes admit comparison as better, nevertheless this is done less properly. For things which are like something are not one with it according to nature.”
+
+**8.** From these words of St. Cyril we conclude against that ugly and by no means theological analogy: just as it would be unfitting <!-- Source: canvas 198, printed p. 174 --> to compare a man, or a Ubiquitarian theologian, with a fat calf, so it is most shameful, and not without the greatest dishonor to Christ himself and great sacrilege, to equate the personal union in Christ with the union of two boards or planks.
+
+**9.** For, first, the bare gluing together of two boards presupposes the preexistence of two planks. But Christ's humanity did not first exist and afterward become assumed; it received existence and subsistence themselves at the moment of union.
+
+**10.** Second, just as two boards must actually exist separately before they are joined, so it can happen that, when joined, they constitute no single thing but always remain two in nature, number, and use. This is utterly opposed to this union called hypostatic, and therefore was expressly condemned in Nestorius, since it overturns the Mediator's office from its foundations by dividing the Mediator's person itself into as many persons as there are natures.
+
+**11.** Third, even if I concede that some one artificial thing is sometimes made from two or more boards joined together, nevertheless this instrument is said to have begun to exist only then. But an entirely different judgment must be made concerning the person of the Word, since he subsisted from eternity in the Father's essence without any separation and bestowed subsistence upon the humanity assumed in its time.
+
+**12.** Fourth, in the juxtaposition of boards, one receives something from the other, whence arises the common artificial form of an instrument constructed from boards put together by art. But in the hypostatic union of the two natures it is not said that something, namely, the assumed humanity, was added to the Word so that by this composition some previously imperfect person of Christ might be perfected. Rather, it is signified that this humanity obtained by grace from the assuming person of the Word that it should subsist in that person and be the Son of God οὐσιωδῶς, essentially, not merely ἐνεργητικῶς, by operation: namely, the assuming Word bestowing upon that assumed man both subsistence and ineffable gifts without measure, while the Word receives nothing from the assumed humanity. For who could add anything to the Most High?
+
+**13.** Therefore it is an atrocious injury, and not without blasphemy devised to disfigure the personal union itself in Christ, even to dream or believe such things concerning Christ. God in his own time will not allow this to go unpunished.
+
+<!-- Source: canvas 199, printed p. 175 -->
+
+## Third Part of the Disputation: On the True Definition of the Personal Union in Christ, What Follows from It, and What Takes Place on Account of It
+
+**1.** Therefore the personal union of the two natures in Christ is this and of this kind: on account of it we believe and teach that this person, constituted from two natures, is truly and really not only perfect God but also perfect man.
+
+**2.** But just as that union is not physical or natural, nor a bare or simple juxtaposition, so it has a peculiar character by which, above all others, it is and is called a subsistential, ὑποστατική, hypostatic, real and personal union, against Nestorius.
+
+**3.** But we utterly deny that this personal, true, wonderful, unique, and supremely real union brings about that what is said of this person is predicated only verbally and not in reality.
+
+**4.** For this is the true fruit and effect of that personal union, the most excellent and wonderful of all: that it is godly and truly said and believed of the one Christ that this God is truly man, and that this very man is truly God. Likewise, that God in Christ suffered, was crucified, died, and was buried; and, conversely, that this man alone, above all other angels and saints, is almighty, omniscient, and omnipresent. For it cannot be said or believed of either Paul or Peter that Paul or Peter is God or almighty, because God is not personally united to either Paul or Peter.
+
+**5.** For since Christ can be neither God nor man unless he is truly endowed with the essential properties of both deity and humanity, it follows that the predications by which either divine or human things are attributed to this person are real. Thus I may say that Christ is from eternity uncreated, infinite, uncircumscribed; and that Christ is created, conceived, born, circumscribed by the organic members of his body. These correspond to the statements “Christ is God” and “Christ is man.”
+
+**6.** Therefore this predication concerning Christ's person is also real, in which both are stated together: “Christ is God and man”; “Christ is uncreated and created”; “Christ is ἀπάτωρ and ἀμήτωρ, without father and without mother.”
+
+**7.** But since, just as the Nestorian separation of the natures must be avoided, so also must their Eutychian confusion, in which either the natures themselves or their <!-- Source: canvas 200, printed p. 176 --> essential properties are confused, the aforesaid statements are real in such a way that nevertheless each nature is assigned its own attributes. Therefore Christ is really God, eternal and immense, namely, according to the deity united to the humanity. Likewise, Christ is really man, created, finite in time and quantity, namely, according to the humanity united to the Word.
+
+**8.** In the same manner the statement concerning the person in which nature is predicated of nature in the concrete is true: “God,” namely, the Word, “is man,” and “That man is God,” namely, by the conjunction of the natures without any commixture of them. For Christ is not orthodoxly called either God according to the humanity, whether considered united or by itself, or man according to the deity, whether considered in the unity or outside the unity.
+
+**9.** From this foundation arise statements by which properties essentially belonging to one nature are attributed to the other in the concrete: “The Lord of glory suffered, was crucified,” and “That man is from eternity, immense, and everywhere.” These too must be taken really of the person, against Nestorius, and understood with the property of each nature preserved, against Eutyches. This manner of speaking is customarily called ἰδιωμάτων κοινωνία, communication of attributes: real indeed concerning the person, but merely verbal concerning the nature expressed in the concrete subject. For God did not suffer or become crucified according to the deity but in the assumed flesh; nor is that man immense or everywhere according to the humanity, but insofar as he subsists in the assuming deity. Yet these statements are always true in the concrete because of the unity of the person.
+
+**10.** What we have said concerning preserving the distinction of the natures and essential properties must also necessarily be maintained concerning their operations, against the Monothelites. For the ἀποτελέσματα, completed effects, are indeed common, since they are personal; yet in such a way that things belonging to divine power alone are attributed to the deity of the Word, while human things are attributed to the humanity, each operation contributing to the common effect according to its own nature.
+
+**11.** But since by the abstract names of the natures, namely, deity and humanity, the natures themselves are signified as they are distinctly considered in themselves, and in the hypostatic union itself they remain distinct natures, although united into one unique ὑφιστάμενον, subsistent being, it follows that these statements are always false, blasphemous, and impious, being purely Eutychian: “Christ is God or man according to both natures.”
+
+<!-- Source: canvas 201, printed p. 177 -->
+
+**12.** In precisely the same manner, since essential properties do not pass outside their subjects, these statements are evidently false: “Christ suffered according to both natures,” and “Christ is everywhere according to both natures.”
+
+**13.** Likewise those in which nature is predicated of nature: “The humanity is the deity,” or “The deity is the humanity.” And therefore also these: “The deity suffered”; “The humanity was from eternity,” or “is everywhere.”
+
+**14.** Nor can these abstract statements be excused by any distinction, as if you should say that the deity suffered in the flesh, or that the humanity is everywhere in the deity of the Word. For by the concrete designation “God,” namely, the Word, as also “man,” namely, Mary's son, the whole person of Christ is understood because of the unity of the person, against Nestorius, according to the usage of Scripture. But by the word “deity” nothing other than the deity itself is declared, that is, the Word himself as he is in himself, whether considered united or outside the union. Likewise “humanity” signifies nothing other than the humanity itself, endowed with its essential properties, which therefore never pass outside their subject, whether it is conceived as united or outside the union.
+
+**15.** Therefore the argument from concrete terms to abstract ones in the predication of attributes is invalid, indeed utterly inept. For it is as blasphemous to say that the humanity is everywhere because it is united to the deity, which is everywhere, or that the deity suffered in the humanity because it was personally assumed by the Word, as to say that the assumed humanity became deity, or conversely; although it is most true that God is man and suffered in the flesh, and that this man is God, personally adorned with all divine properties.
+
+**16.** Nor does the analogy of a glowing iron sword help that real communication of natures, properties, or operations at all. It differs in its entire kind from the hypostatic union, since it takes place through blending and mixture, as of an accident with a subject.
+
+**17.** Indeed, it overthrows the confusion of properties and operations, and therefore of the natures themselves. For the iron does not burn, but the fire united to the iron burns by its own power; nor does the fire cut, but the iron.
+
+**18.** Therefore the Fathers brought it forward not to prove the hypostatic union itself, but to confirm both the unity of the person and of the personal ἀποτελέσματα, completed effects, against the Nestorians, and the distinction of natures, properties, and operations, the personal <!-- Source: canvas 202, printed p. 178 --> union nevertheless remaining intact, against the Eutychians, Monophysites, and Monothelites.
+
+**19.** We call essential properties of the natures those which are predicated of them so intrinsically that, if they are removed, the natures cease to be what they are, and therefore these properties never pass outside the subjects in which they inhere.
+
+**20.** Such are those which in the deity are predicated of God's essence with reference to itself, not to created things: being immense, infinite, uncreated, utterly simple, and similar things; and those which are predicated of the individual persons in it: begetting, attributed to the Father; being begotten, attributed to the Son; proceeding, attributed to the Holy Spirit. But being a merciful lord, an avenger of sins, and similar things, although insofar as they are predicated of God they too are essential and incommunicable, nevertheless exist in created things and are rightly attributed to them analogously as qualities, and indeed definite and finite qualities.
+
+**21.** Such an essential property of bodily nature in Christ, and therefore of a human body, whether considered in thought in the union or outside the union, in weakness or after glorification, is to be created, circumscribed by its organic dimensions, and therefore local.
+
+**22.** Therefore those essential properties of the deity and humanity must indeed be confessed to be personally united, yet in such a way that they never pass outside their subjects, as has been said. But concerning the others, the matter itself shows what must be maintained: nothing was added to the deity through the assumed humanity; but through and beyond that ineffable elevation by which this man came to subsist forever in the Word's person—which is called the grace of union and is forever wholly peculiar to Christ alone—qualities were bestowed, of whatever kind and greatness any created thing can be capable of, so that Christ according to the humanity was truly ineffably elevated above the angels themselves also. This is called habitual grace, to be distinguished from the grace of union as following upon it.
+
+**23.** This habitual exaltation of the humanity in Christ's person was given to the assumed flesh not κατὰ δόκησιν, in appearance, but truly and in reality.
+
+**24.** With these most certain foundations established, the controversy concerning real consubstantiation or transubstantiation in the Lord's Supper must collapse. Although this error is twofold, nevertheless it has flowed from precisely the same source: that the true definition of the hypostatic union was either unknown or unobserved. From this some have at last plainly fallen into Nestorianism in the division of natures, into Eutychianism in the <!-- Source: canvas 203, printed p. 179 --> confusion of properties, and finally into the position of the Monophysites and Monothelites in the unity of operations.
+
+**25.** By the same path the wandering has at last gone so far that, rather than simply concede the truth of the history of the ascension, some are not afraid to write, and others to defend, that the heavens into which Christ ascended, from which we expect him to come, and where we hope to reign forever with our Head, are everywhere.
+
+**26.** May God, best and greatest, open the eyes of the blind, and either correct the obstinate according to his goodness or powerfully restrain them.
+
+# Theses Opposed to the Blasphemous Third Disputation of Eusebius Cleber, Pastor of the Church of St. Gallen in Switzerland
+
+On the personal and supernatural union of the two natures in Christ Jesus, our perfect and only Savior; printed at Geneva in 1583.[^xi-heading]
+
+Defended in 1585. Respondent: Master Andreas Pouchenius the younger, of Brunswick.
+
+**1.** Intending to dispute concerning the personal union against the true and uncorrupted doctrine of our churches, Cleber begins in his second thesis with a gross lie and satanic slander. “The question and controversy,” he says, “in this very mournful age of ours concern whether that personal union of the two most different natures in Christ is some natural mixture or a bare juxtaposition; and, conversely, what that personal union is and what kind of thing it is, namely, the union of the divinity with the human nature.” [Cleber, thesis 2.]
+
+**2.** For it is known to everyone that no one in our schools and churches has taught or undertaken to defend any natural mixture of the natures. Rather, the state of the controversy having been maliciously changed, it has been fabricated by the Calvinists and imputed to our teachers.
+
+**3.** But whoever has ever taught or teaches such a mixture or equalization of the natures, we openly condemn under a dreadful anathema.
+
+[^xi-heading]: The Geneva 1583 publication statement refers to Cleber's disputation named in the title; the margin dates the defense of the opposing theses to 1585. The collection treats this material within its eleventh disputation unit.
