@@ -6939,3 +6939,347 @@ To him be praise and glory forever. Amen.
 **10.** This must be observed in all other languages, but especially in the sacred language, which belongs properly to the Holy Spirit.
 
 **11.** For although the use of all languages is a gift of the Holy Spirit, nevertheless we especially call that language sacred in which the origin and propagation of the Christian religion have been recorded.
+
+<!-- Source: canvas 426, printed p. 402 -->
+
+**12.** Not only the Hebrew but also the Greek language claims this praise for itself, because the books of the Old and New Testaments, written and dictated by the prophets and apostles, have been transmitted to posterity in these languages.
+
+**13.** Therefore the decree of the Council of Trent must be condemned as an invention of the Devil, by which it determined that the old Vulgate edition should be held authentic in public readings, disputations, preachings, and expositions, and that no one should dare or presume to reject it under any pretext. [Council of Trent, session 4, canon 13.][^xxiv-13]
+
+**14.** For although venerable antiquity has its own praise and authority, nevertheless St. Augustine's judgment must be approved. He admonished that if either an unknown word or an unfamiliar expression coming from other languages causes the reader to hesitate, inquiry must be made of men who know those languages, or the languages themselves must be thoroughly learned, if there is both leisure and ability. And again: “Against unknown literal signs, knowledge of languages is a great remedy. Men of the Latin language need two others for knowledge of the divine Scriptures, namely Hebrew and Greek, so that recourse may be had to the earlier exemplars if the endless diversity of Latin translators has introduced any doubt.” [Augustine, *On Christian Doctrine*, book 2, chapter 13; ibid., chapter 10.][^xxiv-14]
+
+**15.** Therefore, as we are about to dispute concerning grace and justification by faith, we shall set forth the proper meaning of three words—*grace*, *justification*, and *faith*—in which the entire doctrine of justification before God is comprehended.
+
+**16.** For the word *justification* occurs in Holy Scripture with a threefold meaning.
+
+**17.** Sometimes it signifies to be absolved from righteousness and pronounced righteous, a meaning frequently used by the Hebrews. Proverbs 17: “He that justifieth the wicked, and he that condemneth the just, even they both are abomination to the LORD.” [Proverbs 17.][^xxiv-17]
+
+**18.** At other times *to be justified* signifies to be declared and demonstrated righteous. James 2: “But wilt thou know, O vain man, that faith without works is dead? Was not Abraham our father justified by works?” And 2 Timothy 3: “God was manifest in the flesh, justified in the Spirit,” that is, declared the Son of God through the sending of the Holy Spirit. [James 2; 2 Timothy 3.][^xxiv-18]
+
+**19.** At other times it signifies actually to become righteous and to advance in righteousness. Revelation 22: “He that is righteous, let him be justified still: and he that is holy, let him be sanctified still.” [Revelation 22.]
+
+**20.** Therefore, when the Apostle Paul uses the word *justification* in the disputation concerning justification <!-- Source: canvas 427, printed p. 403 --> before God, he uses it neither in the second nor in the third meaning, but in the first, signifying remission of sins, reconciliation, or acceptance unto eternal life: “We conclude that a man is justified by faith without works.” [Romans 3.]
+
+**21.** The word *grace* is also *homonymous*, since it is not always used in Holy Scripture with the same meaning.
+
+**22.** Sometimes it signifies God's gratuitous gifts, with which Christians are adorned and differ from one another. Ephesians 4: “Unto every one of us is given grace according to the measure of the gift of Christ.” [Ephesians 4.]
+
+**23.** Next, it signifies God's gratuitous favor and mercy toward us unworthy sinners, by which he embraces the elect and faithful: “By grace ye are saved.” “Ye are not under the law, but under grace.” And: “Where sin abounded, grace did much more abound.” [Ephesians 2; Romans 6.]
+
+**24.** In the doctrine of justification, the word *grace* is taken not for the Holy Spirit's gift, by which are understood the virtues with which the Lord has adorned his elect, but for God's most merciful will. By it, without any regard to our virtues, works, or merits—which are nothing—he freely receives believers into grace, forgives sins, and acknowledges them as his children, for the sake of Christ's obedience alone, rendered for us. [Romans 3; Galatians 2.]
+
+**25.** To retain this genuine meaning of the word *grace*, the exclusive particles—*freely*, *without works*—must also be diligently observed in Scripture. By these the doctrine concerning God's gratuitous mercy and the reconciliation of the human race accomplished through Christ is illuminated and confirmed: “Justified freely by his grace, which is in Christ Jesus.” And: “We have believed in Christ Jesus, that we might be justified by the faith of Christ, and not by the works of the law.” And Isaiah 55: “Come, and buy without money and without any exchange, milk and wine.” [Romans 3; Galatians 2; Isaiah 55.][^xxiv-25]
+
+**26.** The word *faith* also is *homonymous* in Holy Scripture.
+
+**27.** Sometimes it signifies constancy of words and deeds, which must be rendered to our neighbor in contracts and all civil dealings. Concerning this the prophet speaks: “Seek in the broad places, whether ye can find a man that executeth judgment, and seeketh faithfulness. And though they say, The LORD liveth; surely they swear falsely.” [Jeremiah 5.]
+
+**28.** Sometimes it signifies knowledge of the history concerning God and Christ's actions, <!-- Source: canvas 428, printed p. 404 --> who he is and what he suffered in this world. Concerning this James says: “The devils also believe, and tremble.” [James 2.]
+
+**29.** Sometimes it signifies not only knowledge of the history but also true trust, by which a penitent sinner promises himself God's grace and favor for the sake of Christ's merit alone. Concerning this the Apostle says: “Being justified by faith, we have peace with God through Jesus Christ.” [Romans 5.]
+
+**30.** Therefore, when justification before God is discussed and attributed to faith—according to that saying of the Apostle, “To him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness”—the word *faith* is taken in the third meaning. [Romans 4.]
+
+**31.** It signifies not doubtful or uncertain trust but firm and certain trust, by which we are certain within ourselves that God is propitious to us. Confirmed by the same certainty, we can fight against Satan, the world, and the bite of our own conscience, according to these sayings of Scripture: “Who shall lay any thing to the charge of God's elect? It is God that justifieth,” that is, pronounces righteous, freely remitting sins and receiving into grace. And: “If our heart condemn us, God is greater than our heart.” [Romans 8; 1 John 3.]
+
+**32.** The Apostle to the Hebrews comprehended its firmness in the words *hypostasis* and *elenchos* when he affirmed that faith is *hypostasin elpizomenōn, pragmatōn elenchon ou blepomenōn*. “Faith,” he says, “is the substance of things hoped for, the evidence of things not seen.” [Hebrews 11.]
+
+**33.** For *hypostasis* properly signifies a thing existing of itself and in reality. The Apostle transferred this to the heart's trust, which promises itself God's grace for Christ's sake.
+
+**34.** Therefore he uses the word *hypostasis* to signify the certainty of things hoped for, which are still hidden.
+
+**35.** For although the things hoped for exist in themselves, nevertheless, so that they may be for us what they are said to be, the *hypostasis* of faith is needed.
+
+**36.** Therefore this seems to be rather a commendation than a description of faith, lest the respective character of faith and hope be confused.
+
+**37.** For things hoped for must be referred to hope as its object. Hope would have no firmness or truth unless sustained by the *hypostasis* of faith.
+
+**38.** For the eternal life which we hope for is most certain to us because we have faith preceding it. Without the condition that the Law be fulfilled by us, faith has a propitious God for Christ's sake, who <!-- Source: canvas 429, printed p. 405 --> freely forgave all sins to all who truly believe in him.
+
+**39.** *Elenchos* also signifies not merely the certainty by which our conscience is rendered tranquil, but that by which, as by an indissoluble argument, we can firmly refute the contrary opinion.
+
+**40.** Hence arise *plērophoria* and *parrēsia*, the full assurance and boldness of which the apostles preach. “Let us come,” says the same epistle, “with confidence”—*meta parrēsias*—“unto the throne of grace, that we may obtain mercy.” And again: “Knit together in love, and unto all riches of the fullness”—*plērophorias*—“of understanding,” that is, of certain persuasion. [Hebrews 4; Colossians 2.]
+
+**41.** This certainty of faith, or certain trust, does not belong to human powers, but is God's gift, according to this saying: “Unto you it is given”—*echaristhē*—“in the behalf of Christ, not only to believe on him, but also to suffer for his sake.” Again: “All men have not faith.” [Philippians 1; 2 Thessalonians 3.]
+
+**42.** The Holy Spirit works it through the ministry of God's Word, according to this saying of St. Paul: “Faith cometh by hearing, and hearing by the word of God.” [Romans 10.]
+
+**43.** Therefore, in man's justification before God—which is absolution from sins and the gratuitous acceptance of the sinner, and thus, as the Apostle calls it, *huiothesia*, adoption—these three concur: grace, or God's gratuitous favor; Christ's obedience, or merit; and faith, which is certain trust apprehending God's mercy in Christ.
+
+**44.** For just as God's grace comes to no one outside Christ, according to this saying, “He hath made us accepted in the beloved,” [Ephesians 1.]
+
+**45.** So Christ without faith profits man nothing, as it is written: “He that believeth not shall be damned.” [Mark 16.]
+
+**46.** But faith without Christ and God's mercy is not faith, but human opinion, which is disappointed in its persuasion, since no one comes to the Father except through Christ, who is the way, the truth, and the life. [John 14.]
+
+**47.** Therefore, when justification is attributed to one of these causes without the others being expressed, these statements must always be understood by synecdoche.
+
+**48.** The variety by which justification is ascribed to Christ in different phrases must also be carefully observed, lest we invent many righteousnesses or various ways of justifying.
+
+**49.** For sometimes it is ascribed to his person, sometimes to his obedience, and sometimes to his blood, and this in a diverse form of expression. [1 Corinthians 1; Romans 5; Ephesians 1.]
+
+[^xxiv-13]: The source prints “session 4, canon 13”; this reference requires collation. The translated wording is the source's report of the decree.
+
+[^xxiv-14]: The abbreviated book numeral is provisionally read as 2. The chapter references are retained as printed and require collation against Augustine.
+
+[^xxiv-17]: The source reads *a iustitia absolvi*, literally “to be absolved from righteousness,” although the intended forensic contrast suggests *ab iniustitia*, “from unrighteousness.” The anomalous printed reading is retained for collation.
+
+[^xxiv-18]: The source twice prints “2 Timothy 3”; the quotation is 1 Timothy 3:16.
+
+[^xxiv-25]: The source's Romans quotation omits the redemption clause, and its Isaiah quotation puts milk before wine and says “without any exchange.” These forms are retained.
+
+**50.** But justification is one, as is also the righteousness of faith: the gratuitous remission of sins <!-- Source: canvas 430, printed p. 406 --> for Christ's sake, which comes to all who truly believe in him.
+
+**51.** Therefore, when it is said, “Faith alone justifies,” or, “We are justified by faith alone,” we exalt Christ's merit alone and God the Father's love and mercy, and exclude our nature together with all its powers, merits, and works.
+
+**52.** For faith does not even look upon itself insofar as it is a virtue in us. It itself is not as great as it ought to be, for which reason it too has no merit before God.
+
+**53.** Rather, it turns man away from himself and from his nature's powers, virtues, and falsely supposed merits to Christ's obedience, righteousness, and merit alone. In this way it is imputed to us for righteousness. [Romans 4.]
+
+**54.** Although love, like hope, is perpetually joined with faith, and love is not idle in believers, through which, as the Apostle testifies, faith is effective, and therefore works follow as an inseparable companion, [1 Corinthians 13; Galatians 5.]
+
+**55.** Nevertheless, in the article of justification, where the glory of Christ alone and the tranquility of consciences before God are at issue, they must be removed as far as earth is removed from heaven.
+
+**56.** For faith justifies not insofar as it looks to love, by which we love God, but insofar as it looks to Christ and relies on his merit alone.[^xxiv-56]
+
+**57.** And those who suppose love to be among the things which confer salvation err by the whole breadth of heaven.
+
+**58.** Therefore, when the Apostle writes, “In Jesus Christ neither circumcision availeth any thing, nor uncircumcision; but faith which worketh by love,” he did not intend to define what faith is, but teaches that it is not idle or dead in believers. [Galatians 5.]
+
+**59.** For this is a true, sufficient, and perfect definition or description of justifying faith: faith is not only knowledge of the history concerning Christ, but true and certain trust which the Holy Spirit works in the elect. By it man, despairing of all his own and others' holiness, places all his righteousness by which he can stand before God in Christ's merit and obedience alone. For its sake God the Father, out of pure grace and mercy, receives us into grace, forgives sins, and pronounces us righteous.
+
+**60.** But just as love is a virtue distinct from faith, so the works of love also are distinct from faith.
+
+<!-- Source: canvas 431, printed p. 407 -->
+
+**61.** Nor does love bestow anything upon faith, whose being rests in Christ; rather, faith bestows upon love.
+
+**62.** For we cannot love him concerning whose grace we are not certain, but whose most immediate and horrible wrath we feel.
+
+**63.** Faith accomplishes this, concluding that we are loved by God for Christ's sake before we have loved him, as it is written: “When we were yet enemies, we were reconciled to God.” [Romans 4.][^xxiv-63]
+
+**64.** Therefore the expression of those who say, “To believe in God is to love by believing,” is dangerous.
+
+**65.** Abusing this form of speech, the scholastic theologians transferred the honor which faith attributes to Christ alone and his obedience and merit to love and its works, by whose merit man should be justified before God.
+
+**66.** Although the godly person's trust in God is never without love of God, nevertheless trusting God is and signifies one thing, and loving him another.
+
+**67.** Therefore faith and love are also two different and really distinct virtues.
+
+**68.** And although their object is common, namely Christ, nevertheless they regard him in different ways.
+
+**69.** For faith trusts in Christ so that through him, or for his sake, it may obtain remission of sins and sinful man may be reconciled with God the Father.
+
+**70.** But love does not love Christ in order to be reconciled to God; rather, because man has been reconciled through faith for Christ's sake, he therefore begins also to love him.
+
+**71.** This distinction is the more obscure because, since faith and love are simultaneous in time and therefore always joined, they can be separated only in mind and thought.
+
+**72.** This, therefore, is the prophetic, apostolic, and catholic doctrine concerning man's justification before God, by which we teach that man is justified—that is, pronounced righteous and absolved from sins—by God's sheer mercy, through faith, for the sake of Christ's obedience and merit alone, without any regard either to preceding works good in a civil sense or to present or subsequent truly good works.
+
+**73.** Therefore a man justified through faith ought not to look upon his weakness or indisposition, which clings even to the regenerate until the moment of death and which they cannot lay aside as long as they live in this world, and because of it doubt God's grace.
+
+<!-- Source: canvas 432, printed p. 408 -->
+
+**74.** Rather, let all of us who are regenerate say with the evangelist: “Now are we the sons of God: and we know that, when he shall appear, we shall be like him.” [1 John 3.]
+
+**75.** Therefore the opinion of all philosophers and pagans, however honorable and wise, is condemned when they suppose that satisfaction is made to God by human righteousness such as man can acquire in this life.
+
+**76.** The opinion of Jews of all ages is condemned when they suppose themselves justified before God and saved by such observance of the Law promulgated on Mount Sinai as man can render.
+
+**77.** The opinion of all Turks is condemned when, not unlike the foregoing, they suppose men justified and saved by Muhammad's doctrine: partly following the Gentiles in uprightness of life and morals, partly embracing Moses' doctrine in observance of his Law, and partly selecting from the doctrine of the Gospel.
+
+**78.** The Pelagians' opinion is condemned when they assert that man can perfectly fulfill God's precepts by the powers of unrenewed nature and be justified before God and saved by this observance of the Law; but that God's grace accomplishes nothing else than to enable him to do more easily through grace what he can do by nature.
+
+**79.** The opinion of those also is condemned who, following Thomas Aquinas, write that Christ suffered and made satisfaction for original sin alone. [Thomas Aquinas, in the treatise *On the Sacrament of the Altar*.][^xxiv-79]
+
+**80.** The opinion of all papists is condemned when they attribute only part of justification and the expiation of sins to Christ's passion and death, but ascribe part to their own merits and those of the saints.
+
+**81.** The opinion of all scholastic theologians is condemned when, disputing concerning formed faith, they assign to love and our works what belongs to Christ alone.
+
+**82.** The opinion of those also is condemned who affirm that faith justifies because it is a principle or cause bringing other virtues, on account of which man is justified.
+
+**83.** The opinion of all monks and nuns is condemned when, following human traditions without God's Word, they are persuaded that the monastic life merits eternal blessedness.
+
+**84.** The opinion concerning merit of congruity and condignity is likewise condemned. It is born from ignorance of the doctrine of the Gospel, which freely promises God's grace for Christ's merit alone. This alone is congruous and condign: that God should receive sinners into grace for his own sake.
+
+<!-- Source: canvas 433, printed p. 409 -->
+
+**85.** The Anabaptists' opinion is condemned when they place the entire ground of our righteousness before God in uprightness of life and morals.
+
+**86.** The Schwenckfeldians' opinion is condemned when they affirm that fulfillment of the divine Law is possible for the regenerate and place righteousness before God in this also.
+
+**87.** Condemned and to be execrated by all the godly is the canon of the Council of Trent by which they condemn the doctrine of gratuitous justification before God taught by the prophets and apostles. Its words are these: “If anyone says that, for every man to obtain remission of sins, it is necessary that he believe certainly and without any hesitation arising from his own infirmity and indisposition that his sins have been forgiven him, let him be anathema.” [Council of Trent, session 6, canon 13.][^xxiv-87]
+
+**88.** Condemned also is Cardinal Hosius's blasphemous statement: “From this,” he says, “one may see how false is this Lutheran axiom: To obtain remission of sins, it is necessary for every man firmly to believe and certainly to conclude, without any hesitation arising from his own infirmity and indisposition, that his sins have been forgiven him.” And shortly afterward: “There can be no greater abomination before God than this great presumption of heretics.” [Cardinal Hosius, *On the Heresies of Our Time*, book 1, pp. 22 and 23.]
+
+**89.** Condemned also is the blasphemous article of Louvain, which reads thus: “The faith by which someone firmly believes and certainly concludes that his sins have been forgiven him for Christ's sake and that he will possess eternal life has no testimony in the Scriptures; indeed, it is contrary to them.”
+
+**90.** Condemned is the whole papal divine worship established for the purpose of making satisfaction to God for sins. Of this kind are: private Masses; vigils for the dead; anniversary observances; purgatory; statues of saints, especially Mary as redemptress and savioress; adorations of statues; invocations of saints; relics of saints; confraternities; dedications of churches; dedications of altars; consecrations of statues; baptisms of bells with many sponsors; distinctions of foods; distinctions of garments for sanctification; canonical hours; processions; anointings of sacrificing priests; anointings of infants in Baptism and of children in confirmation; the tonsured; acolytes; subdeacons; deacons; sacrificing priests; rosaries; chasubles; albs; choir vestments; candlesticks; lamps; cruets; painted panels; banners; censers; incense; monstrances; ciboria; little bells; blessed water; blessed salt; consecrated herbs; consecrated ashes; the Lenten cloth; statues of saints wrapped in <!-- Source: canvas 434, printed p. 410 --> cloths; the Lenten fast; the litany invoking saints; satisfactions for sins; vain repetitions; palms; the Palm Sunday donkey; communion under one kind; kissings and adorations of the cross; the sepulcher of the cross; nocturnal and tumultuous matins; the din of wooden instruments on the day of the great Preparation; consecrations of fire; consecrations of the paschal candle; consecrations of cakes; pilgrimages on St. Mark's day and in Rogation Week; the raising of a statue and the casting down of fire and water; the lowering of a wooden dove on Pentecost; the feast of Corpus Christi; the carrying about and adoration of consecrated bread. These things, partly borrowed from the Jews, partly from the pagans, and partly devised by the papists themselves, they introduced into the Church without God's Word as part of divine worship.[^xxiv-90]
+
+[^xxiv-56]: The first clause's Latin is elliptical, *non quatenus Charitatem, qua nos Deum diligimus*; “looks to” is supplied from the parallel *Christum respicit*.
+
+[^xxiv-63]: The source prints “Romans 4”; the quotation is Romans 5:10.
+
+[^xxiv-79]: This preserves Andreae's attribution and claim. The authorship of the cited treatise and the accuracy of the characterization require bibliographical audit.
+
+[^xxiv-87]: The quotation is translated from Andreae's printed wording, including its reference to infirmity and indisposition; collation with the conciliar text remains pending.
+
+[^xxiv-90]: The list's historical terminology is retained in full. “The day of the great Preparation” denotes Good Friday; the Palm Sunday donkey and wooden dove refer to ceremonial objects. The precise referents of the statue-raising and fire-and-water ceremonies require historical collation.
+
+# Disputation XXV: On Good Works
+
+1572\. Master Moses Pflacher, *Emēbaus.*[^xxv-respondent]
+
+**1.** Since our obedience—that is, the righteousness of a good conscience, or of works, which God strictly commands—must necessarily follow reconciliation, we judge that we shall do something worthwhile if, after the doctrine of justification lately examined, we briefly and clearly explain the true judgment concerning this part of Christian doctrine also, following the order which Master Philip Melanchthon observed in treating the commonplaces.
+
+**2.** The sum of good works is comprehended in the Decalogue, which demands of us not only outward works, which even the ungodly can in some measure simulate, but also teaches that inward obedience must be begun.
+
+**3.** The chief inward works are to believe God's Word, fear God, trust God, and love God. These virtues are followed by the other good works according to all the commandments.
+
+[^xxv-respondent]: The abbreviated geographical designation is provisionally transcribed as *Emēbaus.* and remains unidentified pending collation. The margin does not explicitly repeat “respondent.”
+
+**4.** Therefore true faith holds the chief place among the virtues. By it <!-- Source: canvas 435, printed p. 411 --> we certainly conclude that we have been received into grace by God for Christ's sake. It must necessarily shine before all works that are good and pleasing to God.
+
+**5.** This is why we condemn the papists' doctrine concerning good works as by no means consonant with the Lord's Word. Opposing this certainty of our faith concerning God's grace revealed and applied to us in Christ by their opinion concerning perpetual doubt, they generally speak only of outward hypocrisy or human ceremonies.
+
+**6.** For faith signifies not only knowledge of the history, such as exists in devils, but also trust in God's mercy, according to these sayings: “Being justified by faith, we have peace.” Again: “Through Christ we have access.” Again: “Now I live by the faith of the Son of God.” [Romans 5; Ephesians 2; Galatians 2.]
+
+**7.** This inward worship distinguishes God's true Church from the remaining multitude of men.
+
+**8.** For although Cicero lives honorably and deserves well of the whole human race in governing the commonwealth, and even understands that God is one eternal mind, the cause of good, as Plato defined him, nevertheless, because he does not know God's promises, he doubts whether he and others are heard and helped by him, especially in calamities. By this doubt he renders all his works useless before God and is plunged into horrible darkness. [Romans 14.]
+
+**9.** Christ preaches concerning this inward worship when he says: “The true worshippers shall worship the Father in spirit and in truth.” St. Paul calls it *logikon*, reasonable worship, in which the mind understands God, recognizes God's wrath, and again sustains itself by faith. This faith looks upon the Son of God and acknowledges that we are received by God for the sake of Christ the Mediator. [John 4; Romans 12.][^xxv-9]
+
+**10.** Although we confess that outward conduct can be governed by human diligence and powers, nevertheless inward obedience cannot be begun without knowledge of the Gospel and the help of the Holy Spirit, who arouses new movements in the heart agreeing with God's Law. Concerning this gift Zechariah preaches in most sweet words: “I will pour upon the house of David the spirit of grace and of supplications.” In these words he comprehended the chief acts of worship which are the fountains of all obedience: faith and invocation.
+
+**11.** But the Holy Spirit is not only grieved but also driven out when faith is extinguished and invocation is disturbed through falls into an evil conscience.
+
+<!-- Source: canvas 436, printed p. 412 -->
+
+**12.** Therefore, since God's Church in this world is more severely shaken because of Satan's hatred than the remaining multitude outside the Church, and human nature's weakness is manifest, let us oppose to all temptations the help promised in the Gospel, where the Son of God promises to be with us and repel the Devil's snares.
+
+**13.** But because our obedience is hindered, imperfect, mutilated, and contaminated, we must know that the saints in this life by no means satisfy God's Law by their obedience; that is, [they are not] righteous—acceptable to God—because of their own worthiness or fulfillment of the Law, according to the Apostle's saying: “The evil which I would not, that I do.” And that of the Psalm: “Enter not into judgment with thy servant.” [Romans 7; Psalm 143.][^xxv-13]
+
+**14.** Therefore the arrogant opinion of hypocrites is condemned. Applauding themselves because of their own gifts of wisdom and righteousness, diminishing and mocking the Gospel's doctrine concerning gratuitous remission of sins, they oppress and persecute the true citizens of God's Church by cunning, fraud, and force.
+
+**15.** And their blindness is horrible when they defend the position that the defect inhering in nature is not truly sin, that is, something conflicting with God's Law. St. Paul affirms that it wages war and rages in our members as a most savage enemy. [Romans 7; Galatians 5.]
+
+**16.** Although the godly in this life can neither lay aside this defect nor avoid very many falls, nevertheless they ought not therefore to doubt God's grace. Rather, because they fight against the flesh, let them firmly believe that they please God because of the mercy promised in Christ. [Romans 8; Galatians 5.]
+
+**17.** And because the person is pleasing for the sake of the promised and bestowed Mediator, therefore the works also are pleasing to God, as it is written: “The LORD had respect unto Abel and to his offering.” [Genesis 4.]
+
+**18.** And this is the one and perpetual judgment of God's catholic Church, of the fathers, prophets, Christ, and apostles. From it let us by no means depart, even if the crowd of recent monks hands down different things, having sewn ill-diluted philosophy onto the doctrine of the Gospel.
+
+**19.** For we are made complete in Christ. Clothed through faith with his obedience, we are as perfect, righteous, and holy as Christ was perfect, righteous, and holy in his entire obedience rendered for us, according to that saying of the Apostle: “Ye are complete in Christ.” Again: “Ye are not under the law, but under grace.” [Colossians 2; Romans 8.][^xxv-19]
+
+**20.** But it is a cruel slander of our adversaries when, before <!-- Source: canvas 437, printed p. 413 --> the whole Church, they accuse us, though innocent, of not only failing to teach but even forbidding the performance of good works commanded by God.
+
+**21.** For we not only diligently admonish and strictly inculcate that new obedience must be begun in this life, but also carefully show from the Lord's Word the reasons why good works must be done. These are: the necessity of the divine commandment, of duty, of retaining faith, and of avoiding punishments; likewise, the dignity of these works and the rewards promised in God's Word in this life and the life to come.
+
+**22.** But we condemn, and insofar as lies within us also forbid, works commanded without God's Word by the mere good intention, as they call it, of men, according to that saying of the prophet and Christ: “In vain they do worship me, teaching for doctrines the commandments of men.” By these God is not only not appeased, but also most grievously offended. [Isaiah 29; Matthew 15; Jeremiah 2.]
+
+**23.** Among these was the *self-chosen worship* of the people of Israel, because of which he horribly punished both kingdoms, Judah and Israel.
+
+**24.** Not unlike it is the greatest part of divine worship in the papacy, by which God's true worship has not only been obscured and contaminated but even entirely extinguished in the hearts of very many. Of this kind are invocation of and trust in the merit of saints, flocking to statues of the dead, carrying about consecrated bread, and thus in our time the whole monastic life, defiled by innumerable superstitions and horrible impiety. To all these they wrongly ascribed what belongs to the Son of God alone: namely, the expiation of sins and reconciliation with God.
+
+**25.** Although the flatterers of papal impiety partly deny these things and partly paint them over with art, nevertheless the Roman Church's *practice* contradicts them. Their own writings, and especially the decrees of the most recent Council of Trent, testify to the contrary, confirming this impiety introduced into God's Church.
+
+**26.** And because no one must be spared in asserting and preserving the truth, and diligent care must be taken to avoid things in doctrine or life which carry a danger of offense, we judge that both the following propositions must be placed on the same footing and both rejected to preserve doctrinal truth and the churches' peace: “Good works are necessary for salvation”; and, “Good works are harmful to salvation.”
+
+**27.** For the former is so constituted that, because of the expression's ambiguity, <!-- Source: canvas 438, printed p. 414 --> an opinion of merit can be understood, as though good works—as the papists impiously teach and defend—were causes of meriting salvation, an honor belonging to Christ the sole Mediator.
+
+**28.** But the latter seems to savor of Epicureanism and can be abused by profane men for every kind of wickedness, impiously crying out that they must therefore abstain from the pursuit of good works lest they be barred from access to the heavenly kingdom because of good works.
+
+**29.** Nor is there reason for the former party, bringing forward St. Paul's words, “With the mouth confession is made unto salvation,” to resolve obstinately to defend their position to the Church's offense, since the latter also seem to have the same Apostle's testimony for themselves. Elsewhere he writes and affirms that he counts all his works as refuse, *skybalon*, and loss. [Romans 10; Philippians 3.]
+
+**30.** For the Apostle posits neither statement absolutely and simply, as the propositions mentioned above sound. First he affirms that with the heart we believe unto righteousness, that is, are justified by faith alone in Christ, who is also the sole cause of our salvation. He teaches that this salvation is joined with our confession. And, speaking very circumspectly to the Philippians concerning the loss of his works, he adds: “I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord: *for whom* I have counted all things loss, and do count them but refuse, that I may win Christ, and be found in him, not having mine own righteousness of the law, but that which is through the faith of Christ, the righteousness which is of God by faith.” [Romans 10; Philippians 3.][^xxv-30]
+
+**31.** Therefore, since God's Church must fear no less danger from Epicureanism than from the hypocrites' perverse opinion, it will be safest in this matter, as in all others, to follow the Apostle's counsel and example, where he writes: “If meat make my brother to offend, I will eat no flesh while the world standeth, lest I make my brother to offend.” Likewise, if a phrase offends my brother, I will never use it, lest my brother be offended, provided only that the truth of the matter is retained. [1 Corinthians 8.]
+
+**32.** Thus salutary peace and concord are restored to God's Church as regards this controversy; Christ's merit alone, purged of all human merits, is asserted; the Epicureans' clamors and profane thoughts are countered; and zeal for doing good is kindled and confirmed in all who truly believe.
+
+[^xxv-9]: The source's marginal Romans chapter is provisionally read as 12; the term *logikon* is in Romans 12:1.
+
+[^xxv-13]: The source has no repeated negative before “righteous ... because of their own worthiness.” The bracketed words make explicit the negation carried over from “by no means satisfy”; no independent affirmative claim of justification by works is intended in context.
+
+[^xxv-19]: The source prints “Romans 8” beside the quotation from Romans 6:14.
+
+[^xxv-30]: The Philippians quotation follows the printed Latin, including “have counted” for its *duxi*, rather than replacing the entire passage with the KJV.
+
+**33.** But the impiety of the Roman pontiffs must be condemned, by which, in imitation of the Gentiles, they enrolled certain persons among the saints after death because of <!-- Source: canvas 439, printed p. 415 --> supposed merits and holiness which the world admires.
+
+**34.** For just as among the Gentiles a law was anciently established that no one should be held a god among the Romans unless confirmed by the Senate's decree and judgment, so only those were held to be saints whom the Roman Antichrist judged worthy of this rank of honor. [Eusebius, *Ecclesiastical History*, book 2, chapter 2.]
+
+**35.** But all who believe in Christ are truly holy and blessed, even while living in this world, as Christ says: “Blessed art thou, Simon Barjona.” And the Apostle Paul calls the Corinthians saints, and all the other faithful of Christ to whom he writes.
+
+**36.** They are holy before God not with regard to or by the merit of their own virtues or good works, but because they have been sanctified through Christ Jesus, who of God is made unto us wisdom, righteousness, sanctification, and redemption. And they are regenerated through the indwelling of the Holy Spirit, who arouses holy movements in their hearts. [1 Corinthians 1; 1 Corinthians 6.]
+
+**37.** But because, on account of the defect inhering in nature—which even the saints cannot lay aside in this life—their thoughts, words, and deeds are not perfectly holy, they cannot set these works against God's judgment or trust in their merit, which is nothing. Rather, all holiness, as also confidence in righteousness, must be sought and proclaimed in Christ Jesus alone, namely in his most holy obedience rendered for us.
+
+**38.** And this holiness is common to all estates and manners of life. By it the magistrate, the Church's pastor, the husband, the matron, the virgin, and the servant are called holy: each, despairing of his own righteousness, rests in Christ's holiness alone, applied to him through faith.
+
+**39.** We also judge the works of each person's vocation to be holy, although monks have diminished them as carnal in order to exalt the holiness of monastic life. Such works are governing the commonwealth by laws, restraining the unjust with the sword, protecting the honorable, begetting and educating children, administering a household, and the things connected with these. [Romans 13; 1 Timothy 5.]
+
+**40.** This is so provided that they are done in faith, through which all these works, corrupted because of depraved nature, are dipped in Christ's blood, so that the adhering defect is not imputed to the saints, that is, to believers. [Romans 14.]
+
+**41.** But the saints' good works are by no means dipped in Christ's blood <!-- Source: canvas 440, printed p. 416 --> in order that they may become meritorious of eternal life, as the Jesuits and new flatterers of the Roman pontiff attempt to paint their errors, lest amid such great light of the Gospel they appear to detract from Christ's blood.
+
+**42.** For, as the Apostle testifies, eternal life is God's gift with respect to us and our virtues and works. But the merit belongs to Jesus Christ alone, by whose grace through faith alone we are accounted holy before God, as it is written: “Ye are washed, ye are sanctified, ye are justified in the name of the Lord Jesus, and by the Spirit of our God.” Again: “God was in Christ, reconciling the world unto himself, not imputing their trespasses unto them.” [Romans 6; 1 Corinthians 6; 2 Corinthians 5.]
+
+**43.** But the Roman pontiff, who with feigned humility claims for himself the titles *most holy* and *servant of servants*, although he wishes to appear and be held the lord of lords, we judge unworthy not only of the name or honor of any saint, even the least; indeed, we do not doubt that he must be shunned and abhorred as the patron of all impiety and shamefulness and the true Antichrist.
+
+**44.** Likewise we affirm that monks and nuns have the less holiness the more zealously they follow monastic rules such as are observed in all papal monasteries in our age. Devised by human will alone without God's Word and by no means in accord with faith, these rules are contrary to faith.
+
+# Disputation XXVI: On the Distinction between the Old and New Testaments
+
+1572\. Respondent: Master Philip Lutz of Stuttgart.[^xxvi-respondent]
+
+**1.** Although the Church has been one and perpetual from man's creation, and the promise was issued after Adam's fall, nevertheless the propagation of doctrine has differed in different polities.
+
+**2.** For the dispersion of peoples brought about through the confusion of languages was also followed by confusion of religious doctrine.
+
+**3.** Therefore, when in many places the living voice concerning the true God and his worship ceased, innumerable kinds of idolatry were introduced into the world.
+
+<!-- Source: canvas 441, printed p. 417 -->
+
+**4.** Yet amid this confusion God preserved the Church, and because the patriarchs' length of life was not continued in their successors to the same degree, he willed that the doctrine handed down, as it were from hand to hand, by the patriarchs' living voice should be written, so that the Son of God's Church might have a norm according to which it could think concerning God and worship him.
+
+**5.** For this divine work God raised up Moses, who, recounting the patriarchs' history, was also a faithful witness to the doctrine handed down through them and promulgated on Mount Sinai. The prophets' writings followed him afterward.
+
+**6.** All these writings collected together in one volume we call the Bible, because it surpasses all books, that is, human writings.
+
+**7.** Therefore it is most certain that a people which does not acknowledge this book is not God's Church.
+
+**8.** But since this book has two chief parts, namely the Law and the promise of grace, the question is asked what properly is the Old Testament and what the New, since it has always been necessary to preach Law and Gospel.
+
+**9.** Therefore the Old Testament, in the strictest sense, is the promulgation of the Law, or the covenant by which the people of Israel was bound to the Mosaic Law and this form of polity, for this purpose: that in this polity the promise concerning the coming Messiah might be preserved and propagated. He was foreshadowed through the Law's sacrifices.
+
+**10.** And because the people of Israel was pressed by the Law's varied and manifold burden, the Apostle affirms that this testament begets into bondage. [Galatians 4.]
+
+**11.** Although the outward burdens were most harsh, nevertheless the greatest and indeed intolerable burden was that the Law, like a taskmaster, perpetually preached God's wrath against sin, demanding perfect obedience from men oppressed by sin.
+
+**12.** Therefore St. Paul not undeservedly calls the Law a ministry of death and condemnation. [2 Corinthians 3.]
+
+**13.** Although Christ was also preached in the Old Testament, his passion and death being foreshadowed through sacrifices, nevertheless, since as regards substance it had nothing but a shadow of the New Testament's reality, which is in Christ's body, it was abrogated as weak and unprofitable. As the Apostle testifies: “The commandment going before,” he says, “is annulled because of its weakness and *unprofitableness*.” [Hebrews 7.]
+
+**14.** For the Law brought nothing to perfection. Its moral part showed sins but did not remove them, and its ceremonial part had a shadow of <!-- Source: canvas 442, printed p. 418 --> good things to come, namely Christ's body and blood, not the reality itself.
+
+**15.** It is called old not only with regard to time, because the Law's promulgation precedes nature's restoration in time, but also because of its old subject, that is, the old man, or human nature, which is pressed by the Law's judgment and must be restrained by the Law's discipline.
+
+**16.** But the New Testament is the preaching concerning the incarnate Son of God, whom the Law's ceremonies foreshadowed. On account of sin he condemned sin in the flesh, so that the righteousness of the Law might be fulfilled in us. [Romans 8.]
+
+**17.** This takes place in two ways. First, through imputation, by which we are justified from sins for Christ's sake, that is, absolved from sins for Christ's sake, according to that saying of the Apostle: “There is now no condemnation in those who are in Christ.” [Romans 6; Romans 8.]
+
+**18.** Next, through renewal, by which the old nature is renewed according to the Creator's image, according to the same Apostle's saying: “In that he died, he died unto sin once: but in that he liveth, he liveth unto God. Likewise reckon ye also yourselves to be dead indeed unto sin, but alive unto God through Jesus Christ our Lord.” [Romans 6.]
+
+**19.** But since this renewal is only begun in this world and will at last be perfected in the other life, the prophets and apostles also preach concerning it in different ways.
+
+**20.** For on earth the Holy Spirit uses the ministry of the Word and sacraments for regeneration. [Mark 16; Romans 10.]
+
+**21.** But in the future life this ministry will cease, according to the prophet's saying: “After those days, saith the LORD, I will put my law in their inward parts, and write it in their hearts. And they shall teach no more every man his neighbour, and every man his brother, saying, Know the LORD: for they shall all know me, from the least unto the greatest.” [Jeremiah 31.]
+
+**22.** Although there are very many marks by which the Old Testament is distinguished from the New, nevertheless three chiefly are enumerated, in which the entire distinction can be seen.
+
+**23.** For the Old Testament is the covenant which the Lord entered into with Abraham and all his posterity and confirmed by astonishing miracles. It bound only those descended from him or those who, having received circumcision, joined themselves to that outward people. “The covenant,” says the prophet, “which I made with your fathers.”
+
+[^xxvi-respondent]: The worn marginal year and surname are provisionally read as 1572 and Lutz; both require collation.

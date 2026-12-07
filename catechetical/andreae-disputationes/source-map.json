@@ -255,19 +255,19 @@
     "title": "Disputatio De Iustificatione.",
     "first_canvas": 425,
     "last_canvas": 434,
-    "status": "in_progress"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Disputatio De Bonis Operibus.",
     "first_canvas": 434,
     "last_canvas": 440,
-    "status": "not_translated"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Disputatio De Discrimine Veteris Et novi Testamenti.",
     "first_canvas": 440,
     "last_canvas": 445,
-    "status": "not_translated"
+    "status": "in_progress"
   },
   {
     "title": "Disputatio De Ecclesia.",
