@@ -7529,3 +7529,230 @@ Since an assembly of people can scarcely be found which does not claim for itsel
 **1.** Although the gifts of God which the Lord has bestowed upon the human race are very many, indeed innumerable, nevertheless the ecclesiastical ministry is rightly numbered among the greatest.
 
 [^xxviii-respondent]: The marginal place abbreviation *Regiofont.* is rendered Königsberg; the precise place identification requires confirmation.
+
+<!-- Source: canvas 454, printed p. 430 -->
+
+**2.** Instituted by God himself, it has been preserved in God's Church from the very beginning and unto the end of the world.
+
+**3.** Its two principal parts are the preaching of God's Word and the administration of the sacraments, as it is written: “Go ye into all the world, and preach the gospel,” etc. And: “Teach them to observe all things whatsoever I have commanded you.” [Mark 16; Matthew 28.]
+
+**4.** But the ecclesiastical ministry has not only one end, but several. With respect to God, its end is his glory, to which all things divine and human, heavenly and earthly, must be referred.
+
+**5.** With respect to us, however, its end is the true acknowledgment of God on earth and the eternal salvation of human beings which consists in it, so that, brought to God through this knowledge, they may live holily on earth according to his will and enjoy eternal happiness in the future life.
+
+**6.** Hence the praises of the ministers and ministry of the Church, with which the Holy Spirit adorns them and extols its dignity, teaching that it is to be held in the highest honor and esteem as the most excellent thing of all and a singular blessing of God.
+
+**7.** As it is written: “Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine.” And again: “We beseech you, brethren, to know them which labour among you, and are over you in the Lord, and admonish you; and to esteem them very highly in love for their work's sake.” Of the apostles Christ says: “Ye are the salt of the earth.” Again: “Ye are the light of the world.” He says: “He that heareth you heareth me; and he that despiseth you despiseth me.” And Paul to Timothy: “In doing this thou shalt both save thyself, and them that hear thee.” For, as the same apostle testifies, the ministry of the Gospel is the ministry of the Spirit, of righteousness, and of life. [1 Timothy 5; 1 Thessalonians 3; Matthew 5; Luke 10; 1 Timothy 4.]
+
+**8.** Yet this will and power of the Church's ministers is not absolute, so that they can teach whatever they themselves wish and save whomever they themselves wish. Rather, it is bounded by God's Word and Spirit, according to that saying of Paul: “I will not dare to speak of any of those things which Christ hath not wrought by me.” And Christ: “It is not ye that speak, but the Spirit of your Father which speaketh in you.” [Romans 15; Matthew 10.]
+
+**9.** The Lord has shown how great its necessity is not only by word but also by examples. For Cornelius is directed to Peter through an angel; and Paul too, before he came to the knowledge of himself and was incorporated into the Church, is sent by Christ himself to Ananias, from whom he was to receive the doctrine of salvation and Baptism. [Acts 10; ibid., 9.]
+
+**10.** Hence also those grave divine threats: if any of the hearers <!-- Source: canvas 455, printed p. 431 --> perishes through either the ignorance or negligence of the ministers, the Lord will require the blood of those who perish at their hands. These threats ought rightly to shake the lethargy from the Church's ministers and awaken and sharpen their diligence and faithfulness. [Ezekiel 3; 33.]
+
+**11.** From these things it is manifest that, in considering the ecclesiastical ministry, attention must be paid not only to the human voice in the preaching of the Gospel and to the outward elements and outward rites in the administration of the sacraments, but above all to the inward power which accompanies these outward things in the Church's ministry, on account of which such magnificent things are attributed to the aforementioned parts of the ministry.
+
+**12.** As Paul says: “I am not ashamed of the gospel: for it is the power of God unto salvation to every one that believeth.” Again: “Faith cometh by hearing the word of God,” where the apostle openly speaks of the outward ministry of the Word. [Romans 1; ibid., 10.]
+
+**13.** For it is not merely man who speaks, but God through man. Nor does man merely administer outward rites, but God works through those sacred mysteries.
+
+**14.** Therefore the agreement of the Calvinists with the Schwenckfeldians in manifest error is detestable: they do not distinguish man's ministry and God's power in the sacred mysteries, but impiously separate them, thereby taking all power away from the ecclesiastical ministry.
+
+**15.** For although it is true, and is the Holy Spirit's own work, that he alone inwardly teaches, regenerates, and renews, nevertheless he accomplishes this through the outward ministry, outside which he does not will these heavenly things to be sought.
+
+**16.** Therefore, since the dignity and excellence of the ministry is so great, no one ought to thrust himself into it of his own will or assume it for himself in the Church unless he has been lawfully called by God to so great a charge and office.
+
+**17.** Now this calling belongs to God alone, who hires laborers for his vineyard and harvest, as it is written: “He ascended up on high, that he might give gifts unto men: some apostles, some prophets, some evangelists, some teachers, some pastors.” This he accomplishes in two ways. [Ephesians 4.]
+
+**18.** First, he ordained to this office in a special manner those chosen from their mother's womb and appointed to this charge, without a human calling intervening. Such was the calling and condition of the prophets and apostles, as it is written: “Before I formed thee in the belly I knew thee; and before thou camest forth out of the womb I sanctified thee, and I ordained thee a prophet unto the nations.” Again: “Paul, an apostle, not of men, neither by man, but by Jesus Christ,” etc. [Jeremiah 2; Galatians 1.]
+
+**19.** Furthermore, he also ordained others to this charge before they were formed in their mothers' wombs, <!-- Source: canvas 456, printed p. 432 --> but in such a way that, prepared through godly education and discipline and furnished and adorned with the necessary gifts of ability and learning, they are called through men in an orderly and lawful manner. Yet their calling is no less divine than the former, which was made neither from men nor through men, but immediately by God. Such was the calling of Timothy, Titus, and others whom the apostles placed over the churches.
+
+**20.** Although Timothy and Titus had the chief role in appointing the Church's ministers, as those who could judge the ministers' gifts better than others, nevertheless none of the apostles appropriated this to himself alone. Rather, both the apostles' writings and ecclesiastical history openly testify that it was done by the Church's votes.
+
+**21.** Thus in Acts 14 we read that Paul and Barnabas appointed elders in every church by *cheirotonēsantes*, that is, by votes. For it was the Greeks' custom to declare what they wished by raising their hands, and Paul and Barnabas led them by their testimony and collected the votes.
+
+**22.** Hence Cyprian testifies that it proceeds from divine authority that a priest should be designated in the presence of the people, before the eyes of all, and confirmed by public testimony. For it is of the greatest concern to the people to have suitable pastors and teachers from whom they may learn the true religion. [Book 1, Epistle 4.]
+
+**23.** But after various and dangerous disturbances had repeatedly arisen in such a *cheirotonia*, when the churches' ministers were elected and confirmed by the votes of the whole people—as ecclesiastical history testifies in describing Ambrose's election to the episcopate, who, while he was endeavoring with the weightiest reasoning to compose the people's minds and calm the disturbance, was elected bishop of the Milanese church by everyone's votes—this manner of election was also changed. [Ecclesiastical History, book 11, chapter 11; Tripartite History, book 7, chapter 8.]
+
+**24.** Therefore, with the judgment and authority of the ecclesiastical order preserved, whose members can judge doctrine and the other gifts rightly and accurately better than others, the Church's power, or the votes of individuals, in electing ministers of the Word was entrusted, by the people's will, to a few who held right views concerning the ministry and thoroughly understood the Church's true and pure doctrine, and who represented the whole multitude. Those designated with their consent were regarded as duly elected; afterward, brought before the whole people, they were consecrated and confirmed by the laying on of the presbytery's hands and the Church's prayers.
+
+**25.** But after the people, or those who represented the whole people, <!-- Source: canvas 457, printed p. 433 --> also became more negligent, the son of perdition and wicked man—who was working the mystery of iniquity while the apostles were still living—transferred this entire right to himself and his clergy, so that they might abuse it to exercise tyranny in the Church, which they afterward established by the canons of very many councils. [2 Thessalonians 2.]
+
+**26.** Although godly emperors repeatedly opposed this tyranny, nevertheless the Roman Antichrist prevailed for many hundreds of years down to our own times, the Lord thus permitting it and avenging contempt for his Word.
+
+**27.** Hence it happened that in the papacy not only men of the greatest impurity, but also utterly crude and unlearned mass-priests, wholly ignorant of the sacred books, were everywhere thrust upon the churches, who neglected God's Word and set fables before the people.
+
+**28.** But after the light of the Gospel was kindled again in these last times by God's singular grace, the godly magistrate perceived that this care chiefly lay upon him. Since the papists persisted in their errors and impiety and admitted no correction of the errors and abuses which had crept in through the sloth not so much of the teachers as of the hearers, he was reminded not only of the ancient Church's right but also of his own office, and began to consider suitable ministers of the Word. [Deuteronomy 17.]
+
+**29.** Yet they by no means assumed this for themselves without the judgment of those who were then established in the ecclesiastical order. With these men's teaching confirmed from God's Word, they also took care that the pure doctrine of the Gospel concerning Christ should be set before the inexperienced people.
+
+**30.** Although the judgment of the common people at large was not added at the beginning in the restoration of the churches, nevertheless those in the secular magistracy who represented the people also acted in their stead. Therefore, when they assented to the votes of the godly teachers, the people was by no means regarded as excluded from such an act of calling or deprived of its ancient right.
+
+**31.** Therefore, when the churches had thus been restored to their former freedom by casting off the yoke of the Roman Antichrist, more than one manner of calling was observed throughout the purified churches, where various errors could also occur. For according to the diversity of polities, a diverse manner of electing and calling ministers of the Word is also seen.
+
+**32.** Hence it happened that in a monarchy one person, in an aristocracy a few, and in a democracy the whole multitude drew this right to themselves. In such circumstances it could occur that in a calling and election of this kind regard was often paid not to doctrine or fitness of life but to kinship, affinity, or <!-- Source: canvas 458, printed p. 434 --> some other consideration, and through fleshly favor certain men were called and elected who were altogether unsuitable, or to whom other, more suitable men ought to have been preferred on many grounds.
+
+**33.** In this way various and manifold questions could also arise concerning the right of calling: to whom does it belong by the custom of very many years or by any other ground?
+
+**34.** But while a dispute remains pending concerning lawful and orderly calling, and to whom this right belongs, the Church can by no means lack the ministry of the Word and sacraments. Meanwhile ministers are substituted for the former ones by the other party and imposed upon unwilling people, although they teach nothing contrary to the Christian faith and religion. A new and twofold question therefore arises.
+
+**35.** The first: Can the members of that Church, with conscience safe and unharmed, hear the sermons of such ministers and receive the sacraments from their hands? The second: Is the ministry of those whose lawful calling is still disputed effectual, and ought the hearers to expect any certain fruit from it?
+
+**36.** At the outset it is certain that those who, without any calling whatever, secretly thrust themselves into the churches are by no means to be heard or tolerated, but rejected.
+
+**37.** For those who creep secretly into Christ's sheepfold are sent by the Devil, not by God, even if they are conscious of no error in themselves. By no means must a window and door into Christ's sheepfold be opened to him.
+
+**38.** To this belong not only the testimonies of the prophets and apostles, but also the severe admonitions of the Church's teachers, both recent and ancient. They warn that such teachers must by no means be heard, but avoided and kept far from Christ's sheepfold. From them not only is no benefit to be expected, but also the greatest harm. For they can conceal their impiety for a time in sheep's clothing, until, having captured the hearers' minds, they pour out their poison and show themselves to be most ravenous wolves. [Jeremiah 23; Romans 10.]
+
+**39.** Furthermore, there are those who either intrude themselves or are called by others, not entirely without a calling, but whose calling is not regarded as lawful because it is made by those who either have no right to call at all, or do not possess it alone, or falsely claim it for themselves under some title of law.
+
+**40.** Therefore, when ministers of the Word of this kind deliver the doctrine of the Law and Gospel purely and incorruptly, and administer the sacraments inviolate according to the Lord's institution, what ought to be thought of their ministry is disputed.
+
+<!-- Source: canvas 459, printed p. 435 -->
+
+**41.** For it is written: “How shall they preach, except they be sent?” [Romans 10.]
+
+**42.** Therefore the term “sending” in Paul must be considered more deeply. It proclaims God's benefit: how the Lord furnishes certain people with the necessary gifts, so that they may understand the Church's true doctrine and be able to teach it and profitably deliver it to others.
+
+**43.** Therefore, to all who are divinely furnished with these gifts, that saying of Paul also applies: “Woe is unto me, if I preach not the gospel!” And woe unto them if they hide the talent entrusted to them by God! [1 Corinthians 9; Matthew, chapter illegible.]
+
+**44.** Therefore, when those furnished with these gifts undertake the ministry, not by private will but by the authority of others who claim this right for themselves, and discharge a public ministry for God's Church according to the measure of their gifts, the members of that Church can hear them with a safe conscience until the controversy arising over the right of calling is settled between the disputing parties, provided that the teachers themselves meanwhile corrupt no part of Christian doctrine.
+
+**45.** Just as conscience is not harmed and God is not offended when ministers of this kind are heard and the sacraments received from them, so there must also be no doubt whatever about the power and efficacy of their ministry: the Holy Spirit is also effectual through it and accomplishes through it what the Church expects. In this way the second question has also been answered.
+
+**46.** For although greater fruit is expected from the sermons of those who, on account of their lawful calling, are heard with greater eagerness of mind, nevertheless we must carefully guard against depending more upon the ministers' persons than upon their doctrine, from which no less danger is to be feared.
+
+**47.** For when the power and efficacy of the ministry is disputed, the question is not whether someone attained the ministry lawfully or unlawfully, by flattery, bribery, gifts, or other evil arts, but whether he discharges a public ministry while teaching God's Word incorruptly and administering the sacraments purely.
+
+**48.** Here the Church must be taught from God's Word that the power and efficacy of the public ecclesiastical ministry instituted by God depends in no way upon the minister's person or any quality of his, but only upon its Author and his institution, provided that it is kept entire and inviolate.
+
+**49.** Nor is there any place here for the distinction by which personal faults concerning life and conduct are distinguished from defects in lawful calling.
+
+**50.** For although, for the other reasons mentioned a little earlier, it matters very greatly, <!-- Source: canvas 460, printed p. 436 --> indeed is necessary, that a minister of the Church be duly called, so that each may approve his ministry before God after the apostle's example, nevertheless these reasons are not extended so far that the ministry is rendered ineffectual because of such a defect. [1 Thessalonians 2.]
+
+**51.** For the power and efficacy of every ecclesiastical ministry is founded upon the word of institution. If this institution is observed inviolate, the grace of the Holy Spirit is always present with Christ's ordinance and fulfills the promise in all those who do not repel it from themselves by their unbelief and impenitence.
+
+**52.** Those who teach otherwise contradict the truth and manifestly fall into the heresy of the Donatists, who attributed part of the efficacy of the Word and sacraments to the personal worthiness of the minister of the Word.
+
+**53.** This error of the Donatists was condemned by the true Church more than a thousand years ago. As Augustine testifies, they unhappily disputed about communion alone and therefore wished to rebaptize the Catholics, saying that they did not possess what they gave; they were unwilling even to acknowledge them as brothers. [Augustine, Epistle 5 to Boniface; Augustine on Psalm 32.]
+
+**54.** For just as they maintained that there was no true Church among them on account of dissoluteness of life, so they also contended that there was no true calling of ministers and no true sacraments among those who, in their opinion, stood outside the true Church.
+
+**55.** But innumerable absurdities would follow if this false opinion were introduced into God's Church, namely that no fruit is to be expected from the ministry of those who have not been duly called.
+
+**56.** For it would have to be asserted that in the papacy, which lasted eight hundred years and more, there was no ecclesiastical ministry and no efficacy of it, although in it pastors were for the most part placed over churches everywhere by the vote of the clergy alone, with the people's votes excluded.
+
+**57.** And how harsh, indeed openly false, it is that no one was duly baptized in the papacy, or that the godly received the sacrament of the Lord's Supper without power and efficacy even in those places where Christ's institution was in no way corrupted or mutilated in its distribution!
+
+**58.** And what are poor subjects—who in very many places are subject especially to the nobility—to expect from either sermons or the administration of the sacraments, when men are thrust upon their churches by the magistrate's authority and will alone, without the people's consent and without lawful examination, whom they by no means dare to reject?
+
+**59.** There the man regarded as best, most learned, and most suitable is the one content with the smallest stipend, reduced in many ways. This practice <!-- Source: canvas 461, printed p. 437 --> will in the course of time bring great harm upon God's Church unless it is corrected in time.
+
+**60.** Or what will become of those where the papists still stubbornly retain the right of calling and appoint pastors over evangelical churches, whom the people are bound to hear and receive if they are otherwise regarded as suitable?
+
+**61.** From this, most serious of all, perpetual doubt concerning the ministry's power and efficacy will arise in the minds of godly people. They will never be able to be certain about the power of the preached Word and sacraments if their power and efficacy depend even in the smallest degree upon the ministers' lawful calling. For hearers can by no means be certain that no fault—for example, simony, bribery, or the like—intervened in the calling, on account of which God would favor the ministry of this or that minister of the Word with no grace.
+
+**62.** This most pernicious error, which takes all power away from the ecclesiastical ministry, is most suitably met if God's Church is rightly instructed that the minister's person, with all his qualities, whatever name they bear, must be kept entirely distinct from the ministry, since his person can neither add anything to nor take anything away from the Church's ministry.
+
+**63.** Thus sacrifices retained their validity under the Mosaic Law even if the high priests had not been lawfully called according to the Law but had been appointed by men's will contrary to God's manifest will. Christ participated in their sacred rites when they were rightly administered, although by those unlawfully called.
+
+**64.** Thus Christ also teaches that the doctrine of the Law is to be heard from the Pharisees' mouth so long as they sat in Moses' seat, that is, proclaimed Moses' Law. Thus the Church held Baptism administered by heretics to be valid, although their calling is not regarded as lawful. [Matthew 23.]
+
+**65.** Thus in ecclesiastical history we read that boys were baptized by Athanasius on the seashore. But after it was learned that everything had been done according to the religious rite, Bishop Alexander, having consulted with a council of clergy and paying no regard to the fact that Athanasius as a boy was not in an ordinary calling, is reported rightly to have determined that Baptism must by no means be repeated for those upon whom water had been poured with the questions and answers complete. [Ecclesiastical History, book 10, chapter 14; Tripartite History, book 7, chapter 8.]
+
+**66.** From all these things it is evident that, if Baptism depended even in the smallest part upon the minister's lawful calling, godly bishops <!-- Source: canvas 462, printed p. 438 --> and governors of the Church would never have held valid the Baptism administered by heretics—whose calling is admittedly unlawful, since it takes place outside the Church—or that administered by Athanasius in a boyhood game.
+
+**67.** Now it is fitting to recite on this matter Dr. Luther's most weighty and beautiful judgment, which appears in his book against the private Mass and the ordination of mass-priests: [German volume, Jena edition, folios 105–106.]
+
+> We must believe this and be certain of it: that Baptism is not ours, but Christ's; that the Gospel is not ours, but Christ's; that the preaching office is not ours, but Christ's; that the sacrament is not ours, but Christ's; that the keys, or the forgiveness and retention of sins, are not ours, but Christ's. In sum, the offices and sacraments are not ours, but Christ's. For he has thus ordained them and left them behind him to be exercised and used in the Church until the end of the world, and he does not lie or deceive us.
+
+And soon afterward:
+
+> For our faith and sacrament must not rest upon the person, whether he be godly or wicked, consecrated or unconsecrated, called or secretly intruded, the Devil or his mother, but upon Christ, upon his Word, upon his office, upon his command and ordinance. Where these are observed, there things must go and stand rightly, whoever and whatever the person may or can be.
+
+*Note well.* Again, soon afterward:
+
+> See to it that he—the pastor—holds the pastoral office, which is not his office but Christ's. Nor let it trouble you whether he has been regularly called, or has bought or forced his way in; how he got in, headfirst or feetfirst; whether he be Judas or St. Peter: let none of that concern you. Distinguish the office from the person, and the holy thing from the abomination.
+
+Thus far Dr. Luther's words.
+
+These words read as follows in Latin:
+
+> We must absolutely believe and be certain that Baptism is not ours, but Christ's; that the Gospel is not ours, but Christ's; that the ministry of the Word is not ours, but Christ's; that the sacrament is not ours, but Christ's; that the power of the keys, of remitting and retaining sins, is not ours, but Christ's. In sum, the ministry and sacraments are not ours, but Christ's. For he himself ordained them thus and left them after him to the Church to be exercised and used until the end of the world, he who neither lies nor deceives us.
+
+And a little afterward:
+
+> Our faith and the sacraments must not rest upon the person, whether godly or ungodly, ordained or unordained, called or secretly intruded, the Devil or his mother; but must be founded upon Christ, upon the Word, upon the ministry ordained by him, upon his command and ordinance. When these are observed, all things are done rightly and duly, whatever the person may be,
+> <!-- Source: canvas 463, printed p. 439 --> or may be able to be.
+
+And a little afterward:
+
+> Consider this: the minister is in an office which is not his own office, but Christ's. Nor let it offend you whether he has been lawfully called, or has acquired it by money and bribes, or has intruded himself, or in whatever way he has attained it, upon his head or feet, whether he be Judas or Peter. Care for none of these things; distinguish the ministry from the person, and the holy from the profane.
+
+Thus far Luther's words.
+
+**68.** Since these things are truly so, consciences hesitating in the dispute concerning the ministry's efficacy can readily find their way clear as to what the Church's members can do with conscience safe and unharmed if the ordinary ministers of the Word are removed and others substituted in their place who nevertheless neither corrupt God's Word by false exposition nor change the institution of the sacraments.
+
+**69.** But the question is not whether they ought to regard and acknowledge such ministers as duly and lawfully called, approve their calling, and renounce their Church's right. Rather, it is whether, without offending God and their own conscience, they can hear such ministers preaching God's Word, use their ministry, and also hope for and certainly expect fruit from their ministry.
+
+**70.** For if, according to Luther's godly judgment, they look not to the minister's person, whether he has been called lawfully or unlawfully, by enemies or brothers, but consider the ministry itself, which belongs to Christ and not to the ministers, and keep these entirely distinct, all doubt is removed.
+
+**71.** For whatever sin an unlawfully called minister commits, and with whatever conscience he has come to this Church, preaches, and handles the sacred mysteries where he is thrust upon unwilling people, he himself, not his hearers, is bound to render an account to God. The people is by no means defiled by his sins through participation in the Word preached by him and the reception of the sacraments, from which he can by no means take away power and efficacy by his unlawful calling, if such it is.
+
+**72.** Nor is the same danger to be feared from these men which is certainly to be expected from clandestine preachers, who thrust themselves in without any calling to deceive the minds of the simple.
+
+**73.** For since hearers of this kind are not compelled to accept impious doctrine contrary to God's express Word, they not only commit no sin by this participation in their ministry, but obey the apostle's command, who bids them prove all things and hold fast that which is good. And John admonishes that they are first to be tested before they are refused a hearing. [1 Thessalonians 5; 1 John 4.]
+
+<!-- Source: canvas 464, printed p. 440 -->
+
+**74.** Nor ought the hearers of the Gospel to be so unlearned that they cannot distinguish faithful ministers from false and perverse teachers.
+
+**75.** For what Christ admonishes in Matthew 7 belongs not only to the churches' teachers but also to the hearers: “Beware of false prophets.” [Matthew 7.]
+
+**76.** Nor do those hear a strange shepherd's voice who hear Christ's voice even from the mouth of an unlawfully called minister.
+
+**77.** For it is and perpetually remains Christ's voice, whether Peter, Judas, or someone else offers it, provided that it is uncorrupted.
+
+**78.** And the examples brought forward partly from Holy Scripture concerning Korah, Dathan, and Abiram, and partly from ecclesiastical history, are altogether dissimilar. [Numbers 16.]
+
+**79.** For Korah, Abiram, and Dathan did not retain worship uncorrupted in their sedition when they opposed Aaron and Moses, but opposed God's express Word. Therefore all who joined themselves to those seditious men were also rightly punished with them.
+
+**80.** But here the situation is altogether different, because the whole Church is bound to the ministry of the pure and uncorrupted Gospel, not to the ministers' persons or their qualities.
+
+**81.** Nor were the disturbances stirred up in the primitive Church in the election of ministers of the Word approved by everyone; these afterward gave occasion and cause for a change.
+
+**82.** To settle and avoid these disturbances when divisions of this kind arise, the safest course is for the Church chiefly to look to what is most important and to consider and strive to preserve it: namely, that it should at no time lack a public ministry pure in doctrine and sacraments.
+
+**83.** But in the controversy concerning calling, let it retain its right safe and entire in such a way that it does not approve unlawful methods of calling ministers, under whatever name they appear. Nevertheless, let it meanwhile await an orderly adjudication patiently, which the Lord can give in his own time, who permits many evils that all work together for good to those who love God. [Romans 8.]
+
+**84.** Thus it will be possible to enjoy a measure of peace and tranquility and, with conscience unharmed, to avert many evils or at least mitigate them.
+
+<!-- Source: canvas 465, printed p. 441 -->
+
+# Disputation XXIX: On the Right of Calling Ministers of the Church
+
+1580\. Respondent: Master Moses Pflacher of Kaufbeuren.
+
+## Question
+
+Since at this time the matter is disputed, and many raise the question to whom the right of calling ministers of the Church belongs, it seems worthwhile to inquire what must be known about it.
+
+## Theses
+
+**1.** Now it is undoubted and placed beyond all controversy that this right belongs properly and principally to God, the Author, Preserver, and Governor of the ecclesiastical ministry. [Jeremiah 23; Matthew 9; John 20; 1 Corinthians 12; Ephesians 4.]
+
+**2.** God always exercises this right of his in the Church, but not in the same manner or in an identical way.
+
+**3.** For he himself sends some without the intervening person of a man; but others he calls through men as intermediaries to whom this has been entrusted by God.
+
+**4.** Therefore no one ought or is able to be elected and called by himself.
+
+**5.** For no man takes this honor to himself, but he who is called by God, as Aaron was; as Christ was, who did not glorify himself to become high priest, etc. [Hebrews 5.]
+
+**6.** But whoever appropriates the honor of the ecclesiastical ministry to himself according to his own pleasure, without any calling made by another rather than himself, is carried along by no less audacity and rashness than if someone were to appoint himself a civil magistrate by his own will—or rather, his whim.
+
+**7.** For just as this could not be attempted in any city or province without tumult and sedition, indeed the crime of treason, so neither can the former be done in the Church, God's house and the city of the Lord of hosts, without the utmost *ataxia*, disorder, and the gravest stain of sacrilege. [Hebrews 3; Psalm 48.]
+
+**8.** Lest they should be suspected and hated on this account, God's holy men always solemnly testified concerning their calling, saying: “The word of the LORD came unto me,” etc.; “Paul, a servant of Jesus Christ, called to be an apostle”; “Peter, an apostle of Jesus Christ”; “James, a servant of God and of our Lord Jesus Christ”; “There was a man sent from God, whose name was John,” etc. Nor did any of them ever hold or exercise the public office of teaching by calling himself. [Jeremiah 2; Ezekiel 1; Hosea 1; Romans 1; 1 Peter 1; James 1; John 1.]
