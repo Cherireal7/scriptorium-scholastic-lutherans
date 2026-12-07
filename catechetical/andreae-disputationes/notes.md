@@ -99,3 +99,8 @@ XXX49 theses471–475 complete first draft, sequence verified. XXX23/33 source A
 XXXI74 propositions475–483 complete first draft, sequence verified. XXXI29 compressed dative flagged;36 unusual wisdom saying retained;41 Augustine reference provisional;66 source double negative negant/nullam preserved and flagged;72/73 misplaced Luke17/Genesis22 retained. XXXII heading/preface/1–12 drafted483–484; NEXT13 at485. XXXII3 printsibidforMark16;10 source kingdomofheaven/again retained. All audits pending.
 
 XXXII90 theses483–493 complete first draft, sequence verified. XXXII28 sourceRom5/Ps115 retained;33 argumentum renderedtestimony;all repeated polemics retained. XXXIII heading/1–6 drafted493; NEXT7 at494. XXXIII6 composite institution quotation retained;4 Irenaeus citation requires audit. All audits pending.
+
+
+### Checkpoint: Supper disputations XXXIII–XXXIV
+
+XXXIII complete through thesis 97 (canvases 493–502); XXXIV complete, all 29 propositions (503–505). Both remain first drafts pending source audit. XXXIII preserves all polemics and repeated exhortations; XXXIV respondent expansion and the parenthetical Gratias in thesis 25 remain explicitly provisional. Next: XXXV, canvas 506.

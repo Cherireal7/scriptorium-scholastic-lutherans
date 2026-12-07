@@ -8364,3 +8364,261 @@ Since it has been discovered that very many labor under the error of thinking th
 **5.** These are sacramentally joined by the Lord's Word, according to that saying of the apostle: “The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?” [1 Corinthians 10.]
 
 **6.** The blessing is that which the same apostle recites to the Corinthians: “I have received of the Lord,” he says, “that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread: and when he had given thanks, he brake it, gave it to his disciples, and said, Take, eat: this is my body, which is broken for you,” etc. [1 Corinthians 11.]
+
+<!-- Source: canvas 494, printed p. 470 -->
+
+**7.** Therefore, when the blessing by which Christ blessed and consecrated bread and wine is recited by ministers, we are all recalled to Christ's original institution, so that we may know that by divine institution, not by human will or power, we have truly present in this sacred banquet what neither human sense nor reason perceives.
+
+**8.** Hence it is evident that the unity of faith is by no means violated by differing customs of churches: some customarily consecrate as often as wine is poured into the cup, while others are content with one solemn recitation of the consecration in a language known to the people, so that all communicants may understand that what is distributed is not ordinary bread, but bread consecrated by the Lord's Word, and therefore with it Christ's true body.
+
+**9.** For man does not make the sacrament; Christ's institution does. His Word is perpetually effectual; since through it what did not exist began to exist, how much more can things which existed continue to exist and be changed into something else, so that what was bread before consecration is now Christ's body after consecration. [Ambrose, On the Sacraments.]
+
+**10.** But when ecclesiastical writers say that bread is changed into Christ's body, this must be understood soberly.
+
+**11.** For neither the nature of the sacraments nor the purity of our faith can allow the substance of bread and wine to pass into the substance of Christ's body and blood.
+
+**12.** For that the substance of bread remains is openly confirmed by the apostle's testimony, who expressly says: “As often as ye eat of that bread,” etc.
+
+**13.** And that this is not attributed to bread in name alone is confirmed by its proper property, when he says: “The bread which we break.” For it is bread that is broken, something attributed to Christ's body in no way in itself, but because of the bread with which the sacramental union has been made.
+
+**14.** Therefore we affirm the true presence of Christ's body and his blood, which rests upon Christ's institution alone.
+
+**15.** But as regards the customary terms “substantially,” “really,” “corporeally,” “essentially,” and “naturally,” which ecclesiastical writers both ancient and recent have used, we do not employ them in the sense in which those inexperienced in these disputes, or slanderers, understand them.
+
+**16.** For by these terms we do not express the mode of Christ's body insofar as it is a body, by which it is circumscribed and, to use Augustine's words, is in heaven according to the mode of a true body, which, when he walked on earth, was circumscribed by physical place.
+
+<!-- Source: canvas 495, printed p. 471 -->
+
+**17.** Rather, by these terms we explain the truth of the mystery against the error of those who in its place thrust upon God's Church bare signs merely signifying Christ's body and blood.
+
+**18.** Contradicting their opinion, we firmly believe that what is distributed is not bare bread which is a symbol, sign, or figure of Christ's body really absent in every way, but that what Christ's words promise is truly and in reality bestowed.
+
+**19.** But when we say “absent in every way,” we rebuke the error of those who, understanding only one mode of the presence of Christ's body, namely that physical and local mode defined by its dimensions—which we too always deny—contend that it is really present in no other way, although the Son of God has very many modes by which he can be present with his body.
+
+**20.** Nor do we encourage the human license by which some attempt to thrust upon us the power of that body in place of the body itself.
+
+**21.** Rather, we remain with Christ's most simple words in simple faith. He said: “This is my body, which is given for you”; he did not say: “This is the power of my body.” “This is my blood of the new testament, which is shed for you,” not “the power of my blood.”
+
+**22.** But we neither understand nor define the mode of the presence of Christ's body by the property of its essence insofar as it is a body, which is local and defined by its dimensions of length, breadth, and depth—namely a local and physical presence—but insofar as it is Christ's body and his flesh has become the Son of God's own. From this it has that by which it differs from the bodies of all the saints.
+
+**23.** For flesh is one thing; Christ's flesh another. Flesh profits nothing; but Christ's flesh is truly food, and his blood truly drink, bestowing life in those incorporated into Christ. [John 6.]
+
+**24.** Its manner of giving life is not only that Christ, having suffered for us in the flesh, freed us from sin and death and restored us to life, but also that, now exalted according to that flesh to the right hand of God's power and majesty, he is present and works life in us through it.
+
+**25.** For to give life belongs to God alone. Christ's flesh has become a participant in his majesty not in words alone, but truly and really, so that Christ's flesh not only lives, like the flesh of other saints, but also really gives life. Thus it is the food of life which is really distributed in this mystery.
+
+**26.** Therefore, just as animate bodies differ from inanimate bodies <!-- Source: canvas 496, printed p. 472 --> not with respect to body, but because of the soul, whence they are called animate, and have properties different from those of inanimate bodies, so also Christ's deified body, to speak with Nazianzen, differs from the animate bodies of all the saints, and has properties far different from those of the saints' bodies.
+
+**27.** For Christ's body, or his entire human nature, has become the life-giving God's own, assumed into one person by the Son of God and truly and really exalted to the right hand of God's power, omnipotence, and majesty. Hence it has become life-giving and possesses the majesty of omnipresence, which the flesh of no holy man possesses.
+
+**28.** Therefore all the things attributed to Christ's body above the nature and property of a body are attributed to it not insofar as it is a body, but insofar as it is the Son of God's body, *kat' allo*, as the ancients said, that is, because of the divinity.
+
+**29.** Yet this is by no means in the sense customarily employed by the Zwinglians and their followers, both open and secret, who attribute this whole matter to the divinity in such a way that Christ's flesh has nothing really in common with it.
+
+**30.** For the properties of the divine majesty are not attributed to Christ's body in such a way that Christ's flesh or humanity has them in common with the divinity only verbally and not at all really.
+
+**31.** For although the human nature cannot be constituted the subject of the divine properties, in which respect it is not capable of them, nevertheless, since it has the Logos personally united to itself, it also has the whole fullness of divinity communicated to itself, as the apostle testifies: “In him dwelleth all the fulness of the Godhead bodily,” that is, as in his own body. [Colossians 2.]
+
+**32.** Hence it follows that not merely the Logos, or the divinity alone, is present and works all things, but Christ, the Son of God and of man, because he does all things with the assumed humanity and through it, and nothing without it.
+
+**33.** Whoever firmly believes this will not anxiously struggle in the mysteries of the sacraments according to the little measure of his reason. But because the mystery of the union is incomprehensible to human understanding, in the obedience of faith he will subject reason and the senses to the Lord's Word.
+
+**34.** But whoever does not believe this and stubbornly contradicts this majesty of the Son of Man not only is ignorant of the true nature of the sacraments, but dissolves and denies Jesus Christ and utterly strips Mary's Son of the majesty and fullness of all divinity.
+
+<!-- Source: canvas 497, printed p. 473 -->
+
+**35.** For whatever is attributed to Christ according to his human nature above the common condition of the other saints is all on account of the mystery of the union, by which the human nature has truly and really come into *koinōnia*, participation, in the whole divine majesty and all its power.
+
+**36.** Hence Jesus Christ's blood cleanses us from every sin; hence his flesh is truly food; hence his blood is truly drink; hence the truth of his promises: “I am with you unto the end of the world.” [1 John 1; John 6; Matthew 2.]
+
+**37.** This alone brings it about that, without ascending and descending from heaven, he can present himself to us in the Word and sacraments according to the words of promise and institution.
+
+**38.** Yet all these things can in no way truly be attributed to St. Peter or any of the saints, in whom God truly dwells.
+
+**39.** Hence it is clearer than the noonday light that the faith either of the recipient or of the distributor contributes nothing to this sacramental presence of Christ's body.
+
+**40.** For whether a person believes or does not believe, the truth of Christ's promise stands, who cannot deny himself even if we have denied him, since, as the apostle affirms, our unbelief does not make God's faithfulness void. Rather, let God be true, but every man a liar. [2 Timothy 2; Romans 3; Psalms 52, 115.]
+
+**41.** Therefore Christ is sacramentally present with his body and blood in the lawful use of the Supper, even if not only the minister but also very many communicants are unbelievers.
+
+**42.** For just as the substance of the sacraments does not depend upon the minister's worthiness, so neither does the recipients' unbelief detract anything from it.
+
+**43.** And it is exceedingly ridiculous that some affirm that Christ's body is offered to the ungodly, but that they receive nothing but bread because their unbelief stands in the way.
+
+**44.** As though Christ were present only until the consecrated bread is brought to the mouth of the ungodly, from which, on account of their impurity, he again withdraws into heaven or vanishes!
+
+**45.** By this error they will foster perpetual doubt in the minds of the godly concerning Christ's presence in the Eucharist, so that they can never be certain when Christ's body is present and distributed, since being handled by impure hands is as displeasing to him as being received by an impure mouth. For the hearers can never be certainly assured concerning the faith of the minister, who may be a hypocrite.
+
+**46.** Since these things are most absurd, it is certain that the sacramental presence of Christ's body <!-- Source: canvas 498, printed p. 474 --> must be defined by the Word of its Institutor alone, but in no way by the faith of the recipient or distributor.
+
+**47.** Nor is it an obstacle that faith is correlated to the promise.
+
+**48.** For when faith ceases or is absent, only the use or fruit of the promise ceases with respect to the recipient, because he does not become a partaker of it.
+
+**49.** But the promise remains perpetually consistent with itself, because Christ said: “Take, eat: this is my body.” This it also truly is, whether a person believes or does not believe.
+
+**50.** But when it is said that the sacraments are valid only in their use, and that outside their use nothing has the character of a sacrament, the *homōnymia*, ambiguity, of the word “use” must be carefully noted.
+
+**51.** For sometimes “use” signifies the fruit, but at other times the action instituted by Christ.
+
+**52.** Therefore when we speak of use, we do not understand the fruit, or even the action insofar as it has the fruit joined to it, which belongs only to the faithful. Rather, we speak of the outward action by which Christ's sacrament is handled by ministers' hands according to his institution and received by the mouth; bread and wine are blessed by Christ's Word, distributed, and received; the Lord's death is proclaimed. These things belong to the substance of this sacrament, and they can be done not only by the godly and faithful, but also by ungodly and unbelieving hypocrites.
+
+**53.** If this use is maintained and Christ's institution is not violated, Christ is present in this action according to his promise, truly, not symbolically, not figuratively or significatively, but most truly and most immediately present.
+
+**54.** Yet the ungodly are not therefore made alive if they truly and really receive Christ's body and blood, the life-giving food and drink.
+
+**55.** For Christ is present to the ungodly not as Savior, whom only the faithful who live by faith possess, but as a severe Judge. He is as present and effectual in exercising his judgment in the spirit and inward parts of the ungodly as he is present and effectual in working consolation, life, and salvation in the spirit and inward parts of the godly and faithful, according to that saying of the apostle: “He that eateth and drinketh unworthily, eateth and drinketh judgment to himself, not discerning the Lord's body.” [1 Corinthians 11.]
+
+**56.** But it is a pernicious error, to be expelled from God's Church, that some perversely number even the faithful among the unworthy, who, according to their opinion, have not in every respect suitably prepared themselves for this sacred banquet.
+
+**57.** For the perpetual and undoubted rule is that no faithful person, <!-- Source: canvas 499, printed p. 475 --> as long as he is faithful and retains true faith, can eat and drink unto judgment.
+
+**58.** For the just shall live by faith, and he who believes is not judged. This is said not only of those who have strong faith, but also of those who have the weakest faith, according to that saying: “My strength is made perfect in weakness.” [Habakkuk 2; John 3.]
+
+**59.** And this is so true that we do not hesitate to affirm that he who can recite the Lord's Prayer with true faith is also a most worthy guest in this sacred mystery. [2 Corinthians 12.]
+
+**60.** But that faith, whether strong or weak, cannot coexist with mortal sin, that is, with the intention of sinning.
+
+**61.** For those in whom sin reigns have cast off faith and the Holy Spirit.
+
+**62.** But those who have living faith also retain the intention of living rightly and godly.
+
+**63.** Therefore unbelievers alone are unworthy guests in this sacred banquet, who carry away death and horrible judgment in place of life and consolation.
+
+**64.** Hence it is evident that the opinion of those who invent a third kind of people between believers and unbelievers tastes of papal dregs, contrary to the clearest testimonies of Holy Scripture, lest they be compelled to confess the truth: that even the ungodly and unbelievers, who alone are unworthy, receive Christ's body and blood in the use of the Eucharist.
+
+**65.** Nevertheless we customarily call them believers because they have, as it is called, faith in the sacrament, so that they believe these things were truly said and instituted by Christ; the Devil also believes this firmly, indeed far more firmly than they do.
+
+**66.** Therefore the firm, immovable, and undoubted truth stands: in the lawful use of the Supper defined above, Christ's body and blood are truly, substantially, and really present, without regard to the faith or unbelief of distributors or recipients. This is through the power of Christ's omnipotent Word, who spoke and things were made: for the godly, unto the confirmation of faith, life, and consolation; but for the ungodly, unto judgment. One and the same Christ is Savior and most mighty Judge, to whom the Father has given all judgment because he is the Son of Man. [John 5.]
+
+**67.** Therefore, first of all, we condemn papal transubstantiation, by which they taught that the substance of bread and wine passes into Christ's body and blood. By this error one substantial part of the sacrament, namely the matter or earthly thing, is removed, contrary to Irenaeus's clear testimony.
+
+**68.** We also condemn the heresy of those who miserably tear apart Christ's words <!-- Source: canvas 500, printed p. 476 --> and thrust upon God's Church “signifies” in place of “is,” and in place of “body” a figure or sign of Christ's absent body.
+
+**69.** For although the ecclesiastical teachers have sometimes spoken thus—that Christ's body is signified by the bread of the Eucharist; likewise, that the bread and wine are signs, figures, and antitypes of Christ's body and blood—yet by these very expressions they intended not to remove the presence of Christ's body in the Supper, but godly to distinguish between the sign and the thing signified.
+
+**70.** We also condemn the heresy of those who command us, in the use of this Supper, not to look toward the consecrated bread, but by our faith to ascend into a most remote place of heaven, so that, seeking Christ there, we may enjoy him.
+
+**71.** For our faith is commanded not to seek Christ's body in some place of heaven, but to behold the promise of the Son of God, which leads us to the consecrated bread and the blessed cup. “Take, eat,” says Christ, “this is my body. Take, drink: this is my blood of the new testament.”
+
+**72.** And when St. Paul admonishes us to seek those things which are above, where Christ is, he immediately adds: “sitting on the right hand of God,” which is circumscribed by no place.
+
+**73.** Nor does faith make Christ's body sacramentally present, but Christ's omnipotent word of institution.
+
+**74.** And although promise and faith are subordinate to one another, yet they necessarily concur not in the use, but only in the salutary use, of the things promised and imparted.
+
+**75.** For God's promise retains its truth even if men's faith does not accompany it.
+
+**76.** But faith is necessary if the thing imparted is to be salutary to us. When received without faith, it is not idle even in the ungodly, but active, executing a most efficacious judgment upon the wicked.
+
+**77.** The dullness and ignorance of those must also be instructed and corrected who perversely suppose that the majesty of the Son of Man, into which Christ's flesh has truly and really been exalted through the union, at the right hand of God's power and majesty, has nothing to do with the matter of the Supper.
+
+**78.** For although they act godly and holily in this, that, clinging with firm faith to the words of institution, they doubt nothing concerning the truth of Christ's promise,
+
+**79.** yet they ought to notice Satan's deceit and fraud, lest he circumvent them by indirect paths.
+
+**80.** For whoever allows himself to be persuaded that Christ's flesh has not only not been exalted to the majesty <!-- Source: canvas 501, printed p. 477 --> of God's omnipresence, but cannot even be exalted to it, has by this very fact already been drawn away, even without knowing it, from the simplicity of his faith in the mystery of the Lord's Supper.
+
+**81.** For since giving life is a property of Christ's divinity alone, and, according to their opinion, it can in no way be communicated truly and really to his flesh, but only verbally, through a phrase and manner of speaking: how, I ask, can Christ's flesh be life-giving?
+
+**82.** This being granted, how can Christ's flesh be true food, and his blood truly drink, in the use of the Supper?
+
+**83.** From this there is next a very easy descent into the open and manifest error by which it is affirmed that in the Lord's Supper only the divinity, or the Holy Spirit, is present to give life to our hearts, but Christ's flesh and blood in no way; to these the omnipotent power of giving life, which is proper to God alone, cannot in any way be communicated.
+
+**84.** Therefore, when the reality of the sacrament, which is defined by Christ's body and blood, has been removed, there remains a bare sign, figure, and symbol of Christ's body, which is absent in every way.
+
+**85.** Therefore, just as we agree with all those who retain their hearers in the simplicity of faith and do not dispute subtly concerning this matter, so we openly confess that we disagree with all those who, asserting that the doctrine concerning the majesty of the Son of Man at the right hand of God's power and majesty is wholly foreign to this subject, not only remove it from the Lord's Supper, but also sharply attack it.
+
+**86.** For from this majesty of Christ's flesh the holy fathers described both the substance and the salutary use of the Lord's Supper in such a way that they affirmed Christ's flesh to be life-giving food from no other source than the mystery of the personal union. Through this, the flesh of Christ alone, and of no other saint, has really been exalted into that majesty. [The two hundred fathers of the Council of Ephesus.]
+
+**87.** We also condemn the opinion of those who contend that only the godly and believers receive Christ's body and his blood in the Holy Supper, but that the ungodly receive only bread and wine.
+
+**88.** We also condemn the error of those who contend that the godly and those who truly believe in Christ can eat the Eucharist unto judgment because, according to their opinion, they have not in all respects prepared themselves worthily.
+
+**89.** For worthy preparation, and indeed the entire worthiness of the guests, <!-- Source: canvas 502, printed p. 478 --> consists in Christ's merit. He makes his guests worthy by the merit of his flesh and blood, that is, by his passion and death. Absolutely no confidence in our own worthiness ought to be added to this worthiness, but it must be removed as far as possible from it.
+
+**90.** Therefore we certainly maintain that those are truly worthy guests, and indeed most welcome to Christ, who, recognizing and lamenting their utter unworthiness, can pray from true faith, “Forgive us our debts,” and have the good intention of henceforth ordering their life according to God's commandments.
+
+**91.** And the greater the infirmities they feel in themselves, and the more sharply they feel the struggle of the flesh against the spirit, with so much greater desire and eagerness of mind do they approach this sacred banquet, so that, taking up the arms of the strong man, they may be able to resist the enemy of their salvation.
+
+**92.** For Christ instituted this sacred banquet especially for those who hunger and thirst after righteousness, that he might remedy the weakness of their faith and confirm their holy intention within them.
+
+**93.** The godly experience its power in this: when they abstain for a long time from this sacred banquet, they also perceive that the firmness of faith, the fire of charity, the strength of patience, and the grace of prayer gradually fail and grow slack. These are strengthened in them through the use of this sacrament.
+
+**94.** Therefore all true Christians ought diligently to endeavor, as far as possible, to approach the Lord's Supper very frequently. In it Christ, truly present, will also truly accomplish in our hearts what he pledges in his most sweet promise, so that, strengthened in true faith, charity, hope, patience, invocation of God, and other virtues, each performing the works of his calling with the greatest eagerness of mind, they may always await his coming with godly and holy desire.
+
+**95.** But let them diligently beware of sharing in the sacrilege by which the use of the cup is taken away from the laity and the Lord's Supper is presented mutilated.
+
+**96.** To this has been added the horrible profanation by which the sacrament instituted by Christ has been changed into a propitiatory sacrifice for the sins of the living and the dead.
+
+**97.** Since these matters were treated a few weeks ago in particular disputations, we do not wish to repeat them here to the point of weariness.
+
+# Disputation XXXIV: Another Disputation on the Sacrament of the Eucharist
+
+<!-- Source: canvas 503, printed p. 479 -->
+
+1565\. Respondent: M. Ludwig Manter, of Besigheim.[^xxxiv-respondent]
+
+[^xxxiv-respondent]: The marginal identification is abbreviated “M. Ludi Manter. Besecan.” The expansion of the personal and geographical names remains provisional pending collation.
+
+## Proposition I
+
+**1.** The distinction between the sacraments of the Old and New Testaments consists chiefly in this: those signified Christ who was to come, whereas these impart him present.
+
+**2.** But new sacraments are not to be introduced into the Church by human authority. Rather, those handed down by the Word of the Lord are reverently to be preserved.
+
+**3.** Although the word “sacrament” extends very widely, designating many mysteries of the kingdom of heaven, yet properly it embraces only those ceremonies by which the promise of grace concerning the forgiveness of sins is sealed.
+
+**4.** For this reason we say that there are only two sacraments of the New Testament, Baptism and the Eucharist. We shall dispute concerning Baptism and the remaining sacraments improperly so called in their own time; now concerning the Lord's Supper.
+
+**5.** The Eucharist is a sacrament instituted by Christ, in which, to confirm faith in God, increase love of the neighbor, and thus strengthen zeal for all godliness and uprightness, Christ's true body and true blood are distributed to the recipients with the bread and wine of blessing.
+
+**6.** Therefore, in the first place, we condemn transubstantiation as foreign to the nature of the sacraments and to the Christian faith.
+
+**7.** But we assert a presence of Christ's body which neither removes the truth of Christ's body nor thrusts empty symbols of the sacrament upon the Church.
+
+**8.** For this reason we remove local enclosure, as well as transubstantiation, from this mystery.
+
+**9.** But the presence of Christ's body and blood is not merely symbolic, figured, or signified, but true and substantial, that is, subsistential. By it, on account of the union with the Word, Christ is truly present in his body and blood, and not only in his Spirit or divinity, as some falsely suppose.
+
+**10.** Although the sacramental presence and distribution of Christ's body and blood occur on account of the institution and by its power, and not by a magical <!-- Source: canvas 504, printed p. 480 --> incantation, yet the consecration or blessing of the ministry is not superfluous, by which the Church is reminded of the first institution. Therefore it must never be omitted; through it the bread and wine are truly consecrated into the sacrament of Christ's body and blood.
+
+**11.** The sacrilege by which the use of the cup has been taken away from the laity for frivolous reasons conflicts with this institution.
+
+**12.** The sacrifice of the Mass, which the papists have offered for the living and the departed contrary to the Savior's will, also conflicts with Christ's institution.
+
+**13.** For from the foundation of the world there is only one propitiatory sacrifice for the sins of the living and the dead, namely Christ's passion and death upon the cross. The sacrament of his body and blood was instituted in remembrance of this.
+
+**14.** But we acknowledge a eucharistic sacrifice, without which the Lord's Supper cannot rightly be celebrated. In it the godly and faithful offer to God, before communion, an afflicted spirit and a heart contrite and humbled by true repentance, and after communion, with a thankful mind, themselves as a living and reasonable sacrifice.
+
+**15.** The papal adoration of the sacrament is also idolatry. For true worshipers shall worship God, not in this or that, but in spirit and truth.
+
+**16.** Meanwhile we strictly require adoration, which is the highest reverence, with which we handle and celebrate so great a sacred mystery of God, not merely with inward godliness and faith, but also with outward gestures. In it Christ himself, the host, food, and drink, is truly present in his body and blood.
+
+**17.** Just as carrying the sacrament about is novel in the Church, so it is also full of superstition and ungodliness, conflicting with Christ's institution, and to be shunned by all Christ's faithful as a horrible profanation of the Lord's Supper.
+
+**18.** Those who remove the true presence of Christ's body and blood from the Supper, and command us to ascend by faith into a place of heaven in which Christ sits, stands, or walks according to his humanity, have not yet known Christ in his cradle.
+
+**19.** For he has from the union with the Word, which took place in his mother's womb, not only the ability to be present, but also that he is truly present in the Supper with his body and blood.
+
+**20.** But the Word, the symbols, and the particular grace by which he is food and drink in the Lord's Supper instituted by himself distinguish this presence, which we call sacramental, <!-- Source: canvas 505, printed p. 481 --> from that general presence by which he is present everywhere to the whole Church, even outside the sacrament.
+
+**21.** The banquet of the Anabaptists is profane, since in the distribution of bread and wine they acknowledge neither a presence nor a distribution of Christ's body and blood.
+
+**22.** There is also a great distinction between the eating of Christ's flesh described in John, chapter 6, and that which takes place in the sacrament of the Eucharist, although it is a communion of one and the same body and blood of Christ.
+
+**23.** For the former takes place by faith alone, even outside the use of the Supper; but the latter only in the use of this sacrament, and not always by faith, yet truly in the sacrament.
+
+**24.** Hence the Apostle declares that communion is received unto judgment by profane men who lack true faith. Through it even unworthy and ungodly hypocrites partake of Christ's body and blood.
+
+**25.** Among all profaners of the Lord's Supper, the worst are those who preach about a certain “giving of thanks” and do not use the Lord's Supper at all, contrary to Christ's express and most strict command, falsely persuaded that they nevertheless enjoy Christ outside the Supper. To them that saying of Augustine truly applies: despisers of the sacraments are also deprived of the grace of the sacraments.[^xxxiv-25]
+
+[^xxxiv-25]: The source places the Latin word “Gratias” in parentheses. Its precise polemical referent requires verification; the wording has not been expanded into an identification of a particular group.
+
+**26.** Among the truly godly the use of the Lord's Supper ought to be frequent, both because of Christ's command and because of our necessity and weakness. Through this we perceive that faith in God, love toward the neighbor, patience in adversity, and zeal for living rightly and holily grow considerably slack in us unless we often use this medicine to confirm godliness.
+
+**27.** Although it would be useful to observe a stricter form of discipline, nevertheless let no one exclude himself from the use of the Supper on account of the wickedness of certain people.
+
+**28.** For it is sufficient that, according to the Apostle's admonition, each examine himself, not others whom he cannot, by reason of his calling, correct and make better.
+
+**29.** And those who approach unworthily, without true repentance, and do not discern the Lord's body, eat judgment to themselves, not to the godly.
