@@ -337,7 +337,7 @@ Dr Paul Eber, of blessed memory, and I, appointed as secretaries of the colloquy
 
 **25.** Irenaeus also confirms this, writing as follows: “When they are refuted from the Scriptures, they turn to accusing the Scriptures themselves, as though they were not sound, nor possessed authority, and because they were expressed in various ways, and because the truth could not be found from them.” (Book 3, chapter 2.)
 
-**26.** To vindicate Scripture from this reproach against heretics attempting to weaken its authority, faithful teachers appealed to the first churches, planted either by the apostles themselves or by apostolic men. These are all, as Tertullian says, “first and all apostolic, since all approve their unity.” In them was found the same doctrine that the writings of the evangelists and apostles contained. (*On Prescription*.)
+**26.** To vindicate Scripture from this reproach against heretics attempting to weaken its authority, faithful teachers appealed to the first churches, planted either by the apostles themselves or by apostolic men. These are all, as Tertullian says, “first and all apostolic, since all demonstrate their unity.” In them was found the same doctrine that the writings of the evangelists and apostles contained. (*On Prescription*.)
 
 **27.** Thus, when the truth and authority of the Scriptures had been sufficiently established against the heretics by the testimony of those churches <!-- source: SBB PPN766549208, canvas 30, printed p.6 --> which faithfully preserved and guarded the same doctrine, handed down without writing as though from hand to hand, it was placed beyond all controversy in the true and apostolic Church of God that “every doctrine agreeing with those apostolic churches, the mother churches and sources of the faith, must be accounted true.” (Tertullian’s words, in the same place.)
 
@@ -375,7 +375,7 @@ Dr Paul Eber, of blessed memory, and I, appointed as secretaries of the colloquy
 
 **43.** This complaint is not new, nor did it first arise among the papal party: that Christ did not reveal everything to the apostles, but reserved for the Holy Spirit many things unknown to the apostles, to be revealed to the Church of God in the course of time.
 
-**44.** Indeed, this same claim was made by far older heretics, of whom Tertullian testifies: “They are accustomed to say that the apostles did not know everything, driven by the same madness with which they reverse themselves and say that the apostles indeed knew everything but did not deliver everything to everyone. In both cases they subject Christ to reproach, as though he sent forth apostles who were either insufficiently instructed or insufficiently sincere. For who of sound mind could believe that those whom the Lord appointed as teachers were ignorant of anything, when he kept them inseparable from him in companionship, discipleship, and daily life, explained every obscurity to them privately, and told them that it had been given to them to know the mysteries,” etc. A little later: “What did he wish those to remain ignorant of, to whom he even displayed his glory? He certainly said at one time, ‘I have yet many things to say unto you, but ye cannot bear them now.’ Yet by adding, ‘Howbeit when he, the Spirit of truth, is come, he will guide you into all truth,’ he showed that they were ignorant of nothing,” etc. (*On the Prescription of Heretics*; John 16:12–13.)
+**44.** Indeed, the heretics uttered the same claim in a far more abominable form, concerning which Tertullian testifies: “They are accustomed to say that the apostles did not know everything, driven by the same madness with which they reverse themselves and say that the apostles indeed knew everything but did not deliver everything to everyone. In both cases they subject Christ to reproach, as though he sent forth apostles who were either insufficiently instructed or insufficiently sincere. For who of sound mind could believe that those whom the Lord appointed as teachers were ignorant of anything, when he kept them inseparable from him in companionship, discipleship, and daily life, explained every obscurity to them privately, and told them that it had been given to them to know the mysteries,” etc. A little later: “What did he wish those to remain ignorant of, to whom he even displayed his glory? He certainly said at one time, ‘I have yet many things to say unto you, but ye cannot bear them now.’ Yet by adding, ‘Howbeit when he, the Spirit of truth, is come, he will guide you into all truth,’ he showed that they were ignorant of nothing,” etc. (*On the Prescription of Heretics*; John 16:12–13.)
 
 **45.** There are, however, clear testimonies which manifestly refute this false opinion of the heretics and papists:
 
@@ -407,11 +407,11 @@ Cyril: “It is necessary for us to follow the divine Scriptures, and to depart 
 
 > “Thy word is a lamp unto my feet, and a light unto my path.” (Ps. 119:105.)
 >
-> “The commandment of the LORD is pure, enlightening the eyes.” (Ps. 19:8.)
+> “The commandment of the LORD is pure, enlightening the eyes.” (Ps. 19:8.)[^i-psalm49]
 >
 > “We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts.” (2 Pet. 1:19.)
 
-**50.** All the Fathers of the purer primitive Church testify to the same thing with one voice. Among them Lactantius readily holds the foremost place, whose words are these: “Could not God, the maker of mind, voice, and tongue, speak clearly? Rather, in his highest providence he willed that divine things should be free of ornament, so that all might understand what he himself spoke to all.”
+**50.** All the Fathers of the purer primitive Church testify to the same thing with one voice. Among them Lactantius readily holds the foremost place, whose words are these: “Could not God, the maker of mind, voice, and tongue, speak eloquently? Rather, in his highest providence he willed that divine things should be free of ornament, so that all might understand what he himself spoke to all.”
 
 Chrysostom: “All things are clear and plain from the Holy Scriptures. Whatever things are necessary are manifest.” (On 2 Thessalonians 3.)
 
@@ -481,7 +481,9 @@ Finally, in all disputations, readings, sermons, and expositions, they call ever
 [^i-noah]: 2 Peter 2:5; Andreae’s margin gives the chapter only.
 [^i-sam]: The print reads “1 Sam. 30.” The reference appears problematic; it is retained here rather than silently corrected. Compare the laying up of a book before the Lord in 1 Samuel 10:25.
 [^i-pillar]: 1 Timothy 3:15. The source’s marginal citation reads “2 Tim. 2”; this does not match the quoted phrase.
-[^i-canon]: The first translation preserves Andreae’s grouping and wording here, including his reference to apostolic names; it does not impose a modern classification of disputed and apocryphal books.
+[^i-psalm49]: The source repeats Psalm 119 in the margin; this second quotation is Psalm 19:8.
+
+[^i-canon]: The translation preserves Andreae’s grouping and wording here, including his reference to apostolic names; it does not impose a modern classification of disputed and apocryphal books.
 [^i-chrys]: The attributions and abbreviated locations follow Andreae. Attribution of individual passages to Chrysostom requires checking against editions, particularly the commentary on Matthew.
 [^i-amph]: “Areopagites” and “Amphictyons” invoke ancient Greek judicial and council institutions as polemical names for the assembled council fathers.
 [^i-analogy]: Romans 12:6. KJV: “whether prophecy, let us prophesy according to the proportion of faith.” Andreae’s formulation is rendered directly because the expression *analogia fidei* is itself the subject of his argument.
@@ -551,7 +553,7 @@ Since from the apostles’ times onward various heresies and disputes have troub
 
 **23.** For this honour is attributed to the canonical Scriptures: that they continually teach things true and consistent.
 
-**24.** They did not admit into this canon the Fathers who were interpreters of Holy Scripture, so that what is written might stand: “Let God be true, but every man a liar.” (Rom. 3:4.)
+**24.** The Fathers who were interpreters of Holy Scripture were not admitted into this canon, so that what is written might stand: “Let God be true, but every man a liar.” (Rom. 3:4.)
 
 **25.** Hence St Augustine: “Let no one hereafter ask me for my opinion; rather let us hear the oracles, and submit our little reasonings to the divine utterances.” (*On the Morals of the Catholic Church*, book 1, chapter 7.)
 
@@ -573,11 +575,13 @@ Therefore, if an angel from heaven were to preach another gospel, he would be ca
 
 **32.** “Therefore let us no longer,” says Chrysostom, “hold to the opinions of the many, but examine the things themselves. How is it not absurd, in matters of money, not to trust others but to count and reckon it ourselves, while in greater matters we simply follow the judgment of others? Especially since we have a most exact balance, measure, and rule: I mean the declaration of the divine laws. Therefore,” says Chrysostom, “I beseech and implore you all to leave aside what this person or that thinks. Concerning these matters, seek all these things from the Scriptures; and learning the true riches, let us pursue them, so that we may obtain eternal blessings.” (Homily 13 on 2 Corinthians.)
 
-**33.** Although the holy Fathers laboured with pious and untiring diligence in interpreting Holy Scripture, they nevertheless acknowledge their own errors. This is why we cannot safely follow in their footsteps in everything. “I cannot and ought not deny,” says St Augustine, “that, just as among my predecessors, so in so many little works of mine there are many things which may be censured with just judgment and without any rashness.” (Augustine, to Vincentius, book 2.)
+**33.** Although the holy Fathers laboured with pious and untiring diligence in interpreting Holy Scripture, they nevertheless acknowledge their own errors. This is why we cannot safely follow in their footsteps in everything. “I cannot and ought not deny,” says St Augustine, “that, just as among my predecessors, so in so many little works of mine there are many things which may be censured with just judgment and without any rashness.” (Augustine, to Vincentius, book 2.)[^ii-maioribus]
 
 **34.** Therefore, since the Fathers have their errors, while Scripture is undoubted truth, always and in every respect consistent with itself, we follow the same Augustine, who wrote as follows: “We ought not to regard the discussions of any persons whatsoever, even of catholic and praiseworthy men, as <!-- source: SBB PPN766549208, canvas 43, printed p.19, conclusion of II --> canonical Scriptures, as though we were not permitted—with the honour due to those men preserved—to disapprove or reject something in their writings, if perhaps we find that they thought otherwise than the truth holds, as understood with divine help by others or by ourselves. In reading the writings of others I am such a person as I wish the readers of my own to be.” (In the letter to Fortunatus.)
 
 **35.** Since the papal doctors refuse to admit this sole judge, Holy Scripture, in the examination of their doctrines and sacred rites, we may rightly call them, with Tertullian, “fugitives from the light,” who have no confidence in their cause, which is openly condemned in the Scriptures. We are prepared to demonstrate this in all the disputed articles. (Tertullian, *On the Resurrection of the Flesh*.)
+
+[^ii-maioribus]: The print reads *in ipsis maioribus*, rendered “among my predecessors.” This unusual wording is preserved as printed, rather than silently emended to *in ipsis moribus* (“in my own conduct”).
 
 [^ii-peter]: The source prints “1 Pet. 1.” The language about prophetic inspiration also recalls 2 Peter 1:21. The printed citation has been preserved for review.
 
@@ -5380,7 +5384,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 [^xv-stapulensis]: Andreae prints “Ioannes Stapulensis.” The author's identification and the attribution of the ensuing 1521 quotations require bibliographical verification; the source's name is retained rather than silently replaced.
 
-[^xv-66]: The printed Latin has an awkward double negative, *negant se non nuda signa ... obtrudere*. The translation follows the contrast with the claim to teach a true presence and the explanation in the next proposition; final collation is needed.
+[^xv-66]: The print reads *negant se non nuda signa ... obtrudere*, literally “they deny that they do not thrust mere signs.” That double negative conflicts with the following *sed etiam* (“but also”) claim to teach the true presence. The English construes *non nuda signa ... sed etiam* as the claim being reported, as the next proposition explains; the printed negative discrepancy is recorded here.
 
 <!-- Source: canvas 329, printed p. 305 -->
 
@@ -5696,7 +5700,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 **42.** From this single argument alone it is clear that we invent nothing against the Calvinist teachers, since they themselves openly testify that although Christ's flesh is hypostatically united to the true God, nevertheless it is by no means therefore to be adored with religious worship, nor can it be adored without idolatry. For even if the true God communicated to it his majesty, which is proper to the Godhead, nevertheless because it is not God by nature, that is, is not the divine nature, therefore it must by no means be adored. This must be carefully noted.
 
-**43.** But as regards the minor proposition, when they say, “Christ's flesh is not God,” we oppose to it that saying of Damascene: “The Lord's flesh has been deified, being made at once God and of God, as Gregory, the speaker of divine things, says: of these, the one deifies, while the other has been deified. I would venture to say that what anoints becomes at once God and man, and what is anointed becomes God.” [Damascene, book 3, chapter 17, *On the Orthodox Faith*.][^xvi-43]
+**43.** But as regards the minor proposition, when they say, “Christ's flesh is not God,” we oppose to it that saying of Damascene: “The Lord's flesh has been deified, being at once God and made God, as Gregory, the speaker of divine things, says: of these, the one deifies, while the other has been deified—I would venture to say, *homotheon*, that is, at once God. And that which anoints becomes man, and that which is anointed becomes God.” [Damascene, book 3, chapter 17, *On the Orthodox Faith*.][^xvi-43]
 
 **44.** Nor indeed has the deified flesh therefore been turned away from its own nature, as the same Damascene says, or from its natural properties. [In the same place.]
 
@@ -5728,7 +5732,7 @@ There is a most elegant comparison in Vincent of Lérins. “Let the religion of
 
 [^xvi-39]: The marginal page reference appears as “2. 23.” and is retained pending collation of Daneau's edition.
 
-[^xvi-43]: The printed Latin has the awkward “*simul Deus & Deus facta*.” The English provisionally understands the second occurrence as genitival (“of God”), consistent with the following contrast between what deifies and what is deified. This quotation requires collation with the cited Latin edition.
+[^xvi-43]: The source prints *simul Deus & Deus facta*; both occurrences of *Deus* are nominative, not genitive. Its gloss on Greek *homotheon* is *simul Deum*, rendered closely here; the Greek means “equal to God.” The following clause makes that which anoints the subject of “becomes man.” Compare John of Damascus, *On the Orthodox Faith* 3.17 ([text](https://www.newadvent.org/fathers/33043.htm)). The translation preserves Andreae's wording rather than replacing his quotation with the parallel text.
 
 **58.** “Those who adore or invoke their fellow servants and those who are among their brethren with religious worship are rebuked and condemned by the Holy Spirit himself through the angel. Revelation 19, 22. But Christ, insofar as he is man, is a <!-- Source: canvas 353, printed p. 329 --> fellow servant and one of our brethren, although the firstborn. Therefore Christ, insofar as he is man, must not be adored or invoked.” [Daneau's fourth argument.]
 
@@ -8308,9 +8312,9 @@ Since the other mark of the Church is the lawful use of the sacraments, we must 
 
 **28.** Therefore they also consider it of little or no difference whether a person has been baptized with the Baptism of water or not, provided that he has received the Baptism of the Spirit, which they think has happened to them through enthusiasm.
 
-**29.** Hence, standing as it were midway between the Catholics and Anabaptists, they neither greatly urge the Baptism of infants nor condemn its being conferred, as they themselves say, for the Baptism of the Spirit.[^xxxi-29]
+**29.** Hence, standing as it were midway between the Catholics and Anabaptists, they neither greatly urge infant Baptism nor condemn its being compared, as they themselves say, with the Baptism of the Spirit.[^xxxi-29]
 
-[^xxxi-29]: The compressed ending *Baptismo Spiritus, ut ipsi loquuntur, conferri* is retained closely; the precise force of the dative requires collation.
+[^xxxi-29]: *Conferri* with the dative *Baptismo Spiritus* is rendered “to be compared with the Baptism of the Spirit”; it is not construed as administering one baptism for another.
 
 <!-- Source: canvas 479, printed p. 455 -->
 
@@ -9368,9 +9372,9 @@ A little later, fol. 281B:
 
 ## The Same, Book 10, Chapter 13, p. 501, around Letter B
 
-“The united flesh, made the flesh of the Only-Begotten, has been transferred to the power of life.”[^cyril-unigeniti]
+“The flesh of Life, made the flesh of the Only-Begotten, has been transferred to the power of life.”[^cyril-unigeniti]
 
-[^cyril-unigeniti]: The compressed printed phrase reads “Caro unita, facta unigeniti caro” on provisional collation; the translation of this sentence requires checking at higher magnification before finalization.
+[^cyril-unigeniti]: The source reads *Caro vitae, facta unigeniti caro*: “The flesh of Life, made the flesh of the Only-Begotten.” *Vitae* refers to Life, the divine Word; it is not *unita* (“united”).
 
 ## The Same, Book 11, Chapter 21, p. 552, around Letter B
 
@@ -9824,9 +9828,9 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **30.** For our sorrow, which we conceive from the recognition of sin, does not compensate for the pleasure of sin which men have experienced in their sins; rather, Christ's sorrow does, concerning which it is written: “Surely he hath borne our griefs, and carried our sorrows: he was wounded for our iniquities, and bruised for our offenses.”
 
-**31.** Nor does our shame before the priest in confession cover our <!-- Source: canvas 552, printed p. 528 --> shamelessness, by which we did not fear to sin in God's sight, but Christ's shame does. Concerning this the same prophet says: “He hath no form nor comeliness; we saw him, and there was no appearance; we desired him despised.”[^xxxvii-31]
+**31.** Nor does our shame before the priest in confession cover our <!-- Source: canvas 552, printed p. 528 --> shamelessness, by which we did not fear to sin in God's sight, but Christ's shame does. Concerning this the same prophet says: “He hath no form nor comeliness; we saw him, and there was no appearance; we desired him, despised.”[^xxxvii-31]
 
-[^xxxvii-31]: The source's compressed quotation ends *desideravimus eum despectum*. Its unusual wording is retained provisionally; it requires collation against the Latin biblical version being cited.
+[^xxxvii-31]: The source ends *desideravimus eum despectum*, “we desired him, despised.” This abbreviated form differs from both the KJV and the fuller Vulgate sequence of Isaiah 53:2–3. Its positive *desideravimus* is preserved.
 
 **32.** Nor does our satisfaction imposed by the sacrificing priest, such as fasting, prayer, and almsgiving, satisfy the Father for our sins, but Christ's passion and death do. As it is written: “The Lord hath laid on him all our iniquities. The chastisement of our peace was upon him; and with his stripes we are healed.” Likewise: “He is the propitiation for our sins: and not for ours only, but also for the sins of the whole world.” [Isaiah 53; 1 John 2.]
 
@@ -12166,7 +12170,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **131.** But lest this happen, they diligently endeavor perpetually to follow the Holy Spirit as their leader and not obey the desires and concupiscences of the flesh.
 
-**132.** They are especially stirred by considering the Son of God's greatest benefit: because of the corruption of nature, it was impossible for the law to effect this righteousness in us; but he, having become true man, in men's judgment like sinners yet without sin, as an expiatory sacrifice so delivered us from sin that by his obedience renewed in us through faith he himself supplies in us the most perfect righteousness which the law could require from us.[^romans-synopsis-132]
+**132.** They are especially stirred by considering the Son of God's greatest benefit: because of the corruption of nature, it was impossible for the law to effect this righteousness in us; but he, having become true man, in men's judgment like sinners yet without sin, as an expiatory sacrifice so delivered us from sin that by his obedience imputed through faith he himself supplies in us the most perfect righteousness which the law could require from us.[^romans-synopsis-132]
 
 **133.** But that expiation cannot be ascribed to the human nature alone, which, however holy and righteous, nevertheless could not have sustained the full magnitude and severity of God's wrath in suffering.
 
@@ -12194,7 +12198,7 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **145.** No tribulations overthrow this certainty in the elect, but with Paul they say: “We are certain that neither death, nor life,” etc., “nor any creature can separate us from the love of God, which is in Christ Jesus our Lord.”
 
-[^romans-synopsis-132]: The source's compressed syntax attaches “renewed in us through faith” to Christ's obedience. This unusual formulation is retained provisionally and requires comparison with the author's parallel discussions before finalizing the wording.
+[^romans-synopsis-132]: The printed phrase is *sua obedientia per fidem imputata*, “by his obedience imputed through faith.” The reading was checked at enlarged scale against the source.
 
 **146.** Therefore the most heretical doctrine of the papists and the Council of Trent must be abhorred, which, on account of infirmity and indisposition, commands even the truly faithful perpetually, to the very end of life, to doubt <!-- Source: canvas 649, printed p. 625 --> whether they are in God's grace and have a gracious God. Its words sound thus: “If anyone shall say that for every man to obtain remission of sins it is necessary that he believe certainly, and without any hesitation arising from his own infirmity and indisposition, that his sins have been forgiven him, let him be anathema.” [Session 6, canon 13.][^romans-synopsis-trent]
 
@@ -12538,7 +12542,7 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 **90.** The distinction of foods in the Old Testament, commanded to the Jewish people as part of the divine law, was necessary to observe; nevertheless sins were not expiated by its merit. Since it has been removed through Christ, Christian liberty in this age must be used so that meanwhile the most diligent regard is had for the weak.
 
-**91.** But the distinction of foods in the New Testament, introduced by human authority, <!-- Source: canvas 665, printed p. 641 --> the apostle calls a doctrine of devils. It must be utterly rejected, yet with prudence employed concerning every offense to the neighbor, insofar as conscience permits and it can be done without loss of Christian liberty.[^romans-summary-91]
+**91.** But the distinction of foods in the New Testament, introduced by human authority, <!-- Source: canvas 665, printed p. 641 --> the apostle calls a doctrine of devils. It must be utterly rejected, yet with prudence employed by which every offense to the neighbor [is avoided], insofar as conscience permits and it can be done without loss of Christian liberty.[^romans-summary-91]
 
 **92.** For the Gospel preaches not concerning a distinction of foods but concerning God's kingdom to be begun and perfected in us through his Spirit, which is not food or drink but righteousness, peace, and joy in the Holy Spirit.
 
@@ -12554,7 +12558,7 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 **98.** Also condemned is the whole papist worship of God, which teaches that everything should be done by us and that we should serve God not from faith, that is, certain confidence, but with a perpetually hesitating conscience. On the contrary, St. Paul calls that which is not from faith sin, that is, condemned and rejected by God: namely, that concerning which a man doubts whether it is pleasing to God.
 
-**99.** Preachers, and indeed all Christians, must avoid two entirely contrary vices: that we act stubbornly without any regard for others' salvation, or through excessive indulgence connive at things to others' destruction. [Romans 15.]
+**99.** The preacher, and indeed all Christians, must avoid two entirely contrary vices: that we act stubbornly without any regard for others' salvation, or through excessive indulgence connive at things to others' destruction. [Romans 15.]
 
 **100.** The prophets' writings contained in what is called the Old Testament are not useless to Christians, as certain fanatical spirits erroneously suppose, but salutary and necessary. Through them both the antiquity of our religion is taught and faith and hope are confirmed.
 
@@ -12578,4 +12582,50 @@ And again: “If anyone shall say that man is absolved from sins and justified b
 
 END.
 
-[^romans-summary-91]: The source's final qualification concerning offense is grammatically compressed and lacks an explicit verb of avoiding; its sense should be checked against the parallel treatment of ceremonies before final publication.
+[^romans-summary-91]: The printed qualification begins *prudentia tamen, qua omnis offensio proximi* but lacks the predicate of the relative clause. “[Is avoided]” supplies the sense required by the discussion of offense in propositions 90 and 93–96; the supplied words are marked explicitly.
+
+# Editorial Appendix: Material Features of the Scanned Copy
+
+The following records features of this particular library copy, rather than additional disputations.
+
+<!-- Source: canvas 1 -->
+
+**Front cover.** A worn stamped portrait of Martin Luther, surrounded by ornamental borders. The small Latin caption is partly illegible in the available scan; the name “MARTINE LUT…” remains visible. No conjectural completion is presented as source text.
+
+<!-- Source: canvas 2 -->
+
+**Front pastedown.** A heraldic bookplate, with a bird in the central shield and two stags as supporters. Handwritten shelfmark “Be 2673”; a smaller handwritten number appears to be “516.”
+
+<!-- Source: canvas 3 -->
+
+**Front flyleaf.** Handwritten acquisition or cataloguing mark: “1906 GW 2715.”
+
+<!-- Source: canvas 4 -->
+
+**Flyleaf verso.** Blank.
+
+<!-- Source: canvas 667 -->
+
+**Rear flyleaf.** Blank.
+
+<!-- Source: canvas 668 -->
+
+**Rear flyleaf verso.** A small pencil mark; no running text.
+
+<!-- Source: canvas 669 -->
+
+**Rear pastedown.** Pencil marks, including “2.235”; no running text.
+
+<!-- Source: canvas 670 -->
+
+**Rear cover.** A worn stamped portrait of Philip Melanchthon. The visible Latin caption begins *Forma Philippe tua est se[d] / mens tua nescia pingi…*: “This is your likeness, Philip, but your mind cannot be painted…” The remainder is not securely legible in this copy's scan.[^binding-philip]
+
+<!-- Source: canvas 671 -->
+
+**Spine.** A damaged title label identifies the volume of Andreae's disputations; parts of its lettering are lost or obscured. Library shelfmark: “Be 2673.”
+
+<!-- Source: canvas 672 -->
+
+**Digitization target.** A second photograph of the title page, partly covered by color and measurement targets. The title is translated in full at the beginning of this edition from the unobstructed photograph, canvas 5. The modern target reads: “Berlin State Library — Prussian Cultural Heritage.”
+
+[^binding-philip]: The opening is also documented on other period bindings; compare the [Herzog August Bibliothek's binding description](https://diglib.hab.de/?catalog=Cat-manuscr&db=mss&id=hl-sb-lub-2f-35&lang=en&list=ms). That parallel does not establish the legibility or complete extent of the inscription on this copy.

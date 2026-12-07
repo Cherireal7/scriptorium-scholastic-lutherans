@@ -175,3 +175,20 @@ Front audit points: 9 Heerbrand’s Luther/Antichrist-prophecy wording preserved
 Audit correction verified against canvas145: X.199 humanitatis is humane kindness, not humility; changed and footnoted.
 
 NEXT: full fidelity / quotation audit, then house-format DOCX and PDF. No final edition or completed-audit claim. Historical checkpoint notes above intentionally retained as tranche history.
+
+
+### Targeted audit corrections after full assembly
+- XLIX.132: enlarged canvas647 reveals **imputata**, not innovata. Corrected to Christ’s obedience imputed through faith; substantive transcription/translation correction.
+- XVI.43: removed grammatically impossible genitive construction of Deus. Preserved printed “at once God and made God”; repaired division of Greek homotheon gloss from following clause “that which anoints becomes man.” Parallel consulted: https://www.newadvent.org/fathers/33043.htm, Orthodox Faith3.17. This verifies quotation structure, not Andreae’s every printed word.
+- XXXI.29: conferri with dative construed as compared with, not administered for.
+- XXXI.66 and XLI.47: rescanned negatives confirmed; source anomalies and notes retained. XVIII.56 passive damnari confirmed and retained.
+- L.91: supplied missing predicate “[is avoided]” explicitly, on basis of surrounding90,93–96. L.99 Concionatori singular restored “The preacher.”
+- Physical-copy appendix added: all canvases1–672 now accounted for, with worn binding captions explicitly incomplete rather than invented.
+- Numbering check: all series continuous except documented source omissions XXXV26 and XLVII32; intentional duplicate numbering in X/XI preserved. No undefined or duplicate footnotes.
+
+
+### Review proofs and sequential second-pass audit
+- Built complete English PDF and DOCX in review/ with REVIEW-PROOF filenames and explicit pending-audit notices; Astra credit. These are complete reading proofs, not publication-ready exports.
+- Sequential source comparison completed for I–IV, canvases25–55, including all 71/35/80/31 theses and quotation continuations. I.26 probant translated demonstrate; I.44 tetrior corrected from older to more abominable; I.50 diserte translated eloquently; I.49 source's repeated Psalm119 citation noted. II.24 recast in passive to avoid an undefined English subject; II.33 printed maioribus confirmed and explicitly noted. III–IV no substantive omissions identified in this pass.
+- Targeted corrections also include Cyril's Caro vitae (canvas529), XXXVII.31 positive desideravimus (552), and XV.66 double negative (328), with source anomalies retained in notes.
+- Sequential second-pass resume: V, canvas56. Full quotation attribution, remaining source-fidelity audit, and final publication-layout verification still pending. All translation tranches themselves have reached the end of the volume.

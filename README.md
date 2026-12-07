@@ -22,7 +22,7 @@ The completed [Praetorius *Syntagma Musicum* trilogy](https://github.com/Cherire
 
 **Volumes shipped as translation + PDF (some passes deferred):** Chytraeus 1594 Catechism, Selnecker *Institutes* Pars I + II, Grosse *Die alten Tröster*, Quenstedt *Exercitationes*, Kirchner *Enchiridion*.
 
-**Andreae collected disputations (fresh restart, 2026-12-06):** The previous two-text draft is archived. Complete 1593 collection now in progress: I–VI freshly drafted from the Latin scan (300 numbered theses plus associated prose); VII–L and original front matter remain. Source and quotation audits pending. This is not a shipped complete collection.
+**Andreae collected disputations (fresh restart, 2026-12-06):** Complete first English draft assembled from the 1593 Latin scan: all 50 indexed disputations, embedded supplementary texts, preface, dedication, original contents, and poem (about 296,000 words). Earlier two-text draft archived and not reused. Fidelity and quotation audits are in progress; this is not yet a finished edition.
 
 **In progress:** Flacius, *Catalogus Testium Veritatis* (~58%).
 
