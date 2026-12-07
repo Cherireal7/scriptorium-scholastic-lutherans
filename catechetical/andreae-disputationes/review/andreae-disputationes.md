@@ -8184,3 +8184,183 @@ Since it has been discovered that very many labor under the error of thinking th
 **12.** For the substance and definition of the sacraments must be known from the word of institution belonging to each.
 
 [^xxxii-3]: The source prints “ibid.” after Matthew 28 for the promise quoted from Mark 16; this discrepancy is retained.
+
+<!-- Source: canvas 485, printed p. 461 -->
+
+**13.** Therefore, just as in the institution of the Lord's Supper Christ's body and blood are sacramentally united with bread and wine through the word of his testament, so water and the Holy Spirit are united in Baptism through Christ's Word, of which Baptism consists as its parts.
+
+**14.** Therefore, just as bread and wine without Christ's body and blood are not a sacrament, nor are Christ's body and blood without bread and wine a sacrament, so also neither water without the Spirit nor the Spirit without water is Baptism, but water and the Spirit when joined through God's Word.
+
+**15.** Just as Baptism and the Lord's Supper differ in matter and form, so they also differ in end, although they agree in those things which they have in common with the sacraments of the Old Testament.
+
+**16.** For they have this in common: like seals they seal the Gospel's promises and confirm the faith of the godly. Moreover, they are also marks by which God's people is distinguished from other peoples with respect to outward profession.
+
+**17.** But each has its own particular ends, which the added Word of God openly demonstrates.
+
+**18.** For the end, effect, and work of Baptism is regeneration and renewal, and thus the sealing of the adoption effected through Baptism.
+
+**19.** But the end, effect, and work of the Lord's Supper is not regeneration or renewal, but the confirmation and strengthening of regeneration and renewal received through Baptism, as of spiritual life. This occurs through that heavenly food and drink in this sacred banquet which Christ instituted in remembrance of his death.
+
+**20.** Hence Baptism rightly and truly is and is called the ordinary foundation of eternal salvation for Christians' infants, because through it and in it they are received into God's covenant.
+
+**21.** For although the promises concerning grace in Christ made to godly parents also pertain to their children—“I will be thy God, and the God of thy seed after thee”—nevertheless, just as in the Old Testament those not circumcised on the eighth day neither were nor were reckoned to be in the covenant, but their souls were cut off from their people, so also, unless infants are baptized in the new covenant, we cannot promise them the benefit of regeneration and renewal, and thus adoption.
+
+**22.** For the Lord avenges contempt for his Word and command, according to that true saying: “Despisers of the sacraments are deprived of the grace of the sacraments.”
+
+<!-- Source: canvas 486, printed p. 462 -->
+
+**23.** But a careful distinction must be made between the substance and the use or fruit of the sacraments.
+
+**24.** For the sacrament retains its truth even if no fruit from it comes to the person who has become a participant in the sacrament.
+
+**25.** Therefore Baptism is truly the washing of regeneration and renewal in the Holy Spirit, whether the person to be baptized or already baptized believes or does not believe.
+
+**26.** For the Holy Spirit does not depart from his ordinance even if it is administered or received by impious hypocrites or manifestly scandalous persons. Its truth and power depend not upon the worthiness of the giver or receiver, but upon God and his Word, who is perpetually present with this ordinance of his.
+
+**27.** Hence St. Paul wrote to the Galatians: “As many of you as have been baptized have put on Christ.” [Galatians 3.]
+
+**28.** For although hypocrites do not obtain the fruit of regeneration and renewal, nevertheless they have not been sprinkled with bare water without the Holy Spirit, in whose name they have been baptized into Christ's death. For human unbelief does not nullify God's truth and faithfulness. [Romans 5; Psalm 115.]
+
+**29.** But that they are deprived of the fruit is not the fault of the Holy Spirit or of Christ, who are present with the water in the Baptism of ungodly people no less than of godly people, in whose name they are baptized. Rather, it is their own fault, who through their unbelief and impiety do not receive but reject the offered grace of the Holy Spirit.
+
+**30.** Therefore they truly and really become partakers not merely of water, but of the true washing of regeneration and renewal, and put on Christ through Baptism. On this account they are also tolerated in the Christian assembly, although they are utterly deprived of its fruit and are not regenerated.
+
+**31.** This is the reason that, if adults are baptized without true faith under a feigned confession, but afterward turn to Christ through true repentance, they are not baptized again, since God's calling and gifts, which God offered in Baptism, are without repentance.
+
+**32.** But when Paul in Romans 13 exhorts those already baptized, who had put on Christ through Baptism, to put him on, he speaks of Baptism's fruit and effect and the increase of the gift received, just as he also wrote in Ephesians 4: “Put on the new man, which after God is created in righteousness and true holiness.”
+
+**33.** The same must also be thought of the Baptism of adults who are said to have believed before they were baptized, as we read concerning Cornelius. <!-- Source: canvas 487, printed p. 463 --> Their Baptism is not merely an outward action, but one which had the Holy Spirit joined with the water, who furnished in it a testimony of regeneration, as circumcision did in Abraham, who was circumcised as an adult.
+
+**34.** This is the true doctrine concerning Baptism, consonant with God's Word and confirmed by clear testimonies of Holy Scripture. By it troubled consciences must be raised up in the greatest temptations and terrors and continually reminded of the salvation once received.
+
+**35.** For thus David, when he had to encounter Goliath and fight for God's glory and Israel's salvation, although inferior in bodily strength, nevertheless with undoubting faith confirmed his mind concerning God's grace and a most certain victory by remembering the circumcision received in infancy.
+
+**36.** For we must by no means look to God's hidden decree not revealed in God's Word, but to Christ's Word, which openly testifies that those baptized according to his Word are received into the Lord's covenant and grace.
+
+**37.** In this respect infants' condition is better than that of adults.
+
+**38.** For although they are equal with respect to fleshly birth, and all are children of wrath and in this respect of the same condition, and infants no less than adults are conceived from corrupt seed and born in sins without faith, nevertheless in infants nature does not resist God's grace offered in the action of Baptism through the washing of regeneration in the same way as it asserts itself in adults. By its own nature, because of the inborn disease, it can of itself do nothing other than resist God's grace; nevertheless God so converts them that he makes the unwilling willing.
+
+**39.** Therefore Christ severely rebuked the disciples for preventing infants from being brought to him. “Suffer the children,” he says, “to come unto me: for of such is the kingdom of heaven.”
+
+**40.** Therefore Christian parents act godly and rightly in taking care that infants newly born into this world are brought to receive Baptism.
+
+**41.** For since infants no less than adults are corrupted by sins and cannot enter the kingdom of heaven unless they are born again of water and the Spirit, they too therefore need Baptism no less than adults.
+
+**42.** Nor is it any obstacle that they cannot yet profess faith, since Christ is their mouth when he says: “Suffer the little children to come unto me, <!-- Source: canvas 488, printed p. 464 --> and forbid them not: for of such is the kingdom of heaven.” More credence must be given to his words in infants' stead than if an adult answers for himself.
+
+**43.** For an adult can lie in his profession of faith and feign piety, and thus deceive, remaining unbelieving and impenitent in his heart. But Christ, who has appointed himself the Advocate of infants, can neither lie nor deceive.
+
+**44.** Hence it is evident that, with respect to us, the Baptism each received in infancy is most secure against temptations of every kind, at which age Christ professed faith in his stead.
+
+**45.** Hence parents also ought to determine, not merely as probable but as certain, that their baptized infants are truly God's children, endowed with the Holy Spirit. Let them endeavor with all the greater care to educate them in true piety, lest they again lose the grace and gift of the Holy Spirit received in Baptism.
+
+**46.** Hence also that very ancient custom was introduced into the Church: when infants are baptized, godparents profess the Christian faith in their place and renounce Satan and all his works.
+
+**47.** For in this entire action godparents do nothing other than represent Christ's person, who testified concerning infants that they are pleasing to him and must by no means be repelled from him.
+
+**48.** He also openly testifies concerning their faith when he placed a little child in the midst of the disciples and said: “Whoso shall offend one of these little ones which believe in me, it were better for him that a millstone were hanged about his neck, and that he were drowned in the depth of the sea.” [Matthew 18.]
+
+**49.** Therefore, first of all, the Anabaptists err horribly, who keep infants born of Christian parents from Baptism and, insofar as lies in them, prevent their entrance into the kingdom of heaven.
+
+**50.** But all the foundations of their erroneous opinion are frivolous and manifestly false, conflicting with God's express Word: namely, what some of them falsely assert, thinking that infants are without sin and therefore have no need of regeneration. But all of them together stubbornly profess this error: that infants have no faith.
+
+**51.** But they cite Christ's words in vain, maliciously corrupting their genuine sense, in which they assert that Christ put faith before Baptism in the words of institution: “He that believeth and is baptized shall be saved.”
+
+**52.** For Christ does not teach that infants must first believe and profess faith <!-- Source: canvas 489, printed p. 465 --> before being baptized, just as he did not command the same in circumcision, which Paul calls a seal of the righteousness of faith.
+
+**53.** But Christ did not so join the outward preaching of the Gospel's Word with Baptism, when he said, “Teach all nations, and baptize them,” that instruction must precede in everyone, of whatever age they may be.
+
+**54.** For just as Abraham was instructed in religious doctrine before he was circumcised, but Isaac was circumcised before he was taught concerning religion, so the Gospel first had to be preached by the apostles throughout the whole world before the peoples were baptized.
+
+**55.** But after the parents were rightly instructed and received the promise of grace, that the Lord wills to be the God not only of themselves but also of their seed, children no less than adults were received into this covenant and baptized.
+
+**56.** But the Calvinists err far more horribly, who, professing with the Anabaptists the common error that infants lack faith, nevertheless judge that they should be baptized, paying no regard to their own open confession that no one is rightly admitted to Baptism who has not professed the Christian faith.
+
+**57.** For as to their nonsense about another's faith, whether that of the parents or of the Church, the facts themselves teach that the parents are sometimes plainly ungodly. On this account infants' salvation would be miserably endangered if they were baptized into their parents' faith, who are tolerated in the outward assembly like bad humors in a human body. But children born of them within the Church are not excluded from the fellowship of Christ's spiritual body.
+
+**58.** Nor does the Church's faith sustain the infant, since, as it is written: “The just shall live by his faith.” [Habakkuk 2; Romans 1.]
+
+**59.** But it is manifest that Christ attributes faith to infants when he says, “Which believe in me”; this faith is necessary for infants no less than for adults.
+
+**60.** For since they are born and conceived in sins, and entrance to the kingdom of heaven does not lie open without faith, since it is impossible to please God without faith, they must have their own faith if they are to be saved. [Hebrews 11; Romans 14.]
+
+**61.** From this it follows that infants either have faith if they are saved, or, if they do not have it, all together, even the baptized, are condemned who die in infancy before they have grown up so as to acquire faith and be born again.
+
+**62.** But St. Paul openly testifies that there is one Baptism when <!-- Source: canvas 490, printed p. 466 --> he says: “One Lord, one faith, one baptism.” Ephesians 4.
+
+**63.** For water without the Spirit is not Baptism, nor is the Spirit without water Baptism; but water with the Spirit, and the Spirit joined with water by God's Word, make one Baptism.
+
+**64.** For although God with his Spirit is not so bound to water that he cannot regenerate without water, nevertheless he has bound us to this water by his Word, so that we should not seek regeneration outside it and without it.
+
+**65.** Therefore the Calvinists err palpably and act impiously in separating water from the Spirit in the act of Baptism and falsely teaching that water alone is administered and that only the body is washed by this water.
+
+**66.** The Baptist's saying by which he declares that he baptizes with water, but Christ with the Spirit and fire, by no means supports them.
+
+**67.** For he wished to distinguish not his Baptism from Christ's, which the apostles administered by Christ's command, but only the person of the Lord from that of the servant.
+
+**68.** For although John could not give the Holy Spirit of himself and by his own powers as Christ could, nevertheless the water of his Baptism was not without the Holy Spirit, since he baptized for the remission of sins, which the Holy Spirit works in this washing only through Christ's blood.
+
+**69.** But it is not ours to inquire how baptized infants are endowed with this grace in Baptism, since Christ's infallible testimony and judgment concerning little children suffices for us and must be preferred to all human thoughts.
+
+**70.** The Calvinists also err horribly in this, that with Schwenckfeld they invent two Baptisms: one of water, by which the body alone is washed and which merely signifies regeneration; the other of the Spirit, which does not happen to a person before he has grown up and been instructed in religious doctrine, and is thus sometimes received only in extreme old age.
+
+**71.** Hence that gross error: they shamelessly affirm that the Baptism which infants receive is by no means the washing of regeneration, but only its sign.
+
+**72.** Therefore they also affirm that no infants of Christians, whether ordained and elected to eternal life or not elected, are regenerated through the Baptism of water which they receive immediately after being brought into this world.
+
+**73.** But a far more hideous error and horrible profanation of God's Word and the sacrament of Baptism is their stubborn contention that the sealing of adoption which takes place in infants' Baptism is not certain <!-- Source: canvas 491, printed p. 467 --> in all who are baptized, but only in those whom God has ordained to eternal life by his eternal and immutable counsel and decree.
+
+**74.** Therefore they affirm no less shamelessly and impiously that parents can never certainly affirm that their baptized children have been adopted as God's children, but only probably that they have been adopted, since it is uncertain whether among them one or none has been ordained to eternal life.
+
+**75.** For they say that those whom God has ordained to eternal damnation, thus rejected by the Lord, are never regenerated even if they are baptized a thousand times in the Trinity's name; that God has never loved them and therefore does not will them to believe, be converted, and become partakers of Christ's precious blood, since God, without any preceding cause, has ordained and created them for eternal damnation by his absolute decree.
+
+**76.** But all can see how great a profanation and abuse of the divine name this is: namely to confirm adoption to a person and impress a seal in the Holy Trinity's name, and thus seal things which God has never willed and will never savingly will unto eternity.
+
+**77.** Hence also it is evident that the Calvinists' error is horrible blasphemy, not a simple or light error, who affirm with blasphemous mouth that it is manifest *idolomania*, idolatrous madness, if anyone attributes to the sacred symbols of baptismal water, employed according to God's ordinance, any power from without by which it works within us.
+
+**78.** For although Christ does not so attribute that power to baptismal water that the water possesses it in and of itself, separated from the Holy Spirit, as the Calvinists falsely impute to us by diabolical slander, nevertheless we affirm without doubt that it truly possesses this power, because baptismal water is an instrument of the Holy Spirit ordained by Christ, through which he works regeneration and renewal.
+
+**79.** Therefore it is lawful to distinguish water from the Spirit, but not to separate it from the Spirit in the act of Baptism.
+
+**80.** For the water by the Spirit's power, and the Holy Spirit's power through that water, works a divine work, the Lord so ordering it.
+
+**81.** Therefore the Calvinists also err shamefully when they teach that only the body is washed by water, but the soul by the Spirit. For the whole person, in soul and body, is sprinkled with water; yet by this water the body's dirt is not washed away, as Peter says, but the body together with the soul is thoroughly washed and purified through this water and cleansed from all sins through Christ's blood.
+
+**82.** For neither the body alone nor the soul alone, but body <!-- Source: canvas 492, printed p. 468 --> and soul together are defiled by sin, both original and actual sins.
+
+**83.** Therefore, when the Calvinists take away all divine power of regenerating and renewing from baptismal water and make the sealing of God's children uncertain in baptized infants, it manifestly appears that their doctrine concerning Baptism is no less impious and blasphemous than that concerning the Lord's Supper, and therefore must be detested and avoided by all the godly.
+
+**84.** For they not only miserably rend Christ's ordinance and thrust upon the Church the bare sign of water without the Spirit in place of the washing of regeneration, but also utterly abolish its use and take away from godly parents, and indeed from the children themselves, all the consolation which they have stored up in Baptism.
+
+**85.** For they refer consciences troubled by the sense of God's wrath against sins not to Baptism but to the Holy Spirit's inward movements, teaching that, if anyone feels these in himself, he ought by no means to doubt God's grace.
+
+**86.** For they say that the Baptism of water is neither the foundation of salvation, nor is salvation to begin from it, nor is it a certain sign of God's grace in all the baptized, because it is also conferred upon the reprobate, ordained and created for eternal damnation in God's hidden and immutable judgment and decree.
+
+**87.** From this even those moderately instructed readily understand that the Baptism which they received in infancy is of absolutely no use to troubled consciences if this doctrine of the Calvinists is judged true.
+
+**88.** Hence also there is no doubt that, unless God mercifully averts it, horrible Epicureanism will follow, the *prodromos*, forerunner, of the Son of Man's coming to judgment. Through it, with the power and efficacy not only of this sacrament but also of the whole ecclesiastical ministry diminished, this perverse doctrine will loose the reins of every desire.
+
+**89.** For whoever is persuaded that, if he has not been ordained and created for eternal life, he will never attain God's grace even if he is baptized a thousand times, but conversely, if he has been ordained to eternal life, he will never lose the Holy Spirit, faith, and God's grace although he rushes into horrible sins, cannot but come to despise not only the sacrament of Baptism but also the whole ecclesiastical ministry, and plunge into every crime or into despair.
+
+<!-- Source: canvas 493, printed p. 469 -->
+
+**90.** Since the Calvinists teach and stubbornly assert all these things, even if they professed no other error, they would have to be excluded from the fellowship of Christians on account of these hideous errors alone.
+
+# Disputation XXXIII: On the Sacrament of the Lord's Supper
+
+1574\. Respondent: Master Johann Lang of Memmingen.
+
+## Theses
+
+**1.** Since in our age there are not a few, and very diverse, opinions concerning the sacrament of the Lord's Supper, which the papists place third among the sacraments, it seems at this time a matter most worthy of investigation and very necessary to inquire what the eternal truth is and what the immutable will expressed in the words of Christ's testament is.
+
+**2.** But concerning its names—since it is sometimes called the Lord's Supper, sometimes the Eucharist, sometimes the Mass, sometimes Synaxis or Communion, and sometimes the Sacrament of the Altar—I judge that there must by no means be contention. We have received these names partly from Scripture, partly from the Church's teachers and our forebears, as though handed down from hand to hand, provided that God's Church is agreed concerning the thing itself.
+
+**3.** Now the Lord's Supper is a sacrament instituted by Christ, in which Christ's body and blood are truly and substantially present with bread and wine consecrated by the Lord's Word, and are distributed to all who eat in it.
+
+**4.** Therefore the Eucharist consists of two things, to use Irenaeus's words: an earthly thing, bread and wine; and a heavenly thing, Christ's body and blood. [Irenaeus, book 4, chapter 34.]
+
+**5.** These are sacramentally joined by the Lord's Word, according to that saying of the apostle: “The cup of blessing which we bless, is it not the communion of the blood of Christ? The bread which we break, is it not the communion of the body of Christ?” [1 Corinthians 10.]
+
+**6.** The blessing is that which the same apostle recites to the Corinthians: “I have received of the Lord,” he says, “that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread: and when he had given thanks, he brake it, gave it to his disciples, and said, Take, eat: this is my body, which is broken for you,” etc. [1 Corinthians 11.]
