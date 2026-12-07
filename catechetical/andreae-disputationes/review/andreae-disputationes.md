@@ -2536,3 +2536,275 @@ Drawn not from the pools of the sophists, but from the clearest fountains of Isr
 **61.** For we do not doubt that if at last this malice of the dogmatists, which they have hitherto diligently tried to conceal, becomes known to godly minds, these will also renounce their fellowship and keep them from Christ's sheepfold as ravening wolves. Just as they themselves—examples, indeed, of unheard-of patience and charity—drive all sincere teachers in great numbers from their posts because they do not assent to their impiety.
 
 [^x-supper51]: The quotation combines the subject “our fathers” from 1 Corinthians 10:1 with verses 3–5; the combined form in the source is retained.
+
+**62.** We, on the contrary, in the πληροφορία, full assurance, of the Spirit, affirm without any hesitation that Christ's body and blood are truly, substantially, and really <!-- Source: canvas 170, printed p. 146 --> present in the Lord's Supper, are distributed with the bread and wine by the ministers' hands to the communicants, and are received orally by the worthy and unworthy: by the former unto life, but by the latter unto judgment.
+
+**63.** Lest anyone raise a dispute with us about words, the three adverbs “truly,” “substantially,” and “really” are synonymous for us. By them we do not express some manner in which Christ's body is present; rather, we say that Christ's body is truly present.
+
+**64.** In particular, we reject that bodily, local presence by which alone, and in no other manner, the Sacramentarians falsely persuade themselves that Christ's body can really be present wherever it is.
+
+**65.** Rather, we oppose these words to the opinion of those who say that Christ's body is only represented or signified in the Lord's Supper, and affirm that, while Christ's body in itself is entirely absent, the power of Christ's body—that is, his merits—is communicated to us with the external symbols.
+
+**66.** Nor do we shrink from the word “spiritually.” Indeed, we read that it is repeatedly used by our own teachers when they assert that Christ's body is spiritually present in the sacrament.
+
+**67.** By this, however, we by no means understand what the Sacramentarians understand, namely, that only the Holy Spirit is present. Rather, we understand what we quoted above from St. Ambrose: because it is God's body and the body of the divine Spirit, it also has a spiritual manner by which it can be present, and truly is present, in this most holy mystery. Concerning this manner of presence we impress upon our hearers, even to the point of weariness, that it must not be defined by human reason from physics. We have always said that it is ἄρρητον, ineffable, and entrust it to the omnipotence of God, who spoke, and things were made. Psalm 147.[^x-supper67]
+
+**68.** St. Irenaeus, the disciple of Polycarp, who heard John the Evangelist, plainly affirms the same with us: “The Eucharist,” he says, “consists of two things, an earthly and a heavenly. The earthly is bread and wine; the heavenly is”—he does not say the power of Christ's body, but the body itself—“Christ's body and blood.” With him the other doctors of the Church unanimously agree. [Book 4, chapter 34.]
+
+**69.** But against the objection that we take refuge in God's omnipotence in vain, since God can do many things which nevertheless he does not do, and that God's will must first be demonstrated, that he wills to be present in his body, we set the words of Christ's testament, when he says, “Take, eat; this is my body.” By these words he has revealed his will to us: that he wills to be present.
+
+**70.** But when the Sacramentarians in turn object that these words of the testament by no means prove that Christ wills to be present in the sacrament in his body, <!-- Source: canvas 171, printed p. 147 --> because these very words are called into question by the Sacramentarians and are thus the very subject of the dispute over which we contend, we leave all godly minds to consider and judge whether this is not to mock God and men alike.
+
+**71.** And, to speak truly of the matter as it is, what else is this than the serpent's voice first heard in Paradise? When Eve defended herself against the serpent's snares by the Lord's express command, so as not to eat from the tree of the knowledge of good and evil, because he had said, “In the day that thou eatest” of the tree of the knowledge of good and evil, “thou shalt surely die,” the serpent overturned these perfectly plain words of God and said, “Ye shall not surely die.”
+
+**72.** In the same manner, when Christ plainly said, “This is my body,” the serpent overturns these words and says, “This is not Christ's body.”
+
+**73.** But who has so laid aside reverence for the divine majesty, and is so neglectful of his eternal salvation, that when Christ has said, “This is my body,” he in turn dares say to Christ's face, “This is not your body”?
+
+**74.** But they say: “By the word ‘this’ Christ did not indicate his body”—on this point they unanimously condemn Karlstadt, the patriarch of this heresy, who first disturbed the schools and churches—“but the bread which he gave the disciples, which bread cannot be Christ's body.”
+
+**75.** I hear what the ancient serpent speaks through your mouth. But we are not yet asking what bread can be, but what Christ said when pointing to the bread. Surely: “This is my body.” This, I say, Christ said, eternal Truth and Omnipotence. Can he not accomplish what he says? Is he not truthful in his words?
+
+**76.** But if the bread offends you so that you do not believe to be true what Christ says, “This is my body,” why does the dove not also hinder you from believing that the Holy Spirit was indicated and seen in the dove, in whose form he is said to have descended? “I saw,” says John, “the Spirit descending” in the form of a dove. And Luke: “And the Holy Ghost descended in a bodily shape like a dove.” Will you correct the Holy Spirit's language here also? For these things appear more absurd to human reason than do these words of Christ's testament. [John 1; Luke 3.][^x-supper76]
+
+**77.** For since the Holy Spirit is true God, immense and infinite, who fills heaven and earth, according to that saying of the Psalm, “Whither shall I go from thy spirit?” how is the Holy Spirit truly said to descend? And how does John see the Holy Spirit, when he sees only a dove, or the form of a dove, as it appears to others? [Psalm 139.]
+
+<!-- Source: canvas 172, printed p. 148 -->
+
+**78.** Here not only is the dove said to be the Holy Spirit, but also, on account of this revelation and the assumed form of a dove, something proper to the dove is attributed to the Holy Spirit, which seems to conflict with the Holy Spirit's nature.
+
+**79.** Likewise, ecclesiastical writers, on account of this wonderful presence of Christ's body in the Lord's Supper, which they call sacramental, have said that Christ's body is handled with the hands, ground by the teeth, and similar things which by no means apply to Christ's body. Rather, they are attributed to it on account of the bread—which Christ called his body—to which these things happen.
+
+**80.** Therefore everyone who hears this explanation of the words of Christ's testament, in which the Sacramentarians say, “This is not Christ's body, but only a sign and figure of Christ's absent body, which signifies Christ's absent body,” must regard it as the undoubted voice of the ancient serpent.
+
+**81.** Nor is the property of Christ's body an objection: that in its own nature it is not something infinite, as is the Holy Spirit revealed in the form of a dove.
+
+**82.** For we do not say that Christ's body is in the bread of the Supper in the same manner as the Holy Spirit is in the form of a dove: namely, not by the property of its nature, but in a mystery, as the Church speaks.
+
+**83.** Therefore students of Holy Scripture must carefully decline the pronoun “my,” grammatically, really, and theologically. And they must consider that Christ's body is indeed a true body, finite by the property of its nature and essence; yet it is not merely a body, but at the same time God's body, assumed into the unity of the Word's person, and thus a truly deified body, as antiquity spoke—not changed into divinity, but through the communication of the divine and human natures personally united with the person of the Word. Someone will explain its properties to me when he has defined and thoroughly searched out the nature of the mystery of the union. Concerning this enough has been said in the preceding disputation.
+
+**84.** Since, therefore, the assumed nature is one hypostasis with the Word and subsists in the hypostasis of the Son of God, what religious principle forbids Christ's body to be truly and really present with the Son of God in the administration of the Supper?
+
+**85.** Yet what the Jesuits, together with the Sacramentarians, falsely infer in their writings by no means follows: that Christ's body would be present in the Eucharist in the same manner in which it is in barley, hay, and similar things. [In thesis 91.]
+
+[^x-supper67]: The source cites Psalm 147. The phrase “he spoke, and things were made” corresponds more directly to Psalm 33:9; the printed reference is retained.
+
+[^x-supper76]: The source's quotation of John 1:32 says “in the form of a dove,” rather than the KJV's “like a dove”; that wording is retained because the author's argument discusses the form assumed.
+
+**86.** For although the person of the Word, who indisputably fills heaven and earth, is present everywhere, he is nevertheless present to his Church otherwise than <!-- Source: canvas 173, printed p. 149 --> to hay or barley. Why, then, can Christ not also be present in his body in the Eucharist in a manner different from that in which, because of the unity of the person with the Word, he is otherwise present in his humanity to all created things? To that humanity this majesty is attributed on account of the Word, and thus κατ’ ἄλλο, on account of another.
+
+**87.** Moreover, we do not have Christ's word that we should seek his body in barley or hay. But concerning the bread and wine of the Supper he said, “This is my body”; “This is my blood.” Let us seek him there, not in hay or barley, where we shall not find him either.
+
+**88.** Here, however, the Sacramentarians' utterly inept analogies concerning the spheres and bodies of the planets, the head and members, the trunk and branches of trees, must be put far away. By these they are accustomed to bewitch unfortunate youth, so that they think incorrectly concerning so great a mystery.
+
+**89.** For the human nature is not united to the divinity of the Word in only one part, as the body of a planet is in one place within its sphere. Rather, it has dwelling bodily in itself the entire fullness of all the divinity, the whole of which fullness the entire structure of heaven and earth is otherwise incapable of containing.
+
+**90.** Whoever believes this miracle will by no means doubt the true and real presence of Christ's body in the Lord's Supper.
+
+**91.** And since the godly do not define the manner of presence but simply believe his words, their conscience is tranquil and enjoys the consolation which the whole Christ, present in the use of this sacred banquet, works in believers.
+
+**92.** As for the statements of Scripture which testify that through his ascension into heaven Christ left the world, they speak of the visible and external bodily intercourse which Christ withdrew from us, and thus entirely laid aside the form of a servant, so that he might not seem present to one and absent from another, but be equally present to all at once.
+
+**93.** And lest anyone object that this is a human invention proceeding from our own brain, we have God's angels together with the holy apostles as witnesses. Acts 1: “This same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven.” These words plainly demonstrate that he withdrew his visible and bodily intercourse according to the manner of this age, but by no means that he wholly departed from us as regards his human nature.
+
+**94.** Accordingly, the Apostle testifies that he ascended not merely to heaven and into heaven, but above all heavens, “that he might fill all things.” Hence he can truly say, “I am with you alway,” etc. And, “Where two or three <!-- Source: canvas 174, printed p. 150 --> are gathered together in my name, there am I in the midst of them.” [Ephesians 4; Matthew 28.]
+
+**95.** These are not human dreams, but plain statements and testimonies of Holy Scripture which promise us the whole Christ, entire, ὑποστατικῶς, hypostatically, God and man, present—not God alone or man alone. In these testimonies a godly person's conscience can safely rest, for they also confirm their faith concerning his true presence in the Lord's Supper according to the words of the testament, so that, understanding them κατὰ τὸ ῥητόν, according to what is said, they by no means doubt their truth.
+
+**96.** Nowhere in all Scripture do we read: “Christ's body has departed from us, and only his divinity will remain with us on earth.” Nowhere does Christ say this; nowhere do the evangelists; nowhere the Apostle.
+
+**97.** Thus Augustine also speaks: “You will not eat this body which you see, and drink that blood which those who crucify me will pour out. The very same, indeed, and not the same: the same invisibly, not the same visibly.” [Augustine, in the letter to Irenaeus.][^x-supper97]
+
+**98.** But if some of the ecclesiastical doctors interpreted the statements of Scripture in this manner, what shall we say became of those who died before these glosses were introduced into the Church?
+
+**99.** Nor will a human gloss possess such authority in a godly heart that it permits plain testimonies of Scripture to be weakened for it, or the words of Christ's testament and their genuine meaning κατὰ τὸ ῥητόν to be perverted, where Christ expressly says, “This is my body.” While a godly mind rests upon these most simple words of the almighty and truthful Christ, it is peaceful and tranquil. On the contrary, clinging to the bare gloss of a thousand doctors without an express text of God's Word, it can never, never, never be at rest. Rather, these leave a sting and scruple in the conscience which finally produces despair, as we have seen in most sorrowful examples a few years ago, by which God wished to warn the elect to guard themselves against that impiety.
+
+**100.** Here, however, we shall enter into no dispute concerning heaven with our adversaries, who, bewitched by carnal thoughts, imagine concerning it nothing but carnal things and things proper to this age.
+
+**101.** We merely set before the fair-minded reader for consideration this diabolical slander, in which they disgracefully lie: that we mix heaven with hell and place devils in the heaven promised to the elect; deny the ascent after death which is believed in the catholic Church, because God has never been absent; call heaven a dream and hell a phantom; and make heaven the dwelling of God and the devil. Whoever, by this mark, <!-- Source: canvas 175, printed p. 151 --> does not recognize in the Sacramentarians the devil, the father of lies, does not have God's Spirit.
+
+**102.** Youth has often been admonished that, just as we said concerning the mystery of the personal union that we can say what it is not more readily than what it is, so we judge that one must think concerning that exceedingly great mystery: the manner of the presence of Christ's body can in no way be defined by us, since it exceeds the entire capacity of our understanding.
+
+**103.** If the Sacramentarians did this with us, they would free themselves and us from the greatest labor, and God's Church from great evil and scandal. That they may do this together with us, and simply believe the words of Christ's testament without a human gloss, we ask and implore them through Christ Jesus.
+
+**104.** For when they accuse us also of glosses, saying that we ourselves do not retain τὸ ῥητόν, the express wording, of Christ's words, this is false.
+
+**105.** For the expressions that Christ's body is present “in the bread,” “under the bread,” and “with the bread” are not ours or invented by our teachers, but expressions of learned antiquity itself.
+
+**106.** We retain them with the same simplicity with which their authors used them, since, according to Paul's interpretation, the substance of bread remains in the Eucharist, so that the integrity of the sacrament is preserved no less on the part of the elements than on the part of Christ's body. We can also dispense with these expressions, since it is a mystery.
+
+**107.** Therefore we admonish that one must abstain from all analogies which draw us away from the simplicity of Christ's words, such as that of the sun and similar ones, according to which the sun is said to be on earth through its rays.
+
+**108.** For the sun's rays do not constitute one person with the sun's body.
+
+**109.** But if we say that the power of Christ's body is with us in the Supper, while the body is in heaven, the words of Christ's testament do not permit us to do so, since he says, “This is my body which is given for you.” For the power of Christ's body was not given for us, but the body itself: the body, I say, and not the power of the body.
+
+**110.** Likewise, these very words of Christ's testament do not admit the interpretation which some advance: “This is my body ‘which,’ that is, ‘insofar as,’ it is given for you.” This contains the same meaning as the preceding interpretation.
+
+[^x-supper97]: The marginal attribution reads “August. in Epist. ad Irenaeum.” This attribution and the composite wording require collation; the translation preserves the quotation as printed here.
+
+**111.** For by this very word “which” Christ did not wish to define the manner of his body's presence in the Supper, but simply to teach what body is set before us in this sacred banquet: namely, that <!-- Source: canvas 176, printed p. 152 --> very body which was given for us, that is, was crucified and died. This very body, I say, and no other; likewise also the same blood, and no other, which was poured out for us on the cross.
+
+**112.** From this it is evident that the error concerning the absence of Christ's true body, assumed into the unity of the Word's person, is most effectively refuted by this very word “which.” By a false, human, and philosophical interpretation of it, some who are more devoted to human philosophy than to theology try to confirm that same error.
+
+**113.** And this is the perpetual and unanimous confession of the true and catholic Church concerning the true and real presence of Christ's body and blood, from the very times of the apostles. Although Berengarius, with his error and the associates of his opinion, interrupted it somewhat in certain places, nevertheless in other parts of the world this faith was steadfastly defended; and amid these very erring spirits God wonderfully preserved his saints and elect unharmed by their error.
+
+**114.** As for transubstantiation, introduced by the scholastics, we send it back to its authors.
+
+**115.** For just as the word is monstrous, so also the thing signified has been rejected by its own authors, so that they have retained nothing but the name, although they wish to be its fiercest defenders.
+
+**116.** For although, in order to defend their decretals, they were unwilling to discard the word “transubstantiation,” nevertheless, abandoning its meaning, some substituted annihilation and others the cessation of the bread in its place. Such, indeed, is its certainty that the leading canonist Johannes Andreae, rejecting all these things, openly asserted that the substance of bread and wine remains, as the gloss on the Decretals expressly testifies. St. Paul confirms that this is true.
+
+**117.** Therefore we too speak and think with the Apostle that true and substantial bread both is and remains even in the very use of the Supper, and serves the distribution of Christ's body. As his words sound: “The bread which we break, is it not the communion of the body of Christ?” Likewise: “For as often as ye eat this bread,” etc. 1 Corinthians 11. So also water in the washing of regeneration. The definition of a sacrament also requires this.
+
+**118.** But when the Fathers speak of bread changed into Christ's body, they by no means understand a substantial change. Rather, it is no longer common bread, since in this mystery it serves the distribution of Christ's body.
+
+<!-- Source: canvas 177, printed p. 153 -->
+
+**119.** Here youth must also be admonished in passing concerning the perverse interpretation of Paul's words, when Paul says, “The bread which we break, is it not the communion of the body of Christ?” In their effort to overthrow transubstantiation by this passage, they fall into the contrary error: they retain the substance of bread and exclude the substance of Christ's body. [1 Corinthians 10.]
+
+**120.** For they perversely interpret as the communication of the Spirit what the Apostle says concerning the communication of Christ's body, and indeed in the external use of the sacrament, which takes place by the mouth and is common to the godly and the ungodly, as the words of Paul's context teach.
+
+**121.** Therefore let studious youth remember that fraud lies hidden when the Sacramentarians, and those who are secretly their associates and concealed supporters, recite the Apostle's bare words.
+
+**122.** This is especially detestable in the fact that certain persons, corrupting Luther's Catechism, substituted these words of the Apostle for the definition of the Lord's Supper delivered by Luther, intending through them to instill the Sacramentarian error into the unwary. [Dr. Petrus Praetorius.]
+
+**123.** But when our confession says that Christ's body and blood are offered to us under the forms of bread and wine, by the word “form” it does not understand accidents or an external appearance, with the substance either annihilated or changed into Christ's body. Rather, Christ's body does not offer itself to us in the form in which he presented himself to the apostles' sight when he lived on earth.
+
+**124.** Nor are we the first to say that Christ's body is eaten orally, since we have the holy doctors of the Church, Augustine especially, as our associates. But the words of Christ's testament forbid us to speak otherwise.
+
+**125.** For since Christ said that the very thing he gave his disciples to eat was his body, which they ate with their mouths, who will deny that they received Christ's body with their mouths?
+
+**126.** Nor should it seem either a harsh expression or an absurd thing to attribute to Christ's body, according to the nature and manner of this most holy mystery, what is proper to the bread. For it was said above that what is proper to the dove—namely, descent from heaven—is ascribed to the Holy Spirit, although this by no means belongs to the Holy Spirit with respect to his substance and essence.
+
+**127.** Unless perhaps the Sacramentarians hold this opinion also—as we see this kind of men continually advancing toward worse things—that God is not on earth in his essence, so that descent is really attributed to the Holy Spirit even according to his own nature.
+
+**128.** For now they openly attack this doctrine also, because the <!-- Source: canvas 178, printed p. 154 --> Book of Concord says that not only God's gifts but God himself dwells in the saints.
+
+**129.** They, on the contrary, say that God dwells in the saints only according to the power and efficacy of his goodness, but in his essence only in the assumed nature of the Word. For otherwise, according to their opinion, he would also be personally united with the saints if he dwelt in them also in his essence.
+
+**130.** Time will reveal what this brings forth, so that they may demonstrate that Luther's prophecy, or his testimony concerning them, has at last been fulfilled, when he says, “I am certain that they believe nothing concerning God.”
+
+**131.** If, therefore, they deny that God dwells in the saints in his infinite essence, how could they believe or concede that Christ is in us in his body?
+
+**132.** This is in truth to believe nothing not only concerning the majesty of Christ's body and humanity, but also concerning the divinity itself.
+
+**133.** Nor do we institute a Capernaite butchery of Christ's flesh in the Lord's Supper, since in this mystery we affirm nothing concerning Christ's body according to the manner of this age. Rather, since the whole action as regards Christ's body is heavenly, spiritual, and mystical, things which happen to the bread are attributed to Christ's body on account of the sacramental union, although none of these things takes place in Christ's body itself. Thus being seen with bodily eyes, broken, touched with hands, ground with teeth, and similar things which occur throughout the writings of the holy Fathers are attributed to Christ's body in the Lord's Supper on account of the bread, to which they happen, although none of these things takes place in the substance of Christ's flesh, as we said above according to the judgment of learned antiquity.
+
+**134.** But we would wish that those who charge us in their writings with a Capernaite butchery of Christ's flesh, and on this account try to make our doctrine hateful to their hearers, would first agree among themselves in this matter. For the chief patrons and fiercest defenders of their error testify in public writings that they hold us excused on this account, since they condemn not only that gross and Capernaite eating of Christ's flesh, but also every, every, every real presence and eating, in whatever manner, whether heavenly or supernatural, or whatever other manner can be conceived or named. [The Heidelberg theologians in their *Apology*.]
+
+**135.** Likewise, with witty and diabolical sarcasm they mock this supreme mystery: when we call the manner of presence ἄρρητον, ineffable, they affirm that it is rightly ineffable, because no one can express what does not exist. For this impiety they will pay the penalty to the Son of God, whom they mock here.
+
+<!-- Source: canvas 179, printed p. 155 -->
+
+**136.** But it is useless to dispute with them concerning the eating by the unworthy, since they do not believe that Christ's body is really present in any manner to the worthy, that is, to true believers.
+
+**137.** For they say that Christ's body is nowhere except in heaven, wherever that may be, and that it does not descend to us until the consummation of the age.
+
+**138.** But when they say that Christ's body is truly present—words by which they deceive the simple—they understand that presence by which they command believers to ascend by their faith into that most distant place in heaven where Christ's body is, and in this manner through faith make Christ's body present to themselves when they eat the bread of the Supper and drink wine from the cup.
+
+**139.** It is as when two people have a castle situated at a distance: one looks at it and in this way makes it present to himself, while the other closes his eyes and does not look, and in this respect does not have it present. Yet neither approaches the castle, nor does the castle approach him. Thus, they say, the godly have Christ's body present to themselves through faith, though it remains far away in heaven, but the others do not, since they do not think of Christ through faith.
+
+**140.** But when they say that not only the worthy but also the unworthy receive Christ's body, they understand this only of the sacramental bread which Christ called his body: not only the worthy but also the unworthy receive this sacramental body. Yet, they say, it receives nothing from Christ's body beyond the name and appellation, just as the human nature in Christ has the name of omnipotence, of which it never becomes either capable or a participant.
+
+**141.** But from God's Word we teach such a presence of Christ's body in the Lord's Supper that neither Christ, as regards himself, needs to descend, nor we, as regards his presence in the Supper, need to ascend into some place in heaven, as Luther clearly explained.
+
+**142.** For when we firmly believe that Christ according to his human nature has been placed in the seat of divine majesty at the right hand of God's power, which fills heaven and earth, as the Apostles' Creed and the clearest testimonies of Scripture confirm, there is no need for this ascent or descent imagined by human reason.
+
+**143.** Fifty years ago Dr. Luther refuted the mockeries of the Sacramentarians, who, on account of this supreme majesty to which Christ's flesh has been exalted, send us off to beer mugs and cabbage to enjoy Christ's body and blood there. God will not allow such words to go unpunished.
+
+<!-- Source: canvas 180, printed p. 156 -->
+
+**144.** But if those mockers of the Son of God and his testament, who in their hypocrisy wish to seem to honor Christ's body in this way, have a conscience, let them briefly answer the following questions for us.
+
+**145.** Do they believe that God is everywhere in his essence—everywhere, I say—whose divine nature surpasses the human as much as the Creator surpasses the creature?
+
+**146.** If they confess this, which I nevertheless greatly doubt—if, I say, they believe this—let them answer us: do they believe that God himself in his divine essence is present in all beer mugs, cabbage, and common bread?
+
+**147.** Is it connected with God's honor or dishonor that he is present to all things, even the smallest, sustaining and preserving them—each one, I say, excepting nothing? Here, I say, let them answer. For this necessarily follows if we believe that God—the divine nature and essence, I say—is everywhere and fills all things. Jeremiah 23.
+
+**148.** But if they keep their mouths shut here, they stand convicted in their own conscience before God and men, not of ignorance but of extreme malice, because before the unlearned people they accuse us of dishonoring Christ's most holy body by the doctrine of his majesty. I pass over other blasphemies; for with my whole heart and breast I shudder even to think of them, much less hear or repeat them. They call this communicated majesty of Christ the man—which the plain article of faith concerning his session at God's right hand and the most evident testimonies of Holy Scripture, with the unanimous agreement of the holy Fathers, attribute to Christ according to his human nature—a goddess and a many-breasted Diana, a little whore, the devil's daughter, whose father is the devil and whose mother is Brenz. It is a wonder if fire does not fall from heaven, so that the earth swallows these blasphemous men alive, like Korah, Abiram, and Dathan, and infernal fire receives them.
+
+**149.** By these dreadful words they will undoubtedly hasten the coming of the Son of Man to judgment, so that he may at last put an end to such blasphemies.
+
+**150.** But we adore and worship this majesty, and Christ according to his human nature placed in it and exalted to the right hand of almighty God; and in adversity we place all our hope and consolation in it. Namely, a man—a man, I say—our brother, our flesh, is present with us in all our miseries and tribulations, hears the groans of our heart even as man, and nothing is unknown to him even as man. He is far more present to us than we are to ourselves.
+
+<!-- Source: canvas 181, printed p. 157 -->
+
+**151.** Therefore we also detest as blasphemous this statement of the Sacramentarians, by which they openly affirm that Christ, now placed in glory at the Father's right hand, does not know all things according to his human spirit, but knows in his soul as much as it is fitting for him to know and as much as suffices for him to exercise judgment; that he is not καρδιογνώστης, the knower of hearts; that he possesses only as much knowledge of God and his works as the divinity reveals to him. For, they say, knowing all things is a property of God alone, which is communicated to no flesh, and therefore not even to Christ's human nature. Thus far the blasphemous Sacramentarians concerning Christ's humanity. [The Heidelberg theologians in their *Confession concerning Three Articles*, etc.]
+
+**152.** We have also judged it necessary carefully to admonish concerning the eating of Christ's body that the eating proclaimed in the sixth chapter of John is one thing, and that instituted in the Lord's Supper another.
+
+**153.** For that concerning which Christ preaches in John 6 takes place by faith alone, without external symbols, only by those who truly believe in Christ, always unto life and never unto judgment.
+
+**154.** But that instituted by Christ in the sacrament takes place orally, with external signs, not only by true believers but also by ungodly hypocrites, not only unto life but also unto judgment.
+
+**155.** Therefore it must be carefully observed that although the holy Fathers, the teachers of the primitive Church, applied Christ's discourse to the sacrament of the Supper, they by no means established one and the same eating on that account.
+
+**156.** For since, as regards Christ, it is one and the same body—or flesh—of Christ that is discussed in John 6 and in the Supper, and since in the use of the Supper the eating which takes place by faith in Christ also accompanies the sacramental eating, and there are not two bodies of Christ, on this account we rightly say that Christ's discourse in John 6 was applied to the Lord's Supper.
+
+**157.** But we plainly assert with the Apostle that not only the godly and true believers, but also ungodly hypocrites who feign faith and godliness, receive in the use of this sacred banquet the same, indeed that very body of Christ which the godly receive, but unto judgment, not unto life.
+
+**158.** For Christ is not only Savior but also Judge, to whom the Father has given all judgment “because he is the Son of man.” John 5. He, present and efficacious, works judgment in unbelieving hypocrites as surely as he works life in true believers.
+
+**159.** But the cause of judgment and death is not Christ's flesh, which is the life of the world, but human unbelief.
+
+**160.** For just as numerically the same rays of the sun melt wax and <!-- Source: canvas 182, printed p. 158 --> harden clay, which happens because of the difference in the material of the clay and wax upon which the sun's rays act, so the same body of Christ, received in the Supper by the worthy and the unworthy, also produces different effects because of the difference in people. Thus in the godly, remaining in himself Judge, he nevertheless does not judge them but gives them life; and in the ungodly, being in himself Life, he nevertheless does not give them life, because of their unbelief, but judges them.
+
+**161.** And although, as far as they are concerned, they dishonor Christ's body, of which they are guilty, as the Apostle speaks—not of bread—nevertheless it is no less glorious for Christ himself to exercise judgment in them to display his righteousness than to work life and salvation in believers to declare his mercy.
+
+**162.** Therefore the Sacramentarians err by the whole breadth of heaven and openly contradict the Apostle's words when they teach that ungodly hypocrites do not eat Christ's body but only bread, since the Apostle distinctly says: “He that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord's body.” He does not say, “Not distinguishing this bread from other common bread,” as the Sacramentarians' gloss has it, but “not discerning the Lord's body.”
+
+**163.** For although the Apostle uses only the word “bread” in the words mentioned, nevertheless he significantly adds the pronoun “this”: whoever, he says, eats of this bread unworthily. Now this is the bread of which Christ said, “This is my body.” Therefore they do not eat bread only, but the Lord's bread, which is Christ's body.
+
+**164.** St. Augustine speaks with the Apostle when he says, “Judas ate the Lord's bread against the Lord.” By these words he by no means intended to say that Judas ate nothing but bread, but that he did not also receive the power of the sacrament as the other apostles did. Augustine confirms this, saying: “Therefore let all this avail us to this end, beloved, that we not only eat Christ's flesh in the sacrament, which many evil people also do, but eat and drink even unto participation in the Spirit, so that we remain as members in the Lord's body, so that we may be enlivened by his Spirit.” [Augustine, *Tractates on John*, 27.]
+
+**165.** Just as the preaching of the Gospel is always a sweet savor to God, as the Apostle speaks, both in those who are saved and in those who perish—to the latter a savor of death unto death, but to the former a savor of life unto life—so also is Christ's flesh in the Lord's Supper. [2 Corinthians 4.][^x-supper165]
+
+**166.** For although Christ did not come into this world to judge the world, but that the world might be saved through him, and is not the cause of the judgment or <!-- Source: canvas 183, printed p. 159 --> destruction which the ungodly eat to themselves, but their own impiety and unbelief are its cause, nevertheless, when the world does not acknowledge him, he also receives from the Father judgment which he now exercises invisibly, but which will be manifested on the last day.
+
+**167.** Therefore ungodly hypocrites can, by their unbelief and impiety, reject Christ as Savior so that he does not work life and salvation in them. But, willing or unwilling, they are compelled to admit the same Christ as Judge, who works his horrible and dreadful judgment in their inward parts and inmost spirit. In this age this takes place through hardening, sometimes also through manifest despair.
+
+**168.** Therefore, first of all, we condemn Karlstadt's delusion, who contends that by the pronoun “this” Christ indicated his own body, not the bread of the Supper.[^x-supper168]
+
+**169.** Next, also Zwingli's interpretation, who interpreted the word “is” as “signifies” in order to teach the absence of Christ's body.
+
+**170.** Likewise also Oecolampadius's doctrine, who by the word “body” in Christ's testament understood nothing other than a figure of Christ's body, denying the true presence of Christ's body.
+
+**171.** We indeed gladly acknowledge that in explaining this mystery the holy Fathers called the bread and wine signs, a figure, symbols, ἀντίτυπα, antitypes, and similar things. But that they meant bare symbols, or things which only signify or represent Christ's absent body, can in no way be demonstrated.
+
+**172.** We also condemn Calvin's and his associates' doctrine concerning the Supper. Although they may not approve everything in their predecessors, nevertheless they share the same error with them and teach that Christ's body is as far removed from the bread of the Supper as the highest heaven is distant from the earth. In its place they thrust upon the Church the power of Christ's body instead of the body itself.
+
+**173.** We also condemn Schwenckfeld's error, who falsely teaches that the eating of Christ's flesh outside the sacrament is the same as that which takes place in the Lord's Supper, except that in the Lord's Supper external signs are added, whose use he calls a thanksgiving for the inward eating effected through faith.
+
+**174.** We also condemn the papists' transubstantiation, by which they teach that the substance of bread is converted into the substance of Christ's body, only the forms or accidents remaining.
+
+**175.** We also condemn the annihilation of bread which they have taught, in whose place Christ's body succeeds.
+
+<!-- Source: canvas 184, printed p. 160 -->
+
+**176.** Likewise, we condemn the papists' sacrilege, by which, contrary to the express words of Christ's testament, they have deprived the laity, as they call them, of one part of the sacrament for frivolous reasons which Gerson recounts.
+
+**177.** Nor does the concomitance which they have invented have any place here. They derive it from the property of a natural body, that a living body is not without blood. But this presence of Christ's body and blood is not natural; it is a mystery. Therefore no manner of its distribution is to be conceived or established other than that defined by God's Word and required by the nature of the mystery.
+
+**178.** Hence Gelasius rightly says: “We have learned that certain persons, having received only the portion of the sacred body, abstain from the cup of the sacred blood. These persons, since they are said to be bound by some superstition unknown to me, must undoubtedly either receive the entire sacraments or be excluded from them entirely. For the division of one and the same mystery cannot take place without great sacrilege.”
+
+**179.** We also condemn the adoration, carrying about, and enclosure of the consecrated bread, whose use was instituted by Christ so that it should be eaten in remembrance of his death. If one departs from this use instituted by Christ and establishes a new worship, horrible idolatry is committed.
+
+**180.** In particular, we condemn the papal Mass as an abomination, by which the sacrament instituted by Christ in remembrance of his suffering and death is converted into a propitiatory sacrifice offered daily to God the Father for the sins of the living and the dead, for guilt and punishment, in dishonor of the sacrifice once offered by Christ for the sins of the whole world.
+
+**181.** We also condemn the Jesuits' heretical and Nestorian doctrine, by which they teach that Christ's body is only in heaven and, while the reality of the human nature is preserved, cannot be simultaneously in heaven and on earth.
+
+**182.** From this it is understood that the Jesuits are not merely Calvinists but even worse than they. For instead of Christ's true body, which remains in heaven and which they deny to be present simultaneously in heaven and on earth, they invent another, new body and set it before God's Church to be adored in the sacrament instead of that true body of Christ—a body not born from the substance of the Virgin Mary but made from the substance of bread. For, in their opinion, Christ's true body cannot succeed in the place of the substance of bread annihilated or ceasing to exist, since that body is in heaven and, with the reality of the human nature preserved, can in no way be on earth.
+
+<!-- Source: canvas 185, printed p. 161 -->
+
+**183.** This is the true doctrine, faith, and confession concerning the Lord's Supper, drawn from the fountains of Israel, consistent with itself in every part, which Luther left us.
+
+**184.** There is only this one way to establish peace and concord with the Jesuits and Sacramentarians: having affirmed the communication of the natures in the Word's person and of their properties, and thus the majesty of Christ the man, placed at the right hand of omnipotence, which is bounded by no place, let us, according to the open and clear and by no means doubtful or obscure words of the testament of our Lord Jesus Christ, set aside all disputation and simply believe that Christ's body, by the power of God's omnipotence, is truly and really present. Christ's body, I say, not merely the power or merits of Christ's body; in a manner not local, natural, or physical, but heavenly, supernatural, and unsearchable by human understanding, which neither unbelief prevents nor human faith produces, but the majesty and indubitable word of Christ's testament. The godly enjoy him unto life through faith, while the ungodly, on account of unbelief, are judged by the same Christ. Let us not sacrilegiously divide the mystery, nor turn it to another use outside the order instituted by Christ, but, celebrating the remembrance of Christ's death, let us eat both orally and with true faith, to confirm confidence in the forgiveness of sins which the single propitiatory sacrifice of Christ's death on the cross obtained for us. And thus there will be peace and concord.
+
+**185.** May God the Father grant this to us through Jesus Christ in the power of the Holy Spirit, to whom be praise, honor, and glory forever. Amen.
+
+[^x-supper165]: The source prints 2 Corinthians 4; the passage is 2 Corinthians 2:15–16.
+
+[^x-supper168]: The source misprints 268; the consecutive number 168 is restored.

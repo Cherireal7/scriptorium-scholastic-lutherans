@@ -51,3 +51,5 @@ Drafted VIII in full (53 theses, canvases 91–101), IX in full (101 proposition
 ## 2026-12-07 — X working checkpoint
 
 X, On Christ's Person: complete first draft through numbered 300, canvases119–160; 301 numbered paragraphs because the printed duplicate58 is preserved as58a and58. Sequence check passes. X, On the Lord's Supper: drafted1–61, canvases160–169. Next62 begins at bottom169 and continues170. All quotations, polemical repetitions, and Greek distinctions retained. Page156 continuation of278 restored before279. Audits remain pending. Front matter and subsequent works not yet translated.
+
+X now complete first draft: Christ's Person1–300 plus duplicate58 (301paragraphs), Supper1–185. Sequential checks pass for both; total486 numbered paragraphs. Canvases119–185 covered. Source-map updated to draft complete, audits pending. Next inserted Luther text186–188, letter188–190, address190–191, thenXI. X Supper168 corrects printed268; citation165 prints2Cor4 for2Cor2:15–16. Augustine marginal attribution atSupper97 requires collation.
