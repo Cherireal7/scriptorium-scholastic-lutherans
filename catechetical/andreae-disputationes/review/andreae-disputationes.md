@@ -9062,3 +9062,333 @@ A little later, fol. 281B:
 [^cyril-folios]: The source prints “fol. 179B” followed by “a little later, fol. 281B.” This apparent inconsistency is retained for bibliographical verification.
 
 ## Cyril, Explanation of the Twelve Chapters or Anathemas, Anathema 11, fols. 139–140
+
+<!-- Source: canvas 528, printed p. 504 -->
+
+“If anyone does not confess the Lord's flesh to be life-giving and the very own flesh of the Word himself, who is from God the Father, but regards it as belonging to someone else besides him, joined to him according to dignity or as one who has obtained only a divine indwelling, and does not rather confess it to be life-giving, as we have said, because it can give life to all things, let him be anathema.”
+
+## Cyril, On John, Book 4, Chapter 23, fols. 209–210, around Letter D
+
+“He says: You do not altogether ignorantly deny that flesh is life-giving. For if it is understood alone, it can give life to absolutely nothing, since it needs one who gives life. But when you have searched the mystery of the incarnation with praiseworthy care and have recognized the one dwelling in the flesh, although the flesh can do absolutely nothing through itself, you will nevertheless believe that it has been made life-giving—unless you also contend that the Holy Spirit cannot give life. For because the flesh has been joined to the life-giving Word, it has been made wholly life-giving. For it did not draw down the Word of God joined to it to its own corruptible nature; rather, it itself was raised to the power of the superior. Therefore, although the nature of flesh, insofar as it is flesh, cannot give life, nevertheless it does this because it has received the entire operation of the Word. For it is not the body of just any man, whose flesh can profit anything. For the body not of Paul or Peter or the rest, but of Life himself and our Savior Jesus Christ, in which the fullness of the Godhead dwells bodily, can do this. For if honey, being naturally sweet, makes sweet the things with which it is mingled, will it not be foolish to think that the life-giving nature of the Word has not given the man in whom it dwells the power of giving life? For these reasons the flesh of all the others indeed truly profits nothing; but Christ's flesh, because the only-begotten Son of God dwells in it, alone can give life.”[^cyril-209]
+
+[^cyril-209]: The source prints “whose flesh can profit anything” (*cuius caro prodesse quidquam potest*) in the sentence denying that this is the body of an ordinary man. The apparently anomalous wording is retained pending comparison with the cited Cyril edition.
+
+## The Same, Treasury, Book 12, Chapter 15, fol. 167, around Letter B
+
+“A certain condition and property, or, if you wish, dignity, necessarily belongs differently to the creature and to the Creator. The creature is a servant; the Creator is Lord. But the creature also, joined to its Lord, is delivered from its own condition and transferred into a better one. Thus our nature, assumed by the Son of God, exceeded its own measure and through grace was transferred into the condition of him who assumed it.”
+
+## The Same, On John, Book 2, Chapter 144, Volume 1, fol. 134, around Letter D
+
+“Therefore he immediately adds the reason why he said that these things were given to him by the Father, saying, ‘because he is the Son of man,’ that you may understand that all things were given to him as man, who, since he is a creature, has nothing from himself. But the only-begotten <!-- Source: canvas 529, printed p. 505 --> Son is not a partaker of life, but is naturally Life, as the Father is.”[^cyril-144]
+
+[^cyril-144]: “Chapter 144” is printed in the source and is retained for verification.
+
+## The Same, Book 3, Chapter 37, Volume 1, fol. 181, around Letter C
+
+“For Christ's body gives life and through participation in itself brings us to incorruption. For it is not the body of someone else, but of Life himself, retaining the power of the incarnate Word and full of his might, from whom all things live and exist.”
+
+## The Same, Book 4, Chapter 14, p. 201, around Letter B
+
+“Therefore, since the Savior's flesh, joined to the Word of God, who is naturally Life, is life-giving, when we eat it we then have life in ourselves, being joined to that which has been made life.”
+
+## The Same, Chapter 18, p. 204, around Letter C
+
+“I assumed mortal flesh, but because, being naturally Life, I dwell in it, I have reformed it wholly according to my life.”
+
+## The Same, Chapter 24, p. 210, after Letter C
+
+“The nature of the flesh itself cannot give life through itself. For what more would the nature of the Godhead possess? Nor is it understood to exist alone in Christ, but it has joined to itself the Son of God, who is consubstantially Life. Therefore, when Christ calls it life-giving, he attributes the force of giving life not so much to it as to himself, or to his own spirit. For spirit gives life through itself, to whose power the flesh has ascended through the conjunction. But how this takes place we can neither understand with the mind nor express with the tongue; rather, we receive it in silence and firm faith.”
+
+## The Same, Book 10, Chapter 13, p. 501, around Letter B
+
+“The united flesh, made the flesh of the Only-Begotten, has been transferred to the power of life.”[^cyril-unigeniti]
+
+[^cyril-unigeniti]: The compressed printed phrase reads “Caro unita, facta unigeniti caro” on provisional collation; the translation of this sentence requires checking at higher magnification before finalization.
+
+## The Same, Book 11, Chapter 21, p. 552, around Letter B
+
+“For the flesh itself also was not holy from itself, but, by conjunction with the Word, in a certain manner reformed according to the power of the Word, it is a cause of salvation and sanctification to those who partake. Therefore we attribute the power of divine operation not to the flesh insofar as it is flesh, but to the nature of the Word.”
+
+## Dialogues, Book 6, fol. 356, around Letter B
+
+“Therefore he is indeed glorified by the Father, not because he needs glory, since he is understood apart from the flesh also to be God from God, but because he was man, not possessing as a fruit of his own nature the power of working efficaciously, but possessing it in a divine manner through the union and ineffable concurrence, understood to be that of God the Word with humanity.”
+
+## The Same, On the Right Faith to Theodosius, p. 278, around Letter C
+
+“Whence he himself is the Life of all things, and is said among us to give life on account of his ineffable birth from the living Father. Yet one may <!-- Source: canvas 530, printed p. 506 --> see where the glory of divine efficacy is properly attributed to the flesh. Will they not also confess that the earthly flesh was inactive with respect to being able to give life, insofar as its own nature is concerned?”
+
+## On John, Book 4, Chapter 24, fol. 210, around Letter B
+
+“He shows that his whole body is full of the life-giving power of spirit. For here he calls the flesh itself spirit, not because it has lost the nature of flesh and been changed into spirit, but because, supremely joined with it, it has drawn in the entire force of giving life.”
+
+# Disputation on the Lord's Supper and on the Person of Christ
+
+1585\. Respondent: M. Christoph Freius, of Passau.
+
+## Proposition I
+
+**1.** Since amid so great a variety of opinions I had long been considering publishing my confession concerning the disputed articles of our religion, when the occasion presented itself I wished at this time publicly to set forth my judgment chiefly concerning two parts of it. The first concerns the Lord's Supper, and the other the person of Christ.
+
+**2.** Although in respect of order the person of Christ precedes the Lord's Supper, nevertheless, because the controversy first arose concerning the Lord's Supper, and the other concerning Christ's person followed it, we too shall retain the same order.
+
+**3.** The Lord's Supper is a sacrament and heavenly banquet, in which, together with the outward symbols, bread and wine consecrated by the Lord's Word, the true body and true blood of our Lord Jesus Christ are distributed in the mystery and outward use of the symbols, that we may know God's promise to be firm and ratified. By it he pledged that, on account of his obedience, passion, and death, the Father would be propitious to us and grant us eternal life.
+
+**4.** But this sacrament consists chiefly of three parts: (1) the outward elements, bread and wine; (2) Christ's body and blood; (3) the words of Christ's institution or testament, not mutilated but entire.
+
+**5.** In our time our controversy is chiefly with three <!-- Source: canvas 531, printed p. 507 --> sects: (1) the papists; (2) the Zwinglians, or Calvinists; (3) the Schwenckfeldians.
+
+**6.** Among these we pass over the papists, who in this kind of subject suffer chiefly from errors concerning transubstantiation; the offering for the sins of the living and the dead; carrying the sacrament about; enclosure; adoration; and deprivation of one kind. All these we steadfastly condemn as openly conflicting with the words of Christ's testament and manifestly impious.
+
+**7.** Likewise we also reject and abhor the error of the Schwenckfeldians, who openly deny that the Lord distributes spiritual gifts through outward and visible organs and instruments.
+
+**8.** But we shall deal chiefly against the Zwinglians and Calvinists, who impiously endeavor to propagate their error far and wide to suppress the simple truth of the words of the testament.
+
+**9.** The chief point of controversy concerns the true and real presence of Christ's body and blood in this sacred banquet, without regard to the faith or unbelief, worthiness or unworthiness, of the guests. From the beginning of this controversy Zwingli manifestly and candidly denied this. In its place they openly assert bread and wine to be only signs of Christ's true but absent body and blood, by which Christ's body and blood are merely signified.
+
+**10.** But after his successors saw that very many were offended by the denial of this presence, they too began to discuss the presence and assert it in words.
+
+**11.** Yet they locate it partly in the words of Christ's testament and partly in faith, in such a manner that they stubbornly contend that there is none without faith.
+
+**12.** For neither do they number the sacraments among absolute things, but have placed them among relative things, because they have reference to the faith of the godly for whom they were instituted. In this matter we affirm that they have fallen shamefully.
+
+**13.** For things to which some relation attaches are not immediately to be referred to the category of relation. By this reasoning God himself would not exist absolutely, since all things attributed to God are said of him relatively with respect to created things.
+
+**14.** Thus in the Lord's Supper all the things of which the sacrament consists are absolute: namely, bread and wine, Christ's body and blood, and the word of this testament, and therefore also the action both of Christ and of the disciples. The end of all these is to confirm and seal the promises made in Christ concerning the forgiveness of sins, and to rouse the faithful <!-- Source: canvas 532, printed p. 508 --> to gratitude for so great a benefit, mutual charity, patience, and undoubting hope.
+
+**15.** Thus Christ himself, and thus his passion, death, and obedience, are absolute things, truly existing whether the world believes or does not believe.
+
+**16.** From this it is manifest that the Zwinglians, who depart from their patriarch's candor, err by the whole breadth of heaven in measuring the substance of the entire sacrament and the presence of Christ's body and blood in the Lord's Supper by faith alone.
+
+**17.** For the account of the sacraments is not the same as that of relative things, as though, just as one who has begotten no children is not a father, so the sacrament of the Supper were not a sacrament, or Christ's body and blood were not present, if men do not believe.
+
+**18.** But the truth of the sacraments depends upon Christ's Word and his institution, in which he says absolutely, “This is my body; this is my blood,” etc., making absolutely no mention of faith or unbelief.
+
+**19.** Since this cannot be denied, they flee in vain to the analogy of the sacraments. Comparing the sacraments of the Old Testament with the sacraments of the New Testament, they falsely assert that the account of all is the same in every respect, only the signs being changed.
+
+**20.** For there is a great distinction between the sacraments of the Old and New Testaments, in that the former only signified, figured, and foreshadowed Christ according to the flesh, whereas the sacraments of the New Testament present him himself as present. [1 Corinthians 10; Hebrews 10.]
+
+**21.** Although there is one general definition of all the sacraments of the Old and New Testaments, taken partly from the outward elements and partly from their end, by which they are called outward signs through which the divine promises concerning Christ and God's grace and paternal will toward us are sealed, nevertheless the account of all is not therefore simply the same, so that they do not differ among themselves.
+
+**22.** For the differentia of the sacraments is taken not only from the dissimilarity of the outward signs, but also from the Word by which they are constituted.
+
+**23.** Therefore, since Christ, instituting the sacrament of his body and blood, took bread and wine and said, “Take, eat; this is my body, which is given for you. Take, drink; this is my blood of the new testament,” etc., it is manifest and undoubted that he imparted with those outward signs not merely a sign or figure of his body and blood, but this very body and this very blood.
+
+<!-- Source: canvas 533, printed p. 509 -->
+
+**24.** For Christ himself expressly testifies to this by the added words: “Which is given for you”; “which is shed for you.” This body, I say, and no other.
+
+**25.** But the arguments which the adversaries oppose from the properties of a defined and circumscribed body are all together merely inventions of human reason, which is blind in divine things.
+
+**26.** For just as these are most true in natural things, so in heavenly things they have no force.
+
+**27.** For just as the properties of a natural body insofar as it is a body differ from those of an animate body insofar as it is animate, so also the properties of a body personally united with the Son of God are different; the ancient ecclesiastical teachers call it deified.
+
+**28.** Therefore the absurdities inferred from asserting the real presence of Christ's body in the Lord's Supper celebrated in different places at one and the same time are to be disregarded entirely, since they occur only to the senses and blind reason.
+
+**29.** For what they clamor about concerning its natural, physical, local, and circumscribed presence, its local entrance into the mouths of the faithful, and Capernaumite butchery in this sacred banquet, are inventions of the human brain, not divine oracles, and have long since been refuted a thousand times by our men. For the manner of this presence is not natural, physical, or circumscribed, but heavenly and divine.
+
+**30.** Therefore, since no necessity, and especially not the analogy of faith, commands us to depart from the simple meaning of the words of Christ's testament, we godly affirm that the literal expression must be steadfastly retained and asserted.
+
+**31.** For although the Son of God, conceived by the Holy Spirit and born of the Virgin Mary, assumed a true and natural body in her womb—a body which truly suffered under Pontius Pilate, was crucified, died, and was buried, in which also he rose again the third day, ascended into heaven, and will come from there to judgment; a body in which he had all the properties of a physical body on earth before his death and now has the properties of a glorious or spiritual body, to which our bodies will be conformed in the resurrection; a body which, considered in itself and in the property of its own nature, was therefore always present in only one place—nevertheless, because it is personally united with the Word, which is the right hand of the omnipotent Father, we do not doubt at all that by the power of this omnipotence he can not only make his body present everywhere in a heavenly and supernatural manner, but also in reality accomplishes what he promised according to the words of his testament.
+
+<!-- Source: canvas 534, printed p. 510 -->
+
+**32.** And this no less after his visible ascension into heaven than when he still walked bodily on earth and sat beside his disciples at the Last Supper. For this body is not only personally united with God's right hand, but also after the resurrection was exalted to that same right hand of God's omnipotent power and majesty. And now Christ, present in a heavenly manner also in his humanity, through the communicated power of the divinity, governs, rules, and mightily exercises dominion over all creatures, visible and invisible, in this age and the age to come.
+
+**33.** Therefore, when his will is established from the words of Christ's testament, and his power is circumscribed by no limits, no reason can be shown which can shake the faith of the godly.
+
+**34.** But as for the sacramental phrases which the adversaries produce—“Circumcision is the covenant”; “The lamb is the Passover, or passing over, of the Lord”; “The rock is Christ”; “Baptism is the washing of regeneration”; “The ark is YHWH”—that is, “signifies,” or “is a sign of the covenant,” “signifies the passing over,” “signifies Christ,” “signifies regeneration,” “signifies the Lord”: by these they endeavor to defend their opinion, as though similarly bread and wine also merely signified Christ's body and blood. These are asserted by the adversaries with no less ignorance and vanity.
+
+**35.** For when it is said, “Circumcision is the covenant,” circumcision by no means signifies merely the removal of a little piece of skin, but embraces the entire covenant comprehended in the Lord's Word. When this Word is taken away, circumcision is not a sacrament, as may be seen among the Turks and the Jews living among us. [Genesis 17.]
+
+**36.** This covenant stands firm on God's side and is always sure and ratified, even if the circumcised people is unbelieving and does not enjoy this benefit. For the Lord remains true even if every man is found a liar. Nor does unbelief make God's faithfulness void, as the Apostle says. [Romans 3.]
+
+**37.** Moreover, this phrase occurs nowhere in Scripture: “The lamb is the Passover, or passing over, of the Lord.” Rather, it is an invention and most vain fiction of the lying spirit who appeared in a dream as a teacher to his disciple Zwingli when he was in the greatest straits, having to give an account of his opinion concerning the Lord's Supper. Concerning him Zwingli himself wrote that he did not remember whether he was black or white. [Zwingli, in the Subsidy, volume 2 of his works.]
+
+**38.** Thus also baptismal water, or its sprinkling, is not Baptism, that is, the washing of regeneration, without God's Word. But when the Word <!-- Source: canvas 535, printed p. 511 --> is added, it is not merely a sign of the washing of regeneration, but is the washing of regeneration itself. [Titus 3; Ephesians 5.]
+
+**39.** Thus nowhere is it read as written, “The ark of the testimony is YHWH,” so as to require the Zwinglian interpretation, “The ark signifies the Lord.”
+
+**40.** Nor did the Israelites address the ark by this name, but the Lord himself, who promised his particular presence in this place where the ark had been set. [Numbers 10.]
+
+**41.** Thus in Paul's words, “The rock is Christ,” the rock does not signify Christ, but Christ, says Paul, is the very rock which followed them, namely the spiritual rock. [1 Corinthians 10.]
+
+**42.** Therefore it is Satan's mockery that in place of the kernel, that is, Christ's most precious body and blood, they endeavor to thrust shells upon us, that is, signs.
+
+**43.** Likewise they themselves have long since begun to be ashamed of what Zwingli displayed like a Gordian knot: “The flesh profits nothing; therefore in the Lord's Supper it is neither present nor offered to be eaten with the mouth.”
+
+**44.** For when they perceived that “Christ's flesh profits nothing” sounded exceedingly harsh, they ceased pressing this argument further. Likewise also that saying, “Whatsoever is born of the flesh is flesh,” which the Zwinglians also interpreted of Christ's flesh, not without horrible blasphemy.
+
+**45.** Therefore, when they saw themselves driven from all the defenses of their error, they preached at length concerning spiritual eating, which is nothing other than believing in Christ the Savior, that he delivered his flesh unto death for us.
+
+**46.** But Christ did not institute this at the Last Supper, since it ought to be continual among the truly godly in all places and times, and thus also in all their outward banquets.
+
+**47.** Rather, to confirm it he consecrated this heavenly banquet, in which he willed that in the mystery this very body and blood should be distributed by the hands of ministers and received in the mystery by the bodily mouth with the symbols.
+
+**48.** Hence this communion of Christ's body and blood which takes place with the mouth can take place unto judgment when the Lord's body is not distinguished from profane food. [1 Corinthians 11.]
+
+**49.** But neither the presence nor the eating is therefore physical because it is said to take place with the mouth.
+
+**50.** For what takes place properly in the symbols themselves takes place sacramentally, that is, mystically, in Christ's body and blood.
+
+<!-- Source: canvas 536, printed p. 512 -->
+
+**51.** But when we say that it takes place mystically, using a phrase not unusual among ecclesiastical writers, we by no means understand or interpret it in the manner of the Zwinglians and Calvinists. For them it signifies nothing other than a faithful remembrance by which we believe that Christ's body was delivered for us and his blood shed for our sins.
+
+**52.** Rather, we understand the presence and operation by which Christ confirms the faith of the godly in the use of this sacrament and judges impenitent hypocrites.
+
+**53.** Since this seems absurd and impious to the adversaries—namely, that the most holy body should be received by profane men with an impure bodily mouth—they wickedly accuse our men of a Capernaumite butchery of Christ's flesh.
+
+**54.** For they know no other manner of this real presence than that gross, physical, and local one which, contrary to the testimony of their own conscience, they impute to our men.
+
+**55.** Likewise also the monstrous diffusion and extension of Christ's body, which our men have always and steadfastly condemned as a wicked invention of our adversaries.
+
+**56.** Therefore, after they see themselves convicted of error in the doctrine concerning the Lord's Supper and hemmed in on every side, they have transferred the entire disputation from the Lord's Supper to Christ's person. Concerning this they now chiefly stir up controversies everywhere.
+
+**57.** And although for them the account of Christ's presence in many places and in all places is the same, nevertheless, omitting the former and shamefully pretending as though there were no longer any controversy concerning Christ's true presence in the Lord's Supper, they have undertaken to assail that presence by which he is said to be present in all places. Concerning this I too shall briefly set forth my judgment.
+
+## On the Person of Christ
+
+**58.** But in this there is agreement between us and our adversaries: that in Christ there are two natures, divine and human.
+
+<!-- Source: canvas 537, printed p. 513 -->
+
+**59.** There is also agreement in this, if you look at the words: that in Christ there is one person, not two.
+
+**60.** That these same natures in Christ's person are neither separated nor mingled, but personally united.
+
+**61.** That each nature preserves its essential properties intact even in the union itself.
+
+**62.** That a property of one nature cannot become a property of the other nature.
+
+**63.** That the properties of the divine nature are naturally and essentially common only to the three persons, on account of the absolutely simple unity of the divine nature and essence.
+
+**64.** But because the Logos assumed the human nature into the unity of his person in the womb of the blessed Virgin Mary, so that there are not two, but one Christ, God and man, we steadfastly assert that the whole Christ is present everywhere.
+
+**65.** But when we say “whole,” we embrace both natures: namely, that he is truly and really present everywhere not only in his divinity but also in his humanity.
+
+**66.** Although the essence of the divinity is infinite and fills all things, nevertheless it is not therefore necessary that the assumed human nature become infinite in essence, or be diffused or extended into all places, so as to fill all things with the divine nature.
+
+**67.** For the divinity, or deity, is great not in bulk but in power; its presence in creatures admits no diffusion.
+
+**68.** Paul testifies that all its fullness dwells bodily in Christ. Almost all ecclesiastical writers rightly interpret this of the flesh, Christ's body, as the temple of the deity—of his human nature—since the fullness of the deity, which is not a body or bodily, cannot dwell bodily in itself. [Colossians 2.]
+
+**69.** Therefore it is a most gross invention of the sacramentarians, who say that the assumed humanity adheres to the divinity as Antwerp to the ocean and the body of a planet to its heavenly sphere.
+
+**70.** For neither is the whole ocean contained in Antwerp nor the whole sphere in the planet's body. Therefore let no one allow himself to be deceived by the sacramentarians' analogies, which they misuse to deceive the simple, against the mystery of the wonderful presence of the man Christ in all creatures, which he truly and really governs by his presence.
+
+**71.** From this it also follows manifestly and irrefutably that the Logos not only can communicate a mode of presence to the <!-- Source: canvas 538, printed p. 514 --> assumed nature without diffusion of himself or of the human nature, but has actually communicated it through this ineffable personal union and exaltation to the right hand proper to God's power and majesty. And this nature, now placed upon the seat and throne proper to the deity, rules over all creatures, heavenly and earthly, not absent but present.
+
+**72.** He possessed this majesty also when he still walked on earth. But, placed in the state of self-emptying, he did not exercise it in all creatures until he laid aside the form of a servant. [Philippians 2.]
+
+**73.** But we must diligently beware lest the analogy of kings or princes and their government engender in us carnal thoughts concerning the kingdom and government of the man Christ over all creatures.
+
+**74.** For because of their limitation, since they cannot always be present in all places together and at the same time, they employ the delegated service of counselors, governors, and other officials.
+
+**75.** But it is not permissible even to think of attributing government of this kind to the man Christ.
+
+**76.** For although Christ, as King and High Priest, also has his ministers in the commonwealth and the Church, nevertheless he does not employ their delegated service as kings and princes do, who are often ignorant of what is happening throughout their kingdom and of what is done in their name, and are sometimes shamefully mocked and deceived by their ministers. Rather, Christ himself, God and man, is most immediately present to all and each, placed in respect of his humanity above all principality, power, and dominion, and every name that is named in this age and that to come. He ascended above all heavens that he might fill all things, and is with his own all days, even to the consummation of the age. He also works all things in all and gives increase to the labors of his ministers. [Ephesians 1; Ephesians 4; Matthew 28.]
+
+**77.** How this takes place no mind can conceive, no sense perceive, no human understanding comprehend.
+
+**78.** But let the express testimonies of Scripture suffice for our faith, which openly attribute this majesty to Christ according to his human nature.
+
+**79.** These admit no Zwinglian or Calvinian *alloiōsis*, or interchange of names, by which one nature is taken for the other. This is not merely a human invention but a diabolical fiction, by which Christ's humanity is not only stripped of its majesty and deposed from God's right hand, but the hypostatic union also is openly dissolved and removed.
+
+<!-- Source: canvas 539, printed p. 515 -->
+
+**80.** For as regards the majesty of the divinity, which is defined by the properties of the divinity, all openly see that if the humanity is stripped of these, no personal union of the natures in Christ can stand.
+
+**81.** For the properties of the divinity—all of which, in respect of communicated majesty, we comprehend under the word “omnipotence”—differ in nothing from the essence of the divinity.
+
+**82.** Therefore, since God alone is omnipotent, but according to the adversaries' opinion the man assumed by the Logos into the unity of the person cannot really be capable of or partake of God's omnipotence, whether considered in the union or outside the union, who does not see that from the same principle it will follow that man cannot be God?
+
+**83.** Hence that blasphemous invention of the Jesuits and Calvinists, by which they confidently assert that no power can bring it about that this proposition can be made true: “Man is God,” if the word “man” stands for humanity; that is, if, placed as the subject in this proposition, it signifies a true man who consists of a body and rational soul.
+
+**84.** Therefore, in this proposition, “Man is God,” they evade the word “man” and substitute another, namely “Son of God,” in this manner: “The Son of God, who sustains the human nature, is God.” This is plainly Nestorian and, as Luther wrote, most heretical.
+
+**85.** But it is manifest to all the godly, even those moderately instructed, that this blasphemous doctrine cannot be demonstrated or confirmed by any testimony of Scripture.
+
+**86.** For if what John wrote is true, “The Word was made flesh,” where the word “flesh” necessarily signifies man, as the Nicene Creed renders it, “God was made man,” why could not this proposition also stand, “Man is God,” with the proper and customary meaning of the word “man” preserved? [John 1.]
+
+**87.** From this it is manifest that the Jesuits and Calvinists do not believe the personal union of the natures, or the unity of the person in Christ, but openly deny it, whatever they may at length discuss concerning it in specious and ornate sayings.
+
+**88.** But the foundation of their impiety is this philosophical principle: disparate things cannot really be predicated of one another. Just as we say this is true in philosophy, so in theology we openly affirm that it is not only false but also impious.
+
+**89.** When the Jesuits and Calvinists subject the mystery of the personal union to this rule, they confidently affirm: just as this proposition cannot be true, “An ox is an ass,” if the proper meaning of the subject is retained, <!-- Source: canvas 540, printed p. 516 --> so also this proposition can never, by any power, be made true of the man Christ, “This man is God,” if by the word “man” a true man is understood, consisting of a body and rational soul.
+
+**90.** Therefore they contend that what is said of Christ the man, “This man is God,” is a figurative proposition.
+
+**91.** Dr. Luther prophesied that this would happen and that Satan would at length bring this disputation to this point, though he had not yet dared openly to assert it. These are his words: “But I fear that the Devil seeks something else in this—for who among us is safe from the Devil?—namely, because he knows that Christ is called a sacrament in Scripture, as in 1 Timothy 3, he wants to arrive at this: that these too should be figurative words when one says, ‘Christ is God and man,’ etc. For he must have something in mind; he does not play the fool so entirely without purpose.”
+
+But there is no longer need of Luther's prediction, since the Calvinists and Zwinglians, together with the Jesuits, now openly profess this horrible and blasphemous doctrine concerning Christ and endeavor to defend it. Therefore the abuse of philosophy is detestable, which does not fear to subject those extraordinary predications concerning the Son of God to a rule of philosophy, and by that rule impiously and wickedly to detract from the assumed man the divine majesty proper to the deity.
+
+**92.** Hence also another no less horrible blasphemy of the Jesuits and Calvinists, by which they affirm that not even the name of omnipotence can really be attributed without blasphemy to Christ according to his humanity, or to his humanity even considered and remaining in the union itself.
+
+**93.** But both the Jesuits and Calvinists rightly ridicule the folly and gross ignorance of those who attribute omnipotence to the humanity in Christ, but take away and deny omnipresence, which is, so to speak, a part of it.
+
+**94.** But they are deceived by the persuasion of carnal thoughts in this: that Christ's omnipresence according to his human nature seems to them to signify a local diffusion which conflicts with the reality of the human nature as a creature. We also have openly condemned this in several preceding theses.
+
+**95.** For the union of the two natures in Christ's person can also be denied by a similar philosophical principle: that there is no proportion of the finite to the infinite, and therefore also no union.
+
+<!-- Source: canvas 541, printed p. 517 -->
+
+**96.** But by far the greatest absurdity to human reason is that all the fullness of the divinity dwells wholly in the flesh, or human nature—that is, the infinite in a finite nature.
+
+**97.** And government of all creatures, which subsists without the delegated service of ministers, cannot be attributed to a creature without participation in infinite majesty and power. Whoever attributes this to the man Christ can easily overcome all the absurdities of all the senses and of human reason.
+
+**98.** But a far more horrible blasphemy is added, by which they teach that Christ's human nature, even remaining and considered in the union itself, cannot be an object of religious adoration, and for this reason ought not and cannot be adored. [Lambert Daneau, in the Examination of Chemnitz's Book.]
+
+**99.** Therefore they proclaim as accursed from God's mouth, blasphemous, idolatrous, and condemned whoever directs religious adoration also to Christ's flesh and human nature.
+
+**100.** But that the adoration of Christ's flesh as mediator and advocate is by no means the same as religious adoration.[^supper1585-100]
+
+[^supper1585-100]: This proposition is printed “101,” followed by another “101.” The first has been numbered 100 to restore the evident sequence; its text is fully retained.
+
+**101.** Therefore no thought of the flesh or human nature is necessary; indeed, it must be entirely removed in the religious adoration of God and the divine nature, even in Christ himself, since this honor is due to God alone. [In the Assertion against Jakob Andreae's Last Writing, printed at Geneva in the year etc. 85; ibid., p. 38. Horrible and Nestorian blasphemy.]
+
+**102.** But when Christ, insofar as he is man, is said to be invoked with religious adoration, they openly and shamelessly affirm with blasphemous mouth that this takes place through *antidosis*, that is, through an attribution of words, and that in word or verbally these actions receive appellations of this kind. [Ibid., p. 24.]
+
+**103.** “For no creature,” writes Daneau in a booklet recently issued from the Genevan school, “can or ought to be religiously adored, whether it subsists in itself, or has its hypostasis in another, or is united or joined to any other nature or thing. But Christ's flesh, even united to the deity of the Logos and remaining and considered in the union itself, is nevertheless always a creature. Therefore Christ's flesh, even joined to the deity of the Logos and subsisting, remaining, and considered in its union, ought not and cannot be religiously adored, and consequently neither is it itself an object of religious adoration.” [Ibid., p. 55. Note well: these are Daneau's very blasphemous words.]
+
+**104.** By this my candid confession, made before God, angels, and men, I publicly testify that I abhor all these blasphemies of the Jesuits and Calvinists with my whole heart, and sincerely detest and execrate them.
+
+<!-- Source: canvas 542, printed p. 518 -->
+
+**105.** For they openly savor not only of Nestorian impiety but far exceed it. For he merely refused to ascribe the attributes of humanity to the deity as unworthy of it, and to say that God was born of a woman and suffered; but these men impiously endeavor to detract the attributes of divinity from Christ's flesh, exalted to the right hand of power and majesty, and thus to God's own throne.
+
+**106.** And godly minds understand that, although these false teachers do not yet openly profess Arianism and Mohammedanism and testify that they are far removed from them, the reality itself shows that the spirit by which they are driven tends in that direction. The most sorrowful examples of very many teach this, who have fallen from the Calvinian and Zwinglian sect into Arianism and Mohammedanism, with the eternal destruction of very many souls.
+
+**107.** For no one suddenly becomes utterly wicked; rather, Satan leads his own by stages until they are plunged into the depths of ungodliness.
+
+**108.** Dr. Luther foretold nearly sixty years ago that this would happen: that through the sacramentarians Satan begins with lighter matters but strives toward this, that at length they will deny that Christ is God. We must confess, not without groaning, that this has long since been fulfilled with the eternal ruin of very many souls. [Dr. Luther, in the second part Against the Heavenly Prophets and in the Larger Confession concerning the Lord's Supper.]
+
+**109.** Therefore let no one suppose that he sails in harbor and has overcome all the dangers of impious doctrine if he has escaped the yoke of the Roman Antichrist.
+
+**110.** For that same evil spirit, once expelled by God's power, does not rest without endeavoring, after taking seven more wicked spirits, to return to his former dwelling, cleansed by the brooms of evangelical doctrine.
+
+**111.** By divine permission he endeavors to accomplish this through the Zwinglian and Calvinian teachers, who, by publishing blasphemies against Christ seven times worse and more abominable, surpass the papacy.
+
+**112.** Likewise also they do not yield to the papists in cruelty: they arm subjects against the magistrate and endeavor to defend and propagate their blasphemous errors with the sword, which they have in common with the Arians and papists.
+
+**113.** Therefore, when papists engage in conflict with Calvinists in an equally cruel spirit, the devils, inflaming the minds of both parties to slaughter and bloodshed, by no means fight among themselves, but establish their kingdom.
+
+**114.** Although these men fight fiercely among themselves with the bitterest hatred, nevertheless through them the evil spirits by which they are driven jointly contrive the suppression of the truth of the heavenly doctrine concerning Christ. In this the most wicked devils are unanimous <!-- Source: canvas 543, printed p. 519 --> and most closely united.
+
+**115.** Therefore whoever wishes to provide for the eternal salvation of his soul should know that he must most earnestly shun the impious and blasphemous doctrine of the Jesuits, Calvinists, and Zwinglians concerning Christ, by which all the articles of the Apostles' Creed concerning Christ are corrupted.
+
+**116.** Nevertheless, not only their folly but also their extreme ungodliness will at length be manifest to all. And—as we especially hope, and desire and implore with fervent prayers—our Lord Jesus Christ, by his glorious coming, will demonstrate to those blasphemous men that his majesty, to which he has been exalted according to the flesh, is not something created, but God's very own majesty, really communicated to him by the Father.
+
+# Disputation XXXVI: On Confirmation
+
+1571\. Respondent: M. Jakob Prentel, a Styrian.
+
+## Proposition I
+
+**1.** Since confirmation, such as is conferred by bishops in our age, is not only equated with but even preferred to the sacrament of Baptism, we judge it worthwhile to teach in a public disputation what ought to be thought concerning it.
+
+**2.** Confirmation holds the first place among the sacraments falsely numbered by the papists. It was so called because those once incorporated into Christ's body were confirmed in the grace of Baptism received.
+
+**3.** But at the beginning it was nothing other than the laying on of hands with invocation of God's name. Through this the Lord poured out those visible and wonderful gifts of the Holy Spirit in the primitive Church. [Acts 8.]
+
+**4.** This was afterward changed into an examination in doctrine, in which children recited the substance of Christian doctrine to show that they differed from pagans and heretics. To this were added public prayer and the already customary laying on of hands.

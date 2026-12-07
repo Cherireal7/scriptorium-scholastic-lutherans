@@ -109,3 +109,8 @@ XXXIII complete through thesis 97 (canvases 493–502); XXXIV complete, all 29 p
 ### Checkpoint: XXXV and Cyril appendix
 
 XXXV complete, 189 paragraphs numbered 1–190 with source number 26 absent; all text retained. Canvases 506–527. Reader address and first Cyril extracts at 527 translated; next canvas 528 under Explanation of Twelve Chapters, Anathema 11. Audit flags: thesis 5 true bread; 24 Son of Highest; 66 Acts5/2Cor5 and hearts; 119 printed 1Cor1; 121 Greek terms; 143 marginal signatures; 158 Luther German incipits/folio345; 170 Greek; 60 compressed union syntax; 62 Latin syntax; 164 Athanasius/Theodoret abbreviation. Cyril edition year etc66 and consecutive citations179B/281B retained and noted. Full source audit pending.
+
+
+### Checkpoint: Cyril and 1585 confession complete
+
+All Cyril extracts527–530 translated, including every separate citation. Audit: 528 anomalous cuius caro prodesse quidquam potest retained; On John2chapter144 source; 529 Caro unita/facta unigeniti caro provisional; Dialogues6 compressed sentence; inconsistent179/281folio. Inserted 1585 Supper/Person confession530–543 complete116propositions, with100 restored from first duplicate101. All German Luther quote91 and marginal polemical notes retained. Freius/Passau provisional; thesis102 Greek antidosis; 101Geneva85; 108 Luther title. XXXVI Confirmation1–4 at543 translated, respondentPrentel/Styrian and1571 provisional. Next XXXVI5 begins543 and continues544. All first draft pending audit.
