@@ -9392,3 +9392,125 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 **3.** But at the beginning it was nothing other than the laying on of hands with invocation of God's name. Through this the Lord poured out those visible and wonderful gifts of the Holy Spirit in the primitive Church. [Acts 8.]
 
 **4.** This was afterward changed into an examination in doctrine, in which children recited the substance of Christian doctrine to show that they differed from pagans and heretics. To this were added public prayer and the already customary laying on of hands.
+
+**5.** For this was formerly the custom: that the children of Christians, after they had grown <!-- Source: canvas 544, printed p. 520 --> up, were presented before the bishop to fulfill that duty which adults performed when they offered themselves for Baptism.
+
+**6.** But the laying on of hands was not newly introduced after the apostles' times. Rather, it was customary in the primitive Church, as approved ecclesiastical writers mention.
+
+**7.** For although the bestowal of visible gifts customary in the primitive Church ceased shortly afterward, nevertheless that outward ceremony remained in the Church. Through it the baptized were instructed for the Christian contest and confirmed by prayers and solemn blessing.
+
+**8.** But when this had almost been forgotten with the passage of time, a later age thrust a certain fictitious confirmation upon the Church as a sacrament. This is performed not with the customary prayers and laying on of hands alone, but with anointing and this formula: “I sign you with the sign of the holy cross, and confirm you with the chrism of salvation, in the name of the Father, and of the Son, and of the Holy Spirit. Amen.”
+
+**9.** But just as we receive and approve that first, truly apostolic confirmation, through which, while the apostles were still living, the visible gifts of the Holy Spirit were conferred, and after their times, when those visible gifts ceased, the young were instructed in the doctrine of godliness and confirmed by solemn prayer and laying on of hands,
+
+**10.** so we not only refuse to acknowledge that later confirmation as apostolic, since it does not agree with the former, from which it has departed by a double octave, but condemn and abhor it as blasphemous.[^xxxvi-10]
+
+[^xxxvi-10]: The Greek musical expression *dis dia pasōn*, “a double octave,” expresses the great distance between the two practices.
+
+**11.** For we affirm that thrusting it upon the Church under the name of a sacrament is remarkable rashness, since it has no visible sign expressed by the Lord's Word and lacks a divine command and promise.
+
+**12.** For the apostles used neither oil in the confirmation of the baptized nor that ludicrous ceremony, which has nothing beyond childish gesticulation and the theatrical pomp which we now see the papists employing.
+
+**13.** And this is a perpetual rule of truth: it is in no man's power either to establish articles of faith or to institute sacraments in the Church.
+
+**14.** But just as it was introduced into the Church by human authority without God's Word, so shortly afterward it also produced no slight disputes concerning by whom this sacrament ought to be made and administered.
+
+<!-- Source: canvas 545, printed p. 521 -->
+
+**15.** For it is attributed to Pope Sylvester that he ordained that chrism should be made by a bishop, and conferred upon bishops the privilege of signing the baptized on account of heretical persuasion. [From the Pontifical Book of Pope Damasus.]
+
+**16.** When afterward presbyters also usurped this for themselves, it was taken away from them by a decree of the First Council of Toledo and Pope Innocent, and given to bishops alone on account of the preeminence of their pontifical office.
+
+**17.** Until at length those most shameless men fell into such ungodliness that they were not ashamed to affirm that the sacrament of confirmation ought to be venerated and held in greater reverence than Baptism instituted by Christ. [Gratian, On Consecration, distinction 5, canon De his vero.]
+
+**18.** And this not on account of the greatness of the benefit, as though something greater were received in confirmation than in Baptism, but on account of the dignity of the person by whom it is administered. These are Pope Melchiades' words: “But concerning those matters about which you requested instruction, whether the sacrament of the bishops' laying on of hands or that of Baptism is greater, know that each is a great sacrament. And just as the one is assigned to the greater, that is, to the chief pontiffs, so that it cannot be performed except by the greater, so also it must be venerated and held in greater reverence.” [From the decretal epistle of Pope Melchiades; Gratian, On Consecration, distinction 5, canon De his vero.]
+
+**19.** The voice of Antichrist, who exalts himself against everything that is called God or a deity.
+
+**20.** Of the same authority is also what they affirm: if the sacrament of confirmation is conferred by anyone other than a bishop, it must be held invalid and empty, nor reckoned among the ecclesiastical sacraments.
+
+**21.** We, on the contrary, affirm that whether it is conferred by a bishop or by another, it is nothing other than a denial of our Savior Jesus Christ and horrible blasphemy, to be entirely excluded from the number of the ecclesiastical sacraments.
+
+**22.** For the apostolic Church is entirely ignorant of a chrism of salvation made by a magical incantation and consecrated with contempt and profanation of God's Word.
+
+**23.** And it is a mere dream that the Roman Antichrist affirms in his Pontifical, without God's Word or the testimony of any evangelist or apostle, that the Lord Jesus, after he had supped and washed the disciples' feet, taught them to make chrism.
+
+**24.** Likewise also that saying of Fabian: that the washing of feet signified a new Baptism, perfected and confirmed by the anointing of holy chrism.
+
+**25.** But it is intolerable that the same Antichrist, in his Roman <!-- Source: canvas 546, printed p. 522 --> Pontifical, shamelessly pronounces with open mouth that in Baptism we receive the remission of all original sins, but only after Baptism take up the shield of faith, the sword of the Holy Spirit, and the helmet of salvation against our enemies.[^xxxvi-25]
+
+[^xxxvi-25]: The first page prints this proposition as “35”; the following page continues with 26. The evident sequence has been restored.
+
+**26.** For the Apostle affirms that as many as have been baptized have put on Christ, who, according to the same witness, dwells through faith in the hearts of the elect. [Galatians 3; Ephesians 3.]
+
+**27.** But all Christ's faithful must abominate the blessing of the papal oil, by which the bishop persuades the credulous people that he attributes power to it, so that through it they obtain adoption as God's children. [In the Roman Pontifical.]
+
+**28.** The masked man says: “I exorcise you, creature of oil, through God the Father almighty, who made heaven and earth, the sea, and all things that are in them, that every power of the adversary, every host of the Devil, every incursion, and every phantom of Satan may be rooted out and put to flight from you; that you may become, for all who are to be anointed with you, a means unto the adoption of sons through the Holy Spirit, in the name of God the Father almighty and in the love of Jesus his Son, our Lord, who lives and reigns with him as God in the unity of the same Holy Spirit.”
+
+**29.** It is of the same ungodliness when the bishop says: “May this mixture of liquids become for all anointed with it a propitiation and a safeguard of salvation for ever and ever.”
+
+**30.** It is plainly idolatrous that the pontiff, with bowed head, greets the chrism three times, saying: “Hail, holy chrism. Hail, holy chrism. Hail, holy chrism.”
+
+**31.** For if every creature of God is good when received with thanksgiving, this incantation cannot be recited without the greatest blasphemy against the divine name. By it the masked bishop affirms with blasphemous mouth that he drives the entire host of the Devil out of the oil, as though it were filled with it. [1 Timothy 4.]
+
+**32.** And adoption as God's children comes to us through Baptism, not through this oil, on account of Christ, who is also the sole propitiation, not only for our sins, but also for the sins of the whole world. [1 John 2.]
+
+**33.** Since these things are so, it is certain that papal confirmation, which consists of oil consecrated according to their opinion, is nothing other than a horrible profanation of God's Word and a remarkable insult to Baptism instituted by Christ. Its use is not only obscured but even abolished by the anointing with accursed oil; and thus the oil is polluted by an idolatrous salutation, horrible exorcisms, false <!-- Source: canvas 547, printed p. 523 --> promises, and a diabolical lie.
+
+**34.** Although pardon must be granted to those who have used that oil either freely or ignorantly, nevertheless those are worthy of no pardon who, after the light of the Gospel has been revealed, return to that gloom and darkness.
+
+**35.** And undoubtedly this accursed oil is the mark of the beast condemned to eternal fire, concerning which John speaks in the Apocalypse when he says: “And he will cause that whosoever will not worship the image of the beast should be killed; and he will cause all, small and great, rich and poor, free and bond, to have a mark in their right hand, or in their foreheads.” [Revelation 17.][^xxxvi-35]
+
+[^xxxvi-35]: The source's marginal reference reads Revelation 17; the quotation corresponds to Revelation 13:15–16. The printed reference is retained.
+
+**36.** For not only have the bishops, falsely so named, received and handled this mark with their right hand, but the whole rabble of sacrificing priests has been branded on the right hand with the same mark, that by the abomination of Masses they might provoke God's wrath against the human race.
+
+**37.** But children and old men, small and great, rich and poor, without distinction of sex, are compelled to receive it on the forehead. Nor, according to the words of the Apocalypse, is anyone permitted to sell or buy in those places where this beast rules unless he has this mark or the name of the beast.
+
+**38.** Nor need they produce for us the testimony of antiquity to confirm this execrable impiety, since many of the writings are spurious and supposititious, proceeding from the same spirit who did not fear to commit the crime of forgery in the decrees of the Nicene Synod to establish the Roman Antichrist's primacy.
+
+**39.** And even if ecclesiastical writers sometimes mention oil, which they restored in the Church through misguided emulation, without God's Word and without the miracles performed through the apostles, nevertheless nowhere do they mention horrible exorcisms, nowhere ridiculous salutations of the oil, nowhere those magical incantations. If these were removed, even the papists themselves would not esteem that anointing highly.
+
+**40.** That they also have nothing certain concerning this fictitious sacrament of theirs is evident even from this: that the scholastic doctors themselves disagree sharply among themselves.
+
+**41.** For some hold that this sacrament was instituted by Christ himself, not indeed by imparting it but by promising it; others, on the contrary, hold that it was instituted by Christ himself not by promising it but by imparting it.
+
+<!-- Source: canvas 548, printed p. 524 -->
+
+**42.** Others hold that it was instituted by Christ himself neither by permitting it nor by imparting it, but by figuring it, namely when in Matthew he laid hands upon the children and blessed them.[^xxxvi-42]
+
+[^xxxvi-42]: The source reads *permittendo*, “by permitting,” where the preceding contrasts use *promittendo*, “by promising.” The printed wording is retained.
+
+**43.** Others hold that it was instituted by the apostles; others, not by the apostles but by the Church or the Council of Meaux. [Gabriel Biel, on Sentences, book 4, distinction 7; Bonaventure, Sentences, book 4, distinction 7, question 1.]
+
+**44.** Therefore, since by the testimony of the papal doctors themselves, even the seraphic ones, nowhere in Scripture is it read where and when Christ instituted this falsely named sacrament of confirmation, and since they simultaneously confess that neither Christ nor the apostles used either the matter or the form which our papists use, but only the laying on of hands, which, according to St. Augustine's testimony, was nothing other than prayer, all truly faithful followers of Christ act godly and holily who shun and detest this mark of the beast. [Augustine, On Baptism against the Donatists, book 3, chapter 16.]
+
+**45.** And we do not doubt that those are open and manifest deniers of evangelical doctrine, and thus of our Lord Jesus Christ, who after knowledge of him receive this mark and offer their children, as to the god Moloch, to be tormented eternally with devils and condemned idolaters, so far as lies in them.
+
+# Disputation XXXVII: On Repentance
+
+1574\. Respondent: M. Wilhelm Friedrich Lutz, of Tübingen.
+
+## Proposition I
+
+**1.** Just as the papists have miserably partly contaminated and partly mutilated the first two sacraments, Baptism and the Eucharist, and changed salutary confirmation into a ludicrous ceremony defiled with magical incantations, so they have also almost entirely destroyed the doctrine of repentance, which they have placed fourth in the sevenfold number of sacraments.
+
+**2.** Since the Lord, through the blessed Luther, has restored this to us by singular grace, cleansed from the corruptions and darkness of the papacy, as also the other parts of heavenly doctrine, we shall set forth in a few propositions what ought to be thought concerning it and judged according to Holy Scripture.
+
+**3.** But the preaching of repentance is most ancient, having taken place in Paradise, <!-- Source: canvas 549, printed p. 525 --> when God, most severely rebuking our first parents on account of the fall, absolved them by the promise concerning the coming Savior. [Genesis 3.]
+
+**4.** Afterward the same preaching, repeated through the holy fathers, prophets, Christ, and the apostles, opened the way to eternal life for all sinners.
+
+**5.** Repentance is the doctrine which through God's Law pronounces the whole human race worthy, on account of sins, of God's wrath and temporal and eternal punishments, arousing sorrow and true contrition in men's minds so that they seriously grieve that they have offended God; and again raises and consoles them by the most sweet voice of the Gospel concerning Christ, the sole propitiator, and requires fruits worthy of a true conversion to God.
+
+**6.** Christ commanded this to be preached throughout the whole world when he said: “Thus it behoved Christ to suffer, and to rise from the dead: and that repentance and remission of sins should be preached in his name among all nations.” [Luke 24.]
+
+**7.** But the word “repentance” does not have only one meaning. Sometimes it signifies contrition alone, as it is written, “Repent ye, and believe the gospel”; but sometimes the entire conversion to God, as when Christ says, “Except ye repent, ye shall all likewise perish.” [Mark 1; Matthew 13.][^xxxvii-7]
+
+[^xxxvii-7]: The source prints Matthew 13 for the latter quotation, which corresponds to Luke 13. Its reference is retained.
+
+**8.** But since the doctrine of the papists and of God's true Church concerning this matter is most different, its parts also have been enumerated differently.
+
+**9.** For God's true Church recognizes two parts of true repentance: namely contrition, that is, true recognition of sin, by which a man, knowing that he has offended God, grieves from the heart; and faith, which is trust in God's mercy promised and imparted on account of Christ the Mediator. By this we firmly believe that he freely saved us, not from works of righteousness which we had done, but according to his mercy. When this conversion to God has taken place, we bring forth fruits worthy of repentance, by which we demonstrate our conversion before men and begin a new obedience. [Titus 3; Luke 3.]
+
+**10.** And since man's whole life is nothing other than continual repentance, we do not greatly contend if some, counting the fruits together with conversion to God, establish three parts of repentance: contrition, faith, and new obedience.

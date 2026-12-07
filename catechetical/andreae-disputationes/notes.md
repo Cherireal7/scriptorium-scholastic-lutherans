@@ -114,3 +114,8 @@ XXXV complete, 189 paragraphs numbered 1–190 with source number 26 absent; all
 ### Checkpoint: Cyril and 1585 confession complete
 
 All Cyril extracts527–530 translated, including every separate citation. Audit: 528 anomalous cuius caro prodesse quidquam potest retained; On John2chapter144 source; 529 Caro unita/facta unigeniti caro provisional; Dialogues6 compressed sentence; inconsistent179/281folio. Inserted 1585 Supper/Person confession530–543 complete116propositions, with100 restored from first duplicate101. All German Luther quote91 and marginal polemical notes retained. Freius/Passau provisional; thesis102 Greek antidosis; 101Geneva85; 108 Luther title. XXXVI Confirmation1–4 at543 translated, respondentPrentel/Styrian and1571 provisional. Next XXXVI5 begins543 and continues544. All first draft pending audit.
+
+
+### Checkpoint: Confirmation complete; Repentance begun
+
+XXXVI all45 complete543–548. Preserve entire papal formulas28–30, including thrice-repeated greeting; 25 restored from printed35;35sourceRev17 retained;42permittendo retained;44Augustine3c16 provisional. XXXVII1–10 complete548–549; next11starts549continues550. 7sourceMatthew13insteadLuke retained.
