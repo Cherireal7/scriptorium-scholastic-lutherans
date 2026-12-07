@@ -3,55 +3,55 @@
     "title": "Vorderdeckel",
     "first_canvas": 1,
     "last_canvas": 1,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   },
   {
     "title": "Exlibris",
     "first_canvas": 2,
     "last_canvas": 2,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   },
   {
     "title": "Vorsatz",
     "first_canvas": 3,
     "last_canvas": 4,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   },
   {
     "title": "Druckermarke",
     "first_canvas": 5,
     "last_canvas": 5,
-    "status": "not_translated"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Vorwort",
     "first_canvas": 7,
     "last_canvas": 10,
-    "status": "not_translated"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Widmung",
     "first_canvas": 11,
     "last_canvas": 16,
-    "status": "not_translated"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Widmung",
     "first_canvas": 17,
     "last_canvas": 20,
-    "status": "not_translated"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Index Disputationum Quae In Hoc Opere Continentur.",
     "first_canvas": 21,
     "last_canvas": 22,
-    "status": "not_translated"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Beiträger",
     "first_canvas": 23,
     "last_canvas": 24,
-    "status": "not_translated"
+    "status": "first_draft_complete_audit_pending"
   },
   {
     "title": "Disputatio De Authoritate, Origine, Causa, ... Et Perspicuitate Sacrae Scripturae Veterus et Novi Testamenti.",
@@ -441,30 +441,30 @@
     "title": "Vorsatz",
     "first_canvas": 667,
     "last_canvas": 668,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   },
   {
     "title": "Spiegel",
     "first_canvas": 669,
     "last_canvas": 669,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   },
   {
     "title": "Rückdeckel",
     "first_canvas": 670,
     "last_canvas": 670,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   },
   {
     "title": "Buchrücken",
     "first_canvas": 671,
     "last_canvas": 671,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   },
   {
     "title": "Farbinformation",
     "first_canvas": 672,
     "last_canvas": 672,
-    "status": "not_translated"
+    "status": "physical_copy_material_visually_inspected"
   }
 ]

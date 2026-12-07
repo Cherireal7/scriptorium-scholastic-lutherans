@@ -1,4 +1,269 @@
-<!-- Fresh translation begun 2026-12-06 from SBB PPN766549208. Incomplete working manuscript. Previous translation archived and not reused. Front matter will be inserted in original order. -->
+<!-- Fresh translation begun 2026-12-06 from SBB PPN766549208. Full first draft including original preliminary matter, I–L and inserts. Fidelity and Scripture audits pending. Previous opening translations archived and not reused. -->
+
+<!-- Source: canvas 5, original title page -->
+
+# Theological Disputations
+
+On the principal topics of Christian doctrine, proposed for disputation at various times by the reverend Dr. Jakob Andreae, of blessed memory, Doctor and Professor of Sacred Theology in the University of Tübingen, Chancellor and Provost.
+
+With a preface by Jakob Heerbrand, Doctor of Theology.
+
+[Printer's device: “Out of the eater came forth meat, and out of the strong came forth sweetness.”]
+
+Montbéliard: At the press of Jakob Foillet, at the expense of Wendelin Humm. In the year of the Lord 1593.
+
+<!-- Source: canvas 6, title-page verso, no printed authorial text; library stamp and shelfmark -->
+
+[Copy-specific marks on the title-page verso: “Be 2673”; library stamp, “From the Royal Library at Berlin.” A smaller handwritten mark is not securely legible.]
+
+<!-- Source: canvas 7 -->
+
+# Preface to the Collection of Disputations of Dr. Jakob Andreae
+
+When the theological disputations of the reverend and most distinguished Dr. Jakob Andreae, which he proposed in the University of Tübingen for the benefit of studious youth, had been collected and were to be brought together and arranged in one volume, friends wished to issue and publish them with some preface of mine. I was unwilling to oppose disagreeably good and godly men with whom I enjoy no ordinary intimacy and a union of minds in agreement upon one and the same doctrine of religion. He published them at intervals because of frequent journeys on most serious ecclesiastical affairs; nevertheless they are very numerous and concern almost all parts of heavenly doctrine. In them he comprehended theological topics in theses, setting forth the essential force and weight of the matters in a vivid outline to be viewed before the eyes. Nor did he treat only easier and commonplace subjects, but also very many others, especially the usual and principal controversies of these times: concerning Christ's person, his incarnation, the personal union of the two natures, the true and real communication of attributes, the omnipresence of the man Christ, the Lord's Supper, the Trinity, etc. In these he illuminated these most profound subjects, which others had entangled and perverted, and confirmed them by testimonies of Holy Scripture. Therefore I judge that they are now being published in collected form by a good and useful plan and may profitably be read by studious youth. They will experience progress and no small increase in their studies.
+
+But although I have sworn allegiance to the words of no master, nevertheless I confess before God and his entire Church that I embrace in every respect the agreement of the orthodox Church comprehended first of all in Holy Scripture, <!-- Source: canvas 8 --> then in the Apostles', Nicene, and Athanasian Creeds, likewise in the Augsburg Confession and its Apology, the Württemberg Confession and its Apology, and now most recently in the Formula of Concord, among whose authors Dr. Jakob Andreae was a principal figure. I have also publicly attested this by my own handwritten subscription. And according to this norm I wish all my writings, whatever their quality, especially the *Theological Compendium*, first published in 1573 and afterward enlarged in 1578, to be understood, if anywhere I have spoken less properly, fittingly, or clearly. I labored alone, when I did not abound in leisure but was occupied with an interconnected succession of academic and ecclesiastical labors; and indeed both editions were written and published before the Formula of Concord appeared. Had it existed then, I would not have been ashamed even to transcribe very much from it word for word. For just as I think with Christ's true Church, so I desire also to speak with it, nor am I self-willed. I also reject the matters, opinions, and expressions rejected and condemned in it. And in this Concord Dr. Jakob and I were always of one mind and lived in agreement. Thus I also presented my *Compendium* to him to read and examine before it was printed, and he approved it, as he testified in his own handwriting, which I still have, writing in these words:
+
+> Most distinguished Doctor, I have examined your writing as far as my health permitted, and have diligently read the passages involving controversy. I see that in all these the doctrine of our churches is recounted. If slanderers wish to find fault with anything, the remedy will be ready. For nothing is safe against their bite. Fare well and happily.
+>
+> Jakob Andreae.
+
+In this agreement, which I judge to be that of the true, orthodox, and catholic <!-- Source: canvas 9 --> Church, since it is gathered from the immovable foundations of Holy Scripture, I desire and pray to remain by the grace of the Holy Spirit until the last breath of life.
+
+Dr. Pomeranus and Dr. Jonas reported concerning Luther that, when he was gravely ill in 1527, he said: “Because the world delights itself in lying, many will say that I retracted my doctrine before the end of my life. Therefore I adjure you to be witnesses of the confession of my faith. I affirm with a good conscience that I have taught rightly and sincerely concerning faith, love, the cross, the sacraments, and the other articles of Christian doctrine.” If it is permissible to compare small things with great, I can testify the same concerning myself, fervently praying with David to God, the best and greatest: “Lord, cast me not off in the time of my old age; forsake me not when my strength faileth.” “Into thine hands, O Lord, I commend my spirit: thou hast redeemed me, O Lord God of truth.”
+
+I write these things as an old man, but not one in his dotage, more than seventy years old, still by the grace of almighty God performing my office by teaching in school and church. And I believe that God, the best and greatest, has prolonged my life for so many years also for this reason, that I may be a witness of that doctrine which he himself has revealed to his Church in this last age through his last trumpet, Luther, whom for five years I heard teaching both in sermons in the church and from the academic chair. Concerning him the Holy Spirit prophesied that he would slay Antichrist with the breath of his mouth, as he overthrew his idolatrous kingdom, blasphemous against Christ. Nor did he refute only him, but also the false and erroneous doctrines of the Zwinglians, likewise other fanatical spirits, Anabaptists, raging peasants filling everything with sedition and rising against their divinely appointed magistrates, Antinomians, and other monstrous opinions. With the pen of God's Word and the sword of the <!-- Source: canvas 10 --> Spirit he defeated them and celebrated triumphs over his enemies—indeed, God's enemies—with the great approval of all the godly and with glory.[^heerbrand-luther-prophecy]
+
+I pray with my whole heart to the same God, the Father of our deliverer Jesus Christ, that through his Holy Spirit he may perfect the good work which he has begun in us until the glorious coming of his Son to judgment, and may always preserve among us this sound pattern of sound words and propagate it to all our posterity, to display the glory of his most holy name and for the perpetual salvation of many people. Amen. Written at Tübingen, April 3, 1592.
+
+Jakob Heerbrand, Doctor and Professor of Theology, Provost and Chancellor of the University of Tübingen.
+
+[^heerbrand-luther-prophecy]: The source applies the prophecy concerning the destruction of Antichrist in this passage's account of Luther. The wording and its grammatical connection are retained rather than silently recast.
+
+<!-- Source: canvas 11 -->
+
+# Dedication to Friedrich Wilhelm
+
+To the most illustrious prince and lord, most excellent in the splendor of his lineage, Lord Friedrich Wilhelm, Duke and Electoral Administrator of Saxony, Landgrave of Thuringia, Margrave of Meissen, etc., his most gracious lord.
+
+Grace and peace from God the Father, through our Lord Jesus Christ, in the Holy Spirit.
+
+Most illustrious Prince, most gracious Lord: the holy apostle, that teacher of the Gentiles, very earnestly exhorts Timothy, his disciple and son, to guard the deposit, avoid profane novelties of words, and likewise the oppositions of knowledge falsely so called, which some professing have fallen away concerning the faith. [1 Timothy 6.] Certainly an admonition most necessary of all at that time. For when Christ, the Redeemer of the whole human race, had instituted the ministry of the Word and sacraments, through which, as through a saving instrument, he himself with all the benefits he had acquired—such as remission of sins, righteousness, adoption as God's children, and finally the inheritance of eternal life, treasures certainly more precious than all the world's riches—might be offered to the whole world and applied to all who were to be saved, and no human being might perish through God's fault, Satan, the sworn enemy of Christ and the human race, immediately judged that he must labor to this end: how to despoil the world of that heavenly and saving deposit. Hence on one side he soon stirred up horrible persecutions, by which he would frighten people away from apprehending it, or even drive them to cast it away again after apprehending it, unless they wished to be deprived of life itself and all their possessions.
+
+And indeed by this means even in the apostle's time he accomplished so much that many, through the harshness of persecutions and excessive and perverse love of this world and its riches, either utterly despised or even rejected that deposit, meanwhile inflicting eternal and irreparable harm upon their own souls. For how shall he be saved who neglects the means through which alone the author and giver of salvation is bestowed and apprehended? Yet they preferred to forsake it rather than suffer the loss of outward things, which otherwise would perish like fading little flowers or at last must be left behind.
+
+<!-- Source: canvas 12 -->
+
+But because through the effective power of the Paraclete, the Holy Spirit, many had been so strengthened in mind that they preferred that deposit even to life itself and all riches, however splendid, in undoubting hope that one day in that other and blessed life they would receive another deposit, namely eternal and ineffable treasures, the most cunning Satan judged that he must enter upon another way by which to place an obstacle before men's eternal salvation. Therefore he also raised up false teachers, his emissaries, who by their smooth speech and falsely named knowledge would corrupt that deposit and produce new opinions flattering human reason. There were very many of them even then; hence the holy apostle's frequent admonitions in his letters, by which he warned the churches he had planted diligently to beware of those who, creeping into others' houses, taught secretly, deceived the hearts of the simple by embellished words, and whose speech spread like a cancer. [2 Timothy 3; Romans 16; 2 Timothy 2.]
+
+And certainly Satan did not labor in vain in this way either. For not a few, abandoning the apostles' simple doctrine—as the speech of truth is simple—lent their ears to false teachers and passed over into their camp, but at the cost of the eternal salvation of their souls. For he who perseveres to the end also in sound doctrine will be saved.
+
+But just as Satan is perpetually like himself and never changes his perverse and abandoned disposition, any more than a wolf changes its nature, so that endeavor of his has continued from that time even to our own. For after Christ, seated at the right hand of the majesty of the almighty Father and thirsting for nothing but men's salvation, restored to the world through the work of the reverend Dr. Martin Luther that deposit which had been covered with human traditions as with filthy mire, with what forces, by the immortal God, did that rejoicer in evil, Satan, oppose himself to it! He strove either to suppress it or to befoul it again with human inventions, so that no one, or at least fewer people, might attain the knowledge of Christ the Savior, in which eternal life consists. [John 17.] Hence in our Germany and elsewhere also—for to these places too that saving deposit had been carried by means of the august Augsburg Confession, as though in a most precious casket of Christ's ministry—there have been so many horrible persecutions that not even the Turk himself, Christ's denier and blasphemer, could exercise greater ones. They have been prolonged to this very day for this end, that people might be deterred from embracing it. Thus everywhere many threats have also been issued, by which miserable people are forbidden under penalty of life and death even the sight of that deposit—I mean the reading of the Holy Bible, which Christ himself nevertheless commands his own—and indeed, after the example of Antiochus, the most cruel enemy of God's people, <!-- Source: canvas 13 --> it is outright cast into the fire. But through persecutions Satan so far fails to harm the Church that he makes it fruitful and waters it with the martyrs' blood, just as with manure and a kind of rich nourishment, as St. Augustine writes somewhere. Hence arose these little verses:
+
+> In blood the Church was founded; in blood it began;
+> In blood it grew; in blood shall be its end.
+
+Therefore he returns to his old refuge, again sending forth false teachers who lay snares for men's salvation by their covert and corrupt errors. They have their various colors with which to coat the errors they are to disseminate. For now, to possess the minds of the simple all the more easily, they use the speech and writings of Christ himself, the prophets and apostles, the teachers of the ancient Church, and even Luther himself—although certain modern petty teachers would long since gladly have seen both his writings and his name utterly extinguished, which they have also attempted. In this they imitate their master Satan, who, seeking to seduce Christ when he bore the form of a servant, assailed him with the prophetic voice of David quoted in a corrupted and mutilated form. Thus it is reported of the hyena that, when about to devour dogs or men, it first learns to imitate the voice of people known to them; by it, having drawn them near barns and houses, it is accustomed to leap from ambush at night, seize them, and tear them apart. Christ's voice as their shepherd is known to his little sheep. The apostles' doctrine is known to Christians by God's singular benefit in this light of the Gospel. Known also are the articles of faith incomparably illuminated from it by Dr. Luther. What wonder, then, that false teachers also imitate the voice of all these, but with a certain deceit and cunning of their own, so that they may all the more easily impose upon the unwary, while they sound those words either incompletely or in another and altogether different sense?
+
+But they also use another color, to win over people's minds to themselves in great numbers and insinuate themselves among them.
+
+For in their sermons and writings they make a show with novel expressions, allegories, comparisons, and the sayings of the most learned philosophers and orators. They do so not to explain or illuminate things already contained in that deposit of the Holy Bible—in which way some use of them could still be allowed in the Church—but to smear these over their utterly new and preconceived pernicious doctrines and administer them to the less prudent like love potions, which harm minds and have the power to produce frenzy. In this way they sweep the eminent and more learned into a certain extraordinary admiration of themselves; the simpler, on the contrary, they insult, just as the Jews of old exulted in their patriarchs against Christ. Thus false teachers make much of these philosophers and orators, and physicians too, whom they have on their side. Hence not undeservedly that most ancient ecclesiastical writer called philosophers the patriarchs of heretics, <!-- Source: canvas 14 --> although even now the sounder among them are far from pleased if the principles of their sciences are extended beyond their proper limit. For even a craftsman has learned modestly to keep himself within the bounds of his art, and it is commonly said that the cobbler should not go beyond the shoe. What Satan achieves by this method is evident even from the Church's lot in earlier times. For when theologians began teaching in the Church as philosopher-theologians, with their mixed and diluted theology, and preached the opinions and principles of philosophers and orators—such as Aristotle, Plato, Socrates, Cicero, and others—rather than Christ's own voice, was not that deposit, and in it even Christ himself, at last almost buried and lost? Who does not know that errors are insinuated into people expecting nothing of the kind? Thus even today how many are found whom no cruelty of persecutions could frighten away from professing the Gospel, yet who, when they have imbibed some poison of error, are turned to such frenzy—although they imagine in it some extraordinary steadfastness of their own—that they prefer to suffer anything rather than renounce that error, however gross! Nor is this so surprising, because these inventions arise from the acuteness of human ingenuity and therefore are also more plausible to human reason, adhering more readily and tenaciously than those things which oppose it. Such are Christ's doctrines, requiring not any acuteness of reason but the simplest faith. Hence the apostle himself prescribes that reason be led captive when it wishes to oppose Christ's doctrine. He also admonishes the Colossians not to allow themselves to be deceived by vain philosophy. But it becomes vain if it rashly breaks into theology and there presumes to lord it over the Lord of nature himself, prescribe to heavenly wisdom, and reform it. On the contrary, all are proclaimed blessed who, beyond and against all human senses, simply believe God speaking and his revealed Word.
+
+From all these things it appears how very necessary that admonition of the holy apostle is to this day. Hence Christ, the best and greatest, perpetually exercising fatherly care for his Church, always raises up, not indeed apostles any longer, but truly apostolic men, who, succeeding the holy apostles in that same apostolic solicitude—which is also true succession pleasing to God—are vigorous admonishers that the deposit be diligently guarded lest it suffer any harm anywhere.
+
+Among the very many of these, comprehended in the Book of Christian Concord, Dr. Jakob Andreae also is deservedly numbered. For he too labored tirelessly, both by voice and by writings, to guard that deposit. At least a few things concerning his disputations must now be said from our position also, after Dr. Jakob Heerbrand, easily one of the most excellent theologians of our age, to be honored as teacher and father, has most gravely and godly admonished concerning them in a special preface.
+
+Our Dr. Jakob wrote, proposed, and published them, and wished them often to be examined in disputation over many days, precisely for this end, that that deposit, that is,
+<!-- Source: canvas 15 --> Christ's ministry with all its parts, might remain pure for the Church. But when he opposed some of them to the disputations of the adversaries, he by no means offended against our apostle's exhortation in this. For he wrote them in such a way that he laid as the foundations of his assertions and refutations, not the rules and principles of human philosophy—which deservedly lose all the praise and name of knowledge if they are extended beyond what is proper and are to establish a new kind of doctrine foreign to that of the prophets, Christ, and the apostles. Yet very many of these are introduced into the Church today: that every body is only in one place; that the finite is not capable of the infinite; that nothing is in the intellect which was not previously in the senses; that mother nature rules over and presides over her son; that there is no living body without blood; and whatever others there are which are nevertheless rashly opposed to Christ, the Lord of nature, to empty out the truth of his words and his majesty. But our Dr. Jakob's disputations by no means serve these things. Rather, they have as their foundations the clear voice of Christ alone, which alone ought also to be heard and rule in the Church; all other teachers, whoever they may be, ought to serve it.
+
+But because these disputations, especially the older ones, had long ceased to be obtainable, and the adversaries were moreover bringing theirs into the light again in repeated printings, many therefore thought it useful that all these should be published in one volume, and the author himself was also repeatedly asked to do so. But an unforeseen death—though not unexpected by him—snatched him away, so that he himself could not satisfy the expectation and desire of many in this matter. Therefore I thought that I should devote some of my labor to handing down this work faithfully to Christ's Church and all posterity. I too had been asked by many, since I had heard him not only as a student at the university, but afterward also for six years as pastor in the neighboring parish of Lustnau; and doubtless on that account I would have collected them all the more diligently, as indeed almost all were at hand with me.
+
+This also moved me: our Dr. Jakob at Baden—where, in the presence also of my most illustrious prince, he held his last colloquy on this earth for the vindication of evangelical truth—when bidding me his last farewell, addressed me also with that admonition of our holy apostle, as previously in several altogether fatherly letters: that I should endeavor steadfastly to retain the doctrine I had received from him, since I also knew whether he was a dialectician and knew how to construct syllogisms. I know indeed, by God's benefit, what kind of teacher I had in that man; nor, God granting it, shall I ever regret him. Here I invent nothing, lie about nothing, nor thrust flattery upon anyone. Yet he himself was regarded, as we also heard in our colloquy here at Montbéliard, as no dialectician by those petty philosophers. But what, I ask, has theology to do with dialectic and syllogisms, when some doctrine is to be confirmed by the testimony of Holy Scripture? And when the adversaries have been confounded by this most firm testimony and have no further answers, why do they immediately flee to syllogisms, as lame men to horses?
+
+<!-- Source: canvas 16 -->
+
+Because our Dr. Jakob also rendered very great service, both in person and by his writings, to these churches of ours—of which God willed me to be superintendent by a most unexpected call, now in its tenth year, in which the same God has also preserved me hitherto by his powerful and most wonderful protection—and never except when lawfully called, we deservedly render him this gratitude: that, although he himself is dead, these disputations of his may nevertheless rise again, as it were, from our printing house here.
+
+He himself indeed seemed to have been confounded in the colloquy held here; so it was immediately proclaimed publicly by a skulker in a most empty little pamphlet, yet falsely, by God's benefit. For was it not an excellent stratagem to have brought the adversaries' errors, so horrible, into the light, so that if they are ever still publicly convicted of them, they themselves are ashamed of them and dare not confess them openly and fearlessly? They do not blush to defame its proceedings as lying, although these contain nothing of theirs which they themselves had not previously professed both by voice and pen. In this they themselves, most mendacious, spare not at all the most praiseworthy name of my most illustrious prince, under which nevertheless those proceedings were published. Excellent Christians, to be sure: double-hearted, deceitful, placing their hope in a lie—such are the commendations with which the Holy Spirit adorns men of that sort. David certainly speaks otherwise: “I believed, therefore have I spoken.” Again: “I will speak of thy testimonies also before kings, and will not be ashamed.” Otherwise also John the Baptist, whom they by no means imitate in this: “He confessed, and denied not.” But those weathercock confessors, forsooth, both wish and wait for a breeze more favorable to their confession, and also greater applause from the people, before they profess it candidly.
+
+But I judged, most illustrious Prince, most gracious Lord, that these disputations should be published under Your Highness's most august name and dedicated with this preface—unpolished indeed in its style of speech, but, I trust, not unlearned in confession and true faith in Christ. First, because Your Highness now bears the care and administration of that electorate whose duke and elector was that Augustus, august both in name and in fact, most worthy of everlasting remembrance among all sincere Lutherans—as they call us, and of that name we are by no means ashamed.
+
+How highly this duke and prince esteemed our Dr. Jakob, I hope it will not be displeasing to Your Highness to relate from the funeral oration which Dr. Jakob Heerbrand, his most worthy successor in office, delivered for him. It reads thus:
+
+<!-- Source: canvas 17 -->
+
+> By the grace of God, the best and greatest,
+>
+> AUGUSTUS, DUKE OF SAXONY, Archmarshal and Elector of the Holy Roman Empire, Landgrave of Thuringia, Margrave of Meissen, and Burgrave of Magdeburg,
+>
+> gave THESE MOST HOLY BIBLES as a gift to the eminent man, most richly adorned with piety, learning, and virtue, Dr. JAKOB ANDREAE, most celebrated Doctor of Sacred Theology, most upright restorer of the heavenly doctrine which, since the death of the last Elijah, Dr. LUTHER, had been corrupted in these regions by most frivolous men, and one who has deserved exceedingly well of Christ's Church,
+>
+> for an everlasting memorial of a grateful heart,
+>
+> in the year of salvation 1579.
+>
+> At last the good cause triumphs.
+>
+> AUGUSTUS, Duke and Elector of Saxony.
+
+Since this prince, so great and so religious, and so provident and indefatigable in propagating heavenly doctrine, held our Dr. Jakob in such esteem, whatever others may otherwise have thought of him and his labors, I conceive the best hope concerning Your Highness that you too will not reject this work of his. For in it you will find no other doctrine than that of the AUGSBURG CONFESSION, repeated incorruptly in the Book of CONCORD against its falsifiers, to which alone also our godly emperors have on several occasions granted public and perpetual peace and confirmed it with their seals.
+
+Dr. PHILIP too once professed it. His Loci—but those EARLIER ones, WHICH Dr. LUTHER once adorned with his great commendation—our Dr. Jakob formerly explained in his commentaries, and afterward reduced most of them to these forms of disputations. But if certain other matters have also been added beyond those Philippian loci, and sound somewhat different from the opinion which Dr. Philip published in his writings in his last years, thus changing his earlier opinion—as the adversaries themselves also so anxiously appeal to him—it is not so much our Dr. Jakob, constant in Dr. Luther's doctrine to his last breath, as Dr. Philip himself who comes to be blamed. For, suffering something human, contrary to that foregoing admonition of the holy apostle, with new, obscure, and equivocating expressions, contrary even to his own earlier
+<!-- Source: canvas 18 --> opinion, he wished to employ phrases and principles of knowledge falsely so called; I add also that he wished to lean more upon men's favor and authority than upon the clear, truthful, and omnipotent voice of Christ alone. Yet these things are said with neither hatred nor reproach toward Dr. Philip, a man otherwise most deserving of the Church and school. For Aaron too, the high priest of God's people, driven thus by the people in the absence of their leader Moses, fell more shamefully. Philip himself also, writing concerning his Loci, wishes pardon to be granted him if any error is in them, etc. But these things are written so that we may test the spirits and not depend simply upon the authority of any man, even the most learned. Augustine too was unwilling to be oppressed by such authority, but wished to read others' books in such a way that he himself would accept what agreed in them with the sacred canonical books, and, with their good leave, reject what was otherwise.
+
+Our Dr. Jakob is scourged under the name of UBIQUITY, which the adversaries have fastened upon our men as something monstrous. But Your Highness will find none in this work other than that of which our Christ himself and his apostles were the clearest teachers. For Christ promises his omnipresence in these words: WHERE two or three are gathered in his name, THERE he will be in their midst. Again: “Lo, I am with you”—he is speaking with the apostles, soon to be scattered throughout the whole world—“even unto the end of the world.” In these promises—as Dr. Philip himself also once wrote—THERE IS NO NEED TO TEAR THE DIVINITY AWAY FROM THE HUMANITY. For, as Dr. Luther writes on Ecclesiastes: “Christ is outside place, against those who confine him to a place, although he is EVERYWHERE. For the Word of God is not separated from the flesh. Where God is, THERE ALSO IS THE FLESH OF CHRIST. But God is everywhere; therefore CHRIST TOO IS EVERYWHERE.” Thus our apostle, after Christ's ascension, proclaims his exaltation and majesty in such a way that he writes that Christ fills all things in all. On these words of the apostle Dr. Luther left this explanation in the margin:
+
+> “Above all things”: Christ is such a head of the Church that he is Lord above all things, over the devil and the world.
+>
+> “Fills”: Christ IS and performs all works IN ALL creatures; hence all creatures are full of him.
+
+[Ephesians 1.]
+
+And these words of Luther have been expunged from corrupted editions of his Bibles by a certain impious sacrilege, through satanic hatred of the majesty of the man Christ. But our godly Luther wished in them not only to ascribe to Christ his due honor, to which he has been exalted also as man and Mary's son, but also to leave to us his members the greatest consolation for all posterity. For how great, I ask, is this
+
+<!-- Source: canvas 19 --> consolation of Christians, by which they can be of the most courageous spirit, whether they are to be drowned in waters beneath the earth or burned in fire above it—for by such kinds of punishment the world has long been accustomed to rage against Christ's sincere confessors—while they themselves know for certain that they have their brother and Lord as ruler, most intimately present to themselves and to all creatures, who also penetrates the inmost groanings of our hearts in person!
+
+But that this work, most illustrious Prince and most gracious Lord, will not displease Your Highness, I infer also from this: as the histories printed at the last fair testify, Your Highness, having undertaken the restoration of that deposit once again corrupted, employs the labor of such men as had our Dr. Jakob as their teacher along with me. I mean Dr. Aegidius Hunnius and Dr. Georg Mylius. The former has for many years been very familiar to me and is now joined to me by a most delightful bond of brotherhood and intimate union in Christ. But the memory of the latter, as also of Dr. Martin Mirus and Dr. Nikolaus Selnecker—who now enjoys eternal blessedness with his most godly father of the fatherland and most ardent lover of Christ, Duke Augustus—is held sacred and gratefully among us whenever we recall that saying of David. May this also, I pray, shine IN OUR COURT: “The Lord wonderfully guides his saint.” For those abandoned for a little while he soon gathers again with great mercies.
+
+But we greatly congratulate those churches that Christ, having pity on them, certainly wills his DEPOSIT to be preserved intact THERE, WHERE first of all it shone forth after the filth of human traditions, and FROM WHERE it shone around into almost the whole world through the most faithful ministry of Luther, the man of God. Accordingly Satan lays such great snares for that place especially, above others, but by God's grace hitherto in vain.
+
+Lastly I bring forward and lead along with me my most illustrious prince and lord, Lord Friedrich, bearing the same name as Your Highness, Count of Württemberg and Montbéliard, etc., my most gracious lord. He is joined to Your Highness by a double bond of kinship on account of your two wives. Your Highness had as your former wife Sophia of Württemberg, now blessed in the Lord, granddaughter of my prince's paternal uncle, Duke Ulrich of pious memory, through his son Christoph, that most praiseworthy prince, and sister of the present most godly Duke Ludwig, my prince's kinsman. As your second wife Your Highness now has a princess of the Palatinate, Anna Maria, most beloved daughter of Duke Philipp Ludwig of the Palatinate, my prince's cousin. May the most gracious God long preserve her princely life and make her fruitful.
+
+<!-- Source: canvas 20 -->
+
+But my prince greatly loved this our Dr. Jakob when alive; on account of God's eminent gifts he honored him piously, and even after his death he still often praises him, mourns him, etc. Your Highness therefore will also undertake the godly patronage of this work of his against the malevolent. For such now are the manners of many of this age that they are not ashamed to fasten their Theonine teeth even upon the dead.[^dedication-theonine]
+
+But we, in acknowledgment of our due gratitude, will entreat God, the best and greatest, with perpetual and fervent prayers, that he may crown Your Highness, already increased in honors, more and more, together with all your descendants and your whole family. He has promised to render this to his worshipers, and has proved it in fact in Your Highness when, on receiving the oath at Wittenberg on March 5, with a halo in the colors of the rainbow appearing in a clear sky, Your Highness was endowed from heaven with, as it were, a certain fateful honor. Already beforehand, from the covenant of Baptism, Your Highness is and ought to be certain from childhood of God's fatherly favor toward you. But why should you not also be confirmed further by that sign, as Noah of old by the rainbow, that both you and your descendants will perpetually have God propitious, favorable, and beneficent toward you, provided that you continue to worship him through the ministry thus sincerely and incorruptly restored by Dr. Martin Luther of pious memory?
+
+May our almighty Jesus Christ bring this to pass for the eternal salvation of Your Highness and very many others. He is to be worshiped and adored with the same honor as the Father and the Holy Spirit, one and the same in one person, undivided God and man. Amen. Most humbly commending myself to Your Highness. Given at Montbéliard toward the end of the year 1592, a year most warlike around us. May our most gracious Christ make the following year more peaceful, and at last graciously grant his Church that eternal peace, with all his enemies, tyrants and heretics, subjected. Amen. Amen.
+
+Most humbly honoring Your Highness:
+
+M. Kaspar Lutz, Court Preacher and Superintendent.
+
+[^dedication-theonine]: “Theonine teeth” is the classical expression for malicious or slanderous criticism; the source's image is retained.
+
+<!-- Source: canvas 21 -->
+
+# Index of the Disputations Contained in This Work
+
+Disputations proposed from the Loci of Master Philip Melanchthon are marked with the letter L. The first number indicates the number of the disputation; the latter, its leaf.[^original-index-pagination]
+
+| Disputation | Subject | Original page |
+| --- | --- | --- |
+| I | On the authority, origin, cause, certainty, perfection, and perspicuity of Holy Scripture | 1 |
+| II | On the judge in controversies concerning the Christian religion | 14 |
+| III | On Paul's saying to the Romans: Let all prophecy be analogous to faith | 19 |
+| IV | On the Spirit and the letter. L | 29 |
+| V | On the authority of councils | 32 |
+| VI | On traditions | 38 |
+| VII | On the Christian religion | 48 |
+| VIII | On the Trinity. L | 67 |
+
+Disputations on the personal union and the real communication of attributes:
+
+| Disputation | Subject | Original page |
+| --- | --- | --- |
+| IX | First. L | 78 |
+| X | Second, which is a repetition of Dr. Luther's doctrine | 91 |
+| XI | Third | 164 |
+| XII | Fourth, on Paul's saying: In Christ dwells all the fullness of the Godhead bodily | 242 |
+| XIII | Fifth | 252 |
+| XIV | Sixth | 268 |
+| XV | Seventh | 295, 306 |
+| XVI | Eighth, on the religious adoration of the whole Christ | 320 |
+| XVII | On free choice. L | 345 |
+| XVIII | On sin, against the Council of Trent | 351 |
+| XIX | On original sin | 359 |
+| XX | Third disputation on sin | 372 |
+
+<!-- Source: canvas 22 -->
+
+| Disputation | Subject | Original page |
+| --- | --- | --- |
+| XXI | On the Law. L | 381 |
+| XXII | On counsels. L | 387 |
+| XXIII | On the Gospel. L | 395 |
+| XXIV | On justification. L | 401 |
+| XXV | On good works. L | 410 |
+| XXVI | On the distinction between the Old and New Testaments. L | 416 |
+| XXVII | On the Church. L | 421 |
+| XXVIII | On the ministry and its efficacy | 429 |
+| XXIX | On the right of calling ministers | 441 |
+| XXX | On the sacraments in general. L | 447 |
+| XXXI | On Baptism. L | 451 |
+| XXXII | Another, opposed to the errors of the Calvinists | 459 |
+| XXXIII | On the Supper. L | 469 |
+| XXXIV | Another, on the sacrament of the Eucharist | 479 |
+| XXXV | Another, on Christ's saying, John 6: The flesh profiteth not | 482 |
+| XXXVI | On confirmation. L | 520 |
+| XXXVII | On repentance. L | 524 |
+| XXXVIII | On extreme unction. L | 533 |
+| XXXIX | On the sacrament of orders. L | 537 |
+| XL | On marriage. L | 544 |
+| XLI | On predestination. L | 555 |
+| XLII | On Christ's kingdom. L | 572 |
+| XLIII | On Antichrist | 575 |
+| XLIV | On the resurrection of the dead. L | 584 |
+| XLV | On the cross and calamities. L | 587 |
+| XLVI | On prayer. L | 591 |
+| XLVII | On civil magistrates. L | 596 |
+| XLVIII | On human ceremonies in the Church. L | 605 |
+| XLIX | Synopsis of Paul's Epistle to the Romans | 612 |
+| L | Another summary disputation on the same | 619 |
+
+END
+
+[^original-index-pagination]: This is a translation of the original index, retaining its page references, including discrepancies. Its Latin calls the referenced location a “leaf,” although the main text is paginated. The index's “summary disputation” is the original title of Disputation L, not an abridgment made for this translation.
+
+<!-- Source: canvas 23 -->
+
+# In Praise of the Most Reverend and Most Celebrated Dr. Jakob Andreae, Formerly Provost of the University of Tübingen, and on His Volume of Disputations
+
+A poem by Jakob Macler, minister of the French church at Montbéliard.
+
+Dr. Jakob Andreae lives in the heavenly Olympus,  
+A member and ornament of the glorious heavenly company.  
+He lives also in fame and writings throughout the immense world,  
+The foremost glory of Württemberg's soil.  
+The merit in Christ's precious blood which he taught,  
+This he held with his own unwavering faith.  
+For godly deeds proved the man's outstanding character,  
+Whether he was bodily at home or abroad.  
+When, as was his custom, he spoke heavenly words  
+And expounded the stern commands of God's Law,  
+Thundering with his voice, he was able to stop blasphemous tongues  
+And break hearts devoted to sacred idols.  
+Thundering with his voice, he could terrify the swollen proud man,  
+Lay low the wanton neck of the wicked.  
+O how often the people given to excessive wine trembled  
+When with sacred voice he censured men's gluttony!  
+But when hope had to be fashioned from divine fountains  
+For those crushed beneath the weight of sin or hell,  
+He anointed the saddest hearts with honey-flowing speech  
+And returned them joyful to the highest God.  
+With how great a heart, O Christ, he celebrated your death  
+And exalted name, the German's arms know.
+
+<!-- Source: canvas 24 -->
+
+He did not suffer men's deceptive error to wound you,  
+Nor that harmful error to gnaw away your office.  
+He drove the ravaging enemies from the Lord's estate  
+And with the sword's point drove off the dreadful boars.  
+The sword was fashioned in the field of the saving Word;  
+But the craftsman was the almighty and one Trinity.  
+This is clear and easy to see for whoever with unclouded eyes  
+Shall behold and read through this book,  
+Which contains, written together in this one volume, all the sacred matters  
+That had been scattered in various places.  
+As long as men and the victorious knowledge of truth shall stand,  
+Though you perish, O departed spirit, this work will remain.[^macler-final-couplet]
+
+END
+
+[^macler-final-couplet]: The closing couplet reads “Dum steterint homines verique scientia victrix, / (Mane licet pereas) hocce manebit opus.” “Veri” is construed as the objective genitive with “scientia”: knowledge of truth; “victrix” qualifies that knowledge. “Mane” appears to address the departed spirit, in a play on “manebit” (“will remain”). The unusual address “Mane” requires further philological review.
+
 
 # Disputation I. The Authority of Holy Scripture
 
@@ -2183,13 +2448,15 @@ Drawn not from the pools of the sophists, but from the clearest fountains of Isr
 
 **198.** Yet the unity of the person was not thereby dissolved. For he did not lack this majesty, but did not use it. He was in the form of God; this he never laid aside in the state of humiliation. Rather, he emptied himself in such a way that he did not wish to use it, so that he might serve us in the lowly form of a servant. [Philippians 2.]
 
-**199.** St. Paul sets before us this Christ according to his human nature as an example of humility, lest we become proud or exalt ourselves on account of gifts. For he himself did not refuse to be our servant, and yet was not proud on account of the divinity personally united with him, by reason of which he was equal to God. [Philippians 2.]
+**199.** St. Paul sets before us this Christ according to his human nature as an example of humane kindness,[^x-humanitas199] lest we become proud or exalt ourselves on account of gifts. For he himself did not refuse to be our servant, and yet was not proud on account of the divinity personally united with him, by reason of which he was equal to God. [Philippians 2.]
 
 <!-- source: SBB PPN766549208, canvas 146, printed p.122 -->
 
 **200.** But after he entirely laid aside the form of a servant, he was really exalted. In the aforementioned saying of St. Paul, this form by no means signifies the human nature, as certain ancient writers interpreted it, but the lowly form, as Luther demonstrates with Ambrose. [Philippians 2.] Concerning it Christ says: “The Son of man came not to be ministered unto, but to minister.” [Matthew 20.] And again: “Ye call me Master and Lord: and ye say well; for so I am.” [John 13.][^x-john200] “I am among you as he that serveth.” [Luke 22.]
 
 **201.** For just as in the assumed nature he was really emptied in the form of a servant, so, after he really laid aside this form of a servant—never laying aside the human nature for all eternity—the majesty of glory was restored to him in such a manner that he who previously governed all things by his divinity alone now also by his humanity, placed at the right hand of God's power and majesty, administers all things in heaven and earth, everywhere and always. As it is written: “Wherefore God also hath highly exalted him, and given him a name which is above every name: that at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth.” [Philippians 2.] And again: “Therefore let all the house of Israel know assuredly, that God hath made that same Jesus, whom ye have crucified, both Lord and Christ.” [Acts 2.] Athanasius: “Scripture does not mean that the substance of the Word was exalted, but this concerns his humanity; he is said to be exalted on account of the flesh. For since the body is his, he himself as man is rightly said to be humanly exalted and to receive in respect of the body, because the body receives those things which the Word always possessed according to his Godhead and perfection on his own part. Therefore he says that he received as man the power which he always had as God. And he who glorifies others says, ‘Glorify me,’ to show that he has flesh needing these things. Thus, when the flesh of his humanity receives this glorification, he speaks as though he himself received it. For everywhere it must be observed”—note, Jesuits and Sacramentarians, a rule contrary to yours—“that he received none of the things he says he received, namely in time, as though he had not possessed them. For he always possessed them as God and the Word. But now he says that he received them humanly, so that, his flesh receiving them in him, they might thereafter be transmitted from his flesh to us to be firmly possessed.” The same: “His Word was always Lord, nor did he first become Lord after the cross; rather, the divinity made his humanity Lord and Christ.”
+
+[^x-humanitas199]: The source reads *humanitatis*, here understood as humane kindness or graciousness in serving others, rather than *humilitatis* (“humility”).
 
 [^x-luke192]: The source cites Luke 17 for the Transfiguration; the account is in Luke 9. The printed reference is retained.
 

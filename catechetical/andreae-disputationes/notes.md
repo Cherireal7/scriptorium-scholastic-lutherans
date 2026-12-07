@@ -10,7 +10,7 @@ Translate the complete collected disputations, starting again from the Latin; do
 
 The printed contents (canvases 21–22) lists 50 numbered disputations. Use this order, not the previous draft numbering. I is Scripture’s authority, II the judge in controversies. The independent 1588 De norma veritatis witness was previously called I; it is not automatically an extra chapter of this collected edition. Preserve it in the archive; compare any textual correspondence when translating collected II, without reusing the old English.
 
-Full scope includes title, Heerbrand’s preface, both dedicatory letters, original contents, Mackler’s poem, all 50 disputations, embedded letters and supplementary texts (including Luther and Eusebius Cleber). Preserve individual attributions; do not represent all included texts as Andreae’s authorship. Library section ranges overlap at shared boundary pages: verify each join visually.
+Full scope includes title, Heerbrand’s preface, the dedicatory epistle (continuing across the library’s two dedication ranges), original contents, Mackler’s poem, all 50 disputations, embedded letters and supplementary texts (including Luther and Eusebius Cleber). Preserve individual attributions; do not represent all included texts as Andreae’s authorship. Library section ranges overlap at shared boundary pages: verify each join visually.
 
 ## Files
 
@@ -162,3 +162,16 @@ XLIV31complete608–611; XLV40complete611–614; XLVI1–12complete615. Next XLV
 - XLIX audit:34 sourceGenesis22,27;55 decimas=tithes retained with note (same L36);80 per quem antecedent man despite compound agents;84 source sins pluralJohn1;110 source Psalm conflation willing/renew retained;126 Philippians2 marginal citation retained;132 compressed 'sua obedientia per fidem innovata' retained with explicit provisional note;146 Trent13 author additions retained with note;150 source ninth through twelfth retained;155Ezekiel18;172absolute will preserved;185veritati gloriae Dei rendered truth of God's glory;197chapter16source vsRomans15 retained;199salutem welfare review nuance.
 - L audit:respondentChristophHeimanEslingePastor provisionally Christoph Heimann pastorEsslingen;13all11ways and marginal references retained, incompleteGlossDist50Ccap noted;27concupiscenceargumentfull;36decimas;39canon14sourceomitsconditionalclauseafterjustified, retained and noted;47Eph1small provisional;49source2Tim2not1noted;54Greekkatartizesthai renderedfitted;66printed64restored;68Rom11small provisional;71polemicalcharge preserved fully;76compressedpredication rendered;91missingverbinfinalqualification explicitnote;99sourceConcionatori readpreachers (verify singular/plural);ENDtranslated.
 - All substantive body canvases25–666 now first-draft translated. Frontmatter5–24 remains; binding/rear667–672 needs visual coverage classification. Full audit and final DOCX/PDF remain pending. No claim of finished edition.
+
+
+## Current checkpoint — entire first draft assembled, including preliminary matter
+
+The continuous master now includes title (5), copy-mark account (6), Heerbrand’s preface (7–10), Kaspar Lutz’s single dedicatory epistle (11–20), the full original index (21–22), and Jakob Macler’s complete poem (23–24), followed by every body section through FINIS (25–666). 296,000+ whitespace-delimited words. Every canvas 5–666 has a source anchor; all footnote references resolve and all definitions are unique. These are structural checks, not a completed fidelity audit.
+
+Physical copy canvases inspected: 1 front binding with Luther portrait and worn Latin caption (caption requires closer reading); 2 heraldic bookplate with Be2673 and handwritten 516; 3 acquisition mark 1906 GW2715; 4 blank; 667 blank; 668 pencil mark; 669 pencil marks including 2.235; 670 rear binding, Melanchthon portrait and caption; 671 spine with damaged title and Be2673; 672 duplicate title with modern Berlin State Library / Prussian Cultural Heritage color target. No additional printed treatise follows FINIS. Binding captions still require transcription/translation or explicit illegibility record in copy appendix.
+
+Front audit points: 9 Heerbrand’s Luther/Antichrist-prophecy wording preserved with note; 14 Book of Concord relative-clause attachment; 15 negative in sentence about dialectician carefully retained; 16 weathercock confessors and pamphlet accusation retained; 17 inscription fully rendered, including 1579 and motto; 18 Luther marginal Ephesians1 quotations complete; 19 kinship genealogy complete; 20 halo and baptism argument complete. Poem uses line-by-line verse rather than rhyme, keeps Olympus and boar metaphors. Final couplet verique scientia victrix construed as victorious knowledge of truth; vocative Mane remains flagged. Original index pages retained even where inconsistent (including L619).
+
+Audit correction verified against canvas145: X.199 humanitatis is humane kindness, not humility; changed and footnoted.
+
+NEXT: full fidelity / quotation audit, then house-format DOCX and PDF. No final edition or completed-audit claim. Historical checkpoint notes above intentionally retained as tranche history.
