@@ -8,7 +8,7 @@ All fifty disputations, supplementary texts and preliminary matter are drafted. 
 - Sequential OCR-to-English comparison: complete.
 - Second complete source-image comparison: complete for the entire volume, including Greek/Hebrew and printed marginal references; see section-by-section continuations.
 - External quotation audit: continuing. Newly located XLI34Calvin,90Jerome; XXXVI44Augustine; XXXIX20Rufinus,58Gratian,63Trent,77Gellius; XXIV79anonymous altar treatise; XXII6Aquinas; XXXVI43Bonaventure. Exact early editions and remaining items are not all verified.
-- Current proof: 858 pages, rebuilt from manuscript d0cd701ddfaa8df9b53f79806105fb90454a57c8cd89cb424545bfbf9d89527c. All pages inspected in 36 labeled 600-pixel contact sheets for layout; full-size samples 595/721/795 checked. Automated all-page boundaries/glyph checks clean; all399 footnotes resolve. This is a whole-volume layout overview plus selected full-size checks, not a full-size rereading of858 pages. External citation audit remains open.
+- Current proof: 862 pages, rebuilt from manuscript 363ce8732b6d841890a5ef78683f1f9dae1f1ee681da3c0de00521594514ff46. All413 footnote definitions resolve uniquely; all-page word-boundary checks clean; blank pages all even. Physical pages695–697 inspected at1300px after new confirmation notes. Previous858-page proof received whole-volume overview inspection; the new862-page proof has not yet received a fresh whole-volume visual inspection. External citation audit remains open.
 
 ## Source-fidelity ledger (historical; consult continuations for closures)
 - I–IV: second scan comparison completed in previous session (canvases25–55); sequential OCR comparison now complete (see continuation below).
@@ -381,3 +381,28 @@ Compared XII1–74 and the entire following address to the Christian reader agai
 - All858 pages viewed at overview scale in36 labeled sheets. No clipping, collisions or stranded headings identified. Expanded TOC, index tables, chapter openings, notes and deliberate blanks inspected; blanks all even. Full-size595/721/795 confirm note spillover/URLs, long notes, Hebrew and Greek render correctly. All fonts embedded.399 footnotes: no duplicates, undefined references or unused definitions.
 - Forty-nine explicit Disputation headings in master are expected: XI uses its original opposing-theses title; formatter labels it XI. This is not a missing disputation.
 - External collation still open; do not replace the outstanding quotation audit with the completed source-fidelity or overview-layout checks.
+
+## Further external collation: Luther and Cyril
+- XXVIII67: all three German excerpts compared against WA38 page images240–241/243. Precise line references added; Jena folios remain uncollated. Both the German and Latin translation remain fully represented.
+- X Supper1/XIV227/XXXIII86/XXXV35: Cyril synodical letter to Nestorius identified and compared against1872 Greek26/Latin27/English64–65 page images. Shared note distinguishes direct quotation, excerpt, summary, and Greek/Latin life-giving verb. Folio605 edition remains unestablished.
+- Master now newer than858-page proof; rebuild needed after citation batch.
+
+## Further external collation: Hosius and sacramental terminology
+- XXIV88/XLVI28–30: Hosius1558pp22–23/27–28 page images compared. Direct excerpts confirmed; XLVI summary qualified by Hosius’s express firm/certain hope distinction.
+- XXX2–3 CityGodX5 and XXX10 Letter149.3.32/HarmonyIII25.72 Latin located. Notes added.
+- XXXIV25: explicit unlocated Augustine attribution now disclosed; Beza’s repetition is not independent authentication. Gratias referent still unresolved.
+
+## Further external collation: XVI patristic and Daneau citations
+- XVI60/78/80/102 Damascene locations compared in English (III21,IV2–3,III8); Leo46.2=Lent8 located. Latin edition remains uncollated.
+- XVI80 pseudo-Augustine sermon identified as Sermones suppositii246.5, Latin compared; explicit spurious-attribution note added.
+- XV145/147 and XVI35/39/41/46/52/53/58/64–65/68/73/79/82/100–105: Daneau1581 original page images22–23,415–426 compared. Corrected-reference notes (417→420–421,431→421) and argument-order note added; printed text retained. XVI52 Christ vs Daneau’s Christ’s flesh disclosed.
+
+## Further external collation: confirmation
+- XXXVI18/20: Gratian De consecratione D5c3–4 Latin compared. Variant greater/lesser phrasing and excerpt boundary noted; papal attribution not authenticated.
+- XXXVI23–24: Pseudo-Isidore Fabian letter2 section9 Latin located in MGH edition; Andreae adds new before baptism. Attribution and unidentified Pontifical edition disclosed.
+- XXXVI28–30: Roman Pontifical chrism exorcism, mixing formula and salutation compared in Latin transcription. Love-of-Jesus wording differs; exact early edition remains uncollated.
+
+## 862-page proof checkpoint
+- PDF SHA25633822dea4637ee0a5ce29554cfdfc2c4154705e13faeb12ed8613a279a4e2d2a; DOCX84d53e1c9608094aea37c995f9e1b2fe9f3a7c9d53110621960d27674a2f3e9c. New citation notes included.
+- 413 unique, referenced footnotes; none undefined or unused. All862 pages pass12-point edge bounds;34 blank pages all even. Full-size confirmation pages695–697 checked; no overlap/clipping.
+- Remaining: external citations listed in prior section ledgers, exact early editions where disclosed, and refreshed whole-volume rendered review. Do not claim final completion.
