@@ -1,0 +1,8 @@
+{
+  "manuscript_sha256": "1fb29867906a67edeafe672deb3136474b6df7310adab30031be38bf28c3256f",
+  "candidate_paragraphs": 736,
+  "notes_with_source_urls": 208,
+  "scope": "Named-reference discovery across the entire manuscript; includes incidental mentions and may omit unnamed citations. Not an exhaustive verified-citation count.",
+  "completion": "External citation audit remains open. A source URL or attached note does not establish that every claim in the paragraph is verified.",
+  "status_policy": "Candidates retain requires-citation-triage until individually classified. Evidence limitations and corrected locations are recorded in source-notes.csv and manuscript footnotes."
+}
