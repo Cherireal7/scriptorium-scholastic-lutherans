@@ -1,7 +1,7 @@
 {
-  "master_sha256": "89c759605d72bfa156548e6c6beabf668a3fc3e76c9f55869c26cc1ad5fde451",
-  "word_count_including_notes_and_anchors": 48385,
-  "footnote_definitions": 171,
+  "master_sha256": "fb0b2be7519ea8e51c78e2e4248891fd792b8ad161780cd70c8d825d49aaae98",
+  "word_count_including_notes_and_anchors": 50164,
+  "footnote_definitions": 179,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA31-IA1 lower, Locus III Question III, Tertullian On the Flesh of Christ beginning Christus mori missus (continues PA32), remains untranslated."
+    "PA32-IA1 lower, Locus III Question III, Hilary On the Trinity Book3 beginning Namque Dei filius est (continues PA33), remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

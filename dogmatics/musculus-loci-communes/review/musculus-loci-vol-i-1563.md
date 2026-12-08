@@ -2464,7 +2464,73 @@ He was born man of a virgin, that by the same path through which disobedience ha
 
 Christ’s strength created thee; Christ’s weakness recreated thee. Christ’s strength caused that which was not to be. Christ’s weakness preserved what existed from perishing. He established us by his strength; he sought us by his weakness. Therefore he himself, weak, nourishes the weak, as a hen her chicks.[^iii-q2-aug15]
 
-<!-- RESUME: PA31-IA1 lower, Locus III Question III, Tertullian On the Flesh of Christ beginning Christus mori missus (continues PA32), remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA31-IA1 lower -->
+
+## Question III. What Is the Explanation of the Adorable Mystery of the Inseparable Union of Christ’s Two Natures in One Person, and of the Communication of Attributes?
+
+**Answer.**
+
+### Tertullian, On the Flesh of Christ
+
+*Margin: Christ, sent to die, necessarily had also to be born.*
+
+Christ, sent to die, necessarily had also to be born, that he might be able to die. For nothing is wont to die except what is born. Birth and mortality are mutually indebted to one another. The manner of dying is the cause of being born. If Christ died because of that which dies, and that dies which
+
+<!-- source: BNBBAAAAcAAJ, PA32; extract continues -->
+
+is also born, it followed likewise—indeed, it preceded—that he should equally be born because of that which is born, since for that very reason he had to die: because that which is born dies, it was not fitting that he should not be born for that for which it was fitting that he should die.[^iii-q3-tert-birth]
+
+### In the Same Place
+
+*Margin: That God remained God after assuming flesh is proved from angels changed into human form.*
+
+You have sometimes read, and believed, that the Creator’s angels were changed into human form, and bore such reality of body that Abraham even washed their feet, and Lot was rescued from the Sodomites by their hands. An angel also, wrestling with a man with the whole weight of his body, desired to be released, so firmly was he held. What therefore was permitted to angels, who are inferior to God—that, changed into human bodily substance, they should nevertheless remain angels—do you take away from the more powerful God, as though Christ could not, clothed in man’s stead, continue to be God?[^iii-q3-tert-angels]
+
+### In the Same Place
+
+*Margin: How Christ is said to be in the likeness of sinful flesh.*
+
+But we maintain that it was not the flesh of sin that was brought to nothing in Christ, but the sin of the flesh; not the material, but the nature; not the substance, but the guilt, according to the authority of the Apostle, who says: “He brought sin to nothing in the flesh.” For elsewhere also he says that Christ was in the likeness of sinful flesh: not because he received a likeness of flesh, as though an image of a body and not of reality, but he wishes the likeness of sinful flesh to be understood in this way, that Christ’s own flesh, which was not sinful, was equal in kind, not in fault, to that flesh whose sin it was. Add that from this we also establish that the flesh in Christ was that whose nature in man is sinful; and thus sin was brought to nothing in it, because that which in man was not without sin was in Christ without sin.[^iii-q3-tert-sin]
+
+### In the Same Place
+
+*Margin: Whether Christ put on sinful flesh.*
+
+“Therefore,” you say, “if he put on our flesh, Christ’s flesh was sinful.” Do not tie the meaning into an inextricable knot; for by putting on ours, he made it his own. By making it his own, he made it not sinful. But—let this be said to all—those who think that our flesh was not in Christ because it was not from a man’s seed should remember that Adam himself was made in this flesh, not from a man’s seed. As earth was changed into this flesh without a man’s seed, so also the Word of God could pass into the material of the same flesh without coagulation.[^iii-q3-tert-own]
+
+### In the Same Place
+
+*Margin: What the Son’s new birth is, and why it is called new.*
+
+He who inaugurated a new birth had to be born in a new manner; concerning this the Lord, who was to give a sign, was foretold by Isaiah. What is that sign? “Behold, a virgin shall conceive, and bear a son.” Therefore a virgin conceived and brought forth Emmanuel, God with us. This is the new birth: while man is born in God, in that man God was born, the flesh of the ancient seed having been assumed without the ancient seed, that he might reform it by a new seed, that is, spiritually, cleansing it by excluding the uncleanness of its old condition. But all this newness, as also in all things, was prefigured from the old, the Lord being born through a virgin by a reasonable dispensation. The earth was still virgin, not yet pressed by labour, not yet subjected to seed; from it we learn that man was made by God into a living
+
+<!-- source: BNBBAAAAcAAJ, PA32-IA1; extract continues -->
+
+soul. Therefore, if the first Adam is so handed down, rightly also the following, or last, Adam.[^iii-q3-tert-new]
+
+### In the Same Place
+
+*Margin: Why Christ was conceived without a man’s seed.*
+
+From that point Christ had to proceed for man’s salvation at which man, already condemned, had entered. Now let us answer more simply. It was not fitting for the Son of God to be born from human seed, lest, if he were wholly the son of man, he should not also be the Son of God, should have nothing more than Solomon and nothing greater than Jonah, and should have to be believed according to Ebion’s opinion. Therefore, being already the Son of God from the seed of God the Father, that is, spirit, in order to be the son of man he had to take flesh alone from human flesh, without a man’s seed. For a man’s seed was unnecessary in one who had God’s seed. Thus, just as before being born of a virgin he could have God as Father without a man, so likewise, when born of a virgin, he could have a mother without a human father. Thus, finally, man with God, while the flesh of man is with the Spirit of God: flesh without seed from man, spirit with seed from God.[^iii-q3-tert-seed]
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 20
+
+*Margin: Christ was man that he might be tempted, God that he might be glorified.*
+
+For as he was man that he might be tempted, so he was also the Word that he might be glorified: the Word indeed resting, that he might be tempted and dishonoured and crucified and die; but the man being absorbed in that he conquers and endures and rises again and is taken up.[^iii-q3-irenaeus]
+
+### Origen, Miscellaneous Homilies, 1
+
+*Margin: An elegant explanation of the mystery of the incarnation.*
+
+Nor was he suddenly begotten carnally, but perfect deity came in a body. Therefore that entire and undivided God, coming in a human body, or born in one, as God and Lord assumed the form of a servant. For it was not a part of the only-begotten that came in a body, nor did he send himself away, so that half should be with the Father and half in the Virgin, but whole with the Father, whole in the Virgin, whole in the Father’s bosom, whole in a human body. Without leaving the things above, he came to seek the things on earth. Preserving the things in heaven and saving the things on earth, everywhere almighty, undivided in his saints: this is the holy only-begotten God.
+
+For if this human and bodily word, sent into the ears of very many, is not divided among individuals, so that a part is in one and another part in another, but is held entire and complete in all, so that the whole is in each: how much more is the only-begotten Word whole everywhere, both in heaven and on earth, both with the Father and in the Virgin; and he is not divided, as has been said, nor split, nor made into parts, but, himself whole, holds the whole, fills the whole, illuminates and possesses the whole.
+
+Therefore this Virgin Mary is called the mother of this only-begotten God: worthy of the worthy, immaculate of the holy immaculate, one of the one, unique of the unique. For neither did another only-begotten come upon earth, nor did another virgin bear the only-begotten.[^iii-q3-origen]
+
+<!-- RESUME: PA32-IA1 lower, Locus III Question III, Hilary On the Trinity Book3 beginning Namque Dei filius est (continues PA33), remains untranslated. -->
 
 
 
@@ -2821,3 +2887,20 @@ Christ’s strength created thee; Christ’s weakness recreated thee. Christ’s
 [^iii-q2-justin-dialogue]: PA31-IA1. The Eve/Mary comparison and the final reference to both angels and men are retained. The angelic announcement adapts Luke1:35; Mary’s response uses Luke1:38 KJV wording. The source supplies no chapter number; external collation remains open.
 
 [^iii-q2-aug15]: PA31-IA1. The sequence is located in [Augustine, Tractate15 on John, sections6–7](https://www.newadvent.org/fathers/1701015.htm). The Latin *ut quod erat, non periret* concerns preserving what already existed from perishing, contrasted with creating what did not exist. The excerpt ends with the hen image; the fuller external discussion is not imported.
+
+
+[^iii-q3-tert-birth]: PA31-IA1–PA32. Parallel located in [Tertullian, On the Flesh of Christ, chapter6](https://www.newadvent.org/fathers/0315.htm). The source’s repeated birth/death reasoning is retained, including the compressed final clause. PA32 is printed23, an apparent transposition in the foliation; the Google identifier is used for the source anchor.
+
+[^iii-q3-tert-angels]: PA32. Parallel located in Tertullian, On the Flesh of Christ3, at the same linked text. The examples allude to Genesis18,19,32. Musculus’s wording makes the angel the subject desiring release; it is not replaced by a different construction from an external translation.
+
+[^iii-q3-tert-sin]: PA32. Parallel located in Tertullian, On the Flesh of Christ16. The source distinguishes *carnem peccati* from *peccatum carnis*, and *materiam* from *naturam*. “Nature” translates the latter printed term within this contrast; it is not silently replaced by “condition.” The Romans8:3 citation is adapted as “brought sin to nothing,” not rewritten as the KJV’s “condemned sin.” The source’s unusual *imaginem corporis, et non veritatis* is retained.
+
+[^iii-q3-tert-own]: PA32. Continuation of the chapter16 parallel. *Non constringe inexplicabilem sensum* is rendered as an injunction against making the meaning inextricable; the construction is compressed and should be checked against the Latin intermediary. *Sine coagulo* is literally “without coagulation,” rather than an unmarked modernization of the ancient physiological language.
+
+[^iii-q3-tert-new]: PA32–PA32-IA1. Parallel located in Tertullian, On the Flesh of Christ17. Isaiah7:14 uses KJV wording within the printed excerpt boundary. The sequence stops after the first/last Adam comparison, before the next separately headed excerpt; omitted material in Tertullian’s full work has not been imported into Musculus’s collection.
+
+[^iii-q3-tert-seed]: PA32-IA1. This extract joins the end of chapter17 to chapter18 in the external Tertullian parallel. Musculus’s *sine homine* (“without a man”) is retained where the external English specifies a human mother. The compressed *nisi totus esset* sequence is construed as a warning that an exclusively human sonship would exclude divine sonship; exact Latin intermediary collation remains open. The source’s language of divine seed and spirit is translated without doctrinal expansion.
+
+[^iii-q3-irenaeus]: PA32-IA1. The historical Book3 Chapter20 heading is retained. The scan reads *absorpto autem homine*, rendered “but the man being absorbed.” This consequential wording requires external Latin collation; it has not been changed to an inferred account of the humanity’s operation or glorification.
+
+[^iii-q3-origen]: PA32-IA1. The printed attribution to Origen, Miscellaneous Homilies1, remains unverified. The scan and OCR read *nec se ipse dimisit*, rendered “nor did he send himself away,” although the following contrast concerns division into halves. This difficult reading remains open; *divisit* has not been silently substituted. The repeated “whole” clauses, speech analogy, and final Marian parallelisms are retained in full.

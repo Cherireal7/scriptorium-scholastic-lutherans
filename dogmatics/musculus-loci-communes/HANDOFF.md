@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, and Questions I–II complete through PA31-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA31-IA1 lower, Locus III Question III heading and Tertullian On the Flesh of Christ, “Christus mori missus,” continuing PA32.** QuestionII complete:30 extracts28 margins. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first8 extracts of QuestionIII through the Origen passage on PA32-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA32-IA1 lower, Locus III Question III, Hilary On the Trinity Book3, “Namque Dei filius est,” continuing PA33.** QuestionIII first8 extracts8 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -154,3 +154,7 @@ LocusIII QuestionII heading and first13 extracts13 margins complete, PA29 throug
 ## Tranche T19
 
 Completed QuestionII: remaining17 extracts15 margins on PA30-IA1–PA31-IA1, giving30 extracts28 margins overall. Three enlarged scans compared with OCR. Prosper sentence64 Latin verified; Gregory Oration38.13 and Augustine Tractate15.6–7 parallels located. Historical attributions and difficult Cyril/Gregory syntax disclosed in notes. QuestionIII remains untranslated.
+
+## Tranche T20
+
+QuestionIII heading and first8 extracts8 margins translated: six Tertullian extracts, Irenaeus, and Origen. Three enlarged scans PA31-IA1–PA32-IA1 compared with OCR. Tertullian parallels located in chapters6,3,16,17–18; source-specific language preserved. PA32 printed23 foliation anomaly recorded. Irenaeus absorpto homine and Origen dimisit are consequential unresolved readings, explicitly disclosed. Next Hilary extract remains untranslated.
