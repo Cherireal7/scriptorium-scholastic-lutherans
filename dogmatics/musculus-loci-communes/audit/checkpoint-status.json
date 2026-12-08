@@ -1,18 +1,18 @@
 {
-  "master_sha256": "4881598df86707d68213f2c5a0bb8ad7b9a10a251658f49f4aeb39e30dc655ec",
-  "word_count_including_notes_and_anchors": 35930,
-  "footnote_definitions": 120,
+  "master_sha256": "bda551a5c06d95a91e385d1c2b8a6366b280c66f89ec80de6d28d91ae404f506",
+  "word_count_including_notes_and_anchors": 38315,
+  "footnote_definitions": 128,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 40,
+  "body_verse_lines": 43,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA23-IA1 lower, Locus II Question XI, TRINITATIS MYSTERIUM FUITNE, Cyril Against Julian Book1, remains untranslated."
+    "PA25-IA1, Locus III on Christ\u2019s incarnation, remains untranslated. Locus II complete."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

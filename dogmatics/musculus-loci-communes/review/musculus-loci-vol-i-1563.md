@@ -1876,7 +1876,107 @@ Our faith, by which we worship and fear one God, is neither contracted into pers
 
 Sabellians, acknowledge what ye omit; Arians, make equal him whom ye subordinate, and ye will walk with us in the true way. For there is something concerning which each of you ought to be admonished by the other. Hear, Sabellian: so far is the Son from being the Father himself, but another, that the Arian asserts him to be unequal to the Father. Hear, Arian: so far is the Son equal to the Father that the Sabellian says that he is the same as the Father. Thou, add him whom thou removest; thou, fill out him whom thou diminishest; and both stand together with us, because thou dost not remove, nor thou diminish, him who is both another than the Father, to refute the Sabellian, and equal to the Father, to refute the Arian.[^ii-q10-augustine]
 
-<!-- RESUME: PA23-IA1 lower, Locus II Question XI, TRINITATIS MYSTERIUM FUITNE, Cyril Against Julian Book1, remains untranslated. -->
+## Question XI. Was the Mystery of the Trinity Not Entirely Unknown Even to the Gentiles and Philosophers?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA23-IA1, lower -->
+
+### Cyril, Against Julian, Book 1
+
+Now, showing from what they wrote that they also knew the Son, who was begotten from him according to nature, the Creator’s Word, let us set forth their judgments concerning these things also.
+
+*Margin: What Plato thought concerning the Son of God, or the Word.*
+
+For Porphyry says in the fourth book of his History of Philosophy that Plato spoke thus concerning the Good: “From this, in a manner inconceivable to men, a certain mind was made, whole and subsisting in itself,
+
+<!-- source: BNBBAAAAcAAJ, PA24; extract continues -->
+
+in which indeed are the things that truly are, and all the substance of the things that are. This is both primarily beautiful and beauty itself, having from itself the form of beauty. But it proceeded before the ages, stirred forth by God its author, begotten of itself, existing also as its own father. For its procession into birth did not occur through his moving, but through its proceeding from him, by being born of itself from God.
+
+“Likewise, it proceeded not from any temporal beginning, for time did not yet exist; nor, when time had been made, does time have any bearing upon it. For the eternal mind is always and alone without time. But just as God is first, one, and always alone, although all things were made by him, in that he is not numbered with them, nor is his dignity reckoned together with their substance: so also the eternal mind, subsisting alone and without time, is itself the time of those things that are in time, remaining in the identity of its eternal subsistence.”[^ii-q11-porphyry1]
+
+### In the Same Place
+
+*Margin: Orpheus’s judgment concerning the Son of God.*
+
+Moreover, Orpheus again spoke thus:
+
+| I adjure thee, heaven, wise work of the great God;
+| I adjure thee, voice of the Father, which he first uttered,
+| When he established the whole world by his counsels.
+
+But by the Father’s voice, which he first uttered, he means his only-begotten Word, who always existed with the Father. For there was no time when God and Father could be understood as existing without his own Word; and he showed that in him God is also the Creator of all things.[^ii-q11-orpheus]
+
+### In the Same Place
+
+*Margin: Hermes Trismegistus also understood the Word of God.*
+
+But Hermes the Thrice-Greatest speaks thus concerning God: “For his Word, proceeding, being perfect and fruitful and a maker, falling upon a fruitful nature, and by fruitful water made fruitful water.”
+
+And the same again: “Therefore,” he says, “a pyramid underlies nature and the intelligible world. For the creative Word of the Lord of all has the ruling principle resting upon it; after him it is the first power, unbegotten, without limit, looking forth from him and resting upon him, and it governs all things formed through it. And it is a genuine Son, begotten of the most perfect, perfect and fruitful.”
+
+And again the same: “When a certain Egyptian priest had asked and said, ‘But why, O greatest one, was the Good Daimon called by this name by the Lord of all?’ he said: ‘I spoke of this also before, but thou didst not understand. For the intelligible nature of his Word is generative and able to create. Call this his birth, or nature, or disposition, or whatever names thou wishest to give it, understanding this alone: that he is perfect in the perfect, and from the perfect works perfect good things, and creates and gives life. Therefore, because he has such a nature, he is rightly called this.’”
+
+And the same in Book 1 of the Diexodica to Tat speaks thus concerning God: “The Creator’s Word, O son, is perpetual, self-moving, incapable of increase, incapable of diminution, unchangeable, incorruptible, alone, always equal to itself,
+
+<!-- source: BNBBAAAAcAAJ, PA24-IA1; extract continues -->
+
+like and even, well constituted, well ordered, existing as one after the God known before it”—and by this he signifies the Father.
+
+Let this suffice as a most complete demonstration that they also understood the only-begotten Word of God.[^ii-q11-hermes-word]
+
+### Cyril, Against Julian, Book 3
+
+*Margin: Plato’s saying concerning the mystery of the Trinity.*
+
+For his father and teacher Plato, defining that there is one craftsman, the author of all things, whom he also says has given himself to the ordering of the world, says that another God subsisted before him, that is, the Idea of the Good; and at the same time he also understands a third author, who is somewhat diminished in order and nature from the first, whom he also calls the soul of all things.[^ii-q11-plato3]
+
+### In the Same Work, Book 9
+
+*Margin: Plato’s assertion concerning the Trinity.*
+
+But I shall also recall their words and bring forward what they said, so that readers may know that the Christians’ judgment concerning God has been rightly expounded, and that their best and wisest men, who have obtained a distinguished and celebrated name in this very matter, are found to have followed our doctrines closely, and not to go entirely astray in following our opinions. Porphyry therefore writes in the fourth book of his History of Philosophy: “Plato says that the divine essence extends to three subsistences, and that God is said to be supremely good; but after him comes the second, the Creator, and the third, the soul of the world; for divinity extends even to the soul.”[^ii-q11-plato9]
+
+### In the Same Place
+
+*Margin: Plotinus’s opinion concerning the Holy Spirit.*
+
+But the wise men of the Greeks introduce, in place of the Holy Spirit, a third soul, as I have said, by which all living things are animated when it imparts life to them; and they attributed to it the power and efficacy of the Holy Spirit.
+
+Hence Plotinus writes thus concerning it: “Let every soul therefore consider this first: that it made all the living things, breathing life into those which the earth nourishes, or the sea, those in the air, or the divine stars in heaven. And that soul made the sun, and the great heaven, and also adorned them and turns them about in order, being of a nature other than these things which it adorns and moves and gives life to. It must also be more excellent than these things, and than those which come to be and perish when the soul abandons them or supplies them with life. Indeed, since it always is, it does not abandon itself.”[^ii-q11-plotinus]
+
+### Cyril, Against Julian, Book 1
+
+*Margin: Plato’s opinion concerning the Trinity and the Holy Spirit.*
+
+Now I judge that what they said concerning the Holy Spirit should also be added. For Porphyry, expounding Plato’s opinion, says that the divine substance extends to three subsistences: that God is indeed supremely good; but after him comes another, the Creator; and the third is the soul of the world. For the Godhead extends even to the soul. Behold how plainly in these words he affirms that God’s substance extends to three subsistences. For there is one God of all things. But, insofar as he is known, he is unfolded into the holy and consubstantial Trinity: into Father, I say, and Son, and Holy Spirit, whom Plato also calls the soul of the world.
+
+<!-- source: BNBBAAAAcAAJ, PA25 -->
+
+### In the Same Place
+
+*Margin: Plato was not ignorant of the mystery of the Trinity, although he pronounced it less correctly, fearing Socrates’ poison.*
+
+And again the same Porphyry concerning Plato: “Therefore he intimates obscurely concerning him, saying: ‘All things are about the King, and all things are for his sake, and he is the cause of all beautiful things; but the second is about secondary things, and the third about tertiary things.’ For although all things exist, as it were, about three gods, nevertheless they are first about the King of all things, secondly about the God from him, and thirdly about him who is from the latter. He also manifested the subsistence which they have among themselves from themselves, and that their succession and subordination after the first begin from the King, by saying ‘first’ and ‘second’ and ‘third,’ and that all things are from one and all things are preserved through him.”
+
+He therefore does not see altogether soundly, but, like the Arians, separates and sets in ranks, and introduces subsistences subjected to them; and he supposes distinctly three gods, and the holy and consubstantial Trinity. Nevertheless, he was not entirely ignorant of the truth. But I suppose that he would both have spoken and understood soundly, and perhaps would also have declared that he thought rightly concerning God in all other matters, had he not perhaps feared the accusation of Anytus and Meletus and Socrates’ poison.[^ii-q11-plato-king]
+
+### In the Same Place
+
+*Margin: What Hermes thought concerning the Trinity and the Holy Spirit.*
+
+Hermes also says in the third Discourse to Asclepius: “For such mysteries cannot be comprehended if they are proposed to the uninitiated; but hear with the mind. There was one sole intelligible light before the intelligible light, and there is always a radiant mind of mind; and there was nothing else than its unity, always existing in itself, always containing all things by its own mind and light and spirit.”
+
+And after other things he says: “Outside it there is no God, no angel, no daimon, no other substance. For it is altogether Lord and Father and God and fountain and life and truth and light and mind and spirit, and all things are in it and under it.” For by mind from mind he means, as I judge, the Son, as also light from light. But he also mentions the Spirit, who contains all things; and he says that neither angel nor daimon nor any other nature or substance exists outside his divine eminence, but determines that all things are beneath it and exist through it.
+
+And again the same, in the same Discourse to Asclepius, when someone asked concerning the divine Spirit, spoke thus: “Unless there were a certain providence of the Lord of all, so that the Word also should reveal it, neither would such a love now have possessed you that ye should inquire concerning this.”
+
+“But now hear what remains in the discourse. All things have need of this Spirit, of whom I have often spoken before; for he bears all things according to their dignity, gives life to all and nourishes them, and is brought forth from the holy fountain, aiding by spirit and life, always being fruitful for all.”
+
+He therefore knew him to be one, and to exist in his own subsistence, and to give life to all things and nourish them, and as brought forth from the holy fountain of God and the Father. For he proceeds from him according to nature, and through the Son is supplied to the creature.[^ii-q11-hermes-spirit]
+
+<!-- RESUME: PA25-IA1, Locus III on Christ’s incarnation, remains untranslated. Locus II complete. -->
 
 
 
@@ -2125,4 +2225,21 @@ Sabellians, acknowledge what ye omit; Arians, make equal him whom ye subordinate
 
 [^ii-q10-gregory]: PA23–PA23-IA1. The unusual *nominum personas* is retained as “the persons of the names.” John 10:30 uses the KJV wording while preserving the source’s complete quotation; the subsequent contrast between singular “one” and plural “are” is essential to the argument. The heading supplies no oration number; the historical attribution remains unverified.
 
-[^ii-q10-augustine]: PA23-IA1. The passage is located in [Augustine, Tractate 71 on John, section 3](https://www.newadvent.org/fathers/1701071.htm). The complementary admonitions to the Sabellian and Arian are both retained. *Alius* is rendered “another” in the personal sense, without implying another divine substance. The English follows Musculus’s Latin, including its final imperative construction; no missing source text is supplied from the external translation.
+[^ii-q10-augustine]: PA23-IA1. The passage is located in [Augustine, Tractate 71 on John, section 2](https://www.newadvent.org/fathers/1701071.htm). The complementary admonitions to the Sabellian and Arian are both retained. *Alius* is rendered “another” in the personal sense, without implying another divine substance. The English follows Musculus’s Latin, including its final imperative construction; no missing source text is supplied from the external translation.
+
+
+[^ii-q11-porphyry1]: PA23-IA1–PA24. The philosophical testimony is presented through Cyril’s citation of Porphyry, not as a direct quotation newly verified against Plato. The difficult *per se genita, existens et ipsa pater* is rendered literally and provisionally, “begotten of itself, existing also as its own father.” Likewise the source calls this mind “the time” of temporal things; it has not been silently changed to “eternity.” Exact Latin and Greek collation remains necessary for these consequential expressions.
+
+[^ii-q11-orpheus]: PA24. All three printed verse lines are retained. This is the attribution transmitted through Cyril in Musculus’s compilation; it is not authentication of an Orphic fragment. The following identification of the Father’s voice with the Word belongs to the excerpt’s Christian interpretation.
+
+[^ii-q11-hermes-word]: PA24–PA24-IA1. Parallels for the four Hermetic passages are located in G. R. S. Mead’s edition of [Cyril’s Hermetic fragments XII–XV](https://sacred-texts.com/gno/th3/th339.htm). The English here follows Musculus’s Latin. His *foecunda aqua foecundam aquam fecit* is awkward; the water clause is provisional. The pyramid sentence’s *Habet enim principale accumbens opifex verbum* also has uncertain syntax: the external parallel makes the Word rule over the pyramid, unlike the surface Latin rendered here. *Ingenitum* is retained as “unbegotten” despite the following “begotten.” The printed *increscibile* is provisionally understood negatively from its context and the parallel’s denial of increase; the Latin form itself requires collation. “Good Daimon,” *Diexodica*, and the statement “God known before it” preserve the historical wording and title. No exact Latin intermediary has been identified.
+
+[^ii-q11-plato3]: PA24-IA1. The source does not name the antecedent of “his father and teacher” in this excerpt; no name has been supplied. The Latin *in ordine et natura primorum, qui aliquanto imminuitur* is syntactically difficult; the diminished rank/nature of the third is rendered provisionally. This is Cyril’s report as excerpted by Musculus, not an independently authenticated statement of Plato’s doctrine.
+
+[^ii-q11-plato9]: PA24-IA1. The source changes the historical book reference to 9. Its claim that philosophers followed Christian doctrines is preserved as the excerpt’s claim. The repeated report of three subsistences is translated again in full. Exact chapter and fragment identification remains open.
+
+[^ii-q11-plotinus]: PA24-IA1. The distinction between the excerpt’s Christian identification of a third soul with the Holy Spirit and the ensuing Plotinian quotation is preserved. *Vel vivere suppeditat* is rendered according to the visible Latin, “or supplies them with life,” despite the compressed contrast with abandonment and destruction. Exact external passage and Latin intermediary collation remain open.
+
+[^ii-q11-plato-king]: PA25. The source’s *subincessionem* and the following syntax concerning succession and subordination are difficult; the rendering is provisional. The concluding criticism of three distinct gods is preserved alongside the claim about the holy and consubstantial Trinity, without harmonizing their tension. *Aconitum* is translated generically as “poison”; this retains the source’s argument without endorsing its botanical identification. The claim about Plato’s fear of Anytus and Meletus is the historical author’s conjecture.
+
+[^ii-q11-hermes-spirit]: PA25. Parallels occur in Mead’s [Cyril fragments XVI–XVIII](https://sacred-texts.com/gno/th3/th339.htm). Musculus’s *ante lucem mentalem* and *verbum ipsum revelaret* are retained as printed; the parallel differs in its treatment of the light and of the disclosure of the discourse. The last quotation’s *producitur adiuvans spiritu et vita* is difficult and is rendered provisionally. The final Christian interpretation of procession from the Father and supply through the Son is retained in full. These parallels do not resolve the Latin intermediary or authenticate the ancient Hermetic attributions.

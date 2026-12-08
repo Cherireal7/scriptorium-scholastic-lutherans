@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–X (lower PA10 through upper PA23-IA1). Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA23-IA1 lower, Locus II Question XI, “TRINITATIS MYSTERIUM FUITNE,” Cyril Against Julian Book 1.** Locus I and Locus II Questions I–X complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–XI (lower PA10 through PA25); Locus II complete. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA25-IA1, Locus III, “CHRISTI INCARNATIO, ET ADORANDA UNIO UTRIUSQUE NATURAE IN UNAM PERSONAM,” beginning the six-item outline, followed on the same image by its Scripture catena.** Loci I and II complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -131,4 +131,8 @@ Completed Question IX with ten further extracts and ten margins, PA20-IA1 bottom
 
 ## Tranche T14
 
-Question X complete:12 extracts12 margins on PA22-IA1 through PA23-IA1, including the repeated Basil excerpt. Biblical sequence checked against local KJV with source omissions preserved. Basil Epistle43 parallel located in Letter38.4; Augustine Tractate71.3 located. Historical Gregory and Hilary references remain open.
+Question X complete:12 extracts12 margins on PA22-IA1 through PA23-IA1, including the repeated Basil excerpt. Biblical sequence checked against local KJV with source omissions preserved. Basil Epistle43 parallel located in Letter38.4; Augustine Tractate71.2 located. Historical Gregory and Hilary references remain open.
+
+## Tranche T15 — Locus II complete
+
+Question XI complete:9 extract headings9 margins and3 Orphic verse lines, PA23-IA1 lower through PA25. All repetitions and Hermetic supplementary quotations retained. OCR compared with enlarged scans; difficult philosophical and Hermetic wording explicitly flagged. Hermetic fragment parallels XII–XV and XVI–XVIII located; exact Latin intermediary remains unresolved. Corrected the previous Augustine external section locator to71.2. LocusII has11 questions; source comparison complete for the translated locus with disclosed exceptions, not a full external citation audit. Next image PA25-IA1 inspected to confirm LocusIII opening.
