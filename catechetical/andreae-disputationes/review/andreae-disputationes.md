@@ -9233,7 +9233,7 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **95.** For, as Luther godly writes, the bodily mouth cannot receive the words of Christ's testament spiritually, as faith, or the mouth of faith, does. Conversely, faith cannot receive bodily, as it is bodily imparted to the mouth in the Lord's Supper.
 
-**96.** For through the bodily elements in the mystery, by the power of Christ's words, the mouth receives what Christ's words declare: “Take, eat; this is my body.” And the mouth itself does not understand what it receives. But faith understands what the mouth receives in this mystery, namely Christ's body and blood, by which faith itself is confirmed. And our bodies, receiving the Eucharist, are no longer corruptible, having the hope of resurrection, as Irenaeus says. [Book 4 against Valentinus, chapter 34.]
+**96.** For through the bodily elements in the mystery, by the power of Christ's words, the mouth receives what Christ's words declare: “Take, eat; this is my body.” And the mouth itself does not understand what it receives. But faith understands what the mouth receives in this mystery, namely Christ's body and blood, by which faith itself is confirmed. And our bodies, receiving the Eucharist, are no longer corruptible, having the hope of resurrection, as Irenaeus says. [Book 4 against Valentinus, chapter 34.][^xxxiii-irenaeus]
 
 **97.** Therefore the Lord so ordained it that the mouth should bodily—yet in the mystery, and not carnally—eat Christ's body in the bread unto the salvation of the heart, and the heart should eat spiritually, that is, believe, unto the salvation of the mouth.
 
@@ -9383,7 +9383,9 @@ Since it has been discovered that very many labor under the error of thinking th
 
 **163.** But the greatest consolation is laid up for all the godly in the use of this sacrament, which ought also to rouse all Christians to its frequent use: that with their mouths they receive not only bread and wine, but also Christ's body, truly present in the mystery, as a pledge of salvation, by which they were redeemed; and with their mouths they drink his blood, which was shed for their sins.
 
-**164.** By these not only are their souls refreshed, but their bodies also are fed and nourished unto the most certain hope of immortality and resurrection, as the fathers of the ancient Church have said. Bread and wine can never accomplish this. [Irenaeus, book 4 against Valentinus, chapter 34; likewise book 5 against the same. Athanasius in Theodoret, Dialogue 2.]
+**164.** By these not only are their souls refreshed, but their bodies also are fed and nourished unto the most certain hope of immortality and resurrection, as the fathers of the ancient Church have said. Bread and wine can never accomplish this. [Irenaeus, book 4 against Valentinus, chapter 34; likewise book 5 against the same. Athanasius in Theodoret, Dialogue 2.][^xxxv-irenaeus-resurrection]
+
+[^xxxv-irenaeus-resurrection]: Irenaeus’s argument linking bodily nourishment by the Eucharist to resurrection occurs in *Against Heresies* IV.18.5 and V.2.2–3. The former has been compared in Latin; the latter in the [published English translation](https://www.newadvent.org/fathers/0103502.htm). Andreae summarizes the argument rather than reproducing a continuous quotation. This verification does not cover the separate Athanasius/Theodoret reference in the same margin.
 
 **165.** Since the Zwinglians and Calvinists cannot refute this doctrine concerning the life-giving flesh, expressed in the Lord's Word and attested by the great consensus of the orthodox fathers, they nevertheless endeavor so to wrap it up that they seem to hold and teach the same things as we do, although they do nothing of the kind.
 
@@ -10428,7 +10430,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **17.** Nor is any injustice or harm done to children in this respect.
 
-**18.** For if a father delays betrothing his daughter beyond her twenty-fifth year, she herself may freely choose a husband for herself, just as the magistrate can also correct the parents' error or passion.
+**18.** For if a father delays betrothing his daughter beyond her twenty-fifth year, she herself may freely choose a husband for herself, just as the magistrate can also correct the parents' error or passion.[^xl-civil-law]
+
+[^xl-civil-law]: Compare Justinian, *Novel* 115.3.11: a daughter aged twenty-five whose parents have delayed her marriage is not to be treated as ungrateful for marrying a free man without their consent. The provision concerns grounds for disinheritance; Andreae gives a broader formulation. This comparison uses [Scott’s English translation](https://droitromain.univ-grenoble-alpes.fr/Anglica/N115_Scott.htm), not a Latin edition. The assertion in conclusion 20 corresponds closely to *Institutes* I.10, opening paragraph, which invokes both civil and natural reason for prior parental consent in the case of children under parental power; that passage has been compared in [Latin](https://www.thelatinlibrary.com/justinian/institutes1.shtml).
 
 **19.** But it is especially absurd that persons contracting marriage without the knowledge or against the will of godly parents should become successors to their goods, which they have acquired by great labors.
 
@@ -10464,11 +10468,13 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **34.** For although the canonist doctors seem to think differently from these things, pontifical law itself nevertheless seems by no means to approve this license of children.
 
-**35.** For it affirms that only that consent which accords with the laws suffices for lawful marriage. [27, question 2, chapter *Sufficiat*.]
+**35.** For it affirms that only that consent which accords with the laws suffices for lawful marriage. [27, question 2, chapter *Sufficiat*.][^xl-sufficiat]
+
+[^xl-sufficiat]: Gratian, C.27 q.2 c.2, attributed to Nicholas I’s response to the Bulgarians, says that the consent of the contracting parties alone, according to the laws, suffices; without it, the other ceremonies, even with intercourse, are ineffective. Andreae emphasizes the qualification concerning the laws and applies it to parental authority. The canon itself does not expressly state that application. Compare the [Latin text](https://reader.lombardpress.org/text/gratiandecretum/gd-p2c27q2).
 
 **36.** And some of the Roman pontiffs openly testify that a lawful marriage cannot be made unless the girl is sought from her parents. [Chapter *Aliter*, 30, question …][^xl-36]
 
-[^xl-36]: The printed marginal reference stops at “30. q.” without supplying a question number.
+[^xl-36]: The printed marginal reference stops at “30. q.” without supplying a question number. The passage is Gratian, C.30 q.5 c.1, *Aliter legitimum*, attributed there to Evaristus. It includes the request to those having authority over the woman and betrothal by her nearest relatives, followed by dowry, blessing and other public ceremonies. Andreae excerpts the parental element. See the [Latin text](https://reader.lombardpress.org/text/gratiandecretum/gd-p2c30q5); identifying the canonical attribution does not authenticate it as a letter by Evaristus.
 
 **37.** Natural law and modesty seem to counsel that this be done.
 
@@ -10568,7 +10574,9 @@ Since the papists count the ecclesiastical ministry in the sixth place among the
 
 **80.** Therefore it is safest that, following the explanation of the Mosaic law delivered by Christ, we abstain as far as possible from betrothals of this kind, which the civil laws reluctantly admit in order to avoid a greater evil.
 
-**81.** But the canonists are exceedingly foolish when, explaining the ground of divorce on account of religion, they assign only this reason: if the unbelieving person is found to be blasphemous.
+**81.** But the canonists are exceedingly foolish when, explaining the ground of divorce on account of religion, they assign only this reason: if the unbelieving person is found to be blasphemous.[^xl-divorce-canons]
+
+[^xl-divorce-canons]: Compare Gratian, C.28 q.2 c.2 and the following dictum, on departure through hatred of the Christian faith, and *Liber extra* X.4.19.7, *Quanto*, which distinguishes a marriage contracted by two unbelievers from one contracted by two believers. In the former case the decretal lists refusal to cohabit, cohabitation involving blasphemy, and attempts to draw the convert into mortal sin. Thus “only this reason” is Andreae’s polemical characterization, not a complete statement of these canonical provisions. Latin texts: [Gratian](https://reader.lombardpress.org/text/gratiandecretum/gd-p2c28q2), [*Quanto*](https://github.com/scta-texts/liberextra/blob/master/cice-l4t19/cice-l4t19.xml).
 
 **82.** For since one who was a blasphemous persecutor of Christ became almost first among the apostles, why should one not also be permitted to hope well of a blasphemous person who blasphemes what he does not know?
 
@@ -12444,7 +12452,9 @@ Since various opinions concerning Antichrist have arisen in the Church—against
 
 **177.** For although the prayers and thanksgivings of the godly are defiled on account of the corruption of nature and are not absolutely pure, nevertheless, because they are sanctified through Christ's blood by his Spirit, they are regarded as pure before God.
 
-**178.** From this sacrifice the celebration of the Lord's Supper received the name Eucharist, if we believe Irenaeus, that most ancient ecclesiastical writer.
+**178.** From this sacrifice the celebration of the Lord's Supper received the name Eucharist, if we believe Irenaeus, that most ancient ecclesiastical writer.[^xlix-irenaeus-thanksgiving]
+
+[^xlix-irenaeus-thanksgiving]: Compare Irenaeus, *Against Heresies* IV.18.4–6 (Harvey IV.31.3–5), which connects the Church’s offering with thanksgiving and speaks of prayers and offerings directed to the heavenly altar. The [Latin text](https://earlychurchtexts.com/main/irenaeus/eucharist.shtml) supports that connection; the explicit claim about the origin of the name “Eucharist” is Andreae’s formulation, not an exact sentence located in this passage.
 
 [^romans-synopsis-trent]: The quotation corresponds to the Council of Trent, session 6, canon 13, including its wording about one's infirmity and indisposition. The preceding characterization of the council is Andreae's polemical interpretation. See the [Latin canons on justification](https://la.wikisource.org/wiki/Concilium_Tridentinum#Canones_de_iustificatione).
 
@@ -12868,7 +12878,7 @@ The following records features of this particular library copy, rather than addi
 [^xxxix-bigamy]: Compare Gratian, D.26 c.2 (*Acutius*) on the sacrament of unity and D.26 c.4 (*Una*, attributed to Ambrose) on repeated marriage and exhortation to widowhood. The printed text of *Una* concerns the prerogative of ordination, whereas Andreae here writes “of the sacraments.” D.82 c.2 concerns clerical continence. This identifies the cited canons without treating Andreae’s four-part digest as a continuous quotation from them. See https://www.e-rara.ch/download/pdf/17612121.pdf, PDF pages 44–45 and 127.
 
 
-[^xxxiii-irenaeus]: Compare Irenaeus, *Against Heresies* IV.18.5 in modern numbering, on the Eucharist’s earthly and heavenly realities. Andreae’s identification of the two realities is explanatory expansion. Comparison here is with the published English translation, not his early Latin edition: https://www.newadvent.org/fathers/0103418.htm.
+[^xxxiii-irenaeus]: Compare Irenaeus, *Against Heresies* IV.18.5 in the usual modern numbering (IV.31.4 in Harvey). The Latin describes the Eucharist as consisting of earthly and heavenly realities; Andreae’s identification of each reality is explanatory expansion. The closing words about bodies receiving the Eucharist and having the hope of resurrection correspond to the excerpt in XXXV.96. The [Latin and surviving Greek](https://earlychurchtexts.com/main/irenaeus/eucharist.shtml), transcribed from Harvey, have been compared; Andreae’s particular early edition remains uncollated.
 
 [^xxxiii-ambrose]: Compare Ambrose, *On the Sacraments* IV.4.14–15, which connects consecration with Christ’s creative word and includes the wording about existing things being changed. Andreae condenses the passage; his following account of that change is his own interpretation. Latin text: https://ancientlibrary.net/ambrose-de-sacramentis/4/.
 
