@@ -999,7 +999,7 @@ VII. What distinction of persons in the Trinity must be held and maintained.
 
 <!-- source: BNBBAAAAcAAJ, PA10-IA1 -->
 
-VIII. Testimonies, indications, and most evident traces of the Trinity and unity of God’s substance are expressed even in creatures.[^ii-outline]
+VIII. Testimonies, judgments, and most evident traces of the Trinity and unity of God’s substance are expressed even in creatures.[^ii-outline]
 
 IX. The ineffable generation of the Son from the Father, and the procession of the Holy Spirit from both, are to be explained cautiously, devoutly, and with no curiosity.
 
@@ -1507,7 +1507,174 @@ Believe that the Trinity is one pearl, alike on every side, and shining equally.
 
 For my part I certainly think thus concerning these things, and gladly think so; and whoever is my friend does the same: the Father is to be worshipped as God; the Son is to be worshipped as God; the Holy Spirit is to be worshipped as God; three properties, and one Godhead. For it is not divided at all, whether thou regardest glory, honour, essence, or kingdom.[^ii-q6-check]
 
-<!-- RESUME: PA17-IA1 lower, Locus II Question VII, QUODNAM DISCRIMEN PERSONARUM, beginning Epiphanius Book2 Heresy57, remains untranslated. -->
+## Question VII. What Distinction of Persons in the Trinity Must Be Held and Maintained?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA17-IA1, lower portion -->
+
+### Epiphanius, Book 2, Heresy 57
+
+*Margin: Why Christ said, “I and the Father are one,” and did not say “I am one.”*
+
+“I and the Father are one.” He did not say, “I and my Father am one,” but “I and my Father are one.” Moreover, “I and the Father,” since in the Greek speech the article is added—*ho patēr*, “the Father”—and the conjunction “and” stands between, signifies the Father as Father by nature, and the Son as Son by nature. And again concerning the Holy Spirit: “If I go away, the Spirit of truth will come.” But this is far clearer: “I go away, and he will come.” He did not say, “I go away, and I will come”; but by the words “I” and “he” he signified that the Son exists in substance and that the Holy Spirit has substance. And again: “The Spirit of truth, who proceeds from the Father, will receive of mine,” to show that the Father exists in substance, the Son in substance, and the Holy Spirit in substance. Again, at the Jordan the Father spoke from above, while the Son descended into the Jordan; the Spirit appeared between them in the form of a dove, and came upon him, although the Spirit bore no flesh and had not put on a body. But lest the Holy Spirit and the Son be thought a conjunction, he is represented in the form of a dove, so that the Spirit might be seen to exist by nature in substance.[^ii-q7-epiphanius]
+
+<!-- source: BNBBAAAAcAAJ, PA18 -->
+
+### Cyprian, On the Baptism of Christ
+
+*Margin: The offices and benefits of the persons of the Trinity toward men.*
+
+Certainly the Trinity is known to thee alone; the Father alone knows the Son, and the Son knows the Father, nor is he known by anyone unless he reveals him. In this school of divine teaching, it is the Father who teaches and instructs, the Son who reveals and opens God’s secrets to us, the Holy Spirit who fills and imbues us. From the Father we receive power, from the Son wisdom, from the Holy Spirit innocence. The Father elects, the Son loves, the Holy Spirit joins and unites. From the Father eternity is given to us, from the Son conformity to his image, from the Holy Spirit integrity and liberty. In the Father we are, in the Son we live, in the Holy Spirit we move and advance.[^ii-q7-cyprian]
+
+### Augustine, On the Faith to Peter
+
+*Margin: Let us believe one nature and three persons in the Trinity.*
+
+Although Father, Son, and Holy Spirit are one nature, nevertheless hold most firmly that there are three persons, and that it was the Father alone who said, “This is my beloved Son”; and the Son alone over whom that voice of the Father sounded; and the Holy Spirit alone who descended in the form of a dove upon Christ when he was baptized.[^ii-q7-fide]
+
+### Augustine, Question 1 to Orosius
+
+*Margin: The persons are distinguished in the Trinity; the Godhead is not separated.*
+
+Let us understand three persons according to the Holy Scriptures: that is, one is the Father who begot the Son, another he who was begotten of the Father, another the Holy Spirit—not another thing, because they are one in substance. We distinguish the persons; we do not separate the Godhead.[^ii-q7-orosius]
+
+### Cyril, On the Gospel of John, Book 9, Chapter 30
+
+*Margin: How the Trinity is distinguished by differences of names.*
+
+For faith is rightly in God the Father, and in the Son—not simply, but incarnate—and in the Holy Spirit. For the holy and consubstantial Trinity is distinguished by differences of names, that is, by properties of persons. The Father is Father and not Son; the Son also is Son and not Father; and the Holy Spirit is Holy Spirit, proper to the Father and the Son, for the substance of the Godhead is the same. Therefore we proclaim not three gods, but one God. We ought, then, to believe in God, but expounding the faith distinctly and more fully, so that we render the same glorification to each person. For there is no difference of faith: it ought not to be greater in the Father than in the Son or in the Holy Spirit, but its account and measure is one and the same, consisting in equal measure toward the three persons, so that in this manner also we confess unity of nature in the Trinity.
+
+### Gregory Nazianzen, Oration
+
+*Margin: What is the distinction of persons in the Trinity?*
+
+The Father, therefore, is Father and without beginning, for he is not from anyone. The Son is Son, yet not without a beginning, for he is from the Father. But if thou takest beginning in respect of time, he also is without beginning, for the maker of times is not subject to time. The Holy Spirit is truly Spirit, proceeding indeed from the Father, yet not in the manner of a son, because he is not begotten, but proceeds.[^ii-q7-gregory]
+
+<!-- source: BNBBAAAAcAAJ, PA18-IA1 -->
+
+### Victor the Bishop
+
+*Margin: One Godhead of the Trinity, and three properties of persons.*
+
+We therefore profess Father, Son, and Holy Spirit in such a unity of Godhead that we confess faithfully both that the Father subsists in the person of his own property, and that the Son likewise exists in his own proper person, and that the Holy Spirit retains the property of his person. We do not assert that the Father is the same one as the Son; nor confess a Son who is Father or Holy Spirit; nor so understand the Holy Spirit that he is either Father or Son. Rather, we believe the unbegotten Father, the Son begotten of the Father, and the Holy Spirit proceeding from the Father to be of one substance or essence; for there is one Godhead of the unbegotten Father, the begotten Son, and the proceeding Holy Spirit, but three properties of persons.[^ii-q7-victor]
+
+## Question VIII. Are Testimonies, Judgments, and Traces of the Trinity and Unity of God’s Substance Expressed Even in Creatures?
+
+*Answer.*
+
+### Augustine, On the Creed, Book 3, Chapter 9
+
+*Margin: An argument for the Trinity expressed even in creatures, in fire and the sun.*
+
+Behold, in fire we discern three things: the light of fire, brightness, and heat. And though they are three, there is one light. They arise together and subsist together; neither does fire precede brightness, nor brightness heat. These are not confusedly one, nor distinctly three; but while they are one, they are three, and they work together. And though they work inseparably, one thing is attributed to fire, another to brightness, another to heat. For when thou referrest sight to fire, brightness and heat also work there; and when thou referrest illumination to brightness, fire and heat work together; and when thou referrest warming to heat, fire and heat and brightness work together. Thus he also declares God’s Trinity and unity by another likeness taken from water, in the book On the Creed, chapter 9. And in the book On the Knowledge of the True Life, chapter 10, he takes a likeness from the sun’s light, brightness, and heat.[^ii-q8-attributions]
+
+### In the Same Place
+
+*Margin: The mystery of the Trinity is declared by a likeness taken from water.*
+
+Nor is it strange that these things are said of the ineffable nature, since something of this kind occurs even in the things which we see with bodily eyes and judge by bodily sense. For, asked concerning a fountain, we cannot say that it is a river; nor, asked concerning a river, can we say that it is a fountain. Again, a drink which comes from the fountain or the river we can call neither fountain nor river; nevertheless, in this trinity we name water. For if I ask whether there is water in the fountain, the answer is water; and if we ask whether there is water in the river, nothing else is answered; and concerning that drink there could be no other answer. Yet we do not call these three waters, but one.
+
+### In the Same Place
+
+As in a tree we can call the root only root, the trunk only trunk,
+
+<!-- source: BNBBAAAAcAAJ, PA19; extract continues -->
+
+*Margin: The mystery of the Trinity is declared from visible things.*
+
+and the branches only branches. For that which is called root cannot be called trunk and branch; nor can the wood belonging to the root, by some other passage, be now in the root, now in the trunk, now in the branches, but only in the root. Yet the whole rule remains, that the root is wood, and the trunk wood, and the branches wood; nevertheless we do not say three woods, but one.
+
+Or if these have some dissimilarity, so that they can without absurdity be called three woods because of their differing firmness, all will certainly concede this: if three cups are filled from a fountain, they can be called three cups, but cannot be called three waters, only one water. Although, asked concerning each cup, thou answerest that water is in any one of them, yet there is no passage here, as we spoke of a passage from a fountain into rivers.
+
+These bodily examples have been given not because of a likeness to that divine nature, but also because of the unity of visible things, so that it may be understood that some three things can nevertheless possess not merely separate names but likewise one common singular name. And let no one marvel or think it absurd that we call the Father God, the Son God, the Holy Spirit God, yet not three gods in this Trinity, but one God and one substance.
+
+### Cyril, On John, Book [Unspecified], Chapter 1
+
+*Margin: The mystery of the Trinity is explained from visible things, by a likeness taken from the sun.*
+
+For we understand the Father as a fountain, in whom the Word exists as his wisdom, power, express image, brightness, and image. Therefore, if there was never any time when he was without wisdom, power, express image, brightness, and finally his own image, it must be confessed that the Son also is coeternal, who is the wisdom, power, and other attributes of the eternal Father. For how is he the express image, or how is he the most exact image of the Father, unless he perfectly possesses the beauty of him whose image he is? It is not absurd that we have said that the Son is to be understood in the Father as in a fountain. For the name “fountain” signifies to us nothing else than that from which something comes. But the Son is in the Father and from the Father, not flowing outside, but as brightness from the sun, or as heat inherent in fire. For in these examples we see one produced from another, and both so coeternal that one cannot be without the other or retain the character of its nature. For how shall there be a sun deprived of brightness? Or how shall there be brightness, except the sun’s, from which it streams? And how shall there be fire lacking heat? Or whence shall heat flow, except from fire, or perhaps from something else not far different from fire’s substantial quality? Therefore, just as the things proceeding from these are together with those from which they proceed, and always show whence they flow, so must it be understood in the only-begotten. For he is understood to be from the Father, yet is also believed to be in the Father: not alien in nature, nor second in nature after the Father, but always in the Father himself, and with him, and from him, according to the manner of ineffable generation.[^ii-q8-cyril]
+
+<!-- source: BNBBAAAAcAAJ, PA19-IA1 -->
+
+### Theopho. Germano. Apost.
+
+*Margin: Testimonies of the Trinity implanted in creatures, arts, and sciences.*
+
+Testimonies of the Trinity are implanted everywhere and throughout creatures.
+
+In the sun: substance, brightness, and heat.
+
+In astronomy: motion, light, and influence.
+
+In music: only three notes, re, mi, fa.
+
+In geometry: three dimensions, line, surface, body.
+
+In grammar: three parts of speech.
+
+In a word among the Hebrews: three substantial letters.
+
+In arithmetic: three numbers.
+
+In rhetoric: arrangement, expression, invention.
+
+In dialectic: definition, division, argumentation.[^ii-q8-theopho]
+
+### Justin Martyr, Discourse to the Gentiles
+
+When someone asked your oracle, as you yourselves acknowledge, who had ever been religious men, you say that this answer was given:
+
+| The Chaldeans alone attained wisdom, and the Hebrews,
+| Who devoutly worship God the King, begotten of himself.
+
+### In the Same Place
+
+*Margin: Pythagoras’s opinion concerning God.*
+
+But if you wish this to be declared more fully to you, hear this opinion of Pythagoras concerning one God: “God is one, not, as some suppose, outside the work ordered and disposed by himself, but wholly in himself throughout the whole world, beholding all things that come to be; since he is the tempering of all seasons, the beginning of all things, one luminary in heaven, the Father of all, the mind and life of all things, the movement of all circles.” Thus Pythagoras. But Plato indeed seems to acknowledge the doctrine of Moses and the other prophets concerning one God alone, which he had learned in Egypt; nevertheless, because of Socrates’ fate, fearing lest some Anytus or Meletus arise as an accuser against him also and cry aloud to the Athenian people, “Plato violates the laws by his curiosity; he does not believe that those whom the city worships are gods,” through fear of hemlock he variously shapes his discourse concerning the gods, furnishing material both to those who deny them and to those who assert them.[^ii-q8-justin]
+
+### Justin, On Monarchy
+
+*Margin: Aeschylus’s opinion concerning God.*
+
+Aeschylus, describing the affairs of his own time, spoke concerning God alone in this manner:
+
+| Separate God from mortals, and do not deem him
+| Like thyself, that is, fleshly.
+| Thou knowest him not. At times he appears as fire,
+| An immense force, now water, now darkness.
+| He also takes a likeness to beasts,
+| To wind and cloud, to lightning, thunder, rain.
+| But sea and rocks minister to him,
+| And all fountains and the depths of waters;
+| Mountains tremble, and earth, and the mighty
+| Wave of the sea, and the great heights of mountains,
+| When he regards them with the Lord’s terrible eye.
+| For he can do all things, and is the glory of the supreme God.
+
+<!-- source: BNBBAAAAcAAJ, PA20; extract continues -->
+
+But Sophocles also sets forth in these words the order of the one God, the sole creator of the universe:
+
+| One truly, one God there is,
+| Who made heaven and the broad earth,
+| The pleasant waves of the sea and the winds’ onrush.
+| But we many mortals, wandering in heart,
+| Have set up consolations for our evils,
+| Images of gods, from stones and wood,
+| Or figures of gold or ivory;
+| And performing sacrifices and splendid gatherings for them,
+| We think ourselves devout.
+
+Pythagoras agrees with him when he writes:
+
+| If anyone besides the One says, “I am God,” he ought
+| To make a world equal to this, and say, “This is mine.”
+| Not only to make it and say, “It is mine,” but himself to dwell
+| In that which he has made. But this world was made by that One.[^ii-q8-poets]
+
+<!-- RESUME: PA20, Locus II Question IX, GENERATIO FILII EX PATRE INENARRABILIS, beginning Basil last letter, remains untranslated. -->
 
 
 
@@ -1630,7 +1797,7 @@ For my part I certainly think thus concerning these things, and gladly think so;
 
 [^v-gregory-faith]: This substantially repeats the definition already quoted under Hilary in Question I, but with a Gregory Nazianzen heading and some different wording. It is retained in full. The parallel in *De fide orthodoxa contra Arianos* 6, PL 17, col. 560, and the compilation material noted under section IV show why the heading must not be treated as authenticated Gregory authorship. Musculus’s exact intermediary is unresolved.
 
-[^ii-outline]: The outline contains eleven items; the first seven occur on PA10 and the last four on PA10-IA1. Item III’s *ad extra* is rendered “outward,” distinguishing the common works toward creatures. In item VIII the small type between *Testimonia* and *vestigia* is provisionally read as *indicia* (“indications”); *iudicia* (“judgments”) cannot yet be excluded from this scan and should be rechecked in a clearer witness. The remaining outline and its order are retained.
+[^ii-outline]: The outline contains eleven items; the first seven occur on PA10 and the last four on PA10-IA1. Item III’s *ad extra* is rendered “outward,” distinguishing the common works toward creatures. Item VIII’s previously uncertain word is rendered “judgments,” following the clearer *IVDICIA* in the corresponding question heading on PA18-IA1. The remaining outline and its order are retained.
 
 [^ii-catena-labels]: Printed references are preserved, including the second “Genesis 1,” whose Adam saying belongs to Genesis 3:22; “1 Kings 2,” corresponding to 1 Samuel 2:2; Psalm 17, corresponding to Psalm 18:31; and “1 Timothy 1,” corresponding to 2:5–6. The first “Malachi 2” saying belongs instead to the Latin Ecclesiasticus 1:8 tradition; the next Malachi entry correctly corresponds to 2:10. This wrong label is not used to manufacture a Malachi quotation. The summary about Abraham is Musculus’s interpretive wording, not a verbatim biblical sentence. The repeated baptism entry and the list of John chapters are retained.
 
@@ -1689,3 +1856,26 @@ For my part I certainly think thus concerning these things, and gladly think so;
 [^ii-q6-gregory-difficulty]: The print has *prius dividentes quam confundamus, nequaquam tria & unum* followed by *sed & tria unum dicimus*. The first phrase about “three and one” is anomalous beside the latter and is retained rather than silently repaired. Exact Latin/Greek collation is required. Likewise, *non substantia unum, sed deitate* is translated literally; in this passage “substance” is used in the sense of distinct subsistence, as indicated by the preceding sentence. The passage must not be harmonized by suppressing its terminology.
 
 [^ii-q6-check]: Question V contains five extracts and five marginal notes, plus the three numbered rules; Question VI contains five extracts and five marginal notes. All are retained. The pearl passage includes the allusion to Proverbs 10:1 and the repeated prohibition of dishonouring Father or Son. Exact Gregory oration identifications and historical numbering remain open; scan comparison does not certify all these attributions.
+
+
+[^ii-q7-epiphanius]: PA17-IA1–PA18. The Greek article in the source is retained in transliteration. The extract joins and paraphrases several Johannine sayings (John 10:30; 16:7, 13–15; 15:26); its composite wording and personal contrasts are preserved rather than replaced with a continuous biblical quotation. Exact historical chapter collation remains open.
+
+[^ii-q7-cyprian]: PA18, printed *Cyprianus de baptismo Christi*. This is the historical attribution of the compilation; the identity and authorship of the exact sermon have not been established here. The distinctions between the persons’ benefits are translated in full, without importing a later systematic classification.
+
+[^ii-q7-fide]: PA18. The heading again assigns *De fide ad Petrum* to Augustine; the work is transmitted under Fulgentius of Ruspe (see the earlier note on PA16-IA1). The present baptismal extract has been compared with Musculus’s scan; independent Latin collation of this particular passage remains outstanding.
+
+[^ii-q7-orosius]: PA18. The title and question number are retained as printed, without authenticating Augustinian authorship. The Latin contrasts *alius* (another person) with *aliud* (another thing), a distinction made explicit in English.
+
+[^ii-q7-gregory]: PA18. The source distinguishes an origin from a temporal beginning; both clauses are retained. No oration number is supplied in this heading, and exact external section identification remains open.
+
+[^ii-q7-victor]: PA18-IA1. The heading gives only *Victor episcopus*. The bishop’s identity and the work quoted remain unresolved; no more specific attribution has been supplied.
+
+[^ii-q8-attributions]: PA18-IA1–PA19. The headings and the embedded cross-references to *On the Creed* and *On the Knowledge of the True Life* are retained as printed. The latter title is discussed earlier among works not securely attributed to Augustine. These analogies have been compared with the scans, but the historical book/chapter assignments have not all been independently collated. “Not confusedly one, nor distinctly three” translates the source’s wording without changing its stated limits on the fire analogy.
+
+[^ii-q8-cyril]: PA19. The heading prints *LIB. CAP. 1* without a legible book numeral between them. “[Unspecified]” marks that omission; it is not an inferred book number. The entire analogy and its concluding qualification are retained.
+
+[^ii-q8-theopho]: PA19-IA1. The abbreviated heading is retained exactly as *THEOPHO. GERMANO. APOST.*; its expansion, author, and work remain unresolved. All nine examples are preserved, including the source’s three musical notes and its claims concerning grammar, Hebrew, and arithmetic. They are historical statements in the extract, not editorial assertions about the modern disciplines.
+
+[^ii-q8-justin]: PA19-IA1. The heading is the source’s *Justin Martyr, Discourse to the Gentiles*. The oracle, Pythagorean saying, and account of Plato are translated as transmitted in this compilation. Their historical attribution and precise location in the Justinian corpus remain unverified; the passage is not independent evidence that Plato learned from Moses in Egypt.
+
+[^ii-q8-poets]: PA19-IA1–PA20. The source assigns these verses to Aeschylus, Sophocles, and Pythagoras under Justin’s *On Monarchy*. The printed twelve, nine, and four verse lines are preserved respectively, as are the preceding oracle’s two lines. This records the compilation’s attributions, not authentication of the fragments. The unusual ending *estque gloria supremi Dei* is rendered literally, “and is the glory of the supreme God”; its underlying text remains to be collated.

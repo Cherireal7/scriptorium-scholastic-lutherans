@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–VI (lower PA10 through upper PA17-IA1). Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA17-IA1 lower, Locus II Question VII, “QUODNAM DISCRIMEN PERSONARUM,” beginning Epiphanius Book 2, Heresy 57, “Ego & pater unum sumus.”** Locus I complete; Locus II outline, catena and Questions I–VI complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–VIII (lower PA10 through upper PA20). Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA20, Locus II Question IX, “GENERATIO FILII EX PATRE INENARRABILIS,” beginning Basil, Last Letter, “Unigeniti ex patre generatio, silentio colatur.”** Locus I complete; Locus II outline, catena and Questions I–VIII complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -116,3 +116,7 @@ PA14-IA1 through PA15-IA1 before Question V. Three enlarged images compared; QII
 PA15-IA1 lower through upper PA17-IA1: five enlarged images read. QV five extracts/five margins, with all twenty Christological names and explanations and Augustine’s three numbered rules. QVI five extracts/five margins. Source’s qualified substance terminology and anomalous non parciens/nequaquam tria clauses retained with notes. Fulgentius De fide I.4 Latin compared for the Augustine-headed extract; Musculus’s abbreviations disclosed. Prosper55 repeated in full.
 
 Current rough position: about 6.7% of numbered body folios translated, about 7.5% of listed scan images including preliminaries. These are position estimates, not an audit-completion or word-weighted percentage. No PDF/DOCX export. Latest remote remains0e53263; subsequent tranche commits are local pending a bulk push after hours, not every checkpoint.
+
+## Tranche T11
+
+Questions VII–VIII translated against enlarged PA17-IA1 through PA20: seven and eight extract headings, seven marginal notes each, and 27 additional poetic lines. The body heading resolves the outline’s uncertain word as *iudicia* (judgments). Victor and THEOPHO. GERMANO. APOST. remain unidentified; poetic attributions and external chapter references are disclosed as unverified. Local checkpoint only; GitHub pushes remain batched after hours.

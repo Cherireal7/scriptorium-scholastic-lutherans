@@ -1,18 +1,18 @@
 {
-  "master_sha256": "1a6fa6e0ed19bbb98e967c9d341f91b0cd5286ad292db4637d7969bb7e4a053b",
-  "word_count_including_notes_and_anchors": 27137,
-  "footnote_definitions": 88,
+  "master_sha256": "e05b2472ac1cee12da39314e3ee2ab565d086fed0731d298f6f71c322ac2fd13",
+  "word_count_including_notes_and_anchors": 30244,
+  "footnote_definitions": 99,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 13,
+  "body_verse_lines": 40,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA17-IA1 lower, Locus II Question VII, QUODNAM DISCRIMEN PERSONARUM, beginning Epiphanius Book2 Heresy57, remains untranslated."
+    "PA20, Locus II Question IX, GENERATIO FILII EX PATRE INENARRABILIS, beginning Basil last letter, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
