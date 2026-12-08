@@ -1,7 +1,7 @@
 {
-  "master_sha256": "1e9f0b9e0a30b840c66d4576edbd8a07d22cad55960dac0a4e0da9e233dd322f",
-  "word_count_including_notes_and_anchors": 16570,
-  "footnote_definitions": 58,
+  "master_sha256": "175d6f70cc64b85b5b9677192a6ec4c97316022eb0ce207790020480824967ae",
+  "word_count_including_notes_and_anchors": 18897,
+  "footnote_definitions": 66,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA10 lower, Locus II DEUS TRINUS ET UNUS and its eleven-part outline remain untranslated."
+    "PA11-IA1 lower, Locus II Question II, QUAENAM EST CONFESSIO PIA, beginning Epiphanius Book1 Heresy25, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

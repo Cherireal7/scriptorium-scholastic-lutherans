@@ -977,7 +977,161 @@ But as for having comprehended God’s nature by a thorough vision of it, neithe
 
 Lastly, according to our capacity, our strength, and our faith, let us consider what God is, and see whether anything can be compared with him. Certainly God is that which, when spoken, cannot be spoken; when estimated, cannot be estimated; when defined, grows beyond the very definition. He has covered heaven with his hand, encloses the whole compass of the world in his fist; all things know him not, and by fearing know him. This world serves his name and power, and the momentary succession of the elements themselves bears witness to him.[^v-gregory-faith]
 
-<!-- RESUME: PA10 lower, Locus II DEUS TRINUS ET UNUS and its eleven-part outline remain untranslated. -->
+# Locus II. God Triune and One
+
+*Deus trinus et unus*
+
+<!-- source: BNBBAAAAcAAJ, PA10, lower portion; outline -->
+
+I. The mystery of Trinity and unity is to be adored by faith, and not searched out too curiously by reason.
+
+II. The devout and catholic confession of unity and Trinity, and the explanation of the same mystery.
+
+III. The outward actions and works of the persons of the Trinity are inseparable.
+
+IIII. Father and Son are names of relation.
+
+V. The Godhead, majesty, eternity, and power of the persons of the Trinity are equal.
+
+VI. The adoration of the persons of the Trinity is equal, one and the same.
+
+VII. What distinction of persons in the Trinity must be held and maintained.
+
+<!-- source: BNBBAAAAcAAJ, PA10-IA1 -->
+
+VIII. Testimonies, indications, and most evident traces of the Trinity and unity of God’s substance are expressed even in creatures.[^ii-outline]
+
+IX. The ineffable generation of the Son from the Father, and the procession of the Holy Spirit from both, are to be explained cautiously, devoutly, and with no curiosity.
+
+X. In the confession of unity and Trinity there is no cutting apart, division, extension, or confusion; rather, a secret and imperceptible community and distinction are comprehended.
+
+XI. Sayings of the philosophers concerning the mystery of the Trinity.
+
+## God Triune and One
+
+**Genesis 1.** “In the beginning God created the heaven and the earth, etc.” *Elohim.* God saw that it was good, and said: “Let us make man in our image, after our likeness, etc.”
+
+**Genesis 1.** And the Lord God said: “Behold, Adam is become as one of us, etc.”
+
+**Genesis 3.** “Behold, the man is become as one of us.”
+
+**Genesis 11.** “Go to, let us go down, and there confound their language.”
+
+**Genesis 18.** Abraham sees three men, and adores one.
+
+**Genesis 19.** “Then the LORD rained upon Sodom and upon Gomorrah brimstone and fire from the LORD out of heaven.”
+
+**Deuteronomy 6.** “Hear, O Israel: The LORD our God is one LORD.”
+
+**Deuteronomy 32.** “See now that I, even I, am he, and there is no god with me.”
+
+**Numbers 6.** “On this wise ye shall bless the children of Israel, saying unto them, The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.”
+
+**1 Kings 2.** “There is none holy as the LORD: for there is none beside thee.”
+
+**1 Chronicles 17.** “O LORD, there is none like thee, neither is there any God beside thee.”
+
+**Psalm 2.** “Thou art my Son; this day have I begotten thee.”
+
+**Psalm 17.** “Who is God beside the Lord, or who is God beside our God?”
+
+**Psalm 110.** “The LORD said unto my Lord, Sit thou at my right hand.”
+
+**Isaiah 6.** “Holy, holy, holy, is the LORD of hosts.”
+
+**Zechariah 3.** “And the Lord said unto Satan: The Lord who chose Jerusalem rebuke thee, Satan.”
+
+**Malachi 2.** “One is the Most High, creator of all things, almighty and a mighty king.”[^ii-catena-labels]
+
+**Malachi 2.** “Have we not all one father? hath not one God created us?”
+
+**Matthew 3.** In Christ’s baptism the distinct persons of the Trinity appear: the Son in the flesh, the Holy Spirit in the form of a dove, the Father in a voice from heaven saying, “This is my beloved Son, in whom I am well pleased.”
+
+**Matthew 3.** Christ’s baptism.
+
+**Matthew 17.** The same took place at the Lord’s transfiguration on the mountain.
+
+**John:** chapter 1; chapter 3; chapters 4, 5, 6; chapters 14, 15, 16.
+
+**Matthew 28.** “Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.”
+
+**Romans 11.** “For of him, and through him, and to him, are all things.”
+
+**1 Corinthians 8.** “As concerning therefore the eating of those things that are offered in sacrifice unto idols, we know that an idol is nothing in the world, and that there is none other God but one. For though there be that are called gods, whether in heaven or in earth, (as there be gods many, and lords many,) but to us there is but one
+
+<!-- source: BNBBAAAAcAAJ, PA11; quotation continues -->
+
+God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.”
+
+**1 Timothy 1.** “For there is one God, and one mediator between God and men, the man Christ Jesus; who gave himself a ransom for all.”
+
+**Galatians 4.** “And because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.”
+
+**1 John 5.** “For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.”[^ii-trinity-scripture]
+
+## Question I. Is the Mystery of Trinity and Unity to Be Adored by Faith, and Not Searched Out Too Curiously by Reason?
+
+*Answer.*
+
+### Chrysostom, On Hebrews, Chapter 1, Homily 2
+
+*Margin: A rule to be observed by those who wish to discourse concerning God.*
+
+Everywhere, indeed, we have need of a devout understanding, but especially when we either speak or hear anything concerning God; for neither is the tongue sufficient to speak worthily of God, nor is the understanding strong enough to perceive him. And why do I speak of tongue or understanding, when not even the higher part of the mind, which is far superior to them, can comprehend anything fully when we discourse concerning the Godhead? For if the peace of God passes every mind, and the things prepared for those who love him do not enter into man’s heart, much more does he himself, who is the God of peace and the maker of all things, surpass our thoughts beyond measure. Therefore we ought to receive all things with faith and devout piety; and when speech perhaps fails, and cannot fully express what it endeavours to say, then it especially becomes us to glorify God, because we have such a God as transcends both understanding and the gaze of thought.
+
+### Jerome, Letter 1
+
+*Margin: Wishing to know the mystery of the Trinity, let us first know ourselves.*
+
+But if thou thinkest that every manner of investigation must be employed in this matter, first set before thyself the things that belong to us. If thou art willing to explain these in due order, then hasten from earthly things to heavenly, and from visible things to invisible. Explain first, if thou canst, how the mind within thee begets a word, and what the spirit of memory is within it; how these things, though diverse in reality and action, are nevertheless one in substance or nature; and how, though they proceed from the mind, they are never separated from it. And although these things are within us, and especially within our own substance, yet they appear as hidden from us as they are invisible to bodily sight.[^ii-jerome-letter]
+
+### Augustine, On the Trinity, Book 5
+
+*Margin: The poverty of human speech in the mystery of the Trinity.*
+
+Human speech labours under great poverty indeed. Yet “three persons” has been said, not that the thing might thereby be expressed, but lest it be left wholly unspoken; for the eminence of an ineffable reality cannot be explained by this word.
+
+### Augustine, On the Trinity, Book 7
+
+For the sake of speaking concerning ineffable things, so that we might in some manner speak,
+
+<!-- source: BNBBAAAAcAAJ, PA11-IA1; extract continues -->
+
+*Margin: For the sake of speaking, one substance and three persons are said.*
+
+the Greeks have said one essence and three substances, that is, one *ousia*, three *hypostases*. For the Greeks understand “substance” differently from the Latins. But the Latins have said one essence or substance and three persons, because in our speech, that is, Latin, essence is not ordinarily understood otherwise than substance.[^ii-substance]
+
+### Augustine, On Visiting the Sick, Book 2, Chapter 2
+
+*Margin: The mystery of the Trinity is rather to be believed than explained.*
+
+That wonderful mystery of the unity of the Trinity, and of the divine Trinity of the unity, is rather to be believed than explained. Let the testimonies of Holy Scripture be believed.[^ii-pseudoaugustine]
+
+### Augustine, Sermon 15 to the Brethren in the Wilderness
+
+*Margin: It is no wonder that men made of clay do not know God’s nature, when they cannot even search out the nature of a bee.*
+
+Even the philosopher Aristodemus laboured for many years to investigate the nature of a bee, and in the end could not do it. How, then, can we comprehend the Trinity? Why do we marvel, brethren, if we cannot know God’s nature, when we are made of clay and carry a belly full of dung?[^ii-pseudoaugustine]
+
+### Augustine, Sermon 38 on the Word of the Lord
+
+*Margin: In the mystery of the Trinity, devout ignorance is better than a rash profession.*
+
+Let there be a devout confession of ignorance rather than a rash profession of knowledge. For thee to touch God somewhat with the mind is the highest blessedness; but to comprehend him is altogether impossible.
+
+### Gregory Nazianzen, Oration
+
+*Margin: Since in this life we cannot have perfect knowledge of the mystery of the Trinity, let us adore and honour by faith what is lacking.*
+
+If it is by no means possible for us to have perfect knowledge of all things here, honour what is lacking. What, then, is it that we hope for? Perhaps thou wilt say, the kingdom of heaven. But I think that this is nothing other than attaining that which is purest and most perfect; and of all things that exist, nothing is more perfect than the knowledge of God. Yet we shall gain possession of that, while we anticipate this as we are still upon earth; but that we shall lay up there, so that we may have this fruit of our labour and study: to perceive the whole splendour of the Holy Trinity—what it is, how great, and how manifold, if it is lawful so to speak—in Christ himself, our Lord.[^ii-gregory-open]
+
+### Bernard, On the Song of Songs, Sermon 76
+
+*Margin: Though we do not comprehend the mystery of the Trinity with the mind, we hold it by faith.*
+
+I would confidently say: I believe the eternal and blessed Trinity, which I do not understand; and I hold by faith what I do not comprehend with the mind.[^ii-question1-check]
+
+<!-- RESUME: PA11-IA1 lower, Locus II Question II, QUAENAM EST CONFESSIO PIA, beginning Epiphanius Book1 Heresy25, remains untranslated. -->
 
 
 
@@ -1099,3 +1253,19 @@ Lastly, according to our capacity, our strength, and our faith, let us consider 
 [^v-gregory-knowing]: The two extracts are located in Gregory’s Oration 28, sections 17–19; the [external oration](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_VII/Orations_of_Gregory_Nazianzen/Oration_28) gives the knowledge saying as knowing as we are known, corresponding to 1 Corinthians 13:12. Musculus instead prints *cognituros nos olim, quantum cognoverimus*, with an active form: “one day we shall know as much as we have known.” That anomalous wording is retained and disclosed, not silently conformed to the Pauline allusion. The second extract concerns Jacob and Elijah; its source boundaries are retained. The exact Latin intermediary remains unresolved.
 
 [^v-gregory-faith]: This substantially repeats the definition already quoted under Hilary in Question I, but with a Gregory Nazianzen heading and some different wording. It is retained in full. The parallel in *De fide orthodoxa contra Arianos* 6, PL 17, col. 560, and the compilation material noted under section IV show why the heading must not be treated as authenticated Gregory authorship. Musculus’s exact intermediary is unresolved.
+
+[^ii-outline]: The outline contains eleven items; the first seven occur on PA10 and the last four on PA10-IA1. Item III’s *ad extra* is rendered “outward,” distinguishing the common works toward creatures. In item VIII the small type between *Testimonia* and *vestigia* is provisionally read as *indicia* (“indications”); *iudicia* (“judgments”) cannot yet be excluded from this scan and should be rechecked in a clearer witness. The remaining outline and its order are retained.
+
+[^ii-catena-labels]: Printed references are preserved, including the second “Genesis 1,” whose Adam saying belongs to Genesis 3:22; “1 Kings 2,” corresponding to 1 Samuel 2:2; Psalm 17, corresponding to Psalm 18:31; and “1 Timothy 1,” corresponding to 2:5–6. The first “Malachi 2” saying belongs instead to the Latin Ecclesiasticus 1:8 tradition; the next Malachi entry correctly corresponds to 2:10. This wrong label is not used to manufacture a Malachi quotation. The summary about Abraham is Musculus’s interpretive wording, not a verbatim biblical sentence. The repeated baptism entry and the list of John chapters are retained.
+
+[^ii-trinity-scripture]: The catena was compared with the repository KJV at Genesis 1:1, 1:26, 3:22, 11:7, 19:24; Deuteronomy 6:4, 32:39; Numbers 6:23–26; 1 Samuel 2:2; 1 Chronicles 17:20; Psalms 2:7, 18:31, 110:1; Isaiah 6:3; Zechariah 3:2; Malachi 2:10; Matthew 3:17 and 28:19; Romans 11:36; 1 Corinthians 8:4–6; 1 Timothy 2:5–6; Galatians 4:6; 1 John 5:7. Original excerpt boundaries, reference-only entries, and repeated texts remain. Psalm 17 uses “God” twice, whereas KJV Psalm 18:31 has “rock” in the second question; the source is translated directly there, as in the shortened Zechariah sentence. Romans has “in him” where KJV has “to him”; the source’s Genesis Adam wording and introductory summary are retained. The heavenly-witnesses clause of 1 John 5:7 is present in Musculus and the KJV and is retained; this is not a claim about its earliest Greek manuscript attestation.
+
+[^ii-jerome-letter]: The abbreviated heading reads *Hieren. Epist. 1.* Exact work and historical numbering remain to be established. The mind, word, and spirit-of-memory comparison is translated as printed; its attribution has not been authenticated.
+
+[^ii-substance]: Musculus’s contrast between Greek and Latin terminology is retained, including “three substances” in the Greek usage and “one substance” in the Latin usage. The paragraph itself explains the differing use of the term; it must not be normalized into one undifferentiated formula. The print spells the Greek terms in Latin letters as *usia* and *Hyposthases*; conventional transliterations are used here.
+
+[^ii-pseudoaugustine]: The source attributions and numbering are retained. *On Visiting the Sick* and the *Sermons to the Brethren in the Wilderness* circulated among works attributed to Augustine; these headings do not establish his authorship. Exact collection and chapter collation remains open. The philosopher is printed “Aristodemus,” and the creature *apis*, a bee; neither has been silently changed to a better-known anecdote.
+
+[^ii-gregory-open]: The precise oration and Latin intermediary have not yet been established. The Latin succession *illud … hoc … istud* has been retained with corresponding demonstratives rather than supplying new doctrinal objects. The final *quota* is rendered provisionally “how manifold,” with the source’s own qualification “if it is lawful so to speak”; its intended nuance requires further collation.
+
+[^ii-question1-check]: All nine separately headed extracts and nine marginal notes in Question I are retained. Chrysostom alludes to Philippians 4:7 and 1 Corinthians 2:9; these remain integrated in his argument. The exact external chapter or sermon numbering of the Augustine and Bernard passages remains to be collated; source comparison is not represented as full historical-reference authentication.
