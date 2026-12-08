@@ -8,7 +8,7 @@ All fifty disputations, supplementary texts and preliminary matter are drafted. 
 - Sequential OCR-to-English comparison: complete.
 - Second complete source-image comparison: complete for the entire volume, including Greek/Hebrew and printed marginal references; see section-by-section continuations.
 - External quotation audit: continuing. Newly located XLI34Calvin,90Jerome; XXXVI44Augustine; XXXIX20Rufinus,58Gratian,63Trent,77Gellius; XXIV79anonymous altar treatise; XXII6Aquinas; XXXVI43Bonaventure. Exact early editions and remaining items are not all verified.
-- Current proof: rebuilt888-page PDF/DOCX match the current524-note master. Automated boundaries pass; newest notes visually checked. Full refreshed layout review and external citation audit remain incomplete.
+- Current proof: rebuilt890-page PDF/DOCX match the current526-note master. Automated boundaries pass; selected affected pages visually checked. Full refreshed layout review and external citation audit remain incomplete.
 
 ## Source-fidelity ledger (historical; consult continuations for closures)
 - I–IV: second scan comparison completed in previous session (canvases25–55); sequential OCR comparison now complete (see continuation below).
@@ -452,3 +452,17 @@ Compared XII1–74 and the entire following address to the Christian reader agai
 - Master SHA256 1fb29867906a67edeafe672deb3136474b6df7310adab30031be38bf28c3256f; PDF 0e8e71aab658fe5d39f7752bed3ecbf411a385d7ee7db5ca1514b070e74e2c35; DOCX 61df67931dc971ce75eea1a173ac07e4e067a91a7d7237a823627e39bb8a45c9.
 - 888 pages;12pt boundary check passes;34 blank pages all even. New note pages106/113/114/132 visually checked after shortening link labels; no clipping or overlap observed. Full-volume refreshed visual review is still pending.
 - Soto note and Augustine note are saved. Audit is NOT complete; continue from the outstanding source notes and discovery register, including unnamed citations missing from named discovery.
+
+## Historical references and Luther eye analogy: latest continuation
+- VII42: compared Tripartite History I.11/14/15,II.9–11,III.6 in Latin transcription. Most references concern Arius/Nicaea; I.11 concerns monks. Expanded vii-hist without silently emending the source. Source canvas77 visually rechecked; compact marginal allocation/numerals remain provisional. I.12 is the chapter about Arius in the consulted text, but do not replace I.11 without resolving the early edition and print reading.
+- VII44: added vii-macedonius, V.41 PL69col1020A–C. Distinguishes Macedonius’s minister/angel-like Spirit from Eustathius’s refusal to call the Spirit God or creature; not blanket verification of Arius/Eunomius clauses.
+- L13: expanded l-trent-canons to include XIV penance canon14 and context12–15; temporal-punishment distinction and canon13’s fasting/prayer/alms identified. Unnamed gloss and catechism remain open.
+- VII126: located eye/half-world analogy in WA26p417.3–11 (manuscript), printed parallel20–28. Visually checked manuscript3–11 and beginning of printed parallel in /tmp/luther-wa26-p417.jpg; partial download538476/780125bytes, so DO NOT claim full page or printed20–28 visually collated. Added vii-luther-eye with limited scope. The soul-informing/communication-of-attributes formulation is Andreae’s restatement rather than literal wording of the located passage.
+- /tmp/luther-wa26-ocr-middle.txt is complete byte range1000000–1800000 of IA dmartinlutherswe126luth_djvu.txt, NOT the complete book. /tmp/luther-wa26.pdf is INCOMPLETE11MB/42MB and unusable as a complete PDF. /tmp/luther-wa26-scandata.xml maps printed417→leaf429. /tmp/tripartita-latin.txt is downloaded Latin transcription.
+- Master now526notes and newer than the saved888-page proof; external audit remains incomplete. Rebuild and refresh register after this batch.
+
+## Latest890-page rebuild checkpoint
+- Master ebcd89213b2fd593df942d9b80d6f85738643169c09adc684bf483298bd6d987; PDF 9b6f51a7a2929cd5d15819f5f3626380bd26d5fd521708fa84abe0531a370838; DOCX a5c5093aedb3c0c8bda2084ab2b76bb4dca17cb15a141647e102612274e1e732.
+- 526 unique footnotes, no undefined/unused/duplicate IDs;890pages pass12pt word boundaries;34blankpages all even. Visually checked117,128–129,870–871,873,876–877,881. No clipping/overlap observed on checked pages; continued notes and other changed pages still need complete refreshed review.
+- Formatting debt: repeatedly referenced long shared notes (especially l-trent-canons) are expanded repeatedly by Pandoc. They should eventually become local short references or otherwise be consolidated while retaining every source finding. Raw URLs in older notes also remain. Do not describe formatting as finished.
+- Citation register CSV generator now writes LF line endings to avoid spurious trailing-whitespace diagnostics.

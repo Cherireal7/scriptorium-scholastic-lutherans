@@ -29,12 +29,12 @@ for p in s.split('\n\n'):
  keys=re.findall(r'\[\^([^]]+)\]',p)
  rows.append(dict(id='candidate-'+hashlib.sha256(re.sub(r'\[\^[^]]+\]','',p).encode()).hexdigest()[:12],line=start,section=section,subsection=subsection,proposition=prop,source_canvas_context=canvas,matched_names='; '.join(dict.fromkeys(matches)),note_ids='; '.join(keys),discovery_status='requires-citation-triage',paragraph=p,attached_notes='\n'.join(k+': '+defs.get(k,'UNDEFINED') for k in keys)))
 with (out/'candidates.csv').open('w',newline='') as f:
- w=csv.DictWriter(f,fieldnames=rows[0].keys());w.writeheader();w.writerows(rows)
+ w=csv.DictWriter(f,fieldnames=rows[0].keys(),lineterminator="\n");w.writeheader();w.writerows(rows)
 notes=[]
 for key,value in defs.items():
  urls=re.findall(r'https?://[^\s)<>]+',value)
  if urls:notes.append(dict(note_id=key,evidence_status='see-note-for-scope-and-limitations',sources='; '.join(urls),note=value))
 with (out/'source-notes.csv').open('w',newline='') as f:
- w=csv.DictWriter(f,fieldnames=['note_id','evidence_status','sources','note']);w.writeheader();w.writerows(notes)
+ w=csv.DictWriter(f,fieldnames=['note_id','evidence_status','sources','note'],lineterminator="\n");w.writeheader();w.writerows(notes)
 metadata={'manuscript_sha256':hashlib.sha256(src.read_bytes()).hexdigest(),'candidate_paragraphs':len(rows),'notes_with_source_urls':len(notes),'scope':'Named-reference discovery across the entire manuscript; includes incidental mentions and may omit unnamed citations. Not an exhaustive verified-citation count.','completion':'External citation audit remains open. A source URL or attached note does not establish that every claim in the paragraph is verified.','status_policy':'Candidates retain requires-citation-triage until individually classified. Evidence limitations and corrected locations are recorded in source-notes.csv and manuscript footnotes.'}
 (out/'register-status.json').write_text(json.dumps(metadata,indent=2)+'\n');print(json.dumps(metadata,indent=2))
