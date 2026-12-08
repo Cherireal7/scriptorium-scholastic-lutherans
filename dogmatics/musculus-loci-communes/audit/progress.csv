@@ -1,0 +1,8 @@
+tranche,source_start,source_end,scope,translation,scan_comparison,citation_checks,next_action
+T0,PP3,PP7,Existing dedication draft,revised,complete for current revised English,partial,Continue selective external collation
+T1,PP1,PP2,Title and 22-line dedicatory poem,translated,complete,Scripture checked,Retain original verse line count
+T1,PP8,PP8,All author catalogue entries,translated,complete,Historical chronology disclosed,Do not silently modernize
+T2,PA1,PA2 upper,Outline and first catena and complete Question I,translated,complete through Ambrose extract,partial,Completed; continued in T3
+T3,PA2 lower,PA4 upper,Section II catena and complete Question II,translated,compared with two readings flagged,partial,Continue at PA4 heading III
+PENDING,PA4 heading III,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Translate in source order with physical-sequence corrections
+SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim

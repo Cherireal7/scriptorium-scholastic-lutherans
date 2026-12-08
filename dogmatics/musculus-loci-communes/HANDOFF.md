@@ -1,0 +1,78 @@
+# Andreas Musculus — 1563 Loci communes theologici, Volume I
+
+## Current checkpoint — 2026-12-08
+
+**INCOMPLETE translation. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
+
+- Author: **Andreas Musculus**, established by existing project records and visually rechecked title PP1 (*per Andream Musculum D.*). Not Wolfgang Musculus.
+- Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
+- Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
+- Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
+- Single English master: `review/musculus-loci-vol-i-1563.md`.
+- Latest translation: original title PP1; complete 22-line epigram PP2; dedication PP3–PP7 revised against scans; author catalogue PP8; Locus I outline and first Scripture catena; all of Question I, PA1 through upper PA2; section II’s complete Scripture catena and all of Question II, lower PA2 through upper PA4.
+- **Exact next untranslated point: PA4 (folio 4 recto), heading III, “DEUS MISERICORS, CLEMENS, patiens, benignus, longanimis,” beginning “Exod. 28. Si clamaverit ad me, exaudiam eum, quia misericors sum.”** Verify the printed Exodus numeral against an enlarged image rather than silently correcting it. Continue the catena onto PA4-IA1, then the third question. Do not repeat Questions I–II.
+
+## Source acquisition and limitations
+
+`acquire-source.py` downloads and resumes the established witness. All **554 Google page identifiers** in `audit/source-inventory.json` have local images. `audit/image-manifest.json` records size, dimensions, and SHA256 for every base image. No missing files, no identical byte hashes, no files below 20 KB. This is **not a physical completeness audit**.
+
+Inventory: PP1–PP8; PA1–PA269 with paired `-IA1` identifiers; additional PA118-IA2/IA3; PT1–PT6. Google identifiers are not consistently printed folio numbers or physical sequence.
+
+Important visual findings requiring repair/mapping before a complete source claim:
+
+- PA118 and PA118-IA2 show the same printed recto (118) in different captures. PA118-IA3 supplies the verso beginning *tionis adscribere*; PA118-IA1 instead begins *actualis absolu…* and includes Question VI. Determine its correct physical position by catchwords and neighbouring scans. Do not translate both duplicate rectos or silently discard the differently placed verso.
+- PA261-IA1 and PA262-IA1 visibly repeat the A-index page, although byte hashes differ. Determine proper index sequence using catchwords; a simple checksum duplicate test is insufficient.
+- PA257 is printed **357**, an apparent foliation error. PA257-IA1 concludes Lord’s Supper Question IX and has ΤΕΛΟΣ. PA258 and PA258-IA1 are blank apart from show-through. PA259 begins the original index of loci/questions. PA261 contains its conclusion and begins the subject/word index. PT1 continues the P-index; PT6 is blank apart from show-through.
+- The title promises **two indexes**. Both must be translated and retained, not replaced by the English generated TOC.
+- `*-large.png` files request width 1600 for difficult readings; they are supplementary captures, not extra leaves. Default images are mostly ~575 pixels wide and inadequate for some Greek/marginal work. Reacquire enlarged pages as needed through the signed `src` in metadata, appending `&w=1600`.
+- Raw acquisition metadata and original images are ignored by git; keep local source folder. Source manifest and ledgers are tracked.
+
+## Scan comparison completed in this tranche
+
+PP1–PP8 visually read, with enlarged PP2–PP8 used for names, dates, Greek and corrective comparison. PA1/PA1-IA1/upper PA2 translated directly from enlarged scans, including all six Question I extract headings and six marginal notes. Section II from lower PA2 through upper PA4 was then translated against enlarged scans, including all repeated excerpts and marginalia; two difficult Hilary readings remain explicitly flagged. The lower half of PA4, beginning section III, is unprocessed. A raw OCR derivative is an aid only, never an authority.
+
+Substantive corrections to prior dedication draft:
+
+- PP3: restored the actual *hoc sibi uno … contenti vivunt* construction; removed invented “both tables” and “competent judges” language; restored concluding judgment/approbation wording.
+- PP4: restored the **negative** “not enough time and leisure” to read the Fathers separately; removed invented claim that imperial dignitaries called themselves Joachim’s disciples; restored students of theology, ungrateful world, and hive image.
+- PP5: removed invented prophetic/apostolic “touchstone,” dreaming-up language, and “straw”; *ruinam* means ruin. *Retractationum feci* is completed, not “I am preparing.”
+- PP6: removed the added first half of Philippians 3:15, absent in print; corrected the final claim that not everyone receives the capacity for sound reading, rather than the draft’s unrelated claim about producing memorable works. Repeated *in illis* in Augustine extract disclosed.
+- PP7: Euripides says good and evil are mingled, not that many actions justify many errors; Aristophanes says there is no remedy for a slanderer’s bite, not that owls judge nightingales. Restored Nestor and hope in the closing blessing.
+
+## Citation and editorial state
+
+See master footnotes and `audit/citations.csv`. Consequential readings checked so far:
+
+- Title 1 Cor 3:10–11; dedication Phil 3:15 final clause; first catena Exodus/Isaiah/Malachi/Revelation compared with local `shared/kjv.json`. Source differences recorded, source excerpt boundaries preserved.
+- Homer *Odyssey* 14.228 Greek located in Perseus; Euripidean maxim located in Plutarch *Isis and Osiris* 45; Aristophanes *Plutus* 885 located. Exact Musculus intermediary editions unestablished.
+- Question I “Hilary” extract has close Latin parallel in *De fide orthodoxa contra Arianos* 6, PL17 col560, among Ambrosian material. This does not authenticate Hilary attribution.
+- *De cognitione verae vitae* is not securely Augustine: institutional catalogues assign it to Honorius Augustodunensis. Headings retained; note discloses attribution. Quoted portions of chapters 3/7 compared with PL40 Latin transcription; definiri vel and idem variants retained. “True Innocence” Q55 identified and compared as Prosper’s Sentences55 in the CCSL68A transcription.
+- Other patristic references remain open. Do not describe scan comparison as external-source verification. Preserve doubtful historical chronology in PP8 with explanatory note, not silent modernization.
+- Ambrose QI reads *factu ininterpretabilis*; retained as “inexplicable in deed,” with note rather than silent *fatu* emendation.
+
+## Remaining work and build gate
+
+1. Continue manageable translation tranches, retaining all catenae, numbered arguments/questions, quotations, marginalia, and both original indexes.
+2. Produce source transcription/OCR with page anchors and compare every translated unit against enlarged images; map physical-sequence anomalies and ensure no omitted leaves.
+3. Resolve consequential author/citation/source-wording questions; disclose unlocated historical references. Exhaustive external bibliography must not indefinitely postpone completion.
+4. Use `shared/translation-pipeline.md`, `shared/formatting-standard.md`, `shared/terms.yaml`. KJV policy in pipeline supersedes stale ESV registry line. User’s **Astra** model-credit instruction supersedes obsolete Opus trailer instruction. No changes to historical credits in other books.
+5. At completion adapt Andreae’s `build-proof.py`, `format-proof-docx.py`, `prepare-reading-edition.py`, `validate-reading-edition.py` read-only as references. House trim 6.14 × 9.21 inches; Palatino Linotype 11pt (or approved Crimson); IM Fell titles; red headings; recto major sections; actual page-numbered TOC; functional notes; embedded PDF fonts; editable DOCX.
+6. Deliver one clearly named final PDF/DOCX pair after full contents, notes, pagination, fonts and rendered-page validation. No partial export is a finished volume.
+
+## Scope boundaries and next book
+
+Andreae finished at `ee67c7c`; do not restart or modify. Selnecker’s *Paedagogia Christiana* has existing Claude work; do not touch. No delegation authorized. Volume II of Musculus remains a separate unverified candidate `NNBBAAAAcAAJ`; do not mix it or the 1573 edition into Volume I. After Musculus, Melanchthon non-Loci works from https://archive.org/details/corpusreformato03melagoog ; identify title and contents before beginning. No Melanchthon translation started.
+
+## T3 and extraction checkpoint
+
+- Question II is complete through the two Bernard excerpts on PA4; repeated material deliberately retained. Opening Hilary book numeral and difficult PA3 clause remain flagged, not silently reconstructed. Hilary opening located at De Trinitate II.6; wording variants recorded.
+- `audit/structure.csv` maps the **24** original index headings and their source folios (PA259–PA261). This is an index-based map, not a completed body audit. In particular it is not an assertion that every body opener matches the index’s numeral.
+- `prepare-source.py` acquires enlarged images and runs Tesseract with the local Latin model into `sources-original/ocr-raw/`; ordered raw text is `sources-original/volume-i-raw-ocr.txt`. OCR contains severe errors and omissions, especially decorated initials, Greek, narrow margins, and bleed-through; read enlarged images directly. The script does not certify any reading or source sequence.
+- `validate-progress.py` checks note links, epigram line count, resume-marker uniqueness, and source/OCR file inventory; `audit/checkpoint-status.json` reports actual counts. Its flags deliberately keep full translation, full source comparison, physical completeness, citation audit and final outputs false.
+- Do not claim all source/OCR comparisons are finished: only the translated range has been visually compared, with unresolved readings disclosed.
+
+## Saved extraction results
+
+All 554 base images, 554 enlarged images, and 554 raw Latin OCR text files now exist. The assembled raw OCR file was written after the full run, with no failed tasks reported. Source image dimensions were parsed from PNG/JPEG headers; files named .png may contain JPEG data returned by Google. The OCR similarity detector did not recover the visually known duplicate pages: its empty candidate list must not be treated as an audit clearance.
+
+Mechanical checkpoint: 30 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.

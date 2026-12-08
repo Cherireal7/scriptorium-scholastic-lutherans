@@ -1,0 +1,5 @@
+{
+  "method": "Token Dice similarity over raw OCR within six page IDs; threshold 0.68",
+  "candidates": [],
+  "limitation": "Detector failed to recover visually known repetitions. An empty result is not evidence of no duplicates. See HANDOFF.md for PA118 and index anomalies."
+}

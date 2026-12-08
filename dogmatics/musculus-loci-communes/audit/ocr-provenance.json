@@ -1,0 +1,9 @@
+{
+  "engine": "local Tesseract",
+  "language": "lat",
+  "segmentation_mode": 3,
+  "model_url": "https://cdn.jsdelivr.net/gh/tesseract-ocr/tessdata_fast@main/lat.traineddata",
+  "model_sha256": "3859d8ba60404f4b79830622625bbc76fb4ee2808eac1ad360ffa77f0a533328",
+  "ocr_status": "raw uncorrected; visual comparison required",
+  "output": "sources-original/ocr-raw and volume-i-raw-ocr.txt"
+}

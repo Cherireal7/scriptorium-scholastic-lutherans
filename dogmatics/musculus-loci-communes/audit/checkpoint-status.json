@@ -1,0 +1,21 @@
+{
+  "master_sha256": "608ea90fd54ec2236de4da3093c7d7beb7ad320090acacd3814ef6fdf3161215",
+  "word_count_including_notes_and_anchors": 7725,
+  "footnote_definitions": 30,
+  "duplicate_definitions": [],
+  "undefined_notes": [],
+  "unused_notes": [],
+  "epigram_verse_lines": 22,
+  "listed_source_images": 554,
+  "missing_source_images": [],
+  "raw_ocr_images": 554,
+  "missing_raw_ocr_images": [],
+  "resume_markers": [
+    "PA4 heading III, DEUS MISERICORS, CLEMENS, and its Scripture catena remain untranslated."
+  ],
+  "translation_complete": false,
+  "physical_scan_completeness_verified": false,
+  "whole_volume_ocr_comparison_complete": false,
+  "external_citation_audit_complete": false,
+  "finished_pdf_docx": false
+}

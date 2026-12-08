@@ -1,4 +1,55 @@
-<!-- Working English translation, 2026-12-06. Only the dedication is translated here. Not a complete volume. First draft; independent audit pending. Base: Google Books BNBBAAAAcAAJ, PP3–PP7. -->
+<!-- Working English translation. Base: Andreas Musculus, Loci communes theologici, Erfurt: Georg Baumann, 1563, volume I; Google Books BNBBAAAAcAAJ. INCOMPLETE. See ../HANDOFF.md and ../audit/progress.csv for exact coverage. -->
+
+# Original Title Page
+
+<!-- source: BNBBAAAAcAAJ, PP1 -->
+
+THEOLOGICAL COMMONPLACES
+
+Collected from Holy Scripture and from the orthodox doctors of the Church, by Andreas Musculus, Doctor.
+
+FIRST VOLUME
+
+Containing the commonplaces pertaining to the doctrine of faith.
+
+Two indexes have been added: one embraces the commonplaces and the questions belonging to each; the other shows the more important matters and words in alphabetical order.
+
+**1 Corinthians 3.**
+
+> As a wise masterbuilder, I have laid the foundation, and another buildeth thereon. But let every man take heed how he buildeth thereupon. For other foundation can no man lay than that is laid, which is Jesus Christ, etc.[^title-scripture]
+
+1563.
+
+At Erfurt, by Georg Baumann.
+
+# Dedicatory Epigram
+
+<!-- source: BNBBAAAAcAAJ, PP2; 22 verse lines -->
+
+*To Doctor Andreas Musculus, a most distinguished man: an epigram by Master Christophorus Preys, the Pannonian.*
+
+| What worthy rewards for such labour, for such sacred studies,
+| Shall we render thee, illustrious Musculus?
+| For thou examinest many writings of the holy Fathers,
+| In which they teach the holy doctrines of Christ.
+| From them all thou gatherest golden sayings,
+| And those which prove that faith alone justifies.
+| Thou arrangest them in their several commonplaces and seats,
+| Diligently heaping up heavenly riches within.
+| As bees, finding flower-bearing glades and fragrant
+| Pastures, wander among the blossoms in spring,
+| Tasting all things and choosing each best thing,
+| And carry the choicest thyme back to their dwellings;
+| Or as the ant, plundering heaps of chaff and grain,
+| Carries chosen food in her mouth,
+| Mindful of the coming winter, and stores up corn,
+| And happily wards off hunger in an adverse season:
+| To these creatures indeed thou couldst be compared
+| In thy diligence, or in thy labour.
+| But how much greater thou art in understanding, how much mightier in speech,
+| How far, finally, thou surpassest them in thy subject—
+| It is beyond our power to tell in slender verse:
+| Here there is need of your verses, Naso and Maro.[^epigram-poets]
 
 # Dedicatory Epistle
 
@@ -8,29 +59,29 @@ To the most illustrious and most devout prince and lord, Lord Joachim, Archchamb
 
 Grace and peace from God the Father and Jesus Christ our Lord.
 
-Since among mortal affairs it is so unjustly arranged that whatever is best is especially exposed to the snares and malicious Furies of others, those seem to act prudently who inscribe and dedicate the fruits of their studies and talents to great men. In this way they secure greater authority and a sufficient defence against adverse fortune: they have their Maecenases, Augustuses, and Ulysseses, who may strike those Thersites with an ivory sceptre and restrain the malice and envy of those who, although they themselves attempt nothing excellent and are men of no worth, destitute of true gifts of mind, sound judgment, and learning, nevertheless devote their whole attention, labours, and efforts to disturbing, corrupting, and making a slanderous mockery of other men’s studies, labours, and endeavours.[^ded-1]
+Since mortal affairs are so unjustly ordered that whatever is best is most exposed to envy and to the Furies of malicious men, those certainly seem to me to act prudently who inscribe and dedicate the memorials of their studies and talents to great men. Thus they secure for their little works both greater authority and a safe defence against adverse fortune: they have their Maecenases, Augustuses, and Ulysseses, who may strike those Thersites as with an ivory sceptre and restrain the malice and envy of men who, being destitute of true gifts of mind, sound judgment, and wholesome counsel, can neither accomplish anything excellent themselves nor help the affairs of mortals, but pursue this one thing: to disturb or corrupt the studies, labours, and endeavours of others, or to rend them with a slanderer’s bite.[^ded-1]
 
-Yet those seem to act with greater wisdom, rectitude, and piety who dedicate their books to princes of the household of the Christian faith, placed in an eminent station. They do so not only because whatever is presented to their view is thereby exposed to the eyes of all, but also because, among mortals, these princes claim for themselves the highest honour: by virtue of their office they consider themselves the foremost guardians of both tables of the Law and competent judges of all things. For I am not speaking here of one who thinks rightly about God but lives content with his own station and lot, and who cherishes his own people, whom he holds dear, with a fatherly affection, seeking nothing beyond their advancement in sound and true doctrine, piety, and religion.[^ded-2]
+But those seem to act more rightly and devoutly who dedicate their books to members of the household of the Christian faith placed in eminent stations. They do so not only because whatever is presented to the sight of such men is exposed to the eyes of all, but also because they thereby claim for them the highest honour among mortals, judging that the foremost care of the sacred Law, and consequently of all divine things, belongs to their office. For those who think rightly about God and hold all divine things in their proper place and estimation do not live content with this one thing for themselves: rather, for their own people also, whom they hold dear and cherish in their bosom with a fatherly affection, they desire above all else advancement in true doctrine, in the cultivation of piety, and in religion.[^ded-2]
 
-Lastly, in my judgment those who dedicate their writings to princes obtain this further benefit: they find worthy readers for them. Approved by the judgment of such men, their writings become more worthy of confidence and of wider reading. Moved by these considerations, I too have found in Your Electoral Highness a reader most worthy of these labours of mine, and I shall have in you a ready defence and patronage against malicious men of every kind.
+Lastly, in my judgment, those who wish their writings to be worthily judged offer them to none more fittingly than to princes. For, approved by their judgment, these writings become more worthy of confidence and approbation. Moved by these reasons, I too offer these labours of mine to Your Electoral Highness, in whose presence they will assuredly find a worthy judgment, and will have a ready defence and patronage against malicious men of every kind.
 
 <!-- source: BNBBAAAAcAAJ, PP4 -->
 
-But in this turbulent and wicked age of ours, the doctrine of faith is assailed by various disturbances and storms. Thus, besides the civil condition of public affairs, which is so shattered that it can scarcely be worse, the conflicts within the Church itself, arising from the dissolution of ecclesiastical discipline, create the greatest difficulties for those who hold the reins of government. They compel princes placed at the highest summit of affairs to devote no small part of their care and thought to its restoration. These princes stand, as it were, in the front line of battle: they are the first to receive the assaults of these conflicts and to sustain their heavier blows.
+But in this turbulent and wicked age of ours, the doctrine of faith is assailed on every side by various disturbances and storms. Thus, besides the civil condition of public affairs, which is so shattered that it can scarcely be worse, the conflicts within the Church itself, arising from the dissolution of ecclesiastical discipline, create the greatest difficulties for those who hold the reins of government. They compel princes placed at the highest summit of affairs to devote no lesser part of their care and thought to its restoration. These princes stand, as it were, in the front line of battle: they are the first to receive the assaults of these conflicts and to sustain their heavier blows.
 
-I have therefore had the firmest confidence that these labours of mine would be most acceptable to Your Electoral Highness, if only for this reason: amid so many disturbances and difficulties in governing the commonwealth, so much time and leisure might be granted you that you could read in these books, and examine in individual passages, the writings of the holy Fathers. From this storehouse and treasury you could then draw out, without great labour, whatever seemed useful in ecclesiastical affairs and controversies for the defence of the doctrine of faith. For your solicitude is venerable both on account of the age to which God has now brought you and on account of your outstanding knowledge of sacred and spiritual matters—so many of the most eminent men of the Empire acknowledge themselves to be your disciples and depend upon your nod and counsel.
+But the eyes, not of the common people, but of the highest and most distinguished men of the Empire, are fixed upon Your Highness, venerable both for your years already spent and your old age, and for your outstanding knowledge of sacred and spiritual matters; and very many depend upon the nod and counsel of Your Electoral Highness. I am therefore most firmly persuaded that these labours of mine will be most welcome to Your Electoral Highness, especially for this reason: amid such disturbances of affairs and difficulties in governing commonwealths, you are not granted enough time and leisure to read and peruse the writings of the holy Fathers individually. From this cornucopia and storehouse, as it were, Your Electoral Highness may draw out, without great labour, those things which will appear useful in ecclesiastical affairs and controversies for the defence of the doctrine of faith.
 
-Nor do I doubt that these same judgments, gathered from the Fathers and the records of the Church, will please the theologians of the Church themselves and be most useful and beneficial to them. There are many at present who are not deficient in learning and possess gifts of mind that ought not to be despised. Nevertheless, their means are limited: they obtain from this world scarcely the food on which they live and the clothing they wear. Hampered by adverse circumstances, they cannot purchase the writings of the ancients. They will therefore be able, at little cost, to obtain for themselves the sweetest juices gathered in these commonplaces from the books of the orthodox Fathers.
+Likewise, I do not doubt that these same sayings, collected from the monuments and writings of the doctors of the Church, will please students of theology themselves and be most useful and salutary to very many. For the greater part of them, as matters now stand, though endowed with no mean learning and with gifts of mind that ought not to be despised, nevertheless receive from this ungrateful world scarcely their food and the means of clothing themselves. Hindered by this adverse fortune, they cannot purchase the writings of the ancients. They will certainly be able, at little cost, to obtain for themselves the sweetest juices collected into this hive from the books of the orthodox doctors.
 
 Others will also be found who, although distinguished by no ordinary learning, have not received this gift from above: that, when reading the records of the ancients, they might, with the skill of bees—which gather only the sweetest juice from various flowers, leaving to spiders the task of gathering poison—select gold, silver, and precious stones, and reject wood, hay, and stubble, gathering everything with sound judgment. Nor are examples wanting of men whom reading the Fathers not only failed to benefit but greatly harmed: they fell away even from the truth they had acknowledged, and plunged into the dreadful darkness of papal doctrine, to no small harm and scandal of the Church.
 
-For no one ignorant of the matter should suppose otherwise: even the most approved among the ancient doctors had their errors and often preferred human things to divine. Amid such weakness of human understanding and corruption of nature, they themselves by no means claim this authority, nor wish others to grant it to them—that their writings should be received and read with equal reverence and confidence, without judgment or distinction, alongside the canonical and apostolic writings.
+For no one will be able to deny that even the most approved among the ancient doctors had their errors and often preferred human things to divine. Amid such weakness of human understanding and corruption of nature, they themselves by no means claim this authority, nor wish others to grant it to them—that their writings should be received and read with equal reverence and confidence, without judgment or distinction, alongside the canonical and apostolic writings.
 
 <!-- source: BNBBAAAAcAAJ, PP5 -->
 
-Nor do they wish their words to be accepted with that confidence with which Pythagoras’s pupils always spoke of their teacher: “He himself said it.” Rather, they require discerning readers, who carefully read their writings and sayings, distinguishing them from the prophetic and apostolic touchstone; who gather the wheat as though from winnowing-fans filled with tares; and who read and embrace only what agrees with the analogy of faith and with Holy Scripture.
+Nor do they wish their words to be accepted with that confidence with which Pythagoras’s pupils always spoke of their teacher: “He himself said it.” Rather, they themselves require readers who carefully read their writings and sayings, properly distinguishing them from the prophetic and apostolic writings; who gather the wheat, as it were, from among many tares; and who read and embrace only what agrees with the analogy of faith and with Holy Scripture.
 
-Lest I seem rashly to attribute to holy men something I have dreamed up, I shall establish the truth of what I say from their own testimonies.
+Lest I seem rashly to attribute this to the holy men of God, I shall make it plain from a few of their own sayings.
 
 Tertullian, who lived close to the apostles’ times, speaks thus in his book *On the Prescription of Heretics*:
 
@@ -38,11 +89,11 @@ Tertullian, who lived close to the apostles’ times, speaks thus in his book *O
 
 Irenaeus, book 2, chapter 49, speaks to the same effect in these words:[^ded-3]
 
-> To adhere to the divine Scriptures, which are certain and undoubted truth, is to build one’s house upon a firm and strong rock. But to abandon these and rely upon any other doctrines whatsoever is to build upon uncertain, loose sand, from which its overthrow is easy, and upon straw.
+> To adhere to the divine Scriptures, which are certain and undoubted truth, is to build one’s house upon a firm and strong rock. But to abandon this and rely upon any other doctrines whatsoever is to build toward the certain ruin of loose sand, from which overthrow is easy.
 
 Origen, in *Homily 7 on Ezekiel*, affirms the same, saying:
 
-> We must imitate no one; and if we wish to imitate anyone, Christ Jesus has been set before us for imitation. The deeds of the apostles and prophets are described to us, and we learn them from the sacred books. That example is firm, that purpose steadfast: whoever follows it may enter securely.
+> We must imitate no one; and if we wish to imitate anyone, Christ Jesus has been set before us for imitation. The deeds of the apostles and prophets are described to us, and we learn them from the sacred books. That example is firm, that purpose steadfast: whoever desires to follow it will enter securely.
 
 Jerome testifies that he himself read the writings of the ancients with such judgment, in these words in his letter to Minerius:[^ded-4]
 
@@ -58,7 +109,7 @@ Augustine, writing to Vincentius, acknowledges his own errors and says:
 
 And he adds these words:
 
-> Indeed, I am preparing a book of *Retractations*, so that readers may learn that I myself am not pleased with everything I have written.
+> For this reason I have made a book of *Retractations*, so that readers may learn that not all my own writings have pleased me.
 
 In Letter 112 he teaches how even writings of this kind must be distinguished from the authority of Scripture, and speaks thus:[^ded-5]
 
@@ -78,23 +129,23 @@ In the preface to book 3 *On the Trinity*, he does not wish his own writings to 
 
 In the same place he also adds these words:
 
-> Do not yield to my writings as to the canonical Scriptures; but in those Scriptures, when you find something you did not believe, believe it without hesitation. In my writings, however, do not hold as certain something you did not previously hold as certain, unless you understand it.
+> Do not yield to my writings as to the canonical Scriptures; but in those Scriptures, when you find something you did not believe, believe it without hesitation. In my writings, however, do not hold as certain something you did not previously hold as certain, unless you understand it to be certain.[^ded-10]
 
 In his book against Petilian, chapter 10, he freely affirms that we must not agree even with catholic bishops if they are perhaps mistaken and think something contrary to the canonical Scriptures of God.[^ded-6]
 
 In Letter 48 he gravely rebukes Vincentius the Donatist for fighting against the manifest Word of God with the writings of bishops, saying:[^ded-5]
 
-> Do not, brother, against divine testimonies so numerous, so clear, and so undoubted, wish to gather calumnies from the writings of bishops, whether ours, or Hilary’s, or Cyprian’s and Agrippinus’s, written before the party of Donatus separated itself from unity. First, this kind of writing must be distinguished from the authority of the canon. For they are not read as though testimony were brought forward from them in such a way that one were not permitted to think otherwise, if they perhaps thought otherwise than the truth requires. For we are among those who do not reject what was spoken by the apostle: “Let us therefore, as many as be perfect, be thus minded: and if in any thing ye be otherwise minded, God shall reveal even this unto you.”[^ded-7]
+> Do not, brother, against divine testimonies so numerous, so clear, and so undoubted, wish to gather calumnies from the writings of bishops, whether ours, or Hilary’s, or Cyprian’s and Agrippinus’s, written before the party of Donatus separated itself from unity. First, this kind of writing must be distinguished from the authority of the canon. For they are not read as though testimony were brought forward from them in such a way that one were not permitted to think otherwise, if they perhaps thought otherwise than the truth requires. For we are of that number who do not disdain to receive as addressed to ourselves also what was spoken by the apostle: “And if in any thing ye be otherwise minded, God shall reveal even this unto you.”[^ded-7]
 
-But lest I become too troublesome to the reader through the multitude of testimonies, I shall add no more. From these it is sufficiently clear that the orthodox Fathers, those salutary instruments of God in the Church, most earnestly require their readers to read their writings with a sound judgment concerning those writings and the Word of God. Yet this gift is no less bestowed by God than the ability to bring forth excellent works and examples worthy of lasting remembrance. Let others judge whether I myself have accomplished this same thing with sufficient success in these collections of mine.
+But lest I become too troublesome to the reader through the multitude of testimonies, I shall add no more. For from these it is sufficiently plain that the orthodox Fathers, those salutary instruments of the Church of God, most earnestly require their readers to read their writings with sound judgment of the spirit and Word of God. But both ancient and recent examples show that God has not granted everyone the ability to accomplish this. Whether I too have accomplished it with sufficient success in these collections of mine, let others judge.
 
 <!-- source: BNBBAAAAcAAJ, PP7 -->
 
-But since that saying of Euripides is true—“For one who does much, it is reasonable also to err often”[^ded-8]—I hope that anyone who has made trial of this endeavour will approve what I have achieved, however modestly, in reading the Fathers.
+But since, according to that saying of Euripides, “Good and evil could not exist apart, but there is a certain mingling,”[^ded-8] I hope that good and devout men will approve by their judgment that I have accomplished this, even if only moderately, in reading the Fathers.
 
-I know also that there will be no lack of Thersites to assail me. Not everything pleases everyone, and, according to Homer, “One man takes delight in one thing, another in another.”[^ded-8] That saying of Aristophanes is also well known: “For owls are judges of the nightingale’s song.”[^ded-8]
+I know also that there will be no lack of Thersites to assail me. Not everything pleases everyone, and, according to Homer, “For one man delights in one kind of work, another in another.”[^ded-8] That saying of Aristophanes is also well known: “But there is no remedy for a slanderer’s bite.”[^ded-8]
 
-But to have pleased you, most illustrious and most devout Prince Elector, and other good and praiseworthy men, with this labour of mine, I shall count as the highest praise. I entreat God the Father of our Lord Jesus Christ to preserve, protect, and govern Your Electoral Highness, that you may live and prosper into an excellent and most happy old age, and long remain among us and for the Church of God. May the peace of Christ preserve your conscience in sure confidence in heavenly grace. Amen.
+But to have pleased you, most illustrious and most devout Prince Elector, and other good and praiseworthy men, with this labour of mine, I shall count as the highest praise. I entreat God the Father of our Lord Jesus Christ to preserve, protect, and govern Your Electoral Highness, that you may live and prosper well and most happily to the years of Nestor, and long remain among us and for the Church of God. May the peace of Christ preserve your conscience in the hope of heavenly grace. Amen.
 
 Given in Your Electoral Highness’s town of Frankfurt an der Oder, on the eve of the Three Kings, in the year of Christ 1563.[^ded-9]
 
@@ -102,11 +153,317 @@ Most devoted to Your Illustrious Electoral Highness,
 
 Andreas Musculus, Doctor.
 
+# Catalogue of Authors
+
+<!-- source: BNBBAAAAcAAJ, PP8 -->
+
+*From whom we have drawn the collected sayings.*[^catalogue-dates]
+
+Irenaeus, a hearer of Polycarp the martyr, lived under Marcus Antonius, in the year 175.
+
+Tertullian flourished in the times of Severus, in the year 200.
+
+Justin the philosopher was crowned with martyrdom under Antoninus Pius, 140.
+
+Ignatius the martyr was thrown to the beasts in the year 112.
+
+Athenagoras.
+
+Origen was distinguished under Valerian and Gallienus, 261.
+
+Cyprian suffered under Valerian, 249.
+
+Lactantius lived under Constantine the Great, 320.
+
+Eusebius was renowned under Constantine the Great, 320.
+
+Hilary died under Valentinian, 371.
+
+Gregory Nazianzen, under Valentinus and Valens, 325.
+
+Gregory the Great, under Theodosius, 591.
+
+Basil taught under Valentinus and Valens, 325.
+
+Jerome exchanged life for death under Honorius and Theodosius, 422, in the ninety-ninth year of his age.
+
+Ambrose governed the Church of Milan under Theodosius, 380.
+
+Augustine died during the siege of Hippo, in the year 430, in the seventy-sixth year of his age.
+
+Chrysostom ended his life in exile in Pontus under Arcadius and Honorius, 411.
+
+Epiphanius wrote under Valens and Gratian, 383.
+
+Cyril was distinguished under Theodosius the Younger, 422.
+
+Fulgentius wrote under Thrasamund, king of the Vandals, under Anastasius, 500.
+
+Bede died under the emperor Leo, 732.
+
+Bernard lived under Conrad III, 1140.
+
+Thomas Aquinas flourished in the Church under Arnolphus, 1274.
+
+Maxentius lived under Theodoric and Anastasius, 500.
+
+John Damascene, under the emperor Leo, 726.
+
+Pope Leo, under Henry IV, 1050.
+
+Councils.
+
+The Ordinary Gloss.
+
+<!-- PP8 catchword DE DEO leads to PA1; not an extra catalogue entry. -->
+
+# Locus I. Of God
+
+<!-- source: BNBBAAAAcAAJ, PA1; printed folio 1 recto -->
+
+*De Deo*
+
+I. What God is.
+
+II. God is everywhere, hearing and seeing all things.
+
+III. God is merciful, clement, patient, kind, and longsuffering.
+
+IIII. God is wonderful, unsearchable, incomprehensible, mighty and true in all his counsels, deeds, and works.
+
+V. God takes care of human affairs; he sustains, nourishes, and preserves all things.
+
+## I. God
+
+**Exodus 3.** “They shall say to me, What is his name? what shall I say unto them? And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you.”[^i-exodus]
+
+**Isaiah 41.** “I the LORD, the first, and with the last; I am he.”
+
+**Isaiah 42.** “I am the LORD: that is my name: and my glory will I not give to another.”
+
+**Isaiah 43.** “Ye are my witnesses, saith the LORD, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me. I, even I, am the LORD; and beside me there is no saviour. I have declared, and have saved, and I have shewed, when there was no strange god among you.”
+
+**Isaiah 44.** “I am the first, and I am the last; and beside me there is no God.”
+
+**Isaiah 45.** “I am the LORD, and there is none else”; “I form the light, and create darkness: I make peace, and create evil.”
+
+**Malachi 3.** “For I am the LORD, I change not.”
+
+**Revelation 1.** “I am Alpha and Omega, the beginning and the ending, saith the Lord, which is, and which was, and which is to come, the Almighty.”[^i-catena-1]
+
+## Question I. What Is God?
+
+*Answer.*
+
+### Hilary, On the Unity of the Father and the Son
+
+*Margin: What God is, so far as it can be said.*
+
+Finally, according to our capacity, according to our strength, according to our faith, let us contemplate what God is, and see whether anything can be compared with him. Assuredly God is such that, even when he is spoken of, he cannot be spoken; when he is estimated, he cannot be estimated; when he is compared, he cannot be compared; when he is defined, he grows beyond his very definition. He covers heaven with his hand and encloses the whole world in his fist.
+
+<!-- source: BNBBAAAAcAAJ, PA1-IA1; printed folio 1 verso; sentence continues -->
+
+All things are ignorant of him in his entirety, yet know him by fearing him, and serve his name and power. The world bears witness to him by the very momentary alternation of the elements succeeding one another.[^i-hilary-unity]
+
+### Augustine, On the Knowledge of True Life, Chapter 3
+
+*Margin: What God is cannot be expressed or comprehended in thought.*
+
+We must therefore know that God cannot properly be expressed in any words or comprehended in any thought. For how could he be proclaimed immeasurable and incomprehensible if he were enclosed within human speech or meditation? But now it is plain how wonderful he is, since he is inexpressible to all tongues and unthinkable to all hearts. For dialectic, mighty in disputation and powerfully defining every doubtful thing, sifting and dissecting all writings and bringing all human wisdom to nothing, when it directs its gaze toward the Godhead, is beaten back by the light of such majesty. Trembling, it draws back its frightened head, and, fleeing into the hiding places of worldly wisdom, conceals itself; the connections of its syllogisms dissolved, it falls foolishly silent. Indeed, all things conceived in the human heart under the ten categories are expressed by name and word. But reason clearly proves that none of these properly belongs to God.[^i-true-life]
+
+### In the Same Work, Chapter 7
+
+*Margin: An enigmatic definition of God.*
+
+Furthermore, just as the supreme Spirit cannot properly be conceived by any understanding, so he cannot properly be defined or delimited by any definition. But because the intellectual mind longs to know him in some fashion, let this enigmatic definition suffice for it in the meantime: God is a spirit, an invisible essence, incomprehensible to every creature, possessing essentially and simultaneously all life, all wisdom, all eternity; himself being life itself, wisdom itself, truth itself, righteousness itself, eternity itself, containing every creature within himself as a point.
+
+### Augustine, Questions on the Old and New Testaments, Question 1
+
+*Margin: What God is is explained and declared in some measure.*
+
+God is that which no opinion reaches; for he is more than anything that can be spoken or thought. Yet let us say something which, although inadequate, may nevertheless in some respect accord with those things which seem worthy of God. For each nature forms its conception of God according to its own capacity, so that, as far as one nature differs from another, so far does one judgment differ from another in judging what God is. For since he is above all things, he must necessarily surpass the minds of all. For men, so far as they can extend the gaze of their mind, behold what God is by opinion, not by definition. But it is not doubtful that the angels, who are higher than men, perceive somewhat more concerning God; the archangels still more concerning him. The cherubim and seraphim, who are said to be next to God in power, perceive greater things concerning God, yet do not fully comprehend what God is. For none knows the Father except the Son, nor does anyone know the Son except the Father. Therefore God, as he appears to men,
+
+<!-- source: BNBBAAAAcAAJ, PA2; printed folio 2 recto; sentence continues -->
+
+is a spirit simple in nature, inaccessible light, invisible, inestimable, infinite, perfect, needing nothing, eternal, immortal in every way, from whom all things received their beginning; to be revered, loved, feared; outside whom there is nothing—indeed, in whom are all things that are above and below, the highest and the lowest; almighty, holding all things; truly rich in all things, because there is nothing that is not his; good, just, merciful.[^i-questions-attribution]
+
+### Augustine, On True Innocence, Question 55
+
+*Margin: Whatever substance is not a creature is God.*
+
+Every substance which is not God is a creature, and that which is not a creature is God. There is therefore no difference in the Godhead of the Trinity, since that which is less than God is not God.[^i-innocence]
+
+### Ambrose, On the Faith, Book 1, Chapter 7
+
+*Margin: God is of a simple nature.*
+
+For God is of a simple nature, not a conjoined and composite one, to which nothing accrues; rather, he has in his nature only that which is divine. He fills all things, himself nowhere mingled; penetrates all things, himself nowhere to be penetrated; is wholly everywhere, and present at the same time in heaven, on earth, or in the uttermost part of the sea; incomprehensible to sight, inexplicable in deed, inestimable to sense; to be followed by faith, revered in religion.[^i-ambrose-faith]
+
+## II. God Is Everywhere, Hearing and Seeing All Things
+
+<!-- source: BNBBAAAAcAAJ, PA2, lower portion -->
+
+**1 Chronicles 28.** “For the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts.”
+
+**Psalm 33.** “The LORD looketh from heaven; he beholdeth all the sons of men. From the place of his habitation he looketh upon all the inhabitants of the earth. He fashioneth their hearts alike; he considereth all their works.”
+
+**Psalm 43.** “Shall not God search this out? for he knoweth the secrets of the heart.”
+
+**Psalm 43.** “He that planted the ear, shall he not hear? he that formed the eye, shall he not see? He that chastiseth the heathen, shall not he correct? he that teacheth man knowledge”; “The LORD knoweth the thoughts of man, that they are vanity.”
+
+**Psalm 94.** “He that planted the ear, shall he not hear? he that formed the eye, shall he not see?”
+
+**Psalm 131.** “Whither shall I go from thy spirit? or whither shall I flee from thy presence? If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there. If I take the wings of the morning, and dwell in the uttermost parts of the sea; even there shall thy hand lead me, and thy right hand shall hold me.”
+
+**Psalm 149.** See the whole psalm.[^ii-psalm-numbers]
+
+**Job 34.** “For his eyes are upon the ways of man, and he seeth all his goings. There is no darkness, nor shadow of death, where the workers of iniquity may hide themselves.”
+
+**Proverbs 14.** “The eyes of the LORD are in every place, beholding the evil and the good.”
+
+**Ecclesiasticus 39.** “The works of all flesh are before him, and nothing is hidden from his eyes.”
+
+**Ecclesiasticus 23.** “Surely the eyes of men are his fear; nor does he understand that the eyes of the Lord are infinitely more piercing than the sun, beholding all the ways of men and the very depth itself.”[^ii-sirach]
+
+**Isaiah 29.** “Woe unto them that seek deep to hide their counsel from the LORD, and their works are in the dark, and they say, Who seeth us? and who knoweth us?”
+
+<!-- source: BNBBAAAAcAAJ, PA2-IA1, opening catena -->
+
+**Jeremiah 16.** “For mine eyes are upon all their ways: they are not hid from my face, neither is their iniquity hid from mine eyes.”
+
+**Jeremiah 23.** “Am I a God at hand, saith the LORD, and not a God afar off? Can any hide himself in secret places that I shall not see him? saith the LORD. Do not I fill heaven and earth? saith the LORD.”
+
+**Hebrews 4.** “Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him.”[^ii-catena]
+
+## Question. Is God Everywhere, Hearing and Seeing All Things?
+
+*Answer.*
+
+### Hilary, On the Trinity, Book [numeral unclear][^ii-hilary-number]
+
+*Margin: God is in himself and from himself; containing all things, he is not contained.*
+
+But he himself is in himself, not receiving what he is from elsewhere, but being what he is from himself and containing it in himself. He is infinite, because he is not in anything, but all things are within him. He is always outside place, because he is not contained in place; always before time, because time is from him. When in thought thou supposest anything to be his utmost limit, thou shalt always find him there; for, though thou always pressest onward, there is always somewhere further for thee to press.
+
+### Hilary, On the Trinity, Book 3
+
+*Margin: God is not changeable, but is always what he is.*
+
+God, I suppose, is not changeable, nor does there ever befall him any defect, amendment, advancement, or loss; rather, what he is, he always is. For this is peculiar to God: that which he always is cannot at any time have it in its nature not to be.
+
+### Hilary, On the Trinity, Book 9
+
+*Margin: How God is said not to know something.*
+
+For in all things of which God speaks as having been ignorant, he indeed professes ignorance, yet is not held in ignorance. For, in respect of that which he does not know, there is no weakness of not knowing; rather, it is either a time for not speaking, or a dispensation for not acting.
+
+### Hilary, On Psalm 118
+
+*Margin: God is wholly everywhere.*
+
+“I am a God who draws near, and not a God afar off,” saith the Lord. God is not contained in bodily places, nor is the immensity of divine power confined by boundaries or spaces. He is present everywhere and wholly everywhere; he is nowhere in part, but is wholly in all things.[^ii-hilary-jeremiah]
+
+### In the Same Place
+
+*Margin: How God is everywhere is explained by a likeness.*
+
+“Do not I fill heaven and earth? saith the LORD.” Nothing is empty of God; nothing is without need of him. He is everywhere after the manner of the incorporeal soul, which, diffused through all the members, is absent from none of the several parts. Even if it has a certain private and royal seat in the whole body, it is nevertheless poured into the marrow, fingers, and limbs. Now if certain members of the body have become corrupt,
+
+<!-- source: BNBBAAAAcAAJ, PA3; sentence continues -->
+
+and amputation is necessary because those same members, dead through disease, no longer have their use, that which is rotten and perishable flesh is cut off without harm to the soul. For the soul of our body is itself mingled with the sound and whole members, and does not follow those same members when they have become rotten and must be cut off.
+
+These things are indeed applied superfluously to the divine nature as a comparison of likeness, because whatever is eternal is incomparable, and the exceptional character of the inviolable Godhead does not admit the form of a truth represented in a figure.[^ii-hilary-difficult] But an example of this kind is adapted to our understanding, so that by it, according to the authority of the heavenly sayings, we might understand the incorporeal and immeasurable God to be mingled with this bounded and bodily world, yet not to dwell in those who are corrupt and dead through their own works.
+
+### In the Same Place
+
+*Margin: How God is wholly everywhere is shown in the sun.*
+
+Moreover, since an understanding of divine and invisible things is still pursued through contemplation of bodily things and their natures, we see the sun remaining in a certain part of heaven according to its course; yet it certainly extends everywhere and is everywhere present. As great as it is throughout all things, so, wherever it is, it is poured forth in its fullness. But if it falls upon the closed windows of houses, its light is indeed at hand, but those things which are shut will themselves deny themselves its light. Therefore in all the works of our life we ought to be circumspect and open toward God: first, that he may deign to pour his light into our hearts, free and opened through innocence.
+
+### In the Same Place
+
+*Margin: We do all things in God’s bosom.*
+
+Then, that we may believe ourselves to live in the bosom of his Godhead, and that he is not absent when we are angry, when we strike, when we despise—sinning with greater insult against him within whom we do these things.
+
+### In the Same Place
+
+*Margin: God is nowhere absent.*
+
+“Lo, I am with you alway, even unto the end of the world.” For he is at hand, and when he is faithfully invoked, he is present by his nature. For he is spirit, penetrating and containing all things.
+
+### In the Same Place
+
+For he is not bodily as we are, so that, when he is present somewhere, he is absent elsewhere; rather, his power is present and extends itself wherever he is. Although, with his Spirit filling all things, he is in all things, yet he stands by the one who believes in him. For he will be present with three or two gathered in his name, and round about all his people from henceforth and even for ever.[^ii-hilary-allusions]
+
+### Ambrose, On the Faith, Book 1, Chapter 7
+
+<!-- source: BNBBAAAAcAAJ, PA3-IA1; extract starts at foot of PA3 -->
+
+*Margin: How God is wholly everywhere.*
+
+For God is of a simple nature, not a conjoined and composite one, to which nothing accrues; rather, he has in his nature only that which is divine. He fills all things, himself nowhere mingled; penetrates all things, himself nowhere to be penetrated; is wholly everywhere, and present at the same time in heaven, on earth, or in the uttermost part of the sea; incomprehensible to sight, inexplicable in deed, inestimable to sense; to be followed by faith, revered in religion.[^ii-ambrose-repeat]
+
+### Augustine, On the Presence of God, Chapter 8
+
+*Margin: How God is wholly in the whole.*
+
+God is so diffused through all things that he is not a quality of the world, but the substance that creates the world, governing it without labour and containing it without burden. Yet he is not diffused through the spaces of places as though by bulk, so that half of him should be in half the body of the world, and the other half in the other half, and thus the whole throughout the whole. Rather, he is whole in heaven alone, and whole on earth alone, and whole in heaven and on earth; contained in no place, but whole everywhere in himself.
+
+### Augustine, On True Innocence, Chapter 81
+
+*Margin: God hears thoughts.*
+
+As our ears are toward our voices, so are God’s ears toward our thoughts.
+
+### Augustine, Confessions, Book 1, Chapter 3
+
+*Margin: God, containing all things, is not contained.*
+
+Do heaven and earth, then, contain thee, because thou fillest all things? Or dost thou fill them, and is there something remaining, because they do not contain thee? And where wilt thou pour back whatever remains of thee when heaven and earth have been filled? Or hast thou no need to be contained by anything, who containest all things? For the things which thou fillest, thou fillest by containing them.
+
+### Jerome, Letter 1
+
+*Margin: For God nothing is below or above.*
+
+But for God, who is everywhere and nowhere absent, what is below, or what is above?
+
+### Gregory, Morals, Book 1
+
+*Margin: God is within, outside, above, and below all things.*
+
+God remains within all things, himself outside all things, himself above all things, himself below all things. He is above by power, below by sustaining, outside by greatness, within by subtlety; governing above, containing below, surrounding outside, penetrating within.
+
+### Bernard, On Conversion, Chapter 16
+
+*Margin: The rays of God’s eyes are hindered by no bodily thing.*
+
+He who planted certainly hears, and he who formed the eye himself beholds. The substance of stones, which he himself created, does not obstruct the rays of that Sun; not even the wall of this body shuts out the gaze of truth. All things are naked to his eyes. He pierces more deeply than a two-edged sword; he not only sees but also discerns the very paths of thoughts and the marrow of the affections.
+
+<!-- source: BNBBAAAAcAAJ, PA4 -->
+
+### Bernard, On the Dedication of a Church, Sermon 5
+
+*Margin: God is present in one manner with the elect and in another with the ungodly.*
+
+He is therefore in every place, universally containing all things and ordering them all, yet in widely differing manners. Among evil men he is bestowing benefits and overlooking; among the elect, working and preserving; among those above, feeding and reclining; among those below, reproving and condemning. He makes his sun rise even upon the evil; but where there is meanwhile an overlooking of evil deeds, there is in a certain manner no truth. And so, if it may be said, he is among the ungodly in overlooking, among the righteous in truth, among the angels in blessedness, among those below in his fierceness. What I have said about fierceness sounds harsh to you; but I fear both wrath and fury. “O Lord, rebuke me not in thy fury,” etc. “Surely,” he says, “God is in this place.” For where he sends rain upon the just and unjust, he is Father, the Father of mercies, waiting for men to repent; where he condemns the obstinate, he is Judge, and it is dreadful to fall into the hands of the living God. Where he reclines, he is Bridegroom; and blessed is the soul which he has brought into his chamber.[^ii-bernard-language]
+
+### In the Same Work, Sermon 6
+
+*Margin: How God is present to creatures in differing manners.*
+
+God is in every place, universally containing all things and ordering them all, yet in widely differing manners. Among evil men he is bestowing benefits and overlooking; among upright men, working and preserving; among those above, feeding and reclining; among those below, reproving and condemning; among the ungodly he is in overlooking, among the righteous in truth, among the angels in blessedness, among those below in his fierceness.[^ii-references-open]
+
+<!-- RESUME: PA4 heading III, DEUS MISERICORS, CLEMENS, and its Scripture catena remain untranslated. -->
+
+
+
 # Notes
 
 [^ded-1]: Musculus combines classical literary patrons (Maecenas and Augustus) with the Homeric episode of Odysseus striking Thersites. The classical names and his comparison have been retained.
 
-[^ded-2]: This contrast is preserved from the Latin rather than harmonized with the preceding description of princes. The first draft renders *qui recte de Deo sentiunt* and the following plurals within the singular construction introduced by *uno*.
+[^ded-2]: The enlarged scan reads *Neque enim hoc sibi uno … contenti vivunt*: “For they do not live content with this one thing for themselves.” This concerns extending concern for religion to their subjects; it is not a disclaimer about speaking of only one prince.
 
 [^ded-3]: Musculus’s book and chapter reference is retained. The location in a modern edition and the exact boundaries of his extract remain to be checked.
 
@@ -116,8 +473,50 @@ Andreas Musculus, Doctor.
 
 [^ded-6]: The title and chapter number follow Musculus’s attribution. Verification against Augustine’s works remains outstanding.
 
-[^ded-7]: Philippians 3:15, KJV. Musculus’s Latin extract begins with the equivalent of “Whoever among us are perfect”; the quotation is conformed here to the programme’s KJV policy.
+[^ded-7]: Philippians 3:15, final clause only, KJV. The printed extract begins *Et si quid aliter sapitis*; the preceding “as many as be perfect” clause does not appear in Musculus’s quotation and has not been added.
 
-[^ded-8]: The Greek sayings are rendered in English. Their precise Greek readings and their attribution and location in editions of Euripides, Homer, and Aristophanes require verification before publication.
+[^ded-8]: The three Greek sayings have been compared with the enlarged source image. The Euripidean saying concerns the mingling of good and evil; compare Plutarch, *On Isis and Osiris* 45, which preserves a longer form. Homer is *Odyssey* 14.228 (Greek compared in the [Perseus text](https://atlas.perseus.tufts.edu/nodes/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.perseus-grc2%3A14.228/)). Aristophanes is *Wealth* (*Plutus*) 885; Musculus’s wording expressly includes “remedy” (*pharmakon*), supplied in interpretation in some editions. The precise early editions used by Musculus remain unidentified.
 
 [^ded-9]: The eve of Epiphany, 5 January 1563.
+
+[^title-scripture]: 1 Corinthians 3:10–11, KJV, beginning with “as a wise masterbuilder”; the source itself ends with “etc.”
+
+[^epigram-poets]: Naso is Ovid; Maro is Virgil. The English follows the source’s twenty-two verse lines without attempting its metre.
+
+[^catalogue-dates]: The chronology and ruler associations are translated as printed, including apparent historical errors (such as the dates 325 for Gregory Nazianzen and Basil). They are part of Musculus’s catalogue, not independently verified dates supplied by this edition. “Valentinus” renders the printed *Valentino*, distinct from *Valentiniano* in Hilary’s entry.
+
+[^i-exodus]: Exodus 3:13–14, beginning within verse 13. The source has “the Lord said” and, in the final clause, “He who is hath sent me”; the KJV has “God said” and “I AM hath sent me.” The latter Latin wording (*qui est*) is relevant to the question of what God is.
+
+[^i-catena-1]: The quotations correspond respectively to Isaiah 41:4; 42:8 (partial); 43:10–12 (through “among you”); 44:6 (partial); 45:5 and 7 (partial); Malachi 3:6 (partial); Revelation 1:8. Source chapter references are preserved. Isaiah 41 has “I am the first and the last” in Musculus’s Latin; Revelation has “the Lord God,” where the KJV has “the Lord.” The Isaiah 45 entry joins separated clauses, marked here by separate quotation marks. The quoted ranges were compared with the repository’s KJV text.
+
+[^i-hilary-unity]: Musculus’s attribution and title are retained. A close Latin parallel occurs in *De fide orthodoxa contra Arianos* 6, printed among works associated with Ambrose in PL 17, col. 560 ([Latin text](https://catholiclibrary.org/library/view?chunk.id=00003305&docId=Fathers-OR%2FPL.017.html)). Its wording and sentence arrangement differ in places. This locates a parallel; it does not authenticate Hilary’s authorship or identify Musculus’s intermediary edition.
+
+[^i-true-life]: This work circulated under Augustine’s name but is assigned to Honorius Augustodunensis in the [IRHT FAMA catalogue](https://bibale.irht.cnrs.fr/FAMA.php/39227); see also the [Glasgow incunable record](https://www.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/a122/). Both chapter references and Musculus’s attribution are preserved. The quoted portions of chapters 3 and 7 were compared with the [PL 40 Latin transcription](https://la.wikisource.org/wiki/De_cognitione_verae_vitae). In chapter 7 Musculus adds “defined or” before “delimited” and reads *idem* (“himself”) where that text has *vel* (“or”). Both readings are retained. “Categories” renders the technical *praedicamenta*.
+
+[^i-questions-attribution]: The attribution is that of Musculus’s heading. Authorship and the exact Latin textual tradition of this collection require verification. The statement about the Father’s and Son’s mutual knowledge is preserved in its source order and abbreviated form; compare Matthew 11:27. It is not expanded into a complete biblical verse.
+
+[^i-innocence]: Title and question number are retained from the print. The full extract corresponds to Prosper of Aquitaine’s *Book of Sentences Drawn from the Works of Saint Augustine*, sentence 55, compared in the [Latin transcription of CCSL 68A](https://www.tha.de/~harsch/Chronologia/Lspost05/Prosper/pro_sent.html). The title “True Innocence” reflects the collection’s opening words. Musculus’s attribution and number remain in the heading; the precise edition he used is not established.
+
+[^i-ambrose-faith]: Musculus’s book and chapter are retained; external collation is pending. The print reads *factu ininterpretabilis*, rendered “inexplicable in deed”; it has not been silently changed to *fatu*, “in speech.”
+
+[^ded-10]: The print repeats *in illis* (“in those”) in the second clause, where the contrast requires Augustine’s own writings. The translation makes the intended referent explicit. The printed wording is retained here for transparency; exact external collation remains pending.
+
+[^ii-psalm-numbers]: Musculus’s printed numbers are retained. The first Psalm 43 extract corresponds to KJV Psalm 44:21. The second, also printed 43, is Psalm 94:9–11, with the final question of verse 10 absent from the source; verse 9 is then repeated under the printed heading Psalm 94. The extract headed Psalm 131 corresponds to KJV Psalm 139:7–10. The bare reference to Psalm 149 is retained without conjecturally substituting another psalm. Such irregularities must not be mistaken for additional quoted texts or silently corrected references.
+
+[^ii-sirach]: These two extracts are translated from Musculus’s Latin according to the house treatment of the Apocrypha. The second includes his “infinitely more piercing” wording rather than the familiar “ten thousand times brighter” form. Precise verse identification and comparison with the source edition remain pending.
+
+[^ii-catena]: The remaining quotations correspond to 1 Chronicles 28:9 (partial), Psalm 33:13–15, Job 34:21–22, Proverbs 15:3 (printed 14), Isaiah 29:15, Jeremiah 16:17 and 23:23–24, and Hebrews 4:13 (ending before “with whom we have to do”). KJV wording was compared with the local text. The Latin Proverbs entry puts “good” before “evil,” whereas KJV reverses that order.
+
+[^ii-hilary-number]: The small printed book numeral is unclear in the acquired image; it has not been silently inferred from a later edition. The passage is located in *On the Trinity* II.6 ([Latin text](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/2)). Musculus reads *Caeterum ipse in se est*, *continens*, and *Cum sensu*, where that text has *Caeterum ejus esse in sese est*, *obtinens*, and *Curre sensu*. The printed numeral still requires confirmation; the body follows Musculus’s wording. The question itself is unnumbered in its heading; its placement under section II is preserved without supplying a printed “II” that is not there.
+
+[^ii-hilary-jeremiah]: The first sentence is translated as Hilary’s extract gives it, retaining its affirmative “I am … not,” rather than silently substituting the interrogative form of Jeremiah 23:23. The following paragraph quotes Jeremiah 23:24.
+
+[^ii-hilary-difficult]: The source appears to read *superfluè divinae naturae* and *invitiabilis divinitatis excepta*. The latter expression is syntactically difficult; “the exceptional character of the inviolable Godhead” is provisional. A parallel occurs in Hilary’s exposition of Psalm 118, at the section headed “God, though everywhere, is not in the vicious,” in the [electronic Latin text of the Psalm commentary](https://www.documentacatholicaomnia.eu/02m/0315-0367%2C_Hilarius_Pictaviensis%2C_Tractatus_Super_Psalmos%2C_MLT.pdf); the electronic text has *exceptio* and a different adjective. The exact print readings and textual relationship require further collation before this clause can be treated as settled.
+
+[^ii-hilary-allusions]: Matthew 28:20 is quoted in KJV form above. The final paragraph alludes to Matthew 18:20 and Psalm 125:2; Musculus’s order “three or two” and the excerpt’s paraphrased form are retained.
+
+[^ii-ambrose-repeat]: This repeats the Ambrose extract already given under Question I and is retained in full. Here the print ends with *eligione*, apparently lacking the initial *r* of *religione*, which appears in the earlier occurrence. The translation supplies the evident word “religion”; *factu* is retained as in the first occurrence.
+
+[^ii-bernard-language]: The Latin deliberately distinguishes *feritas*, *ira*, and *furor* (“fierceness,” “wrath,” and “fury”). The Psalm allusion is translated with “fury” to preserve this verbal argument rather than replacing it with KJV “anger” or “hot displeasure”; compare Psalms 6:1 and 38:1. The paragraph also alludes to Matthew 5:45, Genesis 28:16, Hebrews 10:31, and Song of Songs 1:4. Exact sermon location and wording in an external edition remain pending.
+
+[^ii-references-open]: The source repeats part of the preceding extract with a different sermon number and with “upright” in place of “elect”; both occurrences are retained. The Question II Hilary, Ambrose, Augustine, Jerome, Gregory, and Bernard extracts have been translated against Musculus’s scans, but their full external-edition collation remains outstanding. Historical titles and numbers are preserved; this is not an assertion of verified authorship for every heading.

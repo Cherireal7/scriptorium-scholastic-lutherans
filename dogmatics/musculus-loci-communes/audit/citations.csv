@@ -1,0 +1,18 @@
+id,location,status,finding,next_action
+B01,PP1,checked,1 Corinthians 3:10-11 excerpt compared with local KJV,none
+B02,PP6,checked,Philippians 3:15 final clause only; extraneous first half removed,none
+B03,PA1,checked,Exodus 3:13-14 and Isaiah 41/42/43/44/45 and Malachi 3 and Revelation 1 excerpts compared; differences noted,none
+C01,PP7,located,Homer Odyssey 14.228 Greek Perseus,Exact early intermediary not established
+C02,PP7,located,Euripidean maxim in Plutarch Isis and Osiris 45,Check critical fragment identification if consequential
+C03,PP7,located,Aristophanes Plutus 885; remedy explicit in Musculus,Exact early intermediary not established
+P01,PA1 to PA1-IA1,parallel compared,Hilary heading parallels De fide orthodoxa contra Arianos 6 PL17 col560,Authorship and intermediary unresolved
+P02,PA1-IA1,Latin compared,Chapters3/7 PL40 transcription compared; definiri vel and idem variants retained; Honorius attribution noted,Exact early intermediary unresolved
+P03,PA1-IA1 to PA2,open,Questions Old and New Testaments 1,Compare Ambrosiaster CSEL50 text and establish attribution
+P04,PA2,Latin compared,Full extract matches Prosper Sentences55 in CCSL68A transcription,Exact early intermediary unresolved
+P05,PA2,open,Ambrose De fide I7; print factu not silently corrected,Compare external Latin
+P06,PP5 to PP6,open,Dedication patristic extracts; printed chapter/letter numbers retained,Locate modern numbers and check consequential divergences
+H01,PP8,disclosed,Chronology and ruler associations are source claims,Do not represent as verified historical dates
+B04,PA2 lower to PA2-IA1,checked,SectionII biblical catena compared to KJV; printed wrong Psalm and Proverbs references disclosed,Two Sirach passages require verse collation
+P07,PA2-IA1,Latin compared,Hilary De TrinitateII6 opening identified; Musculus variants retained,Confirm printed heading numeral
+P08,PA3,unresolved,Hilary Psalm118 difficult superflue and invitiabilis-excepta clause,Compare clearer print and external witness
+P09,PA2-IA1 to PA4,open,Remaining QuestionII patristic extracts translated from scan including repeated passages,Selective consequential external collation
