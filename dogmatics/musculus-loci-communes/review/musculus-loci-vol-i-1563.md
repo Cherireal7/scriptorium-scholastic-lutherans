@@ -1714,7 +1714,83 @@ But if we wish to consider more attentively, we shall see plainly that in create
 
 Certainly the Father is not in the Son, or the Son in the Father, in the manner in which God is said to be in some holy man, and any holy man in God. For the Son is in the Father through the equality of one and the same substance, and through the inseparable abiding of one in the other because of identity of nature. But man is in God only through participation in grace, a certain relation, and a gracious indwelling. Therefore a holy man can indeed say, “God is in me”; but he will never be able to say, “I and God are one.”[^ii-q9-cyril12]
 
-<!-- RESUME: PA20-IA1 bottom, Locus II Question IX, Cyril Thesaurus Book1 Chapter7, beginning Quomodo autem indivisibiliter et absque passione filius ex patre (continues PA21), remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA20-IA1, bottom; continues PA21 -->
+
+### Cyril, Thesaurus, Book 1, Chapter 7
+
+*Margin: How the Son goes forth from the Father indivisibly and without suffering is declared by likenesses.*
+
+How the Son goes forth from the Father indivisibly and without suffering we can apprehend through likenesses. For just as the word which we use goes forth from the mind—for it is the same as that word which is turned over in the heart, although it appears to be that word insofar as it is sent forth through the mouth, as from the depths into the light—just as, I say, the word which we use, and which is in the heart even if we are silent, is in the mind and goes forth from the mind: so also the Son of God, going forth indivisibly from the Father, is his express image and likeness. For he is his Word in his own hypostasis: a living Word, I say, from the living Father. Hence, because of this likeness of our word to the divine Word, the name “Word” is very often attributed in Scripture to the Son of God himself.[^ii-q9-cyril-thes1]
+
+<!-- source: BNBBAAAAcAAJ, PA21 -->
+
+### Cyril, Thesaurus, Book 3, Chapter 1
+
+*Margin: How the Son is in the Father, and how all things said of the Father are said of the Son, and conversely.*
+
+For just as no one will say that the sun’s brightness is a light born other than the sun itself, nor believe that it is called light through participation or some relation, but because it flows from the sun itself by nature; and thus he will perceive by reason that these are two lights, yet will not deny that they are one by nature: so, although Father and Son are found in a duality of persons, nevertheless no one will say that the Father is something other than the Son as concerns Godhead and identity of essence. And just as the sun is in its brightness, and the sun’s brightness in the sun, so also the Father is in the Son, and the Son in the Father: two in the number of persons, one in identity of nature. Therefore, if anyone diligently searches Scripture, he will find that all things said of the Father are said of the Son, and all things said of the Son are said of the Father, except this alone, that one is Father and the other Son. The Father is God, and the Word is God; the Father is almighty, and the Son also almighty.
+
+### Ambrose, On the Faith, Book 4, Chapter 4
+
+*Margin: The generation of the Son from the Father is declared by a likeness taken from the sun.*
+
+Light indeed begets brightness; nor can it be conceived that brightness is later than light, or light earlier than brightness, because where light is, brightness also is, and where brightness is, light also is. Therefore neither can light be without brightness, nor brightness without light, because light is in brightness and brightness in light. Hence also the Apostle calls the Son the brightness of the Father’s glory, because the Son is the brightness of the Father’s light: coeternal because of the eternity of power, inseparable because of the unity of radiance. Therefore, if we cannot comprehend and separate these temporal and airy things which we see, can we comprehend God, whom we do not see, who is above every creature, in the very secret of his generation? Can we separate him from the Son by time, when all time is the Son’s work?[^ii-q9-ambrose]
+
+### Jerome, On Rufinus’s Creed
+
+*Margin: The generation of the Son from the Father is not to be investigated too curiously; rather, we must first ascend from visible things to invisible.*
+
+But how God the Father begot the Son I would not have thee examine, nor intrude too curiously into the depth of the secret, lest perhaps, while thou searchest too persistently into the splendor of inaccessible light, thou lose even that slight sight which has been granted to mortals by the divine gift. Or, if thou thinkest that every kind of inquiry must be employed in this matter, first set before thyself the things that belong to us; and if thou art able to explain these in due order, then hasten from earthly things to heavenly, and from visible things to invisible.
+
+<!-- source: BNBBAAAAcAAJ, PA21-IA1; extract continues -->
+
+Explain first, if thou canst, how the mind within thee begets a word, and what is the spirit of memory in it; how these, though different in their realities and acts, are nevertheless one in substance or nature, and though they proceed from the mind, are yet never separated from it. And if these things, although they are present in us and in the substance of our soul, nevertheless seem as hidden from us as they are invisible to bodily sight, let us inquire concerning more manifest things.
+
+How does a fountain beget a river from itself? By what spirit is it borne swiftly into a stream? How is it that, although river and fountain are one and inseparable, nevertheless the river cannot be understood or called a fountain, nor the fountain a river; and yet he who sees the river sees also the fountain? Exercise thyself first in explaining these things, and examine, if thou canst, what lies at hand; and then thou wilt come to things higher than these.[^ii-q9-rufinus]
+
+### In the Same Place
+
+*Margin: God the Father must be believed to be the Father of his Son our Lord, not subjected to investigation, because it is not lawful for a servant to dispute concerning his Lord’s birth.*
+
+Nor think that I would persuade thee to ascend straightway from earth above the heavens. Rather, if it please thee, I will first lead thee to that firmament which is seen with the eyes; and there, if thou canst, examine the nature of this visible light: how that heavenly fire begets from itself the brightness of light, how it also produces heat, and how, though they are three in reality, they are nevertheless one in substance. But even if thou canst investigate each of these things, know that the mystery of divine generation is still so much more different and exalted as the Creator is more powerful than creatures, the craftsman more excellent than his work, and he who always is more noble than that which began to be from nothing. Therefore God must be believed to be the Father of his only Son our Lord, not subjected to investigation. For it is not lawful for a servant to dispute concerning his Lord’s birth.[^ii-q9-rufinus2]
+
+### Gregory Nazianzen, Oration
+
+*Margin: The mystery of the Trinity must be embraced, not searched out by reason.*
+
+It suffices me to hear that he is Son, that he is from the Father, and that this one is Father and that one Son; and I search nothing in these matters curiously, lest in expressions which utterly surpass all human utterance there happen to me what happens to sight when it is directed into the sun’s rays. For the more and the more carefully anyone wishes to see, the more his sense is injured; and while he seeks to discern too much, he is deprived even of that which is more, since the thing which ought to be seen far surpasses even sight, if thou wishest to see it wholly and not in such a manner as it is safe to discern. Thou hearest of generation; but how it occurs, do not inquire too curiously. Thou hearest that the Spirit proceeds from the Father; but how this comes to pass, do not investigate too anxiously.[^ii-q9-gregory-orat]
+
+### In the Same Place
+
+*Margin: The Trinity of unity, and the sending of the Son and Spirit from the Father, are explained by a likeness taken from rays of light.*
+
+Thus also certain rays of the Father are, as it were, sent down upon us: namely, radiant Jesus and the Holy Spirit. For just as the rays of light have among themselves a relation indivisible according to nature, and are neither separated from the light nor cut off from one another, and send the grace of light even to us:
+
+<!-- source: BNBBAAAAcAAJ, PA22; extract continues -->
+
+in the same manner also our Savior and the Holy Spirit, the Father’s twofold ray, supply the light of truth even to us and communicate the things of the Father. And just as when a nectar-like liquid, springing abundantly from some fountain of waters, shows its abundance by its outpouring, and thence by a perpetual descent is divided into two streams, retaining from the beginning a single power from the one source of the fountain, yet is formed in a twofold appearance of streams, nevertheless that stream is divided without injury to its essence. For that flow is distinguished only by the position of the rivers, but retains one and the same quality of liquid, even if each stream, as has been said, seems to stand far apart and to be far removed from the fountain. For it has a beginning common with its mother through the continuity of the fountain.
+
+Similarly also God, the source of all good things, that minister of truth and Father of the Savior, the first cause of life and plant of immortality, the fountain of everlasting life, has sent down to us a certain twofold grace of the Son and the Holy Spirit, perceptible to the understanding. Yet he himself has therefore suffered no injury in essence. For he has sustained no diminution because of their being sent down to us and coming even to us. Nor have they therefore undergone any separation from the Father. For, as we said at the beginning, the nature of higher things is indivisible.[^ii-q9-rays]
+
+### Gregory Nazianzen, On Theology, Book 4
+
+*Margin: When the Father was, when the Son was begotten, when the Spirit proceeded.*
+
+If thou continuest to ask when the Father was, I shall reply that he never was not, so that the Son and the Holy Spirit also are thus eternal. Again, if thou askest when the Son was begotten, I answer: when the Father was not begotten. If thou askest when the Spirit proceeded, I shall say: when the Son did not proceed. Rather, we say that his generation is inexplicable in words and place it outside every measure of time.[^ii-q9-gregory-time]
+
+### Augustine, On Free Choice, Book 1, Chapter 2
+
+*Margin: The Son begotten, not created.*
+
+Hence it follows that he created all things from nothing, but from himself he did not create, but begot, that which was equal to himself, whom we have called the only Son of God. When we attempt to express him more plainly, we name him the power of God and the wisdom of God, through whom he made all things that were made from nothing.
+
+### Ignatius the Martyr, Epistle 3
+
+*Margin: Logos signifies not a voice, but a begotten substance.*
+
+For because they lived according to Christ, the most holy prophets suffered persecution, when they were inspired by grace to disclose fuller knowledge to unbelievers: that there was one God, Lord and governor of all things, who willed to reveal himself through Jesus Christ his Son, the Logos, the Word existing not from a voice, but from the substance of God. For it signifies not a compounded sound of speech, but a begotten substance of divine operation, who restores all things to him by whom he was sent, having brought them into peace and reconciliation with the Father.[^ii-q9-ignatius]
+
+<!-- RESUME: PA22-IA1, Locus II Question X, remains untranslated. -->
 
 
 
@@ -1930,3 +2006,20 @@ Certainly the Father is not in the Son, or the Son in the Father, in the manner 
 [^ii-q9-cyril10]: PA20-IA1. The scriptural argument paraphrases Isaiah 66:9 in the Latin tradition; its first-person formulation about divine fruitfulness differs from the KJV’s “Shall I bring to the birth, and not cause to bring forth?” The excerpt’s wording is therefore translated directly, not replaced with the KJV. All the botanical comparisons and their stated application to the Son are preserved. The historical book/chapter division remains uncollated externally.
 
 [^ii-q9-cyril12]: PA20-IA1. The final “I and God are one” adapts John 10:30 within Cyril’s argument and is not presented as the literal wording of that verse. *Habitudo* is rendered “relation,” and *gratuita inhabitatio* “gracious indwelling.” The distinction between natural unity and participation in grace is retained.
+
+
+[^ii-q9-cyril-thes1]: PA20-IA1–PA21. *Hypostasis* is retained for the Word’s own personal subsistence. The difficult clause beginning *quamvis illud esse videatur* is rendered provisionally according to the visible wording; the relation between the inward and uttered word requires external Latin collation. No hypothetical Greek original has been substituted.
+
+[^ii-q9-ambrose]: PA21. The Apostle’s description refers to Hebrews 1:3, but the surrounding explanation is Ambrose’s prose rather than a continuous biblical quotation. The historical Book 4, Chapter 4 reference is retained; exact external section collation remains open.
+
+[^ii-q9-rufinus]: PA21–PA21-IA1. The printed heading is *Hieron. in symbolo Ruffini*. The passage is located in Rufinus’s *Commentary on the Apostles’ Creed*, section 4; compare [the transmitted commentary](https://www.newadvent.org/fathers/2711.htm). The historical heading remains in the text, while this note identifies the parallel rather than authenticating Jerome’s authorship. The independent English above follows Musculus’s Latin scan, including the fountain passage.
+
+[^ii-q9-rufinus2]: PA21-IA1. The continuation parallels Rufinus’s commentary, section 5, at the same linked source. *Vaporem* in the solar analogy is rendered “heat”; the printed text’s threefold comparison is preserved. The wording “his only Son our Lord” is not expanded beyond Musculus’s excerpt.
+
+[^ii-q9-gregory-orat]: PA21-IA1. The source’s *etiam illo, quod plus est, privatur* (“is deprived even of that which is more”) is unusual in this argument about overreaching sight. It is retained and flagged rather than silently changed to “what he already had.” No oration number is printed; exact external text collation remains open.
+
+[^ii-q9-rays]: PA21-IA1–PA22. The heading is only “In the same place,” following Gregory Nazianzen. The full rays-and-streams comparison is retained, including *immortalitatis planta* (“plant of immortality”) and the difficult *Principium … ad continuitatem fontis communem cum sua habet matre*. The latter is translated provisionally as sharing a beginning with its mother through the fountain’s continuity. The attribution and exact underlying text remain unresolved; this is scan comparison, not authentication of the heading.
+
+[^ii-q9-gregory-time]: PA22. The clauses “when the Father was not begotten” and “when the Son did not proceed” express contrasts of personal properties; they are not changed into dates. The source’s historical *On Theology*, Book 4 numbering is retained. Exact section collation remains open.
+
+[^ii-q9-ignatius]: PA22. The expanded wording about the Word as a begotten substance has a parallel in the longer recension of *To the Magnesians*, chapter 8; compare [the two recensions printed together](https://www.clerus.org/bibliaclerusonline/en/e4r.htm). Musculus’s “Epistle 3” heading is retained. His ending about restoring all things reconciled to the Father differs from the parallel translation’s ending about pleasing the sender; the printed Latin is translated directly, without silently harmonizing this consequential difference. Exact Latin intermediary identification remains open.

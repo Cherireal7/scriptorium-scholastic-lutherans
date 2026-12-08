@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–VIII (lower PA10 through upper PA20). Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA20-IA1 bottom, Locus II Question IX, Cyril, Thesaurus Book 1 Chapter 7, “Quomodo autem indivisibiliter et absque passione filius ex patre,” continuing on PA21.** Locus I and Locus II Questions I–VIII complete; Question IX first five extracts complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–IX (lower PA10 through PA22). Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA22-IA1, Locus II Question X, “IN CONFESSIONE UNITATIS ET TRINITATIS,” beginning Hilary On the Trinity Book 4.** Locus I and Locus II Questions I–IX complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -124,3 +124,7 @@ Questions VII–VIII translated against enlarged PA17-IA1 through PA20: seven an
 ## Tranche T12
 
 Question IX heading and first five extracts with five margins translated against PA20 and PA20-IA1. Resume before Cyril Thesaurus1.7, whose opening line is at the bottom of PA20-IA1. No partial extract counted as translated. Historical reference checks remain disclosed as open.
+
+## Tranche T13
+
+Completed Question IX with ten further extracts and ten margins, PA20-IA1 bottom through PA22. QIX total:15 extracts15 margins. Raw OCR checked against enlarged scans; missing/corrupt OCR on PA21 replaced from the image. Rufinus commentary4–5 parallel located for the Jerome heading; Ignatius Magnesians8 longer-recension parallel located, with consequential ending difference disclosed. Difficult Cyril and Gregory wording remains explicitly flagged.

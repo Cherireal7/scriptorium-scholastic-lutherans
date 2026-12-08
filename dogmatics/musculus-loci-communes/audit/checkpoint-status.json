@@ -1,7 +1,7 @@
 {
-  "master_sha256": "e61ed9c81dacf664975195ec74cee33f530e4bd94f1a2780a5010eb89bec4145",
-  "word_count_including_notes_and_anchors": 31465,
-  "footnote_definitions": 104,
+  "master_sha256": "8d4f2d84662bccb5f37672f39342170b39172d6bc5d192371036eb30f40500a4",
+  "word_count_including_notes_and_anchors": 33803,
+  "footnote_definitions": 112,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA20-IA1 bottom, Locus II Question IX, Cyril Thesaurus Book1 Chapter7, beginning Quomodo autem indivisibiliter et absque passione filius ex patre (continues PA21), remains untranslated."
+    "PA22-IA1, Locus II Question X, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
