@@ -2530,7 +2530,97 @@ For if this human and bodily word, sent into the ears of very many, is not divid
 
 Therefore this Virgin Mary is called the mother of this only-begotten God: worthy of the worthy, immaculate of the holy immaculate, one of the one, unique of the unique. For neither did another only-begotten come upon earth, nor did another virgin bear the only-begotten.[^iii-q3-origen]
 
-<!-- RESUME: PA32-IA1 lower, Locus III Question III, Hilary On the Trinity Book3 beginning Namque Dei filius est (continues PA33), remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA32-IA1 lower -->
+
+### Hilary, On the Trinity, Book 3
+
+*Margin: The Son of God became man, retaining what he was and beginning to be what he was not.*
+
+For he is the Son of God; but he who was the Son of God had also begun to be the son of man. For the Word had been made flesh; he had not lost what he was, but had begun to be what he was not. He had not ceased from what was his own, but had received what is ours. For that which he received he requests advancement in that glory from which he did not cease. Therefore, because the Son is the Word, and the Word
+
+<!-- source: BNBBAAAAcAAJ, PA33; extract continues -->
+
+was made flesh, and the Word is God, and was in the beginning with God, and the Word was the Son before the foundation of the world, the Son, now made flesh, prayed that the flesh might begin to be to the Father what the Word was: that what belonged to time might receive the glory of that splendour which is without time; that the corruption of the flesh, transformed into the power of God and the incorruption of the Spirit, might be swallowed up.[^iii-q3-hilary3]
+
+### Hilary, On the Trinity, Book 9
+
+*Margin: An explanation of the mystery of the incarnation and union of Christ’s two natures, and of Scripture’s manner of speaking about these things.*
+
+It was therefore proper to God to be something other than what he remained, and yet not to cease to be what he had remained: for God to be born as man, and yet not to cease to be God; to contract himself even to conception, the cradle, and infancy, and yet not to depart from God’s power. This is a mystery not for himself but for us; nor is the assumption of us an advancement for God, but his will to humble himself is our advancement, since he does not lose what he is as God, and gains for man that he should be God.
+
+Therefore the only-begotten God, born man of a virgin, and according to the fullness of the times about to advance in himself man into God, maintained throughout the Gospel this manner of speech: to teach that he should be believed the Son of God, and to admonish that he should be proclaimed the son of man. As man he spoke and did all things that belong to God; then as God he spoke and did all things that belong to man. Yet in that very speech of either kind he never spoke except with the indication that he was both man and God; nevertheless he always showed one God the Father, and professed himself in the nature of the one God through the truth of his birth, and yet subjected himself to God the Father both in the honour of a son and in the condition of man, since every birth refers itself to its author, and all flesh confesses itself weak in comparison with God. Hence heretics have an occasion to deceive the simple and ignorant: they falsely assert that what he said according to his humanity was said according to the weakness of the divine nature; and because it is one and the same who speaks everything that he speaks, they contend that he spoke all things concerning himself.[^iii-q3-hilary9]
+
+### In the Same Work, Book 10
+
+*Margin: Christ, the Son of God and of man, has both natures in his one and same self, without partition or division.*
+
+Let there also be for us one Jesus Christ, both the Son of God and the son of man, both God the Word and man the flesh, both having suffered and died and been buried, and rising again, and received into heaven, and sitting at God’s right hand; having in his one and same self [both natures], by dispensation and nature, in the form of God and in the form of a servant, without any partition of himself as man or division of himself as God.[^iii-q3-hilary10-one]
+
+### Hilary, On Matthew, Chapter 16
+
+*Margin: As eternity took the body of our nature, so also the nature of our body has assumed the power of eternity.*
+
+Therefore the Son of God is God from God, one in both. For he received the *theotēs*, which in Latin they call deity, of his eternal parent, from whom he proceeded by being born. But he received that which he was; and the Word was born, which was always in the Father. And thus the Son is both eternal and born, because nothing other than what is eternal was born in him. Therefore the perfect confession is that he assumed a body and became man, because, as eternity received the body of our nature, so it must be acknowledged that the nature of our body can assume the power of
+
+<!-- source: BNBBAAAAcAAJ, PA33-IA1; extract continues -->
+
+eternity. Therefore, because the highest good lies in this faith, he asked the disciples whom men said he was, and added, “the son of man.” For this is the rule to be maintained in confession: that we remember him as the son of man just as we remember him as the Son of God, because either without the other affords no hope of salvation.[^iii-q3-hilary-matt16]
+
+### Hilary, On the Trinity, Book 10
+
+*Margin: Christ is man and God through the assumption of man, not through the loss of God.*
+
+How was the Son of God born of Mary, except that the Word was made flesh? Namely, that the Son of God, being in the form of God, received the form of a servant. Nevertheless he is confessed to be one and the same, not through the loss of God, but through the assumption of man; and to have been found both in the form of God, because of the divine nature, and in the form of a servant, through conception by the Holy Spirit, according to the fashion of man. Yet that fashion was not of a man, but as of a man; nor was that flesh sinful flesh, but in the likeness of sinful flesh.[^iii-q3-hilary10-fashion]
+
+### Epiphanius, Against Heresies, Volume 1, Heresy 20
+
+*Margin: Why it pleased God to send his own Son for men’s salvation, and what sort of union of Christ’s natures was effected.*
+
+For it pleased God that for men’s salvation he should send down his own Son, that he might be conceived in a virgin womb: he who is the Word from heaven, begotten from the Father’s bosom without time and without beginning; and that he should descend in the last days, being God the Word, truly begotten from God the Father, who is coessential with the Father and in nothing changed from the Father, but immutable and unalterable, and free from affections, and altogether not suffering, yet having compassion upon our race. He descended from heaven and was conceived not from a man’s seed but through the Holy Spirit, and truly had a body from Mary, and formed for himself flesh from the holy mother, and received a human soul and mind, and united into himself through his deity everything that man is, sin excepted.[^iii-q3-epiph20]
+
+### In the Same Work, Book 1, Volume 1, Heresy 30
+
+*Margin: God himself came from heaven into the Virgin’s womb, assumed flesh, and was truly circumcised.*
+
+But we say that God himself also came from heaven and remained in the womb of the Virgin Mary for the period during which children are usually borne in the womb, until from the virgin womb he should perfectly order for himself the mystery of the dispensation of the incarnation; through this mystery he was also truly circumcised on the eighth day, and not in appearance.[^iii-q3-epiph30]
+
+### In the Same Place
+
+*Margin: God’s Word was incarnate in the womb.*
+
+But “a son is given unto us,” he says, to show that the Word of God from above and the Son of God himself was indicated, and that he was incarnate in the womb, and has both, God and man: himself God, himself man, himself the Son given from above, himself the child begotten, in whom the blood of circumcision ceased.[^iii-q3-epiph-blood]
+
+### In the Same Place
+
+*Margin: God became man without laying aside deity.*
+
+And he truly became man, having come forth from above, God the Word from the Father; and he did not lay aside deity, but truly bore flesh and had a perfect incarnation, and was circumcised, ordering all things in truth.
+
+### In the Same Place
+
+And that immediately upon being born he was God, and not man, the Magi clearly
+
+<!-- source: BNBBAAAAcAAJ, PA34; extract continues -->
+
+*Margin: God was born from the first, and not a mere man.*
+
+show. For after the space of two years, so that the time of the star might be shown to Herod, from two years old and under, the same Magi, having proceeded to Jerusalem, where they inquire and learn that he was born in Bethlehem, again went out, the star guiding them; and they came from Jerusalem to Bethlehem, and, entering, found him with Mary his mother, and fell down and worshipped him, and offered gifts. Therefore, if he is worshipped from the first, he who was born is not a mere man, but God; and he does not become Christ after thirty years, nor after baptism, but Christ was born from the first of the Virgin Mary as God and man.
+
+For this reason the angels also immediately celebrate him in hymns, saying: “Glory to God in the highest, and on earth peace, good will toward men.” And they announce to the shepherds, saying: “Christ the Lord is born unto you in the city of David.”[^iii-q3-epiph-magi]
+
+### In the Same Work, Book 3, Heresy 77
+
+*Margin: The Word did not come into man, but the Word himself became man.*
+
+If the Lord who came forth from Mary is indeed the Son of God in essence and nature, but as to the flesh is of David’s seed, and of holy Mary’s flesh, who then were so bold as to say that Christ, who suffered in the flesh and was crucified, is not the Lord and Saviour and God and Son of the Father? Or how do those wish to be called Christians who say that the Word came into a holy man, as into one of the prophets, and that he himself did not become man, having received a body from Mary, but that Christ is one and the Son of God another, who before Mary and before the ages is the Son of the Father? Or how can they be Christians who say that God is one and the Word of God another?[^iii-q3-epiph77]
+
+### In the Same Work, Heresy 7
+
+*Margin: Christ did not come to dwell in man, but himself wholly became man.*
+
+Perfect God from above, who did not come to dwell in man, but himself wholly became man, not changed in nature, but embracing his own humanity together with deity, was truly in the Virgin’s womb; he was borne for the due time; he was born through the passages of generation without shame, undefiled, brought forth without impurities, and received into the arms of Simeon and Anna; he was carried by Mary, travelled on foot, sojourned abroad, was a child, became a man with advancing age, having all things in himself in perfection; he was reckoned in the number of years, was borne in the womb for a number of months, made of a woman, made under the law.[^iii-q3-epiph7]
+
+<!-- RESUME: PA34 lower, Locus III Question III, Epiphanius Ancoratus beginning Ipse enim salvator sanctus est (continues PA34-IA1), remains untranslated. -->
 
 
 
@@ -2904,3 +2994,26 @@ Therefore this Virgin Mary is called the mother of this only-begotten God: worth
 [^iii-q3-irenaeus]: PA32-IA1. The historical Book3 Chapter20 heading is retained. The scan reads *absorpto autem homine*, rendered “but the man being absorbed.” This consequential wording requires external Latin collation; it has not been changed to an inferred account of the humanity’s operation or glorification.
 
 [^iii-q3-origen]: PA32-IA1. The printed attribution to Origen, Miscellaneous Homilies1, remains unverified. The scan and OCR read *nec se ipse dimisit*, rendered “nor did he send himself away,” although the following contrast concerns division into halves. This difficult reading remains open; *divisit* has not been silently substituted. The repeated “whole” clauses, speech analogy, and final Marian parallelisms are retained in full.
+
+
+[^iii-q3-hilary3]: PA32-IA1–PA33. The printed Book3 reference is retained; the discussion of John17 has a parallel in [Hilary, On the Trinity3.16](https://www.newadvent.org/fathers/330203.htm). The language of advancement, transformation, and the swallowing up of corruption is translated directly rather than replaced with a doctrinal paraphrase.
+
+[^iii-q3-hilary9]: PA33. Parallel located in [Hilary, On the Trinity9.4–5](https://www.newadvent.org/fathers/330209.htm). The source’s *homini acquirit, ut Deus sit* concerns what is gained for man; it is not a claim that the Word first acquires deity. The excerpt’s final contention is reported as the heretics’ argument. No restriction absent from Musculus’s wording has been added to that argument.
+
+[^iii-q3-hilary10-one]: PA33. The historical Book10 heading is preserved. The printed construction *habens in se uno eodemque* lacks an explicit object before the succeeding phrases. “[Both natures]” is supplied from the paired forms and the margin, and is marked as an editorial supplement. Exact paragraph and Latin intermediary collation remain open.
+
+[^iii-q3-hilary-matt16]: PA33–PA33-IA1. The printed Latin transliterates Greek deity as *Theotetam*. The translation gives the corresponding nominative *theotēs* and retains the explanation. The source says that the nature of our body can assume the power of eternity; this is preserved without changing its subject. Matthew16:13 is alluded to rather than quoted continuously. The historical commentary division remains uncollated.
+
+[^iii-q3-hilary10-fashion]: PA33-IA1. Parallels located in [Hilary, On the Trinity10.22 and10.25](https://www.newadvent.org/fathers/330210.htm). Musculus juxtaposes the assumption of man and the contrast between “of a man” and “as of a man.” The contrast and the Romans8:3 allusion are preserved, rather than harmonized away.
+
+[^iii-q3-epiph20]: PA33-IA1. The heading prints Volume1 Heresy20. This reference and the following Heresy30 label are retained as distinct historical references; exact critical-edition locations remain open. *Coessentialis* is “coessential”; the distinction between not suffering and having compassion follows the printed wording. Human soul and mind, and the exception of sin, are all explicit in the source.
+
+[^iii-q3-epiph30]: PA33-IA1. The heading visibly prints Book1 Volume1 Heresy30. The awkward sequence *incarnationem dispensationis mysterium* is rendered “the mystery of the dispensation of the incarnation”; exact Latin intermediary collation remains open. The full gestational period and eighth-day circumcision are retained.
+
+[^iii-q3-epiph-blood]: PA33-IA1. Isaiah9:6 supplies the short quoted phrase. The source reads *in quo cessavit circumcisionis sanguis*, literally “in whom the blood of circumcision ceased.” This consequential wording is retained pending external collation, not emended to blood flowing or to a cessation of the rite.
+
+[^iii-q3-epiph-magi]: PA33-IA1–PA34. The opening prints “God, and not man”; the margin and later sentence specify “not a mere man.” Both forms are retained with their difference visible. The source compresses the Magi’s visit and Herod’s two-year limit from Matthew2, including an awkward purpose clause; its chronology is not silently corrected. Luke2:14 uses KJV wording; the announcement adapting Luke2:11 follows the source’s shorter wording without supplying “this day” or “a Saviour.”
+
+[^iii-q3-epiph77]: PA34. Book3 Heresy77 is the source’s heading. The questions distinguish the Word’s becoming man from the proposal that he merely inhabited a separate holy man. Exact historical division and Latin intermediary remain uncollated.
+
+[^iii-q3-epiph7]: PA34. The heading appears as Heresy7, with a single small numeral; its relationship to the preceding77 remains unresolved and is not silently regularized. The printed reference to both Simeon and Anna receiving him into their arms is retained, although Luke2 explicitly describes Simeon doing so. The final wording alludes to Galatians4:4; the complete sequence of bodily growth and travel is retained.

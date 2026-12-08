@@ -1,7 +1,7 @@
 {
-  "master_sha256": "fb0b2be7519ea8e51c78e2e4248891fd792b8ad161780cd70c8d825d49aaae98",
-  "word_count_including_notes_and_anchors": 50164,
-  "footnote_definitions": 179,
+  "master_sha256": "e913d707b07fe1f08df644c39f2c4bf438b99f7a1e980b83ce5fc00704f473ef",
+  "word_count_including_notes_and_anchors": 52652,
+  "footnote_definitions": 190,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA32-IA1 lower, Locus III Question III, Hilary On the Trinity Book3 beginning Namque Dei filius est (continues PA33), remains untranslated."
+    "PA34 lower, Locus III Question III, Epiphanius Ancoratus beginning Ipse enim salvator sanctus est (continues PA34-IA1), remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

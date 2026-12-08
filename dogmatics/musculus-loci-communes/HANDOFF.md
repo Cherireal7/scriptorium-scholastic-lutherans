@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first8 extracts of QuestionIII through the Origen passage on PA32-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA32-IA1 lower, Locus III Question III, Hilary On the Trinity Book3, “Namque Dei filius est,” continuing PA33.** QuestionIII first8 extracts8 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first20 extracts of QuestionIII through Epiphanius Heresy7 on PA34. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA34 lower, Locus III Question III, Epiphanius Ancoratus, “Ipse enim salvator sanctus est,” continuing PA34-IA1.** QuestionIII first20 extracts20 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -158,3 +158,7 @@ Completed QuestionII: remaining17 extracts15 margins on PA30-IA1–PA31-IA1, giv
 ## Tranche T20
 
 QuestionIII heading and first8 extracts8 margins translated: six Tertullian extracts, Irenaeus, and Origen. Three enlarged scans PA31-IA1–PA32-IA1 compared with OCR. Tertullian parallels located in chapters6,3,16,17–18; source-specific language preserved. PA32 printed23 foliation anomaly recorded. Irenaeus absorpto homine and Origen dimisit are consequential unresolved readings, explicitly disclosed. Next Hilary extract remains untranslated.
+
+## Tranche T21
+
+QuestionIII next12 extracts12 margins complete, from Hilary On the Trinity3 through Epiphanius Heresy7; QIII total now20 extracts20 margins. Four enlarged scans PA32-IA1–PA34 compared with OCR. Hilary3.16,9.4–5,10.22/25 parallels located. Consequential Epiphanius God/not man, circumcision blood, Magi chronology, Anna, and historical heresy numerals retained with explicit notes. Next Ancoratus passage remains untranslated.
