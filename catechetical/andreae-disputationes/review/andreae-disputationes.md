@@ -9822,7 +9822,9 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **15.** For it is attributed to Pope Sylvester that he ordained that chrism should be made by a bishop, and conferred upon bishops the privilege of signing the baptized on account of heretical persuasion. [From the Pontifical Book of Pope Damasus.]
 
-**16.** When afterward presbyters also usurped this for themselves, it was taken away from them by a decree of the First Council of Toledo and Pope Innocent, and given to bishops alone on account of the preeminence of their pontifical office.
+**16.** When afterward presbyters also usurped this for themselves, it was taken away from them by a decree of the First Council of Toledo and Pope Innocent, and given to bishops alone on account of the preeminence of their pontifical office.[^xxxvi-toledo]
+
+[^xxxvi-toledo]: Toledo I, canon 20, reserves the preparation and distribution of chrism to the bishop, but permits a presbyter to anoint in the bishop’s absence, or in his presence at his command. Innocent I, *Letter 25 to Decentius* III.6, distinguishes presbyteral anointing with episcopally consecrated chrism from signing the forehead, which he reserves to bishops. Andreae compresses these related but distinct provisions. Compare the Latin of [Toledo I](https://la.wikisource.org/wiki/Collectio_decretalium/LXXXI) and [Innocent’s letter](https://presbytersproject.ihuw.pl/index.php?SourceID=1712&id=6).
 
 **17.** Until at length those most shameless men fell into such ungodliness that they were not ashamed to affirm that the sacrament of confirmation ought to be venerated and held in greater reverence than Baptism instituted by Christ. [Gratian, On Consecration, distinction 5, canon De his vero.]
 
@@ -9846,7 +9848,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **25.** But it is intolerable that the same Antichrist, in his Roman <!-- Source: canvas 546, printed p. 522 --> Pontifical, shamelessly pronounces with open mouth that in Baptism we receive the remission of all original sins, but only after Baptism take up the shield of faith, the sword of the Holy Spirit, and the helmet of salvation against our enemies.[^xxxvi-25]
 
-[^xxxvi-25]: The first page prints this proposition as “35”; the following page continues with 26. The evident sequence has been restored.
+[^xxxvi-25]: The first page prints this proposition as “35”; the following page continues with 26. The evident sequence has been restored. A close parallel occurs in the *Sermo de chrismate* printed in Martin Gerbert, *Monumenta veteris liturgiae Alemannicae*, part III, p. 202, right column: baptism remits sins, both original and actual; afterward the shield of faith, helmet of salvation, and sword of the Spirit are taken up. Andreae mentions original sins alone and reverses the order of sword and helmet. This [Latin page image](https://www.e-rara.ch/download/pdf/14805940.pdf#page=3) verifies the parallel; it does not identify his particular Roman Pontifical edition.
 
 **26.** For the Apostle affirms that as many as have been baptized have put on Christ, who, according to the same witness, dwells through faith in the hearts of the elect. [Galatians 3; Ephesians 3.]
 
@@ -10126,7 +10128,7 @@ But there is no longer need of Luther's prediction, since the Calvinists and Zwi
 
 **16.** For it is first consecrated by the bishop, enchanted by his murmuring, and greeted on the ninth occasion with bent knee, when he says three times: “Hail, holy oil. Hail, holy chrism. Hail, holy oil.” This salutation is nothing other than an idolatrous incantation, to say nothing of the impious exorcism by which God's creature is horribly contaminated. [In the Pontifical, concerning the office of Thursday in the Lord's Supper.][^xxxviii-16]
 
-[^xxxviii-16]: The source reads *nona vice*, “on the ninth occasion.” This unusual specification is retained for comparison with the cited liturgical text.
+[^xxxviii-16]: The source reads *nona vice*, “on the ninth occasion.” This unusual specification is retained for comparison with the cited liturgical text. In the consulted [Roman Pontifical transcription](http://www.liturgialatina.org/pontificale/087.htm), *De officio in feria V Coenae Domini*, the salutation of chrism and that of catechumens’ oil are each repeated three times. The oil of the sick is blessed separately before the concluding doxology of the Canon; the same salutation is not prescribed there. Thus the transcription supports the repeated salutations but does not establish Andreae’s “ninth occasion” or his application of the complete sequence to the oil of the sick. The exact edition he used remains uncollated.
 
 <!-- Source: canvas 559, printed p. 535 (misprinted 529) -->
 

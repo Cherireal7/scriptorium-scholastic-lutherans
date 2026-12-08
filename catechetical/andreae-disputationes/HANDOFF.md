@@ -8,7 +8,7 @@ All fifty disputations, supplementary texts and preliminary matter are drafted. 
 - Sequential OCR-to-English comparison: complete.
 - Second complete source-image comparison: complete for the entire volume, including Greek/Hebrew and printed marginal references; see section-by-section continuations.
 - External quotation audit: continuing. Newly located XLI34Calvin,90Jerome; XXXVI44Augustine; XXXIX20Rufinus,58Gratian,63Trent,77Gellius; XXIV79anonymous altar treatise; XXII6Aquinas; XXXVI43Bonaventure. Exact early editions and remaining items are not all verified.
-- Current proof: 862 pages, rebuilt from manuscript 363ce8732b6d841890a5ef78683f1f9dae1f1ee681da3c0de00521594514ff46. All413 footnote definitions resolve uniquely; all-page word-boundary checks clean; blank pages all even. Physical pages695–697 inspected at1300px after new confirmation notes. Previous858-page proof received whole-volume overview inspection; the new862-page proof has not yet received a fresh whole-volume visual inspection. External citation audit remains open.
+- Current proof: 862 pages, rebuilt from manuscript 5b6f47ca9d506944217e3cab061c12f6bb8d6aaa3b505a24aa17a9f0bf1c14ed. All414 footnotes resolve; all-page word-boundary checks clean; all33 blanks even; all fonts embedded. Compared page word/layout signatures with the previously visually reviewed858-page proof, ignoring numeric text:123 changed pages inspected in6 labeled contact sheets; remaining739 match a prior layout signature. Expanded697/715 checked. This is overview-layout inspection with selected expanded pages, not full-size rereading. External citation audit remains open.
 
 ## Source-fidelity ledger (historical; consult continuations for closures)
 - I–IV: second scan comparison completed in previous session (canvases25–55); sequential OCR comparison now complete (see continuation below).
@@ -406,3 +406,10 @@ Compared XII1–74 and the entire following address to the Christian reader agai
 - PDF SHA25633822dea4637ee0a5ce29554cfdfc2c4154705e13faeb12ed8613a279a4e2d2a; DOCX84d53e1c9608094aea37c995f9e1b2fe9f3a7c9d53110621960d27674a2f3e9c. New citation notes included.
 - 413 unique, referenced footnotes; none undefined or unused. All862 pages pass12-point edge bounds;34 blank pages all even. Full-size confirmation pages695–697 checked; no overlap/clipping.
 - Remaining: external citations listed in prior section ledgers, exact early editions where disclosed, and refreshed whole-volume rendered review. Do not claim final completion.
+
+## 2026-12-08 continuation: confirmation and unction
+- XXXVI16: Toledo I c20 and Innocent I Letter25 III.6 Latin compared. Note distinguishes preparation/distribution of chrism from forehead-signing; presbyteral anointing is expressly permitted under stated conditions.
+- XXXVI25: close parallel located and visually checked in Gerbert, Monumenta veteris liturgiae Alemannicae III p202 Sermo de chrismate. Original/actual sins and weapon-order differences noted; precise Roman Pontifical edition still unidentified.
+- XXXVIII16: Roman Pontifical transcription distinguishes oil of sick from chrism/catechumens oil. Repeated salutations located; ninth occasion remains unresolved and is not silently emended.
+- Rebuilt862-page PDF ae6b555c0e7947058c13893abb0595368e578c57d091fd60983c2c8a89961677 / DOCX f9667c09845c32d50409935feb272fe7bf730b6bface67a745e7b91c6a260c83.414 footnotes all valid.
+- Layout delta review: normalized nonnumeric text+word coordinates (0.1pt) compared against prior858-page bbox.123 unmatched pages inspected in6 sheets;739 match a previously inspected signature. Numeric contents deliberately excluded from signature, so this is not independent verification of all pagination/TOC values. Expanded697/715 inspected. No clipping/overlap found. All862 pages pass12pt edge bounds;33 blanks even;all fonts embedded.
