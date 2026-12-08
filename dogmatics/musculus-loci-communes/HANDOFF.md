@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–XI (lower PA10 through PA25); Locus II complete. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA26-IA1, Locus III Question I, “QUANTA VENERATIONE INCARNATIO,” Origen Miscellaneous Homilies1.** Loci I–II complete; LocusIII six-item outline and48-entry Scripture catena complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III six-item outline,48-entry Scripture catena and complete Question I (PA25-IA1 through PA28-IA1). Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA29, Locus III Question II, “FILIUS DEI CUR DESCENDERE,” Tertullian On the Flesh of Christ.** Loci I–II and LocusIII QuestionI complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -142,3 +142,7 @@ Locus II structural validation:11 questions (source label IIII retained),101 ext
 ## Tranche T16
 
 LocusIII six-item outline and48-entry Scripture catena complete, PA25-IA1 through upper PA26-IA1. Compared with enlarged scans and local KJV; source-specific wording, shortened passages, reference-only pointers and the Colossians chapter error retained. 4Esdras dormiet and1Reg6 reference remain disclosed.
+
+## Tranche T17
+
+LocusIII QuestionI complete:24 extracts24 margins, PA26-IA1 through PA28-IA1, including repeated Bernard material. Enlarged scans checked against OCR. Lactantius creature/cross and Bernard union/anointing variants disclosed after external comparison. Chrysostom caro verbum factum est is correctly parsed Word made flesh (neuter agreement), not a reversal. Historical sermon attributions remain qualified.

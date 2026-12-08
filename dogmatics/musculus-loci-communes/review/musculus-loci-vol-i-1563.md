@@ -2096,7 +2096,175 @@ VI. Whether Christ’s flesh, or his true humanity, assumed by the divinity and 
 
 **Colossians 2.** “For in him dwelleth all the fulness of the Godhead bodily.”[^iii-catena-paul]
 
-<!-- RESUME: PA26-IA1, Locus III Question I, Origen In diversis homiliis1, remains untranslated. -->
+## Question I. With What Reverence Is the Incarnation of the Son of God to Be Considered, and What Is the Greatness and Excellence of This Benefit?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA26-IA1 -->
+
+### Origen, Miscellaneous Homilies, Homily 1
+
+*Margin: With what wonder the Virgin’s childbearing ought to be considered.*
+
+“His mother,” he says: mother immaculate, mother uncorrupted, mother untouched, his mother. Whose mother? The mother of the only-begotten God, Lord and King of all, fashioner and Creator of all things; of him who is without mother in the heights and without father on earth. Of him who in heaven according to his Godhead is in the Father’s bosom, and on earth according to his assumption of a body is in his mother’s bosom. O great grace of wonder! O ineffable sweetness! O ineffable and great mystery! The same woman is herself a virgin, herself also the Lord’s mother, herself his parent, herself his handmaid; she who bore him is his handiwork. Who ever heard these things? Who saw such things? And who could have conceived that a mother should be a virgin, and should bear untouched, she who both remained a virgin and gave birth? For just as once the bush seemed to burn and the fire did not touch it; and just as the three youths were held shut within the fiery furnace, and yet the fire did not hurt them, nor was the smell of smoke upon them; or as a meal was brought by Habakkuk to Daniel shut within the lions’ den, without the barriers being opened: so also this holy virgin bore God, but remained untouched. She became a mother, but did not lose her virginity. She bore an infant, as has been said, and remained a virgin. A virgin therefore gave birth, and remained a virgin. She became the mother of a Son, and did not lose the seal of chastity. Why? Because he who was seen was not man only, but was the only-begotten God who had come in the flesh.[^iii-q1-origen]
+
+### Hilary, On the Trinity, Book 2
+
+*Margin: Into what humility the Son of God lowered himself.*
+
+The image of the invisible God therefore did not refuse the shame of a human beginning; and through conception, birth, infant crying, and swaddling clothes he passed through all the humiliations of our nature. What worthy return shall we at last make for the affection of so great a condescension? Of ineffable origin from God, the one only-begotten God, placed in the holy Virgin’s womb in the form of a little human body, grows. He who contains all things, and within whom and through whom all things are, is brought forth according to the law of human birth; he at whose
+
+<!-- source: BNBBAAAAcAAJ, PA27; extract continues -->
+
+voice archangels and angels tremble, and heaven and earth and all the elements of this world are dissolved, is heard in an infant’s cry. He who is invisible and incomprehensible, not to be measured by sight and touch, is wrapped in swaddling clothes.
+
+If anyone recalls these things as unworthy of God, he will confess himself bound by so much greater a benefit as these things were less fitting to his majesty. He through whom man was made had no need to become man; but we had need that God should become flesh and dwell among us, that is, that through the assumption of one flesh he should inhabit the members of all flesh. His humility is our nobility; his dishonor is our honor. That he is God subsisting in flesh in turn renews us from flesh into God.[^iii-q1-hilary]
+
+### Lactantius, On True and False Religion, Chapter 9
+
+*Margin: The philosophers also were not ignorant of the Logos.*
+
+But the Greeks say Logos better than we say “word” or “speech.” For Logos signifies both speech and reason, because he is indeed both the voice and wisdom of God. Not even the philosophers were ignorant of this divine speech, since Zeno proclaims the Logos as the orderer of the nature of things and the maker of the universe, whom he also names fate, the necessity of things, God, and the mind of Jupiter, according to that custom by which they are wont to take Jupiter for God. But the words present no obstacle, since the meaning agrees with the truth.[^iii-q1-lactantius9]
+
+### Lactantius
+
+*Margin: We believe Christ to be God not from works and miracles, but because all these things which he accomplished were foretold by the prophets.*
+
+Learn therefore, if thou hast any understanding, that we have believed Christ to be God not because he did wonders, but because we saw fulfilled in him all things announced to us by the prophecy of the prophets. He did wonders: we would have thought him a magician, as ye now think and the Jews then thought, had not all the prophets with one spirit foretold that Christ would do those very things. Therefore we believe him to be God no more from his deeds and wonderful works than from that very creature which ye lick like dogs, because those things also were foretold together. Therefore not by his own testimony—for who can be believed when speaking of himself?—but by the testimony of the prophets, who long before foretold all that he did and suffered, did he receive the attestation of divinity.[^iii-q1-lactantius-unheaded]
+
+### Chrysostom, On Hebrews, Chapter 2, Homily [Unspecified]
+
+*Margin: That the Son of God became the Son of man is great, wonderful, and full of astonishment.*
+
+“For he took hold of none of the angels.” And truly it is great and wonderful and full of astonishment that our flesh sits above and is adored by angels and archangels and cherubim and seraphim. Often turning this over in my mind, I am carried beyond myself and conceive greater things concerning the human race. For I see greater things and illustrious beginnings, God exerting himself greatly for our nature.[^iii-q1-chrys-hebrews]
+
+### In the Same Place
+
+*Margin: He who made the ages, who sits at the Father’s right hand, and so forth, willed to become our brother.*
+
+He who is so great, who is the brightness of glory, who is the express image of substance, who made the ages, who sits at the Father’s right hand: he willed and resolved to become our brother in all things; and for this reason he left angels and the other powers, and descended to us and took hold of us.
+
+### Chrysostom, Homily 5
+
+*Margin: How the Word was made flesh, every creature is ignorant.*
+
+I know that the Word was made flesh, and how it was done I know not. Dost thou marvel because I know not? Every creature is ignorant.[^iii-q1-chrys-reversal]
+
+<!-- source: BNBBAAAAcAAJ, PA27-IA1 -->
+
+### Chrysostom, On Matthew, Chapter 1, Homily 2
+
+*Margin: With what reverence and wonder the incarnation of the Son of God is to be received.*
+
+Do not therefore suppose that thou hearest some small matter when thou hearest this generation expounded, but thoroughly arouse thy whole mind within thee, and straightway tremble in thy whole being when thou hearest that God has come upon earth. For so wonderful was this, surpassing belief and everyone’s expectation, that even the angels, gathered into a choir for these things, sang joyful songs in the name of the whole world when they were accomplished; and the prophets long before foretold with wonder that he was seen upon earth and conversed among men. For it is exceedingly wonderful to hear, when thou hearest that the ineffable God, who can neither be explained by words nor comprehended by thoughts, and who is in all things coequal with the Father, came to us through a virgin’s womb and deigned to be born of a woman, and to have David and Abraham as ancestors. And why do I say David and Abraham? Even those women—which is more startling—whom I mentioned a little before. Hearing these things, I say, rise up in mind and entertain nothing lowly; but rather marvel most for these very things: that, although he was the Son of the everlasting God, he deigned also to be the son of David, only that he might make thee a son of God. He deigned to have a servant as father, that for thee, a servant, he might make the Lord a Father.[^iii-q1-chrys-matthew]
+
+### Chrysostom, On the Nativity of John the Baptist, Chapter 1
+
+*Margin: On what day Christ was conceived.*
+
+Our Lord was therefore conceived on the eighth day before the Kalends of April, in the month of March, which is the day of Pascha, of the Lord’s Passion and of his conception. For on the same day on which he was conceived, he also suffered.[^iii-q1-conception-date]
+
+### Chrysostom, On John, Chapter 1, Homily 10
+
+*Margin: Christ put on flesh never to lay it aside.*
+
+And consider, I pray thee, this wonderful and secret mystery. For he inhabits this tabernacle perpetually; he put on our flesh not to lay it aside again, but to dwell with it for all time. Otherwise he would have made it unworthy of the royal throne and set it below the whole host of angels—angels and archangels, thrones, dominions, principalities, powers. What reasoning, what mind could explain how great an honor God has shown to the human race, truly marvelous and wonderful? What angel? What archangel? Nothing that is in heaven, nothing that is on earth. Such are God’s benefits toward us, so great and so excellent, that their explanation surpasses not only the tongue of mortals but also the power of angels.[^iii-q1-chrys-john]
+
+### Augustine, On the Incarnation of the Lord
+
+*Margin: Christ’s birth from the Virgin is incomprehensible to reason.*
+
+Let the unbelieving Jew tell me how the dry rod put forth leaves and blossomed and brought forth nuts, and I will tell him how a virgin conceived and gave birth. But indeed neither will the Jew be able to explain the rod’s conception, nor I the Virgin’s childbearing.[^iii-q1-aug-incarnation]
+
+### Augustine, Sermons for the Seasons, Sermon 11
+
+*Margin: Christ in the Virgin’s womb is the commander of the angels in heaven.*
+
+The mother carried the Son in her womb and brought him forth in the form of a servant on earth, whom the angels have as commander in heaven. The mother bore a Son by whom she herself was nourished rather than nourishing him; in a mortal lodging she received an immortal guest, and in an earthly dwelling the Virgin received the heavenly commander.
+
+<!-- source: BNBBAAAAcAAJ, PA28 -->
+
+### In the Same Work, Sermon 8
+
+*Margin: Christ, born of the Father, created his mother; created from his mother, he glorified the Father.*
+
+This is the Lord our God; this is the mediator of God and men, the man our Savior, who, born of the Father, created his mother also, and, created from his mother, glorified the Father also; the Father’s only Son without a woman’s childbearing, the mother’s only Son without a man’s embrace.
+
+### In the Same Work, Sermon 9
+
+*Margin: Christ, abiding in the Father’s bosom, fills the Virgin’s womb.*
+
+Abiding in the Father’s bosom, he filled his mother’s womb. He who had made was made, that what had perished might be found. He who was born first without a mother in heaven has today been born without a father on earth.
+
+God, who is and who was, thus the Creator becomes a creature.[^iii-q1-aug-seasonal]
+
+### Gregory
+
+*Margin: God became man, to make men gods.*
+
+From heaven he came into the womb; from the womb he came into the manger; from the manger to the cross; from the cross he came into the tomb; from the tomb he returned to heaven.
+
+### Gregory, Morals
+
+*Margin: The manner of Christ’s conception in the womb.*
+
+With the angel announcing and the Spirit coming, straightway the Word was in the womb; straightway within the womb the Word was flesh.[^iii-q1-gregory]
+
+### Bernard, On the Vigil of the Lord’s Nativity, Sermon 3
+
+*Margin: Three wonderful things joined in the Son’s incarnation.*
+
+That almighty majesty made three works, three mixtures, in the assumption of our flesh, so singularly wonderful and wonderfully singular that such things have neither been done nor are again to be done upon earth. For God and man, mother and virgin, faith and the human heart have been joined to one another. Wonderful are those mixtures, and more wonderful than every miracle, how things so diverse and so divided from one another could be joined to one another.
+
+### In the Same Place
+
+*Margin: Trinity and unity are discerned in Christ’s incarnation.*
+
+Just as in that singular divinity there is Trinity in persons and unity in substance, so in this special commingling there is trinity in substances and unity in person. And as there the persons do not sever the unity, nor does the unity diminish the Trinity, so also here the person does not confuse the substances, nor do the substances themselves break apart the unity of the person. That supreme Trinity has shown us this trinity, a wonderful work, a singular work among and above all its works. For Word and soul and flesh have come together in one person; and these three are one, and this one three, not by confusion of substance but by unity of person.[^iii-q1-bernard-three]
+
+### Bernard, On the Circumcision, Sermon 3
+
+*Margin: With what confidence Christ incarnate is to be adored and embraced.*
+
+Let us therefore, most beloved, love Christ Jesus as true man and our brother; honor him as the Son of God; adore him as God. Let us confidently believe in him; let us confidently entrust ourselves to him, my brethren, who lacks neither the power to save us, since he is true God and Son of God, nor good will, since he is as one of us, true man and son of man. For how shall he be inexorable toward us, for whose sake he became like us, capable of suffering?
+
+### Bernard, Sermon 10
+
+*Margin: In the assumption of flesh three wonderful mixtures were made.*
+
+That almighty majesty made three works, three mixtures, in the assumption of our flesh, so wonderfully singular and singularly wonderful that such things have neither been done nor are again to be done upon earth. Indeed God and man, mother
+
+<!-- source: BNBBAAAAcAAJ, PA28-IA1; extract continues -->
+
+and virgin, faith and the human heart have been joined to one another. For Word, soul, and flesh have come together in one person; and these three are one, and this one is three, not in confusion of substance but in unity of person.
+
+This is the first and surpassing mixture. The second is virgin and mother, a union both wonderful and singular. From the beginning of the world it has not been heard that she who gave birth was a virgin, and she who remained a virgin was a mother. The third is faith and the human heart; and this indeed is inferior, but perhaps no less strong. For it is wonderful how the human heart gave faith to these two things, how it could be believed that God was man, that she who gave birth had been a virgin, etc.[^iii-q1-bernard-repeat]
+
+### Bernard, On the Lord’s Advent, Sermon 3
+
+*Margin: The Lord’s advent in the flesh is wonderful to angels and men.*
+
+In the Lord’s advent which we celebrate, if I look upon the person of him who comes, I cannot comprehend the excellence of his majesty. If I attend to those to whom he came, I am overwhelmed by the greatness of his condescension. Surely the angels stand amazed, seeing newly beneath themselves him whom above they always adore, now manifestly also ascending and descending to the Son of man. If I consider why he came, I embrace, so far as I can, the inestimable breadth of his love. If I think upon the manner, I acknowledge the exaltation of the human condition. For the Creator and Lord of the universe came; he came to men; he came for men; he came as man.
+
+### Bernard, On the Lord’s Epiphany, Sermon 1
+
+*Margin: Why Christ came to us in the flesh.*
+
+He came in the flesh that thus at least he might be shown to carnal men, and, humility appearing, kindness might be known. For where God’s humanity becomes known, his kindness can no longer be hidden. For wherein could he more commend his kindness than by assuming my flesh? Mine, I say, not Adam’s flesh—that is, not such as Adam had before his fault. What could so greatly declare his mercy as that he assumed misery itself? What is so full of loving-kindness as that the Word of God was made grass for our sake?[^iii-q1-bernard-grass]
+
+### Bernard, On the Vigil of the Lord’s Nativity, Sermon 1
+
+*Margin: What joy the faithful ought to conceive from Christ’s nativity.*
+
+Jesus therefore is born: let him rejoice, whoever he is, whom consciousness of sins was adjudging guilty of perpetual damnation. For Jesus’ loving-kindness exceeds every greatness or multitude of crimes. Christ is born: let everyone rejoice who was assailed by ancient vices. For before the face of Christ’s union no disease of the soul, however inveterate, will be able to stand at all. The Son of God is born: let him exult who is wont to desire great things, because the great giver of gifts has come. Brethren, this is the heir; let us receive him devoutly, for thus the inheritance also shall be ours. For he who gave his own Son, how has he not also given us all things together with him?[^iii-q1-bernard-anointing]
+
+### Augustine, On the Creed, Book 3, Chapter 4
+
+*Margin: What signs of the great King appeared at Christ’s nativity.*
+
+Christ is born of a virgin, as a flower from a rod, without any seed being mingled. A little infant is born, a great King. Certain tokens and signs of the great King go before him. Angels announce him to shepherds. Through the star, as through a new tongue, the heavens cry aloud. Magi are brought from afar; they come to adore him still lying in the manger, but already reigning in heaven and on earth.[^iii-q1-final-attributions]
+
+<!-- RESUME: PA29, Locus III Question II, FILIUS DEI CUR DESCENDERE, Tertullian On the Flesh of Christ, remains untranslated. -->
 
 
 
@@ -2374,3 +2542,38 @@ VI. Whether Christ’s flesh, or his true humanity, assumed by the divinity and 
 [^iii-catena-romans]: PA26. Romans 1:3–4 places “Jesus Christ our Lord” at the end and uses *spiritum sanctificationis*, “Spirit of sanctification”; these source features are retained rather than silently rearranged into the KJV’s form. “Born” translates *genitus*. The source omits the opening “Concerning his Son.”
 
 [^iii-catena-paul]: PA26-IA1. Philippians 2:6–8 retains *exinanivit* as “emptied” rather than the KJV’s “made himself of no reputation,” and stops before the humbling and obedience clause. Hebrews 1:3 retains *substantiae* as “substance,” relevant to the coming discussion of natures and person. The first Colossians heading is printed “2,” but its text is Colossians 1:15–17,19; the source’s chapter label and two omissions marked “etc.” are preserved. The second Colossians heading correctly introduces 2:9. Galatians 4:4 and 1 Timothy 3:16 retain their printed “etc.” endings.
+
+
+[^iii-q1-origen]: PA26-IA1. The heading gives Origen, Miscellaneous Homilies1; authorship of this Marian homily has not been independently established. The bush, furnace, and Habakkuk comparisons refer respectively to Exodus3, Daniel3, and the account of Bel and the Dragon. All repeated assertions and the latter supplementary biblical narrative are preserved. “Untouched” translates *intacta* in the passage’s own theological argument.
+
+[^iii-q1-hilary]: PA26-IA1–PA27. The scan’s heading is Book2, despite raw OCR reading3. The final *in Deum ex carne renovat* is retained as “renews us from flesh into God,” without adding an explanation of deification to the quoted text. Exact external section collation remains open.
+
+[^iii-q1-lactantius9]: PA27. Logos is transliterated consistently from the printed Greek, preserving its double sense of speech and reason. The historical title and Chapter9 are retained; the passage parallels the treatment of Logos in Lactantius’s Divine Institutes. The claim about Zeno is the source’s report, not independent authentication of a Stoic fragment.
+
+[^iii-q1-lactantius-unheaded]: PA27. The scan reads *creatura*, translated “creature,” where a parallel Latin text of Divine Institutes5.3 has *cruce*, “cross”; compare [the transmitted Lactantius passage](https://catholiclibrary.org/library/view?docId=%2FSynchronized-EN%2Fanf.000168.Lactantius.TheDivineInstitutes.html%3Bchunk.id%3D00000227). The source also has plural *illa praedicta sunt* where the parallel has singular. These consequential differences remain visible rather than silently emended. The invective is the historical author’s language, retained as part of the quotation.
+
+[^iii-q1-chrys-hebrews]: PA27. The heading specifies Hebrews Chapter2 but gives no homily numeral. The opening paraphrases Hebrews2:16 using the verb “take hold,” whose sense supports the following argument; replacing it with the KJV’s supplied “nature” would obscure the wordplay. The next extract repeats the same verb. Exact historical homily collation remains open.
+
+[^iii-q1-chrys-reversal]: PA27. The printed order is *caro verbum factum est*. Word order alone does not reverse subject and predicate: the neuter *factum* agrees with *verbum*, supporting “the Word was made flesh,” also reflected in the margin. An initially suspected reversal was therefore rejected on grammatical grounds. The heading supplies Homily5 without naming the work.
+
+[^iii-q1-chrys-matthew]: PA27-IA1. The passage’s mention of God appearing on earth and conversing among men alludes to Baruch3:38. “Those women” refers back to material in the homily not included by Musculus; no names or omitted discussion have been added. Historical homily numbering remains as printed.
+
+[^iii-q1-conception-date]: PA27-IA1. The eighth day before April’s Kalends is March25 by inclusive Roman reckoning. The coincidence of conception and Passion is the quoted sermon’s traditional claim, not a verified historical date. The source attributes the sermon to Chrysostom; that attribution remains unverified.
+
+[^iii-q1-chrys-john]: PA27-IA1. The source specifies John Chapter1, Homily10. The argument that Christ never lays aside the assumed flesh is translated in full, including the list of angelic orders. The historical homily division has not yet been reconciled with an external edition.
+
+[^iii-q1-aug-incarnation]: PA27-IA1. The rod’s budding, flowering, and fruit refer to Numbers17:8; the Latin *nuces* is retained generically as “nuts,” rather than expanded to almonds in the quoted argument. No chapter is supplied for the work attributed to Augustine; authorship and exact location remain open. The polemical address is preserved as the source’s language.
+
+[^iii-q1-aug-seasonal]: PA27-IA1–PA28. The three separate seasonal-sermon headings and extracts are retained. Sermon9’s final sentence is printed separately and translated without treating it as metrical verse. The language of being “created” from the mother is retained in its incarnation context. Historical sermon numbers8,9,11 are uncollated externally and do not by themselves establish authorship.
+
+[^iii-q1-gregory]: PA28. The first heading says only “Gregory”; the next gives *In moralibus* without book or chapter. No fuller identity or location has been invented. Both extracts and their separate marginal notes are preserved.
+
+[^iii-q1-bernard-three]: PA28. The three “substances” named here are Word, soul, and flesh; the text immediately affirms their union in one person. It is not silently rewritten to the two-natures formula, nor is the source’s “mixture” terminology omitted. The distinctions from confusion of substance and division of person are both retained.
+
+[^iii-q1-bernard-repeat]: PA28–PA28-IA1. The separate heading “Sermon10” repeats and expands material already given under the Nativity vigil. All repetition is preserved, including the reversal in the order of “singularly” and “wonderfully.” The printed ending “etc.” is retained; the external sermon is not used to fill it out.
+
+[^iii-q1-bernard-grass]: PA28-IA1. *Foenum* is literally grass or hay. The provocative expression is preserved, with its biblical association of flesh and grass (Isaiah40:6), rather than changed into the ordinary wording of John1:14. The source explicitly distinguishes the assumed flesh from Adam’s pre-fall condition; neither this clause nor its qualification is omitted.
+
+[^iii-q1-bernard-anointing]: PA28-IA1. The scan and raw OCR appear to read *unitionis*, “union,” retained provisionally. The parallel text of Bernard’s Nativity Vigil Sermon1 reads *unctionis*, “anointing”; see [the transmitted Latin sermon](https://ancientlibrary.net/bernard-of-clairvaux-sermones-in-vigilia-nativitatis-domini/) and the PL183 text. This consequential difference remains flagged. The closing question paraphrases Romans8:32 in the source’s past-tense form, rather than the KJV’s future. *Munerator* is rendered “giver of gifts.”
+
+[^iii-q1-final-attributions]: PA28-IA1. The final Augustine heading is Book3 Chapter4 of *On the Creed*. Like the other historical sermon headings in this question, it is retained without an independent claim of authentic authorship. The complete sequence of24 extract headings and24 marginal notes has been compared against the five enlarged images PA26-IA1 through PA28-IA1; external citation checks remain selective.
