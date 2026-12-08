@@ -73,17 +73,17 @@ def main(path):
            para('With a preface by Jakob Heerbrand',size=22),
            para('English translation of the Montbéliard edition, 1593',size=22,before=500),
            para('The Scholastic Lutherans',size=24,before=500),
-           para('REVIEW PROOF — EXTERNAL CITATION AUDIT IN PROGRESS',size=20),pagebreak(),
+           para('ENGLISH READING EDITION · 2026',size=20),pagebreak(),
            para('Copyright © 2026 The Scholastic Lutherans translation team',size=19,before=1300,italic=True),
            para('Theological Disputations. Montbéliard: Jakob Foillet, at the expense of Wendelin Humm, 1593.',size=19,italic=True),
-           para('English working edition, 2026. Prepared from the Staatsbibliothek zu Berlin digitisation, PPN766549208, with per-page Apple Vision OCR as an aid to comparison with the scans.',size=19,italic=True),
-           para('Translation prepared with Astra. The complete OCR and second source-image comparisons are recorded in the audit ledger. External-edition collation and final proof review remain in progress.',size=19,italic=True),
+           para('English reading edition, 2026. Prepared from the Staatsbibliothek zu Berlin digitisation, PPN766549208, with per-page Apple Vision OCR as an aid to comparison with the scans.',size=19,italic=True),
+           para('Translation prepared with Astra. The complete OCR and second source-image comparisons are recorded in the audit ledger. External sources have been checked selectively; unresolved references and readings are identified in the editorial notes.',size=19,italic=True),
            para('English translation licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). The sixteenth-century source is in the public domain.',size=19,italic=True),boundary(front=True)]
     body.extend(front)
     body.append(para("Translator’s Note",style='Heading1'))
-    body.append(para('This working English translation includes the original preliminary matter, all fifty indexed disputations, and the supplementary texts embedded in the collection. The first two opening translations were made afresh with the remainder of this manuscript.'))
+    body.append(para('This English translation includes the original preliminary matter, all fifty indexed disputations, and the supplementary texts embedded in the collection. The first two opening translations were made afresh with the remainder of this manuscript.'))
     body.append(para('The translation preserves the author’s numbered propositions, repetitions, quotations and polemical language. Editorial notes distinguish source anomalies, emendations and unresolved readings. Original page anchors remain in the editable master.'))
-    body.append(para('The complete translation has been compared sequentially with the OCR and the source images, including the supplementary material and marginal references. Notes identify located external sources and distinguish source wording from later reference numbering or interpretation. Some early-edition citations, personal names and damaged readings remain unresolved; the audit ledger records these limits. This is a review proof, not a publication-ready edition.'))
+    body.append(para('The complete translation has been compared sequentially with the OCR and the source images, including the supplementary material and marginal references. Notes identify located external sources and distinguish source wording from later reference numbering or interpretation. Some early-edition citations, personal names and damaged readings remain unresolved; the audit ledger records these limits. This reading edition does not claim exhaustive verification of every historical citation. Repeated editorial notes refer back to their first numbered occurrence.'))
     body.append(boundary(start=1))
     body.append(para('Table of Contents',style='TOCHeading'))
     toc=para();field(toc,'TOC \\o "1-1" \\h \\z', 'Update this field in Word or LibreOffice to display page numbers.');body.append(toc)
@@ -193,6 +193,17 @@ def main(path):
             pp=p.find(w('pPr'))
             if pp is None: pp=add(p,'pPr')
             prop(pp,'jc',val='left')
+            prop(pp,'spacing',before=0,after=80,line=240,lineRule='auto')
+            for r in p.findall(w('r')):
+                if r.find(w('t')) is not None:
+                    rp=r.find(w('rPr'))
+                    if rp is None:rp=E.SubElement(r,w('rPr'));r.remove(rp);r.insert(0,rp)
+                    prop(rp,'sz',val=19);prop(rp,'szCs',val=19)
+            for link in p.findall(w('hyperlink')):
+                for r in link.findall(w('r')):
+                    rp=r.find(w('rPr'))
+                    if rp is None:rp=E.SubElement(r,w('rPr'));r.remove(rp);r.insert(0,rp)
+                    prop(rp,'sz',val=19);prop(rp,'szCs',val=19)
         data['word/footnotes.xml']=E.tostring(notes,encoding='utf-8',xml_declaration=True)
 
     settings=E.fromstring(data['word/settings.xml']);prop(settings,'mirrorMargins');prop(settings,'updateFields',val='true')

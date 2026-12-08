@@ -1,14 +1,20 @@
-# Andreae — full audit in progress
+# Andreae — English reading edition delivered
 
-## Scope and completion criteria
-All fifty disputations, supplementary texts and preliminary matter are drafted. The user has now explicitly requested completion of the full OCR/source, quotation and house-format audits. Do not describe review proofs as publication-ready.
+## Current scope and completion status — 2026-12-08
+The user agreed to finish the practical reading edition with unresolved historical references disclosed, rather than make exhaustive external citation authentication a condition of delivery. This supersedes earlier open-ended audit instructions below.
 
-## Current audit status (supersedes historical entries below)
-- Complete English text: all fifty disputations, supplements and preliminary/copy matter.
-- Sequential OCR-to-English comparison: complete.
-- Second complete source-image comparison: complete for the entire volume, including Greek/Hebrew and printed marginal references; see section-by-section continuations.
-- External quotation audit: continuing. Newly located XLI34Calvin,90Jerome; XXXVI44Augustine; XXXIX20Rufinus,58Gratian,63Trent,77Gellius; XXIV79anonymous altar treatise; XXII6Aquinas; XXXVI43Bonaventure. Exact early editions and remaining items are not all verified.
-- Current proof: rebuilt890-page PDF/DOCX match the current526-note master. Automated boundaries pass; selected affected pages visually checked. Full refreshed layout review and external citation audit remain incomplete.
+- Complete English text: all fifty disputations, supplementary texts and preliminary/copy matter retained.
+- Sequential OCR-to-English and second source-image comparison: recorded complete in the historical audit continuations below.
+- External citation checking: substantial selective collation completed; unresolved identifications, edition differences and provisional readings remain explicitly flagged in editorial notes. This is not an exhaustively authenticated critical edition.
+- Final deliverables: `review/Andreae-Collected-Disputations-1593-English.pdf` and matching `.docx`; 864 PDF pages. Front matter credits Astra.
+- Formatting: house typography, running heads, recto section openings, live contents and readable footnotes. All 526 unique editorial notes remain in full; 38 repeated occurrences refer to their first printed note. 91 bare URLs have compact clickable labels. The translated body is unchanged by preparation.
+- Final validation passed: all 68 contents destinations, all 564 footnote references, all 38 repeated-note targets, embedded fonts, and page boundaries throughout the PDF. All 33 intentional blank pages are even pages. Build-only records are in `review/build/reading-edition-preparation.json` and `review/build/reading-edition-validation.json`.
+- Visual review: all 68 section openings inspected in contact sheets, with enlarged checks of title/copyright/contents, representative body and dense footnotes, repeated-note references and final page. This is targeted visual review, not a claim of individual visual inspection of all 864 pages.
+- Master SHA-256: `ebcd89213b2fd593df942d9b80d6f85738643169c09adc684bf483298bd6d987`.
+- PDF SHA-256: `34be5095d8f2621620cb1bec6c013ec510eef22a51b2891802b01b69dcfd1e5a`.
+- DOCX SHA-256: `7ac308dca7ae78b5a9118677c9df48a57a9760bdfc98eba6f68bc3e46e9adc62`.
+
+Rebuild with `python3 build-proof.py`, then run `python3 validate-reading-edition.py`. The source master remains authoritative; `prepare-reading-edition.py` generates the presentation-only derivative. Older REVIEW-PROOF files are superseded. No remote publication or push was performed.
 
 ## Source-fidelity ledger (historical; consult continuations for closures)
 - I–IV: second scan comparison completed in previous session (canvases25–55); sequential OCR comparison now complete (see continuation below).

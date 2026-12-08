@@ -14,9 +14,10 @@ root=vol.parents[1]
 review=vol/'review'
 master=review/'andreae-disputationes.md'
 build=review/'build';build.mkdir(exist_ok=True)
-stem='Andreae-Collected-Disputations-1593-English-REVIEW-PROOF'
+stem='Andreae-Collected-Disputations-1593-English'
 docx=build/'house-proof.docx'
-subprocess.run(['pandoc',str(master),'-f','markdown+smart','-t','docx',
+subprocess.run(['python3',str(vol/'prepare-reading-edition.py')],check=True)
+subprocess.run(['pandoc',str(build/'reading-edition.md'),'-f','markdown+smart','-t','docx',
     '--reference-doc='+str(root/'shared/reference-custom.docx'),'-o',str(docx)],check=True)
 subprocess.run(['python3',str(vol/'format-proof-docx.py'),str(docx)],check=True)
 soffice='/Applications/LibreOffice.app/Contents/MacOS/soffice'
@@ -46,7 +47,7 @@ with tempfile.TemporaryDirectory(prefix='andreae-proof-') as work:
         source=build/('house-proof.'+ext)
         (review/(stem+'.'+ext)).write_bytes(source.read_bytes())
     record={'manuscript_sha256':hashlib.sha256(master.read_bytes()).hexdigest(),
-            'proof_status':'review; full audit pending',
+            'proof_status':'English reading edition; unresolved source references disclosed in editorial notes',
             'layout':'Royal; Palatino 11; IM FELL English titles; mirrored margins; recto sections; live running heads; expanded TOC',
             'pdf_pages':len(text.split('\f'))-1,
             'outputs':{ext:hashlib.sha256((review/(stem+'.'+ext)).read_bytes()).hexdigest() for ext in ['pdf','docx']}}
