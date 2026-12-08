@@ -1,7 +1,7 @@
 {
-  "master_sha256": "bda551a5c06d95a91e385d1c2b8a6366b280c66f89ec80de6d28d91ae404f506",
-  "word_count_including_notes_and_anchors": 38315,
-  "footnote_definitions": 128,
+  "master_sha256": "3061e20739ada707a4aa243cb4055f90a3ba85257afcee984e98c9a39ca35f0f",
+  "word_count_including_notes_and_anchors": 39912,
+  "footnote_definitions": 133,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA25-IA1, Locus III on Christ\u2019s incarnation, remains untranslated. Locus II complete."
+    "PA26-IA1, Locus III Question I, Origen In diversis homiliis1, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

@@ -1976,7 +1976,127 @@ And again the same, in the same Discourse to Asclepius, when someone asked conce
 
 He therefore knew him to be one, and to exist in his own subsistence, and to give life to all things and nourish them, and as brought forth from the holy fountain of God and the Father. For he proceeds from him according to nature, and through the Son is supplied to the creature.[^ii-q11-hermes-spirit]
 
-<!-- RESUME: PA25-IA1, Locus III on Christ’s incarnation, remains untranslated. Locus II complete. -->
+# Locus III. Christ’s Incarnation and the Adorable Union of Both Natures in One Person
+
+*Christi incarnatio, et adoranda unio utriusque naturae in unam personam*
+
+<!-- source: BNBBAAAAcAAJ, PA25-IA1 -->
+
+I. With what reverence the incarnation of the Son of God is to be considered, and what is the greatness and excellence of this benefit.
+
+II. Why the Son of God willed to descend and assume flesh.
+
+III. An explanation of the adorable mystery of the inseparable union of Christ’s two natures in one person, and of the communication of attributes.
+
+IIII. Rules to be observed concerning the union and communication of the attributes of Christ’s natures.
+
+V. Christ, true and perfect God and man, is mediator between God and man according to both natures.
+
+VI. Whether Christ’s flesh, or his true humanity, assumed by the divinity and united to the Godhead, is to be adored.
+
+## Christ’s Incarnation and the Adorable Union of Both Natures in One Person
+
+**Genesis 3.** “The woman’s seed shall bruise thy head.”
+
+**Genesis 22.** “In thy seed shall all the nations be blessed.”
+
+**Genesis 49.** “The sceptre shall not be taken away from Judah, nor a ruler from his thigh, until he come who is to be sent; and he shall be the expectation of the Gentiles.”[^iii-catena-genesis]
+
+**Numbers 24.** “I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel.”
+
+**Deuteronomy 18.** “The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken.”
+
+**Judges 6.** See the chapter.
+
+**2 Samuel 7.** See the chapter.
+
+**2 Samuel 23.** See the chapter.
+
+<!-- source: BNBBAAAAcAAJ, PA26 -->
+
+**1 Chronicles 17.** “When thy days be expired that thou must go to be with thy fathers, I will raise up thy seed after thee, which shall be of thy sons; and I will establish his kingdom. He shall build me an house, and I will stablish his throne for ever. I will be his father, and he shall be my son.”
+
+**1 Kings 6.** See the chapter.
+
+**4 Esdras 2.** “Therefore I say unto you, ye Gentiles, who hear and understand: await your shepherd; he shall give you the rest of eternity, for he is near at hand who shall sleep at the end of the age.”[^iii-catena-esdras]
+
+**Psalm 2.** “The LORD hath said unto me, Thou art my Son; this day have I begotten thee.”
+
+**Psalm 72.** “Give the king thy judgments, O God, and thy righteousness unto the king’s son.”
+
+**Psalm 89.** “He shall cry unto me, Thou art my father, my God, and the rock of my salvation. Also I will make him my firstborn, higher than the kings of the earth.”
+
+**Psalm 110.** “The LORD said unto my Lord, Sit thou at my right hand.”
+
+**Psalm 132.** “The LORD hath sworn in truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne.”
+
+**Isaiah 7.** “Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.”
+
+**Isaiah 9.** “For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder.”
+
+**Isaiah 11 and 12.** See the chapters.
+
+**Isaiah 35.** “Strengthen ye the weak hands, and confirm the feeble knees, etc.”
+
+**Isaiah 60.** See the chapter.
+
+**Isaiah 61.** See the chapter.
+
+**Isaiah 62.** See the chapter.
+
+**Jeremiah 23.** See the chapter.
+
+**Jeremiah 33.** See the chapter.
+
+**Zechariah 2.** “Sing and rejoice, O daughter of Zion: for, lo, I come, and I will dwell in the midst of thee, saith the LORD, etc.”
+
+**Zechariah 9.** “Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”
+
+**Haggai 2.** “Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land; and I will shake all nations, and the desire of all nations shall come.”
+
+**Micah 5.** “Out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.”
+
+**Malachi 3.** “Behold, I will send my messenger, and he shall prepare the way before me: and the LORD, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in.”
+
+**Matthew 1.** See the chapter.
+
+**Matthew 3 and 17.** “This is my beloved Son, in whom I am well pleased.”
+
+**Matthew 16.** “But whom say ye that I am? And Simon Peter answered and said, Thou art the Christ, the Son of the living God.”
+
+**Luke 1.** “Behold, thou shalt conceive in thy womb, and bring forth a son, and shalt call his name JESUS. He shall be great, and shall be called the Son of the Highest: and the Lord God shall give unto him the throne of his father David: and he shall reign over the house of Jacob for ever; and of his kingdom there shall be no end.”
+
+**Luke 2.** See the chapter.
+
+**John 1.** “The Word was made flesh, and dwelt among us, and we beheld his glory, the glory as of the only begotten of the Father, full of grace and truth.”
+
+**John 3.** “No man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven.”
+
+**In the Same Place.** “For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.”
+
+**John 7.** “But when Christ cometh, no man knoweth whence he is.”
+
+**John 8.** “Your father Abraham rejoiced to see my day: and he saw it, and was glad.”
+
+**John 20.** “But these are written, that ye might believe that Jesus is the Christ, the Son of the living God.”[^iii-catena-john]
+
+**Romans 1.** “Who was born of the seed of David according to the flesh; who was declared to be the Son of God with power, according to the Spirit of sanctification, by the resurrection from the dead—Jesus Christ our Lord.”[^iii-catena-romans]
+
+<!-- source: BNBBAAAAcAAJ, PA26-IA1 -->
+
+**Galatians 4.** “But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law, etc.”
+
+**1 Timothy 3.** “And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, etc.”
+
+**Philippians 2.** “Who, being in the form of God, thought it not robbery to be equal with God: but emptied himself, taking the form of a servant, being made in the likeness of men, and being found in fashion as a man.”
+
+**Hebrews 1.** “Who being the brightness of his glory, and the express image of his substance.”
+
+**Colossians 2.** “Who is the image of the invisible God, the firstborn of every creature: for by him were all things created, that are in heaven, and that are in earth, etc. All things were created by him, and for him: and he is before all things, and by him all things consist, etc. For it pleased the Father that in him should all fulness dwell.”
+
+**Colossians 2.** “For in him dwelleth all the fulness of the Godhead bodily.”[^iii-catena-paul]
+
+<!-- RESUME: PA26-IA1, Locus III Question I, Origen In diversis homiliis1, remains untranslated. -->
 
 
 
@@ -2243,3 +2363,14 @@ He therefore knew him to be one, and to exist in his own subsistence, and to giv
 [^ii-q11-plato-king]: PA25. The source’s *subincessionem* and the following syntax concerning succession and subordination are difficult; the rendering is provisional. The concluding criticism of three distinct gods is preserved alongside the claim about the holy and consubstantial Trinity, without harmonizing their tension. *Aconitum* is translated generically as “poison”; this retains the source’s argument without endorsing its botanical identification. The claim about Plato’s fear of Anytus and Meletus is the historical author’s conjecture.
 
 [^ii-q11-hermes-spirit]: PA25. Parallels occur in Mead’s [Cyril fragments XVI–XVIII](https://sacred-texts.com/gno/th3/th339.htm). Musculus’s *ante lucem mentalem* and *verbum ipsum revelaret* are retained as printed; the parallel differs in its treatment of the light and of the disclosure of the discourse. The last quotation’s *producitur adiuvans spiritu et vita* is difficult and is rendered provisionally. The final Christian interpretation of procession from the Father and supply through the Son is retained in full. These parallels do not resolve the Latin intermediary or authenticate the ancient Hermetic attributions.
+
+
+[^iii-catena-genesis]: PA25-IA1. The catena is compared with the local KJV, preserving Musculus’s excerpt boundaries. Genesis 3:15 is explicitly paraphrased as the woman’s seed bruising the serpent’s head; Genesis 22:18 omits “of the earth.” Genesis 49:10 follows the Latin wording about the ruler’s thigh, one who is to be sent, and the expectation of the Gentiles, differing materially from the KJV’s Shiloh and gathering of the people; it is therefore translated directly. All reference-only entries are retained.
+
+[^iii-catena-esdras]: PA26. The printed “1 Reg. 6” reference is retained as “1 Kings 6”; whether this means modern 1 Kings or 1 Samuel under older nomenclature remains unresolved. The following passage is labeled 4 Esdras 2 (2 Esdras in the KJV Apocrypha). Its visible final verb is *dormiet*, “shall sleep,” not “shall come.” That unusual wording is retained pending external Latin collation. The passage is not silently rewritten to a familiar biblical version.
+
+[^iii-catena-john]: PA26. John 20:31 adds *vivi*, “living,” absent from the local KJV; the addition is preserved. John 7:27 quotes the speakers’ assertion about the Christ, not an independent declaration by the evangelist. The source’s *habitabit* at John 1:14 appears future, whereas the received verse and KJV are past; the English uses the KJV past and records the printed difference here. The remaining canonical quotations on this leaf have been checked against the KJV without expanding their endings or replacing “etc.” with omitted material.
+
+[^iii-catena-romans]: PA26. Romans 1:3–4 places “Jesus Christ our Lord” at the end and uses *spiritum sanctificationis*, “Spirit of sanctification”; these source features are retained rather than silently rearranged into the KJV’s form. “Born” translates *genitus*. The source omits the opening “Concerning his Son.”
+
+[^iii-catena-paul]: PA26-IA1. Philippians 2:6–8 retains *exinanivit* as “emptied” rather than the KJV’s “made himself of no reputation,” and stops before the humbling and obedience clause. Hebrews 1:3 retains *substantiae* as “substance,” relevant to the coming discussion of natures and person. The first Colossians heading is printed “2,” but its text is Colossians 1:15–17,19; the source’s chapter label and two omissions marked “etc.” are preserved. The second Colossians heading correctly introduces 2:9. Galatians 4:4 and 1 Timothy 3:16 retain their printed “etc.” endings.
