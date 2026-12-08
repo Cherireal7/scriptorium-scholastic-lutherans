@@ -1373,7 +1373,141 @@ For consider how it is among men. Thou askest what father Abraham is? The answer
 
 For Father and Son are names of relation, but the name of substance is one, namely God. Therefore each retains his own name of relation, while they commonly possess the one name of substance. Thus, although one is called Father and the other Son, the Son is nevertheless God just as the Father is God. By those two names true generation is known; by this one common name substantial unity is shown.[^ii-q4-check]
 
-<!-- RESUME: PA15-IA1 lower, Locus II Question V, ESTNE PERSONARUM TRINITATIS aequalis divinitas, beginning Hilary Psalm37, remains untranslated. -->
+## Question V. Are the Godhead, Majesty, Eternity, and Power of the Persons of the Trinity Equal?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA15-IA1, lower portion -->
+
+### Hilary, On Psalm 37
+
+*Margin: How the Father is said to be greater than the Son.*
+
+For the Father is greater than the Son, but as Father to Son, by generation, not by kind. For he is Son and has come forth from him; and although the property of the Father’s designation differs, yet the nature does not differ. For God born of God is not unlike the begetting substance.[^ii-q5-hilary]
+
+<!-- source: BNBBAAAAcAAJ, PA16 -->
+
+### Hilary, On the Unity of the Father and the Son
+
+*Margin: What God is, how many names are attributed to God’s Son in Scripture, and why.*
+
+Lastly, according to our capacity, our strength, and our faith, let us consider what God is, and see whether anything can be compared with him. Certainly God is that which, even when spoken, cannot be spoken; when estimated, cannot be estimated; when compared, cannot be compared; when defined, grows beyond his very definition.
+
+He covers heaven with his hand, encloses the whole world in his fist; all things do not know him wholly, and by fearing know him, whose name and power they serve.
+
+The world bears witness to him from the momentary succession of the elements themselves.
+
+There is a certain Reason, called *Logos* among the Greeks, which distinguishes persons or names between Father and Son; for the Son himself is called Reason, yet this Reason is called by many names. Sometimes he is called Word, sometimes power, sometimes wisdom, sometimes right hand, sometimes arm, sometimes pearl, sometimes treasure, sometimes nets, sometimes plough, sometimes fountain, sometimes rock, sometimes cornerstone, sometimes lamb, sometimes man, sometimes calf, sometimes eagle, sometimes lion, sometimes way, sometimes truth, sometimes life, since God is all things and in all.
+
+And by these names the mysteries of the divine dispensations are known.
+
+For he is called Word because he proceeded properly from the divine mouth, and the Father neither commanded nor did anything without him.
+
+He is called power because he is truly from God and always with God, and all the Father’s might rests in him.
+
+He is called wisdom because, coming from the Father’s heart, he revealed secrets in heavenly things.
+
+He is called right hand because through him all divine works have been accomplished.
+
+He is called arm because all things are held by him.
+
+He is called pearl because nothing more precious than he is found.
+
+He is called treasure so that in him all the hidden riches of the heavenly kingdoms may be acknowledged.
+
+He is called nets because through him and in him a multitude of nations, like fishes, is gathered from the sea of the world into the Church, where the distinctions of good and evil are known.
+
+He is called plough because by the sign of his cross the breasts of the nations are broken up, that they may be prepared for the necessary seed.
+
+He is called a fountain of water because from him the hearts of the thirsty are watered by the grace of heavenly water.
+
+He is called rock because he affords strength to believers and hardness to unbelievers.
+
+He is called cornerstone because, as the one mediator, he joined both walls of the Old and New Testament, holding them within himself.
+
+<!-- source: BNBBAAAAcAAJ, PA16-IA1; extract continues -->
+
+He is called lamb so that Christ’s innocence and passion may be shown.
+
+He is called man because according to the flesh he deigned to be born for us men.
+
+He is called calf because he endured suffering for our salvation.
+
+He is called eagle because after his venerable resurrection he flew back to the Father as though upon the oars of wings.
+
+He is likewise called lion because he is the King of kings, who crushed death and the devil by the might of his power.
+
+He is the way because through him we have access to God the Father.
+
+He is the truth because he knows no falsehood.
+
+He is the life because he quickens all things.
+
+Thou seest, therefore, that through these names the meanings of the divine dispositions and works have been shown beforehand, yet God himself has not thereby been properly defined. Therefore the Father is God immense, eternal, incomprehensible, inestimable. His Son, our Lord, is also as great as the Father is, yet not from elsewhere, but from the Father; for he says, “I came forth from the Father,” that is, light of light.[^ii-q5-names]
+
+### Augustine, On the Trinity, Book 2, Chapter 1
+
+*Margin: Certain forms and rules of Scripture’s speech concerning the Father and the Son.*
+
+I. For some things are set down in the Scriptures concerning the Father and the Son so as to indicate the unity and equality of substance, as this: “I and the Father are one”; and, “Being in the form of God, he thought it not robbery to be equal with God”; and whatever things are of this kind.
+
+II. But some are set down so as to show the Son lesser because of the form of a servant, that is, because of the assumed creature of mutable and human substance; as when he says, “For my Father is greater than I”; and, “The Father judgeth no man, but hath committed all judgment unto the Son.” For a little afterwards he says in consequence, “And hath given him authority to execute judgment also, because he is the Son of man.”
+
+III. Again, some things are set down neither to show him lesser nor equal, but only to intimate that he is from the Father, as this: “For as the Father hath life in himself; so hath he given to the Son to have life in himself”; and this: “The Son can do nothing of himself, but what he seeth the Father do.”[^ii-q5-rules]
+
+### Augustine, On the Faith to Peter
+
+*Margin: In the Trinity there is equal eternity, greatness, and power.*
+
+None of these precedes another in eternity, or exceeds another in greatness, or surpasses another in power. For, as regards the unity of the divine nature, the Father is neither earlier nor greater than the Son or the Holy Spirit, nor is the Son earlier or greater than the Holy Spirit. For it is eternal and without beginning that the Son exists from the Father’s nature; and eternal and without beginning that the Holy Spirit proceeds from the nature of the Father and the Son. For this reason, therefore, we rightly believe and say that the three are one God, because there is altogether one eternity, one immensity, and naturally one Godhead of the three persons.[^ii-q5-fide]
+
+### Augustine, On True Innocence, Chapter 55
+
+Every substance which is not God is a creature, and that which
+
+<!-- source: BNBBAAAAcAAJ, PA17; extract continues -->
+
+*Margin: In the Godhead of the Trinity there is no difference.*
+
+is not a creature is God. Therefore there is no difference in the Godhead of the Trinity, since that which is less than God is not God.[^ii-q5-innocence]
+
+## Question VI. Is the Adoration of the Persons of the Trinity Equal, One and the Same?
+
+*Answer.*
+
+### Basil, Hexaemeron, Homily 10
+
+*Margin: A most manifest testimony of God’s unity and Trinity in this saying: Let us make man; God made man.*
+
+“And God made man.” He said “Let us make,” and did not say “They made,” lest thou seize an occasion for a multitude of gods. For if a plural person had been introduced, insatiable men would have made gods, heaping up a great abundance of gods for themselves. But now, “Let us make,” that thou mayest know Father and Son and Holy Spirit. “God made man,” that thou mayest have one Godhead—not, however, one substance, but one power—one majesty, not sparing in adoration, not dividing into a multitude of gods. He did not say, “Gods made man,” but “God made.” The substance of the Father is proper to him, that of the Son proper to him, and that of the Holy Spirit proper to him. Why, then, not three? Because there is one Godhead. For the Godhead which I see in the Father, this I see also in the Son; and that which I see in the Son, this also in the Holy Spirit, because the form in both is one, and the beginning from the Father in the Son is the same; therefore among us also there is one adoration and glorification.[^ii-q6-basil]
+
+### Ambrose, On Romans, Chapter 9
+
+*Margin: There is no distinction in the adoration and worship of the Father and the Son.*
+
+What, then, remains except that the Father be believed God, and the Son God, and nevertheless both one God? For whether someone adores the Father or the Son, he is said to adore one God; and in serving the Father or the Son, service is rendered to one God. Therefore there is no distinction, because he who adores the Son adores the Father also, and in these things he who serves the Father serves the Son.[^ii-q6-ambrose]
+
+### Gregory Nazianzen, Oration
+
+*Margin: What the confession of unity and Trinity ought to be, and how the whole Trinity is to be adored.*
+
+Keeping the good deposit which we received from our fathers, we adore Father and Son and Holy Spirit, recognizing the Father in the Son and the Son in the Spirit. In their name we were baptized; in them we also believe; with them we also take our place, separating rather than confounding—not at all three and one; for they are not without subsistence, nor are they of one subsistence, so that our riches should be in names and not at all in realities. Yet we also call the three one, but one not in substance, but in Godhead, adoring unity in Trinity, and referring the Trinity to unity. For the whole is to be adored, the whole is royal, of one power, of one glory, above worldly things, above times, uncreated, invisible, unsearchable, incomprehensible. And in what order it stands toward itself, it alone knows. Nevertheless it is worshipped and adored by us, and it alone enters the Holy of Holies and leaves every creature outside.[^ii-q6-gregory-difficulty]
+
+<!-- source: BNBBAAAAcAAJ, PA17-IA1 -->
+
+### Gregory Nazianzen, Oration
+
+*Margin: The Godhead is to be honoured equally, without distinction, in the three persons.*
+
+Believe that the Trinity is one pearl, alike on every side, and shining equally. For if a pearl is disfigured in any part, all its beauty vanishes. Thus, when thou dishonourest the Son in order to venerate the Father, the Father by no means receives thy honour, nor is he glorified by the Son’s dishonour. If a wise son makes a father glad, how much more shall the Son’s honour be the Father’s honour? If thou receivest this also, do not glorify the Son through the Father’s dishonour; similarly, neither is the Father glorified by the Son’s dishonour. If thou dishonourest the Holy Spirit, the Son does not receive thy honour. For although he is not from the Father as the Son is, nevertheless he is from the same Father. But honour the whole, or dishonour the whole, to indulge thyself. I do not receive thy half-veneration; I desire thee to be wholly devout.
+
+### Gregory Nazianzen, On Theology, Book 5
+
+*Margin: Father, Son, and Holy Spirit are to be worshipped with one and the same reverence.*
+
+For my part I certainly think thus concerning these things, and gladly think so; and whoever is my friend does the same: the Father is to be worshipped as God; the Son is to be worshipped as God; the Holy Spirit is to be worshipped as God; three properties, and one Godhead. For it is not divided at all, whether thou regardest glory, honour, essence, or kingdom.[^ii-q6-check]
+
+<!-- RESUME: PA17-IA1 lower, Locus II Question VII, QUODNAM DISCRIMEN PERSONARUM, beginning Epiphanius Book2 Heresy57, remains untranslated. -->
 
 
 
@@ -1537,3 +1671,21 @@ For Father and Son are names of relation, but the name of substance is one, name
 [^ii-q4-augustine]: The opening prints *Cum autem pater est, non illud est, quod illud est*; the repeated *illud* is rendered with its contextual contrast, “insofar as he is Father, he is not what the other is.” Exact external Latin collation remains necessary. *Ad se* and *ad filium/patrem* are consistently distinguished as reference to himself and relation to another. The human analogy is preserved together with Augustine’s express statement that divine unity does not admit the plurality predicated of Abraham and Isaac. The heading is printed Psalm 68; no unverified modern paragraph number is supplied.
 
 [^ii-q4-check]: All four extracts and four marginal notes of Question IV are retained, including the full Abraham/Isaac analogy and its repeated questions and answers. The Epiphanius and Fulgentius historical reference divisions remain open to external collation; scan comparison has been completed for this translated range.
+
+[^ii-q5-hilary]: The source contrasts *generatione* with *genere*: generation or relation of origin, not difference of kind. Both that contrast and the following affirmation of the same nature are retained. The printed Psalm 37 heading remains to be collated with the external Hilary text.
+
+[^ii-q5-names]: This repeats and greatly extends the definition previously quoted under Hilary and Gregory headings. All twenty names in the opening list and all subsequent explanations are retained. The attributed *On the Unity of the Father and the Son* is the compilation noted earlier, with material parallel to *De fide orthodoxa*; its heading is not authenticated as an independent Hilary work. The Latin *ratio* is rendered “Reason,” with *Logos* preserved, rather than making it indistinguishable from the next separately explained name, “Word.” The closing allusion is John 16:28. The earlier external PL10 transcription supplies a close parallel; Musculus’s exact wording and excerpt boundaries remain the base.
+
+[^ii-q5-rules]: The three original marginal Roman numerals are retained as numbered paragraphs under the common marginal heading. Scriptural quotations correspond to John 10:30, Philippians 2:6, John 14:28, 5:22, 5:27, 5:26, and 5:19. The KJV forms are used where compatible with the abbreviated quotations; no omitted verse endings are supplied. The three categories—equality, assumed servant-form, and origin from the Father—are not merged.
+
+[^ii-q5-fide]: The source’s Augustine attribution is retained, but *De fide ad Petrum* is transmitted as Fulgentius of Ruspe’s work in the [external Latin edition](https://la.wikisource.org/wiki/De_fide_%28Fulgentius_Ruspensis%29). The passage corresponds to chapter 1, section 4, there, with some abbreviation: Musculus combines the opening into *Nullus horum alium aut praecedit aeternitate* and shortens the intervening comparison of the Son with the Spirit. Those source abbreviations are retained. This attribution correction belongs in the apparatus, not as a silent replacement of Musculus’s heading. The source’s procession from the nature of Father and Son is translated in full.
+
+[^ii-q5-innocence]: This repeats the complete extract already given under Question I of Locus I. It corresponds to Prosper’s *Sentences* 55, previously compared in the citation ledger. The repeated text, source heading, and new marginal note are all retained.
+
+[^ii-q6-basil]: The historical heading “Hexaemeron, Homily 10” is preserved; exact work and recension remain to be established. The source uses *substantia* for the distinct subsistences, in contrast to the one Godhead and power; compare the explicit Greek/Latin terminology discussion in Locus II, Question I. It reads *non parciens circa adorationem*, literally “not sparing in adoration,” followed by *non partiens*, “not dividing.” A possible typographical error in the first term remains unresolved, and the printed wording is retained. The sentence about insatiable men has an implicit object of “made”; “gods” is supplied from the immediately surrounding argument, not from a separate source.
+
+[^ii-q6-ambrose]: The source’s Ambrose heading is retained. The Romans commentary’s attribution and precise chapter passage require external collation; the heading is not treated as authentication of Ambrose’s authorship.
+
+[^ii-q6-gregory-difficulty]: The print has *prius dividentes quam confundamus, nequaquam tria & unum* followed by *sed & tria unum dicimus*. The first phrase about “three and one” is anomalous beside the latter and is retained rather than silently repaired. Exact Latin/Greek collation is required. Likewise, *non substantia unum, sed deitate* is translated literally; in this passage “substance” is used in the sense of distinct subsistence, as indicated by the preceding sentence. The passage must not be harmonized by suppressing its terminology.
+
+[^ii-q6-check]: Question V contains five extracts and five marginal notes, plus the three numbered rules; Question VI contains five extracts and five marginal notes. All are retained. The pearl passage includes the allusion to Proverbs 10:1 and the repeated prohibition of dishonouring Father or Son. Exact Gregory oration identifications and historical numbering remain open; scan comparison does not certify all these attributions.

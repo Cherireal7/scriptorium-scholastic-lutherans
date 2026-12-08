@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: original title PP1; complete 22-line epigram PP2; dedication PP3–PP7 revised against scans; author catalogue PP8; Locus I outline and first Scripture catena; all of Question I, PA1 through upper PA2; section II’s complete Scripture catena and all of Question II, lower PA2 through upper PA4; section III’s complete Scripture catena and all eleven extracts in its question, lower PA4 through upper PA5-IA1; section IV’s complete catena and twenty-one extracts through the end of PA7-IA1.
-- **Exact next untranslated point: PA15-IA1 lower, Locus II Question V, “ESTNE PERSONARUM TRINITATIS aequalis divinitas,” beginning Hilary On Psalm 37.** Locus I complete; Locus II outline, catena and Questions I–IV complete.
+- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–VI (lower PA10 through upper PA17-IA1). Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA17-IA1 lower, Locus II Question VII, “QUODNAM DISCRIMEN PERSONARUM,” beginning Epiphanius Book 2, Heresy 57, “Ego & pater unum sumus.”** Locus I complete; Locus II outline, catena and Questions I–VI complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -75,7 +75,7 @@ Andreae finished at `ee67c7c`; do not restart or modify. Selnecker’s *Paedagog
 
 All 554 base images, 554 enlarged images, and 554 raw Latin OCR text files now exist. The assembled raw OCR file was written after the full run, with no failed tasks reported. Source image dimensions were parsed from PNG/JPEG headers; files named .png may contain JPEG data returned by Google. The OCR similarity detector did not recover the visually known duplicate pages: its empty candidate list must not be treated as an audit clearance.
 
-Mechanical checkpoint: 79 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
+Mechanical checkpoint: 88 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
 
 ## T4 checkpoint
 
@@ -110,3 +110,9 @@ PA11-IA1 lower through PA14-IA1 before Question III: 21 extracts, 21 margins, an
 ## T9 — Locus II Questions III–IV complete
 
 PA14-IA1 through PA15-IA1 before Question V. Three enlarged images compared; QIII six extracts/six margins, QIV four extracts/four margins. Entire Abraham/Isaac dialogue retained. Consequential repeated illud in Augustine flagged; source Thesaurus heading and irregular opening preserved with note. Biblical allusions identified; exact historical chapter divisions remain pending.
+
+## T10 — Locus II Questions V–VI complete
+
+PA15-IA1 lower through upper PA17-IA1: five enlarged images read. QV five extracts/five margins, with all twenty Christological names and explanations and Augustine’s three numbered rules. QVI five extracts/five margins. Source’s qualified substance terminology and anomalous non parciens/nequaquam tria clauses retained with notes. Fulgentius De fide I.4 Latin compared for the Augustine-headed extract; Musculus’s abbreviations disclosed. Prosper55 repeated in full.
+
+Current rough position: about 6.7% of numbered body folios translated, about 7.5% of listed scan images including preliminaries. These are position estimates, not an audit-completion or word-weighted percentage. No PDF/DOCX export. Latest remote remains0e53263; subsequent tranche commits are local pending a bulk push after hours, not every checkpoint.

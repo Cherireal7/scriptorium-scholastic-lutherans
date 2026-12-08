@@ -1,7 +1,7 @@
 {
-  "master_sha256": "640f68ba72ecb22c44851fab26d1535736c0922cc495a1982b4b54948e864598",
-  "word_count_including_notes_and_anchors": 24552,
-  "footnote_definitions": 79,
+  "master_sha256": "1a6fa6e0ed19bbb98e967c9d341f91b0cd5286ad292db4637d7969bb7e4a053b",
+  "word_count_including_notes_and_anchors": 27137,
+  "footnote_definitions": 88,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA15-IA1 lower, Locus II Question V, ESTNE PERSONARUM TRINITATIS aequalis divinitas, beginning Hilary Psalm37, remains untranslated."
+    "PA17-IA1 lower, Locus II Question VII, QUODNAM DISCRIMEN PERSONARUM, beginning Epiphanius Book2 Heresy57, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
