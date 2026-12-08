@@ -1,7 +1,7 @@
 {
-  "master_sha256": "289c68ad673c1ddd8f2d520c0d571e29357dd5fa313a724a43d949d571ab7a7e",
-  "word_count_including_notes_and_anchors": 57650,
-  "footnote_definitions": 214,
+  "master_sha256": "ae6fa433dca31b27d24b35e72793cccac8ad815a2957300264f8b491c81af1cf",
+  "word_count_including_notes_and_anchors": 60086,
+  "footnote_definitions": 225,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA37 lower, Locus III Question III, Cyril On the Trinity Book6 dialogue beginning Tunc splendor patris ille (continues PA37-IA1), remains untranslated."
+    "PA39 top, Locus III Question III, next IBIDEM continuation of Cyril Volume4 Letter8, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

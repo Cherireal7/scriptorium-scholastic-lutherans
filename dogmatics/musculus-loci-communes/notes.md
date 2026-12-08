@@ -1,6 +1,6 @@
 # Current state — 2026-12-08
 
-See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches Locus III Question III’s first44 extracts; resume at Cyril On the Trinity6 on PA37. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
+See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches Locus III Question III’s first56 extracts; resume at Cyril Letter8 continuation on PA39. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
 
 # Andreas Musculus — Loci communes theologici
 

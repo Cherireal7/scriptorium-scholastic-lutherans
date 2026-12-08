@@ -2812,7 +2812,109 @@ The only-begotten humbled himself, lowering himself into the form of a servant, 
 
 I shall speak, not caring even if it now seems less fitting. Since it was necessary, because of men’s falls and our sins, that the only-begotten should suffer, let him himself indeed give very great thanks; but let him know that humanity’s crimes were the occasion of that divine glory. For if we had not sinned, he would not have become like us, nor would he have endured the cross; and if he had not died, neither would he have attained to being worshipped both by us and by the saints.[^iii-q3-cyril-thanks]
 
-<!-- RESUME: PA37 lower, Locus III Question III, Cyril On the Trinity Book6 dialogue beginning Tunc splendor patris ille (continues PA37-IA1), remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA37 lower -->
+
+### Cyril, On the Trinity, Book 6
+
+*Margin: Whether Christ suffered only according to humanity.*
+
+**Cyril.** Then let that splendour of the Father, through whom all things were made, the Word who sits with him who begot him and is coeternal with him, and who is intangible and invisible, be said to suffer in his own nature: blows on his back, the piercing of nails in his hands and feet, a wound in his side, and the greatest of evils—I mean death.
+
+**Hermes.** But they will say that all these things happened according to humanity; for he suffered insofar as he was man.
+
+**Cyril.** But what, my friend? Do we not say that suffering befell the Son in the form of shame and dishonour?
+
+**Hermes.** Yes. For blessed Paul writes that he endured the cross, despising the shame. And he himself elsewhere says through the Prophet’s voice: “Therefore I was not confounded, but set my face as a firm rock,
+
+<!-- source: BNBBAAAAcAAJ, PA37-IA1; dialogue continues -->
+
+and I know that I shall not be confounded, because he who justified me is near.”
+
+**Cyril.** Tell me, did he raise his own temple, in which he underwent death and corruption? Was it as we do, as man, or as God from God, when he appeared in flesh?
+
+**Hermes.** As God from God.
+
+**Cyril.** Therefore that shame and the disgrace of humiliation afterwards disappeared, and the Son was glorified through the resurrection, although before, on account of his voluntary emptying, he had not declined a most unworthy and ignoble death.
+
+**Hermes.** But the Son is said to have received this glory from the Father.
+
+**Cyril.** You speak rightly, my friend, for I agree. For after he appeared as man, although he is the Father’s wisdom and power, death having been abolished by himself, and with the life with which he filled his own body from himself, he attributed what was done as to the fountain of his own subsistence. For it was fitting that no other thing or creature should be able to give life and show earthly flesh superior to corruption—even if it is understood to be Christ’s, insofar as it is called flesh—except the nature of deity alone.[^iii-q3-cyril6-dialogue]
+
+### Cyril, On the Right Faith
+
+*Margin: After the union, separation of the natures must not be admitted.*
+
+But someone will plausibly say: “Whom did the holy Virgin bear? A man, or certainly the Word from God?” We say that this too is an error and departs from truth and propriety. For do not divide Emmanuel for me after the union, nor separate him into a man in truth and God apart, forms of a double person. But you must by all means remember the words foretold by the apostles of our Lord Jesus Christ: that in the last times mockers will come in mockery, walking according to their own lusts; these are they who separate, sensual, not having the Spirit. Therefore there must in no way be a separation, so that two should appear after the union and each be understood apart.[^iii-q3-cyril-separation]
+
+### In the Same Place
+
+*Margin: After flesh has been assumed, the Word must not be freed from human things, and conversely.*
+
+For I say that it is an extraordinary nobility, to be referred to the nature alone which is queen of all, that the Lord of glory was crucified; and by the word of his power he is said to have been made better than the angels, assuming what was less, as I think, when he appeared as man. For it is written that we see Jesus a little lower than the angels, crowned with glory and honour because of the suffering of the cross. Shall we remove the Word born of God the Father from that eminence which substantially befits him, seeing him diminished below the angels’ glory because he is understood to be lower through the dispensation? By no means. For I think that God’s Word, after assuming flesh, must by no means be freed from human things, nor indeed that humanity, if understood and spoken of in Christ, is not to be deprived of divine glory.[^iii-q3-cyril-glory]
+
+### In the Same Place
+
+He is also proclaimed through the Scriptures sometimes as wholly
+
+<!-- source: BNBBAAAAcAAJ, PA38; extract continues -->
+
+*Margin: A rule to be observed.*
+
+man, while his divinity is passed over in silence according to the dispensation. But sometimes, conversely, as God, and his humanity is passed over in silence. Yet this in no way prejudices the unity from both.
+
+### In the Same Place
+
+*Margin: He who is before every age underwent death and rose again in glory.*
+
+And there is salvation in no other, nor is there another name under heaven, given among men, in which we must be saved. Therefore who is he who both underwent death and rose again in glory, and is from Nazareth, except Christ Jesus, who before every age was ineffably born of God the Father, and in the last and final moment of time also bodily from a woman?[^iii-q3-cyril-name]
+
+### In the Same Place
+
+*Margin: How dangerous it is to dare to divide Christ.*
+
+Therefore it is manifest that the things which belong naturally and properly to the Word from God the Father are preserved again even when he appeared as man. It is therefore dangerous to dare to divide him. For there is one Lord Jesus Christ, and through him the Father created all things. Therefore he is both creator, as God, and life-giving, as life, but is composed into a certain single mean from human things and properties which are above man.[^iii-q3-cyril-mean]
+
+### In the Same Place
+
+*Margin: He who was from the beginning is touched and handled.*
+
+“That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled, of the Word of life; and the life was manifested, and we have seen it, and bear witness, and shew unto you that eternal life, which was with the Father, and was manifested unto us.” Behold, he plainly says that he who was from the beginning was seen and endured touch. For Thomas cries, “My Lord and my God,” touching with his finger the side of the body and the marks of the nails.[^iii-q3-cyril-touch]
+
+### In the Same Place
+
+*Margin: After the union, no division must be admitted.*
+
+Therefore, compelled on every side to the truth, striving to walk according to what appears in the holy Scriptures and following the judgments of the fathers, we believe him to be truly the Son of God: he who is from Jesse’s root, from David’s seed, from a woman according to the flesh; who is with us under the law as man, and above us and above the law as God; who for us and like us is with us among the dead, and above us, on his own account, life-giving and life. We neither strip humanity of deity nor strip the Word of humanity after the ineffable and unspeakable union, but confess one and the same Christ from two things into a certain one, which appeared ineffably from two, according to the supreme union, namely, and not a conversion of nature.[^iii-q3-cyril-confession]
+
+### Cyril, On the Right Faith
+
+*Margin: Mary bore not a mere man, but God incarnate.*
+
+But those who foolishly say that the holy Virgin is not the God-bearer necessarily fall into saying that there are two sons of God. For if the holy Virgin did not bodily bear God incarnate, they are altogether necessarily compelled, even unwillingly, to confess that she bore an ordinary man, who was in nothing more excellent than we. And how
+
+<!-- source: BNBBAAAAcAAJ, PA38-IA1; extract continues -->
+
+will every knee bow to him, and every tongue confess that the Lord Jesus Christ is in the glory of God the Father? How will the angels and the holy multitude of the highest powers worship him? Does all heaven also worship an ordinary man together with us? Far be it. For we worship Emmanuel as God the Word. But he will be worthy of worship in no other way, unless we believe that the Word himself, who is from God, who is worshipped by every creature, was made flesh according to the Scriptures, not changed into flesh, but having received flesh from the holy Virgin.[^iii-q3-cyril-mary]
+
+### In the Same Place
+
+*Margin: How the Word is emptied, handled, grows, advances, and so forth.*
+
+The Word, who loved men, is emptied, although by nature he cannot be emptied. For he emptied himself, having taken the form of a servant. He who is without flesh was made flesh for your sake. For the Word was made flesh. He who is not subject to touch, being incorporeal by nature, is handled. He who is without beginning comes under a bodily beginning. He who is perfect grows. He who is unchangeable advances. He who is rich is born in an inn. He who surrounds heaven with clouds is wrapped in swaddling bands. He who is king is laid in a manger.[^iii-q3-cyril-emptied]
+
+### Cyril, Volume 4, Letter 8
+
+*Margin: A beautiful explanation of the union of the two natures.*
+
+Therefore the holy and great synod said that he who was begotten according to nature from God the Father, the only-begotten Son, true God from true God, light from light, through whom the Father created all things, descended, was incarnate, became man, suffered, rose again on the third day, and ascended into heaven. We too ought to adhere to these words and doctrines, considering what it means that the Word who is from God was incarnate and became man. For we do not say that the Word’s nature was changed and became flesh, nor that it was changed into a complete man, who consists of soul and body; but we say rather that the Word united to himself according to subsistence flesh animated by a rational soul, in a manner which can neither be expressed nor investigated, and became man and was called the son of man; and this not merely according to will and good pleasure, nor as in the assumption of a human person. And although natures differing from one another have been joined in true unity, nevertheless from both there is one Christ and Son, the difference of the natures meanwhile not being taken away; these above all constitute for us one Lord and Christ and Son through their union, by the secret and inseparable concurrence of deity and humanity into unity.[^iii-q3-cyril-letter8]
+
+### In the Same Place
+
+*Margin: How the holy Virgin is said to have borne God.*
+
+But because for us and for our salvation he came forth from a woman, human nature having been united to himself, for that reason he is said to have been born in the flesh. For an ordinary man was not first born from the holy Virgin, and only then did the Word come to him; but, begotten from his mother herself, he is said to have undergone the birth of the flesh, as one who appropriated to himself the birth of his own flesh.[^iii-q3-cyril-birth]
+
+<!-- RESUME: PA39 top, Locus III Question III, next IBIDEM continuation of Cyril Volume4 Letter8, remains untranslated. -->
 
 
 
@@ -3260,3 +3362,26 @@ I shall speak, not caring even if it now seems less fitting. Since it was necess
 [^iii-q3-cyril-humbled]: PA37. The repeated Book5 heading is retained. This excerpt combines Philippians2:7–10 with Hebrews12:2; KJV phrases are used where they match, without inserting words absent from the source or representing the whole as one continuous biblical quotation.
 
 [^iii-q3-cyril-thanks]: PA37. The printed *maximam quidem habeat gratiam ipse* is rendered “let him himself indeed give very great thanks.” The assertions about human sins occasioning divine glory and about attaining worship are retained, although their force depends on an unprovided polemical context. They are not presented as an independently verified statement of Cyril’s own unqualified doctrine. Speaker/context and Latin intermediary comparison remain open.
+
+
+[^iii-q3-cyril6-dialogue]: PA37–PA37-IA1. All nine speaker turns are retained. The opening is an argumentative proposal answered by Hermes, not an isolated editorial assertion about suffering in the divine nature. Hebrews12:2 and Isaiah50:7–8 are adapted; “firm rock” and “justified” follow the source instead of replacing its wording with KJV “flint” and the present tense. The final sentence’s compressed participial construction is translated provisionally, retaining reference to the fountain of subsistence. Exact dialogue division and Latin intermediary remain open.
+
+[^iii-q3-cyril-separation]: PA37-IA1. The excerpt adapts Jude17–19 to the argument about separating Christ. The repeated “mockers … in mockery” and the source’s shorter forms are retained. The historical title does not specify which treatise On the Right Faith; precise paragraph mapping remains open.
+
+[^iii-q3-cyril-glory]: PA37-IA1. The last clause prints *neque etiam humanitatem … divina gloria non privandam*, with an additional negative. The awkward negative sequence is retained. A [parallel in Cyril, On the Right Faith to Theodosius](https://sophiascriptura.com/fathers/cyril-alexandria-recta-fide-theodosium/14/) says that the humanity is not to be deprived of divine glory. The discrepancy requires Latin intermediary collation; no negation has been silently removed. The passage also combines Hebrews1:3–4,2:9 and 1Corinthians2:8; “suffering of the cross” is Musculus’s wording rather than the biblical “death.”
+
+[^iii-q3-cyril-name]: PA38. Acts4:12 is adapted in order and pronouns; the translation follows the printed quotation rather than importing a complete KJV verse. The same subject is described as born before the ages and bodily from a woman.
+
+[^iii-q3-cyril-mean]: PA38. The source ends *humanae autem et proprietatibus, quae supra hominem, in unum quoddam medium compositus*. The construction is irregular; “from human things and properties which are above man” supplies a provisional grammatical relation. The “single mean” is retained without recasting it as a later formula. External Latin collation remains open.
+
+[^iii-q3-cyril-touch]: PA38. 1John1:1–2 uses KJV wording within the source’s excerpt, with its connective “and” retained in place of a parenthetical opening. John20:28 uses KJV wording. The description of Thomas touching is the excerpt’s assertion, not a claim that the Gospel explicitly narrates his doing so.
+
+[^iii-q3-cyril-confession]: PA38. The long sequence of paired statements about the one subject is retained. “From two things into a certain one” translates the source’s deliberately nonspecific *ex duabus rebus in unum quoddam*. The concluding contrast is union versus conversion of nature, not an editorial replacement of “things” with “persons.”
+
+[^iii-q3-cyril-mary]: PA38–PA38-IA1. *Deipara* is “God-bearer.” The Philippians2:10–11 allusion is adapted, including “is in the glory of God the Father”; it is not silently changed to the KJV’s “to the glory.” The full argument concerning worship and the distinction between assuming and changing into flesh are retained.
+
+[^iii-q3-cyril-emptied]: PA38-IA1. All nine descriptions of the Word are retained, including “inn,” the covering of heaven with clouds, and the manger. The Scriptural allusions are embedded in Cyril’s contrasts and are not expanded into complete verses.
+
+[^iii-q3-cyril-letter8]: PA38-IA1. The printed heading Volume4 Letter8 is retained. The text is located in [Cyril’s second letter to Nestorius](https://pages.uoregon.edu/sshoemak/324/texts/christology.htm), also reproduced in the [Council of Ephesus documents](https://www.clerus.org/bibliaclerusonline/DE/erm.htm). “According to subsistence” translates *secundum subsistentiam*. The rational soul, unity, and continuing distinction of natures are all explicit. Musculus’s excerpt and Latin wording remain the base, not the external English.
+
+[^iii-q3-cyril-birth]: PA38-IA1. Continuation of the second-letter parallel. The source prints *ex ipsa matre genitus*, “begotten from his mother herself,” where the external text explains the union in the womb; the printed wording is retained. The contrast is between the Word’s own birth in flesh and an ordinary man subsequently receiving the Word. Exact Latin intermediary collation remains open.
