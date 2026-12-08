@@ -1790,7 +1790,93 @@ Hence it follows that he created all things from nothing, but from himself he di
 
 For because they lived according to Christ, the most holy prophets suffered persecution, when they were inspired by grace to disclose fuller knowledge to unbelievers: that there was one God, Lord and governor of all things, who willed to reveal himself through Jesus Christ his Son, the Logos, the Word existing not from a voice, but from the substance of God. For it signifies not a compounded sound of speech, but a begotten substance of divine operation, who restores all things to him by whom he was sent, having brought them into peace and reconciliation with the Father.[^ii-q9-ignatius]
 
-<!-- RESUME: PA22-IA1, Locus II Question X, remains untranslated. -->
+## Question X. In Confessing Unity and Trinity, Is There Cutting, Division, Extension, or Confusion—or Rather a Secret and Imperceptible Communion and Distinction?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA22-IA1 -->
+
+### Hilary, On the Trinity, Book 4
+
+*Margin: It is proper to the Son of God that there be no God besides him.*
+
+“And there is no God beside thee.” Why dost thou discriminate between things made equal? Why dost thou distinguish things placed together? It is proper to the Son of God that there be no God besides him. It is proper to God the Father that there never be God without him. Use God’s words concerning God.[^ii-q10-hilary4]
+
+### Hilary, On Psalm 122
+
+*Margin: God begotten from God is not absent by nature from him of whom he was begotten.*
+
+For God begotten from God must be confessed not to be absent by nature from him of whom he was begotten. And the unbegotten God, begetting the only-begotten God, abides in him whom he begot by the property of begetting. But all our hope is in this: that we should know the only-begotten God.
+
+### In the Same Place
+
+*Margin: Father and Son are one God, not two gods.*
+
+But to us there is one God; yet we do not, through the unity of God, deny to our Lord Jesus Christ that he is God. Rather, following the Law and the Prophets, the Gospels and the Apostles, we profess with faith and truth the unity of divinity in the unbegotten God and the only-begotten God according to property and nature. For prophetic speech never named gods or lords in the plural, but each one in his own order.
+
+For Genesis says: “The Lord rained brimstone and fire from the Lord.” And the prophet: “God, thy God, hath anointed thee.” And again: “The Lord said unto my Lord.” And the Gospel: “And the Word was with God, and the Word was God.” And the Apostle: “One God, of whom are all things, and one Lord, by whom are all things, and we in him.” And again: “Of whom is Christ, who is above all, blessed.” Therefore this was said concerning the Lord so that we might understand that, because there is one unbegotten God, it cannot be taken away from the only-begotten God that he is God. For both are one God: not because one has been divided into two, or because he himself is both, so that naming alone, and not the nature of begetting, has made Father and Son; but God is one because there are neither two unbegotten nor two only-begotten, but one from one, and both one, the substance of divinity in both being neither unlike nor different.[^ii-q10-hilary-psalm]
+
+### Basil, Epistle 43
+
+*Margin: In the Trinity there is no cutting or division, but a secret and imperceptible communion and distinction.*
+
+For no cutting or division can be conceived in any manner, so that either the Son should be conceived in the mind without the Father, or the Spirit distinguished from the Son. Rather, a certain secret and imperceptible communion, and likewise distinction, is comprehended in them: neither the difference of subsistences tearing apart the conjunction of nature, nor the communion according to essence confusing the property of the distinguishing marks.[^ii-q10-basil]
+
+<!-- source: BNBBAAAAcAAJ, PA23 -->
+
+### Basil, Sermon Against Sabellius
+
+*Margin: Father and Son are two in number, but not disjoined in nature.*
+
+Do not, however, wrest the division of persons into impiety. For although they are two in number, nevertheless they are not disjoined in nature. Nor does he who says two introduce alienation. For the Father is one God; the Son also is one God; and they are not two gods, because the Son has identity with the Father. For I do not consider one Godhead in the Father and another in the Son.
+
+### Basil, Book of Letters, Epistle 43
+
+*Margin: In the Trinity there is no cutting or division in any manner.*
+
+For he who is always in the Father cannot be cut off from the Father; nor will he who works all things in him ever be separated from his own Spirit. Likewise also, he who has received the Father has at the same time received the Son and Spirit in power. For no cutting or division can be conceived in any manner, so that either the Son should be conceived in the mind without the Father, or the Spirit distinguished from the Son. Rather, a certain secret and imperceptible communion, and likewise distinction, is comprehended in them: neither the difference of subsistences tearing apart the conjunction of nature, nor the communion according to essence confusing the property of the distinguishing marks.[^ii-q10-basil-repeat]
+
+### Epiphanius, Book 1, Heresy 20
+
+*Margin: Why Christ commanded baptism in the name of the Father and of the Son and of the Holy Spirit.*
+
+“Baptize them in the name of the Father, and of the Son, and of the Holy Spirit”: into the Lord’s designation, the holy and royal seal of the Trinity, to show from the name that there is no alteration of the one unity. For where those who are baptized are commanded by him to be baptized in the name of the Father, the glorification is certain; in the name of the Son, the designation is of one who does not fall short; in the name of the Holy Spirit, the conjunction is not divided, nor alienated from the one Godhead.[^ii-q10-epiphanius]
+
+### Lactantius, On True Wisdom, Book 4, Chapter 29
+
+*Margin: Unity in Father and Son is declared by likenesses.*
+
+When we say God the Father and God the Son, we do not speak of something different, nor separate the two, because neither can the Father be without the Son nor the Son be separated from the Father, since neither can the Father be named without the Son nor the Son be begotten without the Father. Since therefore the Father makes the Son and the Son the Father, both have one mind, one spirit, one substance. But the one is as an overflowing fountain, the other as a stream flowing down from it; the one as the sun, the other as a ray stretched forth from the sun. Because he is both faithful and dear to the supreme Father, he is not separated, just as neither is the stream separated from the fountain nor the ray from the sun, because both the fountain’s water is in the stream and the sun’s light in the ray.[^ii-q10-lactantius]
+
+### Gregory Nazianzen, Oration
+
+*Margin: A confession of the true Trinity in one substance, without extension or division, of the same power, majesty, glory, and so forth. And therefore we are forbidden to say two or three gods.*
+
+This is the perfect Trinity, subsisting in unity, which we profess to be of one substance. For we do not make a division in God according to the condition of bodies; but according to the power of the divine nature, which is not in matter, we believe that the persons of the names truly subsist, and we confess one divinity. Nor do we say that the Son of God is an extension from some part of the Father, as certain men have thought; nor do we receive a word without reality, like the sound of a voice. Rather, we believe three names and three persons to be of one essence,
+
+<!-- source: BNBBAAAAcAAJ, PA23-IA1; extract continues -->
+
+one majesty and power. And therefore we confess one God, because unity of majesty forbids God to be called by a plural designation. Finally, we name Father and Son according to the catholic faith. But we neither can nor ought to say two gods. Not because the Son of God is not God—indeed, he is true God from true God—but because we know the Son of God to be from no other source than the one Father himself, we accordingly say one God. For this the prophets handed down, this the Apostles, this the Lord himself taught when he says: “I and my Father are one.” “One” he refers, as I have said, to unity of divinity; but “are” he assigns to the persons.[^ii-q10-gregory]
+
+### Bernard, On Consideration, Book 5
+
+*Margin: The number of persons neither forces confusion nor reduces to singularity.*
+
+Therefore, when I say one, the number of the Trinity does not trouble me, for it neither multiplies nor varies nor divides the essence. Again, when I say three, the consideration of unity does not accuse me, for it neither forces those three things, whatever they are, or those three persons, into confusion, nor reduces them to singularity.
+
+### Fulgentius, Against the Objections of the Arians
+
+*Margin: God is neither contracted into personal union nor disjoined by substantial diversity.*
+
+Our faith, by which we worship and fear one God, is neither contracted into personal union nor disjoined by substantial diversity: lest either we worship gods in the Gentile manner by worshiping diverse substances, or deny the Son and Spirit with Sabellius by not preserving the persons in the Trinity.
+
+### Augustine, Tractate 71 on John
+
+*Margin: What the Sabellians and Arians ought to concede, that they may agree with us.*
+
+Sabellians, acknowledge what ye omit; Arians, make equal him whom ye subordinate, and ye will walk with us in the true way. For there is something concerning which each of you ought to be admonished by the other. Hear, Sabellian: so far is the Son from being the Father himself, but another, that the Arian asserts him to be unequal to the Father. Hear, Arian: so far is the Son equal to the Father that the Sabellian says that he is the same as the Father. Thou, add him whom thou removest; thou, fill out him whom thou diminishest; and both stand together with us, because thou dost not remove, nor thou diminish, him who is both another than the Father, to refute the Sabellian, and equal to the Father, to refute the Arian.[^ii-q10-augustine]
+
+<!-- RESUME: PA23-IA1 lower, Locus II Question XI, TRINITATIS MYSTERIUM FUITNE, Cyril Against Julian Book1, remains untranslated. -->
 
 
 
@@ -2023,3 +2109,20 @@ For because they lived according to Christ, the most holy prophets suffered pers
 [^ii-q9-gregory-time]: PA22. The clauses “when the Father was not begotten” and “when the Son did not proceed” express contrasts of personal properties; they are not changed into dates. The source’s historical *On Theology*, Book 4 numbering is retained. Exact section collation remains open.
 
 [^ii-q9-ignatius]: PA22. The expanded wording about the Word as a begotten substance has a parallel in the longer recension of *To the Magnesians*, chapter 8; compare [the two recensions printed together](https://www.clerus.org/bibliaclerusonline/en/e4r.htm). Musculus’s “Epistle 3” heading is retained. His ending about restoring all things reconciled to the Father differs from the parallel translation’s ending about pleasing the sender; the printed Latin is translated directly, without silently harmonizing this consequential difference. Exact Latin intermediary identification remains open.
+
+
+[^ii-q10-hilary4]: PA22-IA1. The opening quotation alludes to Isaiah 45:14 in its Latin form. The KJV’s wording differs, so the source’s “beside thee” is retained; its second-person application matters to Hilary’s argument. The historical book number remains as printed.
+
+[^ii-q10-hilary-psalm]: PA22-IA1. The abbreviated biblical sequence refers to Genesis 19:24; Psalm 45:7 (Vulgate 44); Psalm 110:1 (Vulgate 109); John 1:1; 1 Corinthians 8:6; and Romans 9:5. Compared with the local KJV: the source omits place names in Genesis, several clauses in 1 Corinthians, and “God” and “for ever” from the Romans excerpt. It also ends the Pauline composite with *nos in ipsum*. These excerpt boundaries and differences are retained, not filled out from the Bible. The historical Psalm 122 heading is preserved; the exact Hilary exposition remains to be collated.
+
+[^ii-q10-basil]: PA22-IA1. The passage is located in the letter numbered 38, section 4, in [the transmitted Basil collection](https://www.newadvent.org/fathers/3202038.htm), although Musculus cites Epistle 43. His Latin *substantiarum* corresponds here to personal hypostases and is rendered “subsistences,” distinguished from the common essence later in the sentence. The historical numbering is not silently replaced. This identifies a textual parallel; it does not settle questions of the letter’s authorship or Musculus’s Latin intermediary.
+
+[^ii-q10-basil-repeat]: PA23. This is a second, longer extract from the same letter, repeating the preceding passage. The repetition is intentional in the printed compilation and is retained in full. *Potentia* is rendered “in power”; the precise Latin intermediary remains unestablished.
+
+[^ii-q10-epiphanius]: PA23. Matthew 28:19 is adapted as an imperative, *Baptizate*, within the extract; the adaptation is retained rather than replaced with the KJV participle. The source’s *unius unitatis* is literally “of the one unity.” *Non deficientis* describes one who does not fall short, not an omission from the baptismal formula. External collation of Heresy 20 remains open.
+
+[^ii-q10-lactantius]: PA23. The source’s assertion that the Father “makes” the Son and the Son the Father is translated literally in its context of the mutually correlative names. It has not been changed into a statement that the Son creates the Father. All the fountain and sun comparisons are retained. Exact external Latin collation remains outstanding.
+
+[^ii-q10-gregory]: PA23–PA23-IA1. The unusual *nominum personas* is retained as “the persons of the names.” John 10:30 uses the KJV wording while preserving the source’s complete quotation; the subsequent contrast between singular “one” and plural “are” is essential to the argument. The heading supplies no oration number; the historical attribution remains unverified.
+
+[^ii-q10-augustine]: PA23-IA1. The passage is located in [Augustine, Tractate 71 on John, section 3](https://www.newadvent.org/fathers/1701071.htm). The complementary admonitions to the Sabellian and Arian are both retained. *Alius* is rendered “another” in the personal sense, without implying another divine substance. The English follows Musculus’s Latin, including its final imperative construction; no missing source text is supplied from the external translation.

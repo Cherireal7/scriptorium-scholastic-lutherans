@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–IX (lower PA10 through PA22). Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA22-IA1, Locus II Question X, “IN CONFESSIONE UNITATIS ET TRINITATIS,” beginning Hilary On the Trinity Book 4.** Locus I and Locus II Questions I–IX complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–X (lower PA10 through upper PA23-IA1). Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA23-IA1 lower, Locus II Question XI, “TRINITATIS MYSTERIUM FUITNE,” Cyril Against Julian Book 1.** Locus I and Locus II Questions I–X complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -128,3 +128,7 @@ Question IX heading and first five extracts with five margins translated against
 ## Tranche T13
 
 Completed Question IX with ten further extracts and ten margins, PA20-IA1 bottom through PA22. QIX total:15 extracts15 margins. Raw OCR checked against enlarged scans; missing/corrupt OCR on PA21 replaced from the image. Rufinus commentary4–5 parallel located for the Jerome heading; Ignatius Magnesians8 longer-recension parallel located, with consequential ending difference disclosed. Difficult Cyril and Gregory wording remains explicitly flagged.
+
+## Tranche T14
+
+Question X complete:12 extracts12 margins on PA22-IA1 through PA23-IA1, including the repeated Basil excerpt. Biblical sequence checked against local KJV with source omissions preserved. Basil Epistle43 parallel located in Letter38.4; Augustine Tractate71.3 located. Historical Gregory and Hilary references remain open.

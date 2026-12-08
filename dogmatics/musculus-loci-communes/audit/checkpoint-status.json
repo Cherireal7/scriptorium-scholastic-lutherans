@@ -1,7 +1,7 @@
 {
-  "master_sha256": "8d4f2d84662bccb5f37672f39342170b39172d6bc5d192371036eb30f40500a4",
-  "word_count_including_notes_and_anchors": 33803,
-  "footnote_definitions": 112,
+  "master_sha256": "4881598df86707d68213f2c5a0bb8ad7b9a10a251658f49f4aeb39e30dc655ec",
+  "word_count_including_notes_and_anchors": 35930,
+  "footnote_definitions": 120,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA22-IA1, Locus II Question X, remains untranslated."
+    "PA23-IA1 lower, Locus II Question XI, TRINITATIS MYSTERIUM FUITNE, Cyril Against Julian Book1, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
