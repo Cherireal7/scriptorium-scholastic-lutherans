@@ -1,7 +1,7 @@
 {
-  "master_sha256": "d98a90d94762123bbe38962777f4c2653ca1ba2a7fbb3f439f4f48f5735a48d8",
-  "word_count_including_notes_and_anchors": 56225,
-  "footnote_definitions": 208,
+  "master_sha256": "289c68ad673c1ddd8f2d520c0d571e29357dd5fa313a724a43d949d571ab7a7e",
+  "word_count_including_notes_and_anchors": 57650,
+  "footnote_definitions": 214,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA36 lower, Locus III Question III, Bernard On Consideration Book5 beginning Dico in Christo verbum animam et carnem (continues PA36-IA1), remains untranslated."
+    "PA37 lower, Locus III Question III, Cyril On the Trinity Book6 dialogue beginning Tunc splendor patris ille (continues PA37-IA1), remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

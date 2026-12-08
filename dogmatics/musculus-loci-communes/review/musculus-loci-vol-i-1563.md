@@ -2754,7 +2754,65 @@ Therefore, with the property of each nature preserved and coming together into o
 
 Therefore the Word was incarnate, and did not depart from his own incorporeality; and he was wholly incarnate, and is wholly uncircumscribed, his flesh not being coextended with his uncircumscribed deity. Therefore he who was above all things was in all things, and existed also in the womb of the holy mother, but in the very act of incarnation.[^iii-q3-damascene]
 
-<!-- RESUME: PA36 lower, Locus III Question III, Bernard On Consideration Book5 beginning Dico in Christo verbum animam et carnem (continues PA36-IA1), remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA36 lower -->
+
+### Bernard, On Consideration, Book 5
+
+*Margin: Pious faith and confession concerning the mystery of the union of Christ’s two natures.*
+
+I say that in Christ the Word, soul, and flesh are one person without confusion of essences, and that they remain in their numerical plurality not without prejudice to personal unity; nor would I deny that this also belongs to that
+
+<!-- source: BNBBAAAAcAAJ, PA36-IA1; extract continues -->
+
+kind of unity by which soul and flesh are one man. For it was fitting that the mystery established for man should agree more familiarly and more closely with man’s constitution. It was also fitting that it should agree with the supreme unity which is in God and is God: so that, as there three persons are one essence, so here, by a most fitting kind of contrast, three essences should be one person.[^iii-q3-bernard5]
+
+### Cyril, On the Trinity, Book 1
+
+*Margin: A most exact explanation of the union of Christ’s two natures.*
+
+But humanity having been assumed, one Son is understood from both, while the divine and human nature come together into one and are gathered together ineffably and unspeakably; nor is it understood that they have been compounded into a unity. For we do not yet say that God’s Word has been changed into the nature of earthly flesh, or at least into the flesh of the Word himself. For I would admit that this is a disease of the utmost madness. But the name of that coming together signifies a supreme concurrence, relating itself indivisibly to unity, while each meanwhile remains within its own boundary and expression. For the same is at once God and man. Nor, if you call him God, will you have freed him from humanity after the union; nor, if you name him man, will you have removed the dignities of deity, if indeed you wish to think rightly.[^iii-q3-cyril-trin1]
+
+### Cyril, On the Trinity, Book 4
+
+*Margin: Christ according to humanity alone is not a worthy price for redeeming the whole creation.*
+
+**Cyril.** But because they hold so low and abject an opinion of the Son, and overthrow this very great and blessed wonder of the love of God the Father, they are also found lifting an impudent mouth against the dignities of deity.
+
+**Hermes.** Tell me how; for I do not yet understand.
+
+**Cyril.** And very gladly. For there is nothing difficult. Did he give his Son for the life of the world?
+
+**Hermes.** Yes.
+
+**Cyril.** But surely what is begotten will seem to everyone better than what is produced by art. For the former is fruit from us and from the subsistence of the begetter; but the latter is the invention of excellent counsel and a work of wisdom, not an offspring of substance.
+
+**Hermes.** What, then, does this mean?
+
+**Cyril.** Would not someone admire less the love of God the Father upon hearing that a son was exposed for the redemption of the whole creation who is part of creation, if indeed he were made? But someone would admire it more abundantly, and rightly, if he knew that the Son was given as the price of the world’s life, and that the Father did not spare his own fruit, whom he willed to become flesh and die, while the world, that it might fare better, thirsted for its own continuance.
+
+**Hermes.** I too understand, as I think; and let no one be indignant if with pious boldness I repeat this statement: that Christ would not be a worthy price for redeeming the whole creation, nor suffice duly to redeem the life of the world, even if he laid down his soul as a price for us, and his precious blood also, unless he were truly the Son, and as God from God, and a creature and part of creation.[^iii-q3-cyril-price]
+
+<!-- source: BNBBAAAAcAAJ, PA37 -->
+
+### Cyril, On the Trinity, Book 5
+
+*Margin: The invisible and impalpable became visible and palpable, and was with us even in the death of the flesh.*
+
+Therefore we must now proceed to the things which belong to the flesh, or are on account of the flesh. He who is impalpable became palpable. Therefore Thomas also, touching the marks of the nails with hand and fingers, said: “My Lord and my God.” He who is invisible appeared visible; and concerning this the divine David, bringing a sweet song, said: “The God of gods, the Lord, hath spoken, and called the earth from the rising of the sun unto the going down thereof. God shall come manifestly, our God, and shall not keep silence.” For when, or where, and how did God, who also called all the earth, come manifestly to us, except when the only-begotten became man, and, because he was seen by none of the creatures, was shown visibly on account of the flesh? He grew weary from the journey when he passed through the Samaritans’ city, and needed bodily food, although he gave strength to the hungry, according to the Prophet’s voice. He in whom we live and move and have our being is said to have been with us even in the death of the flesh. Therefore, my friend, in attributing these things to the only-begotten even before the flesh, you will not injure the sound and pious discourse concerning him.[^iii-q3-cyril-visible]
+
+### Cyril, On the Trinity, Book 5
+
+*Margin: The only-begotten, having humbled himself, endured the cross.*
+
+The only-begotten humbled himself, lowering himself into the form of a servant, and endured the cross, despising the shame, and became obedient unto death. Therefore, he says, he gave him a name which is above every name, that at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth.[^iii-q3-cyril-humbled]
+
+### In the Same Place
+
+*Margin: It was necessary that the only-begotten should suffer.*
+
+I shall speak, not caring even if it now seems less fitting. Since it was necessary, because of men’s falls and our sins, that the only-begotten should suffer, let him himself indeed give very great thanks; but let him know that humanity’s crimes were the occasion of that divine glory. For if we had not sinned, he would not have become like us, nor would he have endured the cross; and if he had not died, neither would he have attained to being worshipped both by us and by the saints.[^iii-q3-cyril-thanks]
+
+<!-- RESUME: PA37 lower, Locus III Question III, Cyril On the Trinity Book6 dialogue beginning Tunc splendor patris ille (continues PA37-IA1), remains untranslated. -->
 
 
 
@@ -3189,3 +3247,16 @@ Therefore the Word was incarnate, and did not depart from his own incorporeality
 [^iii-q3-leo-flavian]: PA36. Located in [Leo, Letter28 to Flavian, section3](https://www.newadvent.org/fathers/3604028.htm). *Passibilis* is rendered “passible,” meaning capable of suffering. The contrast between dying from one nature and not dying from the other is retained. The printed excerpt ends at “whole in what is ours”; the fuller letter’s following explanation has not been imported.
 
 [^iii-q3-damascene]: PA36. The heading supplies only the author. The incarnation and uncircumscribed-deity passage is located in [John of Damascus, Exposition of the Orthodox Faith3.7](https://www.newadvent.org/fathers/33043.htm). The explicit denial that the flesh is coextended with deity is retained. The final womb clause also occurs earlier in the same chapter. Musculus places it after the uncircumscribed-deity passage; his order is retained. Exact Latin intermediary collation remains open.
+
+
+[^iii-q3-bernard5]: PA36–PA36-IA1. The scan prints *et non absque praeiudicio*, “and not without prejudice.” The [Latin of Bernard, On Consideration5.9](https://veteranovis.org/works/de-consideratione?sec=9775) instead reads *et item absque praeiudicio*, “and likewise without prejudice.” This consequential difference is disclosed, not silently corrected. The source’s three essences (Word, soul, flesh) and one person are retained.
+
+[^iii-q3-cyril-trin1]: PA36-IA1. The printed *nondum* is “not yet,” and the following *vel saltem in ipsius verbi carnem* is “or at least into the flesh of the Word himself.” Both are retained despite their difficult sense. The clause denying composition into unity is also preserved alongside the assertion of union. Exact Latin intermediary and critical-edition collation remain necessary; no reconstructed text is substituted.
+
+[^iii-q3-cyril-price]: PA36-IA1. All nine speaker turns are retained, with the interlocutor named Hermes as printed. The closing *creaturaque et creaturae pars* positively says “and a creature and part of creation,” apparently conflicting with the argument. No missing negation has been invented. The phrase about the world thirsting for continuance follows the difficult *suam ut melius sit durationem mundo sitiente* provisionally. These consequential readings and the historical Book4 reference require external collation.
+
+[^iii-q3-cyril-visible]: PA37. The heading reads Book5. John20:28 uses KJV wording. The Psalm50:1,3 passage differs from the KJV, notably “God of gods” and “manifestly”; these printed differences are retained. The following allusions concern John4, Isaiah40:29, and Acts17:28. The source’s “Prophet” label is retained in its position; the paragraph’s biblical allusions are not silently rewritten into one quotation. “Even before the flesh” is the printed wording; its precise historical context remains open.
+
+[^iii-q3-cyril-humbled]: PA37. The repeated Book5 heading is retained. This excerpt combines Philippians2:7–10 with Hebrews12:2; KJV phrases are used where they match, without inserting words absent from the source or representing the whole as one continuous biblical quotation.
+
+[^iii-q3-cyril-thanks]: PA37. The printed *maximam quidem habeat gratiam ipse* is rendered “let him himself indeed give very great thanks.” The assertions about human sins occasioning divine glory and about attaining worship are retained, although their force depends on an unprovided polemical context. They are not presented as an independently verified statement of Cyril’s own unqualified doctrine. Speaker/context and Latin intermediary comparison remain open.

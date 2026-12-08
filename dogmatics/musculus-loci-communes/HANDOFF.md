@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first38 extracts of QuestionIII through John Damascene on PA36. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA36 lower, Locus III Question III, Bernard On Consideration Book5, “Dico in Christo verbum animam et carnem,” continuing PA36-IA1.** QuestionIII first38 extracts38 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first44 extracts of QuestionIII through Cyril On the Trinity5 on PA37. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA37 lower, Locus III Question III, Cyril On the Trinity Book6 dialogue, “Tunc splendor patris ille,” continuing PA37-IA1.** QuestionIII first44 extracts44 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -170,3 +170,7 @@ QuestionIII next10 extracts10 margins complete from Epiphanius Ancoratus through
 ## Tranche T23
 
 QuestionIII next8 extracts8 margins complete, Augustine Psalm85 through John Damascene; QIII total38 extracts38 margins. Opening PA35 line and enlarged PA35-IA1/PA36 compared; OCR consulted. Leo Letter28.3 and Damascene Orthodox Faith3.7 located. Gregory On Faith attribution and mountain syntax remain provisional; adaptations of biblical quotations disclosed. Bernard On Consideration5 is next; PA36-IA1 has been inspected but not translated.
+
+## Tranche T24
+
+QuestionIII next6 extracts6 margins complete, Bernard Consideration5 through Cyril Trinity5; QIII total44 extracts44 margins. Three enlarged scans PA36–PA37 compared with OCR. Bernard5.9 Latin parallel confirms item absque against printed non absque. Cyril creature clause, nondum, conversion wording, and final polemical context explicitly flagged. All nine turns of the Book4 dialogue retained. Next Book6 dialogue untranslated. Translation coverage approximately15% by listed scan positions (82 of554 positions reached, last partial), not word-weighted and not overall production completion.
