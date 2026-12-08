@@ -2696,7 +2696,65 @@ For why will you separate man from God, and make one person of God and another o
 
 The Father did not assume flesh, nor the Holy Spirit, but the Son alone, so that he who in deity was the Son of God the Father should himself in humanity become the son of a human mother, lest the name of son pass to another who was not a son by eternal birth. Therefore the Son of God became the son of man, born according to the truth of nature from God as the Son of God, and according to the truth of nature from man as the son of man, so that the reality of the one begotten should have the name of son by being born, not by adoption, not by appellation, but in both births; and he should be one God and true man, one Son. Therefore we confess neither two Christs nor two sons, but God-man, one Son, whom for this reason we also call only-begotten, remaining in two substances, as the truth of nature conferred upon him, the natures neither confused nor mixed.[^iii-q3-eccles-dogm2]
 
-<!-- RESUME: PA35 lower, Locus III Question III, Augustine On Psalm85 beginning Neque enim ut nonnulli dixerunt (continues PA35-IA1), remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA35 lower -->
+
+### Augustine, On Psalm 85
+
+For he was not, as some have said, flesh alone and the Word,
+
+<!-- source: BNBBAAAAcAAJ, PA35-IA1; extract continues -->
+
+*Margin: Flesh, soul, and Word: all this is one Son of God.*
+
+but flesh and soul and Word; and all this is one Son of God, one Christ, one Saviour, in the form of God equal to the Father, in the form of a servant the head of the Church.[^iii-q3-ps85]
+
+### Cyril, On John, Book 2, Chapter 49
+
+*Margin: After the incarnation, man and God neither can nor ought to be divided into two persons.*
+
+“For no man hath ascended up to heaven, but he that came down from heaven, even the Son of man.” But although God the Word descended from heaven, he says that the son of man descended, refusing to be divided after the incarnation into two persons, and permitting no one to proclaim the temple which he took from the Virgin as one son, and God the Word as another, although the things naturally inherent in each admit their fitting distinction. For as he is the Word from God, so he is man from a woman. Therefore from both there is one Christ, indivisible in sonship and divine majesty. For how otherwise could the things which belong to God the Word alone be applied to the Virgin’s son? And how, conversely, will the things which belong to flesh alone be attributed to God the Word?[^iii-q3-cyril49]
+
+### Gregory Nazianzen, On Theology, Book 1
+
+*Margin: An explanation of the union and communication of attributes.*
+
+Furthermore, if you prefer one summary of all things, attribute the loftier things to deity and to the nature superior to body and all bodily affections; but ascribe each of the humbler things to the composite, who first for your sake was emptied, or incarnate, or made man, and then raised to the highest dignity. For thus, having cast aside that opinion of yours which creeps upon the ground and savours of nothing but flesh, you will learn to be borne higher and to strive in mind toward deity; and you will not halt at the things exposed to the eyes, but, advancing higher, reach those which can be seen by mind alone, and finally understand the character of the divine nature and of the dispensation undertaken for us. For he whom you now despise once was above you. He who is now man was uncompounded. For he remained what he was; but what he was not, this he assumed. For he was in the beginning, no cause preceding him. For what cause is there of God? Yet afterwards he was born for a cause, namely this: that you, reviler, might be saved, you who despise deity because he received your grossness into himself, binding himself to flesh with mind intervening as a bond. And he who was formerly man below becomes God, namely insofar as he is so joined to God in unity of person that, though he is one, both God and man, the more excellent part nevertheless asserts its dignity by the very name of divinity; thus, as far as he became man, so far may I become God.[^iii-q3-greg-theol1]
+
+### Gregory Nazianzen, Oration
+
+*Margin: Christ assumed the whole man, not a part.*
+
+“But deity,” they say, “suffices in place of mind.” What is this to me? For deity with flesh alone is not man, nor with soul alone, nor with both without mind, which is even more truly man. Therefore he saves the whole man and mingles deity with him, that he may confer his benefit upon me completely.[^iii-q3-greg-mind]
+
+### Gregory Nazianzen, On the Faith
+
+*Margin: An explanation of the mystery of the union.*
+
+For if the Apostle says that he emptied himself by taking the form of a servant, we certainly do not understand him to have been emptied in such a way that the same spirit became something other than what he had been. For as, when the sun is covered by a cloud, its brightness
+
+<!-- source: BNBBAAAAcAAJ, PA36; extract continues -->
+
+is restrained, not blinded, and that light which, diffused throughout the whole world, pours clear splendour over all things is enclosed by the very small barrier of a cloud, not taken away: so also that man whom our Lord and Saviour, that is, God the Son of God, put on, did not cut off deity in him, but hid it. Indeed, when on the mountain he had raised himself a little beyond that very man, the apostles were almost blinded by the brilliance of his light. For, falling face down to the earth, they would have been in danger of their lives, had not the Lord, again restraining the honour of his majesty, mercifully aided them, according to that saying of divine Scripture: “No man hath seen God, and lived.” Therefore, as the sun’s brightness does not flash as far as our sight, yet remains intact in itself, because its not being seen belongs to our weakness, whose eyes the darkness of clouds has covered: so also that divine majesty which, as I said, had put on a body assuredly lay hidden in its own splendour without loss to itself, but for the benefit of the flesh, as I said, for whose sake the Son of God endured being the son of man.[^iii-q3-greg-faith]
+
+### In the Same Place
+
+*Margin: True and perfect God was born of the Virgin.*
+
+For the Virgin conceived of the Spirit of God, and what she conceived, this she brought forth: that is, God joined to his flesh and soul, that is, to man, as I have already said, in unity of person, as he himself says: “That which is born of the Spirit is spirit.” Because he is spirit, he was born of God. As also the angel says to the Virgin Mary: “The Spirit of God shall come upon thee, and the power of the Highest shall overshadow thee; therefore also that holy thing which shall be born of thee shall be called the Son of God.” You see, therefore, that the Word himself, the Son of God himself, came into the Virgin and came forth as the Son of God and of man; nevertheless the Son of God was not changed by that very clothing of flesh, but is the same in man who before the world was God with the Father, through whom all things were made, and without whom nothing was made, as the Evangelist says.[^iii-q3-greg-faith-virgin]
+
+### Pope Leo, Letter to Flavian
+
+*Margin: The union of Christ’s natures was effected with the property of each nature preserved.*
+
+Therefore, with the property of each nature preserved and coming together into one person, lowliness was assumed by majesty, weakness by power, mortality by eternity. And to discharge the debt of our condition, inviolable nature was united to passible nature, so that, as was fitting for our healing, one and the same mediator of God and men, the man Christ Jesus, could both die from the one and not die from the other. Therefore in the entire and perfect nature of true man, true God was born, whole in what is his, whole in what is ours.[^iii-q3-leo-flavian]
+
+### John Damascene
+
+*Margin: The whole Word, incarnate, did not depart from his own incorporeality.*
+
+Therefore the Word was incarnate, and did not depart from his own incorporeality; and he was wholly incarnate, and is wholly uncircumscribed, his flesh not being coextended with his uncircumscribed deity. Therefore he who was above all things was in all things, and existed also in the womb of the holy mother, but in the very act of incarnation.[^iii-q3-damascene]
+
+<!-- RESUME: PA36 lower, Locus III Question III, Bernard On Consideration Book5 beginning Dico in Christo verbum animam et carnem (continues PA36-IA1), remains untranslated. -->
 
 
 
@@ -3114,3 +3172,20 @@ The Father did not assume flesh, nor the Holy Spirit, but the Son alone, so that
 [^iii-q3-aug-season147]: PA35. The scan reads147, not the abbreviated raw OCR’s7. The Trinity/quaternity argument and the soul/body comparison are retained. Historical sermon numbering and authorship remain uncollated.
 
 [^iii-q3-eccles-dogm2]: PA35. The printed attribution is Augustine. The work On Ecclesiastical Dogmas is also transmitted under Gennadius; exact edition-level attribution remains to be audited. The two births, rejection of adoption or mere naming, and the distinction of substances without confusion or mixture are retained in full. No continuation from another edition has been added beyond Musculus’s excerpt boundary.
+
+
+[^iii-q3-ps85]: PA35–PA35-IA1. Psalm85 is the source’s numbering. The full flesh/soul/Word enumeration is retained; the heading is not silently converted to modern Hebrew numbering. Exact paragraph collation remains open.
+
+[^iii-q3-cyril49]: PA35-IA1. The heading reads Book2 Chapter49. John3:13 follows KJV wording within the source’s shorter boundary, with “For” translating the source’s *enim*. The distinction of what belongs naturally to each is preserved alongside the indivisibility of sonship. Historical chapter mapping remains open.
+
+[^iii-q3-greg-theol1]: PA35-IA1. Musculus labels the extract On Theology Book1. The passage is located in [Gregory Nazianzen, Oration29.18–19](https://www.newadvent.org/fathers/310229.htm); exact Latin intermediary collation remains open. The extended explanation of unity of person and the “more excellent part” is translated as printed, without abbreviation or substitution from another edition. The final deification language is retained.
+
+[^iii-q3-greg-mind]: PA35-IA1. The source provides only “Oration.” The argument insists on the assumption of mind as well as soul and flesh. “Which is even more truly man” preserves the compressed *quae et magis homo est*. Exact work and paragraph identification remain open.
+
+[^iii-q3-greg-faith]: PA35-IA1–PA36. The printed attribution is Gregory Nazianzen, On the Faith; authorship and exact work remain unverified. The sun/cloud analogy, including the unusual *cuncta profundit*, is retained. The mountain clause lacks an expressed reflexive; “himself” is supplied provisionally in construing *extra ipsum hominem extulisset*. The statement about seeing God and living adapts Exodus33:20, not a continuous KJV quotation. Neither the analogy nor the ambiguous wording is silently reconstructed from a different author’s text.
+
+[^iii-q3-greg-faith-virgin]: PA36. The heading “In the Same Place” carries forward the unresolved historical attribution. John3:6 uses KJV wording. Luke1:35 is adapted: Musculus prints “Spirit of God,” retained instead of silently substituting “Holy Ghost.” The final John1:3 allusion follows the excerpt’s grammar. The distinction between the Son’s identity and his clothing of flesh is retained.
+
+[^iii-q3-leo-flavian]: PA36. Located in [Leo, Letter28 to Flavian, section3](https://www.newadvent.org/fathers/3604028.htm). *Passibilis* is rendered “passible,” meaning capable of suffering. The contrast between dying from one nature and not dying from the other is retained. The printed excerpt ends at “whole in what is ours”; the fuller letter’s following explanation has not been imported.
+
+[^iii-q3-damascene]: PA36. The heading supplies only the author. The incarnation and uncircumscribed-deity passage is located in [John of Damascus, Exposition of the Orthodox Faith3.7](https://www.newadvent.org/fathers/33043.htm). The explicit denial that the flesh is coextended with deity is retained. The final womb clause also occurs earlier in the same chapter. Musculus places it after the uncircumscribed-deity passage; his order is retained. Exact Latin intermediary collation remains open.

@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first30 extracts of QuestionIII through On Ecclesiastical Dogmas2 on PA35. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA35 lower, Locus III Question III, Augustine On Psalm85, “Neque enim ut nonnulli dixerunt,” continuing PA35-IA1.** QuestionIII first30 extracts30 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first38 extracts of QuestionIII through John Damascene on PA36. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA36 lower, Locus III Question III, Bernard On Consideration Book5, “Dico in Christo verbum animam et carnem,” continuing PA36-IA1.** QuestionIII first38 extracts38 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -166,3 +166,7 @@ QuestionIII next12 extracts12 margins complete, from Hilary On the Trinity3 thro
 ## Tranche T22
 
 QuestionIII next10 extracts10 margins complete from Epiphanius Ancoratus through On Ecclesiastical Dogmas2; QIII total30 extracts30 margins. Three enlarged scans PA34–PA35 compared with OCR. Chrysostom John11 located against printed10. Jerome Letter59.2 parallel gives Andrew in Achaia/Greece against Musculus Africa; source retained. Prosper127 exact Latin matches printed Augustine True Innocence117; discrepancy disclosed. Ancoratus syntax and historical attributions remain explicitly open. Next Psalm85 extract untranslated.
+
+## Tranche T23
+
+QuestionIII next8 extracts8 margins complete, Augustine Psalm85 through John Damascene; QIII total38 extracts38 margins. Opening PA35 line and enlarged PA35-IA1/PA36 compared; OCR consulted. Leo Letter28.3 and Damascene Orthodox Faith3.7 located. Gregory On Faith attribution and mountain syntax remain provisional; adaptations of biblical quotations disclosed. Bernard On Consideration5 is next; PA36-IA1 has been inspected but not translated.
