@@ -1,7 +1,7 @@
 {
-  "master_sha256": "ae6fa433dca31b27d24b35e72793cccac8ad815a2957300264f8b491c81af1cf",
-  "word_count_including_notes_and_anchors": 60086,
-  "footnote_definitions": 225,
+  "master_sha256": "b28fc1b95eba191cddbdbbb7543578bc43cfa5f7fa9f0e0dbd87ae5bbb34a59b",
+  "word_count_including_notes_and_anchors": 62143,
+  "footnote_definitions": 234,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA39 top, Locus III Question III, next IBIDEM continuation of Cyril Volume4 Letter8, remains untranslated."
+    "PA40 lower, Locus III Question III, Ignatius Martyr Letter2 beginning Nulli pateant aures vestrae, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

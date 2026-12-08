@@ -1,6 +1,6 @@
 # Andreas Musculus — 1563 Loci communes theologici, Volume I
 
-## Current checkpoint — 2026-12-08
+## Current checkpoint — 2026-12-09
 
 **INCOMPLETE translation. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
 
@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first56 extracts of QuestionIII through Cyril Volume4 Letter8 on PA38-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA39 top, Locus III Question III, next IBIDEM continuation of Cyril Volume4 Letter8.** QuestionIII first56 extracts56 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first65 extracts of QuestionIII through the Council of Ephesus and Toledo pointer on PA40. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA40 lower, Locus III Question III, Ignatius Martyr Letter2, “Nulli pateant aures vestrae.”** QuestionIII first65 extracts64 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -178,3 +178,7 @@ QuestionIII next6 extracts6 margins complete, Bernard Consideration5 through Cyr
 ## Tranche T25
 
 QuestionIII next12 extracts12 margins complete, Book6 dialogue through two extracts of Cyril Volume4 Letter8; total56 extracts56 margins. Four enlarged scans PA37–PA38-IA1 compared with OCR. All nine dialogue turns retained. Second letter to Nestorius parallel identified; Right Faith divine-glory parallel exposes additional printed negation, retained with note. Irregular participles and single-mean clause disclosed. Next PA39 IBIDEM untranslated.
+
+## Tranche T26 — 2026-12-09
+
+QuestionIII next9 extracts8 margins complete, PA39 Letter10 through Council of Ephesus and Toledo pointer on PA40; total65 extracts64 margins. Three enlarged scans and OCR compared. Corrected anticipated Letter8 resume heading to actual Letter10. Third letter to Nestorius and first five anathemas located; full printed selection preserved. Letter29 identification and Justin attribution remain open; repeated council text retains substantia rather than silently replacing it with hypostasis. Next Ignatius Letter2 untranslated. Last bulk GitHub push was through20b23b0 on2026-12-08; retain subsequent local tranches for next batch.

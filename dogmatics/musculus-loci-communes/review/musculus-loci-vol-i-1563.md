@@ -2914,7 +2914,89 @@ Therefore the holy and great synod said that he who was begotten according to na
 
 But because for us and for our salvation he came forth from a woman, human nature having been united to himself, for that reason he is said to have been born in the flesh. For an ordinary man was not first born from the holy Virgin, and only then did the Word come to him; but, begotten from his mother herself, he is said to have undergone the birth of the flesh, as one who appropriated to himself the birth of his own flesh.[^iii-q3-cyril-birth]
 
-<!-- RESUME: PA39 top, Locus III Question III, next IBIDEM continuation of Cyril Volume4 Letter8, remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA39 -->
+
+### In the Same Work, Letter 10
+
+*Margin: How deity is said to dwell in Christ.*
+
+But neither do we say this: that the Word from God dwelt with him who was born of the holy Virgin as with an ordinary man. For even if the Word dwelt among us, nevertheless this too has been said, that in Christ dwells all the fullness of deity bodily. But when we understand that he was made flesh, we do not define that dwelling in Christ as having taken place in the same manner in which he is said to dwell in the saints; rather, being united according to nature, yet not changed into flesh, he effected such a dwelling together as a man’s soul is said to have with its own body.[^iii-q3-letter10]
+
+### In the Same Place
+
+*Margin: Errors concerning the mystery of the union are to be removed by anathema.*
+
+If anyone does not confess that Emmanuel is God in truth, and therefore that the blessed Virgin is the God-bearer—for she bore in the flesh the Word who is from God—let him be anathema.
+
+If anyone does not confess that the Word who is from God is united to flesh according to hypostasis, and that Christ is one with his own flesh, namely, the same at once God and man, let him be anathema.
+
+If anyone divides the hypostases in the one Christ after the union, joining them only by that conjunction which is according to dignity, authority, or dominion, and not rather by a coming together according to natural unity, let him be anathema.
+
+If anyone distributes between two persons or hypostases those sayings which are in the evangelical and apostolic Scriptures, or which have been spoken by the saints concerning Christ or by Christ himself concerning himself, and applies some as to a man considered separately from the Word who is from God, but others, as befitting divine majesty, to the Word alone who is from God the Father, let him be anathema.
+
+If anyone dares to call Christ a God-bearing man, and not rather God in truth, as the only and natural Son, according as the Word was made flesh and a partaker of flesh and blood just as we are, let him be anathema.[^iii-q3-anathemas]
+
+### Cyril, Letter 29
+
+*Margin: After the union, division having been removed, what nature of the Son we should believe there to be.*
+
+For we say that a union of two natures has indeed been effected, but at the same time we clearly confess one Christ, one Son, and one Lord. For the Word was made flesh, according to the Scriptures. And we say that a dispensational and ineffable coming together of unequal things into an indissoluble unity has truly taken place. For we do not understand, as certain of the ancient heretics did, that God’s Word prepared for himself a body taken from his own, that is, divine nature; but, adhering in all things to the divine Scriptures, we affirm that he received flesh from the holy Virgin.
+
+Therefore, comprehending in our thoughts those things from which there is one and only Son and Lord Jesus Christ, we say that two natures have indeed been united. But after this union, division into two now having been
+
+<!-- source: BNBBAAAAcAAJ, PA39-IA1; extract continues -->
+
+removed, we believe the nature of the Son to be one, as of one who, however, has become man and been incarnate.
+
+But when he is said to be incarnate and to have become man, since he is God the Word, let the suspicion of conversion be cast far away; for he remained what he was. Let us confess a unity altogether without confusion.[^iii-q3-letter29]
+
+### Cyril, Homily 1
+
+*Margin: A pious and clear explanation of the union.*
+
+But we have not been taught thus. We know one and the same, brethren, born from Mary the Virgin God-bearer, true God and man endowed with a rational soul. And for this reason also we call the holy Virgin the God-bearer, and say that the Word dwelt essentially in her, not in opinion but in operation; and we call the same one two months old and three months old, at once the Son of God and the son of man.
+
+Moreover, we say that those sayings which the divine Scriptures proclaim to us, both concerning his humanity and concerning his divine power, are brought together in one person. For we know that he who slept upon a pillow is the same who rebuked the sea and winds with authority; and that he who grew weary through walking on a journey is the same who by his own power walked upon the sea just as upon solid earth.[^iii-q3-cyril-hom1]
+
+### In the Same Work, Homily 4
+
+*Margin: The mystery of the union must not be investigated with curiosity.*
+
+“But,” you say, “I am ashamed to confess as God him who was born of a woman.” Do you therefore, tell me, I pray, find fault with divine counsels? Do you reject the dispensation? Do you chastise the Lord’s counsels? In this manner he willed to save the world. Are you wiser than Wisdom itself? O unheard-of thing! A lamp contends with the sun. The Lord of all knows the reason for his works. Embrace, therefore, his dispensation. Honour the mystery in faith. Do not labour in vain upon things which exceed our mind. Do not curiously investigate things which cannot be comprehended by reason. Believe with us. But if you remain unbelieving, he remains faithful and cannot deny himself.[^iii-q3-cyril-hom4]
+
+### In the Same Work, Homily 7
+
+*Margin: How Mary is said to have borne God.*
+
+Therefore Mary the God-bearer bore Emmanuel for us, and Emmanuel is God made man. For God the Word, begotten from the Father before the ages in a secret and unspeakable manner, was born of a woman in the last days. For, having assumed our nature perfectly, and appropriated humanity to himself from the first conception, and built our body into a temple for himself, he came forth from the God-bearer, perfect God and the same perfect man. For the coming together of two perfect natures, namely deity and humanity, constituted for us one Son, one Lord, and one Christ.[^iii-q3-cyril-hom7]
+
+<!-- source: BNBBAAAAcAAJ, PA39-IA1 lower -->
+
+### Justin, On the Trinity
+
+*Margin: The union of the two natures in Christ is beautifully explained by a similitude.*
+
+For just as, after the union of the primordial light with the solar body, no one can tear these apart from one another, nor call one separately the sun and the other light, but this light is called one sun: so, concerning that true light and the most holy body after the union, no one should call the Word of God one Son separately, and
+
+<!-- source: BNBBAAAAcAAJ, PA40; extract continues -->
+
+the man another Son, but should understand both as one and the same, just as one light and one sun, both the light contained and the body which contains it. Again, as there is one light and one sun, but two natures, one of the light and the other of the solar body: so here also there is one Son and Lord and Christ and only-begotten, but two natures, one ours and the other superior to us. Again, as light is actually present in this luminary, which no one could separate from the body that is its receptacle, yet by reason someone may discern the nature to which this power properly belongs: so in the one Son of God no one should separate the whole power from the one filiation, yet by reason someone may discern the property of his nature.[^iii-q3-justin-sun]
+
+### In the Same Place
+
+*Margin: How Christ is in his own temple, and at the same time is present to all things according to essence.*
+
+It is asked how that Word is thus according to essence both in his own temple and similarly in all things, and what this temple has beyond the other things. Let us hear Scripture saying: he who is in the Father’s bosom according to essence is equally present to all things. Nor do we say that he is in the Father as he is in other things, not because his essence becomes more contracted in other things, but because their measure is insufficient to receive divinity. Thus, confessing him inseparable from his own temple, in which the fullness of deity dwells, we nevertheless say that he is present to all things according to essence, though not similarly. See more in the same place.[^iii-q3-justin-temple]
+
+### Council of Ephesus
+
+If anyone does not confess that God the Father’s Word is united to flesh according to substance, and that there is one Christ with his own flesh, namely, the same at once God and man, let him be anathema.
+
+If anyone divides the substances in the one Christ after the unity, joining them only by that connection which is according to the dignity of the flesh, or also authority and power, and not rather by a coming together which has taken place through natural unity, let him be anathema. See more in the same place.
+
+That, of the three persons, the person of the Son alone assumed man for the liberation of the human race: see the beautiful passages in the eleventh Council of Toledo. Their beginning is this: “Of these three persons, the person of the Son alone,” and so forth.[^iii-q3-ephesus-toledo]
+
+<!-- RESUME: PA40 lower, Locus III Question III, Ignatius Martyr Letter2 beginning Nulli pateant aures vestrae, remains untranslated. -->
 
 
 
@@ -3385,3 +3467,22 @@ But because for us and for our salvation he came forth from a woman, human natur
 [^iii-q3-cyril-letter8]: PA38-IA1. The printed heading Volume4 Letter8 is retained. The text is located in [Cyril’s second letter to Nestorius](https://pages.uoregon.edu/sshoemak/324/texts/christology.htm), also reproduced in the [Council of Ephesus documents](https://www.clerus.org/bibliaclerusonline/DE/erm.htm). “According to subsistence” translates *secundum subsistentiam*. The rational soul, unity, and continuing distinction of natures are all explicit. Musculus’s excerpt and Latin wording remain the base, not the external English.
 
 [^iii-q3-cyril-birth]: PA38-IA1. Continuation of the second-letter parallel. The source prints *ex ipsa matre genitus*, “begotten from his mother herself,” where the external text explains the union in the womb; the printed wording is retained. The contrast is between the Word’s own birth in flesh and an ordinary man subsequently receiving the Word. Exact Latin intermediary collation remains open.
+
+
+[^iii-q3-letter10]: PA39. The newly inspected heading reads “In the Same Work, Letter10,” correcting the previous resume note’s anticipation of Letter8. The indwelling passage is located in [Cyril’s third letter to Nestorius](https://www.fourthcentury.com/cyril-ep-17-third-letter-to-nestorius-with-12-anathemas-cpg-5317/). The printed historical numbering remains unchanged. Colossians2:9 and John1:14 are incorporated into the author’s argument. Natural union and the soul/body comparison are retained.
+
+[^iii-q3-anathemas]: PA39. These are the five anathemas printed here, corresponding to the opening five of the twelve appended to Cyril’s third letter to Nestorius, available in the preceding linked Greek/Latin/English text. Musculus does not number them here; paragraph boundaries are preserved without adding numbers or importing the other seven. *Hypostasis* and *hypostases* are retained where printed, and God-bearing man is distinguished from God-bearer.
+
+[^iii-q3-letter29]: PA39–PA39-IA1. The source prints Letter29. The complete sequence of two natures united, one nature of the incarnate Son, rejection of conversion, and unconfused unity is retained. The historical letter number has not yet been securely mapped to a modern edition. The one-nature wording has not been harmonized with adjacent excerpts using two-nature language.
+
+[^iii-q3-cyril-hom1]: PA39-IA1. Homily1 is the printed designation; exact critical-edition identification remains open. The source says two months old and three months old, which are both retained. The statements about the pillow, winds, weariness, and walking on water allude to Gospel narratives; they are not expanded into continuous biblical quotations.
+
+[^iii-q3-cyril-hom4]: PA39-IA1. The lamp/sun comparison and all rhetorical questions are retained. The final sentence adapts 2Timothy2:13 from the plural to the singular, following the excerpt’s address to an interlocutor. The historical homily division remains uncollated.
+
+[^iii-q3-cyril-hom7]: PA39-IA1. The printed Homily7 heading is retained. “From the first conception” is explicit in the source, as are the rational sequence of assumption and appropriation, the two perfect natures, and the threefold one Son/Lord/Christ conclusion. External homily identification remains open.
+
+[^iii-q3-justin-sun]: PA39-IA1–PA40. The historical attribution to Justin, On the Trinity, remains unverified. The full primordial-light/solar-body analogy is retained, including its repeated comparisons and distinction made by reason. *Huic lumini lumen* is rendered “light … in this luminary” to distinguish the containing referent within the analogy; exact Latin intermediary collation remains open. “Filiation” preserves the source’s *filietate*, rather than silently changing it to a different technical term.
+
+[^iii-q3-justin-temple]: PA40. The whole question and answer are retained, including the final reference-only pointer. John1:18 and Colossians2:9 underlie the wording; the passage presents an argument incorporating them, not a single verbatim biblical quotation. “According to essence” and “not similarly” are preserved without replacing them with a doctrinal paraphrase.
+
+[^iii-q3-ephesus-toledo]: PA40. Both repeated anathemas are retained. Unlike the earlier Cyril extract, the source here uses *substantiam* and *substantias*, rendered “substance” and “substances,” rather than silently changing them to hypostasis/person. The additional *carnis* in “dignity of the flesh” is also retained. The reference-only notice to the eleventh Council of Toledo, its incipit, and both “see more” instructions are preserved. Exact council-edition collation and the Toledo incipit remain open.
