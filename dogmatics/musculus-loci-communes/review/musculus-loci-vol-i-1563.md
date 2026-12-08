@@ -2356,7 +2356,115 @@ Thus, if a fish seizes a hook covered with bait, it not only fails to remove the
 
 He therefore was a little child, he was an infant, that thou mightest be a perfect man. He was wrapped in swaddling clothes, that thou mightest be loosed from the snares of death. He was in the manger, that thou mightest be at the altars. He was on earth, that thou mightest be in heaven. He had no other place in the inn, that thou mightest have many mansions in heaven. “Though he was rich,” he says, “for your sakes he became poor, that ye through his poverty might be rich.” His poverty therefore is my inheritance, and the Lord’s weakness is my strength. He chose to lack for himself, that he might abound for all. The tears of his crying infancy wash me; those tears have cleansed my transgressions. Therefore, Lord Jesus, I owe more to thy sufferings, by which I have been redeemed, than to thy works, by which I was created. It would not have profited me to be born, had it not profited me to be redeemed.[^iii-q2-ambrose]
 
-<!-- RESUME: PA30-IA1 top, Locus III Question II, Ambrose continuation headed IBIDEM beginning Ille iustus venit ad nos peccatores, remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA30-IA1 -->
+
+### In the Same Place
+
+*Margin: Why Christ came to us from heaven.*
+
+He, righteous, came to us sinners, that he might make righteous men out of sinners; he, godly, came to the ungodly, that he might make us godly; he, humble, came to the proud, that he might make humble men out of the proud.
+
+### Augustine, On True Innocence, Chapter 64
+
+The divinity of the Word, equal to the Father, became a partaker of our mortality, not from what was his own but from what was ours, that we also might become partakers of his Godhead, not from what is ours but from what is his.[^iii-q2-innocence64]
+
+### Augustine, Book 3, Chapter 4
+
+*Margin: Why Christ became man.*
+
+He therefore descended that we might ascend; and, remaining in his own nature, he became a partaker of our nature, that we, remaining in our nature, might become partakers of his nature.[^iii-q2-aug-unspecified]
+
+### Augustine, On John
+
+*Margin: The reason why the Son of God descended into our flesh.*
+
+There was no reason for Christ the Lord to come except to save sinners. Take away diseases, take away wounds, and there is no reason for medicine. Therefore the great physician came from heaven, because everywhere throughout the whole world the sick man lay. The whole human race therefore had perished from the time when the one sinned in whom the whole race was; therefore one came without sin, who might save all without sin. For it was not our merits but our sins that drew him from heaven to earth.
+
+### Augustine, Sermons for the Seasons, Sermon 10
+
+*Margin: Why Christ descended into the Virgin’s womb.*
+
+But Christ descended into the Virgin’s womb for this purpose: to assume from it human members which he might deliver to the cross and bring death upon the ancient dragon. For the devil had employed an evil design, to speak to the woman through the serpent, so that the devil should not be recognized. But he who descended from heaven brought him to nothing, so that God the Son of God should assume a human body, laying for him the snare of death, that through the sight, namely, of flesh, the tempter might approach as though a mere man and be utterly ignorant of God. He saw flesh, but knew not the Lord’s majesty; he discerned weakness, and saw not the Godhead. The devil remained confounded when the Lord appeared in man.
+
+### In the Same Work, Sermon 11
+
+*Margin: God became man to make men gods.*
+
+He who was God became man, to make gods of those who were men; without losing what he was, he willed to become what he himself had made.[^iii-q2-sermon11]
+
+### Augustine, On Psalm 118
+
+*Margin: Christ became a partaker of our nature, that we might become partakers of his divinity.*
+
+“Therefore,” he says, “because the children have shared in blood and flesh, he himself likewise partook of the same.” What else is this than, “He became a partaker of them”? For we would not become partakers of his divinity unless he became a partaker of our mortality. For also in the Gospel, concerning his making us partakers of his divinity, it is said: “He gave them power to become the sons of God, to them that believe on his name: which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.”[^iii-q2-ps118]
+
+### Augustine, On Psalm 102
+
+Because therefore, as a father, he knew our frame, because
+
+<!-- source: BNBBAAAAcAAJ, PA31; extract continues -->
+
+*Margin: Why the Father sent his Son to us.*
+
+we are grass and can flourish for a time, he sent us his Word; and his Word, who abides forever, he made a brother to the grass which does not abide forever. The only-begotten by nature, the only one born of his substance, he made a brother to so many adopted brethren. Marvel not that thou wilt be a partaker of his eternity: he himself first became a partaker of thy grass. What is exalted from himself he did not deny thee, who assumed from thee what was lowly.[^iii-q2-ps102]
+
+### Gregory Nazianzen, Oration
+
+*Margin: What Christ communicates to us by his incarnation.*
+
+But God, coming forth after the assumption, is one from two contraries, flesh and spirit, of which the latter indeed was God, while the former was assumed into fellowship with the Godhead. O new mixture! O wonderful blending! He who exists is born; the uncreated is created; the untouchable is touched; through the mediation of a rational soul interposed between the grossness of flesh and divinity, the rich becomes poor. For he is poor because of my flesh, that I may be enriched by his divinity; he who is full empties himself. For he is emptied of his glory for a little while, that I may attain his fullness. What riches of goodness! What is this mystery concerning me? I had been a partaker of his image, but did not preserve it. Yet he becomes a partaker of my flesh, that he may both save the image and endow the flesh with immortality; he communicates a second communion, far more wonderful than the first. For then indeed he imparted what was better; but now he becomes a partaker of what is worse. This is more divine than the former, this more exalted for those who have understanding.[^iii-q2-gregory-naz]
+
+### Gregory, Morals, Book 2
+
+God the Father, joining his only Son to human nature in the Virgin’s womb, willed that he who was God coeternal with himself before the ages should become man at the end of the ages; and him whom he begot without time he manifested in time to men who were to be saved.
+
+### Bernard, On the Lord’s Ascension, Sermons 2 and 3
+
+*Margin: Why Christ descended to us into flesh.*
+
+For Christ, since according to the nature of divinity he had nowhere to grow or ascend, because there is nothing beyond God, found through descent how he might grow. Coming to be incarnate, to suffer, to die, lest we should die forever, he was therefore exalted by God, because, having risen, he ascended and sits at God’s right hand.
+
+### Cyril, Against Julian, Book 6
+
+*Margin: The righteous one, having become man, what good things he bestowed upon us.*
+
+For he became man for this reason, that we also might be called his offspring. Now, showing the power of this nobility to be bestowed upon men, here, because we are partakers of the divine nature, we are filled with the Holy Spirit and acquire an intimacy of mind with God. He lowered himself to our brotherhood, although he is God by nature and the maker and Lord of all things; we are called sons of the supreme God.[^iii-q2-cyril6]
+
+### Cyril, On the Right Faith
+
+*Margin: Why the Son assumed not his own nature, nor the angelic, but man’s.*
+
+We believe Emmanuel to have been truly born of a woman, and, thinking rightly, we do not reject the splendid and wonderful glory of our nature. For the only-begotten assumed not his own nature; nor would our condition have been in any respect better. Nor did he assume
+
+<!-- source: BNBBAAAAcAAJ, PA31-IA1; extract continues -->
+
+angels, but the seed of Abraham, as it is written. For thus the lost human race was to be restored, and not otherwise.[^iii-q2-cyril-right]
+
+### Eusebius, Book 1, Chapter 1
+
+*Margin: Abraham adores and reverences the Son of God in a man.*
+
+God appeared to Abraham, who was sitting by the oak of Mamre, as though some ordinary man. But Abraham, rising, though he sees a man, adores him as God and reverences him as Lord; and also by the profession of his own voice he testifies that he is not ignorant of the divine presence, saying: “Sovereign Lord, who judgest all the earth, wilt thou not execute judgment?” That all these things are to be referred not to the Father but to the Son is indicated by the more fully unfolded account of the later dispensation in the flesh.[^iii-q2-eusebius]
+
+### Justin, On the Trinity
+
+*Margin: The manner of the union is not to be investigated, but believed.*
+
+Nor is there any need for anyone to inquire of me into the manner of this union; for I shall not be ashamed to confess ignorance. Indeed, I shall rather glory that I believe the mysteries into which I have been initiated, which neither reason nor mind is able to perceive. See more in the same place, but read cautiously.[^iii-q2-justin-trinity]
+
+### Justin, Dialogue with Trypho the Jew
+
+*Margin: As Eve, conceiving the serpent’s word, brought forth death, so Mary, receiving the angel’s message, brought forth the destroyer of death.*
+
+He was born man of a virgin, that by the same path through which disobedience had entered by the serpent’s deceit, pardon might follow. For when Eve was an undefiled virgin, conceiving the serpent’s word, she brought forth disobedience and death. But the Virgin Mary, after she had conceived faith with joy, Gabriel bringing her the joyful announcement that the Lord’s Spirit would come upon her and the power of the Highest overshadow her, and therefore that the holy thing to be born of her was the Son of God, answered: “Be it unto me according to thy word.” From her was born he of whom we speak through so many Scriptures, through whom God destroys that serpent and the angels and men like him. But to those who repent and believe in him he grants release from death.[^iii-q2-justin-dialogue]
+
+### Augustine, Tractate 15 on John
+
+*Margin: What Christ’s strength and weakness have bestowed upon us.*
+
+Christ’s strength created thee; Christ’s weakness recreated thee. Christ’s strength caused that which was not to be. Christ’s weakness preserved what existed from perishing. He established us by his strength; he sought us by his weakness. Therefore he himself, weak, nourishes the weak, as a hen her chicks.[^iii-q2-aug15]
+
+<!-- RESUME: PA31-IA1 lower, Locus III Question III, Tertullian On the Flesh of Christ beginning Christus mori missus (continues PA32), remains untranslated. -->
 
 
 
@@ -2688,3 +2796,28 @@ He therefore was a little child, he was an infant, that thou mightest be a perfe
 [^iii-q2-rufinus]: PA30. Although the source again heads this “Jerome, On Rufinus’s Creed,” the complete hook-and-bait analogy is located in [Rufinus’s Commentary on the Apostles’ Creed, section16](https://www.newadvent.org/fathers/2711.htm). The historical attribution is retained with this correction disclosed. The source’s restriction to those who mark the doorposts of faith, and its final image of food for others, are translated in full. Exact Latin intermediary collation remains open.
 
 [^iii-q2-ambrose]: PA30. The quotation of 2Corinthians8:9 uses KJV wording within Musculus’s excerpt boundary. The remaining prose is translated directly, including *in altaribus*, “at the altars,” and the margin’s “satisfactions.” The final sentence is hypothetical; it is not silently changed to a general assertion that birth is worthless. The Book2 Chapter2 reference remains to be collated externally.
+
+
+[^iii-q2-innocence64]: PA30-IA1. The printed Augustine attribution and title are retained. The Latin is also found verbatim in [Prosper, Liber sententiarum, 64](https://www.tha.de/~harsch/Chronologia/Lspost05/Prosper/pro_sent.html), a collection drawn from Augustine. This identifies the collected sentence without establishing Musculus’s particular intermediary edition.
+
+[^iii-q2-aug-unspecified]: PA30-IA1. The heading supplies Book3 Chapter4 but no work title. The omission is retained; identification remains open.
+
+[^iii-q2-sermon11]: PA30-IA1. *Nec amittens quod erat* means that he did not lose what he was when becoming what he had made. The historical Sermons for the Seasons numbers10–11 have not been mapped to a modern critical edition; attribution remains provisional.
+
+[^iii-q2-ps118]: PA30-IA1. The opening adapts Hebrews2:14, retaining the source’s blood-and-flesh order and argument about participation. John1:12–13 uses KJV wording within the excerpt. Psalm numbering follows the source.
+
+[^iii-q2-ps102]: PA30-IA1–PA31. The grass image and the contrast between the Son’s eternity and human mortality are retained. Psalm102 is the source’s numbering; external paragraph collation remains open.
+
+[^iii-q2-gregory-naz]: PA31. The passage corresponds to [Gregory Nazianzen, Oration38.13](https://www.newadvent.org/fathers/310238.htm). Musculus’s Latin remains the translation base, including “after the assumption” and the compressed question *Quid hoc ad me mysterium illud*. The latter’s syntax is awkward; “What is this mystery concerning me?” is provisional. The language of mixture and blending has not been replaced with a later theological paraphrase.
+
+[^iii-q2-cyril6]: PA31. The margin reads *Iustus*, rendered “the righteous one.” The compressed transition *Iam cuius nobilitatis virtutem … huic quod* remains syntactically difficult; the translation preserves its sequence rather than supplying a reconstructed sentence. External Latin intermediary collation remains open.
+
+[^iii-q2-cyril-right]: PA31–PA31-IA1. The source prints *Assumpsit enim unigenitus non propriam naturam*, followed by a counterfactual clause about our condition. Both are retained without inserting a missing conditional. The angels/Abraham contrast adapts Hebrews2:16; it is not replaced by a continuous KJV quotation.
+
+[^iii-q2-eusebius]: PA31-IA1. The heading gives Book1 Chapter1 without a title. The reported speech adapts Genesis18:25, so the source’s wording is translated directly. Its identification of the appearance with the Son is the excerpt’s claim. The historical chapter reference remains uncollated.
+
+[^iii-q2-justin-trinity]: PA31-IA1. “Justin, On the Trinity” is the printed historical attribution, not a verified authorship claim. Musculus’s closing instruction to read cautiously is part of the source and is retained. Identification of the particular work remains open.
+
+[^iii-q2-justin-dialogue]: PA31-IA1. The Eve/Mary comparison and the final reference to both angels and men are retained. The angelic announcement adapts Luke1:35; Mary’s response uses Luke1:38 KJV wording. The source supplies no chapter number; external collation remains open.
+
+[^iii-q2-aug15]: PA31-IA1. The sequence is located in [Augustine, Tractate15 on John, sections6–7](https://www.newadvent.org/fathers/1701015.htm). The Latin *ut quod erat, non periret* concerns preserving what already existed from perishing, contrasted with creating what did not exist. The excerpt ends with the hen image; the fuller external discussion is not imported.

@@ -93,11 +93,11 @@
       "actual_marginal_notes": 24
     },
     {
-      "unit": "LocusIII-QII-first13-only",
-      "expected_extracts": 13,
-      "actual_extracts": 13,
-      "expected_marginal_notes": 13,
-      "actual_marginal_notes": 13
+      "unit": "LocusIII-QII",
+      "expected_extracts": 30,
+      "actual_extracts": 30,
+      "expected_marginal_notes": 28,
+      "actual_marginal_notes": 28
     }
   ]
 }
