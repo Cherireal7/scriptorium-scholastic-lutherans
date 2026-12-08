@@ -1,7 +1,7 @@
 {
-  "master_sha256": "04162e543158fc5e1f85af876999c28f7f6e7dc9781cc029ca2f16a5408c0861",
-  "word_count_including_notes_and_anchors": 9826,
-  "footnote_definitions": 38,
+  "master_sha256": "d7e27180a9059bf6fea7eefa9355dc68e45519033756a64d2600df1387ea8243",
+  "word_count_including_notes_and_anchors": 13200,
+  "footnote_definitions": 49,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -11,7 +11,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA5-IA1 heading IIII, DEUS MIRABILIS, INSCRUTABILIS, and its Scripture catena remain untranslated."
+    "PA8 heading V, Deus curam gerit rerum humanarum, and its Scripture catena remain untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

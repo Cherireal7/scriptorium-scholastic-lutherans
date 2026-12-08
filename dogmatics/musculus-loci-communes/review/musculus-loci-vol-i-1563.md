@@ -591,7 +591,183 @@ It is indeed true that he has mercy on whom he wills and hardens whom he wills; 
 
 From the greatness of indulgence, consider the greatness of vengeance. For God is immeasurable and infinite in justice, as also in mercy. He is abundant in pardoning, abundant in avenging; but mercy claims precedence for itself, so that, if we are willing, there may be found no one against whom severity can rage.[^iii-patristic-checks]
 
-<!-- RESUME: PA5-IA1 heading IIII, DEUS MIRABILIS, INSCRUTABILIS, and its Scripture catena remain untranslated. -->
+## IIII. God Is Wonderful, Unsearchable, Incomprehensible, Mighty and True in All His Counsels, Deeds, and Works
+
+<!-- source: BNBBAAAAcAAJ, PA5-IA1, lower portion -->
+
+**Exodus 15.** “Who is like unto thee, O LORD, among the gods? who is like thee, glorious in holiness, fearful in praises, doing wonders?”[^iv-scripture]
+
+**Numbers 23.** “God is not a man, that he should lie; neither the son of man, that he should repent: hath he said, and shall he not do it? or hath he spoken, and shall he not make it good?”
+
+**Esther 13.** “O Lord, almighty King, all things are placed under thy dominion, and there is none who can resist thy will, if thou hast decreed to save Israel. Thou hast made heaven and earth, and whatsoever is contained within the compass of heaven. Thou art Lord of all, and there is none who can resist thy majesty.”
+
+**Wisdom 16.** “Thou art he, O Lord, who hast power over life and death, and leadest down even to the gates of death, and bringest back again.”
+
+**Ecclesiasticus 3.** “Seek not things greater than thyself, and search not into things stronger than thyself; but think always upon those things which God hath commanded thee, and be not curious concerning his many works. For it is not necessary for thee to see with thine eyes those things which are hidden.”[^iv-apocrypha]
+
+**Ecclesiastes 8.** “Then I beheld all the work of God, that a man cannot find out the work that is done under the sun: because though a man labour to seek it out, yet he shall not find it.”[^iv-scripture]
+
+<!-- source: BNBBAAAAcAAJ, PA6 -->
+
+**Job 5.** “He taketh the wise in their own craftiness: and the counsel of the froward is carried headlong.”
+
+**Job 9.** “Which doeth great things past finding out; yea, and wonders without number.”
+
+**Job 36.** “Behold, God is exalted in his strength, and none among the lawgivers is like unto him. Who can search out his ways? or who dare say to him, Thou hast wrought iniquity? Remember that thou knowest not his work. Behold, God is great, surpassing our knowledge.”[^iv-job]
+
+**Proverbs 21.** “There is no wisdom nor understanding nor counsel against the LORD.”
+
+**Psalm 32.** “The Lord scattereth the counsels of the nations, and rejecteth the thoughts of the peoples, and rejecteth the counsels of princes. But the counsels of the Lord remain for ever, and the thoughts of his heart from generation to generation.”[^iv-psalms]
+
+**Psalm 36.** “Thy righteousness is like the great mountains; thy judgments are a great deep.”
+
+**Isaiah 40.** “Who hath directed the Spirit of the LORD, or being his counsellor hath taught him? With whom took he counsel, and who instructed him, and taught him in the path of judgment, and taught him knowledge, and shewed to him the way of understanding?”
+
+**Isaiah 55.** “For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.”
+
+**Jeremiah 32.** “Most strong, great and mighty, the Lord of hosts is thy name; great in counsel and incomprehensible in thought, whose eyes are open upon all the ways of the sons of Adam, that thou mayest render to each according to his ways and according to the fruit of his devices.”[^iv-jeremiah]
+
+**Romans 11.** “O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out! For who hath known the mind of the Lord? or who hath been his counsellor? Or who hath first given to him, and it shall be recompensed unto him again? For of him, and through him, and to him, are all things.”[^iv-scripture]
+
+## Question. Is God Unsearchable, Incomprehensible, Mighty and True, etc.?
+
+*Answer.*
+
+### Irenaeus, Against the Valentinians, Book 2, Chapter 51
+
+*Margin: God is better than nature.*
+
+God is better than nature, having in himself the will, because he is good; the power, because he is mighty; and the accomplishment, because he is rich and perfect.
+
+### Hilary, On the Trinity, Book 5
+
+*Margin: We must not judge of God by human judgments.*
+
+We must not judge of God by human judgments; for our nature is not such that it can raise itself by its own powers to the contemplation of heavenly things. We must learn from God what is to be understood concerning God, because he is known only through himself as the author of that knowledge.
+
+### Hilary, On the Trinity, Book 10
+
+*Margin: How, and how far, an inferior nature ought to think concerning a superior one.*
+
+For an inferior nature will not understand the reason of a superior nature, nor is the heavenly order subject to human corruption; for whatever is subjected to a weak understanding will fall within the condition of weakness.
+
+<!-- source: BNBBAAAAcAAJ, PA6-IA1; extract continues -->
+
+The power of God therefore exceeds the human mind. If weakness stretches itself toward that power, it will be rendered weaker still, losing even that which it possesses. The nature of heavenly things is too strong for it and blunts its understanding, because the very greatness of what it seeks to embrace defeats all its obstinacy in pursuing it. Therefore, just as the sun must be looked upon in such a manner as it can be seen, and only so much of it received by the eye as the eye admits, lest, if we wish to gaze upon more, we attain even less than we could, so also the heavenly order must be understood only so far as it permits itself to be understood, and sought only so far as it has given itself to be apprehended; lest, if we are not content with the measure of what is graciously allowed, we lose what has been granted.
+
+Is there, then, something in God which can be perceived? There certainly is, if only thou art willing to perceive what thou canst. For just as there is something in the sun for thee to see, if thou art willing to see what thou canst, yet thou losest what thou canst see while striving after what thou canst not, so also in the things of God thou hast something to understand, if thou art willing to understand what thou canst. But if thou hopest for what is beyond thy power, thou wilt no longer be able to do even that which thou couldst.
+
+### Hilary, On the Trinity, Book 12
+
+Many effects are known whose causes are unknown; and faith is devout where there is also natural ignorance.
+
+### Hilary, On Psalm 2
+
+*Margin: Nothing is lacking to God.*
+
+But God, blessed and perfect, has no need of progress, since nothing is lacking to him; nor does he become new by change, since he has no beginning. He is himself, because what he is comes not from elsewhere; in his being he is in himself, toward himself, and his own, lacking every change that brings novelty. For, being wholly all to himself, he has left nothing else which could enter into him.
+
+### Hilary, On Psalm 129
+
+*Margin: What is a devout confession concerning God?*
+
+It is the devout confession of human weakness to know this alone concerning God: that he is God. But the earthly mind does not penetrate those secret and deep decrees of his inscrutable judgment. To investigate and search them is indeed pious; yet we must confess that they are unsearchable and past finding out. Of these two things, the one belongs to a devout will, the other to an inscrutable nature.
+
+### Hilary, On the Unity of the Father and the Son
+
+*Margin: God exceeds all understanding.*
+
+God, who is everywhere and wholly everywhere, so exceeds the realm of understanding—he outside whom nothing exists, whose being is always such that he always is—that he wills to be understood in this manner in the truth of the mystery. This is the name of the inscrutable nature in the Father: God invisible, infinite; before whom speech falls silent when it would utter him, sense grows dull when it would search him out, and understanding is confined when it would embrace him. Confession therefore fails in naming him; and whatever words are fitted to him will not express God as he is and as great as he is. Perfect knowledge is so to know God that thou knowest him, although unknowable, nevertheless not ineffable.[^iv-hilary-negation]
+
+<!-- source: BNBBAAAAcAAJ, PA7 -->
+
+### Chrysostom, On Genesis, Homily 2
+
+*Margin: It is impossible for human nature thoroughly to search out God’s works.*
+
+For the reasonings of men, he says, are timid and little assured in their discoveries. Let us receive with great gratitude the things that are said; let us not proceed beyond what the slender measure of our capacity allows, nor curiously investigate the things above us. This befell the enemies of truth, who wished to weigh all things by their own reasonings, not considering that it is impossible for human nature thoroughly to search out God’s workmanship. Why do I speak of God’s workmanship, when we cannot even examine on every side the arts of man, who is akin to us by nature? Tell me, I pray, how gold is refined by the art of working metals, or how the purity of glass is made from sand. Thou hast nothing true to say. If, then, these things which lie before our eyes, and which human wisdom performs through God’s mercy, are so difficult to know, wilt thou, O man, inquire with thy curiosity into the things made by God himself? What pardon wilt thou obtain? With what defence wilt thou protect thyself, being so mad as to speculate upon things beyond the capacity of thy nature?
+
+### Ambrose, On Luke, Book 2, Chapter 1
+
+*Margin: How great is God’s immensity.*
+
+For the power of God is widely diffused, and the greatness of the heavenly substance extends far. The Trinity has nothing prescribed, nothing circumscribed, nothing measured, nothing meted out. It is not shut within a place, not comprehended by opinion, not bounded by estimation, not altered by age.
+
+### Ambrose, On the Calling of the Gentiles, Book 1, Chapter 7
+
+*Margin: God’s hidden things must not be investigated; his manifest things must not be denied.*
+
+For the things which God has willed to be hidden must not be searched out; but the things which he has made manifest must not be denied, lest in the former we be found unlawfully curious, and in the latter damnably ungrateful.[^iv-calling]
+
+### Ambrose, On the Calling of the Gentiles, Book 1, Chapter 5
+
+*Margin: The causes of many divine works are hidden, and only their effects are shown.*
+
+For there are many things in the ordering of divine works whose causes lie hidden and only their effects are shown. Thus, although what is done is apparent, why it is done is not apparent: the deed is brought into the open, while its reason is withdrawn into secrecy; and in the same matter presumption concerning the unsearchable is restrained, and falsehood concerning the manifest is refuted.[^iv-calling]
+
+### Jerome, On Ecclesiastes, Chapter 5
+
+*Margin: Let us not form opinions concerning God beyond our capacity.*
+
+We are commanded not to form opinions concerning God, whether in speaking or thinking, beyond our capacity, but to know our weakness. For as far as heaven is distant from earth, so far is our opinion separated from his nature. Therefore our words ought to be moderate. For just as one who is occupied with many thoughts frequently dreams of the things upon which he thinks, so one who wishes to discourse too much concerning the Godhead falls into folly.
+
+### Augustine, Against the Pelagians, Book 3
+
+*Margin: Man is unjust, a liar, and blind concerning the works of the just and true God.*
+
+Because the judgments of God in his works cannot be related by man, is God therefore unjust? Far be it! God is just and incomprehensible in the judgment of his righteousness, and irreproachable in the working of his will. Be silent, thou blameworthy, lying, and unjust man, that the irreproachable, just, and true God may do whatsoever he wills.[^iv-augustine-open]
+
+<!-- source: BNBBAAAAcAAJ, PA7-IA1 -->
+
+### Augustine, Against the Pelagians, Book 6
+
+*Margin: God’s secrets must not be searched out too curiously.*
+
+For however much thou mayest strive to know the judgments of God, thou canst not comprehend them, nor wilt thou be able. For just as no man knows the things of a man except the spirit which is in him, so no one knows the things of God except the Spirit of God. If, therefore, we have been able to attain anything, we ought to acknowledge that it has been revealed, not by our own ingenuity, but by the gift of the Holy Spirit. But if it is not given us to know what is above us, neither let our littleness seek it. For Holy Scripture commands: Seek not things higher than thyself, and search not vainly into things stronger than thyself; and, Be not highminded, but fear. The depth of God, which we rightly confess that we cannot search out, must altogether be feared and reverenced.[^iv-augustine-open]
+
+### In the Same Place
+
+*Margin: In searching God’s secrets we fail.*
+
+For if we wish to search out the secret of God, which is known to his righteousness alone, we cannot comprehend it; and there is fulfilled in us what is written: Those who searched failed in their searching.[^iv-allusions]
+
+### In the Same Place
+
+*Margin: God’s depths are dangerously sought outside the Word.*
+
+Descend, then, if thou canst, into the depth of God’s mercy! Ascend, then, if thou art able, to the height of the righteousness of his judgment! Descend into the length and breadth of his unsearchable ways; and if thou hast clearly penetrated these things at which Paul trembled, unfold them thyself without fear. But if, tossed about by concern for empty questions, thou fallest into the waves of manifold contention, and, like a ship whose helm is abandoned, art driven along diverse and unknown shores, thou canst by no means sail prosperously there. Return, and sit in the harbour of the catholic faith, where no tempest of turbulent curiosity can trouble or engulf thee.
+
+### Augustine, On Rebuke and Grace, Chapter 8
+
+*Margin: Let us give thanks for God’s revealed judgments, and not murmur concerning those hidden.*
+
+Therefore, insofar as he deigns to make his judgments manifest to us, let us give thanks; but insofar as he deigns to hide them, let us not murmur against his counsel, but believe that this also is most salutary for us.[^iv-rebuke]
+
+### Augustine, On the Merits of Sins, Book 1, Chapter 21
+
+*Margin: We have little understanding for examining God’s judgments.*
+
+We have very little understanding for examining the righteousness of God’s judgments, for examining grace that is freely given, with no preceding merits, and is not unjust. For it does not trouble us so much when it is bestowed upon the unworthy as when it is denied to others equally unworthy.
+
+### Augustine, On the Trinity, Book 5, Chapter 1
+
+*Margin: No one comprehends God by human understanding.*
+
+By what understanding does man comprehend God, when he does not yet comprehend the very understanding by which he wishes to comprehend him?
+
+### Augustine, On the Trinity, Book 7, Chapter 4
+
+*Margin: God is more truly thought than spoken.*
+
+God is more truly thought than spoken, and is more truly than he is thought.
+
+### Fulgentius, To Monimus, Book 1
+
+*Margin: God’s willing is power; God’s will is the very power of accomplishing.*
+
+Because he is able also to perform whatsoever he has promised, there is therefore no falsehood in God’s promises, since there is no difficulty for omnipotence in accomplishing them. Accordingly, the effect of his will is never lacking there, because the will itself is found to be nothing other than power. Whatsoever he wills, he can do, because his power extends as far as his will. Since the power is always at hand when he wills, in him to be able is nothing other than to will.[^iv-extracts]
+
+<!-- RESUME: PA8 heading V, Deus curam gerit rerum humanarum, and its Scripture catena remain untranslated. -->
 
 
 
@@ -673,3 +849,25 @@ From the greatness of indulgence, consider the greatness of vengeance. For God i
 [^iii-spirit-soul]: The heading is Musculus’s attribution. The medieval *De spiritu et anima* circulated among Augustine’s works but is not thereby authenticated as his. Exact chapter and authorship collation remains pending; the full extract and its marginal note are retained.
 
 [^iii-patristic-checks]: All eleven extracts in this question and their ten marginal notes are retained, including the unglossed Psalm maxim. Printed author headings, chapter numbers, and sermon numbers remain as source claims. Full external collation of the Jerome, Ambrose, Chrysostom, and Bernard extracts remains outstanding; this translation’s scan comparison must not be read as authentication of every historical attribution.
+
+[^iv-scripture]: The canonical catena was compared with the repository KJV: Exodus 15:11; Numbers 23:19; Ecclesiastes 8:17 (ending before its last clause); Job 5:13 and 9:10; Proverbs 21:30; Psalms 33:10–11 and 36:6 (first two clauses); Isaiah 40:13–14 and 55:8–9; Jeremiah 32:18–19 (selected clauses); Romans 11:33–36 (ending before the doxology). Source labels and excerpt boundaries are retained. Exodus repeats “in holiness” and adds “terrible”; Numbers has “be changed” where KJV has “repent”; Ecclesiastes says that the more a man labours, the less he finds; Romans has “thoughts” where KJV has “knowledge.” These Latin differences are disclosed rather than silently treated as exact verbal equivalents of the KJV.
+
+[^iv-apocrypha]: Translated from Musculus’s Latin. Esther 13 is the Latin addition containing Mordecai’s prayer, verses 9–11 in the traditional appended numbering; Wisdom is 16:13; Ecclesiasticus is the admonition beginning at 3:21 in common English numbering. The source’s exact boundaries and wording have been retained. Full collation of the differing Latin/Greek verse divisions remains open.
+
+[^iv-job]: The source combines portions of Job 36:22–24 and 26, with substantial Latin wording differences from the KJV; it is therefore translated directly. In particular, the Latin says “lawgivers,” “search out his ways,” and “knowest not his work,” where KJV has “teacheth,” “enjoined him his way,” and “magnify his work.” The last of these is consequential and is not silently substituted for the wording actually printed.
+
+[^iv-psalms]: Printed Psalm 32 corresponds to KJV Psalm 33:10–11. Its additional clause concerning the counsels of princes is absent from the KJV and is retained here in a direct translation. Printed Psalm 36 corresponds to KJV Psalm 36:6; the mixed numbering is not normalized without notice.
+
+[^iv-jeremiah]: The source’s selected clauses from Jeremiah 32:18–19 are translated directly. “Incomprehensible in thought” differs materially from KJV “mighty in work,” and the source addresses God in the second person where verse 18 in the KJV ends “is his name.”
+
+[^iv-hilary-negation]: The enlarged 1563 scan reads *ut licet ignorabilem, non tamen inenarrabilem scias*: the negation stands before “ineffable,” producing the opposite of the expected maxim. The translation preserves that printed reading. The external Latin text of *On the Unity of the Son and the Father*, PL 10, col. 884D, reads “although not unknowable, nevertheless ineffable.” It also includes “ineffable” in the preceding list of divine attributes, absent from Musculus’s extract. The [PL transcription](https://la.wikisource.org/wiki/Liber_de_Filii_et_Patris_unitate) identifies this work as a compilation from Hilary rather than an independent work by him; Musculus’s heading is retained. The displaced negation is a probable source error, not an asserted doctrine of Hilary; the exact early intermediary remains unresolved. The external wording also occurs in *On the Trinity* II.7.
+
+[^iv-calling]: Musculus’s Ambrose attribution is retained as printed. The authorship and precise historical chapter divisions of *On the Calling of the Gentiles* require separate collation; this heading is not an editorial authentication of Ambrose’s authorship. Both distinct excerpts and their marginal notes are retained.
+
+[^iv-augustine-open]: The printed heading is abbreviated *Contra Pelag.*; the book numbers are preserved. This has not yet been securely matched to a specific work and modern division. The later passage combines 1 Corinthians 2:11, the admonition in Ecclesiasticus 3, and Romans 11:20. These quotations embedded in the patristic argument are translated as printed rather than expanded into complete biblical verses.
+
+[^iv-allusions]: The sentence corresponds to the Latin Psalm 63:7, *defecerunt scrutantes scrutinio*, whose meaning here differs from the KJV rendering of Psalm 64:6. The source’s application to the failure of human inquiry is preserved.
+
+[^iv-rebuke]: The source heading appears as *De concep. et grat.*, chapter 8; the English title provisionally identifies *De correptione et gratia* (*On Rebuke and Grace*). The anomalous printed abbreviation is disclosed here rather than treated as a verified title. Exact passage/chapter collation remains open.
+
+[^iv-extracts]: Section IV contains twenty-one separately headed patristic extracts and twenty marginal notes; all are retained. Apart from the consequential Hilary comparison noted above, exact external collation of these excerpts, including Irenaeus’s chapter number, Chrysostom’s homily number, the Augustine headings, and the Fulgentius passage, remains outstanding. Reading the scans establishes Musculus’s wording, not the authenticity of each attribution.
