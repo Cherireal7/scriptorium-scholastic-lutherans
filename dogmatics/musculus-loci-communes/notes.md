@@ -1,6 +1,6 @@
 # Current state — 2026-12-08
 
-See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches the end of Question II (upper PA4); resume at heading III on that image. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
+See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches the end of section III’s question (upper PA5-IA1); resume at heading IIII on that image. Continue committing and pushing completed checkpoints to GitHub, as authorized by the editor. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
 
 # Andreas Musculus — Loci communes theologici
 

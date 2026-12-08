@@ -455,7 +455,144 @@ He is therefore in every place, universally containing all things and ordering t
 
 God is in every place, universally containing all things and ordering them all, yet in widely differing manners. Among evil men he is bestowing benefits and overlooking; among upright men, working and preserving; among those above, feeding and reclining; among those below, reproving and condemning; among the ungodly he is in overlooking, among the righteous in truth, among the angels in blessedness, among those below in his fierceness.[^ii-references-open]
 
-<!-- RESUME: PA4 heading III, DEUS MISERICORS, CLEMENS, and its Scripture catena remain untranslated. -->
+## III. God Is Merciful, Clement, Patient, Kind, and Longsuffering
+
+<!-- source: BNBBAAAAcAAJ, PA4, lower portion -->
+
+**Exodus 28.** “When he crieth unto me, that I will hear; for I am gracious.”
+
+**Exodus 34.** “The LORD, The LORD God, merciful and gracious, long-suffering, and abundant in goodness and truth, keeping mercy for thousands, forgiving iniquity and transgression and sin.”
+
+**2 Samuel 24.** “And David said unto Gad, I am in a great strait: let us fall now into the hand of the LORD; for his mercies are great: and let me not fall into the hand of man.”
+
+**2 Chronicles 30.** “For the LORD your God is gracious and merciful, and will not turn away his face from you, if ye return unto him.”
+
+**Isaiah 49.** “But Zion said, The LORD hath forsaken me, and my Lord hath forgotten me. Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee.”
+
+**Wisdom 11.** “Thou hast mercy upon all, O Lord, and hatest none of the things which thou hast made.”
+
+**Ecclesiasticus 2.** “As great as is his majesty, so great also is his mercy.”
+
+**Tobit 3.** “Thou art just, O Lord, and all thy judgments are true, and all thy ways are mercy and truth and judgment.”
+
+**Tobit 3.** “Blessed is thy name, O God of our fathers, who, when thou art angry, showest mercy, and in the time of tribulation forgivest sins to those who call upon thee.”[^iii-apocrypha]
+
+<!-- source: BNBBAAAAcAAJ, PA4-IA1 -->
+
+**Jeremiah 3.** “Return, thou backsliding Israel, saith the LORD; and I will not cause mine anger to fall upon you: for I am merciful, saith the LORD, and I will not keep anger for ever. Only acknowledge thine iniquity.”
+
+**Jeremiah 24.** “I will grant you mercies, and will have mercy upon you.”[^iii-jeremiah]
+
+**Jeremiah 36.** “Take a roll of a book, and write in it all the evils which I purpose to do, if perchance they may hear, and each may turn from his most evil way, and I will be gracious toward their iniquity and sin.”[^iii-jeremiah]
+
+**Habakkuk 3.** “In wrath remember mercy.”
+
+**Joel 2.** “Turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil.”
+
+**Micah 7.** “Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy. He will turn again, he will have compassion upon us; he will subdue our iniquities; and thou wilt cast all their sins into the depths of the sea.”
+
+**Wisdom 11.** “But thou hast mercy upon all, as one who canst do all things, and overlookest the sins of men, that they may repent. For thou lovest whatsoever things exist, and hatest none of the things created by thee; for thou wouldest not have brought forth anything hated by thee. Or how would that have endured which thou hadst not willed, or which thou hadst not called, etc.?”[^iii-apocrypha]
+
+**2 Esdras 9.** “But thou art a God ready to pardon, gracious and merciful, slow to anger, and of great kindness, and forsookest them not.”
+
+**Psalm 8.** “What is man, that thou art mindful of him? and the son of man, that thou visitest him?”
+
+**Psalm 32.** “The earth is full of the goodness of the LORD.”
+
+**Psalm 33.** “O taste and see that the LORD is good: blessed is the man that trusteth in him.”
+
+**Psalm 39.** “Let thy lovingkindness and thy truth continually preserve me.”
+
+**Psalm 85.** “Thy mercy is great toward us, according as we have hoped in thee.”
+
+**Psalm 85.** “God loveth mercy and truth.”
+
+**Psalm 85.** “For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee.”
+
+**Psalm 85.** “But thou, O Lord, art a God full of compassion, and gracious, longsuffering, and plenteous in mercy and truth.”
+
+**Psalm 102.** “The LORD is merciful and gracious, slow to anger, and plenteous in mercy.”[^iii-psalms]
+
+**Romans 5.** “But where sin abounded, grace did much more abound.”
+
+**1 Timothy 1.** “This is a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief. Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him.”[^iii-scripture]
+
+## Question. Is God Merciful, Clement, Patient, etc.?
+
+*Answer.*
+
+### Chrysostom, On Romans
+
+*Margin: God’s kindness and longsuffering.*
+
+Even if we do not receive his admonition, he nevertheless shows his kindness. But if we persist and plunge ourselves into greater evils, he himself is no longer to blame—for he is longsuffering not that we should perish, but that we should be saved—but we are, who despise his unspeakable patience.
+
+<!-- source: BNBBAAAAcAAJ, PA5 -->
+
+### Jerome, Against the Pelagians
+
+*Margin: God is most generous in giving.*
+
+God is always a bestower, always a giver. What he has once given does not suffice me unless he always gives. I ask that I may receive, and when I have received I ask again. I am greedy to receive his benefits; neither does he fail in giving them, nor am I satisfied in receiving. The more I drink, the more I thirst.
+
+### Ambrose, On Abraham, Book 1, Chapter 6
+
+*Margin: God’s patience toward sinners.*
+
+Great is the Lord’s patience, in that he does not immediately punish the sinner, but delays, awaiting amendment, and is not moved to vengeance unless the sinner exceeds the measure.
+
+### Augustine, Meditations, Chapter 2
+
+*Margin: God’s gentleness.*
+
+If I repent, thou sparest; if I return, thou receivest. Moreover, while I delay, thou waitest; thou recallest the wanderer, invitest the resistant, awaitest the sluggish, embracest the returning, teachest the ignorant, soothest the sorrowful, raisest from ruin, restorest after a fall.
+
+### In the Same Work, Chapter 15
+
+*Margin: God’s love toward us is shown in his Son.*
+
+O immeasurable lovingkindness, O inestimable charity! To free the servant, thou didst deliver up the Son. God became man, that lost man might be rescued from the power of demons. O charity and lovingkindness, who has heard such things? Who would not be astonished at the compassion of such great mercy? Who would not be moved to pity? Who would not rejoice at the exceeding charity wherewith thou hast loved us? Thou didst send thy Son in the likeness of sinful flesh, that he might condemn sin through sin, that we might be made thy righteousness in him.[^iii-meditations]
+
+### Augustine, On Psalm 47
+
+There is nowhere for thee to flee from God when he is angry, except to him when he is appeased.
+
+### Augustine, On True Innocence, Chapter 4
+
+*Margin: The greatness of God’s patience.*
+
+Great is the patience of God, because, though despised, he spares; even though denied, he spares; and he desires the sinner’s life rather than his death. It is instruction in repentance, the removal of correction; nor are any works of Christ without mercy, since he provides for man both by indulgence and by the scourge.[^iii-innocence]
+
+### Augustine, On the Spirit and the Soul, Chapter 6
+
+*Margin: God’s mercy toward us is greater than our misery.*
+
+The Father delivered up his Son that he might redeem servants; he sent the Holy Spirit that he might adopt servants as sons. He gave the Son as the price of redemption, the Holy Spirit as the privilege of adoption; and, finally, he reserves his whole self as the inheritance of those adopted. Let no one, therefore, distrust
+
+<!-- source: BNBBAAAAcAAJ, PA5-IA1; sentence continues -->
+
+God’s lovingkindness, because his mercy is greater than our misery.[^iii-spirit-soul]
+
+### Bernard, Sermon 75
+
+*Margin: God’s kindness toward us.*
+
+How rich thou art in mercy! How magnificent in justice! How munificent in grace, O Lord our God! There is none like unto thee, most bountiful rewarder, most equitable recompensor, most loving deliverer. Freely thou refreshest the humble, justly thou vindicatest the innocent, mercifully thou savest sinners also.
+
+### Bernard, Sermon 5 on the Nativity of the Lord
+
+*Margin: It is proper to God to have mercy.*
+
+It is indeed true that he has mercy on whom he wills and hardens whom he wills; but that he has mercy is proper to him. For from himself he takes the matter and, as it were, a seedbed of mercy. For that he judges and condemns, we in a certain manner compel him to do, so that compassion appears to proceed from his heart in a very different manner from punishment.
+
+### Bernard, Sermon 1 on the Epiphany
+
+*Margin: The greatness of vengeance is to be known from the greatness of indulgence.*
+
+From the greatness of indulgence, consider the greatness of vengeance. For God is immeasurable and infinite in justice, as also in mercy. He is abundant in pardoning, abundant in avenging; but mercy claims precedence for itself, so that, if we are willing, there may be found no one against whom severity can rage.[^iii-patristic-checks]
+
+<!-- RESUME: PA5-IA1 heading IIII, DEUS MIRABILIS, INSCRUTABILIS, and its Scripture catena remain untranslated. -->
+
 
 
 
@@ -520,3 +657,19 @@ God is in every place, universally containing all things and ordering them all, 
 [^ii-bernard-language]: The Latin deliberately distinguishes *feritas*, *ira*, and *furor* (“fierceness,” “wrath,” and “fury”). The Psalm allusion is translated with “fury” to preserve this verbal argument rather than replacing it with KJV “anger” or “hot displeasure”; compare Psalms 6:1 and 38:1. The paragraph also alludes to Matthew 5:45, Genesis 28:16, Hebrews 10:31, and Song of Songs 1:4. Exact sermon location and wording in an external edition remain pending.
 
 [^ii-references-open]: The source repeats part of the preceding extract with a different sermon number and with “upright” in place of “elect”; both occurrences are retained. The Question II Hilary, Ambrose, Augustine, Jerome, Gregory, and Bernard extracts have been translated against Musculus’s scans, but their full external-edition collation remains outstanding. Historical titles and numbers are preserved; this is not an assertion of verified authorship for every heading.
+
+[^iii-apocrypha]: These passages are translated from the source Latin, preserving its abridgments and wording. The first Wisdom entry joins portions of 11:23–24; the later entry covers portions of 11:23–25 and ends with the printed “etc.” The first Tobit extract corresponds to the prayer at 3:2; the second comes from the longer Latin form of Sarah’s prayer and is not silently replaced with the shorter Greek-derived English form. Exact verse numbering of the Ecclesiasticus entry and the second Tobit extract requires further collation.
+
+[^iii-jeremiah]: The printed “24” is preserved. The short mercy saying is related to Jeremiah 42:12 but differs from the KJV’s “that he may have mercy upon you,” and has therefore been translated directly rather than changed to that wording. The Jeremiah 36 entry combines and abbreviates verses 2–3; the source’s continuous wording is retained rather than filling it out with omitted biblical text.
+
+[^iii-psalms]: Printed numbers are retained. The entries correspond to KJV Psalms 8:4; 33:5 (last clause); 34:8; 40:11 (last clause); 86:5; 86:15; and 103:8. The first of the four entries headed “85” combines wording resembling Psalms 86:13 and 33:22 and says “toward us”; it is translated directly. “God loveth mercy and truth” follows the Latin Psalter’s Psalm 83:12, whose wording differs from KJV Psalm 84:11. These two entries have not been silently conformed to unrelated KJV clauses. Psalm 39’s Latin is a past assertion (“thy mercy and truth have always sustained me”), while the KJV excerpt used here is a petition.
+
+[^iii-scripture]: Compared with the repository KJV text: Exodus 22:27 (partial; printed chapter appears to read 28), 34:6–7 (partial); 2 Samuel 24:14; 2 Chronicles 30:9 (last clause); Isaiah 49:14–15; Jeremiah 3:12–13 (partial); Habakkuk 3:2 (last clause); Joel 2:13 (partial); Micah 7:18–19; Nehemiah 9:17 (last clause, printed “2 Esdras”); Romans 5:20 (last clause); 1 Timothy 1:15–16 (ending before “to life everlasting,” absent from the source). In Joel the source says “our God,” where KJV has “your God”; in Micah it ends with third-person “he will cast,” where KJV has “thou wilt cast.” The excerpt boundaries are retained. The Exodus 34 opening *Dominator Domine* and the source’s *misericors* in Exodus 22 differ from the KJV forms supplied in the body.
+
+[^iii-meditations]: The source attribution is retained; this *Meditations* collection circulated under Augustine’s name and must not be assumed to be an authenticated work of Augustine. The extract combines biblical language, including Romans 8:3 and 2 Corinthians 5:21, in direct address to God. The source’s “thy righteousness” and “through sin” are translated without substituting complete biblical verses. Exact collection and chapter collation remains pending.
+
+[^iii-innocence]: The print reads *ablatio correctionis*, “removal of correction.” This is anomalous in context and differs from *oblatio correctionis*, “offering of correction,” in Prosper’s *Sentences* 4; the printed reading has not been silently emended. Musculus also says “works of Christ” where Prosper’s text has “his works.” See the selective collation ledger for verification status.
+
+[^iii-spirit-soul]: The heading is Musculus’s attribution. The medieval *De spiritu et anima* circulated among Augustine’s works but is not thereby authenticated as his. Exact chapter and authorship collation remains pending; the full extract and its marginal note are retained.
+
+[^iii-patristic-checks]: All eleven extracts in this question and their ten marginal notes are retained, including the unglossed Psalm maxim. Printed author headings, chapter numbers, and sermon numbers remain as source claims. Full external collation of the Jerome, Ambrose, Chrysostom, and Bernard extracts remains outstanding; this translation’s scan comparison must not be read as authentication of every historical attribution.

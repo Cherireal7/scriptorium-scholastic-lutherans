@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: original title PP1; complete 22-line epigram PP2; dedication PP3–PP7 revised against scans; author catalogue PP8; Locus I outline and first Scripture catena; all of Question I, PA1 through upper PA2; section II’s complete Scripture catena and all of Question II, lower PA2 through upper PA4.
-- **Exact next untranslated point: PA4 (folio 4 recto), heading III, “DEUS MISERICORS, CLEMENS, patiens, benignus, longanimis,” beginning “Exod. 28. Si clamaverit ad me, exaudiam eum, quia misericors sum.”** Verify the printed Exodus numeral against an enlarged image rather than silently correcting it. Continue the catena onto PA4-IA1, then the third question. Do not repeat Questions I–II.
+- Latest translation: original title PP1; complete 22-line epigram PP2; dedication PP3–PP7 revised against scans; author catalogue PP8; Locus I outline and first Scripture catena; all of Question I, PA1 through upper PA2; section II’s complete Scripture catena and all of Question II, lower PA2 through upper PA4; section III’s complete Scripture catena and all eleven extracts in its question, lower PA4 through upper PA5-IA1.
+- **Exact next untranslated point: PA5-IA1 (folio 5 verso), heading IIII, “DEUS MIRABILIS, INSCRUTABILIS,” and its Scripture catena.** Section III is complete, including the three concluding Bernard extracts above this heading. Do not repeat Questions I–III.
 
 ## Source acquisition and limitations
 
@@ -29,7 +29,7 @@ Important visual findings requiring repair/mapping before a complete source clai
 
 ## Scan comparison completed in this tranche
 
-PP1–PP8 visually read, with enlarged PP2–PP8 used for names, dates, Greek and corrective comparison. PA1/PA1-IA1/upper PA2 translated directly from enlarged scans, including all six Question I extract headings and six marginal notes. Section II from lower PA2 through upper PA4 was then translated against enlarged scans, including all repeated excerpts and marginalia; two difficult Hilary readings remain explicitly flagged. The lower half of PA4, beginning section III, is unprocessed. A raw OCR derivative is an aid only, never an authority.
+PP1–PP8 visually read, with enlarged PP2–PP8 used for names, dates, Greek and corrective comparison. PA1/PA1-IA1/upper PA2 translated directly from enlarged scans, including all six Question I extract headings and six marginal notes. Section II from lower PA2 through upper PA4 was then translated against enlarged scans, including all repeated excerpts and marginalia; two difficult Hilary readings remain explicitly flagged. Section III, from lower PA4 through upper PA5-IA1, has also been read against enlarged scans: complete Scripture catena, eleven extracts, and ten marginal notes. Printed reference anomalies and meaningful biblical wording differences are disclosed in eight new notes. A raw OCR derivative is an aid only, never an authority.
 
 Substantive corrections to prior dedication draft:
 
@@ -75,4 +75,12 @@ Andreae finished at `ee67c7c`; do not restart or modify. Selnecker’s *Paedagog
 
 All 554 base images, 554 enlarged images, and 554 raw Latin OCR text files now exist. The assembled raw OCR file was written after the full run, with no failed tasks reported. Source image dimensions were parsed from PNG/JPEG headers; files named .png may contain JPEG data returned by Google. The OCR similarity detector did not recover the visually known duplicate pages: its empty candidate list must not be treated as an audit clearance.
 
-Mechanical checkpoint: 30 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
+Mechanical checkpoint: 38 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
+
+## T4 checkpoint
+
+- Section III complete through Bernard, Epiphany sermon 1, on PA5-IA1. All eleven extracts and ten marginal notes retained; source-page anchors preserve the four image boundaries.
+- Canonical Scripture excerpts checked against the repository KJV. Printed Exodus 28 (apparently for 22), Jeremiah 24 (related to 42:12), and repeated Psalm 85 labels preserved with explanatory notes. Apocryphal and composite quotations translated directly; exact Ecclesiasticus and second Tobit verse numbering remains open.
+- Prosper, Sentences 4, compared with Bibliotheca Augustana’s CCSL 68A transcription (https://www.tha.de/~harsch/Chronologia/Lspost05/Prosper/pro_sent.html). Musculus prints ablatio correctionis and works of Christ against Prosper’s oblatio correctionis and his works. Differences retained and disclosed; early intermediary unresolved.
+- Pseudo-Augustinian Meditations and On Spirit and Soul headings retained as historical attributions; exact chapter collation remains open. Other patristic references are not represented as externally verified.
+- Editor authorizes continuing commits and GitHub pushes. Push each completed checkpoint to origin/master; keep source scans local under the existing ignore rules.
