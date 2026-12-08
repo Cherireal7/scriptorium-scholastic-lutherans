@@ -767,7 +767,217 @@ God is more truly thought than spoken, and is more truly than he is thought.
 
 Because he is able also to perform whatsoever he has promised, there is therefore no falsehood in God’s promises, since there is no difficulty for omnipotence in accomplishing them. Accordingly, the effect of his will is never lacking there, because the will itself is found to be nothing other than power. Whatsoever he wills, he can do, because his power extends as far as his will. Since the power is always at hand when he wills, in him to be able is nothing other than to will.[^iv-extracts]
 
-<!-- RESUME: PA8 heading V, Deus curam gerit rerum humanarum, and its Scripture catena remain untranslated. -->
+## V. God Takes Care of Human Affairs, Sustains, Nourishes, and Preserves All Things
+
+<!-- source: BNBBAAAAcAAJ, PA8 -->
+
+**Genesis 16.** “And Hagar called the name of the Lord who spoke to her, Thou God seest me. For she thought thus: Have I not here also looked after him who seeth me? Therefore that well was called the well of the living one who seeth me.”[^v-genesis]
+
+**Genesis 45.** “And Jacob blessed the sons of Joseph, and said: God, before whom my fathers Abraham and Isaac walked, God who hath fed me from my youth unto this present day, the angel who hath delivered me from all evils, bless these lads.”[^v-genesis]
+
+**Exodus 16.** See the chapter.
+
+**Deuteronomy 8.** “And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live. Thy raiment waxed not old upon thee, neither did thy foot swell, etc.”
+
+**Leviticus 25.** “And if ye shall say, What shall we eat the seventh year? behold, we shall not sow, nor gather in our increase: Then I will command my blessing upon you in the sixth year, and it shall bring forth fruit for three years.”
+
+**Deuteronomy 9.** Moses is preserved by the Lord for forty days and as many nights.
+
+**Deuteronomy 10.** “He doth execute the judgment of the fatherless and widow, and loveth the stranger, in giving him food and raiment.”
+
+**3 Kings 17.** “And the word of the Lord came to Elijah, saying: Get thee hence, and turn thee eastward, and hide thyself by the brook Cherith, that is before Jordan. And there thou shalt drink of the brook; and I have commanded the ravens to feed thee there. So he went and did according unto the word of the Lord; and the ravens brought him bread and flesh in the morning, and likewise bread and flesh in the evening; and he drank of the brook. But after some days the brook dried up, for there had been no rain upon the land. Therefore the word of the Lord came to him, saying: Arise and go to Zarephath of the Sidonians, and dwell there; for I have commanded a widow woman there to feed thee.”
+
+**1 Kings 19.** “Behold, the angel of the Lord touched Elijah, and said to him: Arise, eat. He looked, and behold, at his head were bread baked under the ashes and a vessel of water. So he ate and drank, and fell asleep again. The angel of the Lord returned a second time and touched him, and said to him: Arise, eat, for a great journey remaineth for thee. When he had risen, he ate and drank, and walked in the strength of that food forty days and forty nights, unto Horeb, the mount of God.”[^v-kings]
+
+**Job 38.** “Who provideth for the raven his food? when his young ones cry unto God, they wander for lack of meat.”
+
+**Deuteronomy 10.** “If therefore ye diligently hearken to my commandments, which I command you this day, to love the Lord your God and serve him with all your heart, I will give rain for your land in its due season, the early rain and the latter, that thou mayest gather thy corn and thy wine.”[^v-deuteronomy]
+
+**Numbers 11.** See the chapter.
+
+**Psalm 56.** “Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?”
+
+**Psalm 104.** “These wait all upon thee; that thou mayest give them their meat in due season. That thou givest them they gather: thou openest thine hand, they are filled with good. Thou hidest thy face, they are troubled, etc.”
+
+**Psalm 36.** “I have been young, and now am old; yet have I not seen the righteous forsaken, nor his seed begging bread.”
+
+**Psalm 127.** See the Psalm, etc.
+
+**Psalm 54.** “Cast thy burden upon the LORD, and he shall sustain thee.”
+
+**Psalm 145.** “The eyes of all wait upon thee; and thou givest them their meat in due season. Thou openest thine hand, and satisfiest the desire of every living thing.”
+
+**Matthew 5.** “He maketh his sun to rise on the evil and on the good, and sendeth rain on the just and on the unjust.”
+
+**Matthew 6.** “Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns; yet your heavenly Father feedeth them. Consider the lilies of the field, etc.” **Matthew:** see chapter 14.
+
+**1 Peter 5.** “Casting all your care upon him; for he careth for you.”
+
+**Acts 17.** “God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things; and hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed,
+
+<!-- source: BNBBAAAAcAAJ, PA8-IA1; quotation continues -->
+
+and the bounds of their habitation; that they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: for in him we live, and move, and have our being.”
+
+**2 Corinthians 9.** “Now he that ministereth seed to the sower both minister bread for your food, and multiply your seed sown.”[^v-scripture]
+
+## Question. Does God Take Care of Human Affairs?
+
+*Answer.*
+
+### Origen, On Genesis, Homily 3, Chapter 14
+
+*Margin: God takes care of human affairs.*
+
+As we profess that God is incorporeal, almighty, and invisible, so we profess as a certain and immovable doctrine that he cares for mortal things, and that nothing is done without his providence, either in heaven or on earth.
+
+### Chrysostom, On Genesis, Homily 14
+
+*Margin: God works all things for the benefit of men.*
+
+For God makes and works all things for our benefit, and with that benefit also grants enjoyment and refreshment. For since, because of his surpassing mercy, even before he brought us forth he prepared unspeakable good things—as he himself says, “Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world”—much more will he abundantly supply all present things.
+
+### Chrysostom, On Matthew, Chapter 6
+
+*Margin: If God provides for animals, much more does he minister to men.*
+
+God made animals for man, and man for himself. If, therefore, he ministers to animals for man’s sake, how shall he not minister to men for his own sake?
+
+### In the Same Place
+
+*Margin: The more precious man’s creation is, the greater is God’s care for him.*
+
+God made all animals for man, but man for himself. Therefore, the more precious man’s creation is, the greater is God’s care for him.
+
+### In the Same Place
+
+*Margin: God provides men with necessities.*
+
+For it is God who day by day causes thy body to grow, though thou understandest it not. If, therefore, God’s providence works daily within thy very self, how shall it cease in providing thy necessities?
+
+### Ambrose, On Duties, Book 1, Chapter 13
+
+*Margin: God cannot be said to neglect human affairs, even if the ungodly fare well and the good fare ill.*
+
+We meet the opinion of those who, seeing certain wicked men rich, joyful, honoured, and powerful, while very many of the righteous are needy and weak, think either that God cares nothing for us, as the Epicureans say; or that he does not know men’s deeds, as the shameless suppose; or, if he knows all things, that he is an unjust judge, in permitting the good to be needy and the wicked to abound.
+
+### In the Same Place
+
+*Margin: Aristotle’s opinion concerning God’s care toward men.*
+
+Aristotle asserts that his providence descends as far as the moon. But what workman neglects the care of his own work? Who forsakes and abandons what he himself thought fit to create? If it is an injury to govern, is it not a greater injury to have made it, since there is no injustice in not having made something, but the greatest cruelty in not caring for what thou hast made?
+
+### In the Same Place
+
+*Margin: Aristotle’s opinion concerning God’s providence is refuted.*
+
+For what shall I say of Aristotle’s opinion, who thinks that God is content with his own
+
+<!-- source: BNBBAAAAcAAJ, PA9; extract continues -->
+
+boundaries and dwells within a prescribed limit of dominion, as the poets’ fables tell it? They say that the world was divided among three, so that by lot the rule of heaven fell to one, the sea to another, and the lower regions to another; and that they take care not to stir up war among themselves by usurping concern for another’s portion. Similarly, therefore, he asserts that God has no care for the earth, just as he has none for the sea or the lower regions. And how do they themselves exclude the poets whom they follow?[^v-aristotle]
+
+### Ambrose, On Luke, Book 5
+
+*Margin: God is more abundant in giving than we in asking.*
+
+God’s grace is more abundant than prayer, for the Lord always bestows more than he is asked.
+
+### Ambrose, On Luke, Book 7, Chapter 12
+
+*Margin: If God cares for sparrows, much more does he care for men.*
+
+For if God does not forget sparrows, who would suppose that he forgets men? But if God’s eternal majesty is so great that neither one of the sparrows nor the number of our hairs is outside God’s knowledge, how unworthy it is to think that the Lord either does not know or despises the hearts of the faithful, when he knows things of less worth!
+
+### Augustine, On John, Tractate 2
+
+*Margin: By the presence of his majesty God makes all things everywhere.*
+
+But God, pervading the world, works while present everywhere; he works and does not withdraw anywhere. He does not, as it were, turn from outside the mass which he fashions. By the presence of his majesty he does what he does; by his presence he governs what he has made.
+
+### Augustine, On Free Choice, Book 3, Chapter 12
+
+*Margin: All creatures proclaim that God is to be praised.*
+
+Therefore, wherever our contemplation turns, it finds God to be praised beyond expression, as the best creator and most righteous governor of all natures.
+
+### Augustine, On the Trinity, Book 15, Chapter 4
+
+*Margin: Every creature proclaims that God exists.*
+
+For not only does the authority of the divine books proclaim that God exists, but all this universal nature of things which surrounds us, and to which we ourselves also belong, cries aloud that it has a most excellent creator, who has given us a mind and natural reason.
+
+### Augustine, Confessions
+
+*Margin: God cares for each as for all, and for all as for each.*
+
+O thou good and almighty one, who so carest for each of us as though thou caredst for him alone, and so for all as for each!
+
+### Augustine, On Creation
+
+*Margin: Why God sometimes gives his gifts more slowly.*
+
+If sometimes the Lord gives more slowly, he commends his gifts; he does not deny them. Things long desired are more sweetly obtained, while things quickly given become cheap. God reserves for thee what he is unwilling to give quickly, that thou also mayest learn greatly to desire great things.[^v-creation]
+
+### Augustine, On Genesis Literally Interpreted
+
+*Margin: God preserves created things.*
+
+If God’s power were ever to cease from governing created things, their form would cease at once, and their whole nature would collapse.
+
+### Bernard, On Consideration, Book 5
+
+*Margin: God governs all created things.*
+
+God loves as charity, knows as truth, sits as equity, rules as majesty, directs as the beginning, guards as salvation, works as power, reveals as light, stands by as lovingkindness.
+
+<!-- source: BNBBAAAAcAAJ, PA9-IA1 -->
+
+### Augustine, The City of God, Book 10, Chapter 14
+
+*Margin: Plotinus agrees with Christ and affirms that God cares even for hay.*
+
+Plotinus the Platonist certainly discusses providence, and proves from the beauty of little flowers and leaves that it extends from the supreme God, whose beauty is intelligible and ineffable, even to these earthly and lowest things. He affirms that all these things, though cast aside and perishing most swiftly, could not possess the most fitting proportions of their forms unless they were formed from that source where the intelligible and unchangeable form, embracing all things together, abides. The Lord Jesus showed this when he said, “Consider the lilies of the field,” etc.
+
+### Athenagoras, Embassy for the Christians
+
+| Often care has entered
+| My mind; anxiously I have doubted
+| Whether God or fortune governs
+| The inconstant life of men,
+| In which, often unexpectedly
+| And unjustly, some are wretched,
+| Even in illustrious families;
+| Others, as no one would have hoped,
+| Prosper without God.
+
+In these verses Euripides confesses himself perplexed, and unable to know to whom the government of earthly affairs and of this mortal life is to be ascribed, in which the good commonly live miserably and the evil prosperously, and in which someone might say:
+
+| Seeing these things, how shall we either live by laws
+| Or confess that gods exist?
+
+### Athenagoras, Embassy for the Christians
+
+Hence Aristotle also was moved to think that the things beneath heaven are governed by no providence. Yet God’s eternal and universal providence extends itself to us equally on every side.
+
+| The earth, constrained, whether it will or will not,
+| Brings forth grass and feeds my cattle.[^v-athenagoras]
+
+### Gregory Nazianzen, Oration
+
+What God is in his nature and essence, no man has ever discovered; but that he exists, no one can fail to discover. Whether anyone shall ever hereafter discover what God is, let those who please make a question and dispute. For my part, I think this will first come to pass when our mind, like a stream, has mingled again with its own fountain, and this image has returned to its native and original pattern—that, namely, for which in this life it has only longing. To this I think that saying refers, spoken not without a mystery of great wisdom: that one day we shall know as much as we have known.[^v-gregory-knowing] For all that has reached even to us is a certain slender stream, and, as it were, a little ray of an immense light. Wherefore, if anyone has known God, or is shown by the testimony of Scripture to have known him, he must be understood to have known only so much as sufficed for him to appear more enlightened and more conformed to the light itself than another, upon whom that splendour had by no means flowed in equal measure.
+
+<!-- source: BNBBAAAAcAAJ, PA10; final two extracts of Locus I precede Locus II -->
+
+### In the Same Place
+
+But as for having comprehended God’s nature by a thorough vision of it, neither any other of the twelve tribes nor Jacob himself, who was father of them all, has proclaimed this of himself to this day. Moreover, as thou readest in the history, neither a violent wind, nor fire, nor an earthquake, but a certain gentle breeze shadowed forth to Elijah only God’s presence, not his nature. I speak of that Elijah whom a fiery chariot bore up into heaven, showing, indeed, how far he surpassed other mortals in righteousness.[^v-gregory-knowing]
+
+### Gregory Nazianzen, On the Faith
+
+Lastly, according to our capacity, our strength, and our faith, let us consider what God is, and see whether anything can be compared with him. Certainly God is that which, when spoken, cannot be spoken; when estimated, cannot be estimated; when defined, grows beyond the very definition. He has covered heaven with his hand, encloses the whole compass of the world in his fist; all things know him not, and by fearing know him. This world serves his name and power, and the momentary succession of the elements themselves bears witness to him.[^v-gregory-faith]
+
+<!-- RESUME: PA10 lower, Locus II DEUS TRINUS ET UNUS and its eleven-part outline remain untranslated. -->
 
 
 
@@ -871,3 +1081,21 @@ Because he is able also to perform whatsoever he has promised, there is therefor
 [^iv-rebuke]: The source heading appears as *De concep. et grat.*, chapter 8; the English title provisionally identifies *De correptione et gratia* (*On Rebuke and Grace*). The anomalous printed abbreviation is disclosed here rather than treated as a verified title. Exact passage/chapter collation remains open.
 
 [^iv-extracts]: Section IV contains twenty-one separately headed patristic extracts and twenty marginal notes; all are retained. Apart from the consequential Hilary comparison noted above, exact external collation of these excerpts, including Irenaeus’s chapter number, Chrysostom’s homily number, the Augustine headings, and the Fulgentius passage, remains outstanding. Reading the scans establishes Musculus’s wording, not the authenticity of each attribution.
+
+[^v-genesis]: These two quotations are translated directly to preserve the source’s explicit interpretation of the well’s name in Genesis 16:13–14 and its account of Jacob blessing Joseph’s sons in Genesis 48:15–16. The latter chapter label appears to read “45” in the print, though the excerpt belongs to chapter 48; the numeral remains a reading to recheck. KJV renders the well’s name as “Beerlahairoi” and begins the second passage “And he blessed Joseph”; neither wording has been silently substituted for the Latin printed here.
+
+[^v-kings]: Printed “3 Kings 17” corresponds to modern 1 Kings 17:2–9. The source abbreviates the passage, omitting the latter part of verse 5, and explicitly names Elijah in the opening. Its next heading is “1 Kings 19,” despite the differing historical book numbering. Both labels are retained. The second excerpt corresponds to 1 Kings 19:5–8 and begins at the angel’s action, omitting the opening description of Elijah’s sleep. Direct translations preserve these boundaries, the bread baked under ashes, and “a great journey remaineth,” without inserting omitted biblical clauses.
+
+[^v-deuteronomy]: The printed second “Deuteronomy 10” refers to selected wording of Deuteronomy 11:13–14. “With all your soul” and the final “oil” are absent from Musculus’s excerpt and have not been supplied. The brief Deuteronomy 9 entry is a summary reference to Moses’ forty-day fast, not a full biblical quotation.
+
+[^v-scripture]: Compared with the repository KJV: Genesis 16:13–14 and 48:15–16; Deuteronomy 8:3–4 and 10:18; Leviticus 25:20–21; 1 Kings 17:2–9 and 19:5–8; Job 38:41; Deuteronomy 11:13–14; Psalms 56:8, 104:27–29 (partial), 37:25, 55:22 (first clause), and 145:15–16; Matthew 5:45 (latter portion), 6:26 (without its final question), and 6:28 (lilies only); 1 Peter 5:7; Acts 17:24–28 (ending before the poets); 2 Corinthians 9:10 (ending before the fruits of righteousness). Printed Psalm 36 corresponds to KJV 37; printed 54 to KJV 55. Reference-only entries and the source’s “etc.” are retained. Source “my flights” and “thy reckoning” in Psalm 56 are represented by KJV “my wanderings” and “thy book”; Acts has “through him” where KJV has “in him.” The quotation of Matthew 25:34 in the Chrysostom extract also follows the KJV.
+
+[^v-aristotle]: These are Ambrose’s and Athenagoras’s historical presentations of Aristotle’s position, not independently verified statements of Aristotle’s own text. Both Ambrose excerpts, including the comparison with the poets’ partition of dominion, are retained without harmonizing their claims.
+
+[^v-creation]: Musculus prints the abbreviated title *De creat.*; “On Creation” expands that heading provisionally. The precise Augustinian work or intermediary florilegium for this collection of sayings has not yet been established. The source heading is not an authentication of a work with that English title.
+
+[^v-athenagoras]: Both extracts are located in *Embassy* (also called *Plea*) for the Christians, chapter 25; the [external chapter text](https://www.intratext.com/IXT/ENG0318/_PQ.HTM) confirms the sequence of Euripides, the second poetic question, Aristotle, and the earth-and-cattle couplet. The translation here follows Musculus’s Latin and preserves its nine-line, two-line, and two-line arrangements. The precise Latin intermediary, dramatic fragment identifications, and wording against the Greek remain uncollated. No claim is made that Musculus includes the whole external chapter.
+
+[^v-gregory-knowing]: The two extracts are located in Gregory’s Oration 28, sections 17–19; the [external oration](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_VII/Orations_of_Gregory_Nazianzen/Oration_28) gives the knowledge saying as knowing as we are known, corresponding to 1 Corinthians 13:12. Musculus instead prints *cognituros nos olim, quantum cognoverimus*, with an active form: “one day we shall know as much as we have known.” That anomalous wording is retained and disclosed, not silently conformed to the Pauline allusion. The second extract concerns Jacob and Elijah; its source boundaries are retained. The exact Latin intermediary remains unresolved.
+
+[^v-gregory-faith]: This substantially repeats the definition already quoted under Hilary in Question I, but with a Gregory Nazianzen heading and some different wording. It is retained in full. The parallel in *De fide orthodoxa contra Arianos* 6, PL 17, col. 560, and the compilation material noted under section IV show why the heading must not be treated as authenticated Gregory authorship. Musculus’s exact intermediary is unresolved.

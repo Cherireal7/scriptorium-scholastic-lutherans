@@ -10,7 +10,7 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: original title PP1; complete 22-line epigram PP2; dedication PP3–PP7 revised against scans; author catalogue PP8; Locus I outline and first Scripture catena; all of Question I, PA1 through upper PA2; section II’s complete Scripture catena and all of Question II, lower PA2 through upper PA4; section III’s complete Scripture catena and all eleven extracts in its question, lower PA4 through upper PA5-IA1; section IV’s complete catena and twenty-one extracts through the end of PA7-IA1.
-- **Exact next untranslated point: PA8 (folio 8 recto), heading V, “Deus curam gerit rerum humanarum, omnia sustentat, alit, ac conservat,” beginning the Genesis 16 Scripture excerpt.** Section IV is complete through Fulgentius, To Monimus, Book 1. Do not repeat Questions I–IV.
+- **Exact next untranslated point: PA10 lower, Locus II, “DEUS TRINUS ET UNUS,” and its eleven-part outline.** Locus I is translated in full through the final Gregory On the Faith extract above that heading.
 
 ## Source acquisition and limitations
 
@@ -75,7 +75,7 @@ Andreae finished at `ee67c7c`; do not restart or modify. Selnecker’s *Paedagog
 
 All 554 base images, 554 enlarged images, and 554 raw Latin OCR text files now exist. The assembled raw OCR file was written after the full run, with no failed tasks reported. Source image dimensions were parsed from PNG/JPEG headers; files named .png may contain JPEG data returned by Google. The OCR similarity detector did not recover the visually known duplicate pages: its empty candidate list must not be treated as an audit clearance.
 
-Mechanical checkpoint: 49 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
+Mechanical checkpoint: 58 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
 
 ## T4 checkpoint
 
@@ -92,3 +92,9 @@ Mechanical checkpoint: 49 unique footnote definitions, all referenced, none unde
 - Consequential comparison: the final Hilary sentence on PA6-IA1 places non before inenarrabilem instead of ignorabilem. Translation retains the printed inversion and explains the external reading in a footnote. PL10 col884D transcription checked at https://la.wikisource.org/wiki/Liber_de_Filii_et_Patris_unitate ; also identifies the attributed work as a compilation. Do not silently correct the 1563 text or attribute its reversed maxim to Hilary without the note.
 - Progress estimate is approximate: body translated through folio 7 verso out of about 257 body folios, about 2.7% of the body; with eight preliminary images about 4% of listed scan images. Indexes, duplicates and displaced images prevent treating this as a precise whole-volume completion percentage. All 554 images and OCR files acquired; full translation, comparison, citation audit and final production remain incomplete.
 - Editor now requests GitHub pushes in bulk after hours of work, not after each tranche. Last confirmed remote checkpoint remains 0e53263. No timed/background execution is implied.
+
+## T6 — Locus I translation complete; audits remain qualified
+
+Section V and the concluding extracts run from PA8 through upper PA10: 23 headed extracts, 18 marginal notes, and 13 verse lines in three groups (9/2/2). All five images visually compared. Scripture checked against local KJV, with source abridgments retained. Athenagoras located in Embassy25; Gregory Oration28 sections17–19 compared for consequential knowledge wording. Source cognovERIMUS is active and differs from the Pauline/external passive; preserved with note. Genesis chapter numeral appears45 for48 and remains flagged. Historical De creat attribution and remaining exact patristic chapter checks open.
+
+The validator now counts the 22 dedicatory epigram lines within that section rather than across the entire volume, so newly translated body poetry is separately counted. No final PDF/DOCX or whole-volume audit claim. Continue directly into Locus II; no approval needed.

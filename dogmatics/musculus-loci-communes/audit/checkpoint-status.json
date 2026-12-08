@@ -1,17 +1,18 @@
 {
-  "master_sha256": "d7e27180a9059bf6fea7eefa9355dc68e45519033756a64d2600df1387ea8243",
-  "word_count_including_notes_and_anchors": 13200,
-  "footnote_definitions": 49,
+  "master_sha256": "1e9f0b9e0a30b840c66d4576edbd8a07d22cad55960dac0a4e0da9e233dd322f",
+  "word_count_including_notes_and_anchors": 16570,
+  "footnote_definitions": 58,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
+  "body_verse_lines": 13,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA8 heading V, Deus curam gerit rerum humanarum, and its Scripture catena remain untranslated."
+    "PA10 lower, Locus II DEUS TRINUS ET UNUS and its eleven-part outline remain untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
