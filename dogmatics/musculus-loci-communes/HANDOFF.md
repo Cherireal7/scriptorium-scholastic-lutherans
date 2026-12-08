@@ -10,7 +10,7 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: all preliminary matter PP1–PP8; complete Locus I (PA1 through upper PA10); Locus II’s eleven-part outline, Scripture catena, and Questions I–VIII (lower PA10 through upper PA20). Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA20, Locus II Question IX, “GENERATIO FILII EX PATRE INENARRABILIS,” beginning Basil, Last Letter, “Unigeniti ex patre generatio, silentio colatur.”** Locus I complete; Locus II outline, catena and Questions I–VIII complete. Continue without approval prompts.
+- **Exact next untranslated point: PA20-IA1 bottom, Locus II Question IX, Cyril, Thesaurus Book 1 Chapter 7, “Quomodo autem indivisibiliter et absque passione filius ex patre,” continuing on PA21.** Locus I and Locus II Questions I–VIII complete; Question IX first five extracts complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -120,3 +120,7 @@ Current rough position: about 6.7% of numbered body folios translated, about 7.5
 ## Tranche T11
 
 Questions VII–VIII translated against enlarged PA17-IA1 through PA20: seven and eight extract headings, seven marginal notes each, and 27 additional poetic lines. The body heading resolves the outline’s uncertain word as *iudicia* (judgments). Victor and THEOPHO. GERMANO. APOST. remain unidentified; poetic attributions and external chapter references are disclosed as unverified. Local checkpoint only; GitHub pushes remain batched after hours.
+
+## Tranche T12
+
+Question IX heading and first five extracts with five margins translated against PA20 and PA20-IA1. Resume before Cyril Thesaurus1.7, whose opening line is at the bottom of PA20-IA1. No partial extract counted as translated. Historical reference checks remain disclosed as open.

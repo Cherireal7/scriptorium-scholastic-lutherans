@@ -1674,7 +1674,47 @@ Pythagoras agrees with him when he writes:
 | Not only to make it and say, “It is mine,” but himself to dwell
 | In that which he has made. But this world was made by that One.[^ii-q8-poets]
 
-<!-- RESUME: PA20, Locus II Question IX, GENERATIO FILII EX PATRE INENARRABILIS, beginning Basil last letter, remains untranslated. -->
+## Question IX. How Cautiously, Reverently, and Without Curiosity Must the Ineffable Generation of the Son from the Father and the Procession of the Holy Spirit from Both Be Explained?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA20, middle -->
+
+### Basil, Last Letter
+
+*Margin: Let us honor Christ’s generation from the Father in silence.*
+
+Let the generation of the only-begotten from the Father be honored in silence. For he who begot and he who was begotten know it. We ought to know what should be spoken and what should be kept silent. Not all things can be expressed by the tongue, lest the mind, like an eye wishing to gaze upon the whole sun, lose even the light it has. For in this thou knowest, if thou hast known that thou hast not comprehended. Let us therefore honor that secret and ineffable generation in silence. But if we fall short even concerning this, let us not be grieved.[^ii-q9-basil]
+
+### Hilary, On the Trinity, Book 6
+
+*Margin: How the generation of the Son from the Father is to be understood.*
+
+For God is not born from God according to the customary manner of human birth, nor is he brought forth through the elements of our origin, as man from man. That birth is whole and perfect and undefiled; it is a going forth from God rather than a bringing forth in birth. For he is one from one: he is not a portion, not a cutting off, not a diminution, not a derivation, not an extension, not a suffering, but the birth of living nature from living nature; and he is God going forth from God, not a creature chosen to bear the name of God. He did not begin from nothing in order to exist, but went forth from him who abides; and “to have gone forth” has the meaning of birth, not of beginning. For a substance’s having begun and God’s having gone forth from God are not the same. And knowledge of this birth, though it is not subject to words, since it is ineffable, nevertheless has assurance in the teaching of the Son of God, who declares that he went forth from God.[^ii-q9-hilary6]
+
+<!-- source: BNBBAAAAcAAJ, PA20-IA1 -->
+
+### Hilary, On the Trinity, Book 9
+
+*Margin: How the Son is in the Father, and the Father in the Son.*
+
+The Son is in the Father, and the Father in the Son, not through transfusion and mutual pouring back, but through the perfect birth of a living nature. Thus in God the Father and in the Son thou wilt neither count two gods, because both are one, nor proclaim a solitary person, because both are not one person. Apostolic faith therefore does not have two gods, because it has neither two fathers nor two sons. By confessing the Father it has confessed the Son; believing in the Son, it has believed also in the Father, because the name of Father also has within itself the name of Son.[^ii-q9-hilary9]
+
+### Cyril, On John, Book 7, Chapter 10
+
+*Margin: How the Son was born from the Father, being of the same nature with him, is testified by the nature of all things.*
+
+Again, through Isaiah the Lord rebukes those who think him devoid of fruitfulness and generation, saying: “Shall I, who cause others to bring forth, not myself bring forth? saith the Lord. Shall I, who grant generation to others, be barren?” Here God indicates by the things created by himself that they bring forth from their own substance fruit of the same nature, as the oak produces an oak and the olive an olive. Therefore he himself also has this same power, namely, to beget from himself a Son consubstantial and of the same nature. He himself therefore is one with the Son in substance and nature.
+
+But if we wish to consider more attentively, we shall see plainly that in created things not only the substance is the same, but also the size, shape, and quality—as color, odor, taste, motion, and power of acting—of that which begets and that which is begotten. For when a rose begets a rose, a violet a violet, and each tree its own fruit, that which begets communicates to what is begotten not only the same substance but also a similar bulk and shape, the same color in leaves and flowers, the same fragrance and sweetness of taste. Likewise, whatever power is in the parent plant is present with the same efficacy of action in its offspring. But whence, I ask, is this harmony and agreement of nature between that which begets and that which is begotten, in their native properties implanted by nature? What else do all these things proclaim, except that the Son is entirely of the same nature with the Father, from whose substance, begotten, he shines forth? And likewise that the Son himself is not less in majesty, wisdom, and power, but has altogether the same greatness with the Father, is coeternal with him, and is no less wise or powerful?[^ii-q9-cyril10]
+
+### In the Same Place, Chapter 12
+
+*Margin: How the Father is said to be in the Son, or the Son in the Father.*
+
+Certainly the Father is not in the Son, or the Son in the Father, in the manner in which God is said to be in some holy man, and any holy man in God. For the Son is in the Father through the equality of one and the same substance, and through the inseparable abiding of one in the other because of identity of nature. But man is in God only through participation in grace, a certain relation, and a gracious indwelling. Therefore a holy man can indeed say, “God is in me”; but he will never be able to say, “I and God are one.”[^ii-q9-cyril12]
+
+<!-- RESUME: PA20-IA1 bottom, Locus II Question IX, Cyril Thesaurus Book1 Chapter7, beginning Quomodo autem indivisibiliter et absque passione filius ex patre (continues PA21), remains untranslated. -->
 
 
 
@@ -1879,3 +1919,14 @@ Pythagoras agrees with him when he writes:
 [^ii-q8-justin]: PA19-IA1. The heading is the source’s *Justin Martyr, Discourse to the Gentiles*. The oracle, Pythagorean saying, and account of Plato are translated as transmitted in this compilation. Their historical attribution and precise location in the Justinian corpus remain unverified; the passage is not independent evidence that Plato learned from Moses in Egypt.
 
 [^ii-q8-poets]: PA19-IA1–PA20. The source assigns these verses to Aeschylus, Sophocles, and Pythagoras under Justin’s *On Monarchy*. The printed twelve, nine, and four verse lines are preserved respectively, as are the preceding oracle’s two lines. This records the compilation’s attributions, not authentication of the fragments. The unusual ending *estque gloria supremi Dei* is rendered literally, “and is the glory of the supreme God”; its underlying text remains to be collated.
+
+
+[^ii-q9-basil]: PA20. The historical heading gives only “last letter,” without a letter number or addressee. The paradox of knowing one’s lack of comprehension is retained. Exact external identification remains unresolved.
+
+[^ii-q9-hilary6]: PA20. The source’s *exitio* is read in context as a going forth (compare *exiens*, *exiit*, and *exisse* later in the same extract), not destruction. *Desectio* denotes a cutting off; the successive denials are all retained. The extract distinguishes the eternal Son’s origin from a creature’s beginning to exist. Exact external Latin collation remains pending.
+
+[^ii-q9-hilary9]: PA20-IA1. The Latin contrasts *unum* with *unus*: unity of nature with personal singularity. “One person” and “a solitary person” express that contrast, rather than making the English appear to deny the preceding unity. The heading’s book number is retained; exact external section collation remains open.
+
+[^ii-q9-cyril10]: PA20-IA1. The scriptural argument paraphrases Isaiah 66:9 in the Latin tradition; its first-person formulation about divine fruitfulness differs from the KJV’s “Shall I bring to the birth, and not cause to bring forth?” The excerpt’s wording is therefore translated directly, not replaced with the KJV. All the botanical comparisons and their stated application to the Son are preserved. The historical book/chapter division remains uncollated externally.
+
+[^ii-q9-cyril12]: PA20-IA1. The final “I and God are one” adapts John 10:30 within Cyril’s argument and is not presented as the literal wording of that verse. *Habitudo* is rendered “relation,” and *gratuita inhabitatio* “gracious indwelling.” The distinction between natural unity and participation in grace is retained.
