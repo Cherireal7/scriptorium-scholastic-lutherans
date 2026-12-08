@@ -10,7 +10,7 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: original title PP1; complete 22-line epigram PP2; dedication PP3–PP7 revised against scans; author catalogue PP8; Locus I outline and first Scripture catena; all of Question I, PA1 through upper PA2; section II’s complete Scripture catena and all of Question II, lower PA2 through upper PA4; section III’s complete Scripture catena and all eleven extracts in its question, lower PA4 through upper PA5-IA1; section IV’s complete catena and twenty-one extracts through the end of PA7-IA1.
-- **Exact next untranslated point: PA14-IA1, Locus II Question III, “SUNTNE PERSONARUM TRINITATIS actiones,” beginning Augustine On the Trinity Book 1.** Locus I complete; Locus II outline, catena and Questions I–II complete.
+- **Exact next untranslated point: PA15-IA1 lower, Locus II Question V, “ESTNE PERSONARUM TRINITATIS aequalis divinitas,” beginning Hilary On Psalm 37.** Locus I complete; Locus II outline, catena and Questions I–IV complete.
 
 ## Source acquisition and limitations
 
@@ -75,7 +75,7 @@ Andreae finished at `ee67c7c`; do not restart or modify. Selnecker’s *Paedagog
 
 All 554 base images, 554 enlarged images, and 554 raw Latin OCR text files now exist. The assembled raw OCR file was written after the full run, with no failed tasks reported. Source image dimensions were parsed from PNG/JPEG headers; files named .png may contain JPEG data returned by Google. The OCR similarity detector did not recover the visually known duplicate pages: its empty candidate list must not be treated as an audit clearance.
 
-Mechanical checkpoint: 75 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
+Mechanical checkpoint: 79 unique footnote definitions, all referenced, none undefined; 22 epigram lines; one exact resume marker. Re-run `python3 validate-progress.py` after edits. No PDF/DOCX has been exported for this unfinished volume.
 
 ## T4 checkpoint
 
@@ -106,3 +106,7 @@ PA10 lower through PA11-IA1 above Question II compared to four enlarged images. 
 ## T8 — Locus II Question II complete
 
 PA11-IA1 lower through PA14-IA1 before Question III: 21 extracts, 21 margins, and both concluding council pointers. Seven enlarged images read. Retained all Epiphanius series and procession clauses; Bernard’s nature/essence/will distinction; Augustine alius/aliud and unus/unum argument. Consequential Gregory grammatical difficulties and Epiphanius ascensum/assensum flagged. The Eusebius-headed creed located as a close parallel to Gregory Thaumaturgus Declaration of Faith; historical Eusebius/Rufinus numbering not established. Councils and remaining exact historical references are disclosed as pending, not certified.
+
+## T9 — Locus II Questions III–IV complete
+
+PA14-IA1 through PA15-IA1 before Question V. Three enlarged images compared; QIII six extracts/six margins, QIV four extracts/four margins. Entire Abraham/Isaac dialogue retained. Consequential repeated illud in Augustine flagged; source Thesaurus heading and irregular opening preserved with note. Biblical allusions identified; exact historical chapter divisions remain pending.

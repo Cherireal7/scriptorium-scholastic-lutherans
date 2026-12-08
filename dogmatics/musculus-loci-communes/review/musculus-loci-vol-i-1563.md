@@ -1293,7 +1293,87 @@ See many beautiful things in the Eleventh Council of Toledo, first folio, second
 
 See a beautiful confession concerning the Trinity in the second volume of the Councils, in the eleventh session of the Sixth Synod of Constantinople. Its beginning is: “We therefore believe the Trinity in unity,” etc.[^ii-q2-councils]
 
-<!-- RESUME: PA14-IA1, Locus II Question III, SUNTNE PERSONARUM TRINITATIS actiones, remains untranslated. -->
+## Question III. Are the Outward Actions and Works of the Persons of the Trinity Inseparable?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA14-IA1 -->
+
+### Augustine, On the Trinity, Book 1
+
+*Margin: The operations of the persons of the Trinity are inseparable.*
+
+The Father, Son, and Holy Spirit, as they are inseparable in nature, work inseparably.
+
+### Ambrose, On the Faith, Book 3, Chapter 2
+
+*Margin: Under the name of God, the Son and the Father must not be separated.*
+
+Therefore, when thou readest “God,” do not separate the Father, do not separate the Son, because the Godhead of the Father and the Son is one and the same. And therefore do not separate them even where thou readest “the blessed and only Potentate.” For it is said of God, as thou hast it: “I charge thee before God, who quickeneth all things.” But Christ also quickens. Therefore the name of God belongs both to the Father and to the Son, since the effect of the operation also belongs to both.[^ii-q3-scripture]
+
+### Cyril, On John, Book 4, Chapter 7
+
+*Margin: The divine nature does not work dividedly, although each person of the Trinity subsists.*
+
+For the divine nature does not work dividedly, although each person of the Trinity is believed truly to subsist in his own proper manner. For the Father is precisely that which he is called, Father; and likewise the Son and the Holy Spirit. This further seems to me to require saying: those things which stand in a certain relation to something else stand thus, so that the one is known from the other.
+
+### In the Same Work, Book 4, Chapter 7
+
+*Margin: In the one nature of Father, Son, and Holy Spirit, the operations are not divided.*
+
+That thou mayest again understand that, because the nature of the Father and the Son and the Holy Spirit is one, their operations are therefore not divided: the work which is said to be done by one person is the work of the whole Trinity. For since by consubstantiality
+
+<!-- source: BNBBAAAAcAAJ, PA15; extract continues -->
+
+the Trinity is one, assuredly its power and might are one. All things are from the Father through the Son in the Spirit.
+
+### Cyril, On John, Book 5, Chapter 25
+
+*Margin: What is the concord and agreement of the Father’s and the Son’s will?*
+
+With this closest union of the substance of the Father and the Son there is also concord and agreement of the will of both, so that the Son does not depart or differ even in the least from the Father’s good pleasure, but always does those things which please the Father.
+
+### Cyril, Thesaurus, Book 3, Chapter 1
+
+*Margin: The works of one person are also the works of another, because there is no difference of Godhead and nature between the persons of the Trinity.*
+
+Whatever the Son works is the Father’s work. For since there is no difference of Godhead and nature between them, nothing prevents the works of one from being the works of the other. For if all things attributed to the Father belong also to the Son himself, not by grace nor by participation, but as naturally as to the Father himself, and there is nothing between Father and Son which draws them apart into dissimilarity, it is plain that the whole Father is in the whole Son, and the whole Son in the whole Father. Therefore it is rightly and consistently said: “I am in the Father, and the Father is in me,” and “I and the Father are one.” For neither has anything which is not in the other, except that this one is Father and that one Son. Therefore the Son is inwardly such as the Father is altogether.[^ii-q3-cyril]
+
+## Question IIII. Are Father and Son Names of Relation?
+
+*Answer.*
+
+### Epiphanius, Book 3, Heresy 73
+
+*Margin: The names Father and Son signify reference and relation to another.*
+
+Moreover, the names Father and Son signify kinship with another, and relation. Therefore, even if we name the Father alone, we have in the name an implied notion of the Son; for he is called the Father of the Son. And if we name the Son, we have the notion of the Father, because the Son is called the Son of the Father. For the one adheres to the other, and the bond of kinship is not severed; but even either one spoken alone leads to the understanding of the other—not the name alone, but with the name also the fellowship of nature. For, understanding the Father to be God, we understand the Father of God; and, understanding the Son to be God, we understand the Son of God in relation, and like in nature to him whose Son he is understood to be.
+
+### Augustine, On the Trinity, Book 1
+
+*Margin: When one person is named in the Trinity, the others are also understood.*
+
+Frequently each person in the Trinity is named in such a manner that the others are also understood there.
+
+### Augustine, On Psalm 68
+
+*Margin: How Father and Son are spoken relatively, beautifully explained.*
+
+Whatever the Father is in that he is God, this the Son is, this the Holy Spirit is. But insofar as he is Father, he is not what the other is. For Father is said not in relation to himself, but to the Son; yet God is said in relation to himself.
+
+<!-- source: BNBBAAAAcAAJ, PA15-IA1; extract continues -->
+
+Therefore, in that he is God, the name itself is a name of substance. And because the Son is of the same substance, without doubt the Son also is God. But insofar as he is Father, because this is not a name of substance but is referred to the Son, we do not say that the Son is Father in the same way that we say the Son is God. Thou askest what the Father is? The answer is, God. Thou askest what the Son is? The answer is, God. Thou askest what Father and Son are? The answer is, God. Asked concerning the Father alone, answer, God. Asked concerning the Son alone, answer, God. Asked concerning both, answer not gods, but God.
+
+For consider how it is among men. Thou askest what father Abraham is? The answer is, a man; his substance is given in reply. Thou askest what his son Isaac is? The answer is, a man. Abraham and Isaac are of the same substance. Thou askest what Abraham and Isaac are? The answer is not a man, but men. It is not so in divine things. For there the fellowship of substance is so great that it admits equality, but does not admit plurality. If, therefore, someone says to thee, “Since thou tellest me that the Son is what the Father is, surely the Son also is Father?” answer: “I told thee that the Son is what the Father is according to substance, not according to that which is spoken in relation to another.” For in relation to himself he is called God; in relation to the Father he is called Son. Again, the Father in relation to himself is called God; in relation to the Son he is called Father. What is called Father in relation to the Son is not Son; what is called Son in relation to the Father is not Father. What the Father is called in relation to himself, and the Son in relation to himself, this the Father and the Son are: that is, God.[^ii-q4-augustine]
+
+### Fulgentius, Against the Objections of the Arians
+
+*Margin: How Father and Son are names of relation.*
+
+For Father and Son are names of relation, but the name of substance is one, namely God. Therefore each retains his own name of relation, while they commonly possess the one name of substance. Thus, although one is called Father and the other Son, the Son is nevertheless God just as the Father is God. By those two names true generation is known; by this one common name substantial unity is shown.[^ii-q4-check]
+
+<!-- RESUME: PA15-IA1 lower, Locus II Question V, ESTNE PERSONARUM TRINITATIS aequalis divinitas, beginning Hilary Psalm37, remains untranslated. -->
 
 
 
@@ -1449,3 +1529,11 @@ See a beautiful confession concerning the Trinity in the second volume of the Co
 [^ii-q2-alius]: Latin distinguishes masculine *alius* (“another,” referring to a person) from neuter *aliud* (“another thing”), and neuter *unum* from masculine *unus*. The added English nouns “person” and “thing,” and “in nature” in the closing sentence, express the distinctions upon which Augustine’s argument depends. The repeated plural “we are” is retained even where an English quotation of John 10:30 would ordinarily use “I and my Father are one.”
 
 [^ii-q2-councils]: These are Musculus’s directions to external conciliar texts, not missing paragraphs of his own book. The two opening quotations, volume/session references, and folio-side reference are retained in full. His exact collected edition of the councils has not been identified; no whole conciliar confession has been substituted for the short printed pointers. The Eleventh Council of Toledo and the eleventh session of the Sixth Synod of Constantinople still require targeted edition/reference verification.
+
+[^ii-q3-scripture]: Ambrose combines the “blessed and only Potentate” of 1 Timothy 6:15 with the charging formula of 6:13 and the assertion that Christ also gives life (compare John 5:21). The shortened quotations and his application to Father and Son are retained, without filling out the omitted verse clauses.
+
+[^ii-q3-cyril]: Six extracts and six marginal notes occur in Question III; both separate Book 4, Chapter 7 excerpts are retained. “Consubstantiality” renders the word split across PA14-IA1/PA15. John 14:10–11 and 10:30 are embedded in the final argument. Exact historical chapter divisions remain uncollated; the source’s “Thesaurus, Book 3, Chapter 1” is retained. The opening *Si quaecunque* is syntactically irregular; the translation renders its assertion that the Son’s works are the Father’s without inventing an additional conditional conclusion.
+
+[^ii-q4-augustine]: The opening prints *Cum autem pater est, non illud est, quod illud est*; the repeated *illud* is rendered with its contextual contrast, “insofar as he is Father, he is not what the other is.” Exact external Latin collation remains necessary. *Ad se* and *ad filium/patrem* are consistently distinguished as reference to himself and relation to another. The human analogy is preserved together with Augustine’s express statement that divine unity does not admit the plurality predicated of Abraham and Isaac. The heading is printed Psalm 68; no unverified modern paragraph number is supplied.
+
+[^ii-q4-check]: All four extracts and four marginal notes of Question IV are retained, including the full Abraham/Isaac analogy and its repeated questions and answers. The Epiphanius and Fulgentius historical reference divisions remain open to external collation; scan comparison has been completed for this translated range.
