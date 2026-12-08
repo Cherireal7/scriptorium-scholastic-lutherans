@@ -136,3 +136,5 @@ Question X complete:12 extracts12 margins on PA22-IA1 through PA23-IA1, includin
 ## Tranche T15 — Locus II complete
 
 Question XI complete:9 extract headings9 margins and3 Orphic verse lines, PA23-IA1 lower through PA25. All repetitions and Hermetic supplementary quotations retained. OCR compared with enlarged scans; difficult philosophical and Hermetic wording explicitly flagged. Hermetic fragment parallels XII–XV and XVI–XVIII located; exact Latin intermediary remains unresolved. Corrected the previous Augustine external section locator to71.2. LocusII has11 questions; source comparison complete for the translated locus with disclosed exceptions, not a full external citation audit. Next image PA25-IA1 inspected to confirm LocusIII opening.
+
+Locus II structural validation:11 questions (source label IIII retained),101 extract headings and100 marginal notes; see audit/locus-ii-structure.json. Footnote structure and preserved verse counts pass.

@@ -1,0 +1,23 @@
+{
+  "scope": "Locus II completed translation structure only",
+  "questions": 11,
+  "printed_question_labels": [
+    "I",
+    "II",
+    "III",
+    "IIII",
+    "V",
+    "VI",
+    "VII",
+    "VIII",
+    "IX",
+    "X",
+    "XI"
+  ],
+  "extract_headings": 101,
+  "marginal_notes": 100,
+  "structure_checks": "passed",
+  "source_scan_comparison": "complete for translated text with flagged readings",
+  "external_citations": "partial; see master notes and citations.csv",
+  "whole_volume_complete": false
+}
