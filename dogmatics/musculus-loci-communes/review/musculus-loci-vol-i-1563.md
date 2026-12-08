@@ -2264,7 +2264,99 @@ Jesus therefore is born: let him rejoice, whoever he is, whom consciousness of s
 
 Christ is born of a virgin, as a flower from a rod, without any seed being mingled. A little infant is born, a great King. Certain tokens and signs of the great King go before him. Angels announce him to shepherds. Through the star, as through a new tongue, the heavens cry aloud. Magi are brought from afar; they come to adore him still lying in the manger, but already reigning in heaven and on earth.[^iii-q1-final-attributions]
 
-<!-- RESUME: PA29, Locus III Question II, FILIUS DEI CUR DESCENDERE, Tertullian On the Flesh of Christ, remains untranslated. -->
+## Question II. Why Did the Son of God Will to Descend and Assume Flesh?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA29 -->
+
+### Tertullian, On the Flesh of Christ
+
+*Margin: Why God willed his Son to become man.*
+
+But here also reason defends this: that God recovered his own image and likeness, seized by the devil, through a corresponding work. For into Eve, while still a virgin, had crept the word that built up death. Into a virgin likewise was to be introduced the Word of God that built up life, so that what had gone to perdition through this sex might through the same sex be brought back to salvation.
+
+### Tertullian, On the Resurrection of the Flesh
+
+*Margin: As Christ left us the earnest of the Spirit, so he also received from us the earnest of flesh and carried it into heaven.*
+
+The last Adam, although the first Word; flesh and blood, although purer than ours; nevertheless the same both in substance and in form as that in which he ascended, and in which he will also descend, as the Gospels affirm, to be recognized indeed by those who pierced him. This mediator of God and men, so called from the deposit of either party committed to him, also keeps in himself the deposit of flesh, the earnest of the whole sum. For just as he left us the earnest of the Spirit, so also he received from us the earnest of flesh and carried it into heaven, the pledge of the whole sum one day to be brought thither. Be secure, flesh and blood: ye have possessed both heaven and the kingdom of God in Christ.[^iii-q2-tertullian]
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 33
+
+*Margin: Christ became the beginning of the living, Adam of the dying.*
+
+For the Lord, born the firstborn of the dead and receiving the ancient fathers into his bosom, regenerated them into the life of God, himself becoming the beginning of the living, because Adam became the beginning of the dying. For this reason also Luke, beginning the commencement of the genealogy, carried it back to Adam, signifying that not they regenerated him, but he regenerated them into the Gospel of life.
+
+### In the Same Work, Book 5, Chapter 1
+
+*Margin: Christ became what we are, that he might make us to be what he is.*
+
+Christ, because of his immeasurable love, became what we are, that he might perfect us to be what he is. For we could not otherwise have learned the things of God unless our Teacher, being the Word, had become man; nor could any other have told us the things of the Father except his own Word. For who else hath known the mind of the Lord? Or who else hath been his counsellor? Nor again could we otherwise have learned unless we saw our Teacher and received his voice through our hearing.
+
+### In the Same Work, Book 3, Chapter 20
+
+*Margin: Christ became man to restore what was lost through Adam.*
+
+For we have shown that he did not then begin to exist as the Son of God, being always with the Father; but when he became incarnate and man, he recapitulated in himself the long unfolding of mankind, providing salvation for us in brief, so that what we had lost in Adam—that is, to be according to the image and likeness of God—we might receive in Christ Jesus. For it was not possible to refashion that man who had once been righteous and had been dashed down through obedience, and to obtain the arm of victory. Again, it was impossible that he who had fallen under sin should receive salvation. The Son, being the Word of God, wrought both things, descending from the Father and accomplishing the dispensation of our salvation.[^iii-q2-irenaeus-obedience]
+
+<!-- source: BNBBAAAAcAAJ, PA29-IA1 -->
+
+### Origen, On Luke, Homily 28
+
+*Margin: Why the Son of God assumed flesh.*
+
+For because our Lord and Savior had come for this purpose, to take upon himself the sins of men, and God made him who had committed no sin to be sin for us, therefore, descending into the world, he assumed the person of sinful and vicious men, and willed to be born of the stock of Solomon, whose sins are written down, and Rehoboam, whose transgressions are reported, and the others, many of whom did evil in the sight of God.[^iii-q2-origen-luke]
+
+### Origen, Miscellaneous Homilies, Homily 8
+
+*Margin: Why Christ became man, and how much greater is the blessedness in the New Testament than in the Old because of the manifestation of the Son of God.*
+
+Today the true sun has arisen for the world. Today a light has arisen in the darkness of the age. God became man that man might become God; the Lord took the form of a servant that the servant might be turned into a lord. Today the inhabitant and Creator of the heavens dwelt on earth, that man, the dweller on earth, might migrate to heaven. O day brighter than every sun! O time awaited by all ages! What angels, cherubim, and seraphim awaited, and the mysteries of the heavens knew not, this has been revealed in our time. What they saw through a glass and through an image, we discern in truth. He who spoke among the Israelite people through Isaiah, Jeremiah, and the other prophets now speaks to us through the Son. See what is between the Old Testament and the New. Among them he spoke through cloud; to us he speaks through clear sky. There God was seen in a bush; here God is born of a virgin. There he was fire consuming the people’s sins; here he is man forgiving the people’s sins—indeed, the Lord pardoning his servants. For no one can forgive sins except God alone.[^iii-q2-origen-divers]
+
+### Hilary, On the Trinity, Book 1
+
+*Margin: Why the Son of God assumed flesh, and why he suffered in the flesh.*
+
+For he received the flesh of sin, that in the assumption of our flesh he might forgive transgressions, becoming a partaker of it by assumption, not by guilt; effacing through death the sentence of death, that by the new creation of our race in himself he might abolish the establishment of the former decree; permitting himself to be crucified, that, the curse of the cross being blotted out, he might break all the curses of earthly condemnation; suffering to the uttermost in man, that he might put the powers to shame, while God, about to die according to the Scriptures, might triumph over them in the confidence of his victory in himself, while he himself, immortal and not to be conquered by death, died for the eternity of those who were dying.[^iii-q2-hilary]
+
+### Epiphanius, Against Heresies, Book 2, Tome 2, Heresy 69
+
+*Margin: How and why Christ assumed all things belonging to man.*
+
+Therefore indeed the innocent Creator, God the Word, who with the Father and with the Holy Spirit created man, immortal and undefiled, by his own will became man in a certain ineffable mystery of wisdom. Thus he perfectly assumed all things on behalf of his own handiwork, because of the excellence of his kindness toward men, not from necessity but with a willing mind, that in the flesh he might condemn sin, and on the cross dissolve the curse, and in the monument of the tomb take away corruption; and, descending into hell with his soul in the Godhead, might break the sting of death and destroy the covenant with hell.[^iii-q2-epiphanius]
+
+### Chrysostom, On Matthew, Chapter 1, Homily 2
+
+*Margin: Why Christ became the son of Abraham, David, and a woman.*
+
+For insofar as the thoughts of men are concerned, it is much more difficult for God to become man than to call man a son of God.
+
+<!-- source: BNBBAAAAcAAJ, PA30; extract continues -->
+
+When therefore thou hast heard that the Son of God is also the son of David and Abraham, cease now to doubt that thou also, who art a son of Adam, wilt become a son of God. For he descended to so great a humility neither fruitlessly nor vainly, but to raise us from lowliness. For he was born according to the flesh that thou mightest be born in spirit. He was born of a woman that thou mightest cease to be a son of woman. Therefore his generation was made twofold: in this respect like ours, in that respect eminently surpassing our nature. For that he was born of a woman belongs also to us. But that he was born not of blood, nor of the will of man or flesh, but of the Holy Spirit, reveals to us another, higher and future generation, which he will freely confer upon us from the Spirit.[^iii-q2-chrys-matthew]
+
+### Chrysostom, On John, Chapter 1, Homily 10
+
+*Margin: Why the Son of God became the Son of man.*
+
+For the most beloved Son of God became the Son of man, that he might make the sons of men sons of God. For what is above has been joined to man: the former indeed suffering no diminution of its own glory, but the latter raised from great lowliness. This certainly was done in Christ. For by his descent he made his own nature in no way inferior; but us, who before were in dishonor and darkness, he raised to heavenly glory.
+
+### Jerome, On Rufinus’s Creed
+
+*Margin: Christ in the assumed flesh willed to deceive Satan.*
+
+For that mystery of the assumed flesh, which we expounded above, has this purpose: that the divine power of the Son of God, like a certain hook offered under the guise of human flesh, and, as the Apostle Paul said before, found in fashion as a man, might invite the prince of the world to a contest. When he seized his flesh as bait, he might hold him fast, pierced with the hook of divinity, through the shedding of immaculate blood. For he alone who knew no stain of sin blotted out the sins of all—of those, that is, who had marked the doorposts of their faith with his blood.
+
+Thus, if a fish seizes a hook covered with bait, it not only fails to remove the bait from the hook, but is itself drawn up from the deep to become food for others. So also he who had the dominion of death did indeed seize the body of Jesus in death, not perceiving the hook of divinity enclosed within it. But when he had swallowed it, he himself was immediately caught; and, the barriers of hell having been broken, he is dragged forth as if drawn from the deep, to become food for the rest.[^iii-q2-rufinus]
+
+### Ambrose, On Luke, Book 2, Chapter 2
+
+*Margin: Christ’s hardships in his birth and infancy are satisfactions for us.*
+
+He therefore was a little child, he was an infant, that thou mightest be a perfect man. He was wrapped in swaddling clothes, that thou mightest be loosed from the snares of death. He was in the manger, that thou mightest be at the altars. He was on earth, that thou mightest be in heaven. He had no other place in the inn, that thou mightest have many mansions in heaven. “Though he was rich,” he says, “for your sakes he became poor, that ye through his poverty might be rich.” His poverty therefore is my inheritance, and the Lord’s weakness is my strength. He chose to lack for himself, that he might abound for all. The tears of his crying infancy wash me; those tears have cleansed my transgressions. Therefore, Lord Jesus, I owe more to thy sufferings, by which I have been redeemed, than to thy works, by which I was created. It would not have profited me to be born, had it not profited me to be redeemed.[^iii-q2-ambrose]
+
+<!-- RESUME: PA30-IA1 top, Locus III Question II, Ambrose continuation headed IBIDEM beginning Ille iustus venit ad nos peccatores, remains untranslated. -->
 
 
 
@@ -2577,3 +2669,22 @@ Christ is born of a virgin, as a flower from a rod, without any seed being mingl
 [^iii-q1-bernard-anointing]: PA28-IA1. The scan and raw OCR appear to read *unitionis*, “union,” retained provisionally. The parallel text of Bernard’s Nativity Vigil Sermon1 reads *unctionis*, “anointing”; see [the transmitted Latin sermon](https://ancientlibrary.net/bernard-of-clairvaux-sermones-in-vigilia-nativitatis-domini/) and the PL183 text. This consequential difference remains flagged. The closing question paraphrases Romans8:32 in the source’s past-tense form, rather than the KJV’s future. *Munerator* is rendered “giver of gifts.”
 
 [^iii-q1-final-attributions]: PA28-IA1. The final Augustine heading is Book3 Chapter4 of *On the Creed*. Like the other historical sermon headings in this question, it is retained without an independent claim of authentic authorship. The complete sequence of24 extract headings and24 marginal notes has been compared against the five enlarged images PA26-IA1 through PA28-IA1; external citation checks remain selective.
+
+
+[^iii-q2-tertullian]: PA29. Both Tertullian headings lack chapter numbers. The second extract begins with a compressed series of appositions, retained as printed. *Sequester* is rendered “mediator,” while “deposit,” “earnest,” “pledge,” and “whole sum” preserve the extended legal analogy. The Gospel identification of those who pierced him is the source’s formulation, not a new editorial citation.
+
+[^iii-q2-irenaeus-obedience]: PA29. Musculus prints *iustus* (“righteous”) and *per obedientiam* (“through obedience”), anomalous within the account of Adam’s fall. Both are retained. A close parallel is found in [Irenaeus, Against Heresies3.18.1–2](https://www.newadvent.org/fathers/0103318.htm), where the corresponding English says the man was conquered and destroyed through disobedience. Musculus’s Chapter20 label, *brachium* (“arm”) rather than the parallel’s prize, and shorter concluding wording are preserved. Exact Latin intermediary comparison remains necessary; the external text has not been silently substituted.
+
+[^iii-q2-origen-luke]: PA29-IA1. The small homily numeral is provisionally read28; clearer collation is required. The passage paraphrases 2Corinthians5:21 and refers to ancestors named in the Gospel genealogy. “Assumed the person” translates *assumpsit … personam* in the excerpt’s argument about taking the place of sinners; it has not been expanded into a claim about a second personal subject in Christ.
+
+[^iii-q2-origen-divers]: PA29-IA1. The heading attributes this Nativity passage to Origen, Miscellaneous Homilies8; authorship remains unverified. The unusual *coelorum mysteria nesciebant* is retained as “the mysteries of the heavens knew not,” pending external collation. The cloud/clear-sky and bush/Virgin contrasts, and the deification language, are preserved without harmonizing them with other excerpts.
+
+[^iii-q2-hilary]: PA29-IA1. The source says *carnem peccati*, “flesh of sin,” but immediately distinguishes participation by assumption from participation in guilt; both clauses are retained. The difficult triumph clause and the juxtaposition of immortality and death follow the printed Latin. No words from a fuller external text have been supplied. The historical Book1 reference remains uncollated.
+
+[^iii-q2-epiphanius]: PA29-IA1. The sequence concerning flesh, cross, tomb, and descent is preserved in full. “With his soul in the Godhead” follows *cum anima in deitate* without inserting an explanatory reconstruction. The printed tomb construction is irregular; “in the monument of the tomb” supplies the spatial relation indicated by the surrounding sequence. Exact external Greek and Latin comparison remains open.
+
+[^iii-q2-chrys-matthew]: PA29-IA1–PA30. The source applies the language of John1:13 to Christ’s birth and the believer’s higher birth; its adapted wording and argument are preserved, not replaced by a continuous KJV verse. The historical Homily2 label remains unchanged.
+
+[^iii-q2-rufinus]: PA30. Although the source again heads this “Jerome, On Rufinus’s Creed,” the complete hook-and-bait analogy is located in [Rufinus’s Commentary on the Apostles’ Creed, section16](https://www.newadvent.org/fathers/2711.htm). The historical attribution is retained with this correction disclosed. The source’s restriction to those who mark the doorposts of faith, and its final image of food for others, are translated in full. Exact Latin intermediary collation remains open.
+
+[^iii-q2-ambrose]: PA30. The quotation of 2Corinthians8:9 uses KJV wording within Musculus’s excerpt boundary. The remaining prose is translated directly, including *in altaribus*, “at the altars,” and the margin’s “satisfactions.” The final sentence is hypothetical; it is not silently changed to a general assertion that birth is worthless. The Book2 Chapter2 reference remains to be collated externally.

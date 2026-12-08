@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III six-item outline,48-entry Scripture catena and complete Question I (PA25-IA1 through PA28-IA1). Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA29, Locus III Question II, “FILIUS DEI CUR DESCENDERE,” Tertullian On the Flesh of Christ.** Loci I–II and LocusIII QuestionI complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, complete Question I and first13 extracts of QuestionII (through PA30). Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA30-IA1 top, Locus III Question II, Ambrose continuation headed IBIDEM, “Ille iustus venit ad nos peccatores.”** QuestionII first13 extracts complete; do not restart it. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -146,3 +146,7 @@ LocusIII six-item outline and48-entry Scripture catena complete, PA25-IA1 throug
 ## Tranche T17
 
 LocusIII QuestionI complete:24 extracts24 margins, PA26-IA1 through PA28-IA1, including repeated Bernard material. Enlarged scans checked against OCR. Lactantius creature/cross and Bernard union/anointing variants disclosed after external comparison. Chrysostom caro verbum factum est is correctly parsed Word made flesh (neuter agreement), not a reversal. Historical sermon attributions remain qualified.
+
+## Tranche T18
+
+LocusIII QuestionII heading and first13 extracts13 margins complete, PA29 through PA30. Three enlarged scans compared with OCR. Irenaeus3.18 parallel shows consequential differences from Musculus iustus/per obedientiam/brachium; these are retained and flagged. Rufinus Commentary16 located for the Jerome heading. Origen Luke homily numeral provisionally28. Next separate Ambrose extract on PA30-IA1 is untranslated.

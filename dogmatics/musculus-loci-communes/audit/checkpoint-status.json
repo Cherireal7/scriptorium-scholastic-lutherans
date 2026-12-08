@@ -1,7 +1,7 @@
 {
-  "master_sha256": "a80f3a3862047b6113a15a82ae389c7ceae80045029807f89290f22ce8ef748f",
-  "word_count_including_notes_and_anchors": 43783,
-  "footnote_definitions": 150,
+  "master_sha256": "7e667d1fec4c081861969a629f6c37037793796db2c4dd5b7758f4f61e409b4a",
+  "word_count_including_notes_and_anchors": 46271,
+  "footnote_definitions": 159,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA29, Locus III Question II, FILIUS DEI CUR DESCENDERE, Tertullian On the Flesh of Christ, remains untranslated."
+    "PA30-IA1 top, Locus III Question II, Ambrose continuation headed IBIDEM beginning Ille iustus venit ad nos peccatores, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
