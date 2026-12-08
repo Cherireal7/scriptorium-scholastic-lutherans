@@ -1,7 +1,7 @@
 {
-  "master_sha256": "e913d707b07fe1f08df644c39f2c4bf438b99f7a1e980b83ce5fc00704f473ef",
-  "word_count_including_notes_and_anchors": 52652,
-  "footnote_definitions": 190,
+  "master_sha256": "f99f2499d97ccc6c239d9672870a9c867bea08f71fc5825a37df3fcf9c502352",
+  "word_count_including_notes_and_anchors": 54534,
+  "footnote_definitions": 200,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA34 lower, Locus III Question III, Epiphanius Ancoratus beginning Ipse enim salvator sanctus est (continues PA34-IA1), remains untranslated."
+    "PA35 lower, Locus III Question III, Augustine On Psalm85 beginning Neque enim ut nonnulli dixerunt (continues PA35-IA1), remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first20 extracts of QuestionIII through Epiphanius Heresy7 on PA34. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA34 lower, Locus III Question III, Epiphanius Ancoratus, “Ipse enim salvator sanctus est,” continuing PA34-IA1.** QuestionIII first20 extracts20 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–II complete, and the first30 extracts of QuestionIII through On Ecclesiastical Dogmas2 on PA35. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA35 lower, Locus III Question III, Augustine On Psalm85, “Neque enim ut nonnulli dixerunt,” continuing PA35-IA1.** QuestionIII first30 extracts30 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -162,3 +162,7 @@ QuestionIII heading and first8 extracts8 margins translated: six Tertullian extr
 ## Tranche T21
 
 QuestionIII next12 extracts12 margins complete, from Hilary On the Trinity3 through Epiphanius Heresy7; QIII total now20 extracts20 margins. Four enlarged scans PA32-IA1–PA34 compared with OCR. Hilary3.16,9.4–5,10.22/25 parallels located. Consequential Epiphanius God/not man, circumcision blood, Magi chronology, Anna, and historical heresy numerals retained with explicit notes. Next Ancoratus passage remains untranslated.
+
+## Tranche T22
+
+QuestionIII next10 extracts10 margins complete from Epiphanius Ancoratus through On Ecclesiastical Dogmas2; QIII total30 extracts30 margins. Three enlarged scans PA34–PA35 compared with OCR. Chrysostom John11 located against printed10. Jerome Letter59.2 parallel gives Andrew in Achaia/Greece against Musculus Africa; source retained. Prosper127 exact Latin matches printed Augustine True Innocence117; discrepancy disclosed. Ancoratus syntax and historical attributions remain explicitly open. Next Psalm85 extract untranslated.

@@ -2620,7 +2620,83 @@ If the Lord who came forth from Mary is indeed the Son of God in essence and nat
 
 Perfect God from above, who did not come to dwell in man, but himself wholly became man, not changed in nature, but embracing his own humanity together with deity, was truly in the Virgin’s womb; he was borne for the due time; he was born through the passages of generation without shame, undefiled, brought forth without impurities, and received into the arms of Simeon and Anna; he was carried by Mary, travelled on foot, sojourned abroad, was a child, became a man with advancing age, having all things in himself in perfection; he was reckoned in the number of years, was borne in the womb for a number of months, made of a woman, made under the law.[^iii-q3-epiph7]
 
-<!-- RESUME: PA34 lower, Locus III Question III, Epiphanius Ancoratus beginning Ipse enim salvator sanctus est (continues PA34-IA1), remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA34 lower -->
+
+### Epiphanius, Ancoratus
+
+*Margin: What sort of union of Christ’s two natures was effected.*
+
+For he himself is the holy Saviour, who descended from heaven, who deigned to work our salvation in the Virgin’s workshop, who was born anew from Mary, conceived through the Holy Spirit. He received flesh, and the Word was made flesh. He was not changed in nature. He assumed human nature together with deity, being perfect from the Father, and dwelt among us in flesh, not in appearance but in truth. He formed a complete man into himself from Mary the God-bearer through the Holy Spirit. Not as one who dwelt in a
+
+<!-- source: BNBBAAAAcAAJ, PA34-IA1; extract continues -->
+
+man, or as he is wont to speak in the prophets, and to dwell and work through power; but the Word himself was made flesh, without his being changed in becoming flesh, without deity being transformed into human nature, but embracing it with the body proper to his deity, and with the proper substance of God the Word existing in substance, that he might be man.
+
+By a complete man I mean all that is in man, and how man is, and whatever man is: this the only-begotten came and received, so that in a complete man, himself being God, he might perfectly work the whole business of salvation, leaving nothing of man behind, lest a part left behind should again fall to the Devil as a portion for his food.[^iii-q3-ancoratus]
+
+### Chrysostom, On John, Chapter 1, Homily 10
+
+*Margin: Christ became man without the substance of deity being changed.*
+
+Likewise in this place, he says that he was made flesh itself, not because he changed his substance by flesh, but because he received flesh with his substance in no part defiled. But if anyone says that all things are in God’s power, and therefore that he could have been changed into flesh, we shall answer him that God assuredly can do all things so long as he remains God. But if he is changed, and for the worse, how could he any longer be God? For change is far removed from that immortal nature. Hence the Prophet says: “They all shall wax old as doth a garment; and as a vesture shalt thou change them, and they shall be changed: but thou art the same, and thy years shall not fail.” For this substance is above every change.[^iii-q3-chrys-john10]
+
+### Jerome, To Marcella
+
+*Margin: How God dwelt in the Lord’s body before and after the resurrection.*
+
+Surely you will not doubt that even before the resurrection God the Word so dwelt in the Lord’s body that he was in the Father and enclosed the circuit of heaven; he was infused into all things and poured around them, that is, inwardly he penetrated all things and outwardly contained them.
+
+It is therefore foolish that his power should be bounded by the smallness of one little body, whom heaven cannot contain; and yet he who was everywhere was also wholly in the son of man. For the divine nature and Word of God cannot be cut into parts or divided by places, but, since he is everywhere, he is wholly everywhere.
+
+Therefore at one and the same time he was with the apostles for forty days, and with the angels, and in the Father, and at the farthest bounds of the sea; he was in all places, dwelling with Thomas in India, with Peter at Rome, with Paul in Illyricum, with Titus in Crete, with Andrew in Africa, with each of the apostles and apostolic men, in each and all regions.[^iii-q3-jerome-marcella]
+
+### Jerome, Exposition of the Catholic Faith
+
+*Margin: In Christ there is one person and two perfect substances.*
+
+We confess that in Christ there is one person of the Son in such a way that we say there are two perfect and entire substances, namely, deity and humanity, which consists of soul and body.[^iii-q3-jerome-faith]
+
+### Ambrose, On the Faith, Book 1, Chapter 2
+
+*Margin: What the Magi’s gifts signify.*
+
+The Magi believed in one God, and as suppliants brought gold, frankincense, and myrrh to Christ’s cradle, confessing the king by gold, and worshipping God by frankincense. For treasure belongs to a kingdom, sacrifice to God, and myrrh to burial. What therefore did the mystical gifts amid the lowly manger signify, except that we should understand in Christ the distinction
+
+<!-- source: BNBBAAAAcAAJ, PA35; extract continues -->
+
+between deity and flesh? He is seen as man; he is worshipped as Lord. He lies hidden in swaddling clothes, but shines in the stars. The cradle indicates him being born, and the stars him ruling. It is flesh that is wrapped; it is deity that is ministered to by angels. Thus neither is the dignity of his natural majesty lost, and the truth of the assumed flesh is confirmed.[^iii-q3-ambrose-gifts]
+
+### Augustine, On True Innocence, Chapter 117
+
+*Margin: The Word assumed flesh in time, not yielding to time so as to be changed into a creature.*
+
+The Word of God, through whom all things were made, appointed beforehand the time at which he should assume flesh; he did not yield to time so as to be changed into flesh. For man was added to God; God did not withdraw from himself.[^iii-q3-innocence117]
+
+### Augustine, Book 3, Chapter 4
+
+*Margin: Because the Word was made the son of man, let no one despair of being able to become a son of God.*
+
+O men, do not despair that you can become sons of God, because the Son of God himself also, that is, the Word of God, was made flesh and dwelt among us.[^iii-q3-aug-book3]
+
+### Augustine, Sermon 14 on the Words of the Apostle
+
+*Margin: How the son of man is in heaven and on earth.*
+
+For among other things, showing how it happens, he set down a similitude; but first he said: “No man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven.” He was on earth, and said that he was in heaven. And what is greater, he spoke of the son of man in heaven, to demonstrate one person in both natures: both in that he was the Son of God, equal to the Father, the Word of God, in the beginning God with God, and in that he was the son of man, assuming a human soul and human flesh, and, clothed with man, going forth to men. For in both these there are not two Christs, nor two sons of God, but one person, one Christ, the Son of God; and the same one Christ, not another son of man, but the Son of God according to deity, the son of man according to flesh.[^iii-q3-aug-apostle14]
+
+### Augustine, Sermon 147 for the Seasons
+
+*Margin: The inseparable union of Christ’s natures.*
+
+For why will you separate man from God, and make one person of God and another of man, so that there is now not a Trinity but a quaternity, when you, a man, are soul and body, and as soul and body are one man, so God and man are one Christ?[^iii-q3-aug-season147]
+
+### Augustine, On Ecclesiastical Dogmas, Chapter 2
+
+*Margin: One Son of God and of man, not two sons.*
+
+The Father did not assume flesh, nor the Holy Spirit, but the Son alone, so that he who in deity was the Son of God the Father should himself in humanity become the son of a human mother, lest the name of son pass to another who was not a son by eternal birth. Therefore the Son of God became the son of man, born according to the truth of nature from God as the Son of God, and according to the truth of nature from man as the son of man, so that the reality of the one begotten should have the name of son by being born, not by adoption, not by appellation, but in both births; and he should be one God and true man, one Son. Therefore we confess neither two Christs nor two sons, but God-man, one Son, whom for this reason we also call only-begotten, remaining in two substances, as the truth of nature conferred upon him, the natures neither confused nor mixed.[^iii-q3-eccles-dogm2]
+
+<!-- RESUME: PA35 lower, Locus III Question III, Augustine On Psalm85 beginning Neque enim ut nonnulli dixerunt (continues PA35-IA1), remains untranslated. -->
 
 
 
@@ -3017,3 +3093,24 @@ Perfect God from above, who did not come to dwell in man, but himself wholly bec
 [^iii-q3-epiph77]: PA34. Book3 Heresy77 is the source’s heading. The questions distinguish the Word’s becoming man from the proposal that he merely inhabited a separate holy man. Exact historical division and Latin intermediary remain uncollated.
 
 [^iii-q3-epiph7]: PA34. The heading appears as Heresy7, with a single small numeral; its relationship to the preceding77 remains unresolved and is not silently regularized. The printed reference to both Simeon and Anna receiving him into their arms is retained, although Luke2 explicitly describes Simeon doing so. The final wording alludes to Galatians4:4; the complete sequence of bodily growth and travel is retained.
+
+
+[^iii-q3-ancoratus]: PA34–PA34-IA1. *Deipara* is “God-bearer”; the Virgin’s “workshop” and the final image of the Devil’s food are retained. The clause *cum proprio corpore suae deitatis, et cum propria substantia Dei verbi in substantia existentis complexus* is syntactically difficult and is translated closely, provisionally. It has not been reconstructed as a smoother theological formula. External Greek and Latin intermediary collation remain open.
+
+[^iii-q3-chrys-john10]: PA34-IA1. The passage corresponds to [Chrysostom, Homily11 on John, section2](https://www.newadvent.org/fathers/240111.htm), although Musculus prints Homily10. His *immortali* (“immortal”) differs from “simple” in the external English parallel; the printed Latin is retained. The biblical quotation combines wording corresponding to Psalm102:26–27 and Hebrews1:11–12. KJV wording is used where it matches, but “change” is retained for *mutabis*, rather than introducing “fold.” The opening *mutaverit carne substantiam* is translated closely; exact Latin intermediary collation remains open.
+
+[^iii-q3-jerome-marcella]: PA34-IA1. The passage is located in [Jerome, Letter59 to Marcella, section2](https://www.newadvent.org/fathers/3001059.htm); a [second translation with Latin text](https://epistolae.ctl.columbia.edu/letter/314.html) also supplies the parallel. Musculus prints Andrew “in Africa,” whereas the parallels give Achaia/Greece. “Africa” is retained as a consequential geographical variant. The source places the forty days and the later apostolic locations in one sequence; the translation does not insert a missing temporal transition. No claim is made that all listed missions are historically verified.
+
+[^iii-q3-jerome-faith]: PA34-IA1. The printed attribution to Jerome and title Exposition of the Catholic Faith are retained as historical attribution, not independently established authorship. Humanity’s soul and body are explicit in the source. Exact identification remains open.
+
+[^iii-q3-ambrose-gifts]: PA34-IA1–PA35. The complete sequence of gold, frankincense, and myrrh, followed by the paired bodily and divine manifestations, is retained. The source’s final *nec … et* construction is reflected rather than changed to two negative clauses. The historical Book1 Chapter2 reference remains to be collated.
+
+[^iii-q3-innocence117]: PA35. The heading prints117, but the exact Latin is found in [Prosper, Liber sententiarum,127](https://www.tha.de/~harsch/Chronologia/Lspost05/Prosper/pro_sent.html). Musculus’s attribution and numeral are retained with the discrepancy disclosed. The margin says “into a creature,” while the body says “into flesh”; both readings are preserved.
+
+[^iii-q3-aug-book3]: PA35. The source again gives Book3 Chapter4 without a work title. The allusion to John1:14 and the argument about becoming sons of God are translated within the excerpt’s limits. Identification remains open.
+
+[^iii-q3-aug-apostle14]: PA35. John3:13 uses KJV wording, omitting its opening “And” to follow Musculus’s boundary. The source’s Sermon14 on the Words of the Apostle is retained; mapping to modern sermon numbering remains open. The repeated assertion of one Christ and the explicit human soul and flesh are retained.
+
+[^iii-q3-aug-season147]: PA35. The scan reads147, not the abbreviated raw OCR’s7. The Trinity/quaternity argument and the soul/body comparison are retained. Historical sermon numbering and authorship remain uncollated.
+
+[^iii-q3-eccles-dogm2]: PA35. The printed attribution is Augustine. The work On Ecclesiastical Dogmas is also transmitted under Gennadius; exact edition-level attribution remains to be audited. The two births, rejection of adoption or mere naming, and the distinction of substances without confusion or mixture are retained in full. No continuation from another edition has been added beyond Musculus’s excerpt boundary.
