@@ -1,7 +1,7 @@
 {
-  "master_sha256": "175d6f70cc64b85b5b9677192a6ec4c97316022eb0ce207790020480824967ae",
-  "word_count_including_notes_and_anchors": 18897,
-  "footnote_definitions": 66,
+  "master_sha256": "8a0f2db2ee08e7fa6cfa4d0dfd8f03e6772fa89e9c4bb9c1809ec24be39da772",
+  "word_count_including_notes_and_anchors": 22937,
+  "footnote_definitions": 75,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA11-IA1 lower, Locus II Question II, QUAENAM EST CONFESSIO PIA, beginning Epiphanius Book1 Heresy25, remains untranslated."
+    "PA14-IA1, Locus II Question III, SUNTNE PERSONARUM TRINITATIS actiones, remains untranslated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

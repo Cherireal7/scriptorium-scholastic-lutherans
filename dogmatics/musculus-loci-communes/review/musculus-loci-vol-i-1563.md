@@ -1131,7 +1131,169 @@ If it is by no means possible for us to have perfect knowledge of all things her
 
 I would confidently say: I believe the eternal and blessed Trinity, which I do not understand; and I hold by faith what I do not comprehend with the mind.[^ii-question1-check]
 
-<!-- RESUME: PA11-IA1 lower, Locus II Question II, QUAENAM EST CONFESSIO PIA, beginning Epiphanius Book1 Heresy25, remains untranslated. -->
+## Question II. What Is the Devout and Catholic Confession of Unity and Trinity, and the Explanation of the Same Mystery?
+
+*Answer.*
+
+<!-- source: BNBBAAAAcAAJ, PA11-IA1, lower portion -->
+
+### Epiphanius, Book 1, Heresy 25
+
+*Margin: Three substances, one dominion, one Godhead, not many gods.*
+
+For our God is one: Father, Son, and Holy Spirit; three substances, one dominion, one Godhead, one glorification, not many gods.[^ii-q2-epiphanius]
+
+### In the Same Work, Book 2, Heresy 25
+
+Who does not rejoice in one God of truth, the almighty Father, from whom the only-begotten Son, truly God,
+
+<!-- source: BNBBAAAAcAAJ, PA12; extract continues -->
+
+*Margin: The Church knows one Godhead, one sovereignty, one dominion in three persons.*
+
+the Word, the Word in substance, is truly begotten of him, without beginning, without time? Therefore the Church assuredly proclaims one God, the Father and the Son; for “I am in the Father, and the Father in me,” and “we two are one,” that is, one Godhead and one will, one dominion. From the Father himself also proceeds the Spirit, existing in substance, and truly the perfect Spirit of truth, who illuminates all things, who receives from the Son: the Spirit of truth, the Spirit of the Father, the Spirit of Christ. Therefore the Church knows one Godhead. There is one God of truth, the Father: the Father perfect in substance, the Son perfect in substance, and the Holy Spirit perfect in substance; one Godhead, one sovereignty, one dominion.
+
+### In the Same Work, Book 2, Heresy 62
+
+*Margin: The Church’s confession concerning the Trinity proclaims one monarchy, and does not introduce a multitude of gods.*
+
+That God is truly one, and that there is no other, is openly confessed and agreed upon in the holy Church of God. For we do not introduce a multitude of gods, but preach a monarchy. Yet in preaching a monarchy we are not deceived, but confess the Trinity, unity in Trinity and Trinity in unity, one Godhead of the Father and the Son and the Holy Spirit. For the Son did not beget himself, nor was the Father changed from being Father; nor did the Holy Spirit ever at any time call himself Christ, but the Spirit of Christ, who is given through Christ, proceeds from the Father, and receives from the Son. The Father is in substance, the Son in substance, the Holy Spirit in substance.
+
+### In the Same Place
+
+*Margin: A most devout explanation of the mystery of the Trinity.*
+
+But the Trinity is not a conjunction, as Sabellius thought; nor is it other than its own eternity and glory, as Arius taught in his empty talk. Rather, the Trinity is always Trinity, and the Trinity never receives an addition, being one Godhead, one dominion, one glorification; yet a Trinity is numbered: Father, Son, and Holy Spirit. It is not as though one thing were called by three names; rather, there are truly perfect names, perfect substances, nothing changed. The Father is always Father, and there was no time when he was not Father: being perfect Father, always Father in substance. And the Son, always perfect, is always truly begotten in substance from the Father, without beginning, without time, and ineffably; not being a brother to the Father, not having begun his being, nor ever having ceased, but always the true-born Son existing with the Father, begotten of the Father without time, existing equal: God of God, light of light, true God of true God, begotten, not created; yet not himself the Father, nor the Father himself the Son, but always God, Father and Son and Holy Spirit. For the Spirit is always with the Father and the Son: not a brother to the Father, not begotten, not created, not the Son’s brother, not the Father’s offspring; but proceeding from the Father and receiving from the Son, not alien to the Father and the Son, but of the same essence, from the same Godhead, from the Father and the Son; always with the Father and the Son in substance, the Holy Spirit, the divine Spirit, the Spirit of glory, the Spirit of Christ, the Spirit of the Father.
+
+<!-- source: BNBBAAAAcAAJ, PA12-IA1 -->
+
+### Epiphanius, Ancoratus
+
+*Margin: In what words the mystery of the Trinity is expressed.*
+
+But in the Holy Scriptures the Trinity is announced to us and believed without curiosity, without contention, through the ascent of hearing. From this faith comes the salvation of grace; from faith, righteousness apart from the works of the Law. It is written that from the hearing of faith the Spirit of Christ is given to those who are saved. And this faith, as I think, is signified in the voices of the heralds of the universal Church, according as I myself have been instructed in the faith from the Scriptures: three holy, three equally holy, three without form, three of like form, three working, three working together, three existing in substance, three coexisting in substance, conversing with one another. This is called the Holy Trinity: three existing, one concord, one Godhead of the same essence, of the same substance, of the same power, like from like in equality of grace, of the Father and the Son and the Holy Spirit.[^ii-q2-ancoratus]
+
+### Jerome, Letter 6
+
+*Margin: God one and triune: one in nature, triune in persons.*
+
+Almighty God, Father and Son and Holy Spirit, is one and triune: one, namely, in nature, triune in persons; alone invisible, alone immense and incomprehensible, etc.
+
+### Cyril, On John, Book 1, Chapter 11
+
+*Margin: The number of three persons in one substance is most plainly expressed in two passages of Scripture.*
+
+The Saviour also, making this very thing plain to us, says: “I and the Father are one.” For unless both truly subsisted, he would have said, not “we are,” but “I and the Father am one.” But because he said “we are one” in the plural number, he most fittingly showed the unity of nature as well as the plurality of persons. For “we are” can never be predicated of one, even though the heretics tear themselves apart. Moreover, Scripture records God’s words, saying: “Let us make man in our image and likeness.” If, therefore, the Holy Trinity is reduced to one in number, as the ungodly contend, who is it that says, and to whom does he say, “Let us make man in our image”? Or why is “our” image written, and not “my” image? “Let us make” is therefore spoken in the plural number, and “our image” is added, so that through this clear and mighty utterance thou mayest hear and understand that in the Holy Trinity there is a number of three persons in one substance.
+
+### Gregory Nazianzen, Apology
+
+*Margin: One Godhead, and three hypostases, each with its own properties.*
+
+For it is necessary both to retain one God and to confess three hypostases, each with its own property.
+
+### Gregory Nazianzen, Oration
+
+*Margin: How God’s unity is preserved in the confession of the Trinity.*
+
+Since it is necessary to preserve one God and confess three substances or three persons, each with its own property: one God is preserved, according to my judgment, if the Son and the Spirit are referred to one cause, not so that they are compounded or mingled; and through their unity and the same Godhead, so to speak, of movement, and likewise through the identity of existence, thou art to venerate three subsistences, yet understand no joining together, dissolution, or confusion, lest the whole be dissolved.[^ii-q2-gregory-wording]
+
+### In the Same Place
+
+Therefore it becomes us to acknowledge one Father, without
+
+<!-- source: BNBBAAAAcAAJ, PA13; extract continues -->
+
+*Margin: The distinction of persons, and their equality in eternity, power, and dignity.*
+
+beginning and unbegotten; likewise one only Son, born of the Father; also one Spirit, having his substance from God, yielding precedence to the Father because he is unbegotten, and to the Son because he is begotten, but in other respects of the same nature, equal in dominion, glory, and honour. These things must be known, these confessed; with these we must stand, leaving various trifles and profane novelties of words in discourse to idle men.[^ii-q2-gregory-wording]
+
+### Gregory Nazianzen, On Theology, Book 4
+
+*Margin: Three principal opinions concerning God.*
+
+To begin with, there are three principal opinions concerning God. The first establishes no God and no divine rule; the second, many gods and each one’s own rule; the third, one God alone and his one rule. With the first two the Greeks have played, and indeed still play to satiety. For where there is no rule, there is no order; where there is the rule of many, there is sedition, so that here also there is no rule and no order. Both lead to the same absurdity: all things are thrown into disorderly tumult, which is the one way to ruin; for where there is no order, the door to ruin already stands open.
+
+But we worship the rule of one God—not a rule circumscribed by one person, since even one may be at variance with itself, so that in this manner there may be many; but that constituted by equal dignity of nature, common purpose, the same movement, and by all the works proceeding therefrom having regard to one. This cannot occur in created nature: namely, that things differing in number should not also divide their power among themselves. Therefore unity, having advanced into duality, rests within a triad. Hence for us there is Father, Son, and Holy Spirit: of whom the first begets as begetter and sends forth as sender—take heed lest under these words some passion, time, or body creep in—but of the other two, the one is begotten, and the other sent forth.[^ii-q2-gregory-theology]
+
+### Gregory Nazianzen, On Theology, Book 5
+
+*Margin: In the Trinity there is unity, one and equal majesty, power, and honour.*
+
+For us there is one God, since there is one Godhead; and those who proceed from it, though believed to be three, are nevertheless referred to one. For one is not more God or less God than another, nor is one earlier and another later. Neither do they differ in will, nor are they divided in power. In short, thou canst find here none of the things that ordinarily accompany divisions. To speak briefly, the Godhead is indivisible in those who are distinct, and there is, as it were, one mingling of light in three suns mutually embracing one another. For when we regard the Godhead itself, or the first cause, or the monarchy, we conceive one thing in the mind. Again, when I turn to those in whom the Godhead is, and who proceed from that first cause in equal glory without any consideration of time, I find three to be adored.
+
+### Bernard, Sermon 71 on the Song of Songs
+
+*Margin: The Son is with the Father in nature, essence, and will.*
+
+But the Father and the Son have nature, essence, and will not merely one, but one thing: for to them being is the same as being nature, and willing is the same as being or being nature. Therefore the unity by which the Father and the Son are one must not be said to be made from natures, or essences, or
+
+<!-- source: BNBBAAAAcAAJ, PA13-IA1; extract continues -->
+
+wills, since there are not several. Nor must it be said even to be made, since it is; for it is not fashioned, but native. The Father and the Son are in one another in a manner not only ineffable but also incomprehensible, equally containing and containable by one another: as they are not divisible, so they contain, and do not partake.[^ii-q2-bernard]
+
+### Eusebius, Ecclesiastical History, Book 7, Chapter 25
+
+*Margin: A Trinity of persons, one Godhead.*
+
+One God, the Father of the living Word, of subsisting wisdom, and of his power and image: the perfect begetter of the perfect, the Father of the only-begotten Son. One Lord, alone from alone, the figure and image of the Godhead, the accomplishing Word, wisdom comprehending all things, etc.
+
+The true Son of the true, invisible from invisible, incorruptible from incorruptible, immortal from immortal, and everlasting from everlasting. One Holy Spirit, having his substance from God, who appeared through the Son, the image of the perfect Son, the perfect cause of the living, holiness bestowing sanctification, through whom God is known above all things and in all things, and the Son through all.[^ii-q2-eusebius]
+
+### Fulgentius, Against the Objections of the Arians
+
+*Margin: The persons of the Trinity are neither divided nor confused.*
+
+We do not, therefore, worship one God made of three parts; but, retaining the rule of the apostolic faith, we confess the perfect and coeternal Son, begotten without beginning of the perfect and eternal Father, not unequal in power and equal in nature. We confess also that the Holy Spirit is nothing other than God: neither separated from the Son nor from the Father, nor confused in the Son or in the Father. For he is one and the same Spirit of the Father and the Son, wholly proceeding from the Father, wholly abiding in both; nor is he divided in each, because he is inseparably common to both.
+
+### Cyril, On the Trinity, Book 3
+
+*Margin: The mystery of the Trinity is to be adored by faith, not explored by reason.*
+
+For we have been baptized into the Father and the Son and the Holy Spirit, and yet we do not say that our faith is in three gods, but in one Godhead, which is adored in Trinity. How, then, can it be fitting to explore by human reasonings things which can neither be spoken nor thought, and which, I think, ought to be venerated by faith alone, all curiosity laid aside? For it is exceedingly profane and most impious curiously to inquire into the supreme nature: how and what the Trinity is, and how the nature of the Godhead is in itself. Rather, it is more devout to desire to think rightly how one nature of Godhead is adored in the Holy Trinity.
+
+### Ignatius the Martyr, Letter 5
+
+*Margin: There is one Father, one Son, and one Holy Spirit, not three.*
+
+Therefore there are not three Fathers, nor three Sons, nor three Paracletes, but one Father, one Son, one Paraclete. Accordingly, when he sent forth the apostles to call all nations to Christian instruction, he commanded them to baptize in the name of the Father and the Son and the Holy Spirit: not into one who was merely called by three names, nor into three who had assumed human nature, but into three, I say, who were of the same excellence, honour, majesty, and dignity.[^ii-q2-ignatius]
+
+<!-- source: BNBBAAAAcAAJ, PA14 -->
+
+### Augustine, On John, Tractate 20
+
+*Margin: As light is coeval with a flame, so is the Son with the Father.*
+
+But the flame that generates is coeval with the light generated: from the time the flame begins, the light begins. Give me a flame without light, and I give thee God the Father without the Son.
+
+### In the Same Place
+
+*Margin: By two likenesses it is declared that Father, Son, and Holy Spirit inseparably cohere.*
+
+Consider the brightness of the sun: it is in heaven, and spreads its brightness throughout all lands and all seas, and everywhere there is bodily light. If thou separatest the sun’s brightness from the sun, separate the Word from the Father. A single slender flame of a lamp, which can be extinguished by one breath, scatters its light over all things beneath it. Thou seest scattered light generated by the little flame; thou seest an emission, thou seest no separation. Understand, dearest brethren, that Father, Son, and Holy Spirit inseparably cohere with one another; that this Trinity is one God; and that all the works of the one God are the Father’s, the Son’s, and the Holy Spirit’s.
+
+### Augustine, On John, Tractate 37
+
+*Margin: Against Sabellians and Arians it is shown that the Father is one person and the Son another, but not another thing.*
+
+In the error of the Sabellians, the Father himself alone is the same one as the Son. In the error of the Arians, the Father is indeed one and the Son another, but the Son himself is not only another person, but also another thing. What art thou to do in the midst? Thou hast excluded the Sabellian; exclude the Arian also. The Father is Father, the Son is Son: another person, not another thing. For he says, “I and the Father are one.” When he hears “we are,” let the confounded Sabellian depart. When he hears “one,” let the confounded Arian depart. Let the catholic steer the ship of his faith between both, for shipwreck must be avoided on either side. Say, therefore, what the Gospel says: “I and the Father are one.” Not, therefore, diverse in nature, because “one”; not one person, because “we are.”[^ii-q2-alius]
+
+### Augustine, On John, Tractate 39
+
+*Margin: The Father is God, the Son is God, and the Holy Spirit is God; yet three gods are not to be believed, but one.*
+
+How do we call the Father God and the Son God, and yet not say two gods? It is impious to say two gods; it is impious to say three gods. And yet he who is Father is not Son; he who is Son is not Father; and the Holy Spirit, the Spirit of the Father and the Son, is neither Father nor Son. Therefore, although—as catholic ears have been instructed in the bosom of mother Church—neither he who is Father is Son, nor he who is Son is Father, nor the Holy Spirit of the Father and the Son is either Son or Father, nevertheless we do not say that there are three gods. Yet if the question is asked concerning each, we must confess that whichever one we are asked about is God. These things seem absurd to men who drag familiar things into unfamiliar matters, visible things into invisible, comparing the creature with the creator.
+
+For unbelievers sometimes question us and say: “The Father of whom you speak, do you call him God?” We answer, “God.” “The Son of whom you speak, do you call him God?” We answer, “God.” “The Holy Spirit of whom you speak, do you call him God?” We answer, “God.” “Therefore,” they say, “Father, Son, and Holy Spirit are three gods?” We answer, “No.” They are troubled because they are not enlightened; they have a shut heart because they do not have the key of faith. The Father is God, the Son is God, the Holy
+
+<!-- source: BNBBAAAAcAAJ, PA14-IA1; extract continues -->
+
+Spirit is God. Yet the Father is not he who is the Son, nor the Son he who is the Father; nor is the Holy Spirit, the Spirit of the Father and the Son, either Father or Son. The Trinity is one God; the Trinity is one eternity, one power, one majesty: three persons, but not three gods. Now let the caviller answer me. “Three what, then? For if there are three,” he says, “you must say what three.” I answer, “Father and Son and Holy Spirit.” “Behold,” he says, “you have said three; but three what? Express it.” Nay, do thou number them; for I complete the three when I say Father and Son and Holy Spirit. For that which the Father is in relation to himself is God; what he is in relation to the Son is Father. What the Son is in relation to himself is God; what he is in relation to the Father is Son. See more in the same place.
+
+See many beautiful things in the Eleventh Council of Toledo, first folio, second side: “We confess and believe the holy and ineffable Trinity,” etc.
+
+See a beautiful confession concerning the Trinity in the second volume of the Councils, in the eleventh session of the Sixth Synod of Constantinople. Its beginning is: “We therefore believe the Trinity in unity,” etc.[^ii-q2-councils]
+
+<!-- RESUME: PA14-IA1, Locus II Question III, SUNTNE PERSONARUM TRINITATIS actiones, remains untranslated. -->
 
 
 
@@ -1269,3 +1431,21 @@ I would confidently say: I believe the eternal and blessed Trinity, which I do n
 [^ii-gregory-open]: The precise oration and Latin intermediary have not yet been established. The Latin succession *illud … hoc … istud* has been retained with corresponding demonstratives rather than supplying new doctrinal objects. The final *quota* is rendered provisionally “how manifold,” with the source’s own qualification “if it is lawful so to speak”; its intended nuance requires further collation.
 
 [^ii-question1-check]: All nine separately headed extracts and nine marginal notes in Question I are retained. Chrysostom alludes to Philippians 4:7 and 1 Corinthians 2:9; these remain integrated in his argument. The exact external chapter or sermon numbering of the Augustine and Bernard passages remains to be collated; source comparison is not represented as full historical-reference authentication.
+
+[^ii-q2-epiphanius]: The print gives Book 1, Heresy 25; Book 2, Heresy 25; and Book 2, Heresy 62. These references are retained pending collation with the particular historical division Musculus used. “Substance” translates *substantia* in these passages; the preceding question explains the Greek and Latin difference of usage. The confessions of one Godhead and three subsistences must be read together; no term has been silently flattened or removed. Biblical allusions include John 10:30, 14:10–11, 15:26, and 16:14–15, preserved in the wording of the excerpts.
+
+[^ii-q2-ancoratus]: The rhetorical series is complete: *tria sancta, tria consancta, tria informa, tria conforma, tria operantia, tria cooperantia, tria in substantia extantia, tria coextantia in substantia inter se conversantia*. The unusual “without form” and “of like form” are retained. The phrase preceding the series appears to read *per ascensum auditus* (“through the ascent of hearing”); *assensum* (“assent”) would give a more natural meaning, but requires verification against a clearer witness and the cited work. The anomalous printed reading is not silently emended. Exact external collation of this excerpt remains outstanding.
+
+[^ii-q2-gregory-wording]: In the first Oration extract the syntax around *ac per unum, & hanc deitas, ut ita vocem, motum* is difficult and may contain printing errors; the rendering of unity, Godhead, and movement is provisional. No proposed reconstruction is treated as settled. In the following extract *cedentem* grammatically qualifies the Spirit and assigns precedence to the Father as unbegotten and the Son as begotten; the immediately following equality of nature, dominion, glory, and honour is also retained. The source’s relational order must not be expanded into an assertion of unequal divine nature. Exact Latin and Greek collation is still required.
+
+[^ii-q2-gregory-theology]: The printed theological book numbers are retained. The first passage’s argument about anarchy, polyarchy, and monarchy corresponds to Gregory’s Oration 29, section 2, despite the printed “Book 4.” The second corresponds to the unity discussion in Oration 31. These identifications do not establish Musculus’s intermediary numbering. “Duality,” “triad,” generation, and sending forth are translated as the passage expresses them, including its express prohibition of temporal, bodily, or passible interpretation.
+
+[^ii-q2-bernard]: The paragraph plays on *una* and *unum* and on *esse*, *velle*, and *naturam esse*; the distinction between one nature/essence/will and their being one reality is retained. The final *capaces … capaces et non participes* is rendered as containing rather than partaking, not as division into parts. A small additional mark resembling “6.” precedes *Sermon. 71* in the heading; its function is unresolved. Exact sermon-number collation remains open.
+
+[^ii-q2-eusebius]: The heading is printed “Eusebius, Ecclesiastical History, Book 7, Chapter 25.” The text closely matches the *Declaration of Faith* associated with Gregory Thaumaturgus, including the sequence concerning the living Word and the Holy Spirit; compare the [BKV text and accompanying account](https://bkv.unifr.ch/en/works/cpg-1764/compare/a-declaration-of-faith/1/elucidation-declaration-of-faith). The numbering does not match this passage in the usual modern division of Eusebius VII.25. A historical Latin continuation or compilation may explain the reference, but that has not been established. The source’s wording, its “etc.,” and its omission of the creed’s further conclusion are retained; no external material has been inserted.
+
+[^ii-q2-ignatius]: The printed “Letter 5” is retained. The passage belongs to the expanded Ignatian tradition; exact letter and recension collation remains pending. Its attribution here records Musculus’s heading rather than authenticating the whole passage as the earliest Ignatian text. The baptismal wording is part of the argument and has not been expanded beyond the extract.
+
+[^ii-q2-alius]: Latin distinguishes masculine *alius* (“another,” referring to a person) from neuter *aliud* (“another thing”), and neuter *unum* from masculine *unus*. The added English nouns “person” and “thing,” and “in nature” in the closing sentence, express the distinctions upon which Augustine’s argument depends. The repeated plural “we are” is retained even where an English quotation of John 10:30 would ordinarily use “I and my Father are one.”
+
+[^ii-q2-councils]: These are Musculus’s directions to external conciliar texts, not missing paragraphs of his own book. The two opening quotations, volume/session references, and folio-side reference are retained in full. His exact collected edition of the councils has not been identified; no whole conciliar confession has been substituted for the short printed pointers. The Eleventh Council of Toledo and the eleventh session of the Sixth Synod of Constantinople still require targeted edition/reference verification.
