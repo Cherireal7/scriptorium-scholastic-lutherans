@@ -1,0 +1,20 @@
+{
+  "scope": "Locus III completed translation structure only",
+  "questions": 6,
+  "printed_question_labels": [
+    "I",
+    "II",
+    "III",
+    "IIII",
+    "V",
+    "VI"
+  ],
+  "outline_items": 6,
+  "scripture_catena_entries": 48,
+  "extract_headings": 173,
+  "marginal_notes": 170,
+  "structure_checks": "passed",
+  "source_scan_comparison": "complete for translated range with explicitly unresolved readings",
+  "external_citations": "partial; see master notes and citations.csv",
+  "whole_volume_complete": false
+}

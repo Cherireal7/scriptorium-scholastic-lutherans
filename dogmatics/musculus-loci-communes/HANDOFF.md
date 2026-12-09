@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–V complete, and the first2 extracts of QuestionVI through John of Damascus on PA44-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA44-IA1 upper-middle, Locus III Question VI, Cyril Against Julian Book6, “Porro nos vir eximie dicimus.”** QuestionV complete with14 extracts14 margins; QuestionVI first2 extracts2 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA46, Locus IIII heading “Christi passio, et in hac duarum naturarum mirabilis communicatio idiomatum.”** LocusIII complete:6 questions173 extracts170 margins, plus48 Scripture-catena entries and6 outline items. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -198,3 +198,7 @@ QuestionV first12 extracts12 margins complete, PA42-IA1 heading through Bernard 
 ## Tranche T30 — 2026-12-09
 
 Completed QuestionV with both Fulgentius extracts (14 extracts14 margins total) and began QuestionVI with Augustine and John of Damascus (2 extracts2 margins), PA43-IA1 bottom through PA44-IA1 upper. Enlarged scans compared throughout. Fulgentius Thrasamund1.15 and To Donatus16–17 located in Latin; significant wording variants retained and disclosed. Adoration passages located in Lombard3 d9 and Damascene Orthodox Faith3.8; begotten-hypostasis wording has a Latin parallel, not silently replaced by the different English interpretation. Next Cyril Against Julian6 remains untranslated. Mechanical checks are not a whole-volume fidelity certification. Local commits only, awaiting a later bulk push.
+
+## Tranche T31 — 2026-12-09
+
+LocusIII completed, with the final10 QuestionVI extracts and10 margins (QuestionVI12/12 total). PA44-IA1 through PA45-IA1 compared against enlarged scans and OCR. Retained both nested Athanasius quotations; historical attribution unresolved. Right Faith18 located in Greek transcription; uncertain Against Julian negative construction and On Adoration26 caput/head reading explicitly flagged. KJV boundaries checked for Matthew14:33 and John4:22. LocusIII structural count:6 questions,173 extracts,170 margins;48 catena entries and6 outline items. Next LocusIIII heading on PA46 visually confirmed, not yet translated. Rough source-image coverage about18%; this is not a word-weighted or finished-production percentage. Local commit; bulk-push policy unchanged.

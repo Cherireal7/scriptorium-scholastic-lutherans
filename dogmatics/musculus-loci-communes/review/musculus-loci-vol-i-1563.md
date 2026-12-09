@@ -3324,7 +3324,77 @@ and perfect man, whom we adore with the Father and the Spirit in one adoration, 
 
 We do not say that the flesh is not to be adored; for it is adored in the one hypostasis of the Word, which hypostasis was begotten, without our offering veneration to a creature. Therefore we do not adore the flesh as bare flesh, but as united to the deity, into one hypostasis of God the Word, the two natures being introduced. I adore both natures of Christ my God because of the deity united to the flesh. For I do not add a fourth person to the Trinity, but confess one person of the Word and his flesh.[^iii-q6-damascene]
 
-<!-- RESUME: PA44-IA1 upper-middle, Locus III Question VI, Cyril Against Julian Book6 beginning Porro nos vir eximie dicimus, remains untranslated. Question V complete14 extracts14 margins; Question VI first2 extracts2 margins translated. -->
+<!-- source: BNBBAAAAcAAJ, PA44-IA1 upper-middle -->
+
+### Cyril, Against Julian, Book 6
+
+*Margin: How Mary’s Son is adored.*
+
+Moreover, excellent sir, we say that we do not, as you supposed, deify a man, nor deem one who is not God by nature worthy of the honour of adoration. Rather, we have said that the very Word who came forth from God the Father, through whom all things were produced, who decreed to save the human race, became incarnate and was made man, and came forth as man from the holy Virgin; so that, since his divine and ineffable glory is inaccessible and in no way tangible, indeed altogether invisible, at certain appointed times he might converse with men according to the dispensation, as one of us, insofar as he appeared as man.
+
+Therefore he is not worshipped as man in the way you suppose and say and would have it understood. For why should we say this? But, acknowledging the man who appeared to be God the Word, we also approach him as God, insofar as he both is God and came forth from God the Father without conversion or change.[^iii-q6-julian6]
+
+### Cyril, The Book On the Right Faith
+
+*Margin: How Mary’s Son is adored by us and by the angels.*
+
+Moreover, neither shall we adore two sons, nor do we assert two Christs, although we believe that the temple united to the Word is animated by a rational soul. For just as it seems right according to them—although they would have him consist of flesh alone and the Word who came forth from God and the Father—that no means should persuade them to place the flesh separately and the only-begotten separately, so as thus to confess two Christs: so also we say that the Word from God has been, as it were, brought together and united to a humanity like ours and perfect according to the constitution of its own nature, and united ineffably and beyond the mind’s comprehension. We do not understand a pair of sons, but one and the same, who is indeed God by nature, who came forth from the very substance of God and the Father, but in the last times of the age became man and was born through the holy Virgin God-bearer, who is adored both by us ourselves and by the holy angels according to the Scriptures.[^iii-q6-rightfaith1]
+
+### In the Same Place
+
+*Margin: How the disciples adored Christ in the flesh.*
+
+See, therefore, most Christian king, that by necessary syllogisms we are, as it were, compelled to adore as God by nature the Word who was born from the Father and appeared in our form; since the coming together of the two into unity has nothing sufficient to obscure him, so that we should stumble through supposing mere humanity. For the nature of the Word, which assumed humanity, is not bare humanity, but rather, surpassing the assumed humanity by its own glory, is preserved in the incorrupt
+
+<!-- source: BNBBAAAAcAAJ, PA45; extract continues -->
+
+abiding of divine majesty. Understanding these things, the disciples said in adoration, “Of a truth thou art the Son of God,” although they saw him walking, and in our flesh. For he walked marvellously over the crests of the storm, as God.[^iii-q6-rightfaith2]
+
+### In the Same Place
+
+*Margin: How Christ is to be adored, although he himself is numbered with those who adore.*
+
+But perhaps one who opposes this opinion will say: “And who was it who said to the woman in Samaria, ‘Ye worship ye know not what: we know what we worship’? And how will he be worthy of adoration, who himself is numbered with those who adore?” I would therefore answer that to say of Christ, “Who was it?” is altogether unlearned and ignorant, for he is in no way divided. But he who addressed the woman was one and the only Lord our Jesus Christ, truly having in himself both the humanity which adores and the deity which is adored, so that he is and is called God and man together.[^iii-q6-samaritan]
+
+### In the Same Place
+
+*Margin: One adoration of the Father, the incarnate Son, and the Holy Spirit.*
+
+Therefore, just as there is one faith which is in Christ, and truly one baptism, although we baptize and believe in the Father and the Son and the Holy Spirit: in the same manner and on the same principle, I think, there is also one adoration of the Father and the incarnate Son and the Holy Spirit. For the only-begotten is in no way thereby excluded from being adored by us and by the holy angels, although he was made flesh and dwelt among us, and so forth.[^iii-q6-one-adoration]
+
+### In the Same Place
+
+*Margin: Athanasius’s assertion concerning the adoration of Mary’s Son.*
+
+Therefore the truly blessed Athanasius, renowned for piety, who was formerly bishop of Alexandria, spoke in the book On Christ’s Incarnation in these words: “For we confess,” he says, “that he himself is also the Son of God and God according to the spirit, the son of man according to the flesh; not two natures, one Son, one which is adored and one which is not adored, but one nature of God the Word, incarnate and to be adored with his flesh in one adoration; nor two sons, one indeed the true Son of God who is adored, but another from Mary, who is not adored, made Son of God according to grace, as men also are; but, as I said, one Son of God from God, and God himself, and not another, was also born from Mary according to the flesh in the last days.”[^iii-q6-athanasius]
+
+### Cyril, Volume 4, Letter 10
+
+*Margin: God and man are to be adored in one adoration.*
+
+But we also reject this, that anyone should say of Christ: “On account of him who clothed himself in man, I venerate him who was clothed; on account of the invisible, I adore the visible.” Furthermore, this also is dreadful, that we should say that he who was assumed is called God together with that which assumed him. For he who speaks in this manner again divides Christ into two parts and sets up the man separately by himself and God likewise. For beyond dispute he denies the unity according to which one is not adored together with another, nor called God together with another, but one Christ Jesus is understood, the only-begotten Son, who is adored with his own flesh in one adoration.[^iii-q6-letter10]
+
+<!-- source: BNBBAAAAcAAJ, PA45-IA1 -->
+
+### Cyril, In the Apology
+
+*Margin: The Son of God and of Mary is to be adored in one adoration.*
+
+Thus our father and bishop Athanasius, of venerable memory, writes concerning Christ the Saviour of us all, in the books On the Incarnation: “We also confess that he is the Son of God and God according to the spirit, the son of man according to the flesh; not two natures, one Son, one which is adored and another which is not adored, but one nature of God the Word, incarnate and to be adored with his flesh in one adoration; but not two sons, one indeed the true Son of God who is to be adored, but another from Mary the Virgin, a man who is not to be adored.”[^iii-q6-apology1]
+
+### In the Same Place
+
+*Margin: The Son of God and of Mary is to be invoked in one adoration.*
+
+It is therefore one thing to say that the Word of God the Father, with the flesh united to him, is one Son, and likewise another to say that God is in a man, as, namely, he was in the prophets, or indeed also in ourselves through the Holy Spirit. Therefore, as it seems to me, someone may say without danger or blame that the incarnate Word of God, as now existing as Son, is to be adored not without his flesh, but rather with it; just as a man’s soul is also honoured with its body, while the living being which consists of both is signified by one designation.[^iii-q6-apology2]
+
+### Cyril, On Adoration, Chapter 26
+
+*Margin: How Christ adores and is adored.*
+
+He himself adored with us. For he says, “Ye worship ye know not what: we know what we worship.” He is also present as one to be adored, for every knee is bent to him. This also is according to one thing and another. For he adores because he assumed a nature which ought to adore. But the same is in turn adored as greater than the nature which adores, because he is understood to be God. Yet in adoration he is not to be divided separately into man and separately into God; nor do we say that the man is adored together with him as one joined to God by a worthy equality, divided in substances. For this is utterly full of extreme impiety. Rather, the Word of God made man and incarnate is to be adored as one, yet in such a way that we believe that the head united to him had a rational soul together with it. For almighty God has not commanded that two firstborn ought to be adored both by us and by the holy angels.[^iii-q6-adoration26]
+
+<!-- RESUME: PA46, Locus IIII heading Christi passio et in hac duarum naturarum mirabilis communicatio idiomatum, remains untranslated. Locus III complete; Question VI12 extracts12 margins. -->
 
 
 
@@ -3904,3 +3974,24 @@ We do not say that the flesh is not to be adored; for it is adored in the one hy
 [^iii-q6-augustine]: PA44. The abbreviated heading is *August. Serm. Domi.*, provisionally rendered “Augustine, Sermon of the Lord.” The extract is found in [Peter Lombard, Sentences3, distinction9](https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli3.html), whose introductory citation associates it with “Let not your heart be troubled.” This supplies a Latin parallel but does not authenticate the Augustinian attribution or establish the direct edition used by Musculus. The opening objection and full royal-purple/diadem analogy are preserved. Musculus’s added “on the ground” and connective differences remain.
 
 [^iii-q6-damascene]: PA44–PA44-IA1. Located in [John of Damascus, Orthodox Faith3.8](https://www.newadvent.org/fathers/33043.htm), with a close Latin parallel in Lombard, Sentences3, distinction9, linked above. The printed “which hypostasis was begotten” is also present in Lombard’s Latin, whereas the English Damascene parallel explains the hypostasis as having become the flesh’s hypostasis; the former is retained, not silently replaced. Musculus’s *inductis* differs from Lombard’s *reductis*, and his *carnis* from *carni*; the latter is understood as the deity’s union to flesh, with this grammatical difficulty disclosed. The coal/fire comparison in the fuller parallel is not printed here and is not imported.
+
+
+[^iii-q6-julian6]: PA44-IA1. The opening Latin is syntactically difficult: *non … deificamus hominem, nec existentem natura Deum adorationis honore dignamur*. The translation takes the latter clause as rejecting adoration of one who is not God by nature, in accordance with the contrast that follows; the negative construction needs direct Greek/Latin collation and is not represented as settled. The historical Book6 citation is retained. The second paragraph’s recognition of the man as the Word is not reduced to a statement about a separate human subject.
+
+[^iii-q6-rightfaith1]: PA44-IA1. The passage corresponds to On the Right Faith to the Emperor Theodosius18; compare the [Greek text presented with that section](https://sophiascriptura.com/fathers/cyril-alexandria-recta-fide-theodosium/14/). That site’s modern English is machine-generated and is not the authority for this translation; the present body follows Musculus’s Latin. The long comparison concerns opponents who accept flesh and Word but reject a rational soul; Musculus’s entire comparison and repeated union wording are retained. His exact Latin intermediary remains unresolved.
+
+[^iii-q6-rightfaith2]: PA44-IA1–PA45. Matthew14:33 is given in KJV wording, checked against the repository text. The source’s walking and storm references are retained without expanding the Gospel narrative. The repeated On the Right Faith heading is inherited; exact section mapping for this extract remains uncollated.
+
+[^iii-q6-samaritan]: PA45. John4:22 is quoted in KJV wording only through the part printed here; the absent salvation-of-the-Jews clause is not supplied. The questioner’s objection and Cyril’s reply are both retained. The source’s distinction between worshipping humanity and worshipped deity is preserved without dividing the person.
+
+[^iii-q6-one-adoration]: PA45. The passage alludes to Ephesians4:5, Matthew28:19 and John1:14. These are woven into the argument rather than printed as complete biblical verses; the wording and final “and so forth” follow Musculus. Exact external section remains uncollated.
+
+[^iii-q6-athanasius]: PA45. The nested attribution to Athanasius is historical and is not authenticated here. The unusual sequence *Non duas naturas, unum filium* and the one-nature formula are retained, not silently replaced with a later formula. The quoted work’s authorship and exact recension remain unresolved. The fuller extract here and the shorter repeated version on PA45-IA1 are both retained.
+
+[^iii-q6-letter10]: PA45. Musculus prints Volume4 Letter10, the same historical numbering used earlier. The wording is located in section6 of [Cyril’s third letter to Nestorius](https://www.fourthcentury.com/cyril-ep-17-third-letter-to-nestorius-with-12-anathemas-cpg-5317/), with Greek and Latin parallels. The printed “two parts” differs from the parallel’s “two Christs”; Musculus’s wording is retained. The exact Latin intermediary remains open. The clothing metaphor, the distinction of the visible and invisible, and all three concluding denials are retained; no second person is supplied by the translation.
+
+[^iii-q6-apology1]: PA45-IA1. This separate citation from the Apology repeats the Athanasian attribution and one-nature wording with a shorter ending. It is deliberately retained, not deduplicated. The historical attribution and precise apologetic work require further collation.
+
+[^iii-q6-apology2]: PA45-IA1. The printed *utpote nunc existens filius*, “as now existing as Son,” is retained without turning it into a claim that the Son first came into existence at the incarnation. Its exact Latin wording remains to be collated. The soul/body analogy and the one designation of the living being are preserved in full.
+
+[^iii-q6-adoration26]: PA45-IA1. The heading clearly gives chapter26. John4:22 is again excerpted in KJV wording; the final firstborn/angels language alludes to Hebrews1:6. The printed *caput ei adunatum*, “the head united to him,” is problematic in the rational-soul argument and may be a corruption for *corpus*, “body”; “head” is retained pending direct source collation. The preceding *aequalitate digna sit divisus substantiis* is also grammatically difficult; the translation retains equality and division of substances without silently repairing the Latin. Neither difficulty is counted as resolved by scan comparison.

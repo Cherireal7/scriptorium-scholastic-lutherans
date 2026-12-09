@@ -1,7 +1,7 @@
 {
-  "master_sha256": "b758b626726ae32b7deb51de20760a4650eb89eb11f7694c708cc4d271e9160d",
-  "word_count_including_notes_and_anchors": 69369,
-  "footnote_definitions": 277,
+  "master_sha256": "11e88b9280447ffa85186bb804c41154279ccc122ae6c7dc587d20c64f90f3dc",
+  "word_count_including_notes_and_anchors": 71493,
+  "footnote_definitions": 287,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA44-IA1 upper-middle, Locus III Question VI, Cyril Against Julian Book6 beginning Porro nos vir eximie dicimus, remains untranslated. Question V complete14 extracts14 margins; Question VI first2 extracts2 margins translated."
+    "PA46, Locus IIII heading Christi passio et in hac duarum naturarum mirabilis communicatio idiomatum, remains untranslated. Locus III complete; Question VI12 extracts12 margins."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
