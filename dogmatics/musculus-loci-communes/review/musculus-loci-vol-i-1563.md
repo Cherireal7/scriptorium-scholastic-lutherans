@@ -3648,7 +3648,51 @@ For from his saying, “This Jesus, whom ye have crucified,” it is manifest th
 
 the divinity’s freedom from suffering. And again: “Dead in the flesh, but quickened by the Spirit.” Therefore, “This Jesus, whom ye have crucified,” lest the holy dispensation in the flesh should be abandoned by the impassible and uncreated Word, but that it should be united above with the uncreated Word. Therefore God made both Lord and Christ that which was conceived of Mary and united with the divinity.[^iv-q1-epiphanius69b]
 
-<!-- RESUME: PA49-IA1 upper, Locus IIII Question I, Epiphanius Heresy69 next IBIDEM beginning Deus meus Deus meus ut quid dereliquisti me, remains untranslated. QuestionI first18 extracts17 margins translated. -->
+### In the Same Place
+
+*Margin: The humanity did not suffer without the divinity, which accomplishes all things belonging to the mystery of the passion.*
+
+“My God, my God, why hast thou forsaken me?” To whom would it not be clear that he utters this saying from the person of his humanity, out of human affection? For his humanity is not something existing of itself. For he did not speak as one and another, the divinity being separated and the human nature existing apart, but with the humanity united with the divinity, there being one sanctification, and the humanity already knowing in it the things which are most perfect—namely, united in God and joined into one divinity, seeing now the divinity move together with the soul to leave the holy body—from the person of the Lord’s own manhood, that is, of his humanity or human nature. For the divinity willed to accomplish all things belonging to the mystery of the passion, and to descend with the soul into the lower regions to work the salvation of those who had fallen asleep there before, namely, the holy patriarchs. Therefore, when the movement took place in this manner, the voice spoke from the person of the human nature to its own divinity.[^iv-q1-epiphanius69c]
+
+### In the Same Place
+
+*Margin: In one spiritual union the Son of God ordered the work of the passion.*
+
+He united his flesh into one divinity, into one unity, into spirit, both divine and corporeal, made into one spiritual thing and having no dissolution, just as he afterwards entered when the doors were shut: the dense made fine; the passible, free from suffering; having suffered in the flesh, yet remaining in freedom from suffering. And indeed, after he had entered, showing bones and flesh, the mark of the lance and the mark of the nails, he was handled by Thomas and seen by the disciples; yet he entered when the doors were shut to show that he had ordered all his work of salvation toward us men into one spiritual union.[^iv-q1-epiphanius69d]
+
+### In the Same Place, Book 3, Volume 1, Heresy 76
+
+*Margin: God the Word suffered, while remaining free from suffering.*
+
+For neither does the fact that the only-begotten suffered in the flesh entail suffering of his divinity, although with true confession we believe by true faith that God the Word suffered while remaining free from suffering. Yet the same one remained in freedom from suffering, neither changed in nature nor altered. Therefore, being wisdom and being God free from suffering, and knowing that through suffering he would save those who have the sufferings of death, he sent no envoy, no angel, nor prophets any longer as he had before; but the Lord himself came, and, having taken passibility upon himself, truly suffered, his divinity remaining free from suffering. For the advent in the flesh did not blunt the power of his divinity.[^iv-q1-epiphanius76a]
+
+### In the Same Place
+
+For the only-begotten underwent no transformation, nor did his
+
+<!-- source: BNBBAAAAcAAJ, PA50; extract continues -->
+
+Father, nor his Holy Spirit, because the only-begotten, being free from suffering, suffered in the flesh, and the Holy Spirit descended in the form of a dove, and the Father sent a voice from on high into the ears of men without suffering; just as the created angels, and heaven and earth, and all the things which he himself made, did not put on change and suffering. But the whole is a wondrous mystery, as it is said: “O the depth of the riches both of the wisdom and knowledge of God!”[^iv-q1-epiphanius76b]
+
+*Margin: The Son of God, remaining free from suffering, suffered in the flesh.*
+
+### In the Same Place, Heresy 77
+
+*Margin: A wondrous mystery, that the same Son of God suffers and does not suffer.*
+
+For when the body was struck by the officer, he said, as though he himself were suffering, “Why smitest thou me?” And although he was by nature beyond touch, nevertheless he said: “I gave my back to scourges, and turned not my face away from spitting.” For the things which the humanity of the Word suffered, the Word dwelling in it referred to himself, so that we might be made partakers of the divinity of the Word. And it was wondrous, beyond everyone’s expectation, that the same one was both that which suffered and that which did not suffer. He suffered indeed, because his own body suffered, and he was in that which suffered. But he did not suffer, because the Word, being God by nature, is free from suffering. And he himself, incorporeal, was in a passible body. But the body had in itself the impassible Word, who destroyed the infirmities of that very body. He did this, and it was done in this manner, so that by taking upon himself the things which are ours, and offering an oblation, he might blot them out.[^iv-q1-epiphanius77a]
+
+### In the Same Place
+
+*Margin: Those err who deny that God was crucified and suffered, since Thomas confesses it and the sun bears witness.*
+
+For if God was not in the body, how was he called Emmanuel immediately upon coming forth from Mary, which, if you interpret it, is “God with us”? And how does Paul also write to the Romans, if the Word was not in the flesh: “Of whom as concerning the flesh Christ came, who is over all, God blessed for ever. Amen”?
+
+Therefore let those who previously denied that God was crucified confess that they have erred, believing all the divine Scriptures, but especially Thomas, who, after he saw in him the marks of the nails, exclaimed: “My Lord, and God.” For the Son, being God and the Lord of glory, was in the body disgracefully crucified and stripped of honour. The body indeed suffered when it was pierced upon the wood, and blood and water flowed from its side. But since it was the temple of the Word, it was full of divinity.
+
+Therefore the sun, seeing its Maker suffering in a body subjected to insults, drew in its rays and brought darkness upon the earth. But the body itself, having a mortal nature, rose again above its own nature because of the Word in it; and it indeed ceased from corruption according to nature, but became the garment of the Word.[^iv-q1-epiphanius77b]
+
+<!-- RESUME: PA50 lower, Locus IIII Question I, Epiphanius Heresy77 next IBIDEM beginning Nihil enim miri est si dicat diuina scriptura, continues onto PA50-IA1; remains untranslated. QuestionI first24 extracts23 margins translated. -->
 
 
 
@@ -4313,3 +4357,16 @@ the divinity’s freedom from suffering. And again: “Dead in the flesh, but qu
 [^iv-q1-epiphanius69a]: PA49. Located in Panarion69.24 in the Greek text linked above. The explicit “suffers with the flesh” is retained together with the assertions of divine impassibility. They form one argument in the source, not alternatives from which the translator may select. “I am the life” is the short clause from John14:6. Exact historical Latin intermediary remains uncollated.
 
 [^iv-q1-epiphanius69b]: PA49–PA49-IA1. Located in Panarion69.42 in the Greek text linked above. The printed *prius in carne patiente existens*, “being previously in the suffering flesh,” has difficult temporal syntax. The Greek parallel itself presents a textually difficult clause with an editorially supplied exception; no exception or reordered negation is silently imported here. The reading remains unresolved pending Latin-edition collation. The biblical passages are Acts2:36, John8:40, 1Peter4:1 and3:18. Musculus’s “my Father” differs from the KJV’s “God”; “dead” follows printed *mortuus* rather than the KJV’s “being put to death.” The excerpt boundaries and the suspended “This Jesus” clause are retained.
+
+
+[^iv-q1-epiphanius69c]: PA49-IA1. Located in [Epiphanius, Panarion69.64, Greek text](https://patrologia-lib.ru/patrolog/epiphan/panarion.htm). The opening quotation follows Matthew27:46. The long Latin sequence beginning *Nam humanitas* has an awkward transition from *dicebat* to *videns* and *a persona*. It is retained as a continuation of the speaking clause, not repaired by inventing another speaker. “Person” renders *persona* in this act of speaking; this wording must not silently be converted into a claim that Epiphanius posits a second personal subject. The statements about the soul, body and divinity are preserved as printed; their difficult construction warrants further Latin-edition collation. Musculus ends before the Greek repeats the cry of abandonment.
+
+[^iv-q1-epiphanius69d]: PA49-IA1. The historical Heresy69 attribution continues. The Latin begins *Couniuit carnem suam in unam Deitatem … in spiritum, et diuinum et corporeum, in unum spirituale effectum*. Its series of objects and participles is compressed and grammatically irregular. The translation preserves “into one divinity” and the dense/fine and passible/impassible contrasts; it does not replace them with an editorial formulation of the union of natures. Exact external section and Latin intermediary remain uncollated. The closed doors and Thomas recall John20:19–29; the spear mark is expressly included in Musculus’s text.
+
+[^iv-q1-epiphanius76a]: PA49-IA1. Printed Book3, Volume1, Heresy76 retained. *Passibilitas* means capacity for suffering, distinguished here from the actual suffering. The claim that no angel or envoy was sent recalls Isaiah63:9 in its Greek tradition, but is not a verbatim KJV quotation and is left as the source’s prose. Exact external section and historical Latin edition remain to be collated.
+
+[^iv-q1-epiphanius76b]: PA49-IA1–PA50. All three divine subjects and the comparison with created angels, heaven, earth and other works are retained. The printed *quemadmodum non mutationem et passionem induerunt creati Angeli* is an awkward comparison; the negative has not been silently removed or reversed. Its precise historical context remains uncollated. The concluding quotation is Romans11:33, opening clause only, following the KJV.
+
+[^iv-q1-epiphanius77a]: PA50. The passage is located in the [Greek Panarion77](https://patrologia-lib.ru/patrolog/epiphan/panarion.htm), in the section following the discussion of Thomas touching the nail marks. Exact subsection numbering and Musculus’s Latin intermediary remain uncollated. “Why smitest thou me?” is John18:23. The Isaiah50:6 excerpt prints “scourges” and omits the cheeks and shame clauses; those absent clauses have not been imported from the KJV. The coexistence of suffering and impassibility is deliberately maintained throughout the extract.
+
+[^iv-q1-epiphanius77b]: PA50. Matthew1:23, Romans9:5 and John20:28 are the biblical reference points. The Romans excerpt begins after the fathers clause. Musculus prints *Dominus meus, et Deus*, without a second “my”; the shortened quotation is retained. The final *a corruptione quidem secundum naturam cessauit* is rendered literally “ceased from corruption according to nature”; the relation of *secundum naturam* to corruption or cessation is unresolved. No claim about the body changing its nature is supplied. Further Latin collation is required for this clause.

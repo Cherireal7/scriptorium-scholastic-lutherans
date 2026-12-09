@@ -1,7 +1,7 @@
 {
-  "master_sha256": "20e0502b7f6fd1422b572f083d0af3c288e4820f7c500b546519cdb835aaa283",
-  "word_count_including_notes_and_anchors": 77516,
-  "footnote_definitions": 317,
+  "master_sha256": "4171359a45c8c420d51e615f829543a3f4dc1407ee897780e459053fa6a130a3",
+  "word_count_including_notes_and_anchors": 79033,
+  "footnote_definitions": 323,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA49-IA1 upper, Locus IIII Question I, Epiphanius Heresy69 next IBIDEM beginning Deus meus Deus meus ut quid dereliquisti me, remains untranslated. QuestionI first18 extracts17 margins translated."
+    "PA50 lower, Locus IIII Question I, Epiphanius Heresy77 next IBIDEM beginning Nihil enim miri est si dicat diuina scriptura, continues onto PA50-IA1; remains untranslated. QuestionI first24 extracts23 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

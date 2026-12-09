@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first18 QuestionI extracts through Epiphanius Heresy69 on PA49-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA49-IA1 upper, Locus IIII Question I, Epiphanius Heresy69, next IBIDEM beginning “Deus meus Deus meus ut quid dereliquisti me.”** QuestionI first18 extracts17 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first24 QuestionI extracts through Epiphanius Heresy77 on PA50. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA50 lower, Locus IIII Question I, Epiphanius Heresy77, next IBIDEM beginning “Nihil enim miri est si dicat diuina scriptura,” continuing onto PA50-IA1.** QuestionI first24 extracts23 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -218,3 +218,7 @@ QuestionI next7 extracts6 margins complete, Hilary Unity through Trinity10 Anne 
 ## Tranche T35 — 2026-12-09
 
 QuestionI next4 extracts4 margins complete: Hilary Trinity10 Unus quoque and first3 Epiphanius extracts, PA48-IA1 lower through PA49-IA1 upper; QI18 extracts17 margins total. Enlarged PA49 and PA49-IA1 compared with deficient OCR; opening read on PA48-IA1. Hilary10.65–67 and Greek Panarion24.9/69.24/69.42 parallels located. Biblical excerpt boundaries checked against local KJV; Musculus variants retained. Epiphanius prius clause remains explicitly unresolved. Next Deus meus extract untranslated. Prepare one bulk push of accumulated local checkpoints after checks, rather than individual tranche pushes.
+
+## Tranche T36 — 2026-12-09
+
+QuestionI next6 extracts6 margins complete, Epiphanius Heresy69 Deus meus through Heresy77 Si enim non Deus; QI24 extracts23 margins total. Enlarged PA49-IA1 and PA50 compared directly with deficient OCR. Greek Panarion69.64 and77 parallels located; KJV quotation boundaries checked. Compressed spiritual-union syntax, created-angels comparison and final corruption clause remain disclosed for Latin collation. Next Nihil enim extract untranslated. Last confirmed bulk push:00b2383 on2026-12-09; hold subsequent local tranches for next batch.
