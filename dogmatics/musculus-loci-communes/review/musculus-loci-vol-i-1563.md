@@ -5177,7 +5177,55 @@ For where the Holy Spirit is present, there also is Christ’s coming. And where
 
 We indeed receive spiritual strength, through which the frailty of our substance is strengthened. But spiritual strength has been bestowed upon us in such a way that it protects us when prudent, not when rash; that it fortifies those who renounce the importunities of sins, not those who plunge themselves still further into importunate sins. The Spirit has been given us as a guardian, but to help by his presence those who turn aside from opposing evils, not to favour those who choose them; nor to encourage those who willingly incline toward evils, but to strengthen those who strive to separate themselves from them. For whoever dares to exercise his strength in pernicious endeavours does not have the aid of the Holy Spirit.[^vi-q2-clerics]
 
-<!-- RESUME: PA70 top, LocusVI QuestionII Ambrose On the Holy Spirit Book1 beginning Quid est enim spiritus nisi plenus bonitatis remains untranslated. LocusVI QuestionI complete8 extracts8 margins; QuestionII first3 extracts3 margins translated. -->
+### Ambrose, On the Holy Spirit, Book 1
+
+*Margin: The Holy Spirit, in whom only the righteous participate, and who, whole in all, distributes from his own to each as much as he wills.*
+
+For what is the Spirit but full of goodness? Although inaccessible by nature, he can nevertheless be received in us because of his goodness, filling all things with his power; yet he alone is shared by the righteous. Simple in substance, rich in powers, present everywhere, he distributes from his own to each, and is whole everywhere.[^vi-q2-ambrose1]
+
+### Augustine, On John, Tractate 32
+
+*Margin: On receiving the Holy Spirit, we have not yet received all that takes place in God; but the fullness will be given afterward.*
+
+Having received the Spirit of God, we also learn what takes place in God—not all, because we have not received all. From the pledge we know many things; for we have received a pledge, and the fullness of this pledge will be given afterward. Meanwhile, in this pilgrimage, the pledge consoles us. For he who has deigned to give us a pledge is prepared to give much.[^vi-q2-john32]
+
+### The Same
+
+*Margin: How much each receives of the Holy Spirit.*
+
+We are certain that every man receives the Holy Spirit; but whatever vessel of faith he has brought to the fountain, that much he fills.[^vi-q2-john32-vessel]
+
+### The Same, Tractate 74
+
+*Margin: The Holy Spirit increases in the saints through his gifts.*
+
+It is established that without the Holy Spirit we cannot love Christ and keep his commandments; and that we have less ability to do this, and do it less, in proportion as we receive less of him, but more in proportion as we receive more of him. Therefore he is promised, not in vain, not only to the one who does not have him, but also to the one who does: to the one who does not have him, that he may be had; to the one who has him, that he may be had more abundantly. For unless one had less of him and another more, holy Elisha would not have said to holy Elijah: “Let the spirit which is in thee be double in me.”[^vi-q2-john74]
+
+### Augustine, Questions on the Old and New Testaments, Chapter 93
+
+*Margin: The difference between the giving of the life-giving Spirit and of the prophesying Spirit.*
+
+Therefore the Holy Spirit is given once, generally to all believers, through whom we are proved to be children of God while he remains in them. But in the working of signs and wonders he does not remain in a man; rather, when called, he comes, or suggests what is necessary, and departs. Likewise also in handing on, or ordination, he bestows grace from without, bringing protection also to those devoted to the faith.[^vi-q2-questions93]
+
+### Augustine
+
+*Margin: Why the Spirit of miracles is not given to all.*
+
+The Holy Spirit of miracles is not bestowed upon all, lest the weak be deceived by a most pernicious error, thinking that there are greater gifts in such deeds than in the works of righteousness by which eternal life is obtained.[^vi-q2-miracles]
+
+### Augustine
+
+*Margin: Christ received the Holy Spirit in a different manner from us.*
+
+Christ received the Holy Spirit as man, and poured him forth as God. We, however, can indeed receive this gift according to our own small measure; we cannot pour it forth upon others. But that this may be done, we invoke over them God, by whom it is effected.[^vi-q2-received-poured]
+
+### Augustine, Against Faustus, Book 15, Chapter 4
+
+*Margin: The Holy Spirit and the law were given on the same day.*
+
+On the fiftieth day after the Passover the law was given; and on the fiftieth day after the passion, which that Passover prefigured, the Holy Spirit, the promised Paraclete, was given.[^vi-q2-faustus15]
+
+<!-- RESUME: PA70 bottom, LocusVI QuestionII Cyril On John Book2 Chapter2 beginning Omnia enim a seipso absque alicuius doctrina remains untranslated; continues on PA70-IA1. QuestionII first11 extracts11 margins translated. -->
 
 
 
@@ -6226,3 +6274,19 @@ We indeed receive spiritual strength, through which the frailty of our substance
 [^vi-q2-basil]: PA69-IA1. The historical sermon heading is retained; exact independent collation remains open. The excerpt combines wording from 1Corinthians6:19 and3:17, with an allusion to John14:23. The plural “bodies” and repeated *corrumpere*, “corrupt,” are preserved rather than replaced by the KJV’s singular “body” and “defile/destroy.” “Common Father” translates the printed *patrem communem*.
 
 [^vi-q2-clerics]: PA69-IA1. The print heads this extract *CYRIL. LIB. DE SING. CLERI.*; “Cyril” is therefore retained. The passage is found instead in *De singularitate clericorum*, among writings ascribed to Cyprian, [PL4, columns867–868](https://www.documentacatholicaomnia.eu/02m/0200-0258%2C_Cyprianus_Carthaginensis%2C_De_Singularitate_Clericorum_%5BAdscriptus%5D%2C_MLT.pdf). This locates the parallel without authenticating either historical attribution. The title is rendered descriptively as “On the Single Life of Clerics.” The two contrasts about prudence and rashness, renouncing and immersing oneself in sins, and the full guardian analogy are all retained.
+
+[^vi-q2-ambrose1]: PA70. Located in [Ambrose, On the Holy Spirit1.5.72](https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Spiritu_Sancto_Libri_Tres%2C_MLT.pdf). The enlarged crop confirms *solus participatur iustis*, literally “he alone is shared by the righteous,” whereas the independent Latin has *solis participetur iustis*, “is shared only by the righteous”; the margin follows the latter sense. Both source readings are preserved rather than made identical. Musculus also prints *ubicunque praesens*, “present everywhere,” rather than the parallel’s *unicuique praesens*, “present to each.”
+
+[^vi-q2-john32]: PA70. The small printed tractate number is read as32 in an enlarged crop. Located in [On John32.5](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=3&links=&rumpfid=Augustinus%2C+In+Ioannis+Evangelium+Tractatus+CXXIV%2C+++32&tabelle=Augustinus). The pledge/fullness contrast and the repeated “not all” are retained. The unusual verb *oppignorare* is interpreted contextually as giving a pledge, not as making the recipients collateral.
+
+[^vi-q2-john32-vessel]: PA70. The separate *Ibidem* heading and margin are preserved; this is not merged with the preceding extract. The universal *omnem hominem* is retained without adding an unstated restriction. The precise independent wording of this short vessel/fountain sentence remains uncollated.
+
+[^vi-q2-john74]: PA70. The cited [Tractate74](https://www.augustinus.it/latino/commento_vsg/omelia_074_testo.htm) contains the argument about loving Christ, keeping his commandments, and receiving more of the Spirit, especially sections1–2; exact collation of the full printed selection and its Elisha ending remains open. John14:15–16 and2Kings2:9 checked against the local KJV. Musculus’s “the spirit which is in thee be double in me” is retained instead of replacing it with the KJV’s “a double portion of thy spirit be upon me.”
+
+[^vi-q2-questions93]: PA70. Historical Augustine/Chapter93 heading retained; exact independent location and authorship remain unverified. The shift from “we” to “them” is in the source. *Traditione* is provisionally rendered literally as “handing on”; its precise relation to the following “or ordination” remains unresolved and has not been silently recast as a named sacrament. The distinction between abiding and episodic operations is preserved as printed.
+
+[^vi-q2-miracles]: PA70. The source supplies only “Augustine.” A close parallel is located in [On Eighty-Three Different Questions](https://www.augustinus.it/latino/ottantatre_questioni/ottantatre_questioni_libro.htm), beginning *Sed ideo non omnibus sanctis ista tribuuntur*. Musculus instead explicitly introduces “the Holy Spirit of miracles” and omits “saints” after “all”; his version is retained. Exact question/subsection concordance remains to be recorded.
+
+[^vi-q2-received-poured]: PA70. Located in [On the Trinity15.26.46](https://www.thelatinlibrary.com/augustine/trin15.shtml). Musculus supplies “Christ received the Holy Spirit” as the opening subject and object, where the fuller passage has *Accepit quippe ut homo* in context. The whole printed selection is retained; no wider discussion of anointing or baptism is imported.
+
+[^vi-q2-faustus15]: PA70. Located in [Against Faustus15.4](https://www.augustinus.it/latino/contro_fausto/libro_15_testo.htm). Musculus substitutes “the law” for “those tablets,” abbreviates “the passion of thy bridegroom,” and omits “the finger of God”; these are the source’s abridgments, not omissions made by this translation. Its fiftieth-day reckoning from the passion is retained, without silently changing “passion” to “resurrection.”

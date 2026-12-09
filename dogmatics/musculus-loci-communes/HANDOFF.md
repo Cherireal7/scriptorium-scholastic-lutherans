@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **07c5a4c**, 2026-12-09; five accumulated commits after2481683 pushed and remote master verified. Covers T53–T57, including completed QuestionIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and first3 extracts3 margins of QuestionII translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA70 top, LocusVI QuestionII Ambrose On the Holy Spirit Book1 beginning Quid est enim spiritus nisi plenus bonitatis.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and first11 extracts11 margins of QuestionII translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA70 bottom, LocusVI QuestionII Cyril On John Book2 Chapter2 beginning Omnia enim a seipso absque alicuius doctrina.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -343,3 +343,7 @@ LocusVI complete54-entry Scripture catena translated, including3 reference-only 
 ## Tranche T64 — 2026-12-09
 
 LocusVI QuestionI complete8 extracts8 margins; QuestionII heading and first3 extracts3 margins translated. PA68-IA1 lower through PA69-IA1 compared to scans/OCR. Epiphanius comprehensibilis, incomplete Orosius conditional, incomplete Cyril margin and non est filius preserved and flagged. Gregory41.9; Augustine Trinity2.6.11; Fulgentius Faith11.52; Tertullian Veiling1.11 located. Cyril clerical extract located in pseudo-Cyprian PL4,867–868; heading preserved. Gregory Latin difficulties and remaining historical citations disclosed. Next PA70 Ambrose remains untranslated.
+
+## Tranche T65 — 2026-12-09
+
+Next8 extracts8 margins of QuestionII translated; cumulative11/11. PA70 scan/OCR compared and Ambrose variant/tractate number enlarged. Ambrose1.5.72; John32.5;John74 argument;Trinity15.26.46;Faustus15.4 parallels located. Ambrose solus/solis and ubique/unicuique variants preserved. Questions93 attribution/traditione sense and miracles exact paragraph remain open. Next Cyril Book2 Chapter2 at PA70 bottom untranslated.

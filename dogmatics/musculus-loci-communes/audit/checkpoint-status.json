@@ -1,7 +1,7 @@
 {
-  "master_sha256": "e66a5982a7691602d4f546a282cf5e9e2ff48ab6da739f5f7e191f191540d676",
-  "word_count_including_notes_and_anchors": 113346,
-  "footnote_definitions": 506,
+  "master_sha256": "66ca2661d28543a858a02ff4d805c65ee55cd294ac891e040db5b49de890e4c4",
+  "word_count_including_notes_and_anchors": 114413,
+  "footnote_definitions": 514,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA70 top, LocusVI QuestionII Ambrose On the Holy Spirit Book1 beginning Quid est enim spiritus nisi plenus bonitatis remains untranslated. LocusVI QuestionI complete8 extracts8 margins; QuestionII first3 extracts3 margins translated."
+    "PA70 bottom, LocusVI QuestionII Cyril On John Book2 Chapter2 beginning Omnia enim a seipso absque alicuius doctrina remains untranslated; continues on PA70-IA1. QuestionII first11 extracts11 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
