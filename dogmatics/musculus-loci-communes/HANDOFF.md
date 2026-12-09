@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first71 QuestionI extracts through Cyril Trinity6 dialogue on PA55-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA55-IA1 bottom, Locus IIII Question I, Cyril On the Right Faith, “Si autem Emanuel communis homo fuisset.”** QuestionI first71 extracts70 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first77 QuestionI extracts through Cyril To the Queens Si communis on PA56-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA56-IA1 upper, Locus IIII Question I, Cyril To the Queens In the Same Place, “Redempti enim sumus.”** QuestionI first77 extracts76 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -258,3 +258,7 @@ Next7 extracts7 margins translated: three Ignatius extracts; Cyril Trinity1,4 tw
 ## Tranche T45 — 2026-12-09
 
 Next3 extracts3 margins translated: Cyril Trinity5 Laboravit and Dicam; Trinity6 dialogue with all9 speaker turns (Cyril5/Hermes4). QI71/70 total. PA55-IA1 scan/OCR compared. KJV checked for Isaiah40:29/50:7–8, Acts17:28 and Hebrews12:2. Exact independent Trinity locations remain unresolved. Dicam speaker context and gratiam habere provisional; final dialogue turn syntactically unfinished, marked by editorial ellipsis without dropping printed clauses. Next Right Faith Si autem untranslated. Local checkpoint; last bulk push00b2383.
+
+## Tranche T46 — 2026-12-09
+
+Next6 extracts6 margins translated: Cyril Right Faith two selections and To the Queens first4. QI77/76 total. PA55-IA1 bottom, PA56 and PA56-IA1 upper compared with scans; PA56 fragmentary OCR consulted. Biblical quotation/allusions checked against KJV. Exact Cyril sections and Athanasius attribution within second extract remain unverified and disclosed. Next Redempti untranslated. Source-image coverage at checkpoint:119 earlier images passed plus part of PA56-IA1 (image120/554),434 later images remain. Approximately21.5 percent coverage, not word-weighted completion or final production status; duplicates/blanks remain in denominator. Local checkpoint; last bulk push00b2383.

@@ -4056,7 +4056,53 @@ I will speak, not caring even if it now seems less seemly. Since it was necessar
 
 **Cyril.** You speak rightly, my friend, for I agree. For after he appeared as man, although he is the wisdom and power of the Father, having himself abolished death, and attributing what took place to the life with which he filled his own body from himself, as to the fountain of his own substance … For it was fitting that no other thing or creature should be able to give life and show earthly flesh superior to corruption—even if it is understood to be Christ’s flesh, insofar as it is called flesh—except the nature of divinity alone.[^iv-q1-cyril-trinity6]
 
-<!-- RESUME: PA55-IA1 bottom, Locus IIII Question I, Cyril On the Right Faith beginning Si autem Emanuel communis homo fuisset, remains untranslated. QuestionI first71 extracts70 margins translated. -->
+### Cyril, On the Right Faith
+
+But if Emmanuel had been an ordinary man, how would a man’s death have been
+
+<!-- source: BNBBAAAAcAAJ, PA56; extract continues -->
+
+useful? Although many holy prophets died—that renowned Abraham, Isaac and Jacob, Moses and Samuel, and the other saints—yet their death did not profit the human race. But Christ’s death saved it.
+
+*Margin: The death of the Son of the living God, not of a man, saves.*
+
+For he offered his own flesh for us, and, giving himself to death for our sake, delivered all from the bonds of death. For one dying for all was sufficient, since he was the most worthy of all, because he is by nature God the Word from the Father, and it was his own body which was offered for us to God the Father as a sweet-smelling savour. Therefore it is impious and utterly absurd to divide the one Lord Jesus Christ into two sons.[^iv-q1-cyril-rightfaith1]
+
+### In the Same Place
+
+*Margin: Whoever separates Christ is anathematized by Athanasius.*
+
+If anyone separates and divides our Lord and Saviour, and says that God the Word is one Son and the assumed man another, and does not confess one and the same, let him be anathema, so that true God may be believed to have appeared not in word alone but also in power, who most certainly manifested himself by the magnificence of his deeds. For since he is perfect God and became perfectly man, he did not abandon human likeness, with this sole exception, that he was free from sin. For, born as an infant, he is called Emmanuel, while the Magi come and proclaim that he who appeared is to be worshipped and is God. He also, crucified in the flesh, restrained the sun’s rays, manifesting his divinity by a new miracle, nowhere scattering or dissolving himself into two saviours.[^iv-q1-cyril-rightfaith2]
+
+### Cyril, To the Queens, On the Right Faith
+
+*Margin: The Church knows that God was crucified.*
+
+How, then, did the teachers preach Christ crucified? As one who suffered death on the cross, like us, so that the world’s faith would be in a man? Far be it. But we believe in the living and true God. Therefore it knows Christ crucified as God, and proclaims him to the world with good confidence that it is not deceived.[^iv-q1-cyril-queens1]
+
+### In the Same Place
+
+*Margin: He who endured the cross is God.*
+
+“For I determined not to know any thing among you, save Jesus Christ, and him crucified.” Therefore he who endured the cross for us, Jesus Christ, is God.[^iv-q1-cyril-queens2]
+
+### In the Same Place
+
+*Margin: The blood of the Son of God, not of a man, cleanses from sins.*
+
+Unless Christ were true God, what benefit would there be through his blood? Or how will it cleanse our conscience from dead works? For what more does the blood of an ordinary man have than the blood of goats? Nothing, certainly, except that the former is the blood of a rational animal, the latter of a brute. But because he who is from God, having assumed flesh, laid down his own blood for all, for this reason it can both cleanse those who believe in him, free them from dead works, and lead them into the service of God.[^iv-q1-cyril-queens3]
+
+### In the Same Place
+
+*Margin: Creation bears witness that the Son of God suffered on the cross.*
+
+If Christ were an ordinary man, how would such a disturbance have occurred in the elements at his death? For the sun withdrew its rays and made darkness in the daytime. But the earth, seeing its Lord assailed by the raging Jews, was split. Hell also released the souls
+
+<!-- source: BNBBAAAAcAAJ, PA56-IA1; extract continues -->
+
+of the saints. And who did these things? Was it not God? For God was in the flesh; and when he was treated with contempt, creation in a certain manner shared in the indignation.[^iv-q1-cyril-queens4]
+
+<!-- RESUME: PA56-IA1 upper, Locus IIII Question I, Cyril To the Queens In the Same Place beginning Redempti enim sumus, remains untranslated. QuestionI first77 extracts76 margins translated. -->
 
 
 
@@ -4833,3 +4879,15 @@ I will speak, not caring even if it now seems less seemly. Since it was necessar
 [^iv-q1-cyril-trinity5c]: PA55-IA1. Exact independent Book5 location and surrounding dialogue remain unverified. The printed imperatives *habeat* and *sciat* are retained. *Gratiam habere* is provisionally understood as “have gratitude”; who is being addressed, and whether the excerpt is voicing an opponent’s inference, cannot safely be decided from this isolated passage. Its claims about sin, glory and worship are translated as printed, without converting them into an editorially supplied doctrinal explanation.
 
 [^iv-q1-cyril-trinity6]: PA55-IA1. All nine printed speaker turns (Cyril5, Hermes4) and the single explanatory margin are retained. Exact independent Book6 location remains open. The first speaker’s *dicatur* is rendered “let … be said,” not silently changed into a categorical assertion. Hebrews12:2 and Isaiah50:7–8 checked against the local KJV; the printed Isaiah quotation has “firm rock” rather than KJV “flint,” and past *iustificavit* rather than “justifieth.” The final Cyril turn contains a syntactically unfinished *Nam postquam … tribuens* construction in this witness. The editorial ellipsis marks that break, not omitted source words; every printed clause is represented. Its difficult life/fountain/substance syntax is provisional and requires independent collation. The source’s “death and corruption” is retained; it has not been silently reduced to death alone.
+
+[^iv-q1-cyril-rightfaith1]: PA55-IA1–PA56. Printed work-title retained. Exact independent edition and section have not yet been established. All named patriarchs/prophets and the concluding prohibition of two sons are retained. The offering “as a sweet-smelling savour” echoes Ephesians5:2; the source applies this to Christ’s own body and is not expanded into the whole biblical verse. *Dignissimus omnium* is rendered “most worthy of all,” not paraphrased as a numerical equivalence.
+
+[^iv-q1-cyril-rightfaith2]: PA56. The body continues under Cyril’s “In the Same Place,” but the margin explicitly attributes the anathema to Athanasius. Both attribution layers are preserved. The exact Athanasian text and its transmission in Cyril remain unverified; this should not be treated as an authenticated independent quotation from Athanasius. The transition after *anathema sit* is retained as printed. The Magi and darkened sun recall Matthew2:11 and27:45 without being verbatim quotations.
+
+[^iv-q1-cyril-queens1]: PA56. Printed *Ad reginas de recta fide* retained; exact book/section remains unverified. The Latin moves from plural “teachers” to an unexpressed singular subject in *novit … praedicat … non fallatur*. The margin identifies the Church; “it” in the translation refers to the Church without inventing an additional explicit noun in the body.
+
+[^iv-q1-cyril-queens2]: PA56. 1Corinthians2:2 checked against the local KJV and quoted with the same extent as the printed text. The following conclusion belongs to the extract and is retained. Exact independent patristic section remains open.
+
+[^iv-q1-cyril-queens3]: PA56. Hebrews9:13–14 supplies the contrast between goats’ blood and the blood of Christ and cleansing from dead works. The source’s extended argument about the blood of a rational animal is not a biblical quotation; it is retained in full. Exact independent patristic section remains open.
+
+[^iv-q1-cyril-queens4]: PA56–PA56-IA1. All the source’s cosmic signs, its historical polemical wording, and the final identification of God in the flesh are retained. Matthew27:45,51–53 provides related Gospel events; the explicit release of the saints’ souls from hell is the printed patristic formulation, not a verbatim statement from Matthew. Exact independent edition location remains unverified.
