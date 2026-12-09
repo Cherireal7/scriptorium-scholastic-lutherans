@@ -1,18 +1,18 @@
 {
-  "master_sha256": "9964dbf18ea42c969f61d6eb20b66b783164b21b1c99d8b3b8d400e31dd50d28",
-  "word_count_including_notes_and_anchors": 103738,
-  "footnote_definitions": 447,
+  "master_sha256": "10f86d22e76721e670db8922f0855456bc996ca161c50aacd651dc13cd41d85a",
+  "word_count_including_notes_and_anchors": 105171,
+  "footnote_definitions": 455,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 43,
+  "body_verse_lines": 101,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA64 bottom, Locus IIII Question IIII heading Dic oracula Sybillarum et Apollinis de passione et nativitate Christi and response on PA64-IA1, remain untranslated. QuestionIII complete26 extracts25 margins."
+    "PA65-IA1, heading CHRISTI RESURRECTIO ET ASCENSIO remains untranslated; LocusIIII QuestionIIII complete8 extracts8 margins, including both language layers of seven quotations and final17-line Latin collection."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

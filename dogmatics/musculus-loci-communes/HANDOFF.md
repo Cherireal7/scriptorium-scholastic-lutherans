@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **07c5a4c**, 2026-12-09; five accumulated commits after2481683 pushed and remote master verified. Covers T53–T57, including completed QuestionIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; all16 QuestionII extracts through Jerome Letter32 on PA61-IA1; all26 QuestionIII extracts through Augustine On the Creed2.6 on PA64. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA64 bottom, QuestionIIII heading Dic oracula Sybillarum et Apollinis de passione et nativitate Christi; response continues PA64-IA1.** QuestionI complete:106 extracts105 margins. QuestionII complete:16 extracts16 margins. QuestionIII complete:26 extracts25 margins. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; all16 QuestionII extracts through Jerome Letter32 on PA61-IA1; all26 QuestionIII extracts through Augustine On the Creed2.6 on PA64; QuestionIIII complete8 extracts8 margins through PA65, with both Greek and Latin quotation layers translated. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA65-IA1, following heading CHRISTI RESURRECTIO ET ASCENSIO.** QuestionI complete:106 extracts105 margins. QuestionII complete:16 extracts16 margins. QuestionIII complete:26 extracts25 margins. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -315,3 +315,7 @@ The resume point lies at the bottom of PA64 (image135 of554):134 earlier images 
 ### Bulk push verification after T57
 
 GitHub origin/master verified at07c5a4cb69ae84cdd1d1e73adb08bbc0cfb8c7c7 after pushing five accumulated translation commits from2481683. Resume remains QuestionIIII heading on PA64. This verification update is included in the same bulk synchronization.
+
+## Tranche T58 — 2026-12-09
+
+QuestionIIII complete:8 extracts8 margins, seven Greek quotations and all accompanying Latin renderings separately translated; final17-line Latin collection retained. PA64 heading PA64-IA1 and PA65 scans/OCR compared; Greek Judaea/veil crop examined. Lactantius4.13/18/19 parallels located; printed19 versus18 retained. Greek/Latin God/him and tense differences retained; final Latin moralibus/factum and incomplete suscepto flagged. Greek resurrection construction provisional; Augustine historical reference uncollated. Next PA65-IA1 heading remains untranslated. Local tranche commit; prior remote3dd97d2.

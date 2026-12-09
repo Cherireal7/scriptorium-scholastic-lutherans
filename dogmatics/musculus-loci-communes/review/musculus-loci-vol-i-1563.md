@@ -4606,7 +4606,160 @@ Your passion is the last refuge, the unique remedy. When wisdom fails, righteous
 
 For Christ died for the ungodly. Immediately he unfastened the little sack of his flesh on the wood of the cross and paid our price to the exactor. There he at once made that thief a confessor, so that through him he might restore the ruin of the ungodly, [they] seeing redeemed the man whom the devil had made a murderer. See the Lord of hosts working miracles even in death itself. Then the thief confesses, when Peter was troubled; then the one acknowledged him, when the other denied him. But did the Lord, because he gained the thief, lose Peter the denier? Far be it, far be it! He who was pouring out the price was dealing with both: showing in Peter that no righteous man ought to presume upon himself; in the thief, that no ungodly man who turns can perish. Let the good man fear lest he perish through pride; let the evil man not despair because of his great wickedness, etc.[^iv-q3-aug-creed2-6]
 
-<!-- RESUME: PA64 bottom, Locus IIII Question IIII heading Dic oracula Sybillarum et Apollinis de passione et nativitate Christi and response on PA64-IA1, remain untranslated. QuestionIII complete26 extracts25 margins. -->
+## Question IIII. State the Oracles of the Sibyls and Apollo Concerning Christ’s Passion and Nativity
+
+**Answer.**
+
+### Lactantius, On True Innocence, Book 4, Chapter 13
+
+*Margin: Apollo’s prophecy concerning Christ’s passion.*
+
+Therefore Apollo of Miletus, when consulted as to whether he had been God or man, answered in this manner:
+
+[Greek quotation, translated:]
+
+| He was mortal according to the flesh, wise in wondrous works;
+| But, seized by the arms of Chaldean judges,
+| With nails and stakes he endured a bitter end.
+
+That is:
+
+| He was mortal according to the flesh, wise in wonder-working deeds;
+| But, apprehended by arms under Chaldean judges,
+| With nails and the cross he endured a bitter end.[^iv-q4-apollo]
+
+### In the Same Place, Chapter 19
+
+*Margin: The Sibyl’s prophecy concerning Christ’s passion.*
+
+The Sibyl also showed that these same things would happen.
+
+[Greek quotation, translated:]
+
+| Into the hands of lawless and faithless men he will afterwards come;
+| They will give God blows with unholy hands,
+| And from polluted mouths poisonous spittle;
+| Then, wholly pure, he will give his back to scourges.
+
+That is:
+
+| Into the hands of the unrighteous and faithless he will afterwards come;
+| They will give him blows with unchaste hands,
+| And from unclean throats they will spit poisonous saliva;
+| Then, simply innocent, he will give his back to blows.[^iv-q4-sibyl-blows]
+
+### In the Same Place
+
+*Margin: The Sibyl’s prophecy concerning Christ’s blows and crown of thorns.*
+
+And the Sibyl mentioned above:
+
+[Greek quotation, translated:]
+
+| And, being struck, he will keep silent, lest anyone recognize
+| Who the Word is, or whence he came, that he might speak to the dead;
+| And he will wear a thorny crown.
+
+That is:
+
+| And, receiving blows, he will keep silent, lest anyone recognize
+| That [he is] the Word, and whence he came, that he might speak to the dead;
+| And he will bear a crown of thorns.[^iv-q4-sibyl-crown]
+
+### In the Same Place
+
+*Margin: The Sibyl’s prophecy concerning gall and vinegar.*
+
+The Sibyl also proclaimed that this same thing would happen.
+
+[Greek quotation, translated:]
+
+| For food they gave gall, and for thirst vinegar;
+| This table of inhospitality they will display.
+
+That is:
+
+| For food they will give gall, for thirst vinegar;
+| This table of inhospitality they will display.[^iv-q4-sibyl-gall]
+
+### In the Same Place
+
+*Margin: The Sibyl’s prophecy concerning the blindness of the Jews, the thorns, the crown, and the gall.*
+
+And another Sibyl rebukes the land of Judaea in these verses.
+
+[Greek quotation, translated:]
+
+| For you yourself, foolish one, did not perceive your God,
+| Playing among mortal thoughts; but with thorns also
+| You crowned him with a crown, and mixed dreadful gall.
+
+That is:
+
+| For you yourself, foolish one, did not recognize your God,
+| Playing among mortal thoughts; but with thorns also
+| You crowned him with a crown, and mixed horrible gall.[^iv-q4-sibyl-judaea]
+
+### In the Same Place, Chapter 19
+
+*Margin: The Sibyl’s prophecy concerning the rent veil and the darkness.*
+
+And the Sibyl:
+
+[Greek quotation, translated:]
+
+| The temple’s veil will be rent, and at midday
+| There will be dark, vast night for three hours.
+
+That is:
+
+| The temple’s veil will be rent, and at midday
+| There will be dark, immense night for three hours.[^iv-q4-sibyl-veil]
+
+### In the Same Place
+
+*Margin: The Sibyl’s prophecy concerning the resurrection after three days.*
+
+And therefore the Sibyl said that he would set a limit to death after a sleep of three days.
+
+[Greek quotation, translated:]
+
+| And he will complete death’s allotted fate, having slept until the third day;
+| And then, released from the dead, he will come into the light,
+| First showing to the called the beginning of resurrection.
+
+That is:
+
+| He will end death’s fate, having slept for three days,
+| And then, coming forth from the dead, he will come into the light,
+| First showing to the called the beginning of resurrection;
+| For he acquired life for us, death being overcome.[^iv-q4-sibyl-resurrection]
+
+### Augustine, Against the Jews, Chapter 16
+
+*Margin: The Sibyl’s prophecy concerning Christ’s passion.*
+
+Let us listen most attentively to other Sibylline verses, which demonstrate Christ’s passion more plainly.
+
+| Into unrighteous and faithless hands he will afterwards come.
+| They will give God blows with unchaste hands,
+| And from unclean mouths they will spit poisonous saliva.
+| But he, altogether innocent, will give his back to blows,
+| And, receiving blows, he will keep silent, lest anyone recognize
+| That [he is] the Word, and whence he came, and [that] he speaks to the dead;
+| And he will bear a crown of thorns.
+| For food they gave gall, and for thirst vinegar.
+| This table of inhospitality they displayed.
+| For you yourself, foolish one, did not recognize your God,
+| Playing with moral minds; but with thorns also
+| You crowned him with a crown, and mixed horrible gall.
+| The temple’s veil will be rent, and in the
+| Middle of the day, exceedingly dark night for three hours;
+| And he will finish the deed of death, having undergone [a span] of three days.
+| And then, coming forth from the dead, he came into the light,
+| First he showed to those called back the beginning of resurrection.[^iv-q4-augustine16]
+
+<!-- RESUME: PA65-IA1, heading CHRISTI RESURRECTIO ET ASCENSIO remains untranslated; LocusIIII QuestionIIII complete8 extracts8 margins, including both language layers of seven quotations and final17-line Latin collection. -->
 
 
 
@@ -5537,3 +5690,19 @@ For Christ died for the ungodly. Immediately he unfastened the little sack of hi
 [^iv-q3-bernard-song22]: PA64. The margin “How the immortal God suffered” is present beside this extract, although it does not closely describe the paragraph; it is retained in its printed position. Historical Sermon22 retained; exact collation remains open. The source here prints *deficiente sapientia*, unlike the earlier composite extract. 2Corinthians3:5 and Psalm116:13 checked against the local KJV. The repeated refuge and remedy sentences have not been omitted as duplicates.
 
 [^iv-q3-aug-creed2-6]: PA64. Historical Book2, Chapter6 retained; exact independent location and attribution remain unverified. *Videntes redemptum* has an unexpressed plural subject following singular *per eum*; “[they]” marks that syntactic discontinuity without inventing an explicit referent. *Persolvit* with the little sack is rendered “unfastened,” in contrast to the ensuing payment of the price. “Exactor” preserves the source’s unspecified recipient rather than identifying him editorially. The thief/Peter antitheses, repeated *Absit*, final exhortations, and printed *etc.* are retained. This completes QuestionIII.
+
+[^iv-q4-apollo]: PA64 heading and PA64-IA1. Historical title *De vera innocentia* retained; the parallel is [Lactantius, Divine Institutes4.13](https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Lactantius%2C+Divinae+Institutiones%2C+4%2C+++13&tabelle=Lactantius). The Greek and its printed Latin rendering are separately translated, not collapsed into one quotation. Greek *skolopessi*, “stakes,” corresponds to Latin *cruce*, “cross.” The Chaldean judges and the attribution to Apollo are the historical text’s claims; locating the quotation in Lactantius does not independently authenticate an oracle of Apollo.
+
+[^iv-q4-sibyl-blows]: PA64-IA1. The printed Chapter19 heading is retained; the parallel occurs in [Divine Institutes4.18](https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Lactantius%2C+Divinae+Institutiones%2C+4%2C+++18&tabelle=Lactantius), and the first three lines also appear in Sibylline Oracles8.287–289. Greek “God” is retained against the Latin rendering’s “him”; Greek mouths and Latin throats likewise remain distinct. Both four-line blocks are preserved. Full recension history of these Sibylline verses remains outside the completed citation check.
+
+[^iv-q4-sibyl-crown]: PA64-IA1. Parallel in Divine Institutes4.18. The Greek interrogative “Who the Word is” differs from the printed Latin *Quod verbum*, rendered with a marked copular supplement. The three lines of each language layer and the address to the dead are retained. These historical oracular verses are not replaced by Gospel quotations.
+
+[^iv-q4-sibyl-gall]: PA64-IA1. Parallel in Divine Institutes4.18. The Greek prints the past tense *edōkan*, “they gave,” while the Latin has future *dabunt*, “they will give”; both are retained. The second line remains future in both. “Inhospitality” preserves the explicit negation rather than turning the hostile table into an ordinary meal.
+
+[^iv-q4-sibyl-judaea]: PA64-IA1. Enlarged crop compared with the scan and Divine Institutes4.18 parallel. The source Greek reads a direct address to the foolish land, and *paizont’ en thnētoisi noēmasin*, “playing among mortal thoughts”; the printed Latin likewise reads *ludentem inter mortales cogitationes*. This unusual expression is retained, not silently replaced with “living among mortals.” The rebuke is addressed to Judaea within the historical quotation. The consulted parallel has variant wording in its first line; Musculus’s own witness governs the translation.
+
+[^iv-q4-sibyl-veil]: PA64-IA1. Parallel located in [Divine Institutes4.19](https://www.lateinlex.de/?call=Puc&permalink=Lact_inst_4_19), whose printed critical apparatus also documents variation in the Greek verb for rending. Musculus’s future sense is independently clear from his Latin *scindetur*. Both two-line blocks and the three-hour duration are retained.
+
+[^iv-q4-sibyl-resurrection]: PA65. Three Greek lines and four Latin lines are present: the Latin’s final statement about acquiring life has no corresponding Greek line here and is nevertheless retained. Parallel in Divine Institutes4.19; the exact Greek construction *apophthimenōn analysas* is difficult, and “released from the dead” is provisional, supported by the accompanying Latin *a mortuis egressus*. The Greek third-day wording is distinguished from Latin *triduum*, three days. No missing Greek verse has been invented.
+
+[^iv-q4-augustine16]: PA65. The whole seventeen-line Latin collection is retained despite its repetition of preceding quotations. The printed historical Augustine/Against the Jews16 reference has not yet been independently collated or its authorship settled. The scan prints *moralibus mentibus*, “moral minds,” rather than expected *mortalibus*; *mortis factum*, “the deed of death,” rather than earlier *fatum*; and the grammatically incomplete *trium dierum suscepto*, for which “[a span]” marks a provisional supplement. The source’s shifts between future and past tenses are preserved, including *venit* and *ostendit* in the final lines. These readings require further historical collation and are not silently normalized from the preceding Lactantius extracts. The source line break after *die* is retained. The bottom-page CHRISTI is a catchword for the following heading, not an additional independent paragraph.
