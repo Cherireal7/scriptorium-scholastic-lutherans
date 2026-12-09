@@ -329,6 +329,20 @@
       "actual_extracts": 9,
       "expected_marginal_notes": 9,
       "actual_marginal_notes": 9
+    },
+    {
+      "unit": "LocusV-QII",
+      "expected_extracts": 4,
+      "actual_extracts": 4,
+      "expected_marginal_notes": 4,
+      "actual_marginal_notes": 4
+    },
+    {
+      "unit": "LocusV-QIII-first2-only",
+      "expected_extracts": 2,
+      "actual_extracts": 2,
+      "expected_marginal_notes": 2,
+      "actual_marginal_notes": 2
     }
   ]
 }

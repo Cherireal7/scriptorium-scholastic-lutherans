@@ -4905,7 +4905,51 @@ He certainly rose with glorified flesh, but was unwilling to appear to his disci
 
 Certainly Christ’s death was like a kind of transfer and migration to the lot of a better life, to be assumed through the resurrection, not his utter extinction or cessation. Just as the light of the sun setting in the west, or covered by the body of the moon, is not extinguished, but, withdrawing briefly and for a time, appears conspicuous again without any diminution of itself: so indeed the Sun of righteousness himself, shining with immeasurable radiance, having suffered the failing of this life for a little time, shortly afterwards shone forth again with more distinguished splendour through the glory of the resurrection.[^v-q1-cyril-john8-15]
 
-<!-- RESUME: PA67, LocusV QuestionII heading and response remain untranslated. LocusV QuestionI complete9 extracts9 margins through Cyril John8.15 on PA66-IA1. -->
+## Question II. With What Faith Is Christ’s Resurrection to Be Embraced?
+
+**Answer.**
+
+### Augustine, On Psalm 101
+
+*Margin: The praise of faith is to believe not only that Christ died, but also that he rose again.*
+
+For the praise of Christians’ faith is not that they believe Christ died, but that they believe Christ rose again. For pagans also believe that he died; and [the pagan] casts this against you as a charge, that you have believed in a dead man. What, then, is your praise? To believe that Christ rose again, and to hope that you will rise again through Christ. This is the praise of faith. For if you believe in your heart that Christ Jesus is God, and confess with your mouth that God raised him from the dead, you will be saved. He does not say, “If you confess that God delivered him up to be slain,” but that God raised him from the dead. If you confess, then you will be saved.[^v-q2-aug-ps101]
+
+### Augustine, On Psalm 120
+
+*Margin: The great thing is not to believe that Christ died, but that he rose from the dead.*
+
+Through the passion God passed from death to life and made a way for us who believe in his resurrection, that we also might pass from death to life. It is no great thing to believe that Christ died. Pagans and Jews and all the unrighteous believe this; they all believe that he died. The faith of Christians is Christ’s resurrection. This we hold to be a great thing, that we believe he rose again.[^v-q2-aug-ps120]
+
+### Augustine, Against Faustus, Book 16, Chapter 29
+
+*Margin: Only Christians believe that Christ rose again.*
+
+For even pagans believe that Christ died; but that Christ rose again is the distinctive faith of Christians.[^v-q2-aug-faustus16-29]
+
+### Augustine, Sermon 146 for the Seasons
+
+*Margin: There is no room for doubt concerning Christ’s resurrection.*
+
+He hung upon the cross; he yielded up his soul; the flesh was laid in the sepulchre. He who lived in it presented it alive. Why do we marvel? Why do we not believe? It is God who did it. Consider the author, and remove doubt.[^v-q2-aug-temp146]
+
+## Question III. What Is the Fruit and Significance of Christ’s Resurrection?
+
+**Answer.**
+
+### Augustine, On the Spirit and the Letter, Chapter 16
+
+*Margin: The passing away of our old life and the rise of the new are prefigured by Christ’s death and resurrection.*
+
+It is sufficiently evident that in the mystery of the Lord’s death and resurrection the passing away of our old life and the rise of the new are figured, and the abolition of unrighteousness and the renewal of righteousness demonstrated.[^v-q3-aug-spirit16]
+
+### Augustine, Sermon 150 for the Seasons
+
+*Margin: Christ’s resurrection prefigured in Adam.*
+
+Christ’s resurrection was prefigured in Adam, the first-formed man. For just as he, rising after sleep, recognized Eve fashioned from his side, so Christ, rising from death, built the Church from the wound in his side.[^v-q3-aug-temp150a]
+
+<!-- RESUME: PA67-IA1, LocusV QuestionIII In the Same Place Sermon176 beginning De nostro est quod appendit remains untranslated. QuestionII complete4 extracts4 margins; QuestionIII first2 extracts2 margins translated. -->
 
 
 
@@ -5888,3 +5932,15 @@ Certainly Christ’s death was like a kind of transfer and migration to the lot 
 [^v-q1-aug-orosius14]: PA66-IA1. Question14 to Orosius retained; exact independent location and authorship remain unverified. The transfiguration comparison recalls Matthew17:1–6. The source’s claim that the disciples could not behold the glory is retained as its exposition, not presented as a direct Gospel quotation.
 
 [^v-q1-cyril-john8-15]: PA66-IA1. Historical Book8, Chapter15 retained; exact independent commentary section remains unverified. Both sunset and eclipse examples are preserved, with the temporary withdrawal and absence of diminution. The final *deliquium* is rendered “failing,” maintaining the application of the solar comparison to the cessation of this life. This completes QuestionI; no final clause is omitted.
+
+[^v-q2-aug-ps101]: PA67. Parallel located in the [Latin Expositions of the Psalms, Psalm101 discussion](https://ancientlibrary.net/augustine-enarrationes-in-psalmos-psalms-80150/22/); exact sermon/section remains to be pinned down. The shift from plural pagans to singular *obicit* is marked by “[the pagan].” Romans10:9 was checked against the local KJV: Musculus’s wording assigns believing Christ’s deity to the heart and confessing the resurrection to the mouth, unlike the KJV’s order. That consequential source wording is retained, not replaced with a normalized biblical quotation.
+
+[^v-q2-aug-ps120]: PA67. Parallel located in [Exposition of Psalm120.6](https://www.monumenta.ch/latein/a.php?inframe=1&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+120%2C+++6&tabelle=Augustinus). Musculus prints *Deus*, “God,” where the consulted parallel has *Dominus*, “the Lord”; the source reading remains. All repeated assertions about death and resurrection are preserved.
+
+[^v-q2-aug-faustus16-29]: PA67. Parallel located in [Against Faustus16](https://la.wikisource.org/wiki/Contra_Faustum_Manichaeum/XVI); the source’s Chapter29 heading is retained. The complete short extract is included as a separate item despite repeating the preceding distinction.
+
+[^v-q2-aug-temp146]: PA67. Enlarged crop confirms *vivam*, “alive,” rather than *vitam*, “life.” A parallel is indexed in the [Augustine sermon text](https://www.monumenta.ch/latein/anregung.php?domain=&lang=1&s=159830&tabelle=Augustinus); exact sermon-number concordance remains unverified. Historical Sermon146 retained. “It” refers to the flesh laid in the tomb; “he who lived in it” is preserved without expansion. This completes QuestionII.
+
+[^v-q3-aug-spirit16]: PA67. Parallel located in [On the Spirit and the Letter, section27, Latin](https://www.eleves.ens.fr/aumonerie/talatex/stAugustin/esprit_lettre/pdf/latin/latin.pdf). Musculus’s Chapter16 heading remains. The paired old/new life and unrighteousness/righteousness clauses are retained; the parallel’s following question about the law and faith is outside this excerpt and is not added.
+
+[^v-q3-aug-temp150a]: PA67. Parallel located in the [supposititious sermons transmitted under Augustine, Sermon164.3](https://www.monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++164&tabelle=Augustinus). Historical Sermon150 retained. Definitive authorship remains open. The Adam/Eve and Christ/Church typology is translated as the source’s exposition, not substituted for the Genesis or Gospel narrative.

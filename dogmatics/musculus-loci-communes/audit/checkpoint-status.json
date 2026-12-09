@@ -1,7 +1,7 @@
 {
-  "master_sha256": "39f4458f1ea4c7a959cbcdb3a21b0b009fa08ec946874b9e01f49341e5cbadab",
-  "word_count_including_notes_and_anchors": 107858,
-  "footnote_definitions": 473,
+  "master_sha256": "4c5dd9a595939f4640bd7d4a3b914837a2befa7cc7c049d4af858b9728e7773e",
+  "word_count_including_notes_and_anchors": 108625,
+  "footnote_definitions": 479,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA67, LocusV QuestionII heading and response remain untranslated. LocusV QuestionI complete9 extracts9 margins through Cyril John8.15 on PA66-IA1."
+    "PA67-IA1, LocusV QuestionIII In the Same Place Sermon176 beginning De nostro est quod appendit remains untranslated. QuestionII complete4 extracts4 margins; QuestionIII first2 extracts2 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
