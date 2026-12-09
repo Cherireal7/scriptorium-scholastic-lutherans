@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first24 QuestionI extracts through Epiphanius Heresy77 on PA50. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA50 lower, Locus IIII Question I, Epiphanius Heresy77, next IBIDEM beginning “Nihil enim miri est si dicat diuina scriptura,” continuing onto PA50-IA1.** QuestionI first24 extracts23 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first28 QuestionI extracts through Epiphanius Ancoratus second extract on PA51. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA51 bottom, Locus IIII Question I, Epiphanius Ancoratus, next IBIDEM beginning “An non est homo qui venit in praeeminentia Deitatis,” continuing onto PA51-IA1.** QuestionI first28 extracts27 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -222,3 +222,7 @@ QuestionI next4 extracts4 margins complete: Hilary Trinity10 Unus quoque and fir
 ## Tranche T36 — 2026-12-09
 
 QuestionI next6 extracts6 margins complete, Epiphanius Heresy69 Deus meus through Heresy77 Si enim non Deus; QI24 extracts23 margins total. Enlarged PA49-IA1 and PA50 compared directly with deficient OCR. Greek Panarion69.64 and77 parallels located; KJV quotation boundaries checked. Compressed spiritual-union syntax, created-angels comparison and final corruption clause remain disclosed for Latin collation. Next Nihil enim extract untranslated. Last confirmed bulk push:00b2383 on2026-12-09; hold subsequent local tranches for next batch.
+
+## Tranche T37 — 2026-12-09
+
+QuestionI next4 extracts4 margins complete: Epiphanius77 Nihil enim, Heresy80, and first2 Ancoratus extracts; QI28 extracts27 margins total. PA50 lower, PA50-IA1 and PA51 enlarged scans compared with raw OCR. Panarion77.32–33 Greek confirms feminine suffering clause and justification wording. Diagnostic crop corrected preliminary flevit reading and restored printed rhetorical question before insertion. KJV excerpt boundaries checked; Heresy80 organum syntax and exact Ancoratus sections remain disclosed. Next An non est homo untranslated. Local checkpoint; last bulk push remains00b2383.

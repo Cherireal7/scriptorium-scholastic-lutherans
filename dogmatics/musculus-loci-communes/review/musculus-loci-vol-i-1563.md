@@ -3692,7 +3692,53 @@ Therefore let those who previously denied that God was crucified confess that th
 
 Therefore the sun, seeing its Maker suffering in a body subjected to insults, drew in its rays and brought darkness upon the earth. But the body itself, having a mortal nature, rose again above its own nature because of the Word in it; and it indeed ceased from corruption according to nature, but became the garment of the Word.[^iv-q1-epiphanius77b]
 
-<!-- RESUME: PA50 lower, Locus IIII Question I, Epiphanius Heresy77 next IBIDEM beginning Nihil enim miri est si dicat diuina scriptura, continues onto PA50-IA1; remains untranslated. QuestionI first24 extracts23 margins translated. -->
+### In the Same Place
+
+*Margin: It is no marvel that Scripture says the Lord of glory was crucified; and in what manner he is said to have been crucified.*
+
+For it is no marvel if divine Scripture says that the Lord of glory was crucified. For we confess as Lord of glory even his very advent in the flesh. For the advent in the flesh is not divided from the divinity, if each proposition is rightly understood, and the whole matter together is united by us into one economy and dispensation, and into one
+
+<!-- source: BNBBAAAAcAAJ, PA50-IA1; extract continues -->
+
+perfection. For Christ has been proclaimed to us as passible and is believed to be so, not because he suffered by himself, nor because he who suffered is one and the Lord another, nor because the divinity suffered. But our Lord Jesus Christ indeed suffered, the divinity remaining immutable and free from suffering, yet having suffered in the flesh and remaining free from suffering.
+
+For if Christ died for us, and he truly did die, the divinity did not die, but he died in the flesh, according to what is said: “Being put to death in the flesh, but quickened by the Spirit.” And again: “Christ hath suffered for us in the flesh.” Thus in a wondrous manner we confess him as suffering in truth and free from suffering in truth: the divinity not suffering, because of its immutability, freedom from suffering, and coessentiality with the Father; but the flesh suffering, and the divinity not divided from the presence in the flesh in the suffering itself.
+
+For the divinity and the humanity were together when Christ suffered on the cross in the flesh and remained free from suffering in the divinity, so that we might no longer have justification in the flesh alone, but also in the divinity, and that salvation might come to us in both, both in the divinity and in the flesh.
+
+For to us Christ is not a mere man, but the Word, in substance, in the flesh, and God truly made man, since we do not have hope in man but in the divinity, and we do not have a suffering God but one free from suffering. Yet he did not accomplish our salvation apart from suffering, but in that he died for us and offered himself to the Father as a sacrifice for our souls, our cleansing being accomplished in his blood, and the handwriting against us being torn and fastened to the cross, as Scripture everywhere teaches us.
+
+And if there were need, I could say many things concerning these matters in confirmation. For elsewhere we have treated this, explaining this contemplation concerning our sure salvation: just as, if there is a stain on a garment from the sprinkling of blood, it does not indeed stain the body of the wearer, yet the staining of the garment is referred not to the garment but to the man who wears it; so also the suffering did not indeed fall upon the divinity, but took place in the human nature. Yet it was not referred to the human nature alone—lest that saying should be fulfilled in the dispensation of salvation, “Cursed is every one who has hope in man”—but was reckoned also to the divinity, although the divinity did not suffer, so that the salvation of the passion might be reckoned in the divinity to the holy Church of God.[^iv-q1-epiphanius77c]
+
+### In the Same Place, Heresy 80
+
+*Margin: That God truly suffered in the flesh upon the cross is beautifully explained.*
+
+And that he truly underwent suffering for us in the flesh and in perfect humanity, truly suffering upon the cross, his divinity being present, but not changed into suffering, rather free from suffering and immutable, so that these two consequences may be clearly considered: Christ suffering for us in the flesh, yet remaining free from suffering in the divinity; not the man existing by himself and likewise the divinity by itself, but the divinity being present together with him, yet not suffering, because of the purity and incomparability of the essence; but he himself suffering in the flesh and
+
+<!-- source: BNBBAAAAcAAJ, PA51; extract continues -->
+
+experiencing death in the flesh, yet always living in the divinity and raising the dead, the body being truly buried.
+
+And that he remained lifeless for three days, without breathing and without movement, and was wrapped in linen and laid in a tomb closed by a stone, with seals added; the divinity not enclosed, the divinity not buried, but descending together with the holy soul into the lower regions and bringing away from there the captivity of souls, breaking the sting of death, bursting through the enclosures and adamantine bars, loosening the pains of death by its own power, so that it returned with the soul, the soul not being left in hell, since neither did the flesh itself see corruption, because the divinity, always present with it, raised it up. Thus the Lord and God himself, and the Word and Son of God, rose again, in soul and body and in the entire instrument, his instrument being thenceforth in spirit, namely, the very body being spiritual which had once been subjected to heat and handed over to scourges by the voluntary will of the divinity, and permitted to be tempted by the devil and to feel hunger and sleep and hardship, sadness and sorrow.
+
+This very holy body is henceforth united with the divinity, the divinity being unceasingly united with the holy body which suffered such things. For he rose and united it into himself, into one spirit, into one divinity, into one glorification, into one divinity of his own.[^iv-q1-epiphanius80]
+
+### Epiphanius, the Book Ancoratus
+
+*Margin: How the impassible Son of God reckons to himself the suffering in the flesh.*
+
+Therefore he is seized by the scribes, and offered his back to scourges, and did not turn his face away from the shame of spitting; he wept, and all the other things which are said of him. But who could have scourged God the Word in heaven, or struck him with blows, or spat upon one so ineffable and incomprehensible? But if he suffered these things, is the Word of God free from suffering? Therefore the suffering is bodily, outside his freedom from suffering, and again not outside, because it so pleased him; and indeed, although he himself did not suffer, he reckons the suffering to himself.
+
+And just as a stain on a garment does not touch the body of the wearer, yet the stain of the garment is imputed to the wearer, so God suffered in the flesh, his divinity being in no way injured; but the suffering of the flesh with which he was clothed was referred to the divinity, so that salvation might come to us in the divinity.[^iv-q1-epiphanius-ancoratus1]
+
+### In the Same Place
+
+*Margin: The Word made flesh, not suffering in the divinity, but suffering with the human nature.*
+
+For once he died for us, enduring suffering because of our sufferings. Once he tasted death, even the death of the cross. The Word himself willingly went forth to death for our sake, that by death he might put death to death. The Word was made flesh, not suffering in the divinity, but suffering with the human nature. The suffering is reckoned his, while he himself remains in immortality. For he himself said, “I am the life.” Nor is our hope through the flesh. For he says, “Cursed is he who hopes in man, and he shall be like a wild tamarisk in the desert.”[^iv-q1-epiphanius-ancoratus2]
+
+<!-- RESUME: PA51 bottom, Locus IIII Question I, Epiphanius Ancoratus next IBIDEM beginning An non est homo qui venit in praeeminentia Deitatis, continues onto PA51-IA1; remains untranslated. QuestionI first28 extracts27 margins translated. -->
 
 
 
@@ -4370,3 +4416,12 @@ Therefore the sun, seeing its Maker suffering in a body subjected to insults, dr
 [^iv-q1-epiphanius77a]: PA50. The passage is located in the [Greek Panarion77](https://patrologia-lib.ru/patrolog/epiphan/panarion.htm), in the section following the discussion of Thomas touching the nail marks. Exact subsection numbering and Musculus’s Latin intermediary remain uncollated. “Why smitest thou me?” is John18:23. The Isaiah50:6 excerpt prints “scourges” and omits the cheeks and shame clauses; those absent clauses have not been imported from the KJV. The coexistence of suffering and impassibility is deliberately maintained throughout the extract.
 
 [^iv-q1-epiphanius77b]: PA50. Matthew1:23, Romans9:5 and John20:28 are the biblical reference points. The Romans excerpt begins after the fathers clause. Musculus prints *Dominus meus, et Deus*, without a second “my”; the shortened quotation is retained. The final *a corruptione quidem secundum naturam cessauit* is rendered literally “ceased from corruption according to nature”; the relation of *secundum naturam* to corruption or cessation is unresolved. No claim about the body changing its nature is supplied. Further Latin collation is required for this clause.
+
+
+[^iv-q1-epiphanius77c]: PA50–PA50-IA1. Located in [Panarion77.32–33, Greek text](https://patrologia-lib.ru/patrolog/epiphan/panarion.htm). The opening alludes to 1Corinthians2:8. The feminine *passa vero in carne* grammatically continues the reference to divinity; the apparent tension with impassibility is present also in the Greek and is retained. Printed *iustificationem*, “justification,” has the Greek parallel *δικαίωσιν*. “In substance” follows Musculus’s *in substantia*, rather than substituting another translation of the Greek *ἐνυπόστατος*. The 1Peter3:18 and4:1 excerpt boundaries were checked against the KJV. The handwriting imagery adapts Colossians2:14; the curse adapts Jeremiah17:5. Musculus’s wording, including “every one,” is retained. The full garment illustration remains in this extract; the subsequent discussion in Epiphanius is outside its printed boundary.
+
+[^iv-q1-epiphanius80]: PA50-IA1–PA51. The printed Heresy80 reference is retained; exact location in Epiphanius’s concluding material and the historical Latin intermediary remain unverified. Both opening “And that” clauses are dependent fragments in Musculus’s selection and are retained. *Organum*, “instrument,” denotes the assumed bodily instrument in this passage; it is not modern anatomical terminology. The compressed *continuo ipsius organo in spiritum* is provisionally rendered “his instrument being thenceforth in spirit”; exact construction requires Latin collation. All repeated phrases “into one divinity” are retained without doctrinal paraphrase. The burial and descent discussion alludes to the Gospel burial narratives and Acts2:24–31, without becoming a continuous biblical quotation.
+
+[^iv-q1-epiphanius-ancoratus1]: PA51. The source explicitly changes its heading to Ancoratus. The enlarged diagnostic crop confirms *fleuit*, “he wept,” and a question after *Dei verbum*; these govern the translation over a preliminary misreading. The printed neuter *passum est* follows the reference to the Word. The outside/not-outside sequence and the garment illustration are retained. Isaiah50:6 supplies the scourging and spitting language, adapted into prose; no omitted biblical clauses have been supplied. Exact Ancoratus section and historical Latin edition remain uncollated.
+
+[^iv-q1-epiphanius-ancoratus2]: PA51. The distinct heading and marginal note are retained. The death language draws on Hebrews2:9 and Philippians2:8, and “I am the life” on John14:6; no fuller quotations are inserted. The concluding Jeremiah17:5–6 adaptation prints *syluestris myrica*, “wild tamarisk,” against the KJV’s “heath,” and retains only the cited portions. The printed assertion concerning hope through the flesh is preserved rather than softened. Exact external section remains open.
