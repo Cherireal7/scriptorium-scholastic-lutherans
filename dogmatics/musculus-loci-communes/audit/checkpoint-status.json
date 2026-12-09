@@ -1,7 +1,7 @@
 {
-  "master_sha256": "318a3babfb0b39d00dd388ce2f36b4596f8f8e4c0b696c84526846d5f6bdd4ce",
-  "word_count_including_notes_and_anchors": 86253,
-  "footnote_definitions": 355,
+  "master_sha256": "7ff929a51d53813721b74966783e35b40073773c3d093e77807041f57b253d01",
+  "word_count_including_notes_and_anchors": 87295,
+  "footnote_definitions": 360,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA54 bottom, Locus IIII Question I, Leo In the Same Place beginning Propter hanc ergo unitatem personae, remains untranslated. QuestionI first56 extracts55 margins translated."
+    "PA55 upper, Locus IIII Question I, Ignatius Martyr Letter2 beginning Vere est autem non opinione crucifixus ipse, remains untranslated. QuestionI first61 extracts60 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

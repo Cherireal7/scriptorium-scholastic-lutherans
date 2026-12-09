@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first56 QuestionI extracts through Leo Letter to Flavian first extract on PA54. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA54 bottom, Locus IIII Question I, Leo In the Same Place, “Propter hanc ergo unitatem personae.”** QuestionI first56 extracts55 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first61 QuestionI extracts through the Council of Ephesus extract on PA55. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA55 upper, Locus IIII Question I, Ignatius Martyr Letter2, “Vere est autem non opinione crucifixus ipse.”** QuestionI first61 extracts60 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -246,3 +246,7 @@ QuestionI next4 extracts4 margins complete, Augustine Absit, Psalm129, Psalm130 
 ## Tranche T42 — 2026-12-09
 
 Next8 extracts8 margins translated, Augustine/Fulgentius Faith13 through Leo Flavian first extract. QI56/55 total. PA53-IA1 and PA54 compared directly with scans and raw OCR; Leo immortalitas checked in enlarged crop. Fulgentius Faith13/Thrasamund3.2/3.6, Bernard Various57.2, Proclus Armenian fragmentI and Leo28.3 parallels located. Maxentius exact location and full first Proclus opening remain open. Bernard missing agnus and Leo immortalitas retained and disclosed; no silent source correction. Next Propter hanc untranslated. Local checkpoint; last bulk push00b2383.
+
+## Tranche T43 — 2026-12-09
+
+Next5 extracts5 margins translated: second Leo Flavian; Cyril Incarnation27 twice and28; Council of Ephesus including Plura ibidem. QI61/60 total. PA54 bottom, PA54-IA1 and PA55 upper compared with scans; raw OCR consulted. Leo28.5, Cyril Scholia33–35 (English36–37), Cyril letter to Nestorius read at Ephesus SessionI located. Hebrews2:9 KJV checked. Compressed Cyril syntax and truncated final clause disclosed with marked minimal supplements; source quotation boundaries retained. Next Ignatius Letter2 untranslated. Local checkpoint; last bulk push00b2383.

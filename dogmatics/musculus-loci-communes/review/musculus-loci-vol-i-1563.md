@@ -3940,7 +3940,47 @@ That was crucified which was incarnate. But if that which was incarnate was cruc
 
 Therefore, with the property of each nature preserved and coming together into one person, lowliness was assumed by majesty, infirmity by power, immortality by eternity; and to discharge the debt of our condition, an inviolable nature was united to a passible nature, so that—as befitted our healing—one and the same mediator of God and men, the man Christ Jesus, could both die from the one and be unable to die from the other. Therefore true God was born in the entire and perfect nature of true man, complete in what is his, complete in what is ours.[^iv-q1-leo-flavian1]
 
-<!-- RESUME: PA54 bottom, Locus IIII Question I, Leo In the Same Place beginning Propter hanc ergo unitatem personae, remains untranslated. QuestionI first56 extracts55 margins translated. -->
+### In the Same Place
+
+Therefore, because of this unity of person, which must be understood in both natures, the son of man is read to have descended from heaven, although the Son of God took flesh
+
+<!-- source: BNBBAAAAcAAJ, PA54-IA1; extract continues -->
+
+from that Virgin of whom he was born.
+
+*Margin: How the Son of God is said to have been crucified and to have died.*
+
+And again the Son of God is said to have been crucified and buried, although he endured these things not in the divinity itself, in which the Only-begotten is coeternal and consubstantial with the Father, but in human nature he endured infirmity. Hence the whole Church also confesses in the Creed that the only-begotten Son of God was crucified and buried.[^iv-q1-leo-flavian2]
+
+### Cyril, On the Incarnation, Chapter 27
+
+*Margin: How the Son of God suffered is demonstrated by the likeness of soul and body.*
+
+Nor is this strange, since we see that a man’s own soul, if the body has suffered anything, remains indeed outside suffering as far as its nature is concerned, and yet is understood not to be outside suffering, because the body which suffers is its own. And although it is impalpable and simple, nevertheless that which suffers is not alien to it. Understand this also of Christ, the Saviour of all.[^iv-q1-cyril-inc27a]
+
+### In the Same Place
+
+*Margin: How the Word took upon himself the sufferings of the body.*
+
+The Word lived, although his flesh had died, and he considered the suffering to be shared, because of the union and intimate relation which he had with the flesh. Therefore he himself lives as God, but he made the body his own and intimately received into himself the sufferings of the body.[^iv-q1-cyril-inc27b]
+
+### In the Same Place, Chapter 28
+
+*Margin: How the Son of God is said to have endured infirmities.*
+
+But we affirm that, because of the intimate relation, he indeed endured the infirmities of the flesh, yet preserved the impassibility of his own nature, because he was not only man, but the same one was also God by nature. And just as his body was his own, so also were the natural and blameless sufferings of the body, and also those things inflicted upon it by the insolence of some. Yet he suffered impassibly, for he did not humble himself in order to be merely like us, but, as I said before, he reserved to his own nature [the prerogative] of being above all these things. But if we said that through a conversion or change of his own nature he passed into the nature of flesh, we would necessarily be compelled, even unwillingly, to confess that the hidden and divine nature had become passible. But if he remained unchanged, although he became man like us, and it is proper to the heavenly nature that it cannot suffer, and then through the union the passible body became his, he suffers when the body suffers, because it is said to have been his own; yet he himself remains impassible, because it is his [property].[^iv-q1-cyril-inc28]
+
+### Council of Ephesus
+
+*Margin: How Christ suffered and rose again.*
+
+Thus we said that he suffered and rose again, not because God the Word suffered in his own nature, or received blows, or nails and piercings, or other wounds. For God is incorporeal and outside suffering. But because that body which became his own endured this, he is therefore said to have suffered all these things for us; for God, who could not suffer, was in that body which suffered. In like manner we also understand his death. For God the Word is naturally immortal and incorruptible, and is life and life-giving. But because his own body, by the grace of God, according to Paul’s saying, tasted death for all, he himself is therefore said to have suffered death for
+
+<!-- source: BNBBAAAAcAAJ, PA55; extract continues -->
+
+us—not because he himself experienced death as far as his own nature is concerned, for it is madness either to think or to say this, but because, as we said, his true flesh tasted death. More in the same place.[^iv-q1-ephesus]
+
+<!-- RESUME: PA55 upper, Locus IIII Question I, Ignatius Martyr Letter2 beginning Vere est autem non opinione crucifixus ipse, remains untranslated. QuestionI first61 extracts60 margins translated. -->
 
 
 
@@ -4687,3 +4727,13 @@ Therefore, with the property of each nature preserved and coming together into o
 [^iv-q1-proclus2]: PA54. Located in the same fragmentI of the preceding Proclus collection. The historical “In the Same Place” heading and its separate marginal note are retained. Musculus begins at *Hoc crucifixum est* and does not include the parallel’s preceding explanation of the incarnation’s relation to the cross.
 
 [^iv-q1-leo-flavian1]: PA54. Located in [Leo, Letter28 to Flavian, chapter3](https://la.wikisource.org/wiki/Epistolae_%28Leo_I%29/3). An enlarged scan confirms *immortalitas* (“immortality”), against the parallel’s *mortalitas* (“mortality”). The source reading is retained with this warning: it disrupts the series of contrasts and is probably a printing error. Musculus also omits *et substantiae* after *naturae*. The mediator clause alludes to 1Timothy2:5. No silent correction has been made to the consequential immortality/mortality reading.
+
+[^iv-q1-leo-flavian2]: PA54–PA54-IA1. Located in [Leo, Letter28 to Flavian5](https://la.wikisource.org/wiki/Epistolae_%28Leo_I%29/3). The source’s *in natura humana sit infirmitatem perpessus* differs syntactically from the consulted parallel’s *in naturae humanae sit infirmitate perpessus*; the source is retained as “in human nature he endured infirmity.” Musculus’s “the whole Church confesses” likewise differs from the parallel’s “we all confess.” John3:13 is alluded to, not quoted as a complete verse. The separate Creed assertion ends the extract; the parallel’s following Pauline quotation is not imported.
+
+[^iv-q1-cyril-inc27a]: PA54-IA1. Printed chapter27 retained; located in [Scholia on the Incarnation33 in the consulted Latin edition](https://la.wikisource.org/wiki/Scholia_de_incarnatione_unigeniti), corresponding to section36 in the [1881 English translation](https://www.tertullian.org/fathers/cyril_scholia_incarnation_01_text.htm). The Latin *incontigua* is understood as “impalpable,” supported by the English parallel; the soul/body analogy is preserved without harmonizing it with the preceding Augustine extracts.
+
+[^iv-q1-cyril-inc27b]: PA54-IA1. Printed “In the Same Place” retained; located in Scholia34 in the preceding Latin edition, within section36 in the English translation. Musculus has *ducebat* (“considered”) against the Latin parallel’s *dicebat* (“said”), and ends before its further clause that the Word suffered nothing in his own nature. The source’s shorter excerpt and reading govern the translation.
+
+[^iv-q1-cyril-inc28]: PA54-IA1. Printed chapter28 retained; located in Scholia35 in the Latin edition, section37 in the English translation. The scan’s compressed *naturae suae, ut istis omnibus superior, reservasset* is rendered with the marked supplement “[the prerogative]”; the parallel supplies *id naturae suae, uti sit omnibus superior, reservarat*. At the end Musculus stops with *eo quod ipsius est*, whereas the parallel continues *proprium ut pati non possit*. “[Property]” is the minimal marked English supplement; the fuller parallel explains it, but has not been silently inserted. The union/body clause is likewise compressed in Musculus. These syntactical limitations remain disclosed.
+
+[^iv-q1-ephesus]: PA54-IA1–PA55. Located in [Council of Ephesus, SessionI, Cyril’s letter to Nestorius](https://www.newadvent.org/fathers/3810.htm). The passage is Cyril’s letter as read at the council, not a newly attributed conciliar composition; Musculus’s heading is retained. Hebrews2:9 supplies “by the grace of God … tasted death for all” (KJV “for every man”); the Latin excerpt’s plural *pro omnibus* is retained. The pointer *Plura ibidem* is translated, and no further material from the letter is imported.
