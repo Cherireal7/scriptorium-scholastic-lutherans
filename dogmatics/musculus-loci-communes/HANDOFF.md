@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **07c5a4c**, 2026-12-09; five accumulated commits after2481683 pushed and remote master verified. Covers T53–T57, including completed QuestionIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; all16 QuestionII extracts through Jerome Letter32 on PA61-IA1; all26 QuestionIII extracts through Augustine On the Creed2.6 on PA64; QuestionIIII complete8 extracts8 margins through PA65, with both Greek and Latin quotation layers translated. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA67-IA1, LocusV QuestionIII, In the Same Place Sermon176 beginning De nostro est quod appendit.** QuestionI complete:106 extracts105 margins. QuestionII complete:16 extracts16 margins. QuestionIII complete:26 extracts25 margins. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA68, LocusVI Scripture catena.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -331,3 +331,7 @@ LocusV QuestionI complete9 extracts9 margins. PA66 bottom and PA66-IA1 enlarged 
 ## Tranche T61 — 2026-12-09
 
 QuestionII complete4 extracts4 margins; QuestionIII heading and first2 extracts2 margins translated. PA67 scan/OCR compared; vivam crop confirms reading. Psalm120.6 and Against Faustus16 parallels located; Psalm101 passage located but exact subsection open. Spirit and Letter27 and supposititious Sermon164.3 parallels located. Romans10:9 order/deity wording and Deus/Dominus variant retained. Next PA67-IA1 De nostro remains untranslated. Local checkpoint; prior bulk push3dd97d2.
+
+## Tranche T62 — 2026-12-09
+
+Final4 extracts4 margins complete LocusV QuestionIII6/6 and LocusV. LocusVI heading and5 outline items translated. PA67-IA1 scan/OCR compared. City of God15.18 parallel located; Bernard ascension passage located; remaining sermon numbering and appendit nuance disclosed. John3:13/19:36 and Eph4:10 checked. Next PA68 Scripture catena untranslated. All142 preceding source identifiers now passed (25.6 percent of554;412 remain); this is sequence coverage including blanks/duplicates rather than word-weighted or production completion.

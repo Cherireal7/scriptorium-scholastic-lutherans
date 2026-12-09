@@ -1,7 +1,7 @@
 {
-  "master_sha256": "4c5dd9a595939f4640bd7d4a3b914837a2befa7cc7c049d4af858b9728e7773e",
-  "word_count_including_notes_and_anchors": 108625,
-  "footnote_definitions": 479,
+  "master_sha256": "3daed48e2d5c3d390b68100533f2c9fddd8edc52e13ca041f26ad13fa54d9814",
+  "word_count_including_notes_and_anchors": 109333,
+  "footnote_definitions": 484,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA67-IA1, LocusV QuestionIII In the Same Place Sermon176 beginning De nostro est quod appendit remains untranslated. QuestionII complete4 extracts4 margins; QuestionIII first2 extracts2 margins translated."
+    "PA68, LocusVI Scripture catena headed Spiritus sanctus and beginning Genesis1 Spiritus Dei ferebatur super aquas remains untranslated. LociI\u2013V translated; LocusV QuestionIII complete6 extracts6 margins. LocusVI heading and5-item outline complete."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

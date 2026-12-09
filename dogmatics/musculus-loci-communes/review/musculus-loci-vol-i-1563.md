@@ -4949,7 +4949,45 @@ It is sufficiently evident that in the mystery of the Lord’s death and resurre
 
 Christ’s resurrection was prefigured in Adam, the first-formed man. For just as he, rising after sleep, recognized Eve fashioned from his side, so Christ, rising from death, built the Church from the wound in his side.[^v-q3-aug-temp150a]
 
-<!-- RESUME: PA67-IA1, LocusV QuestionIII In the Same Place Sermon176 beginning De nostro est quod appendit remains untranslated. QuestionII complete4 extracts4 margins; QuestionIII first2 extracts2 margins translated. -->
+### In the Same Place, Sermon 176
+
+*Margin: The fruit of Christ’s resurrection.*
+
+What he paid out is from what is ours; what he bestowed is from what is his own. I acknowledge as mine that which fell, so that what rose again may be mine. I acknowledge as mine that which lay within the tomb, so that what ascended into heaven may be mine. Therefore, in that body of our race, Christ’s death gave us life, his resurrection raised us up, and his ascension consecrated us.[^v-q3-aug-temp176]
+
+### Bernard, Sermon on the Six Tribulations
+
+*Margin: In Christ we ascend into heaven, the members with the Head.*
+
+Christ alone enters the holy of holies, and “no man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven.” What, then? Shall we therefore immediately despair? Rather, from this above all we shall hope. For although he alone enters, yet assuredly he will enter whole, and not a bone of him shall be broken: the Head is not found in the kingdom without the members.[^v-q3-bernard-six]
+
+### Bernard, Sermon 5 on the Lord’s Ascension
+
+*Margin: By his descent Christ consecrated for us a sweet ascent.*
+
+Who will teach us a saving ascent? Who but he of whom we read, “He that descended is the same also that ascended”? By him the way of ascent had to be shown to us, lest we follow either the footsteps or the counsel of the wicked guide—rather, seducer. Therefore, because there was nowhere for him to ascend, the Most High descended, and by his own descent consecrated for us a sweet and saving ascent.[^v-q3-bernard-ascension5]
+
+### Augustine, The City of God, Book 15, Chapter 18
+
+*Margin: Abel is a figure of Christ’s death; Seth, of his resurrection.*
+
+Therefore man, a son of the resurrection, lives in hope. In hope lives the city of God so long as it sojourns here, which is born from faith in Christ’s resurrection. For by those two men, Abel, whose name is interpreted as mourning, and his brother Seth, whose name is interpreted as resurrection, Christ’s death and his life from the dead are figured.[^v-q3-aug-city15-18]
+
+# Locus VI. On the Holy Spirit
+
+## Outline
+
+**I.** The Holy Spirit’s equal divinity and procession from the Father and the Son.
+
+**II.** Explanation of the giving of the Holy Spirit.
+
+**III.** What the Holy Spirit’s operation, power, and efficacy in the saints are, and how great they are.
+
+**IIII.** How and why the Holy Spirit appeared in the form of a dove and in fiery tongues.
+
+**V.** In how many senses “spirit” is said, and how many different appellations it has.[^vi-outline]
+
+<!-- RESUME: PA68, LocusVI Scripture catena headed Spiritus sanctus and beginning Genesis1 Spiritus Dei ferebatur super aquas remains untranslated. LociI–V translated; LocusV QuestionIII complete6 extracts6 margins. LocusVI heading and5-item outline complete. -->
 
 
 
@@ -5944,3 +5982,13 @@ Christ’s resurrection was prefigured in Adam, the first-formed man. For just a
 [^v-q3-aug-spirit16]: PA67. Parallel located in [On the Spirit and the Letter, section27, Latin](https://www.eleves.ens.fr/aumonerie/talatex/stAugustin/esprit_lettre/pdf/latin/latin.pdf). Musculus’s Chapter16 heading remains. The paired old/new life and unrighteousness/righteousness clauses are retained; the parallel’s following question about the law and faith is outside this excerpt and is not added.
 
 [^v-q3-aug-temp150a]: PA67. Parallel located in the [supposititious sermons transmitted under Augustine, Sermon164.3](https://www.monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++164&tabelle=Augustinus). Historical Sermon150 retained. Definitive authorship remains open. The Adam/Eve and Christ/Church typology is translated as the source’s exposition, not substituted for the Genesis or Gospel narrative.
+
+[^v-q3-aug-temp176]: PA67-IA1. Printed Sermon176 retained; exact sermon concordance and attribution remain unresolved. *Appendit* is provisionally rendered “paid out,” retaining the giving/payment contrast with *donavit*; historical citations also transmit *apprehendit*, “took hold of.” The bodily referent in the repeated “mine” clauses remains implicit, as in the source. All three concluding effects—life, raising, consecration—are retained.
+
+[^v-q3-bernard-six]: PA67-IA1. Historical abbreviated *De sex tribul.* expanded in the heading; exact independent sermon location remains unverified. John3:13 and19:36 checked against the local KJV. The latter’s future biblical wording is here adapted to Musculus’s printed *non comminuetur*. The transition from Christ alone to the whole Head and members is preserved without dropping the bone metaphor.
+
+[^v-q3-bernard-ascension5]: PA67-IA1. Parallel beginning *Quis docebit nos ascensum salubrem* located in Bernard’s ascension sermons in [PL183](https://upload.wikimedia.org/wikipedia/commons/4/4f/Patrologiae_cursus_completus_183.pdf); exact paragraph concordance remains open. The printed Sermon5 heading is retained. Ephesians4:10 checked against the local KJV and restricted to the printed clause. The correction from guide to seducer and the paradox that the Most High had nowhere higher to ascend are both retained.
+
+[^v-q3-aug-city15-18]: PA67-IA1. Parallel located in [City of God15.18](https://www.newadvent.org/fathers/120115.htm). The interpretations of Abel and Seth are Augustine’s historical name interpretations, not assertions of independently established modern Hebrew etymology. The source’s wording and its ending at the figure of death and risen life are retained. This completes QuestionIII and LocusV.
+
+[^vi-outline]: PA67-IA1. All five outline items retained. The last concerns the several senses and names of “spirit”; it is not restricted editorially to the Holy Spirit’s personal titles. The bottom-page *Spiritus* is a catchword for the next page, not an additional outline item.
