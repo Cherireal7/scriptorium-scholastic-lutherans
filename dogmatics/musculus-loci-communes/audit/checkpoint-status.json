@@ -1,7 +1,7 @@
 {
-  "master_sha256": "71af73e5aa233749b76d93101219e83e698ca481bdf79f8d3842d54ec67fc9b0",
-  "word_count_including_notes_and_anchors": 106719,
-  "footnote_definitions": 464,
+  "master_sha256": "39f4458f1ea4c7a959cbcdb3a21b0b009fa08ec946874b9e01f49341e5cbadab",
+  "word_count_including_notes_and_anchors": 107858,
+  "footnote_definitions": 473,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA66 bottom, LocusV QuestionI heading Quaenam est mysterii resurrectionis et ascensionis Christi filii Dei viventis explicatio and Hilary Trinity10 beginning Fit caro verbum remain untranslated. LocusV outline3 and Scripture catena38 complete."
+    "PA67, LocusV QuestionII heading and response remain untranslated. LocusV QuestionI complete9 extracts9 margins through Cyril John8.15 on PA66-IA1."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

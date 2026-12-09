@@ -4847,7 +4847,65 @@ Let us listen most attentively to other Sibylline verses, which demonstrate Chri
 
 **Hebrews 2.** See the chapter.[^v-catena-boundaries]
 
-<!-- RESUME: PA66 bottom, LocusV QuestionI heading Quaenam est mysterii resurrectionis et ascensionis Christi filii Dei viventis explicatio and Hilary Trinity10 beginning Fit caro verbum remain untranslated. LocusV outline3 and Scripture catena38 complete. -->
+## Question I. What Is the Explanation of the Mystery of the Resurrection and Ascension of Christ, the Son of the Living God?
+
+**Answer.**
+
+### Hilary, On the Trinity, Book 10
+
+*Margin: Of what kind Christ’s descent into flesh is.*
+
+The Word becomes flesh, that is, God becomes man; and he who is man is in heaven, and he who is God is from heaven. He ascends who descends; but he descends without descending; and [he is] who he was, and what he is, he was not.[^v-q1-hilary10]
+
+### Cyprian, Sermon on the Ascension
+
+*Margin: The lowliness of our flesh honoured with the judgment throne.*
+
+Nevertheless, it is manifest that the visible God has received the visible Son at his right hand, and that the lowliness of our flesh has been honoured with the judgment throne.[^v-q1-cyprian-ascension]
+
+### Cyprian, Exposition of the Creed
+
+*Margin: Christ’s body placed at the Father’s right hand.*
+
+But it pleased him that the body which he had assumed as mortal and corruptible, raised from the rock of the sepulchre and made immortal and incorruptible, should now be placed no longer among earthly things, but among heavenly things and at the Father’s right hand.[^v-q1-cyprian-creed1]
+
+### In the Same Place
+
+*Margin: Of what kind Christ’s ascension in the flesh is.*
+
+He therefore ascended into heaven, not where God the Word had not been before, but where the Word made flesh had not previously sat.[^v-q1-cyprian-creed2]
+
+### Augustine, On Matthew, Chapter 55; Against Felician
+
+*Margin: Christ ascended into heaven without leaving the world, and came to us without forsaking heaven.*
+
+Christ lay dead in the sepulchre as regards the flesh, raising the dead in hell, granting life to all in heaven. He ascended into heaven without leaving the world, nor did he come to us forsaking heaven; but at one and the same time he wholly filled the whole.[^v-q1-aug-matt55]
+
+### Augustine, Against Felician
+
+*Margin: Christ wholly in heaven and wholly in hell at one and the same time.*
+
+At one and the same time Christ was wholly in hell and wholly in heaven: there suffering the injury of the flesh, here not relinquishing the glory of the Godhead. Among those below he was the resurrection of the dead, and in heaven the life of the living.[^v-q1-aug-felician]
+
+### Augustine, On John, Tractate 102
+
+*Margin: How Christ went forth from the Father and returned to the Father.*
+
+We certainly believe; nor ought it therefore to seem incredible that, coming thus into the world, he went forth from the Father without forsaking the Father; and thus goes to the Father, having left the world, without forsaking the world. For he went forth from the Father because he is from the Father, and came into the world because he showed to the world his body, which he assumed from the Virgin. He left the world by bodily departure; he proceeded to the Father by the ascension of the man; nor did he forsake the world by the governance of his presence.[^v-q1-aug-john102]
+
+### Augustine, Question 14 to Orosius
+
+*Margin: Why Christ, rising with glorified flesh, was unwilling to appear to his disciples in that glory.*
+
+He certainly rose with glorified flesh, but was unwilling to appear to his disciples in that glory, because they could not perceive such brightness with their eyes. For if, before he died for us and rose again, when he was transfigured on the mountain his disciples could not look upon him, but fell to the ground for fear, how much more could they not look upon him when the Lord’s flesh was glorified?[^v-q1-aug-orosius14]
+
+### Cyril, On John, Book 8, Chapter 15
+
+*Margin: What Christ’s death was like, explained by a similitude.*
+
+Certainly Christ’s death was like a kind of transfer and migration to the lot of a better life, to be assumed through the resurrection, not his utter extinction or cessation. Just as the light of the sun setting in the west, or covered by the body of the moon, is not extinguished, but, withdrawing briefly and for a time, appears conspicuous again without any diminution of itself: so indeed the Sun of righteousness himself, shining with immeasurable radiance, having suffered the failing of this life for a little time, shortly afterwards shone forth again with more distinguished splendour through the glory of the resurrection.[^v-q1-cyril-john8-15]
+
+<!-- RESUME: PA67, LocusV QuestionII heading and response remain untranslated. LocusV QuestionI complete9 extracts9 margins through Cyril John8.15 on PA66-IA1. -->
 
 
 
@@ -5812,3 +5870,21 @@ Let us listen most attentively to other Sibylline verses, which demonstrate Chri
 [^v-catena-peter]: PA66. The printed heading is 1Peter1, while the passage corresponds to 1Peter3:21–22. Its initial *Quo fit, ut bona conscientia respondeat apud Deum* is translated as printed; the preceding baptism clause is absent and is not supplied. The historical chapter label and source order of the ascension and right-hand clauses remain.
 
 [^v-catena-boundaries]: PA65-IA1–PA66. All38 entries, including five reference-only pointers, are retained in printed order. Remaining quotations checked against local KJV: Matthew12:40;Luke24:46;Acts1:9;2:23–24,32;3:15;4:10;10:39–41;13:29–31;Romans6:9;1Corinthians15:3–8;1Thessalonians1:9–10;Ephesians1:20–21;Philippians2:9–11. The two separate Acts2 entries and two John20 entries are not merged. Only the initial clause of Acts13:31 is present; the rest is not imported. Hebrews1 and2 remain reference-only pointers. Outline items I–III are complete.
+
+[^v-q1-hilary10]: PA66. Parallel located in [Hilary, On the Trinity10.54, Latin](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/10). The printed *Fit caro verbum, id est, homo Deus* is read with Word/God as subjects and flesh/man as predicates in the incarnation context. Musculus’s final *et qui erat, et quod est, non erat* lacks the parallel’s initial *Est*; “[he is]” marks that minimal supplement. The paradoxical ascent/descent clauses are retained, not rationalized into a paraphrase.
+
+[^v-q1-cyprian-ascension]: PA66-IA1. Enlarged crop confirms *visibilem Deum*, “visible God,” as well as “visible Son.” A historical quotation of the passage in [Theologia polemica](https://www.e-rara.ch/download/pdf/31178891.pdf) instead reads *invisibilem Deum*. Musculus’s consequential affirmative reading is retained and flagged; exact independent sermon text and definitive authorship remain unverified. It must not be silently corrected as though the scan read “invisible.”
+
+[^v-q1-cyprian-creed1]: PA66-IA1. Parallel located in [Rufinus, Commentary on the Apostles’ Creed29](https://www.newadvent.org/fathers/2711.htm). Musculus’s historical Cyprian attribution remains in the heading; the parallel is transmitted under Rufinus. All stages—assumption, raising, incorruption and placing at the right hand—are retained.
+
+[^v-q1-cyprian-creed2]: PA66-IA1. Parallel in Rufinus, Commentary on the Apostles’ Creed31, at the same linked source. Musculus omits the intervening explanation that the Word was always in heaven and remained in the Father; it has not been imported into this separate extract.
+
+[^v-q1-aug-matt55]: PA66-IA1. Both printed references, *In Matth. cap.55* and *Cont. Faelicia.*, are retained in the heading. Their exact relationship, independent location, and historical attribution remain unresolved. *Totum totus implevit* is rendered closely as “he wholly filled the whole,” preserving the whole-person/whole-realm language without introducing a theological qualification absent from the excerpt.
+
+[^v-q1-aug-felician]: PA66-IA1. Historical Against Felician heading retained; independent section and authorship remain unverified. The source’s repeated “wholly” and simultaneous heaven/hell predicates are retained. No distinction of soul and body has been inserted to resolve the compressed statement about suffering the injury of the flesh.
+
+[^v-q1-aug-john102]: PA66-IA1. Compare [Augustine, Tractate102 on John16:23–28](https://www.newadvent.org/fathers/1701102.htm). The historical reference is consistent with that discourse; full Latin collation remains outstanding. The source’s *hominis ascensione* is translated “by the ascension of the man,” and *praesentiae gubernatione* “by the governance of his presence”; neither is silently substituted with a different parallel expression.
+
+[^v-q1-aug-orosius14]: PA66-IA1. Question14 to Orosius retained; exact independent location and authorship remain unverified. The transfiguration comparison recalls Matthew17:1–6. The source’s claim that the disciples could not behold the glory is retained as its exposition, not presented as a direct Gospel quotation.
+
+[^v-q1-cyril-john8-15]: PA66-IA1. Historical Book8, Chapter15 retained; exact independent commentary section remains unverified. Both sunset and eclipse examples are preserved, with the temporary withdrawal and absence of diminution. The final *deliquium* is rendered “failing,” maintaining the application of the solar comparison to the cessation of this life. This completes QuestionI; no final clause is omitted.
