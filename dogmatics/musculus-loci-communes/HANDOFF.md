@@ -8,7 +8,7 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **07c5a4c**, 2026-12-09; five accumulated commits after2481683 pushed and remote master verified. Covers T53–T57, including completed QuestionIII.
+- Latest verified translation bulk push: **496982c**, 2026-12-09; eight accumulated translation commits after3dd97d2 pushed and remote master verified. Covers T58–T65, through LocusVI QuestionII first11 extracts.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and first11 extracts11 margins of QuestionII translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
 - **Exact next untranslated point: PA70 bottom, LocusVI QuestionII Cyril On John Book2 Chapter2 beginning Omnia enim a seipso absque alicuius doctrina.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
@@ -347,3 +347,7 @@ LocusVI QuestionI complete8 extracts8 margins; QuestionII heading and first3 ext
 ## Tranche T65 — 2026-12-09
 
 Next8 extracts8 margins of QuestionII translated; cumulative11/11. PA70 scan/OCR compared and Ambrose variant/tractate number enlarged. Ambrose1.5.72; John32.5;John74 argument;Trinity15.26.46;Faustus15.4 parallels located. Ambrose solus/solis and ubique/unicuique variants preserved. Questions93 attribution/traditione sense and miracles exact paragraph remain open. Next Cyril Book2 Chapter2 at PA70 bottom untranslated.
+
+### Source coverage and bulk synchronization after T65
+
+At PA70 bottom:146 preceding identifiers passed and most of identifier147 translated, out of554 (26.4 percent conservative source-sequence coverage).407 later identifiers remain, plus the current Cyril extract. This includes blank/duplicate/displaced images; not word-weighted completion. Physical mapping, whole-volume checks and final PDF/DOCX remain outstanding. Origin/master verified at496982c050054c01daa8993dd121f7cf01411cc0 after one bulk push of eight translation commits. Resume Cyril On John2.2 at PA70 bottom.
