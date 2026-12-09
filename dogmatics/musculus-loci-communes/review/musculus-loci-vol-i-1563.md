@@ -4102,7 +4102,43 @@ If Christ were an ordinary man, how would such a disturbance have occurred in th
 
 of the saints. And who did these things? Was it not God? For God was in the flesh; and when he was treated with contempt, creation in a certain manner shared in the indignation.[^iv-q1-cyril-queens4]
 
-<!-- RESUME: PA56-IA1 upper, Locus IIII Question I, Cyril To the Queens In the Same Place beginning Redempti enim sumus, remains untranslated. QuestionI first77 extracts76 margins translated. -->
+### In the Same Place
+
+*Margin: Unless he had been God in the flesh, the death of Mary’s Son would not have been sufficient for the sins of the world.*
+
+For we have been redeemed, Christ giving his own body for us. But if Christ were understood as an ordinary man, how would his body suffice to pay in return for the life of all? But if he was God in the flesh, he who is most worthy would rightly have been sufficient for the redemption of the whole world through his own blood.[^iv-q1-cyril-queens5]
+
+### In the Same Place
+
+*Margin: God died for us in the flesh.*
+
+Christ was called the second Adam; and just as the first Adam brought us down into corruption, so Christ brought us back to life. He died for us not as an ordinary man, lest in him also we should remain dead, but as God in the flesh; and in it he suffered in a human manner, so that, [through his] raising his own temple in a divine manner, we might rise together.[^iv-q1-cyril-queens6]
+
+### In the Same Place
+
+*Margin: The Word made flesh suffered for the life of the world.*
+
+See, I pray, in this place also, that Christ’s death became saving for the world. For he was made a curse for us, bearing the cross and hanging on the tree, that he might undo the sin of the world, and that the blessing of Abraham might come on the Gentiles in Christ Jesus. That is, that the Gentiles might be justified through faith, according to the promise given to Abraham. Since Christ’s death both undid the curse which is in the law and procured for the Gentiles the blessing of Abraham—that is, grace through faith—and [made them] partakers also of the Holy Spirit, is his death understood as that of an ordinary man? Rather, we ought to consider that the Word made flesh suffered in the flesh for the world, and his death became sufficient for the life of the world.[^iv-q1-cyril-queens7]
+
+### In the Same Place
+
+*Margin: God purifies us with his own blood, and not with that of an ordinary man.*
+
+“Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate.” How would the blood of an ordinary man make us holy? But Christ’s blood sanctified us. Therefore he is God, and not merely a man; for he was God in the flesh, purifying us with his own blood.[^iv-q1-cyril-queens8]
+
+### In the Same Place
+
+*Margin: God drove away death by his own death.*
+
+Admittedly, Christ’s death is saving. But if he were not God, how will he alone suffice for this, to be the ransom? Yet he alone, having died for all, suffices, because he is also above all. Therefore he is God, driving death away from the world by the death of his flesh.[^iv-q1-cyril-queens9]
+
+### In the Same Place, Book 2
+
+*Margin: The Word did not avoid even the measure of humiliation.*
+
+For the nature of the Word is unchangeable, not avoiding even the measure of humiliation. For he who endured voluntary self-emptying for our sake is in no way ashamed of the conditions of his own flesh. Therefore he must both be seen conspicuous in the dignities of divinity and, on account of his humanity, not wholly estranged from our lowliness, since the dispensation so requires.[^iv-q1-cyril-queens10]
+
+<!-- RESUME: PA57 top, Locus IIII Question I, Cyril To the Queens Book2 In the Same Place beginning Non factus esset unus pretium pro omnibus, remains untranslated. QuestionI first83 extracts82 margins translated. -->
 
 
 
@@ -4891,3 +4927,15 @@ of the saints. And who did these things? Was it not God? For God was in the fles
 [^iv-q1-cyril-queens3]: PA56. Hebrews9:13–14 supplies the contrast between goats’ blood and the blood of Christ and cleansing from dead works. The source’s extended argument about the blood of a rational animal is not a biblical quotation; it is retained in full. Exact independent patristic section remains open.
 
 [^iv-q1-cyril-queens4]: PA56–PA56-IA1. All the source’s cosmic signs, its historical polemical wording, and the final identification of God in the flesh are retained. Matthew27:45,51–53 provides related Gospel events; the explicit release of the saints’ souls from hell is the printed patristic formulation, not a verbatim statement from Matthew. Exact independent edition location remains unverified.
+
+[^iv-q1-cyril-queens5]: PA56-IA1. *Ad rependendam omnium vitam* is retained as payment for the life of all; the translation does not substitute a different object for the source’s *vitam*. The final compressed *qui dignissimus … merito fuerit* construction is rendered with its implied copula. Exact independent location within Cyril’s work remains unverified.
+
+[^iv-q1-cyril-queens6]: PA56-IA1. The scan reads *ut divino modo resuscitandi templum suum nos simul resurgamus*, an irregular construction. “[Through his]” marks the provisional connection of the raising of his temple with our rising together; the printed *resuscitandi* has not been silently reported as *resuscitando*. Independent collation is still needed. The first/second Adam contrast recalls Romans5 and 1Corinthians15; the wording is the extract’s own, not a verbatim biblical quotation.
+
+[^iv-q1-cyril-queens7]: PA56-IA1. Galatians3:13–14 checked against the local KJV. The excerpt paraphrases and explains the passage; its “in Christ Jesus,” its mention of undoing the world’s sin, and its explanatory statements are retained without expanding them into complete biblical verses. “[Made them]” supplies the missing verbal connection before the printed *et participes etiam sancti spiritus*. Exact independent patristic section remains open.
+
+[^iv-q1-cyril-queens8]: PA56-IA1. The opening quotation is Hebrews13:12, checked against the local KJV. The subsequent argument and the marginal distinction between God’s blood and an ordinary man’s blood are retained. Exact independent patristic section remains open.
+
+[^iv-q1-cyril-queens9]: PA56-IA1. *Pretium* is rendered “ransom” in the context of the preceding redemption argument. The final phrase explicitly says “by the death of his flesh”; the translation preserves that qualification. Exact independent patristic section remains open.
+
+[^iv-q1-cyril-queens10]: PA56-IA1. The new printed Book2 heading is retained. *Exinanitionem* is rendered “self-emptying,” recalling Philippians2:7; it is not a verbatim KJV quotation. “Conditions of his own flesh” renders *propriae carnis rationes*. The opening participial construction is retained with the implied “is.” Exact independent edition and section remain unverified.

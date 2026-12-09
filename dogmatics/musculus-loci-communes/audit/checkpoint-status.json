@@ -1,7 +1,7 @@
 {
-  "master_sha256": "3e14a9e7a168b92df0faabc31e4b707fc43480360d2d8d90460081987dc08d51",
-  "word_count_including_notes_and_anchors": 90079,
-  "footnote_definitions": 376,
+  "master_sha256": "44a2047bee192b708d1a61fc3e89a0f7b501f32eebf9f16933759a517833e792",
+  "word_count_including_notes_and_anchors": 90943,
+  "footnote_definitions": 382,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA56-IA1 upper, Locus IIII Question I, Cyril To the Queens In the Same Place beginning Redempti enim sumus, remains untranslated. QuestionI first77 extracts76 margins translated."
+    "PA57 top, Locus IIII Question I, Cyril To the Queens Book2 In the Same Place beginning Non factus esset unus pretium pro omnibus, remains untranslated. QuestionI first83 extracts82 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
