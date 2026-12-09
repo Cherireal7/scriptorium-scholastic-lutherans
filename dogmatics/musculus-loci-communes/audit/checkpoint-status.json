@@ -1,7 +1,7 @@
 {
-  "master_sha256": "7ff929a51d53813721b74966783e35b40073773c3d093e77807041f57b253d01",
-  "word_count_including_notes_and_anchors": 87295,
-  "footnote_definitions": 360,
+  "master_sha256": "edb11d6ddf537ddef4bf542597f666d3a9943f4b6a9b2e1b4097720a29bae0c4",
+  "word_count_including_notes_and_anchors": 88291,
+  "footnote_definitions": 367,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA55 upper, Locus IIII Question I, Ignatius Martyr Letter2 beginning Vere est autem non opinione crucifixus ipse, remains untranslated. QuestionI first61 extracts60 margins translated."
+    "PA55-IA1 top, Locus IIII Question I, Cyril Trinity5 In the Same Place beginning Laboravit ex itinere, remains untranslated. QuestionI first68 extracts67 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

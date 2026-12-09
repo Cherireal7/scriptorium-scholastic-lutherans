@@ -3980,7 +3980,49 @@ Thus we said that he suffered and rose again, not because God the Word suffered 
 
 us—not because he himself experienced death as far as his own nature is concerned, for it is madness either to think or to say this, but because, as we said, his true flesh tasted death. More in the same place.[^iv-q1-ephesus]
 
-<!-- RESUME: PA55 upper, Locus IIII Question I, Ignatius Martyr Letter2 beginning Vere est autem non opinione crucifixus ipse, remains untranslated. QuestionI first61 extracts60 margins translated. -->
+### Ignatius the Martyr, Letter 2
+
+*Margin: Christ was crucified and died truly, not in appearance.*
+
+He himself was truly crucified, not in appearance, and he himself died, while those who dwelt in heaven, on earth and below looked upon it. In heaven the incorporeal natures looked on. On earth, the Jews and Romans, and all the people who were present at the time when he was crucified. Beneath the earth, the whole multitude of those who came forth from the dead together with the Lord looked on, etc.[^iv-q1-ignatius2a]
+
+### In the Same Place
+
+*Margin: Christ is crucified and dies, etc., truly, not fictitiously or deceptively.*
+
+With the degenerate people of the Jews as accuser and Pilate as governor, he himself, the most august Judge of all, is condemned by a most unrestrained judgment, and truly—not merely in belief, not fictitiously, not deceptively—is crucified, dies, is buried, is brought back from the dead, etc.[^iv-q1-ignatius2b]
+
+### In the Same Place, Letter 7
+
+*Margin: For our sake the Son of God became what he was not.*
+
+Although the Son of God is invisible by nature, he nevertheless became visible in human flesh; and although, as an incorporeal being, he was free from touch and rays, he willed for our sake to be touched and handled in a body. And he who could not suffer, being God, suffered for our sake as man, and wholly assumed our nature.[^iv-q1-ignatius7]
+
+### Cyril, On the Trinity, Book 1
+
+*Margin: Human things are rightly attributed to the Word.*
+
+Let them themselves teach, I pray, what prevents him from being said to eat and sleep and to be unable to walk without toil. For he was wearied by his journey. And, what is more, we must confess that the Word of God dies, needs nourishment, is capable of toil and infirmity, and is subject to death.[^iv-q1-cyril-trinity1]
+
+### Cyril, On the Trinity, Book 4
+
+*Margin: Those who say that the man Jesus, and not God, was given as the price diminish the greatness of the price of redemption.*
+
+Would one not marvel less at the love of God the Father on hearing that the Son, who is part of creation if indeed he was made, was delivered up for the redemption of all creation? But one would marvel more abundantly, and not unjustly, if one knew that the Son had been given as the price of the life of the world, and that the Father had not spared his own offspring, whom he willed to become flesh and to die.[^iv-q1-cyril-trinity4a]
+
+### In the Same Place
+
+*Margin: Christ is not an adequate price of redemption according to his humanity alone.*
+
+I too understand, as I think—and let no one be indignant if with pious boldness I repeat this statement—that Christ would not be an adequate price for redeeming all creation, nor would he suffice duly to redeem the life of the world, even if he laid down his own soul as a price for us, and also his precious blood, unless he were truly the Son, and as God from God, and a creature and part of creation.[^iv-q1-cyril-trinity4b]
+
+### Cyril, On the Trinity, Book 5
+
+*Margin: Thomas touches with his fingers the marks of the nails of the living Son of God.*
+
+He who is impalpable became palpable. Therefore Thomas also, touching the marks of the nails with his hand and fingers, said: “My Lord and my God.” He who is invisible appeared visibly.[^iv-q1-cyril-trinity5]
+
+<!-- RESUME: PA55-IA1 top, Locus IIII Question I, Cyril Trinity5 In the Same Place beginning Laboravit ex itinere, remains untranslated. QuestionI first68 extracts67 margins translated. -->
 
 
 
@@ -4737,3 +4779,17 @@ us—not because he himself experienced death as far as his own nature is concer
 [^iv-q1-cyril-inc28]: PA54-IA1. Printed chapter28 retained; located in Scholia35 in the Latin edition, section37 in the English translation. The scan’s compressed *naturae suae, ut istis omnibus superior, reservasset* is rendered with the marked supplement “[the prerogative]”; the parallel supplies *id naturae suae, uti sit omnibus superior, reservarat*. At the end Musculus stops with *eo quod ipsius est*, whereas the parallel continues *proprium ut pati non possit*. “[Property]” is the minimal marked English supplement; the fuller parallel explains it, but has not been silently inserted. The union/body clause is likewise compressed in Musculus. These syntactical limitations remain disclosed.
 
 [^iv-q1-ephesus]: PA54-IA1–PA55. Located in [Council of Ephesus, SessionI, Cyril’s letter to Nestorius](https://www.newadvent.org/fathers/3810.htm). The passage is Cyril’s letter as read at the council, not a newly attributed conciliar composition; Musculus’s heading is retained. Hebrews2:9 supplies “by the grace of God … tasted death for all” (KJV “for every man”); the Latin excerpt’s plural *pro omnibus* is retained. The pointer *Plura ibidem* is translated, and no further material from the letter is imported.
+
+[^iv-q1-ignatius2a]: PA55. Historical Letter2 retained. Located in the [longer recension of To the Trallians9](https://ccel.org/ccel/ignatius_antioch/epistles_of_ignatius/anf01.v.iv.ix.html). The expanded explanations of the heavenly, earthly and subterranean witnesses belong to that recension; this citation does not establish their authenticity as the historical Ignatius’s wording. Musculus’s final *etc.* is retained, without importing the parallel’s subsequent Matthew27:52 quotation.
+
+[^iv-q1-ignatius2b]: PA55. Located in the [longer recension of To the Trallians10](https://ccel.org/ccel/ignatius_antioch/epistles_of_ignatius/anf01.v.iv.x.html). Musculus’s condensed wording and polemical description of the accusers are retained. *Impotentissimo iudicio* denotes an unrestrained or lawless judgment here, not a judgment lacking force. *Non persuasione* is rendered “not merely in belief.” The intervening scourging and mockery in the parallel are not printed in this extract and have not been imported. The final *etc.* is retained.
+
+[^iv-q1-ignatius7]: PA55. Historical Letter7 retained. The contrast sequence is located in [To Polycarp3, expanded recension](https://catholiclibrary.org/library/view?chunk.id=00000047&docId=Fathers-Synchronized-EN%2FIgnatius_of_Antioch__Epistulae_interpolatae_et_suppositiciae.en.html); the shorter form is also represented in [To Polycarp3](https://www.newadvent.org/fathers/0110.htm). An enlarged crop confirms the difficult printed phrase *ut incorporea tactus, radiis expers esset*. “Free from touch and rays” retains *tactus* and *radiis*; the incomplete *incorporea* construction is provisionally understood as referring to an incorporeal being. The consulted expanded English parallel has “intangible and untouchable as incorporeal,” without rays. An exact Latin-edition comparison remains necessary; no silent substitution has been made.
+
+[^iv-q1-cyril-trinity1]: PA55. Printed Book1 retained; exact independent edition location remains unverified. The journey clause alludes to John4:6, but Musculus’s whole argument is translated as prose rather than expanded into that verse. The attribution of eating, sleeping, toil, nourishment and death is retained in full.
+
+[^iv-q1-cyril-trinity4a]: PA55. Printed Book4 retained; exact independent edition location remains open. The conditional *siquidem esset factus* (“if indeed he was made”) is essential to the argument and is retained. “Offspring” renders *fructui suo*; the allusion to Romans8:32 is not expanded beyond the source wording.
+
+[^iv-q1-cyril-trinity4b]: PA55. An enlarged crop confirms the final words *nisi vere esset filius, et tanquam ex Deo Deus, creaturaque et creaturae pars*. The affirmative “and a creature and part of creation” conflicts with the preceding extract’s argument and this extract’s marginal summary. A missing negation is plausible, but has not been established by independent collation; the anomalous printed wording is retained and explicitly flagged here rather than silently emended. Exact Book4 location and the original reading remain unresolved. “Soul” renders *animam*, preserving the source’s ransom formulation.
+
+[^iv-q1-cyril-trinity5]: PA55. Printed Book5 retained; exact independent edition location remains unverified. John20:28 checked against the local KJV. The claim that Thomas touched the nail marks is the printed patristic account and margin; it is retained without presenting it as a verbatim quotation of John20:27–28.
