@@ -3282,7 +3282,49 @@ Christ, therefore, is the bond of our union with God the Father, naturally unite
 
 Therefore this Christ Jesus, the faithful mediator, just as he joined the substance of God and man in one person by an ineffable mystery, so also in the reconciliation itself, employing the counsel of the Most High, did not desert the equity of his middle position, rendering to each what was due: honour to God, compassion to man.[^iii-q5-bernard]
 
-<!-- RESUME: PA43-IA1 bottom, Locus III Question V, Fulgentius Book1 To King Thrasamund beginning Idem Deus totam in se suscepit naturam hominis, remains untranslated. Question V first12 extracts12 margins translated. -->
+<!-- source: BNBBAAAAcAAJ, PA43-IA1 bottom -->
+
+### Fulgentius, To King Thrasamund, Book 1
+
+The same, being God, assumed into himself the whole nature of man, and the same, being man,
+
+<!-- source: BNBBAAAAcAAJ, PA44; extract continues -->
+
+has in himself the whole substance of deity.
+
+*Margin: God assumed into himself the whole nature of man, and man has in himself the whole substance of deity.*
+
+For because man was separated from God through sin, such a person of mediator had to intervene between God in his wrath and man in his sin as would have in himself whole and true God, born of God, to render God propitious to man; and would contain in himself whole and true man, born of man, to reconcile man to God. And thus from both and in both Christ would be one, so that the fullness of deity would not consume the man assumed, but advance him, and the fullness of humanity would neither diminish the immeasurable deity nor change the impassible deity.[^iii-q5-fulgentius-thrasamund]
+
+### Fulgentius, To Donatus
+
+*Margin: Christ would not be true mediator unless he were true God and true man.*
+
+For Christ, just as according to his true divinity he is God the Creator of men, so according to his true flesh is mediator between God and men. For he would in no wise be mediator if he did not have either the nature of divinity with the Father or the common substance of flesh and soul with men. But the man Christ Jesus is true mediator between God and men in this: he both naturally had from the Father the form of God, through which he might save, and received from the Virgin the form of a servant, which he might save in us. But man would never receive the grace of salvation from God if the communion of divine and human nature did not remain in the one person of Christ: he is one, in whom there is a twofold, inseparable and indivisible nature, one person from either nature. For faith, just as it truly proclaims two natures in Christ, so altogether denies two persons in him.[^iii-q5-fulgentius-donatus]
+
+## Question VI. Is Christ’s Flesh, or His True Humanity Assumed by the Divinity and United to the Deity, to Be Adored?
+
+**Answer.**
+
+### Augustine, Sermon of the Lord
+
+*Margin: Whether Christ’s flesh, or the true humanity in Christ, is to be adored.*
+
+Why is it that you adore his flesh, which you do not deny to be a creature, together with his divinity, and serve it no less than his divinity? I adore the Lord’s flesh, indeed the perfect humanity in Christ, for this reason: because it has been assumed by the divinity and united to the deity; and I confess that there are not one and another, but one and the same God and man, the Son of God. Finally, if you separate the man from God, I never believe in him or serve him. Just as, if someone finds the royal purple or diadem lying on the ground, will he attempt to adore them? But when the king is clothed with them, anyone who scorns to adore them with the king incurs the danger of death. So, if anyone scorns to adore the humanity in Christ the Lord, not alone or bare, but united to the divinity—namely, one true Son of God and true man—he will die eternally.[^iii-q6-augustine]
+
+### John of Damascus
+
+Christ’s natures are two, differing in principle and manner, but united according to hypostasis. Therefore there is one Christ, perfect God
+
+<!-- source: BNBBAAAAcAAJ, PA44-IA1; extract continues -->
+
+and perfect man, whom we adore with the Father and the Spirit in one adoration, together with his undefiled flesh.
+
+*Margin: Christ, with his undefiled flesh, is to be adored with the Father and the Spirit in one adoration.*
+
+We do not say that the flesh is not to be adored; for it is adored in the one hypostasis of the Word, which hypostasis was begotten, without our offering veneration to a creature. Therefore we do not adore the flesh as bare flesh, but as united to the deity, into one hypostasis of God the Word, the two natures being introduced. I adore both natures of Christ my God because of the deity united to the flesh. For I do not add a fourth person to the Trinity, but confess one person of the Word and his flesh.[^iii-q6-damascene]
+
+<!-- RESUME: PA44-IA1 upper-middle, Locus III Question VI, Cyril Against Julian Book6 beginning Porro nos vir eximie dicimus, remains untranslated. Question V complete14 extracts14 margins; Question VI first2 extracts2 margins translated. -->
 
 
 
@@ -3853,3 +3895,12 @@ Therefore this Christ Jesus, the faithful mediator, just as he joined the substa
 [^iii-q5-cyril]: PA43-IA1. The enlarged heading reads Book11 chapter27, not the defective OCR’s chapter17. The complete descent/ascent argument and the bodily/substantial reception wording are retained. Exact historical chapter mapping and Latin intermediary remain unresolved.
 
 [^iii-q5-bernard]: PA43-IA1. A magnified diagnostic crop confirms the printed Sermon3 heading. Both sides of the final allocation, honour to God and compassion to man, are retained. Exact external sermon identification remains open; “middle position” renders the printed *mediam* without dropping it.
+
+
+[^iii-q5-fulgentius-thrasamund]: PA43-IA1–PA44. Located in [Fulgentius, To Thrasamund1.15](https://la.wikisource.org/wiki/Libri_ad_Trasimundum). The entire printed selection is retained, including *proveheret*, “advance,” rather than a substituted “protect.” The fuller source’s continuation after “deity” is not printed by Musculus and has not been imported. Minor word-order and inflection differences remain; this identifies the passage, not the exact 1563 intermediary.
+
+[^iii-q5-fulgentius-donatus]: PA44. Located in [Fulgentius, Letters, To Donatus, chapters16–17, sections25–26](https://la.wikisource.org/wiki/Epistolae_%28Fulgentius_Ruspensis%29). Musculus joins selected clauses from these sections, omitting intervening discussion; the translation preserves his selection without restoring that additional material. A diagnostic crop confirms the source’s indivisibility term *inconscissibilisque*, retained as “and indivisible”; the parallel reads *inconfusibilisque*, “unconfused.” Musculus also has *ex utriusque natura*, where the parallel has *et utriusque naturae*. These variants are not silently harmonized.
+
+[^iii-q6-augustine]: PA44. The abbreviated heading is *August. Serm. Domi.*, provisionally rendered “Augustine, Sermon of the Lord.” The extract is found in [Peter Lombard, Sentences3, distinction9](https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli3.html), whose introductory citation associates it with “Let not your heart be troubled.” This supplies a Latin parallel but does not authenticate the Augustinian attribution or establish the direct edition used by Musculus. The opening objection and full royal-purple/diadem analogy are preserved. Musculus’s added “on the ground” and connective differences remain.
+
+[^iii-q6-damascene]: PA44–PA44-IA1. Located in [John of Damascus, Orthodox Faith3.8](https://www.newadvent.org/fathers/33043.htm), with a close Latin parallel in Lombard, Sentences3, distinction9, linked above. The printed “which hypostasis was begotten” is also present in Lombard’s Latin, whereas the English Damascene parallel explains the hypostasis as having become the flesh’s hypostasis; the former is retained, not silently replaced. Musculus’s *inductis* differs from Lombard’s *reductis*, and his *carnis* from *carni*; the latter is understood as the deity’s union to flesh, with this grammatical difficulty disclosed. The coal/fire comparison in the fuller parallel is not printed here and is not imported.

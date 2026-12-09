@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–IIII complete, and the first12 extracts of QuestionV through Bernard Annunciation Sermon3 on PA43-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA43-IA1 bottom, Locus III Question V, Fulgentius Book1 To King Thrasamund, “Idem Deus totam in se suscepit naturam hominis.”** QuestionV first12 extracts12 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–V complete, and the first2 extracts of QuestionVI through John of Damascus on PA44-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA44-IA1 upper-middle, Locus III Question VI, Cyril Against Julian Book6, “Porro nos vir eximie dicimus.”** QuestionV complete with14 extracts14 margins; QuestionVI first2 extracts2 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -194,3 +194,7 @@ QuestionIIII completed with15 additional extracts15 margins (21/21 total), PA41-
 ## Tranche T29 — 2026-12-09
 
 QuestionV first12 extracts12 margins complete, PA42-IA1 heading through Bernard Annunciation Sermon3 on PA43-IA1. Three enlarged scans compared; OCR on PA43 and verso severely incomplete, so direct visual reading governed. Hilary Trinity9.3, Chrysostom First Timothy Homily7, Augustine Psalm85 opening and Confessions10.42.67 located; anonymous Augustine conception sequence also located in Lombard. Psalm134 English parallel is abridged and not full external verification. Cyril heading confirmed chapter27; Bernard numeral3 confirmed by crop. Next Fulgentius To King Thrasamund1 untranslated. Local commits retained for later bulk push.
+
+## Tranche T30 — 2026-12-09
+
+Completed QuestionV with both Fulgentius extracts (14 extracts14 margins total) and began QuestionVI with Augustine and John of Damascus (2 extracts2 margins), PA43-IA1 bottom through PA44-IA1 upper. Enlarged scans compared throughout. Fulgentius Thrasamund1.15 and To Donatus16–17 located in Latin; significant wording variants retained and disclosed. Adoration passages located in Lombard3 d9 and Damascene Orthodox Faith3.8; begotten-hypostasis wording has a Latin parallel, not silently replaced by the different English interpretation. Next Cyril Against Julian6 remains untranslated. Mechanical checks are not a whole-volume fidelity certification. Local commits only, awaiting a later bulk push.

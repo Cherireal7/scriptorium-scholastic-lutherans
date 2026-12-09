@@ -1,7 +1,7 @@
 {
-  "master_sha256": "a613d142240de04fda6b607188b28914233d0b9a6e9fad26f31d06f736a39466",
-  "word_count_including_notes_and_anchors": 68342,
-  "footnote_definitions": 273,
+  "master_sha256": "b758b626726ae32b7deb51de20760a4650eb89eb11f7694c708cc4d271e9160d",
+  "word_count_including_notes_and_anchors": 69369,
+  "footnote_definitions": 277,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA43-IA1 bottom, Locus III Question V, Fulgentius Book1 To King Thrasamund beginning Idem Deus totam in se suscepit naturam hominis, remains untranslated. Question V first12 extracts12 margins translated."
+    "PA44-IA1 upper-middle, Locus III Question VI, Cyril Against Julian Book6 beginning Porro nos vir eximie dicimus, remains untranslated. Question V complete14 extracts14 margins; Question VI first2 extracts2 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
