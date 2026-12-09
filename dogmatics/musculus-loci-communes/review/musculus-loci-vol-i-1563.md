@@ -4170,7 +4170,43 @@ For he who knew no death descended with us into death through the flesh, so that
 
 Moreover, he who was crucified was also called the Lord of glory. How, then, does anyone hesitate to call the blessed Virgin the Mother of God? Worship Christ as one, and do not divide him into two after the union. Then the mad Jew will laugh in vain; then he will truly be guilty of the Lord’s death, and will be found to have sinned not against one who is of our condition, but against God himself, the Saviour of all.[^iv-q1-cyril-letter1c]
 
-<!-- RESUME: PA57-IA1 top, Locus IIII Question I, Cyril Volume4 Letter10 beginning Confitemur autem, remains untranslated. QuestionI first88 extracts87 margins translated. -->
+<!-- source: BNBBAAAAcAAJ, PA57-IA1 -->
+
+### Cyril, Volume 4, Letter 10
+
+*Margin: How God is said to have suffered.*
+
+But we confess that the very same one who is the Son begotten of God the Father and the only-begotten God, although impassible according to his own nature, nevertheless suffered for us in the flesh according to the Scriptures; and, himself impassible, appropriated to himself the sufferings of his own flesh in the crucified body, and by the grace of God tasted death for all, his own body having been given to it, although according to his own nature he himself is Life and Resurrection.[^iv-q1-cyril-letter10a]
+
+### In the Same Place
+
+*Margin: Let him be anathema who confesses that the Word did not suffer in the flesh.*
+
+If anyone does not confess that the Word of God suffered in the flesh, was crucified in the flesh, and tasted death in the flesh, having become the firstborn from the dead, since he is both Life and life-giving as God, let him be anathema.[^iv-q1-cyril-letter10b]
+
+### Cyril, Homily 1
+
+*Margin: How God is said to have been conceived, born, to have suffered, and to have died.*
+
+Therefore the virginal conception was God’s; that birth was God’s; that likeness is God’s, in which for us and for our sake he became like us in all things according to the dispensation. The suffering was God’s; the preaching in prison and darkness after death was God’s; the resurrection was God’s; the taking up was God’s. He who cannot be contained gave himself for our sake to this: that he should be contained in the Virgin’s womb, together with his flesh which he assumed from her. He who cannot be contained was contained in flesh. He who is unchangeable put on the form of man. He who is impassible suffered willingly in his flesh for our sake and on our behalf. He who cannot be separated from God the Father was seen upon earth, as it is written, and lived among men. He who cannot be touched was pierced by the wicked with a spear. He who is impassible willingly endured the cross for our sake. That immortal Light gave himself to death, even the death of the cross.[^iv-q1-cyril-homily1a]
+
+### In the Same Place
+
+*Margin: How God is said to have suffered and died on the cross.*
+
+Again you say: How did God the Word, the Creator of all, intangible, invisible, unchangeable, and admitting no circumscription, suffer the cross and death on a lowly tree? I answer: We say that the Word of God suffered death and the cross in his own flesh, so that he might free us from death and corruption. For he laid down his own soul for us, not one alien or foreign to the Word. For an ineffable union has taken place. For he himself said: “I have power to lay down my soul, and I have power to take it again.” It belongs to this soul to be in anguish, to endure sorrow, to depart from the body, just as it belongs to the flesh to toil, to be crucified, to rise again, and to receive a place in heaven. Nevertheless, all these things are said to be God’s, and are his; for both the soul and the body are God’s.[^iv-q1-cyril-homily1b]
+
+### Cyril, Homily 8
+
+“No man hath ascended up to heaven, but he that came down from heaven, even the Son of man which is in heaven.” You see that he gave to his humanity the things that are more divine.
+
+<!-- source: BNBBAAAAcAAJ, PA58; extract continues -->
+
+*Margin: How certain expressions concerning humiliation are to be understood.*
+
+But when you see him hungry, thirsty, toiling, sweating, handed over to Pilate, dragged by the officers, led about, in anguish, praying, “Eli, Eli,” and again, “Father, if it be possible, let this cup pass from me”; when you see him hanging on the cross, when you see the nails in his hands and feet and his side pierced: then consider that God the Word indeed remained free from suffering, but appropriated to himself all these things done to his own body. But to show that he was not absent from his own temple even at the time of the suffering, when the Jews were undertaking these things against the Lord, he, as God, extinguished the sun’s rays, poured darkness over the world, tore the veil of the temple, split the rocks, and raised the dead. He did all these things for this reason: that you might know that he was present with the one suffering and indeed appropriated the sufferings to himself, while he himself, impassible, did all these things.[^iv-q1-cyril-homily8]
+
+<!-- RESUME: PA58 middle, Locus IIII Question I, Cyril Declaration11 beginning Impassibile quidem et immortale est, remains untranslated. QuestionI first93 extracts92 margins translated. -->
 
 
 
@@ -4981,3 +5017,13 @@ Moreover, he who was crucified was also called the Lord of glory. How, then, doe
 [^iv-q1-cyril-letter1b]: PA57. The “body of Life” renders the printed *corpus illud vitae*, referring back to the identification of the Word as Life. The descent, despoiling of hell, acquisition of incorruption and punishment of death are all retained. The exact independent location of this “In the Same Place” passage remains unverified.
 
 [^iv-q1-cyril-letter1c]: PA57. “The Lord of glory” recalls 1Corinthians2:8, checked against the local KJV. *Deiparam* is translated “Mother of God”; *post unionem* is explicitly “after the union.” The extract’s historical anti-Jewish polemic is preserved as source text, not adopted as an editorial judgment. Exact independent letter/section remains unverified.
+
+[^iv-q1-cyril-letter10a]: PA57-IA1. The historical “Volume4, Letter10” corresponds here to the passage beginning “We also confess” in Cyril’s Third Letter to Nestorius; compare the [letter text](https://www.liturgies.net/saints/cyrilalexandria/nestorius3.htm). The excerpt ends before the letter’s further account of the resurrection, which is not supplied from the parallel. Hebrews2:9 checked against the local KJV; the printed *pro omnibus* is retained as “for all.” “His own body having been given to it” renders *proprio illi dato corpore*, with “it” referring to death.
+
+[^iv-q1-cyril-letter10b]: PA57-IA1. This is the twelfth anathema appended to Cyril’s Third Letter to Nestorius; compare the [letter and anathemas](https://purifyapp.net/councils/ephesus/the-third-letter-of-cyril). The margin places *non* within the clause about suffering (*qui verbum non carne passum confitetur*); the body instead says *Si quis non confitetur*. Both formulations are preserved rather than mechanically made identical.
+
+[^iv-q1-cyril-homily1a]: PA57-IA1. Printed Homily1 retained; exact independent location and attribution remain unverified. *Incomprehensibilis … comprehenderetur … comprehensus* is rendered consistently in the spatial sense “cannot be contained … contained,” following the womb/flesh contrast. The account of preaching in prison after death recalls 1Peter3:19; “seen upon earth … among men” corresponds to Baruch3:38 in the Latin tradition; the final phrase recalls Philippians2:8. These allusions do not authorize adding absent biblical wording.
+
+[^iv-q1-cyril-homily1b]: PA57-IA1. John10:18 checked against the local KJV. The source explicitly supplies *animam meam*, where the KJV says “it”; “my soul” is retained because the following sentences distinguish the soul’s experiences from those of the flesh. *Coelestem sustinere locationem* is rendered “receive a place in heaven.” Exact independent Homily1 location remains open.
+
+[^iv-q1-cyril-homily8]: PA57-IA1–PA58. The broken word *humanitati* is joined across the page boundary. John3:13, Matthew26:39 and27:46 checked against the local KJV; the source’s shortened “Eli, Eli” is not expanded, and its “Father” is retained without adding “O my.” The list of physical experiences and cosmic signs is preserved. *Eum patienti adfuisse* is explicitly “he was present with the one suffering,” without rewriting its construction to smooth the theological expression. Exact independent Homily8 location remains unverified.

@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first88 QuestionI extracts through Cyril Volume4 Letter1 Dictus est on PA57. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA57-IA1 top, Locus IIII Question I, Cyril Volume4 Letter10, “Confitemur autem.”** QuestionI first88 extracts87 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first93 QuestionI extracts through Cyril Homily8 on PA58 upper. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA58 middle, Cyril Declaration11, Impassibile quidem et immortale est.** QuestionI first93 extracts92 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -270,3 +270,7 @@ Next6 extracts6 margins translated: Cyril To the Queens Redempti through Book2 I
 ## Tranche T48 — 2026-12-09
 
 Next5 extracts5 margins translated: two further To the Queens Book2 extracts and three Volume4 Letter1 extracts. QI88/87 total. PA57 enlarged scan compared against fragmentary raw OCR. Romans6:3;Hebrews12:2;1Corinthians2:8 checked against local KJV. Historical letter numbering retained; exact independent Cyril locations remain unverified after targeted searches. Next PA57-IA1 Confitemur autem untranslated. At checkpoint121 of554 source images passed;433 images remain including the next image (approximately21.8 percent source-sequence coverage; blanks/duplicates included). Whole-volume review and final exports remain incomplete. Local checkpoint; last bulk push00b2383.
+
+## Tranche T49 — 2026-12-09
+
+Next5 extracts5 margins translated: Letter10 twice; Homily1 twice; Homily8 across page break. QI93/92 total. PA57-IA1 and PA58 upper enlarged scans/OCR compared. Third Letter to Nestorius and anathema12 parallels located; historical numbering retained. KJV quotation boundaries checked; soul/life wording and margin negation recorded. Homily locations unresolved. Next Declaration11 untranslated. Local checkpoint; last bulk push00b2383.

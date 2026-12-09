@@ -1,7 +1,7 @@
 {
-  "master_sha256": "6e4e390da6634f056d1e23a1dfc1209302d5069bbdfcba552f5eae06fecafbef",
-  "word_count_including_notes_and_anchors": 91780,
-  "footnote_definitions": 387,
+  "master_sha256": "7287c6b000ba63b00dc6f8906799edfb9f66635bbfc48880b6fba02e9c36542b",
+  "word_count_including_notes_and_anchors": 92882,
+  "footnote_definitions": 392,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA57-IA1 top, Locus IIII Question I, Cyril Volume4 Letter10 beginning Confitemur autem, remains untranslated. QuestionI first88 extracts87 margins translated."
+    "PA58 middle, Locus IIII Question I, Cyril Declaration11 beginning Impassibile quidem et immortale est, remains untranslated. QuestionI first93 extracts92 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
