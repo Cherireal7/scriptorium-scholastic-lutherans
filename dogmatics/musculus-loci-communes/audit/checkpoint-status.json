@@ -1,7 +1,7 @@
 {
-  "master_sha256": "635d4af3e0cc834afa76ef53b0d63fe04acfdbf77a521fc4aeb64167f68a540a",
-  "word_count_including_notes_and_anchors": 124351,
-  "footnote_definitions": 563,
+  "master_sha256": "7aaa783c6a5a6a733250339e51bc72559fa8eaeed1b17ac5e7d049cfe6be6316",
+  "word_count_including_notes_and_anchors": 126088,
+  "footnote_definitions": 569,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA76 lower, LocusVII QuestionIII heading Credendumne Deum adhuc hodie creare and Chrysostom On Genesis Homily4 beginning Quando igitur sublevas oculos remain untranslated. QuestionI complete12 extracts12 margins; QuestionII complete4 extracts4 margins. Basil gap PA70-IA1/PA71 remains unresolved."
+    "PA77 lower, LocusVII QuestionIIII heading Suntne omnia ad utilitatem hominis and Chrysostom On Genesis Homily9 beginning Tu autem charissime et inde misericordiam Dei ineffabilem considera remain untranslated and continue PA77-IA1. QuestionIII complete8 extracts8 margins. Basil gap PA70-IA1/PA71 remains unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

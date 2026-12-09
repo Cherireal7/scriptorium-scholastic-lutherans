@@ -5607,7 +5607,71 @@ He who asks why God willed to make the world asks for the cause of God’s will.
 
 God’s will is the first and highest cause of all forms and movements. For nothing happens which does not proceed from the inward and intelligible court of the supreme Ruler. Therefore the vanity of philosophers was pleased to attribute these things also to other causes, since they could not at all see the cause higher than all the others, that is, God’s will.[^vii-q2-trinity]
 
-<!-- RESUME: PA76 lower, LocusVII QuestionIII heading Credendumne Deum adhuc hodie creare and Chrysostom On Genesis Homily4 beginning Quando igitur sublevas oculos remain untranslated. QuestionI complete12 extracts12 margins; QuestionII complete4 extracts4 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
+## Question III. Must We Believe That God Still Creates Today and Governs Created Things, and Therefore That from Every Creature We Must Return to the Creator and Glorify Him Alone in All His Works? Romans 1, etc.
+
+**Answer.**
+
+### Chrysostom, On Genesis, Homily 4
+
+*Margin: The Creator is known from the beauty of creatures.*
+
+When, therefore, you lift up your eyes and contemplate the beauty, greatness, and usefulness of heaven, then ascend from it to the Maker, as a certain wise man also said: “From the greatness and beauty of creatures the Founder of the universe is fittingly considered.” And see how great your Lord’s power is, even from the formation of these elements.[^vii-q3-homily4]
+
+### In the Same Place, Homily 5
+
+*Margin: The yield of fruits is to be attributed neither to the sun, nor to the stars, nor to other things, but to God alone.*
+
+Here observe, beloved, how all things upon the earth were made by the Lord’s word. For there was no man to work, no plough, no cooperation of oxen, no other such labour; it heard only the command and immediately did what had been said. From this we learn that even now neither the care nor the labour of farmers nor the other hardships
+
+<!-- Source: PA76-IA1 -->
+
+of cultivating fields grant us the yield of fruits, but, before all these things, the word of God which was addressed to the earth at the beginning. Indeed, reproving also men’s future ingratitude, divine Scripture, as it carefully relates all things, also tells us the order of events, to restrain the trifling and ravings of those who devise the vanities of their own inventions and dare to say that the sun’s cooperation is necessary for the yield of fruits. There are also others who try to attribute these things to certain stars.
+
+Therefore the Holy Spirit teaches us that before the formation of these elements the earth, obeying God’s word and command, brought forth all seeds, needing no other thing to cooperate. For in place of all things that word of God was amply sufficient for it, which said, “Let the earth bring forth grass.” Therefore let us follow in the footsteps of divine Scripture and not tolerate those who recklessly babble whatever they please.[^vii-q3-homily5]
+
+### In the Same Place
+
+*Margin: The earth bears fruit not through men’s care, nor beasts’ assistance, nor favourable weather, but at the Lord’s will and command.*
+
+Even if men work the earth, use the assistance of beasts, take great care of the earth, and the weather is very favourable and all other things concur, unless the Lord’s will accompanies them, all the other things would be done fruitlessly and in vain. All the labour and toil would accomplish nothing unless the Lord’s hand helped from above and gave completion to the things being done.
+
+### In the Same Place, Homily 6
+
+*Margin: It is beautifully explained that the fruits of the earth come forth not from the sun’s operation, but from God’s command.*
+
+Therefore divine Scripture also, foreseeing the slothful who are prone to error, teaches us that this element was founded after the third day, after the earth had brought forth seeds of every kind and received its adornment, so that no one might thereafter say that the earth’s produce cannot reach completion without the sun’s cooperation. Therefore it shows you that all things were completed before the sun was formed, so that you may attribute the yield of fruits not to the sun, but to God, the Maker of all, who said at the beginning, “Let the earth bring forth grass.”
+
+But if they say that the sun also contributes something to the ripening of fruits, I do not contradict them. For just as, if they say of the farmer that he cooperates with the earth, I do not on that account attribute everything to the farmer, even if he performs his task six hundred times. For unless he who by his command at the beginning made the earth fit to produce fruits also willed to move it to this, nothing would be accomplished by these labours. Likewise I say that even if the operation of sun and moon and favourable weather concur with the husbandman’s labour, even so they will accomplish nothing unless the Lord’s right hand helps from above. When, therefore, this mighty hand wills it, even the elements contribute very much.[^vii-q3-homily6]
+
+### In the Same Place
+
+*Margin: We must ascend from the contemplation of creatures to the Creator, and not stop at creatures.*
+
+What do you say, O man? When you see heaven and admire its beauty, the variety of the stars, and the excellence of its brightness, do not stop there, but stretch your mind toward the Maker himself. The sun’s light astonishes you, and you admire its manifold usefulness; and because you see its rays illuminating your eyes, you esteem the beauty of the element.
+
+<!-- Source: PA77 -->
+
+But do not stop here either. For if the thing made is so admirable and beyond everyone’s conception and understanding, how great is he who brought it forth by his word and command alone? Consider the same thing with yourself concerning the earth: when you see it adorned with flowers and covered everywhere as with a garment by the varied growth of plants, do not attribute what springs from it to the earth’s power, nor to the cooperation of the sun or moon. Rather, consider earnestly that before their creation he merely said, “Let the earth bring forth grass,” and immediately the whole face of the earth was made beautiful. If we turned these things over in our minds each day, we ourselves would be thankful and would give glory to the Lord as was fitting—indeed, as far as our strength allowed.
+
+### In the Same Place, Homily 12
+
+*Margin: The yield of fruits is not to be attributed to the earth, the sun, or men’s labour.*
+
+Teaching us also about rains, Scripture adds again, “For God had not rained upon the earth,” that is, rains were not yet being brought down from above. Finally, it shows that it did not need man’s labour either, “for there was no man to till the earth,” as though crying out and saying to all posterity: Hear these things and learn how all the earth’s produce was brought forth at the beginning. Do not attribute everything to the diligence of those who cultivate the earth, nor ascribe to them this power of germination, but to the mandate and command which it heard from its Creator. All these things are done so that we may know that the earth does not need the cooperation of other elements to bring forth its seeds, but is content with the Creator’s command.[^vii-q3-homily12]
+
+### Augustine, On the Wonders of Scripture, Book 1, Chapter 1
+
+*Margin: God was then Creator and is now Governor, never departing from the rule of governance.*
+
+On the seventh day he completes the natures of creation, which even now he does not cease to govern. And on the seventh day he rested from the work of creation, he who never ceases from the rule of governance. Therefore God is to be understood as then Creator and now Governor. Thus, even if we see something new arise in creatures, God is to be thought not to create a new nature there, but to govern one created long ago. Yet he who founded creation is powerful in governing it, so that he seems as it were to create a new nature when he brings forth from nature’s hidden recesses what lay concealed within it.[^vii-q3-wonders]
+
+### Augustine, On John, Tractate 2, Chapter 1
+
+*Margin: God, pervading the world, makes and governs all things by the presence of his majesty.*
+
+God, pervading the world, fashions it; present everywhere, he fashions it and does not withdraw anywhere. He does not, as it were, handle from outside the mass which he fashions. By the presence of his majesty he does what he does; by his presence he governs what he has made.[^vii-q3-john]
+
+<!-- RESUME: PA77 lower, LocusVII QuestionIIII heading Suntne omnia ad utilitatem hominis and Chrysostom On Genesis Homily9 beginning Tu autem charissime et inde misericordiam Dei ineffabilem considera remain untranslated and continue PA77-IA1. QuestionIII complete8 extracts8 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -6766,3 +6830,14 @@ God’s will is the first and highest cause of all forms and movements. For noth
 [^vii-q2-questions]: Located at Augustine, *Eighty-Three Different Questions* 28, https://www.augustinus.it/latino/ottantatre_questioni/ottantatre_questioni_libro.htm . The independent text distinguishes “every cause is efficient” and “every efficient agent is greater than what is effected”; Musculus combines these into *omnis autem causa efficiens maior est eo quod efficitur*. The combined wording is retained without restoring the omitted separate proposition.
 
 [^vii-q2-trinity]: The extract is drawn from *On the Trinity*, Book 3; compare https://www.augustinus.it/latino/trinita/trinita_03_libro.htm . It brings together the assertion of divine will as first cause, the inward court image, and the criticism of philosophers. “Also to other causes” preserves *etiam aliis causis*; it has not been silently replaced by “chance causes.” The opening parallels 3.3.9 and the final sentence returns to 3.2.7; Musculus omits the intervening material and the qualifications about true proximate causes and false causes. His opening also omits “bodily” before “forms,” and the court sentence compresses “commanded or permitted” into “proceed.” These excerpted and compressed readings are retained. Question II contains four extracts and four marginal notes, all retained.
+[^vii-q3-homily4]: The quotation corresponds to Wisdom 13:5. The Latin speaks of the Founder of the universe being “fittingly considered” from creatures’ greatness and beauty; it is translated as printed rather than replaced with a different English biblical rendering. The historical Chrysostom homily numbering is retained; exact independent collation remains open.
+
+[^vii-q3-homily5]: Genesis 1:11 supplies the repeated command. The quotation ends at “grass”; the rest of the verse has not been supplied. The repeated argument about vegetation preceding the luminaries (Genesis 1:11–19) is retained in each separate extract, including the following marginal notes. The physical page boundary PA76/PA76-IA1 is continuous.
+
+[^vii-q3-homily6]: *Sexcenties*, literally “six hundred times,” is an emphatic expression and is retained. The passage explicitly acknowledges the sun’s contribution to ripening and the elements’ contribution when God wills it; these qualifications are preserved alongside the stronger claims in the preceding excerpt. “This element” refers to the sun in the argument. Exact independent collation of this historical Homily 6 reference remains open.
+
+[^vii-q3-homily12]: Genesis 2:5. The printed quotation says “God” where the KJV says “the LORD God”; the wording and excerpt boundaries are retained. The heading reads Homily 12. This entry and the five preceding Chrysostom entries retain six distinct extracts and six marginal notes; none has been merged merely because its argument repeats.
+
+[^vii-q3-wonders]: The scan explicitly reads *In die septimo … perficit*, “On the seventh day he completes,” in the opening sentence. The independent text reads *In die enim sexto … perfecit*, “For on the sixth day he completed”; the following sentence in both places concerns rest on the seventh day. Musculus’s printed reading is retained and the discrepancy disclosed. Compare *De mirabilibus sacrae Scripturae* 1.1, https://la.wikisource.org/wiki/De_mirabilibus_sacrae_Scripturae . The concluding phrase is read as *abditis naturae sinibus*, “nature’s hidden recesses,” consistent with the parallel’s *ab abditis naturae sinibus*. The historical Augustine attribution remains as printed; see the earlier note concerning this pseudo-Augustinian work.
+
+[^vii-q3-john]: Located and compared at Augustine, *Tractates on John* 2.10, https://www.augustinus.it/latino/commento_vsg/omelia_002_testo.htm . “Chapter 1” in the source heading corresponds to the Gospel chapter under discussion; the sentence comments on John 1:10. *Mundo infusus* is rendered “pervading the world,” retaining the contrast with a craftsman who works from outside his material. Question III is complete with eight extracts and eight marginal notes; this does not certify independent collation of every Chrysostom reference.
