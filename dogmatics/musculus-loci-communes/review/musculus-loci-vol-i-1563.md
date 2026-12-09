@@ -2996,7 +2996,105 @@ If anyone divides the substances in the one Christ after the unity, joining them
 
 That, of the three persons, the person of the Son alone assumed man for the liberation of the human race: see the beautiful passages in the eleventh Council of Toledo. Their beginning is this: “Of these three persons, the person of the Son alone,” and so forth.[^iii-q3-ephesus-toledo]
 
-<!-- RESUME: PA40 lower, Locus III Question III, Ignatius Martyr Letter2 beginning Nulli pateant aures vestrae, remains untranslated. -->
+<!-- source: BNBBAAAAcAAJ, PA40 lower -->
+
+### Ignatius Martyr, Letter 2
+
+*Margin: Christ truly has his nature both from God and from the Virgin.*
+
+Let your ears be open to no one who brings anything alien to and unworthy of Christ Jesus, the Son of God, made of the seed of David, of Mary. For he truly has his nature both from God and from the Virgin, though not in the same manner, since God and man are different; but he has a body distinctly assumed, according to that saying: this Word was made flesh and established his dwelling among us, and so forth.[^iii-q3-ignatius]
+
+### In the Same Place
+
+*Margin: Christ, being God, formed for himself a true body from the Virgin’s seed alone, without male seed.*
+
+Therefore Mary bore a true body, which was, as it were, the dwelling of the divine nature; and that God, the Word, was truly born, clothed, namely, in such a body from the Virgin as would share with us all those things which are proper
+
+<!-- source: BNBBAAAAcAAJ, PA40-IA1; extract continues -->
+
+to the human body. He who forms all human beings in their mothers’ wombs himself also formed for himself a true body in Mary’s womb, from the Virgin’s seed alone, without any mingling of male seed; and there, like us, he was carried for the customary course of time. See more in the same place.
+
+### Athenagoras
+
+*Margin: The Son is in the Father, and the Father in the Son, so that they are one.*
+
+For we do not think either of God and the Father or of the Son as the poets tell their tales, making their gods no better than men. But the Son of God is the Word of the Father, in idea and efficacy; for from him and through him all things were made, since the Father and the Son are one, so that the Son is in the Father and the Father in the Son, through the union and power of the Spirit, since the mind and Word of God is the Son of God.[^iii-q3-athenagoras]
+
+### Augustine, On John, Tractate 26
+
+*Margin: Eternal life assumed death from what is ours, that it might slay death.*
+
+Eternal life assumed death; eternal life willed to die, but from what is yours, not from what is its own. It received from you that in which it might die for you. For he assumed flesh from human beings, but not in the manner of human beings. For, having a Father in heaven, he chose a mother on earth, and was born there without a mother and here without a father. Life therefore assumed death, that life might slay death, and so forth.[^iii-q3-tract26]
+
+### Augustine, On John, Tractate 40
+
+*Margin: The Father sent the Son, but did not withdraw from the Son, because both are together.*
+
+If, therefore, he is with you, O Lord, one has not been sent by the other, but you have both come; and yet, although both are together, one was sent and the other sent him. How is the sending the incarnation, and the incarnation itself the Son’s alone, and not the Father’s? The Father therefore sent the Son, but did not withdraw from the Son. For it is not that the Father was absent from the place to which he sent the Son. For where is he not, who made all things? Where is he not, who said, I fill heaven and earth? And so forth.[^iii-q3-tract40]
+
+### Augustine, On the Creed, Book 3, Chapter 7
+
+*Margin: The Son of God is always wholly everywhere.*
+
+Therefore the Son is wholly with the Father, wholly in heaven, wholly on earth, wholly in the Virgin’s womb, wholly on the cross, wholly in hell, wholly in Paradise, into which he brought the thief. We do not say that he is wholly everywhere at different times or in different places, so that now he is wholly here and at another time wholly elsewhere, but that he is always wholly everywhere, and so forth.[^iii-q3-creed3]
+
+### Augustine, Against Felician, Chapter 12
+
+*Margin: The origin of the Son of God must not be bounded by the Virgin’s giving birth.*
+
+Therefore Mary bore, and did not bear, the Son of God. She bore him, when Christ was born of her according to the flesh. She did not bear him, when the Son existed from the Father without beginning. She bore him, when the Word came forth as flesh from her, that he might dwell among us. She did not bear him, when in the beginning God was the Word, who gave origin to all things. Do not, therefore, bound the origin of the Word of God by the Virgin’s giving birth. Do not say that the body born of the Virgin is coeternal with the deity, and so forth.[^iii-q3-felician12]
+
+See the beautiful explanation of the communication of attributes in the book of Councils, in Pope Leo’s Letter 41, in the middle of the letter. This is its beginning: “Although, therefore, in one Lord,” and so forth. Volume 1 of the Councils.
+
+See also, in Volume 2 of the Councils, the ample and beautiful explanation of the same communication of attributes in the sixth Synod of
+
+<!-- source: BNBBAAAAcAAJ, PA41; reference continues -->
+
+Constantinople, Act 4. Its beginning is: “But when concerning one of those same three persons,” and so forth.
+
+See, on the same matter, many beautiful passages in Act 11 of the same sixth Synod of Constantinople. Its beginning is: “I believe also concerning this, most holy,” and so forth.[^iii-q3-final-pointers]
+
+## Question IIII. What Rules Must Be Observed concerning the Union and the Communication of the Attributes of Christ’s Natures?
+
+**Answer.**
+
+### Origen, Homilies on the Epistle to the Romans, Book 1
+
+*Margin: All things belonging to the flesh are ascribed also to the Word, and conversely.*
+
+Through the indissoluble unity of the Word and the flesh, all things belonging to the flesh are ascribed also to the Word, just as also those belonging to the Word are predicated of the flesh. But we find Jesus, Christ, and Lord often referred to either nature. Such is that saying: one Lord, our Jesus Christ, by whom are all things. And again: had they known it, they would never have crucified the Lord of glory.[^iii-q4-origen]
+
+### Cyprian, Sermon on the Baptism of Christ
+
+*Margin: The two natures are inseparably united into one person.*
+
+Everlasting divinity and temporal humanity come together, and the unity of the two natures has been made on such terms that it is impossible for what has been joined to be separated from one another; but the Word and flesh are one essence in such a way that their uncorrupted conjunction makes a perfect and entire unity.[^iii-q4-cyprian]
+
+### Chrysostom, On John, Chapter 1, Homily 10
+
+*Margin: The Son of God assumed the form of a servant, remaining in the divine substance.*
+
+Therefore, when you hear, “And the Word was made flesh,” do not be troubled or ashamed; for the substance did not pass into flesh—even to think this is impious—but, remaining the same, it took the form of a servant.
+
+### In the Same Place
+
+*Margin: The Word and flesh are one by unity and conjunction, not by confusion or destruction of the substances.*
+
+For God the Word and the flesh are one by unity and conjunction, not by confusion or destruction of the substances, but by a certain secret and inexplicable unity. But how this is, do not inquire: it was done as he himself knows.[^iii-q4-chrysostom]
+
+### Augustine, On Faith to Peter, Chapter 18
+
+*Margin: What Christ’s conception in the Virgin’s womb was like.*
+
+Hold most firmly, and do not doubt at all, that Christ’s flesh was not conceived without divinity in the Virgin’s womb, after which it was to be assumed by the Word; but that God the Word himself was conceived without the assumption of flesh, and that the flesh itself was conceived by the incarnation of the Word.[^iii-q4-conception]
+
+### Augustine
+
+*Margin: The Son of God and of man in one person.*
+
+When it is read, “The Word was made flesh,” in the Word I understand the true Son of God; in the flesh I acknowledge the true son of man; and both together as one person, God and man, joined by the bounty of ineffable grace.[^iii-q4-augustine]
+
+<!-- RESUME: PA41-IA1 top, Locus III Question IIII, next Augustine extract remains untranslated. Question III complete; Question IIII first6 extracts6 margins translated. -->
 
 
 
@@ -3486,3 +3584,28 @@ That, of the three persons, the person of the Son alone assumed man for the libe
 [^iii-q3-justin-temple]: PA40. The whole question and answer are retained, including the final reference-only pointer. John1:18 and Colossians2:9 underlie the wording; the passage presents an argument incorporating them, not a single verbatim biblical quotation. “According to essence” and “not similarly” are preserved without replacing them with a doctrinal paraphrase.
 
 [^iii-q3-ephesus-toledo]: PA40. Both repeated anathemas are retained. Unlike the earlier Cyril extract, the source here uses *substantiam* and *substantias*, rendered “substance” and “substances,” rather than silently changing them to hypostasis/person. The additional *carnis* in “dignity of the flesh” is also retained. The reference-only notice to the eleventh Council of Toledo, its incipit, and both “see more” instructions are preserved. Exact council-edition collation and the Toledo incipit remain open.
+
+
+[^iii-q3-ignatius]: PA40–PA40-IA1. Letter 2 is the historical printed numbering, retained without asserting a modern identification or authentic recension. The source twice prints Greek λόγος, translated “Word.” Its John1:14 wording is adapted; the explicit language about the Virgin’s seed in the following extract is retained. Exact recension and Latin intermediary remain unresolved.
+
+[^iii-q3-athenagoras]: PA40-IA1. The passage is located in chapter10 of [Athenagoras, A Plea for the Christians](https://www.newadvent.org/fathers/0205.htm). “From him” follows Musculus’s *ab ipso*; it is not silently replaced with the parallel translation’s “after the pattern of Him.” Exact Latin intermediary remains open.
+
+[^iii-q3-tract26]: PA40-IA1. The enlarged scan reads Tractate26, not36. The passage is located in [Augustine, On John26.10](https://www.newadvent.org/fathers/1701026.htm), confirming the reference. Translation follows the printed Latin and preserves its movement from personified life to the personal “he.”
+
+[^iii-q3-tract40]: PA40-IA1. Located in [Augustine, On John40.6](https://www.newadvent.org/fathers/1701040.htm). Musculus prints *Quomodo* and a question mark after *patris*, retained as a question, whereas the parallel translation presents the incarnation clause as an explanation. The printed first sentence also lacks the parallel’s qualification “not so much.” The allusion to Jeremiah23:24 is adapted as a statement rather than the biblical question. Exact Latin variant collation remains open.
+
+[^iii-q3-creed3]: PA40-IA1. The printed attribution and book/chapter are retained; the exact work and its authorship have not been securely established. The repeated *totus* is preserved throughout, including the cross, hell and Paradise, without substituting a doctrinal paraphrase.
+
+[^iii-q3-felician12]: PA40-IA1. The enlarged heading reads chapter12. The historical Augustinian attribution is retained, not authenticated. All six alternating “bore/did not bear” statements and both final prohibitions are preserved. The passage adapts John1:1 and1:14; it is not replaced by continuous biblical quotations.
+
+[^iii-q3-final-pointers]: PA40-IA1–PA41. All three reference-only notices are retained, including the two volumes, Leo’s Letter41, the sixth synod, Acts4 and11, and the quoted incipits. These historical council-edition references have not yet been mapped conclusively to modern numbering. The last *sanctissime* is rendered as an address, “most holy”; its incomplete context remains unresolved.
+
+[^iii-q4-origen]: PA41. The first quotation adapts 1Corinthians8:6, adding “our” and omitting the remainder; the second quotes part of 1Corinthians2:8. Printed excerpt boundaries are retained. The historical designation “Homilies” and Book1 are preserved; exact commentary section remains uncollated.
+
+[^iii-q4-cyprian]: PA41. The source explicitly says *una essentia*, “one essence,” not “one person” in the body; its margin separately says “one person.” Both are retained without harmonization. Historical attribution to Cyprian and precise sermon source remain unverified.
+
+[^iii-q4-chrysostom]: PA41. Both separate extracts and margins are retained. John1:14 is quoted in KJV wording; the servant-form phrase alludes to Philippians2:7. The printed Homily10 reference remains to be collated with the external homily text.
+
+[^iii-q4-conception]: PA41. Consequential textual difficulty: the scan clearly prints *sine carnis acceptione*, “without the assumption of flesh,” which appears to conflict with the argument and following clause. This translation preserves the printed wording rather than conjecturally changing *sine* to *cum* or *simul*. The preceding *postquam susciperetur* is also awkward; “after which it was to be assumed” gives the apparent sequence of the rejected position, without silently emending the Latin. Both require external Latin collation. The heading’s Augustinian attribution is historical, not authenticated here.
+
+[^iii-q4-augustine]: PA41. The source supplies only the author heading, without a work or chapter. The John1:14 phrase is retained; precise source identification remains open.
