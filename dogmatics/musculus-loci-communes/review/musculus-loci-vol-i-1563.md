@@ -4206,7 +4206,47 @@ Again you say: How did God the Word, the Creator of all, intangible, invisible, 
 
 But when you see him hungry, thirsty, toiling, sweating, handed over to Pilate, dragged by the officers, led about, in anguish, praying, “Eli, Eli,” and again, “Father, if it be possible, let this cup pass from me”; when you see him hanging on the cross, when you see the nails in his hands and feet and his side pierced: then consider that God the Word indeed remained free from suffering, but appropriated to himself all these things done to his own body. But to show that he was not absent from his own temple even at the time of the suffering, when the Jews were undertaking these things against the Lord, he, as God, extinguished the sun’s rays, poured darkness over the world, tore the veil of the temple, split the rocks, and raised the dead. He did all these things for this reason: that you might know that he was present with the one suffering and indeed appropriated the sufferings to himself, while he himself, impassible, did all these things.[^iv-q1-cyril-homily8]
 
-<!-- RESUME: PA58 middle, Locus IIII Question I, Cyril Declaration11 beginning Impassibile quidem et immortale est, remains untranslated. QuestionI first93 extracts92 margins translated. -->
+### Cyril, Declaration 11
+
+*Margin: How the immortal Word of God died.*
+
+The Word of God the Father is indeed impassible and immortal. For just as the divine and ineffable nature is too excellent to suffer anything, so it also gives life to all things and surpasses corruption and whatever is accustomed to cause distress. Nevertheless, although the Word from God the Father possesses these things essentially, he nonetheless made flesh capable of death his own, so that through that which is subject to sufferings he might take those sufferings upon himself for us and for our sake, and free us all from death and corruption, giving life as God to his own body, [and becoming] the firstfruits of those who sleep and the firstborn from the dead. For it is not an ordinary man, conceived separately and apart from God the Word, who endured the precious cross for our sake and tasted death; rather, the Lord of glory himself suffered in the flesh, according to the Scriptures.[^iv-q1-cyril-declaration11]
+
+### Cyril, In the Apology
+
+*Margin: How Life tasted death.*
+
+Do you see the measure of voluntary poverty? Life tastes death; the Judge is dragged to judgment; the Lord of the life of all things that exist endures the judge’s sentence; the King of every power above the world does not repel the officers’ hands.[^iv-q1-cyril-apology1]
+
+### In the Same Place
+
+*Margin: The Word put on the whole flesh with all its sufferings.*
+
+Of Athanasius, Bishop of Alexandria. And he showed that he had a body not in appearance but truly. For it was fitting that the Lord, having put on this human flesh, should put on the whole of it with its sufferings, so that, just as we say that the body is his own, so also the sufferings of the body should be called his alone, even though they do not touch him according to his divinity. For if the body belonged to another, the sufferings would be said to belong to another. But if the flesh belongs to the Word—for the Word was made flesh—it is necessary that the sufferings of the flesh also be said to belong to him whose flesh it is. For he whose sufferings they are said to be—especially such things as being condemned, scourged, thirsty, and the cross and death and the other infirmities of the body—also possesses the good works and grace.
+
+<!-- source: BNBBAAAAcAAJ, PA58-IA1; extract continues -->
+
+Therefore such sufferings are rightly said to belong to none other than the Lord, so that grace also may be from him, and we may become not idolaters but truly godly. For we invoke no creature, no ordinary man, but the true Son from the nature of God, who also became man, and nonetheless is himself Lord and God and Saviour.[^iv-q1-cyril-apology-athanasius]
+
+### Cyril, To Enoplius
+
+*Margin: How God is said to have suffered in the flesh.*
+
+Who is so senseless that he dares to call the substance most eminent of all passible, and to say that it, which is beyond everything begotten and is incorporeal, is shaken by the infirmities of sufferings? But the account of the mystery holds that the Son from God the Father, only-begotten according to nature, became man according to the dispensation. And because we say that the holy body assumed from the blessed Virgin is his own, for this most just reason we say that the sufferings of the flesh are his, according to an appropriation in the dispensation, his impassible nature being preserved everywhere; for he is God from God. Therefore, when he is said to suffer in the flesh, he himself is not understood to suffer in his own nature, for the body united to him became his own.[^iv-q1-cyril-enoplius1]
+
+### In the Same Place
+
+*Margin: How God is said to have suffered in part, in the flesh.*
+
+Would anyone, then, after these things doubt and fear in vain that the discourse concerning the mystery declared the Son’s nature passible, when he is said to suffer in the flesh? For, as I said, the sufferings of his own body become his own. Saint Peter also appears to have understood this, saying: “Forasmuch then as Christ hath suffered for us in the flesh.” But it is one thing to say that he suffers in the flesh, and another simply to say that the nature of the divinity suffers. For the same one is God and man together: impassible indeed as regards the nature of the divinity, but passible according to his humanity. What absurdity is there here, if he is said to suffer in that which can suffer, who remained impassible in that which cannot suffer?[^iv-q1-cyril-enoplius2]
+
+### Cyril, On the Incarnation, Chapter 7
+
+*Margin: How Christ is said to have suffered in the flesh is shown by a comparison.*
+
+The union of Emmanuel is such as one might understand the soul of a man to have with its own body. For the soul regards all the things of the body as its own, although in its own nature it is free from the sufferings of the body and the things that happen to it from outside. For the body is moved to natural desires, and the soul consents, in no way indeed participating in the desire, yet deriving its own delight from the outcome. And if perhaps it is weighed down or tormented by its own body, it indeed shares in grief because its body suffers, although in its own nature it suffers no torment at all. Nevertheless, we say that the union which took place in Emmanuel is above these things also. For it was necessary that his soul, united with his own body, should grieve, so that, while fearing sufferings, it might bow its neck in submission to God.[^iv-q1-cyril-incarnation7]
+
+<!-- RESUME: PA58-IA1 bottom, Locus IIII Question I, Cyril Homily8 beginning Nam etiamsi proprii sibi corporis passiones, remains untranslated. QuestionI first99 extracts98 margins translated. -->
 
 
 
@@ -5027,3 +5067,15 @@ But when you see him hungry, thirsty, toiling, sweating, handed over to Pilate, 
 [^iv-q1-cyril-homily1b]: PA57-IA1. John10:18 checked against the local KJV. The source explicitly supplies *animam meam*, where the KJV says “it”; “my soul” is retained because the following sentences distinguish the soul’s experiences from those of the flesh. *Coelestem sustinere locationem* is rendered “receive a place in heaven.” Exact independent Homily1 location remains open.
 
 [^iv-q1-cyril-homily8]: PA57-IA1–PA58. The broken word *humanitati* is joined across the page boundary. John3:13, Matthew26:39 and27:46 checked against the local KJV; the source’s shortened “Eli, Eli” is not expanded, and its “Father” is retained without adding “O my.” The list of physical experiences and cosmic signs is preserved. *Eum patienti adfuisse* is explicitly “he was present with the one suffering,” without rewriting its construction to smooth the theological expression. Exact independent Homily8 location remains unverified.
+
+[^iv-q1-cyril-declaration11]: PA58. The heading reads *Declarat.11* and is retained. The exact numbered declaration has not been independently collated; it must not silently be renumbered from the adjacent twelfth anathema. The printed *suum ipsius corpus vivificans ut Deus, primitiaeque dormientium, ac primogenitum ex mortuis* has a compressed and grammatically irregular transition. “[And becoming]” is a provisional connective, not an assertion that those words stand in the witness. The firstfruits/firstborn expressions correspond to 1Corinthians15:20 and Colossians1:18, checked against the local KJV. Independent collation of this construction remains needed.
+
+[^iv-q1-cyril-apology1]: PA58. The printed heading gives only *In Apologe.*; the exact work and section remain unverified. All four contrasts are retained. *Omnis ultramundanae virtutis* is rendered “every power above the world,” without silently replacing the source’s expression with a list of angelic orders.
+
+[^iv-q1-cyril-apology-athanasius]: PA58–PA58-IA1. The body expressly introduces Athanasius under Cyril’s “In the Same Place.” The quotation has a parallel in Athanasius, [Against the Arians3.32](https://www.newadvent.org/fathers/28163.htm); its exact placement in Cyril’s apology remains unverified. The source’s shorter opening and *opera bona ac gratia* (“good works and grace”) are retained; the parallel English edition renders the latter “triumph and grace.” Neither the double attribution nor the closing invocation has been omitted. The word *gratia* is joined across the page break.
+
+[^iv-q1-cyril-enoplius1]: PA58-IA1. The printed recipient is *Enoplium*, rendered “Enoplius”; its identification and exact independent letter remain unresolved. *Sacramenti* here is rendered “of the mystery,” and *dispensativam appropriationem* “an appropriation in the dispensation.” The divine nature’s impassibility and the ownership of the assumed body are both retained.
+
+[^iv-q1-cyril-enoplius2]: PA58-IA1. The margin’s compressed *a parte in carne* is retained as “in part, in the flesh,” not silently erased; its exact intended force remains open to independent collation. The opening potential subjunctives *dubitaret … formidaret* are rendered as a rhetorical question. The source’s *propriae … fiunt* has an implied possessor, supplied as “his own.” 1Peter4:1 checked against the local KJV; only the quoted opening is given.
+
+[^iv-q1-cyril-incarnation7]: PA58-IA1. Printed Chapter7 retained; exact independent section remains unverified. The scan’s difficult *tamen exitu delectationem propriam ducit* is provisionally rendered “yet deriving its own delight from the outcome.” The distinction between sharing grief and suffering no torment in the soul’s own nature, and the statement that Emmanuel’s union is above the comparison, are preserved without doctrinal smoothing. The final clause concerns the soul united with his body; it has not been omitted or substituted with a generalized statement about obedience.
