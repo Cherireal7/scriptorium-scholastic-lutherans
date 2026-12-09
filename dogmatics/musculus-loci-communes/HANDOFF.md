@@ -8,7 +8,7 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified bulk push: **2481683**, 2026-12-09 ~15:45+03;17 accumulated commits pushed from00b2383. Later tranches remain local until the next batch.
+- Latest verified translation bulk push: **07c5a4c**, 2026-12-09; five accumulated commits after2481683 pushed and remote master verified. Covers T53–T57, including completed QuestionIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; all16 QuestionII extracts through Jerome Letter32 on PA61-IA1; all26 QuestionIII extracts through Augustine On the Creed2.6 on PA64. Repeated excerpts, verse, marginalia and reference-only pointers retained.
 - **Exact next untranslated point: PA64 bottom, QuestionIIII heading Dic oracula Sybillarum et Apollinis de passione et nativitate Christi; response continues PA64-IA1.** QuestionI complete:106 extracts105 margins. QuestionII complete:16 extracts16 margins. QuestionIII complete:26 extracts25 margins. Continue without approval prompts.
@@ -311,3 +311,7 @@ Final11 extracts10 margins translated; QuestionIII complete26/25. PA63 bottom PA
 ### Source-sequence coverage at T57
 
 The resume point lies at the bottom of PA64 (image135 of554):134 earlier images passed and part of135 translated;419 later images remain, plus the untranslated heading on the current image. Approximately24.2 percent source-sequence coverage, not word-weighted translation completion. The denominator includes blanks and duplicate/displaced scans; physical completeness, whole-volume review and finished PDF/DOCX remain outstanding.
+
+### Bulk push verification after T57
+
+GitHub origin/master verified at07c5a4cb69ae84cdd1d1e73adb08bbc0cfb8c7c7 after pushing five accumulated translation commits from2481683. Resume remains QuestionIIII heading on PA64. This verification update is included in the same bulk synchronization.
