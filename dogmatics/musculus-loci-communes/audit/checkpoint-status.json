@@ -1,7 +1,7 @@
 {
-  "master_sha256": "c62bd0e09c713d256e224eadda53b55bfc823e8b9299c02d83305c3c5fc7b1e6",
-  "word_count_including_notes_and_anchors": 122853,
-  "footnote_definitions": 555,
+  "master_sha256": "635d4af3e0cc834afa76ef53b0d63fe04acfdbf77a521fc4aeb64167f68a540a",
+  "word_count_including_notes_and_anchors": 124351,
+  "footnote_definitions": 563,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA75 lower, LocusVII QuestionI Augustine On True Religion Chapter28 beginning Non enim frustra et inaniter intueri oportet pulchritudinem caeli remains untranslated and continues PA75-IA1. QI first7 extracts7 margins translated. Basil gap PA70-IA1/PA71 remains unresolved."
+    "PA76 lower, LocusVII QuestionIII heading Credendumne Deum adhuc hodie creare and Chrysostom On Genesis Homily4 beginning Quando igitur sublevas oculos remain untranslated. QuestionI complete12 extracts12 margins; QuestionII complete4 extracts4 margins. Basil gap PA70-IA1/PA71 remains unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

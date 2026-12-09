@@ -5539,7 +5539,75 @@ For not only does the authority of the divine books proclaim that God exists, bu
 
 Indeed, if you attend piously and diligently, every form and movement of a creature that comes within the consideration of the human mind speaks for our instruction, through different movements and affections, as though in a certain variety of languages, crying out and rebuking us on every side that the Creator must be known.[^vii-q1-freechoice]
 
-<!-- RESUME: PA75 lower, LocusVII QuestionI Augustine On True Religion Chapter28 beginning Non enim frustra et inaniter intueri oportet pulchritudinem caeli remains untranslated and continues PA75-IA1. QI first7 extracts7 margins translated. Basil gap PA70-IA1/PA71 remains unresolved. -->
+### Augustine, On True Religion, Chapter 28
+
+*Margin: The end and fruit with which creatures should be contemplated.*
+
+For we ought not to gaze fruitlessly and vainly upon the beauty of heaven, the order of the stars, the brightness of light, the alternations of days and nights, the moon’s monthly courses, the year’s fourfold tempering corresponding to the four elements, the great power of seeds producing forms and numbers, and all things preserving their proper measure and nature within their own kind.
+
+<!-- Source: PA75-IA1 -->
+
+In considering these things, we must not exercise a vain and perishable curiosity, but take a step toward immortal things that abide for ever.[^vii-q1-true-religion]
+
+### Augustine, On the Wonders of Scripture, Book 1, Chapter 1
+
+*Margin: God wished to manifest his goodness, power, and benevolence in creatures.*
+
+The eternal and almighty Creator of things, always remaining triune and undivided, without any diminution of his power, alone without time surpasses all creatures. Then, to show also through creatures the immeasurable goodness, power, and benevolence which he previously possessed in himself alone, from formless matter which he himself first founded out of nothing—all creatures have matter—he distinguished the manifold forms of all visible things, that is, of things endowed with sense and without sense, intellectual things and things lacking intellect.[^vii-q1-wonders]
+
+### Augustine, Epistle 3
+
+*Margin: All God’s works in all creatures are wonderful, but through their constancy they are held cheap.*
+
+What does God do in all the movements of creation that is not wonderful, if these things had not become commonplace through daily familiarity? Indeed, how many familiar things are trampled underfoot which, when considered, cause amazement! Such is the very power of seeds: what ordered principles it possesses, and how vigorous, how effective, how secretly powerful, how capable of accomplishing great things in something small![^vii-q1-letter]
+
+### Augustine, On John
+
+*Margin: God is known from creation as Creator, almighty, wise, and good.*
+
+From the perpetuity of creatures the Creator is understood to be eternal; from their greatness, almighty; from their order and disposition, wise; from their governance, good.[^vii-q1-john]
+
+### M. L., in a Disputation Held in the Year in Which He Died
+
+*Margin: In what respect the Gentiles did not know the creation of the world.*
+
+The Gentiles did not know the creation of the world in the full sense, because they did not know God from creation. For they did not believe that he had founded all things out of nothing. Rather, only with that knowledge which is philosophical did they in some measure know from governance that there is a first mover, a supreme being, as Plato did. But natural reason cannot understand the manner of creation, that is, that this work, this whole structure of the world, was founded out of nothing. They did not comprehend that power which makes something out of nothing.
+
+But reason saw the governance and the now perpetual course of the world under a constant rule, with its kinds and things preserved, as can be seen in Cicero, who, as far as reason can, attains to this governance and acknowledges God as governor, but does not acknowledge creation, because sin has so blinded nature that it cannot comprehend this by itself. Therefore Paul means that the Gentiles understood the created structure and its governance, but not creation itself.[^vii-q1-luther]
+
+## Question II. What Is the Cause of the World’s Creation, and How Far Should This Be Investigated?
+
+**Answer.**
+
+### Chrysostom, On Genesis, Homily 7
+
+*Margin: Because we cannot reach God from creatures and comprehend the reason of all things, let us admire God’s power the more.*
+
+Our inability to reach him and comprehend the reason of all creatures should not be an occasion of unbelief for us, but rather an incitement to glorification.
+
+<!-- Source: PA76 -->
+
+For when reason fails and the mind cannot grasp it, consider how great your Lord is, how great his power, since we cannot even know the reason of the things made by him.
+
+### In the Same Place, Homily 10
+
+*Margin: It is beautifully explained how we should acquiesce in incomprehensible things and assent to God.*
+
+For if in human affairs, when we see that the things which exist are approved by weighty men, we do not oppose their judgment, but assent and prefer their opinion to our own, how much more ought this to be done in these visible things made by the Maker of all! When we have received from him his judgment concerning them, our reasonings should be laid to rest and nothing further brought forward against him. Let us be persuaded by suitable and frequent arguments that all things were brought forth by him with a certain reason and mercy, and, in sum, that nothing was done rashly and without a cause. Yet although, because of the weakness of our reason, we do not know the cause of the things made, he nevertheless brought forth all things according to his wisdom and most powerful mercy.[^vii-q2-chrysostom]
+
+### Augustine, Book of Eighty-Three Questions
+
+*Margin: The cause of the world’s creation is not to be sought.*
+
+He who asks why God willed to make the world asks for the cause of God’s will. But every efficient cause is greater than that which is effected; and nothing is greater than God’s will. Therefore its cause is not to be sought.[^vii-q2-questions]
+
+### Augustine, On the Trinity, Book 3
+
+*Margin: God’s will is the first cause of the creation of all things.*
+
+God’s will is the first and highest cause of all forms and movements. For nothing happens which does not proceed from the inward and intelligible court of the supreme Ruler. Therefore the vanity of philosophers was pleased to attribute these things also to other causes, since they could not at all see the cause higher than all the others, that is, God’s will.[^vii-q2-trinity]
+
+<!-- RESUME: PA76 lower, LocusVII QuestionIII heading Credendumne Deum adhuc hodie creare and Chrysostom On Genesis Homily4 beginning Quando igitur sublevas oculos remain untranslated. QuestionI complete12 extracts12 margins; QuestionII complete4 extracts4 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -6683,3 +6751,18 @@ Indeed, if you attend piously and diligently, every form and movement of a creat
 [^vii-q1-trinity]: The scan appears to print Book 25, although Augustine’s work has fifteen books. The passage is located at *On the Trinity* 15.4.6, https://www.augustinus.it/latino/trinita/trinita_15_libro.htm . The faulty historical reference is preserved in the heading and corrected here. Musculus ends at “natural reason,” before the ensuing list of comparisons.
 
 [^vii-q1-freechoice]: The sentence was located in Augustine’s *On Free Choice*, Book 3, at https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm . The printed Chapter 22 reference is retained. Musculus prints *a diversis motibus et affectionibus*, where the independent transcription has *diversis motibus et affectionibus*. The translation follows the sense of instruction through these varied movements and affections. All seven extracts and seven marginal notes from the opening of Question I through this point are retained.
+[^vii-q1-true-religion]: Located and compared at *On True Religion* 29.52, https://www.augustinus.it/latino/vera_religione/vera_religione_libro.htm . The printed heading says Chapter 28 and is retained. *Numeros* is rendered “numbers”; the passage concerns the ordered multiplicity generated by seeds. The page boundary is continuous.
+
+[^vii-q1-wonders]: The scan reads *praecellit*, “surpasses,” where the independent text has *praecessit*, “preceded”; it inserts *omnes creaturae habent materiam*, “all creatures have matter,” within the sentence, and has only *visibilium*, “visible,” where the parallel has *visibilium et invisibilium*. The translation preserves all three features, marking the intrusive clause with dashes rather than omitting it. Its syntactic place remains unresolved. Compare *De mirabilibus sacrae Scripturae* 1.1 at https://la.wikisource.org/wiki/De_mirabilibus_sacrae_Scripturae . The historical Augustine heading is preserved; this work is transmitted among pseudo-Augustinian writings, so the heading does not authenticate authorship by Augustine of Hippo.
+
+[^vii-q1-letter]: The printed heading reads Epistle 3. A parallel is located in Augustine’s letter to Volusianus, Epistle 137, in the discussion of familiar natural wonders; compare the Latin text in https://www.mercaba.org/TESORO/Agustin/R/san%20agustin%20-%2011%20cartas%2002.pdf . “Ordered principles” renders *numeros* in the description of the power of seeds. The historical letter numbering is retained; exact intermediary edition remains unidentified.
+
+[^vii-q1-john]: The sentence is also transmitted under “Creation” in the *Manipulus florum*: https://manipulus-project.wlu.ca/lemmata/Creacio.html . That parallel establishes circulation of the maxim, not its precise location in Augustine’s John commentary. The attribution and its exact locus remain open. “Perpetuity” does not silently become “eternity”; the Latin distinguishes *perpetuitas* of creatures from the Creator’s being *aeternus*.
+
+[^vii-q1-luther]: The source heading abbreviates the name as M. L. (Martin Luther) and dates the disputation only by the year of his death. The claim about Plato, Cicero, and the Gentiles is retained as the extract’s historical and theological argument, not endorsed as an independently verified account of ancient philosophy. Romans 1:19–20 is the relevant Pauline context. The exact disputation and edition/page reference remain unresolved. Question I contains twelve extracts and twelve marginal notes, all retained.
+
+[^vii-q2-chrysostom]: Both historical Genesis homily references are preserved. The first extract’s last word, *incitabulum*, crosses the page boundary PA75-IA1/PA76 and is complete. The second says *potentissimam misericordiam*, “most powerful mercy,” which has not been normalized to a more familiar formula. Exact independent homily collation remains open.
+
+[^vii-q2-questions]: Located at Augustine, *Eighty-Three Different Questions* 28, https://www.augustinus.it/latino/ottantatre_questioni/ottantatre_questioni_libro.htm . The independent text distinguishes “every cause is efficient” and “every efficient agent is greater than what is effected”; Musculus combines these into *omnis autem causa efficiens maior est eo quod efficitur*. The combined wording is retained without restoring the omitted separate proposition.
+
+[^vii-q2-trinity]: The extract is drawn from *On the Trinity*, Book 3; compare https://www.augustinus.it/latino/trinita/trinita_03_libro.htm . It brings together the assertion of divine will as first cause, the inward court image, and the criticism of philosophers. “Also to other causes” preserves *etiam aliis causis*; it has not been silently replaced by “chance causes.” The opening parallels 3.3.9 and the final sentence returns to 3.2.7; Musculus omits the intervening material and the qualifications about true proximate causes and false causes. His opening also omits “bodily” before “forms,” and the court sentence compresses “commanded or permitted” into “proceed.” These excerpted and compressed readings are retained. Question II contains four extracts and four marginal notes, all retained.
