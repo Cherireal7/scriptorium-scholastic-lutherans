@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first68 QuestionI extracts through Cyril Trinity5 Palpabilis on PA55. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA55-IA1 top, Locus IIII Question I, Cyril Trinity5 In the Same Place, “Laboravit ex itinere.”** QuestionI first68 extracts67 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first71 QuestionI extracts through Cyril Trinity6 dialogue on PA55-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA55-IA1 bottom, Locus IIII Question I, Cyril On the Right Faith, “Si autem Emanuel communis homo fuisset.”** QuestionI first71 extracts70 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -254,3 +254,7 @@ Next5 extracts5 margins translated: second Leo Flavian; Cyril Incarnation27 twic
 ## Tranche T44 — 2026-12-09
 
 Next7 extracts7 margins translated: three Ignatius extracts; Cyril Trinity1,4 twice,5. QI68/67 total. PA55 scan compared with deficient OCR; enlarged crops confirm Ignatius tactus/radiis and Cyril creaturaque et creaturae pars. Ignatius longer Trallians9–10/Polycarp3 parallels located; recension caveat recorded. Cyril exact edition locations unresolved; final Book4 affirmative creature clause contradicts context and remains explicitly flagged without silent emendation. John4:6/20:28 and Romans8:32 checked. Next Laboravit untranslated. Local checkpoint; last bulk push00b2383.
+
+## Tranche T45 — 2026-12-09
+
+Next3 extracts3 margins translated: Cyril Trinity5 Laboravit and Dicam; Trinity6 dialogue with all9 speaker turns (Cyril5/Hermes4). QI71/70 total. PA55-IA1 scan/OCR compared. KJV checked for Isaiah40:29/50:7–8, Acts17:28 and Hebrews12:2. Exact independent Trinity locations remain unresolved. Dicam speaker context and gratiam habere provisional; final dialogue turn syntactically unfinished, marked by editorial ellipsis without dropping printed clauses. Next Right Faith Si autem untranslated. Local checkpoint; last bulk push00b2383.

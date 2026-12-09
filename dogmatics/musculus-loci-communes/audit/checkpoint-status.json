@@ -1,7 +1,7 @@
 {
-  "master_sha256": "edb11d6ddf537ddef4bf542597f666d3a9943f4b6a9b2e1b4097720a29bae0c4",
-  "word_count_including_notes_and_anchors": 88291,
-  "footnote_definitions": 367,
+  "master_sha256": "d63bbc4fb829f006c7052c8a13e8a691c1450af43e0eb8ccf4f782b943ab0ddb",
+  "word_count_including_notes_and_anchors": 89099,
+  "footnote_definitions": 370,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA55-IA1 top, Locus IIII Question I, Cyril Trinity5 In the Same Place beginning Laboravit ex itinere, remains untranslated. QuestionI first68 extracts67 margins translated."
+    "PA55-IA1 bottom, Locus IIII Question I, Cyril On the Right Faith beginning Si autem Emanuel communis homo fuisset, remains untranslated. QuestionI first71 extracts70 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

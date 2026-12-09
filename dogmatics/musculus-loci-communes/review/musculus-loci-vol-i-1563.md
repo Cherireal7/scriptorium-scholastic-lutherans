@@ -4022,7 +4022,41 @@ I too understand, as I think—and let no one be indignant if with pious boldnes
 
 He who is impalpable became palpable. Therefore Thomas also, touching the marks of the nails with his hand and fingers, said: “My Lord and my God.” He who is invisible appeared visibly.[^iv-q1-cyril-trinity5]
 
-<!-- RESUME: PA55-IA1 top, Locus IIII Question I, Cyril Trinity5 In the Same Place beginning Laboravit ex itinere, remains untranslated. QuestionI first68 extracts67 margins translated. -->
+### In the Same Place
+
+*Margin: The author of life is with us even in the death of the flesh.*
+
+He was wearied by his journey when he passed through the city of the Samaritans, and he needed bodily food, although he gave strength to the hungry, according to the prophet’s saying. He in whom we live and move and have our being is said to have been with us even in the death of the flesh.[^iv-q1-cyril-trinity5b]
+
+### In the Same Place
+
+*Margin: It was necessary for the Only-begotten to suffer because of men’s falls.*
+
+I will speak, not caring even if it now seems less seemly. Since it was necessary, because of men’s falls and our sins, for the Only-begotten to suffer, let him indeed have the greatest gratitude. But let him know that humanity’s offences were for him an occasion of divine glory. For if we had not sinned, he would neither have become like us nor have endured the cross. And if he had not died, he would not have attained to being worshipped both by us and by the saints.[^iv-q1-cyril-trinity5c]
+
+### Cyril, On the Trinity, Book 6
+
+*Margin: How and in what respect the Word is said to suffer.*
+
+**Cyril.** Then let that radiance of the Father, through whom all things were made, the Word who sits with him who begot him and is coeternal, that intangible and invisible one, be said to suffer in his own nature: blows upon his back, the penetration of nails in his hands and feet, a wound in his side, and the greatest of evils—I mean death.
+
+**Hermes.** But they will say that all these things happened according to his humanity, for he suffered insofar as he was man.
+
+**Cyril.** But what, my friend? Do we not say that suffering befell the Son with shame and dishonour?
+
+**Hermes.** Yes. For blessed Paul writes that he endured the cross, despising the shame. And elsewhere he himself says through the prophet’s voice: “Therefore I was not ashamed, but I set my face as a firm rock, and I know that I shall not be confounded, because he is near who justified me.”
+
+**Cyril.** Tell me, did he raise his own temple, in which he underwent death and corruption? Was it as man, like us, or as God from God, when he had appeared in the flesh?
+
+**Hermes.** As God from God.
+
+**Cyril.** Therefore that shame and the disgrace of blushing afterwards disappeared, and the Son was glorified through the resurrection, although previously, because of his voluntary emptying, he had not shunned a most unworthy and ignoble death.
+
+**Hermes.** But the Son is said to have received this glory from the Father.
+
+**Cyril.** You speak rightly, my friend, for I agree. For after he appeared as man, although he is the wisdom and power of the Father, having himself abolished death, and attributing what took place to the life with which he filled his own body from himself, as to the fountain of his own substance … For it was fitting that no other thing or creature should be able to give life and show earthly flesh superior to corruption—even if it is understood to be Christ’s flesh, insofar as it is called flesh—except the nature of divinity alone.[^iv-q1-cyril-trinity6]
+
+<!-- RESUME: PA55-IA1 bottom, Locus IIII Question I, Cyril On the Right Faith beginning Si autem Emanuel communis homo fuisset, remains untranslated. QuestionI first71 extracts70 margins translated. -->
 
 
 
@@ -4793,3 +4827,9 @@ He who is impalpable became palpable. Therefore Thomas also, touching the marks 
 [^iv-q1-cyril-trinity4b]: PA55. An enlarged crop confirms the final words *nisi vere esset filius, et tanquam ex Deo Deus, creaturaque et creaturae pars*. The affirmative “and a creature and part of creation” conflicts with the preceding extract’s argument and this extract’s marginal summary. A missing negation is plausible, but has not been established by independent collation; the anomalous printed wording is retained and explicitly flagged here rather than silently emended. Exact Book4 location and the original reading remain unresolved. “Soul” renders *animam*, preserving the source’s ransom formulation.
 
 [^iv-q1-cyril-trinity5]: PA55. Printed Book5 retained; exact independent edition location remains unverified. John20:28 checked against the local KJV. The claim that Thomas touched the nail marks is the printed patristic account and margin; it is retained without presenting it as a verbatim quotation of John20:27–28.
+
+[^iv-q1-cyril-trinity5b]: PA55-IA1. Historical “In the Same Place” continues Book5; exact independent edition location remains open. John4:6 underlies the weariness; the source’s description of passing through the Samaritan city is retained. “Gives strength to the hungry” corresponds to Isaiah40:29 in the Latin/Septuagint tradition, against the KJV’s “giveth power to the faint”; source wording is preserved. The final allusion is Acts17:28, checked against the local KJV without adding the remainder of the verse.
+
+[^iv-q1-cyril-trinity5c]: PA55-IA1. Exact independent Book5 location and surrounding dialogue remain unverified. The printed imperatives *habeat* and *sciat* are retained. *Gratiam habere* is provisionally understood as “have gratitude”; who is being addressed, and whether the excerpt is voicing an opponent’s inference, cannot safely be decided from this isolated passage. Its claims about sin, glory and worship are translated as printed, without converting them into an editorially supplied doctrinal explanation.
+
+[^iv-q1-cyril-trinity6]: PA55-IA1. All nine printed speaker turns (Cyril5, Hermes4) and the single explanatory margin are retained. Exact independent Book6 location remains open. The first speaker’s *dicatur* is rendered “let … be said,” not silently changed into a categorical assertion. Hebrews12:2 and Isaiah50:7–8 checked against the local KJV; the printed Isaiah quotation has “firm rock” rather than KJV “flint,” and past *iustificavit* rather than “justifieth.” The final Cyril turn contains a syntactically unfinished *Nam postquam … tribuens* construction in this witness. The editorial ellipsis marks that break, not omitted source words; every printed clause is represented. Its difficult life/fountain/substance syntax is provisional and requires independent collation. The source’s “death and corruption” is retained; it has not been silently reduced to death alone.
