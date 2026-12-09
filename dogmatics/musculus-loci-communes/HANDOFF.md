@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **07c5a4c**, 2026-12-09; five accumulated commits after2481683 pushed and remote master verified. Covers T53–T57, including completed QuestionIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA68-IA1 lower, LocusVI QuestionI heading and Epiphanius Heresies74 beginning Unus autem est spiritus sanctus.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and first3 extracts3 margins of QuestionII translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA70 top, LocusVI QuestionII Ambrose On the Holy Spirit Book1 beginning Quid est enim spiritus nisi plenus bonitatis.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -339,3 +339,7 @@ Final4 extracts4 margins complete LocusV QuestionIII6/6 and LocusV. LocusVI head
 ## Tranche T63 — 2026-12-09
 
 LocusVI complete54-entry Scripture catena translated, including3 reference-only entries and all separated Romans8 clauses. PA68 and PA68-IA1 scans/OCR compared; enlarged middle-page crops examined. KJV and Latin apocryphal parallels checked. Printed historical chapter/name variants retained; Ecclesiasticus super me reading provisional and Ezekiel in vobis discrepancy disclosed. Next QuestionI heading/Epiphanius untranslated. Local checkpoint; last verified remote3dd97d2.
+
+## Tranche T64 — 2026-12-09
+
+LocusVI QuestionI complete8 extracts8 margins; QuestionII heading and first3 extracts3 margins translated. PA68-IA1 lower through PA69-IA1 compared to scans/OCR. Epiphanius comprehensibilis, incomplete Orosius conditional, incomplete Cyril margin and non est filius preserved and flagged. Gregory41.9; Augustine Trinity2.6.11; Fulgentius Faith11.52; Tertullian Veiling1.11 located. Cyril clerical extract located in pseudo-Cyprian PL4,867–868; heading preserved. Gregory Latin difficulties and remaining historical citations disclosed. Next PA70 Ambrose remains untranslated.

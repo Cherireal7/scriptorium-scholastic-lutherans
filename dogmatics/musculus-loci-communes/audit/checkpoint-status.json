@@ -1,7 +1,7 @@
 {
-  "master_sha256": "e7cd84c46ed769bcd140e2b3811ae429946c08ea901223e2be87eb7c1e0c3681",
-  "word_count_including_notes_and_anchors": 111120,
-  "footnote_definitions": 495,
+  "master_sha256": "e66a5982a7691602d4f546a282cf5e9e2ff48ab6da739f5f7e191f191540d676",
+  "word_count_including_notes_and_anchors": 113346,
+  "footnote_definitions": 506,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA68-IA1 lower, LocusVI QuestionI heading Estne Spiritus Sancti aequalis divinitas et processio a patre et filio and Epiphanius Book3 Heresies74 beginning Unus autem est spiritus sanctus remain untranslated. LocusVI Scripture catena complete54 entries."
+    "PA70 top, LocusVI QuestionII Ambrose On the Holy Spirit Book1 beginning Quid est enim spiritus nisi plenus bonitatis remains untranslated. LocusVI QuestionI complete8 extracts8 margins; QuestionII first3 extracts3 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

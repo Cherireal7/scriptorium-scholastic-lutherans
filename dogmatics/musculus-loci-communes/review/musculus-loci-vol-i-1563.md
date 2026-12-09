@@ -5101,7 +5101,83 @@ For we know not what we should pray for as we ought: but the Spirit itself maket
 
 **1 John 5.** There is a sin unto death: I do not say that thou shouldest pray for it.
 
-<!-- RESUME: PA68-IA1 lower, LocusVI QuestionI heading Estne Spiritus Sancti aequalis divinitas et processio a patre et filio and Epiphanius Book3 Heresies74 beginning Unus autem est spiritus sanctus remain untranslated. LocusVI Scripture catena complete54 entries. -->
+## Question I. Is the Holy Spirit’s Divinity Equal, and Does He Proceed from the Father and the Son?
+
+**Answer.**
+
+### Epiphanius, Heresies, Book 3, Chapter 74
+
+*Margin: A pious confession concerning the divinity of the Holy Spirit.*
+
+There is one Holy Spirit. Just as there is one God and one only-begotten Son of God, so also there is one Holy Spirit of God, from God and in God. But the only-begotten Son is comprehensible, and the Spirit incomprehensible; yet he is from God and not alien to the Father and the Son.[^vi-q1-epiphanius] There is, however, no conjunction with the Father and the Son, but a Trinity always existing, of the same essence, not of an essence different from the Godhead. For the Godhead is not different from the essence, but is itself Godhead in itself; and from the same Godhead are the Son and the Holy Spirit. And the Spirit is indeed the Holy Spirit, while the Son is the Son. But the Spirit proceeds from the Father and receives from the Son, searches the depths of God, announces in the world the things that belong to the Son, sanctifies, and makes saints through the Trinity, being third in designation. For the Trinity is Father, Son, and Holy Spirit. “Go,” he says, “baptize in the name of the Father, and of the Son, and of the Holy Spirit”: the seal of grace, not a conjunction of the Trinity; not alien to sanctification, not disputed in designation, not alien to the bestowal, but one God, one faith, one Lord, one grace, one Church, one baptism.
+
+### Augustine, On the Trinity, Book 2, Chapter 6
+
+*Margin: Why the Spirit is nowhere said to be less than the Father.*
+
+Now the reason why it is nowhere written that God the Father is greater than the Holy Spirit, or that the Holy Spirit is less than God the Father, is that the creature in which the Holy Spirit appeared was not assumed in the same way as the Son of Man was assumed, in whose form the person of the very Word of God was presented.[^vi-q1-trinity2]
+
+### Augustine, Question 10 to Orosius
+
+*Margin—Question: What difference there is between the Son’s birth and the Holy Spirit’s procession. Answer.*
+
+**Question.** You have explained how the Son of God is from the Father, while the Holy Spirit proceeds from both. Therefore I ask: what is the difference between the Son’s birth and the Holy Spirit’s procession?
+
+**Answer.** The Son belongs to the Father alone, not to the Holy Spirit. The Spirit, I say, belongs to both, that is, to the Father and the Son. But if the Holy Spirit were called a son …[^vi-q1-orosius10] Now no son belongs to any but two, a father and a mother; far be it from us to suspect any such thing between God the Father and the Son. For neither does a son of man proceed simultaneously from his father and from his mother, because when he proceeds from his father, he does not then proceed from his mother; and when he proceeds from his mother into this light, he does not then proceed from his father. But the Holy Spirit does not proceed from the Father into the Son, and from the Son proceed to sanctify the creature; rather, he proceeds simultaneously from both.
+
+### Augustine, On Faith and the Creed, Chapter 9
+
+*Margin: The Holy Spirit is coequal with the Father and the Son.*
+
+The Holy Spirit is not of a lesser nature than the Father and the Son, but, so to speak, consubstantial and coeternal. For this Trinity is one God.[^vi-q1-faith-creed9]
+
+### Augustine, On Faith to Peter, Chapter 11
+
+*Margin: The Spirit’s procession from the Father and the Son.*
+
+Hold most firmly, and do not doubt at all, that the same Holy Spirit, who is the one Spirit of the Father and the Son, proceeds from the Father and the Son. For the Son says: “When the Spirit of truth is come, which proceedeth from the Father.” Here he taught that the Spirit was his own, because he himself is the truth. Prophetic and apostolic teaching also commends to us that the Holy Spirit proceeds from the Son. For Isaiah says of the Son: “He shall smite the earth with the rod of his mouth, and with the spirit of his lips shall he slay the wicked.” Of whom the apostle also says: “Whom the Lord Jesus shall slay with the spirit of his mouth.”[^vi-q1-faith-peter11]
+
+### Cyril, On John, Book 11, Chapter 29
+
+*Margin: The Holy Spirit is proper to the Father and the Son.*
+
+For the Spirit is proper to God the Father, but no less proper also to the Son: not as one and another, as though divided in the two, but because the Son is from the Father and in the Father, being the fruit of his substance, he possesses by nature the Spirit proper to the Father. And the Spirit is indeed poured forth from the Father, but is given to creatures through the Son.[^vi-q1-cyril11]
+
+### The Same, Book 9, Chapter 45
+
+*Margin: The Holy Spirit is not different from the substance and nature of the Father and …*[^vi-q1-cyril9]
+
+Thinking rightly, therefore, and following divine Scripture, we proclaim that the Spirit is not different from the Son in substance and nature; nevertheless, we confess that he subsists in his own person. For this reason also Paul, as I think, often joins the Spirit to the Son. “If any man,” he says, “have not the Spirit of the Son Christ, he is not a son”; and again, etc.
+
+### Gregory Nazianzen, Oration
+
+*Margin: The true and equal divinity of the Holy Spirit.*
+
+The Holy Spirit always was, and is, and will be: neither beginning nor ceasing, but always ranked and numbered together with the Father and the Son. For it was not fitting that the Son should ever have been lacking to the Father, or the Spirit to the Son. For the Godhead would suffer the greatest disgrace, as though it had arrived at the fullness of perfection through a change of mind. Therefore he was always imparting, not made a partaker; perfecting, not made perfect; filling, not filled; sanctifying, not sanctified; deifying, not deified; always this to himself and to those with whom he is ranked; invisible, without time, incomprehensible, unchangeable, without quality, without quantity, without form, intangible, moving of himself, always moving, acting freely, powerful of himself, almighty—if the things of the Spirit are referred to the first cause, just as all the things of the Only-begotten are. He is life and gives life; light and the giver of light; good in himself and the fountain of goodness; the right Spirit, the princely Spirit, the Lord; sending, separating, establishing temples for himself, directing, working, distributing graces as he wills; the Spirit of adoption, truth, wisdom, understanding, knowledge, piety, counsel, fortitude, fear—of the things described; through whom the Father is known and the Son glorified, and by whom he alone is known: one rank, one worship, adoration, power, perfection, sanctification.[^vi-q1-gregory]
+
+## Question II. What Is the Explanation of the Giving of the Holy Spirit?
+
+**Answer.**
+
+### Tertullian, On the Veiling of Virgins
+
+*Margin: The Holy Spirit must be called and revered as teacher.*
+
+He alone will be the teacher from Christ, both to be so called and to be revered. For he will not speak of himself, but the things commanded by Christ. He alone is the guide, because he alone comes after Christ. Those who have received him prefer truth to custom.[^vi-q2-tertullian]
+
+### Basil, Sermon Against Sabellius
+
+*Margin: Where the Holy Spirit is present, there also is Christ’s coming.*
+
+For where the Holy Spirit is present, there also is Christ’s coming. And where Christ is, there also is the Father, namely: “Know ye not that your bodies are the temple of the Holy Spirit, which is in you?” And: “If any man corrupt the temple of God, him shall God corrupt.” Therefore, when we are sanctified through the Spirit, we receive Christ dwelling in our inward man, and with Christ the common Father, making his abode with the worthy.[^vi-q2-basil]
+
+### Cyril, Book on the Single Life of Clerics
+
+*Margin: To which sinners the Holy Spirit is given, and how.*
+
+We indeed receive spiritual strength, through which the frailty of our substance is strengthened. But spiritual strength has been bestowed upon us in such a way that it protects us when prudent, not when rash; that it fortifies those who renounce the importunities of sins, not those who plunge themselves still further into importunate sins. The Spirit has been given us as a guardian, but to help by his presence those who turn aside from opposing evils, not to favour those who choose them; nor to encourage those who willingly incline toward evils, but to strengthen those who strive to separate themselves from them. For whoever dares to exercise his strength in pernicious endeavours does not have the aid of the Holy Spirit.[^vi-q2-clerics]
+
+<!-- RESUME: PA70 top, LocusVI QuestionII Ambrose On the Holy Spirit Book1 beginning Quid est enim spiritus nisi plenus bonitatis remains untranslated. LocusVI QuestionI complete8 extracts8 margins; QuestionII first3 extracts3 margins translated. -->
 
 
 
@@ -6128,3 +6204,25 @@ For we know not what we should pray for as we ought: but the Spirit itself maket
 [^vi-catena-romans]: PA68–PA68-IA1. Romans8:9,15–16,26 checked against local KJV. All three separated groups under the single printed heading are retained; the page break falls between the opening condition and the statement about the Spirit of Christ. The omitted bondage clause and initial clause about help in infirmity have not been imported.
 
 [^vi-catena-epistles]: PA68-IA1. Remaining passages checked against local KJV: 1Corinthians2:10–11;3:16–17;6:19;12:3–4;2Corinthians1:21–22;Ephesians1:13–14;4:30;2Timothy1:7;Titus3:5–6;2Peter1:21;Galatians4:6;1John4:13;5:16. Musculus’s Galatians “our hearts” is retained against KJV “your hearts”; the final prayer clause has singular address. The source truncations and Titus *etc.* are preserved. All54 labelled entries and three reference-only entries are retained; the combined John14/16 pointer counts as one entry.
+
+[^vi-q1-epiphanius]: PA68-IA1–PA69. The enlarged scan reads *unigenitus filius comprehensibilis est*, affirmatively “the only-begotten Son is comprehensible,” followed by *spiritus incomprehensibilis*. This consequential wording is retained, not silently supplied with *in-* or *non*. Its relation to Epiphanius’s independent text remains unresolved. The historical Book3/Heresies74 heading is retained pending exact collation. The two occurrences of *coniunctio* are rendered literally; the compressed concluding predicates, including *non disputatus nomenclatura*, are not rewritten into a doctrinal paraphrase. Matthew28:19 and Ephesians4:4–6 are echoed with the source’s own boundaries and additions.
+
+[^vi-q1-trinity2]: PA69. Located in [Augustine, On the Trinity2.6.11](https://bkv.unifr.ch/de/works/cpl-329/versions/de-trinitate/divisions/23). The distinction between a visible created manifestation of the Spirit and the assumed humanity of the Word is retained. The source ends at *praesentaretur*; the independent passage’s continuation is not added.
+
+[^vi-q1-orosius10]: PA69. The print stops the conditional at *Quod si spiritus sanctus filius esse diceretur.* The English ellipsis marks that incomplete sentence, not an editorial omission. No conjectured apodosis has been inserted. The attribution and Question10 concordance remain unresolved; the printed question and answer and their marginal labels are all retained. *In hac luce* is literally “into this light,” referring to birth into the world.
+
+[^vi-q1-faith-creed9]: PA69. Historical Chapter9 citation retained; this short extract’s exact independent Latin collation remains outstanding. *Consubstantialis* and *coaeternus* are retained as “consubstantial” and “coeternal.”
+
+[^vi-q1-faith-peter11]: PA69. As earlier in this volume, Musculus assigns *De fide ad Petrum* to Augustine; the work is transmitted under [Fulgentius of Ruspe](https://la.wikisource.org/wiki/De_fide_(Fulgentius_Ruspensis)). The historical heading is retained. John15:26, Isaiah11:4 and 2Thessalonians2:8 checked against the local KJV; the source’s “Lord Jesus,” “slay,” and “spirit of his lips” are retained instead of harmonized to the KJV’s “Lord,” “consume,” and “breath.” The selection is located in Chapter11, rule8, section52 of that Latin edition; Musculus stops before its further appeal to John20:22 and Revelation1:16.
+
+[^vi-q1-cyril11]: PA69. Historical Book11/Chapter29 retained; independent collation of this Latin rendering remains outstanding. The source distinguishes the Spirit’s being poured forth from the Father from his being given to creatures through the Son; both clauses are translated without collapsing their prepositions.
+
+[^vi-q1-cyril9]: PA69. The marginal note visibly ends with *patris et*, “of the Father and”; no continuation of that margin appears at the start of PA69-IA1. Its incompleteness is marked, not silently filled with “Son.” The body prints *spiritum filij Christi non habet, non est filius*. The latter, confirmed in an enlarged crop, means “is not a son,” rather than Romans8:9’s “is none of his”; the additional *filij* is also retained, provisionally taking “Christ” in apposition to “the Son.” The biblical reading is not substituted for this defective quotation. Exact historical Chapter45 collation remains outstanding.
+
+[^vi-q1-gregory]: PA69-IA1. Parallel located in [Gregory, Oration41.9](https://www.newadvent.org/fathers/310241.htm). The historical heading supplies no number. *Participans* is provisionally rendered in its communicative sense, “imparting,” against *particeps effectus*, “made a partaker”; the Greek-based English parallel instead has “being partaken, but not partaking.” Musculus’s intervening “filling, not filled” is retained. *Sibipsi hoc semper* is rendered literally, rather than silently replaced with “always the same.” The awkward *timoris descriptorum* is retained as “fear—of the things described,” with its syntax unresolved. The final *a quibusque ipse solus cognoscitur* is rendered “and by whom he alone is known,” with the relative referring back to the Father and Son; the scope of “alone” remains awkward; the exact Latin intermediary and these textual difficulties remain open. All predicates and concluding six terms are preserved.
+
+[^vi-q2-tertullian]: PA69-IA1. Located in [On the Veiling of Virgins1.11](https://www.tertullian.org/latin/de_virginibus_velandis.htm). *Antecessor* here denotes a guide or teacher; the contrast with *post Christum* is retained. Musculus’s future *loquetur* is preserved; the cited edition prints present *loquitur* and records the future as a variant. The allusion to John16:13 is kept within the printed wording.
+
+[^vi-q2-basil]: PA69-IA1. The historical sermon heading is retained; exact independent collation remains open. The excerpt combines wording from 1Corinthians6:19 and3:17, with an allusion to John14:23. The plural “bodies” and repeated *corrumpere*, “corrupt,” are preserved rather than replaced by the KJV’s singular “body” and “defile/destroy.” “Common Father” translates the printed *patrem communem*.
+
+[^vi-q2-clerics]: PA69-IA1. The print heads this extract *CYRIL. LIB. DE SING. CLERI.*; “Cyril” is therefore retained. The passage is found instead in *De singularitate clericorum*, among writings ascribed to Cyprian, [PL4, columns867–868](https://www.documentacatholicaomnia.eu/02m/0200-0258%2C_Cyprianus_Carthaginensis%2C_De_Singularitate_Clericorum_%5BAdscriptus%5D%2C_MLT.pdf). This locates the parallel without authenticating either historical attribution. The title is rendered descriptively as “On the Single Life of Clerics.” The two contrasts about prudence and rashness, renouncing and immersing oneself in sins, and the full guardian analogy are all retained.

@@ -357,6 +357,20 @@
       "actual_entries": 54,
       "expected_reference_only_entries": 3,
       "actual_reference_only_entries": 3
+    },
+    {
+      "unit": "LocusVI-QI",
+      "expected_extracts": 8,
+      "actual_extracts": 8,
+      "expected_marginal_notes": 8,
+      "actual_marginal_notes": 8
+    },
+    {
+      "unit": "LocusVI-QII-first3-only",
+      "expected_extracts": 3,
+      "actual_extracts": 3,
+      "expected_marginal_notes": 3,
+      "actual_marginal_notes": 3
     }
   ]
 }
