@@ -1,6 +1,6 @@
 # Current state — 2026-12-09
 
-See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches Locus III Questions I–IIII complete; resume at Question V heading on PA42-IA1. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
+See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches Locus III Questions I–IIII complete and Question V’s first12 extracts; resume at Fulgentius To King Thrasamund1 on PA43-IA1. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
 
 # Andreas Musculus — Loci communes theologici
 

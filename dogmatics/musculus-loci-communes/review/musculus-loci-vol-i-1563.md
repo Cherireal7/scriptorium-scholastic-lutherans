@@ -3196,7 +3196,93 @@ The natures were united to one another without conversion and without alteration
 
 Therefore we venerate Christ’s two births: one from the Father before the ages, which is above cause, reason, time, and nature; and one in the last times for us, and according to us, and above us.[^iii-q4-damascene4]
 
-<!-- RESUME: PA42-IA1 middle, Locus III Question V heading Estne Christus verus et perfectus Deus & homo, remains untranslated. Question IIII complete:21 extracts21 margins. -->
+<!-- source: BNBBAAAAcAAJ, PA42-IA1 middle -->
+
+## Question V. Is Christ, True and Perfect God and Man, Mediator between God and Man according to Both Natures? And so Forth.
+
+**Answer.**
+
+### Hilary, Book on the Unity of the Father and the Son
+
+*Margin: A true and pious confession of faith concerning the union of the two natures.*
+
+The Word made flesh spoke these things, and the man Christ Jesus, the Lord of majesty, taught them, himself constituted in himself for the salvation of the Church as mediator, and in that very mystery of the mediator between God and men being both as one; since he himself, from the natures united into the same, is the same reality of either nature, yet in such a way that in both he lacked neither, lest perchance God, by being born man, should cease to be God, and man, again by remaining God, should not be man. This, therefore, is the true faith of human blessedness: to proclaim God and man, to confess Word and flesh, neither to fail to know that God is man, nor to be ignorant that the flesh is the Word.[^iii-q5-hilary]
+
+### Lactantius, On True Wisdom, Book 4, Chapter 25
+
+*Margin: Christ is mediator according to both natures.*
+
+Therefore he is both God and man, placed in the middle between God and man. Hence the Greeks call him *mesitēs*, that he might be able to lead man to God, that is, to immortality; because, if he had been God only, as was said above, he could not have offered man examples of virtue; if man only, he could not compel men to judgment unless authority and power greater than man’s were added.[^iii-q5-lactantius]
+
+### Epiphanius, The Book Ancoratus
+
+*Margin: Christ is mediator between God and men according to both natures.*
+
+There is one God, and also one mediator between God and men, the man Jesus Christ. Who thought it not robbery that he was equal with God, but emptied himself, having taken the form of a servant. You see that he pronounced him man, but not a mere man. For he is mediator between God and men, because he is in the midst of both: in relation to his Father, being God, genuinely begotten by nature; but in relation to men,
+
+<!-- source: BNBBAAAAcAAJ, PA43; extract continues -->
+
+being natural man, genuinely begotten from Mary without a man’s seed. For thus he is mediator between God and men, being God and having become man, not having changed his nature, but according to both standing in the middle in relation to both.[^iii-q5-epiphanius1]
+
+### In the Same Place
+
+*Margin: Christ is mediator according to both natures.*
+
+For he is both God and man, mediator between God and men, the true house of God, a holy priesthood, the giver of the Holy Spirit, who regenerates and renews all things again unto God.[^iii-q5-epiphanius2]
+
+### Chrysostom, On 1 Timothy, Chapter 2, Homily 7
+
+*Margin: In Christ the mediator it is required that he be God and man.*
+
+Indeed, a mediator ought to be joined in fellowship with both those whose mediator he is. For this is proper to a mediator, to partake of both those between whom he is mediator. But if he is connected with one in fellowship and separated from the other, he can no longer be called mediator. Unless, therefore, he shares the Father’s nature, he is assuredly not mediator, since he is separated from the Father’s substance. For just as he received a share in human nature when he came to men, so also he did not depart from God’s substance, because he came from God. For because he was in the middle between two natures, he appeared to partake of both. Therefore, just as he became man, so also he was God. For a mere man could never have become mediator at all, since a mediator of this kind had to speak with God. Likewise, God alone could not be mediator, for neither would those whose mediator he came to be receive him.[^iii-q5-chrysostom]
+
+### Ambrose, On Timothy, Chapter 2
+
+*Margin: Christ is mediator according to both natures.*
+
+Hence he declares that God the Father is one, because all authority is from him, and that there is one mediator between God and men, Christ Jesus. For, sent by the Father and made an arbiter, he reconciled God and men, reforming them unto the knowledge of him. For because the Father and Son are one, not in person, but without difference, the Son of God, having assumed flesh, was born man that he might be arbiter between God and men, that the mediator between God and men might be the man Christ Jesus, that is, not without divinity, because man was in God and God in man. That he might be mediator from both and reconcile both, he first accomplished this in himself.[^iii-q5-ambrose]
+
+### Augustine, On Psalm 134
+
+*Margin: How great are the good things God has bestowed upon us in sending his Son as mediator according to both natures.*
+
+But he showed himself such toward men that he even sent bread from heaven, and gave his Son, equal to himself, who is what he himself is, made man and to be slain for men, that through what you are you might taste what you are not. For it was too great a thing for you to taste the sweetness of God, because it was remote and exceedingly high, but you exceedingly abased and lying in the depths. Into this great separation the mediator was sent. Being man, you could not reach God; God became man, so that, since as man you can reach man, because you could not reach God, you might come to God through man. And the man Christ Jesus became mediator between God and men. But if he were man only, by following what you are you would never arrive. If he were God only, by not comprehending what you are not you would never arrive. God became
+
+<!-- source: BNBBAAAAcAAJ, PA43-IA1; extract continues -->
+
+man, that by following man, which you can do, you might reach God, which you could not do.[^iii-q5-ps134]
+
+### Augustine, On Psalm 85
+
+*Margin: The sending of the Son of God in the flesh is God’s greatest gift.*
+
+God could bestow no greater gift upon men than to make his Word, through whom he created all things, their head, and fit them to him as members; that he might be the Son of God and the son of man, and one God with the Father, one man with men; so that, when we speak to God in supplication, we do not separate the Son from him, and, when the body of the Son prays, it does not separate its head from itself. Thus he himself, the one Saviour of his body, our Lord Jesus Christ the Son, both prays for us, and prays in us, and is prayed to by us. He prays for us as our priest; he prays in us as our head; he is prayed to by us as our God. Let us therefore acknowledge both our voices in him and his voices in us.[^iii-q5-ps85]
+
+### Augustine, Confessions, Book 10, Chapter 42
+
+*Margin: The mediator had to have something like God and something like men.*
+
+But the mediator between God and men had to have something like God and something like men, lest, being like men in both respects, he should be far from God, or, being like God in both respects, he should be far from men, and thus should not be mediator.[^iii-q5-confessions]
+
+### Augustine
+
+*Margin: How Christ’s conception in the Virgin’s womb took place.*
+
+He would not be mediator between God and men unless the same were God and the same man, one and true in both. The whole Trinity, whose will and operation are one, made that form of a servant which was assumed by the Son alone. But flesh was not first assumed in the Virgin’s womb and divinity afterward came into the flesh; rather, as soon as the Word came into the womb, the truth of his own nature being preserved, he was made flesh and perfect man, and was born in the truth of flesh and soul.[^iii-q5-augustine-conception]
+
+### Cyril, On John, Book 11, Chapter 27
+
+*Margin: A very effectual cause why God willed to assume human nature.*
+
+Christ, therefore, is the bond of our union with God the Father, naturally united to us as man, but to God the Father as God. For it was not possible for man’s nature, subject to corruption, to ascend to immortality, unless the immortal and unchangeable nature had descended to it and, by communion and participation in itself, raised us from the bounds of our mortality, restored to its own good. Therefore we have been perfected and brought back to union with God the Father through the mediation of the Saviour, that is, Christ. For, receiving bodily and substantially, as has been said, the Son of God who is united by nature to the Father, we are made illustrious and glorified, having become partakers of the highest nature.[^iii-q5-cyril]
+
+### Bernard, On the Annunciation of the Lord, Sermon 3
+
+*Margin: Christ is mediator according to both natures.*
+
+Therefore this Christ Jesus, the faithful mediator, just as he joined the substance of God and man in one person by an ineffable mystery, so also in the reconciliation itself, employing the counsel of the Most High, did not desert the equity of his middle position, rendering to each what was due: honour to God, compassion to man.[^iii-q5-bernard]
+
+<!-- RESUME: PA43-IA1 bottom, Locus III Question V, Fulgentius Book1 To King Thrasamund beginning Idem Deus totam in se suscepit naturam hominis, remains untranslated. Question V first12 extracts12 margins translated. -->
 
 
 
@@ -3742,3 +3828,28 @@ Therefore we venerate Christ’s two births: one from the Father before the ages
 [^iii-q4-damascene3]: PA42-IA1. The rejection of conversion, alteration, nonexistence and a composite nature is retained without conflating the last phrase with the preceding extract’s composite hypostasis. Exact external Latin collation remains open.
 
 [^iii-q4-damascene4]: PA42-IA1. Parallel located in Orthodox Faith3.7 at the link above. Musculus ends after “for us, and according to us, and above us”; the fuller authorial explanations are not part of this extract and have not been imported.
+
+
+[^iii-q5-hilary]: PA42-IA1. The historical work-title is retained. The passage is located in [Hilary, On the Trinity9.3](https://www.newadvent.org/fathers/330209.htm); its Latin also appears in PL10, columns283–284. The printed *utrumque unum* and the intertwined God/man statements are translated without reducing them to a summary. Exact early Latin intermediary remains open.
+
+[^iii-q5-lactantius]: PA42-IA1. Greek μεσίτης is transliterated *mesitēs*, “mediator.” The two conditional arguments and the internal “as was said above” are retained. Printed Book4 chapter25 remains to be externally collated; the pointer is not an instruction to insert additional material.
+
+[^iii-q5-epiphanius1]: PA42-IA1–PA43. The source combines adapted 1Timothy2:5 and Philippians2:6–7. Its “Jesus Christ” order, “also,” and explicit emptying language are retained rather than silently harmonized with KJV; canonical wording checked against the repository KJV. The heading names Ancoratus but supplies no section. The concluding both-natures statement is preserved; external section collation remains open.
+
+[^iii-q5-epiphanius2]: PA43. The second extract is separately headed and retained in full, including the house, priesthood, and giver-of-the-Spirit descriptions. The antecedent of “who” follows the source’s syntax without an added identification. Exact section remains uncollated.
+
+[^iii-q5-chrysostom]: PA43. Located in [Chrysostom, Homily7 on First Timothy](https://www.newadvent.org/fathers/230607.htm), in the discussion of 1Timothy2:5. The entire printed argument is preserved. The fuller parallel includes a comparison with a place between two places which Musculus does not print; it has not been imported. Exact Latin intermediary remains open.
+
+[^iii-q5-ambrose]: PA43. The historical Ambrose attribution and chapter2 are retained; exact authorship and commentary edition remain unverified. The unusual *sed indifferenti* is rendered “but without difference,” without silently supplying a noun such as substance. All three reconciliation statements and the closing “in himself” are preserved.
+
+[^iii-q5-ps134]: PA43–PA43-IA1. The printed Psalm134 numbering is retained. The corresponding English [Psalm135 exposition](https://www.newadvent.org/fathers/1801135.htm) abridges this part of the discussion and is not a full line-by-line witness to the extract. The source reads *hominem factum*, “made man”; full direct Latin collation remains pending. The two contrasting conditions, “man only” and “God only,” are retained without shortening the argument.
+
+[^iii-q5-ps85]: PA43-IA1. Located at the opening of the [English Psalm86 exposition](https://www.newadvent.org/fathers/1801086.htm), corresponding to the source’s Psalm85 numbering. All three relations—for us, in us, and prayed to by us—and their priest/head/God explanations are preserved. Musculus prints “the Son” at the end of the Saviour designation, not the parallel’s expanded “Son of God.”
+
+[^iii-q5-confessions]: PA43-IA1. Confirmed in the [Latin Confessions10.42.67](https://bkv.unifr.ch/fr/works/cpl-251/versions/confessiones-pl/divisions/187). Both repeated “in both respects” clauses are retained; the surrounding discussion, not excerpted by Musculus, is not imported.
+
+[^iii-q5-augustine-conception]: PA43-IA1. The source gives only Augustine’s name. The same sequence is present in [Peter Lombard, Sentences3, distinction2, section3](https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli3.html), where the first sentence is attributed to On the Trinity1. This establishes a parallel, not Musculus’s immediate intermediary. Musculus’s final connective “and” differs from the parallel’s “that is”; the printed sequence is retained.
+
+[^iii-q5-cyril]: PA43-IA1. The enlarged heading reads Book11 chapter27, not the defective OCR’s chapter17. The complete descent/ascent argument and the bodily/substantial reception wording are retained. Exact historical chapter mapping and Latin intermediary remain unresolved.
+
+[^iii-q5-bernard]: PA43-IA1. A magnified diagnostic crop confirms the printed Sermon3 heading. Both sides of the final allocation, honour to God and compassion to man, are retained. Exact external sermon identification remains open; “middle position” renders the printed *mediam* without dropping it.

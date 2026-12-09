@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–IIII complete through the final John of Damascus extract on PA42-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA42-IA1 middle, Locus III Question V heading “Estne Christus verus et perfectus Deus & homo.”** QuestionIIII complete with21 extracts21 margins. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I and II; Locus III outline, Scripture catena, Questions I–IIII complete, and the first12 extracts of QuestionV through Bernard Annunciation Sermon3 on PA43-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA43-IA1 bottom, Locus III Question V, Fulgentius Book1 To King Thrasamund, “Idem Deus totam in se suscepit naturam hominis.”** QuestionV first12 extracts12 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -190,3 +190,7 @@ Completed QuestionIII with7 further extracts7 margins and three closing council 
 ## Tranche T28 — 2026-12-09
 
 QuestionIIII completed with15 additional extracts15 margins (21/21 total), PA41-IA1 through PA42-IA1 upper. Three enlarged scans compared; damaged OCR on PA42 bypassed by direct reading. Gregory excerpts located in Letter101 to Cledonius; Damascene parallels in Orthodox Faith3.6–7. Prior conception-note comparison advanced: Lombard Sentences3 d2 section3 reads priusquam and suae carnis acceptione, unlike the Musculus printing; variants disclosed without silent correction. Maxentius propter veritatem and Damascene inassumptibile also preserved and flagged. Next QuestionV heading untranslated. Local tranche only; batch pushes unchanged.
+
+## Tranche T29 — 2026-12-09
+
+QuestionV first12 extracts12 margins complete, PA42-IA1 heading through Bernard Annunciation Sermon3 on PA43-IA1. Three enlarged scans compared; OCR on PA43 and verso severely incomplete, so direct visual reading governed. Hilary Trinity9.3, Chrysostom First Timothy Homily7, Augustine Psalm85 opening and Confessions10.42.67 located; anonymous Augustine conception sequence also located in Lombard. Psalm134 English parallel is abridged and not full external verification. Cyril heading confirmed chapter27; Bernard numeral3 confirmed by crop. Next Fulgentius To King Thrasamund1 untranslated. Local commits retained for later bulk push.

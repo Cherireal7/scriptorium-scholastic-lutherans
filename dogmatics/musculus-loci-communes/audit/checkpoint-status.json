@@ -1,7 +1,7 @@
 {
-  "master_sha256": "e20305c3f3b39ea7f20a5b5b1aaa234f8e68298f839c1a0601e7f5d8e41affaf",
-  "word_count_including_notes_and_anchors": 66218,
-  "footnote_definitions": 261,
+  "master_sha256": "a613d142240de04fda6b607188b28914233d0b9a6e9fad26f31d06f736a39466",
+  "word_count_including_notes_and_anchors": 68342,
+  "footnote_definitions": 273,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA42-IA1 middle, Locus III Question V heading Estne Christus verus et perfectus Deus & homo, remains untranslated. Question IIII complete:21 extracts21 margins."
+    "PA43-IA1 bottom, Locus III Question V, Fulgentius Book1 To King Thrasamund beginning Idem Deus totam in se suscepit naturam hominis, remains untranslated. Question V first12 extracts12 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
