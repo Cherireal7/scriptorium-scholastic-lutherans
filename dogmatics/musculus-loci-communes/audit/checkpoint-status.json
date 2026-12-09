@@ -1,7 +1,7 @@
 {
-  "master_sha256": "386eaca3b2b4652e29d7638ebedf4ebf1d83cb7064a7908e1c9a3400fff5eb82",
-  "word_count_including_notes_and_anchors": 101983,
-  "footnote_definitions": 436,
+  "master_sha256": "dfccda4839c26f8952a8791d092c52b383a0bf2cd09cdf0c87d171ce6fa894cb",
+  "word_count_including_notes_and_anchors": 103739,
+  "footnote_definitions": 447,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA63 bottom, Locus IIII Question III, Bernard Sermon on the Lord's Passion beginning Mirabilis passio tua Domine Iesu, remains untranslated. QuestionIII first15 extracts15 margins translated."
+    "PA64 bottom, Locus IIII Question IIII heading Dic oracula Sybillarum et Apollinis de passione et nativitate Christi and response on PA64-IA1, remain untranslated. QuestionIII complete26 extracts25 margins."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

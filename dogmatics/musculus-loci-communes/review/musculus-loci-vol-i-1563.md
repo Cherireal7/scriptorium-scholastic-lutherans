@@ -4542,7 +4542,71 @@ O wonderful arrangement of judgment, and ineffable ordering of the mystery! The 
 
 I have acted unrighteously; you are visited with punishment. I have committed the deed; you are struck by vengeance. I have perpetrated the crime; you are subjected to torture. I have been proud; you are humbled. I have swollen with pride; you are diminished. I have been disobedient; you, obedient, pay for the crime of disobedience. I have obeyed gluttony; you are afflicted with hunger. The tree swept me away into unlawful desire; perfect charity led you to the cross. I presumed upon what was forbidden; you underwent the piercing point. I delight in food; you labour on the gibbet. I enjoy pleasures; you are torn by nails. I taste the sweetness of the fruit; you taste the bitterness of gall. Eve, laughing, rejoices with me; Mary, weeping, suffers with you. Behold, King of glory, behold my impiety and your manifest mercy. See my unrighteousness, and your righteousness is evident.[^iv-q3-aug-medit7b]
 
-<!-- RESUME: PA63 bottom, Locus IIII Question III, Bernard Sermon on the Lord's Passion beginning Mirabilis passio tua Domine Iesu, remains untranslated. QuestionIII first15 extracts15 margins translated. -->
+### Bernard, Sermon on the Lord’s Passion
+
+*Margin: Christ’s passion heals our sufferings.*
+
+Wonderful is your passion, Lord Jesus, which has driven away the sufferings of us all. It has made propitiation for all our iniquities, and is never found ineffective against any plague of ours. For what is so deadly that it cannot be saved by your death?[^iv-q3-bernard-passion]
+
+### Bernard, Sermon on the Lord’s Supper
+
+*Margin: The efficacy of Christ’s passion in draining away all sins.*
+
+It is therefore clear that this passion is most powerful for draining away every kind of sin. But who knows whether it has been given to me? It has been given to me, because it could not be given to another. To an angel? But he had no need of it. To the devil? But he does not rise again.[^iv-q3-bernard-supper1]
+
+### In the Same Place
+
+*Margin: Why Christ appeared in the form of a servant.*
+
+For Christ immersed himself more closely and more deeply in the universal misery of men, lest that keen eye of the devil should perceive this great mystery of godliness. Therefore he was found in appearance, and in every aspect of his appearance, as a man; nor did any sign of singularity appear in him as regards what is due to nature. For because he was found thus, he was crucified.[^iv-q3-bernard-supper2]
+
+### Bernard, Sermon 61 on the Song of Songs
+
+*Margin: The Lord’s wounds are an opening through which we may see the Lord’s will.*
+
+“For who hath known the mind of the Lord? or who hath been his counsellor?” But the piercing [nail] has become for me a key that unlocks, so that I may see the Lord’s will. Why should I not see through the opening? The nail cries out, the wound cries out, that God truly is in Christ, reconciling the world to himself. Iron passed through his soul and drew near his heart, so that he should no longer be unable to sympathize with my infirmities. The secret of the heart lies open through the openings in the body; that great mystery of godliness lies open; the bowels of the mercy of our God lie open, whereby the dayspring from on high has visited us. Why should the inward parts not lie open through the wounds? For in what could it have shone forth more clearly than in your wounds that you, Lord, are sweet and gentle and of great mercy?[^iv-q3-bernard-song61]
+
+### Bernard, On the Interior House, Chapter 34
+
+*Margin: By his death the Son of God removed every cause of despair.*
+
+I could certainly have despaired because of my excessive sins and vices, my faults and infinite negligences, which I have committed and daily commit without ceasing, in heart, mouth, deed, and every way in which human frailty can sin, unless your Word, O God, had become flesh and dwelt among us. But now I dare not despair, because he, subject to you unto death, even the death of the cross, took away the handwriting of our sins and, affixing it to the cross, crucified sin and death.[^iv-q3-bernard-house34]
+
+### Bernard, On the Song of Songs
+
+*Margin: The fruit and effect of Christ’s passion.*
+
+Your passion, Lord Jesus, is the last refuge, the unique remedy, unfailing wisdom: when righteousness is insufficient and merits fail, it comes to our aid. For when my strength fails, I am not troubled, I do not distrust. I know what I shall do: I will take the cup of salvation. I know that my merits are insufficient. But I confidently appropriate to myself from the Lord’s inward parts what I lack in myself. For they overflow with mercy, nor are openings lacking through which it may flow out. They pierced hands and feet, and pierced his side with a spear; and through these clefts I may suck honey out of the rock and oil out of the hardest stone: that is, taste and see that the Lord is sweet.[^iv-q3-bernard-song-composite]
+
+### In the Same Place, Sermon 62
+
+*Margin: The efficacy of meditating on Christ’s wounds.*
+
+What is so effective for healing the wounds of conscience, and also for purifying the mind’s sight, as diligent meditation upon Christ’s wounds?[^iv-q3-bernard-song62]
+
+### Bernard, Sermon 1 at the Beginning of the Fast
+
+*Margin: Christ suffered for us and left us an example of suffering.*
+
+You bear my sorrows and suffer for me; you pass first through the narrow opening of the passion, that you may provide so broad an entrance for the members who follow.[^iv-q3-bernard-fast1]
+
+### Bernard, Sermon 2 on the Day of Pentecost
+
+*Margin: The hardness of hearts which are not moved by so great a price of redemption.*
+
+The Father does not spare the Son, that he may redeem the servant; the Son most willingly gives himself up; each sends the Holy Spirit, and the Spirit himself makes intercession for us with groanings which cannot be uttered. O hard, hardened, and obstinate sons of Adam, whom such kindness, such a flame, so great an ardour of love, so ardent a lover does not soften—he who expends such precious wares for worthless little bundles![^iv-q3-bernard-pentecost2]
+
+### Bernard, Sermon 22 on the Song of Songs
+
+*Margin: How the immortal God suffered.*
+
+Your passion is the last refuge, the unique remedy. When wisdom fails, righteousness is insufficient, and the merits of holiness give way, it comes to our aid. For who would presume that his own wisdom, or righteousness, or holiness is sufficient for salvation? “Not that we are sufficient,” he says, “of ourselves to think any thing as of ourselves; but our sufficiency is of God.” Therefore, when my strength fails, I am not troubled, I do not distrust. I know what I shall do: “I will take the cup of salvation, and call upon the name of the LORD.”[^iv-q3-bernard-song22]
+
+### Augustine, On the Creed, Book 2, Chapter 6
+
+For Christ died for the ungodly. Immediately he unfastened the little sack of his flesh on the wood of the cross and paid our price to the exactor. There he at once made that thief a confessor, so that through him he might restore the ruin of the ungodly, [they] seeing redeemed the man whom the devil had made a murderer. See the Lord of hosts working miracles even in death itself. Then the thief confesses, when Peter was troubled; then the one acknowledged him, when the other denied him. But did the Lord, because he gained the thief, lose Peter the denier? Far be it, far be it! He who was pouring out the price was dealing with both: showing in Peter that no righteous man ought to presume upon himself; in the thief, that no ungodly man who turns can perish. Let the good man fear lest he perish through pride; let the evil man not despair because of his great wickedness, etc.[^iv-q3-aug-creed2-6]
+
+<!-- RESUME: PA64 bottom, Locus IIII Question IIII heading Dic oracula Sybillarum et Apollinis de passione et nativitate Christi and response on PA64-IA1, remain untranslated. QuestionIII complete26 extracts25 margins. -->
 
 
 
@@ -5451,3 +5515,25 @@ I have acted unrighteously; you are visited with punishment. I have committed th
 [^iv-q3-aug-questions55]: PA63. Historical attribution and Question55 retained; independent collation and authorship verification remain outstanding. The Roman inclusive date, eight days before the Kalends of April, is March25. The equinox and creation chronology are the excerpt’s historical claims, not an independently verified date for the Crucifixion or a statement of the modern astronomical equinox. Both the creation and renewal arguments are retained.
 
 [^iv-q3-aug-medit7b]: PA63. The printed *Ibidem cap.7* is retained, although it follows the Questions citation. The text is located in the same Meditations7 parallel cited above, immediately after the first extract; thus the pointer returns to that work. Musculus prints *aculeum*, “piercing point,” where the parallel has *equuleum*, “rack”; the source reading is retained. It also has *clara pietas*, “manifest mercy,” against the parallel’s *claret pietas*, “mercy shines forth,” and changes the tree/desire construction. All six judicial contrasts, six questions, and the full first-person antitheses are retained. The parallel continues with another paragraph, which is outside Musculus’s excerpt and has not been added.
+
+[^iv-q3-bernard-passion]: PA63–PA63-IA1. Parallel located in Bernard’s [Sermon for Wednesday in Holy Week, On the Lord’s Passion](https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Tempore._In_Feria_IV_Hebdomadae_Sanctae%2C_MLT.pdf). The historical shorter heading is retained. The repeated *passio/passiones* links Christ’s passion to human sufferings; it has not been reduced to a summary statement about redemption.
+
+[^iv-q3-bernard-supper1]: PA63-IA1. Parallel located in Bernard’s Holy Week passion sermon, section10, in [PL183](https://upload.wikimedia.org/wikipedia/commons/4/4f/Patrologiae_cursus_completus_183.pdf). Musculus’s Lord’s Supper heading is retained rather than silently replaced. The source prints *alteri*, “to another,” whereas the consulted parallel prints *aliter*, “otherwise”; the source reading is preserved. The angel and devil questions and both answers are complete.
+
+[^iv-q3-bernard-supper2]: PA63-IA1. Same section10 parallel as the preceding extract. Musculus separates the selections and omits the intervening explanation of the servant’s form; that material is not inserted. Philippians2:7–8 checked against the local KJV. *Quantum ad naturae debitum* is closely rendered; the distinction between outward appearance and what is due to nature is not replaced with an editorial doctrinal paraphrase.
+
+[^iv-q3-bernard-song61]: PA63-IA1. Parallel located in [Song of Songs61.4, Latin text](https://dick.wursten.be/bernard_sermo61_Lat-Nl_holtes-rots-wonden-zijde-turbabor.html). Enlarged source crop confirms *clauum*, accusative, where the parallel has nominative *clavus*. “[Nail]” marks the minimal grammatical correction required by the sentence; the anomalous printed ending is disclosed here. The Latin wordplay is *clavis*, key, and *clavus*, nail. Romans11:34;2Corinthians5:19;Hebrews4:15;Luke1:78 checked against the local KJV; the excerpt’s present tense and body imagery are retained. The paragraph stops before the parallel’s following sentence on laying down one’s life.
+
+[^iv-q3-bernard-house34]: PA63-IA1. The scan reads Chapter34, against raw OCR54. A parallel beginning *Desperare utique potuissem* is indexed in the [Latin Interior House text](https://www.mercaba.es/germania/conciencia_de_bernardo.pdf); exact section and authorship remain unverified. John1:14, Philippians2:8 and Colossians2:14 checked against the local KJV. The source’s application of the handwriting to “our sins” is retained; it is not replaced with the KJV’s “ordinances.”
+
+[^iv-q3-bernard-song-composite]: PA63-IA1–PA64. The source prints *indeficiens sapientia*, “unfailing wisdom,” in the opening, whereas its later Sermon22 quotation has *deficiente sapientia*, “when wisdom fails.” Both are retained in their respective places. The later portion beginning *Ego vero fidenter* is located in Song of Songs61.4, in the Latin parallel cited above; the precise origin and assembly of the whole composite excerpt remain open. Psalm116:13;22:16;Deuteronomy32:13;Psalm34:8 checked. The source omits a possessive after “hands”; none has been added. The spear and sweet-tasting imagery are preserved as printed.
+
+[^iv-q3-bernard-song62]: PA64. Historical Sermon62 pointer retained; exact independent section remains uncollated. The two effects—healing conscience and purifying the mind’s sight—are both preserved.
+
+[^iv-q3-bernard-fast1]: PA64. Printed Sermon1 at the Beginning of the Fast retained; independent location remains unverified. The narrow opening/broad entrance contrast is retained without changing it into the separate biblical narrow-gate saying.
+
+[^iv-q3-bernard-pentecost2]: PA64. Printed Pentecost Sermon2 retained; independent section remains unverified. Romans8:26 checked against the local KJV. The source explicitly says both Father and Son send the Spirit. The commercial imagery *viles sarcinulae / pretiosae merces*, “worthless little bundles / precious wares,” is retained, as is the triple hardness of Adam’s sons.
+
+[^iv-q3-bernard-song22]: PA64. The margin “How the immortal God suffered” is present beside this extract, although it does not closely describe the paragraph; it is retained in its printed position. Historical Sermon22 retained; exact collation remains open. The source here prints *deficiente sapientia*, unlike the earlier composite extract. 2Corinthians3:5 and Psalm116:13 checked against the local KJV. The repeated refuge and remedy sentences have not been omitted as duplicates.
+
+[^iv-q3-aug-creed2-6]: PA64. Historical Book2, Chapter6 retained; exact independent location and attribution remain unverified. *Videntes redemptum* has an unexpressed plural subject following singular *per eum*; “[they]” marks that syntactic discontinuity without inventing an explicit referent. *Persolvit* with the little sack is rendered “unfastened,” in contrast to the ensuing payment of the price. “Exactor” preserves the source’s unspecified recipient rather than identifying him editorially. The thief/Peter antitheses, repeated *Absit*, final exhortations, and printed *etc.* are retained. This completes QuestionIII.

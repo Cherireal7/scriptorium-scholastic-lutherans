@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified bulk push: **2481683**, 2026-12-09 ~15:45+03;17 accumulated commits pushed from00b2383. Later tranches remain local until the next batch.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; all16 QuestionII extracts through Jerome Letter32 on PA61-IA1; first15 QuestionIII extracts through the second Meditations7 selection on PA63. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA63 bottom, QuestionIII, Bernard Sermon on the Lord’s Passion, Mirabilis passio tua Domine Iesu.** QuestionI complete:106 extracts105 margins. QuestionII complete:16 extracts16 margins. QuestionIII first15 extracts15 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; all16 QuestionII extracts through Jerome Letter32 on PA61-IA1; all26 QuestionIII extracts through Augustine On the Creed2.6 on PA64. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA64 bottom, QuestionIIII heading Dic oracula Sybillarum et Apollinis de passione et nativitate Christi; response continues PA64-IA1.** QuestionI complete:106 extracts105 margins. QuestionII complete:16 extracts16 margins. QuestionIII complete:26 extracts25 margins. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -303,3 +303,11 @@ Next6 extracts6 margins translated: Ambrose Faith2 three selections; Cross55 twi
 ## Tranche T56 — 2026-12-09
 
 Next5 extracts5 margins translated: Meditations7; Seasons114 and112; Questions55; return to Meditations7. QIII15/15 total. PA62-IA1 lower and PA63 enlarged scans/OCR compared. Meditations7 and supposititious Sermons153.1/156.1 parallels located; historical headings retained. Redemptae mercedis provisional; aculeum/clara variants preserved; March25 inclusive date explained without endorsing chronology. Next Bernard Mirabilis untranslated. Last verified bulk push2481683; newer tranches local.
+
+## Tranche T57 — 2026-12-09
+
+Final11 extracts10 margins translated; QuestionIII complete26/25. PA63 bottom PA63-IA1 and PA64 scans/OCR compared; enlarged crop confirms malformed clavum. Bernard Holy Week10 and Song61.4 parallels located; historical Lord’s Supper heading retained. Alteri/aliter and indeficiens/deficiente differences preserved; nail emendation bracketed. KJV quotations checked. Remaining historical loci and Augustine videntes subject disclosed. Next QuestionIIII heading untranslated. Last verified bulk push2481683; accumulated newer work ready for batch push.
+
+### Source-sequence coverage at T57
+
+The resume point lies at the bottom of PA64 (image135 of554):134 earlier images passed and part of135 translated;419 later images remain, plus the untranslated heading on the current image. Approximately24.2 percent source-sequence coverage, not word-weighted translation completion. The denominator includes blanks and duplicate/displaced scans; physical completeness, whole-volume review and finished PDF/DOCX remain outstanding.
