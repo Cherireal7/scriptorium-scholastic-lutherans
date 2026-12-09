@@ -1,7 +1,7 @@
 {
-  "master_sha256": "17e769cc948c83c45c65fcb39a21f77ff6acdafebb30e6b1f939955d1ecaf976",
-  "word_count_including_notes_and_anchors": 80660,
-  "footnote_definitions": 327,
+  "master_sha256": "45a337d2bce3fbe2aa0d3ccef8b2a082a4bc565767d3531190f292ca901a215e",
+  "word_count_including_notes_and_anchors": 81532,
+  "footnote_definitions": 330,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA51 bottom, Locus IIII Question I, Epiphanius Ancoratus next IBIDEM beginning An non est homo qui venit in praeeminentia Deitatis, continues onto PA51-IA1; remains untranslated. QuestionI first28 extracts27 margins translated."
+    "PA51-IA1 bottom, Locus IIII Question I, Jerome In the Creed of Rufinus next IBIDEM beginning Sed dicit aliquis Nunquid haec de Domino intelligenda sunt, continues onto PA52; remains untranslated. QuestionI first31 extracts30 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

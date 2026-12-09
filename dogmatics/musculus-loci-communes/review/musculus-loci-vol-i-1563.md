@@ -3738,7 +3738,33 @@ And just as a stain on a garment does not touch the body of the wearer, yet the 
 
 For once he died for us, enduring suffering because of our sufferings. Once he tasted death, even the death of the cross. The Word himself willingly went forth to death for our sake, that by death he might put death to death. The Word was made flesh, not suffering in the divinity, but suffering with the human nature. The suffering is reckoned his, while he himself remains in immortality. For he himself said, “I am the life.” Nor is our hope through the flesh. For he says, “Cursed is he who hopes in man, and he shall be like a wild tamarisk in the desert.”[^iv-q1-epiphanius-ancoratus2]
 
-<!-- RESUME: PA51 bottom, Locus IIII Question I, Epiphanius Ancoratus next IBIDEM beginning An non est homo qui venit in praeeminentia Deitatis, continues onto PA51-IA1; remains untranslated. QuestionI first28 extracts27 margins translated. -->
+### In the Same Place
+
+Is he not man who came in the pre-eminence of divinity? For
+
+<!-- source: BNBBAAAAcAAJ, PA51-IA1; extract continues -->
+
+our hope of salvation is not in man. For no one among all men, from Adam himself onward, could work salvation except God the Word made man, so that hope should not be in man, but in the living God made true man. For every priest taken from among men is appointed for men, as it is written. Therefore the Lord took flesh from our flesh, and God the Word became man like us, so that in the divinity he might give us salvation, and in his humanity might suffer for us men, dissolving suffering through suffering and putting death to death through his own death.
+
+*Margin: How suffering is reckoned in the divinity.*
+
+But the suffering was reckoned to the divinity, although the divinity is free from suffering, because the holy and impassible God the Word so willed.
+
+There is an illustration of this sort: as when someone is clothed in a garment, and blood sprinkled upon the garment stains it but does not reach the body of the wearer, yet the stain from the blood is referred to him who is clothed in the garment. Thus Christ suffered in the flesh, in the Lord’s own manhood, I say, which he himself formed, God the Word who descended from heaven, as Saint Peter says: “Being put to death in the flesh, but quickened by the Spirit.” And again: “Forasmuch then as Christ hath suffered for us in the flesh.” Therefore do you also take up the same understanding. Thus you refer the blood in the garment to the wearer, because the suffering of the flesh was reckoned to him with reference to the divinity, which itself suffered nothing, so that the world should not have hope in man, but that in the Lord’s manhood, the divinity sustaining it, the suffering should be referred to the divinity, so that the divinity’s very freedom from suffering might become salvation for the world; that the suffering which took place in the flesh should be referred to the divinity, even though the divinity itself suffered nothing, so that Scripture might be fulfilled, saying: “For had they known it, they would not have crucified the Lord of glory,” etc. Therefore the Lord was crucified, and we adore him who was crucified and buried, and who rose again on the third day and ascended into heaven.[^iv-q1-epiphanius-ancoratus3]
+
+### In the Same Place
+
+*Margin: One Lord, and not two; and the same one suffered in the flesh.*
+
+For the Word was made flesh, not undergoing change, nor the divinity being transformed into humanity, but in such a way that he united his holy perfection and divinity into one. For there is one Lord Jesus Christ, and not two: the same God, the same Lord, the same King. The same one suffered in the flesh, and rose again, and ascended into heaven in that very body, sitting gloriously at the Father’s right hand, to come in that very body in glory to judge the living and the dead.[^iv-q1-epiphanius-ancoratus4]
+
+### Jerome, In the Creed of Rufinus
+
+*Margin: How the divine nature in Christ descended into death.*
+
+Therefore Christ suffers in the flesh without any loss or injury to the divinity; but, that he might work salvation through the infirmity of the flesh, the divine nature descended into death, not to be detained by death according to the law of mortals, but that, rising again through himself, he might open the gates of death.[^iv-q1-rufinus17]
+
+<!-- RESUME: PA51-IA1 bottom, Locus IIII Question I, Jerome In the Creed of Rufinus next IBIDEM beginning Sed dicit aliquis Nunquid haec de Domino intelligenda sunt, continues onto PA52; remains untranslated. QuestionI first31 extracts30 margins translated. -->
 
 
 
@@ -4425,3 +4451,10 @@ For once he died for us, enduring suffering because of our sufferings. Once he t
 [^iv-q1-epiphanius-ancoratus1]: PA51. The source explicitly changes its heading to Ancoratus. The enlarged diagnostic crop confirms *fleuit*, “he wept,” and a question after *Dei verbum*; these govern the translation over a preliminary misreading. The printed neuter *passum est* follows the reference to the Word. The outside/not-outside sequence and the garment illustration are retained. Isaiah50:6 supplies the scourging and spitting language, adapted into prose; no omitted biblical clauses have been supplied. Exact Ancoratus section and historical Latin edition remain uncollated.
 
 [^iv-q1-epiphanius-ancoratus2]: PA51. The distinct heading and marginal note are retained. The death language draws on Hebrews2:9 and Philippians2:8, and “I am the life” on John14:6; no fuller quotations are inserted. The concluding Jeremiah17:5–6 adaptation prints *syluestris myrica*, “wild tamarisk,” against the KJV’s “heath,” and retains only the cited portions. The printed assertion concerning hope through the flesh is preserved rather than softened. Exact external section remains open.
+
+
+[^iv-q1-epiphanius-ancoratus3]: PA51–PA51-IA1. The historical Ancoratus attribution continues. The opening question and all repetitions of the garment illustration are retained. Hebrews5:1 is adapted with “priest,” not the KJV’s “high priest,” and with a shorter boundary. The 1Peter3:18/4:1 and1Corinthians2:8 clauses were checked against the KJV. *Itaque etiam vos eandem intelligentiam assumite* is rendered as the printed injunction to take up the same understanding; it also echoes the remainder of 1Peter4:1, but the source’s *intelligentiam* has not been replaced with an armour metaphor. The long clause beginning *ut ne in hominem* is irregular: *Deitate sustinente* is provisionally taken as the divinity sustaining the manhood, and *ipsa Deitatis a passione alienitas* as subject of the following salvation clause. These constructions remain open to Latin-edition collation; no missing predicate or doctrinal qualification is silently added.
+
+[^iv-q1-epiphanius-ancoratus4]: PA51-IA1. Musculus prints *suam sanctam perfectionem ac Deitatem in unam*, “his holy perfection and divinity into one,” with an elliptical feminine *unam*. The translation preserves that ellipsis without supplying a second nature or a new technical definition. The complete sequence of suffering, resurrection, ascension, session and future judgment is retained. Exact external section and historical Latin intermediary remain uncollated.
+
+[^iv-q1-rufinus17]: PA51-IA1. The heading prints *Hieron. in Symbolo Ruffini* and is preserved as “Jerome, In the Creed of Rufinus.” The passage is found in [Rufinus, Commentary on the Apostles’ Creed17](https://www.newadvent.org/fathers/2711.htm), not established here as an independent work of Jerome. The historical heading should therefore not be taken as a verified attribution. The English parallel includes “through the flesh” beside the divine nature’s descent; Musculus’s excerpt lacks that additional phrase and is translated as printed. Exact early Latin intermediary remains unverified.
