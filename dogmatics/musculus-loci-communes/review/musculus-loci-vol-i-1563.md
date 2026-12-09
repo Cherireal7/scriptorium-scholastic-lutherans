@@ -4987,7 +4987,121 @@ Therefore man, a son of the resurrection, lives in hope. In hope lives the city 
 
 **V.** In how many senses “spirit” is said, and how many different appellations it has.[^vi-outline]
 
-<!-- RESUME: PA68, LocusVI Scripture catena headed Spiritus sanctus and beginning Genesis1 Spiritus Dei ferebatur super aquas remains untranslated. LociI–V translated; LocusV QuestionIII complete6 extracts6 margins. LocusVI heading and5-item outline complete. -->
+## The Holy Spirit: Scripture Testimonies
+
+**Genesis 1.** The Spirit of God moved upon the waters.
+
+**Genesis 6.** My spirit shall not remain in man for ever, because he is flesh.[^vi-catena-genesis]
+
+**Numbers 11.** I will take of thy spirit and give it to them, that they may bear with thee the burden of the people.
+
+**Judges 6.** The Spirit of the Lord clothed Gideon.
+
+**1 Kings 16.** The Spirit of the Lord departed from Saul, and an evil spirit troubled him.[^vi-catena-histories]
+
+**2 Kings 3.** See the chapter concerning the spirit of Elijah resting upon Elisha.
+
+**2 Kings 23.** The Spirit of the Lord spoke through me, and his word spoke through my tongue.
+
+**Nehemiah 9.** Thou gavest thy good spirit to instruct them.
+
+**1 Chronicles 1.** The spirit clothed Abisai, chief among the thirty.
+
+**2 Chronicles 24.** The Spirit of the Lord also clothed Zechariah, the son of Jehoiada the priest.
+
+**Job 33.** The spirit of God hath made me, and the breath of the Almighty hath given me life.
+
+**Job 26.** His spirit hath garnished the heavens.
+
+**Job 27.** The spirit of God is in my nostrils; my lips shall not speak wickedness.
+
+**Psalm 32.** By the word of the LORD were the heavens made; and all the host of them by the breath of his mouth.[^vi-catena-psalms]
+
+**Psalm 50.** Create in me a clean heart, O God, and renew a right spirit within me. Cast me not away from thy face, and take not thy Holy Spirit from me. Restore unto me the joy of thy salvation, and strengthen me with a princely spirit.
+
+**Psalm 141.** Thy good spirit shall lead me into a right land.
+
+**Ecclesiasticus.** For my spirit is sweeter than me, and my inheritance than honey and the honeycomb.[^vi-catena-eccles]
+
+**Wisdom 1.** The Spirit of the Lord hath filled the whole earth.[^vi-catena-wisdom]
+
+**Wisdom 12.** O how sweet is thy spirit, O Lord.
+
+**Isaiah 11.** With the spirit of his lips he shall slay the wicked.[^vi-catena-isaiah]
+
+**Isaiah 40.** The Spirit of God hath blown upon it.
+
+**Isaiah 60.** The Spirit of the Lord is upon me, because he hath anointed me.
+
+**Isaiah 63.** The Spirit of the Lord was his guide.
+
+**Zechariah 12.** And I will pour upon the house of David and upon the inhabitants of Jerusalem the spirit of grace and of prayers, that they may look unto me, namely him whom they have pierced, etc.[^vi-catena-prophets]
+
+**Joel 2.** I will pour out my spirit upon all flesh, etc.
+
+**Ezekiel 1.** The spirit of life was in you.
+
+**Haggai 2.** My spirit shall be in the midst of you.
+
+**Matthew 3.** And he saw the Spirit of God descending like a dove.[^vi-catena-gospels]
+
+**Matthew 4.** Then was Jesus led up of the spirit into the wilderness to be tempted of the devil.
+
+**Matthew 12.** Whosoever speaketh against the Holy Ghost, it shall not be forgiven him, neither in this world, neither in the world to come.
+
+**Matthew 13.** See the chapter concerning sin against the Holy Spirit.
+
+**Luke 12.** And when they bring you unto the synagogues, and unto magistrates, and powers, take ye no thought how or what thing ye shall answer, or what ye shall say: For the Holy Ghost shall teach you in the same hour what ye ought to say.
+
+**John 1.** I saw the Spirit descending from heaven like a dove, and it abode upon him.
+
+**John 3.** Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.
+
+**John 4.** God is a Spirit: and they that worship him must worship him in spirit and in truth.
+
+**John 7.** He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water, etc.
+
+**John 14 and 16.** See the chapters.
+
+**John 16.** And when he is come, he will reprove the world of sin, and of righteousness, and of judgment.
+
+**Acts 2.** And suddenly there came a sound from heaven as of a rushing mighty wind, and it filled all the house where they were sitting. And there appeared unto them cloven tongues like as of fire, and it sat upon each of them. And they were all filled with the Holy Ghost.[^vi-catena-acts]
+
+**Romans 5.** The love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.
+
+**Romans 8.** If so be that the Spirit of God dwell in you. Now if any man have not the Spirit of Christ, he is none of his.
+
+Ye have received the Spirit of adoption, whereby we cry, Abba, Father. The same Spirit beareth witness with our spirit, that we are the children of God.
+
+For we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.[^vi-catena-romans]
+
+**1 Corinthians 2.** The Spirit searcheth all things, yea, the deep things of God. For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God.
+
+**1 Corinthians 3.** Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you? If any man profane the temple of God, him shall God destroy.
+
+**1 Corinthians 6.** Know ye not that your body is the temple of the Holy Ghost which dwelleth in you, which ye have of God?
+
+**1 Corinthians 12.** No man can say that Jesus is the Lord, but by the Holy Ghost. Now there are diversities of gifts, but the same Spirit.
+
+**2 Corinthians 1.** He who hath anointed us is God, who hath also sealed us, and given the earnest of the Spirit in our hearts.
+
+**Ephesians 1.** In whom also, after that ye believed, ye were sealed with that holy Spirit of promise, which is the earnest of our inheritance.
+
+**Ephesians 4.** And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption.
+
+**2 Timothy 1.** For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.[^vi-catena-epistles]
+
+**Titus 3.** But according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost; which he shed on us abundantly through Jesus Christ, etc.
+
+**2 Peter 1.** For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost.
+
+**Galatians 4.** And because ye are sons, God hath sent forth the Spirit of his Son into our hearts, crying, Abba, Father.
+
+**1 John 4.** Hereby know we that we dwell in him, and he in us, because he hath given us of his Spirit.
+
+**1 John 5.** There is a sin unto death: I do not say that thou shouldest pray for it.
+
+<!-- RESUME: PA68-IA1 lower, LocusVI QuestionI heading Estne Spiritus Sancti aequalis divinitas et processio a patre et filio and Epiphanius Book3 Heresies74 beginning Unus autem est spiritus sanctus remain untranslated. LocusVI Scripture catena complete54 entries. -->
 
 
 
@@ -5992,3 +6106,25 @@ Therefore man, a son of the resurrection, lives in hope. In hope lives the city 
 [^v-q3-aug-city15-18]: PA67-IA1. Parallel located in [City of God15.18](https://www.newadvent.org/fathers/120115.htm). The interpretations of Abel and Seth are Augustine’s historical name interpretations, not assertions of independently established modern Hebrew etymology. The source’s wording and its ending at the figure of death and risen life are retained. This completes QuestionIII and LocusV.
 
 [^vi-outline]: PA67-IA1. All five outline items retained. The last concerns the several senses and names of “spirit”; it is not restricted editorially to the Holy Spirit’s personal titles. The bottom-page *Spiritus* is a catchword for the next page, not an additional outline item.
+
+[^vi-catena-genesis]: PA68. Genesis1:2 and6:3 checked against the local KJV. The source’s *permanebit*, “remain,” is retained against KJV “strive”; the rest of Genesis6:3 is absent. Numbers11:17, Judges6:34, Nehemiah9:20 and Job33:4;26:13;27:3–4 were also checked. The source’s clothing metaphor in Judges is preserved rather than replaced with “came upon.”
+
+[^vi-catena-histories]: PA68. Historical Kings labels are retained: 1Kings16 corresponds to 1Samuel16:14; 2Kings23 to 2Samuel23:2. The source omits “from the LORD” after the evil spirit in the Saul extract. The printed 2Kings3 reference to Elijah’s spirit resting on Elisha corresponds to 2Kings2:15 in modern numbering; it remains a pointer, not an expanded quotation. The scan labels the Chronicles extract 1Chronicles1 and names Abisai; compare 1Chronicles12:18, where KJV has Amasai. Both the source name and chapter are retained. The Zechariah entry corresponds to 2Chronicles24:20, but has “Spirit of the Lord” where KJV has “Spirit of God.”
+
+[^vi-catena-psalms]: PA68. Printed Psalm32 corresponds to KJV33:6; Psalm50 to51:10–12. The last Psalm heading reads141, while the quotation corresponds to143:10 (Latin numbering142). Historical labels remain. *Spiritu principali*, “with a princely spirit,” is retained against the KJV’s “with thy free spirit.” The last extract has future “shall lead” and “a right land”; it is not expanded into the whole verse.
+
+[^vi-catena-eccles]: PA68. The enlarged scan appears to read *super me dulcis*, without the final *l* expected in *mel*. The anomalous “sweeter than me” is retained provisionally and flagged, rather than silently corrected. Compare [Ecclesiasticus24:27 in the Latin tradition](https://www.sacredbible.org/vulgate2009/VT-26_Ecclesiasticus.htm), which reads *super mel dulcis*, “sweeter than honey.” The source supplies no chapter number. Its second comparison clearly reads honey and honeycomb. Further witness collation is needed to establish whether the first *l* is absent in type or lost in the image.
+
+[^vi-catena-wisdom]: PA68. Wisdom1:7 and12:1 in the Latin tradition. Compare the [Vulgate text of Wisdom](https://ebible.org/pdf/latVUC/latVUC_WIS.pdf). Musculus’s second quotation omits “good” and “in all things”; these are not supplied. The Latin spirit wording is retained, rather than substituted with the different Greek-derived wording of Wisdom12:1.
+
+[^vi-catena-isaiah]: PA68. Isaiah11:4;40:7;61:1;63:14 checked against local KJV. The source labels the anointing extract Isaiah60, which is retained. Its “Spirit of God” in40:7 differs from KJV “spirit of the LORD”; the source also gives the verb in the perfect tense. The last extract says “was his guide,” rather than the KJV’s “caused him to rest.” These printed forms remain.
+
+[^vi-catena-prophets]: PA68. Zechariah12:10;Joel2:28;Ezekiel1:20–21;Haggai2:5 checked against local KJV. Zechariah’s explicit “namely him” and both printed *etc.* endings are retained. An enlarged crop confirms Ezekiel’s *in vobis*, “in you,” against the expected wheel reading (*in rotis*; KJV “in the wheels”). The consequential anomaly is retained and flagged. Haggai’s future “shall be” remains; omitted clauses are not restored.
+
+[^vi-catena-gospels]: PA68. Matthew3:16;4:1;12:32;Luke12:11–12;John1:32;3:5;4:24;7:38;16:8 checked against local KJV. The source’s Matthew13 pointer on sin against the Spirit appears to refer to Matthew12:31–32; its printed number remains. John14 and16 form a combined reference-only entry, followed by a separate quotation of16:8. All source boundaries and the John7 *etc.* are retained.
+
+[^vi-catena-acts]: PA68. Acts2:2–4 checked against local KJV. The quotation ends after being filled with the Spirit; speaking with tongues is not present in this excerpt and has not been added. Romans5:5 is similarly restricted to the printed clause, without the preceding sentence about hope.
+
+[^vi-catena-romans]: PA68–PA68-IA1. Romans8:9,15–16,26 checked against local KJV. All three separated groups under the single printed heading are retained; the page break falls between the opening condition and the statement about the Spirit of Christ. The omitted bondage clause and initial clause about help in infirmity have not been imported.
+
+[^vi-catena-epistles]: PA68-IA1. Remaining passages checked against local KJV: 1Corinthians2:10–11;3:16–17;6:19;12:3–4;2Corinthians1:21–22;Ephesians1:13–14;4:30;2Timothy1:7;Titus3:5–6;2Peter1:21;Galatians4:6;1John4:13;5:16. Musculus’s Galatians “our hearts” is retained against KJV “your hearts”; the final prayer clause has singular address. The source truncations and Titus *etc.* are preserved. All54 labelled entries and three reference-only entries are retained; the combined John14/16 pointer counts as one entry.

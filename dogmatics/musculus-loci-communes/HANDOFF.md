@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **07c5a4c**, 2026-12-09; five accumulated commits after2481683 pushed and remote master verified. Covers T53–T57, including completed QuestionIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA68, LocusVI Scripture catena.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA68-IA1 lower, LocusVI QuestionI heading and Epiphanius Heresies74 beginning Unus autem est spiritus sanctus.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -335,3 +335,7 @@ QuestionII complete4 extracts4 margins; QuestionIII heading and first2 extracts2
 ## Tranche T62 — 2026-12-09
 
 Final4 extracts4 margins complete LocusV QuestionIII6/6 and LocusV. LocusVI heading and5 outline items translated. PA67-IA1 scan/OCR compared. City of God15.18 parallel located; Bernard ascension passage located; remaining sermon numbering and appendit nuance disclosed. John3:13/19:36 and Eph4:10 checked. Next PA68 Scripture catena untranslated. All142 preceding source identifiers now passed (25.6 percent of554;412 remain); this is sequence coverage including blanks/duplicates rather than word-weighted or production completion.
+
+## Tranche T63 — 2026-12-09
+
+LocusVI complete54-entry Scripture catena translated, including3 reference-only entries and all separated Romans8 clauses. PA68 and PA68-IA1 scans/OCR compared; enlarged middle-page crops examined. KJV and Latin apocryphal parallels checked. Printed historical chapter/name variants retained; Ecclesiasticus super me reading provisional and Ezekiel in vobis discrepancy disclosed. Next QuestionI heading/Epiphanius untranslated. Local checkpoint; last verified remote3dd97d2.

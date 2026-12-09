@@ -1,7 +1,7 @@
 {
-  "master_sha256": "3daed48e2d5c3d390b68100533f2c9fddd8edc52e13ca041f26ad13fa54d9814",
-  "word_count_including_notes_and_anchors": 109333,
-  "footnote_definitions": 484,
+  "master_sha256": "e7cd84c46ed769bcd140e2b3811ae429946c08ea901223e2be87eb7c1e0c3681",
+  "word_count_including_notes_and_anchors": 111120,
+  "footnote_definitions": 495,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA68, LocusVI Scripture catena headed Spiritus sanctus and beginning Genesis1 Spiritus Dei ferebatur super aquas remains untranslated. LociI\u2013V translated; LocusV QuestionIII complete6 extracts6 margins. LocusVI heading and5-item outline complete."
+    "PA68-IA1 lower, LocusVI QuestionI heading Estne Spiritus Sancti aequalis divinitas et processio a patre et filio and Epiphanius Book3 Heresies74 beginning Unus autem est spiritus sanctus remain untranslated. LocusVI Scripture catena complete54 entries."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

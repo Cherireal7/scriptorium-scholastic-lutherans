@@ -350,6 +350,13 @@
       "actual_extracts": 6,
       "expected_marginal_notes": 6,
       "actual_marginal_notes": 6
+    },
+    {
+      "unit": "LocusVI-scripture-catena",
+      "expected_entries": 54,
+      "actual_entries": 54,
+      "expected_reference_only_entries": 3,
+      "actual_reference_only_entries": 3
     }
   ]
 }
