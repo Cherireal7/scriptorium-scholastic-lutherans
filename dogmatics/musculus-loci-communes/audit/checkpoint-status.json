@@ -1,7 +1,7 @@
 {
-  "master_sha256": "9e605790275fdffcfcca6b8b168f4fb02fd277a747b353c5267d9cc02893a180",
-  "word_count_including_notes_and_anchors": 99307,
-  "footnote_definitions": 425,
+  "master_sha256": "c7ec360ca9c35ca26903ac2903a025e184ae16a72691c037d1e840db7aacfa25",
+  "word_count_including_notes_and_anchors": 100838,
+  "footnote_definitions": 431,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA62 top, Locus IIII Question III, Ambrose On the Faith Book2 Chapter3 beginning Mea est tristitia, remains untranslated. QuestionII complete16 extracts16 margins; QuestionIII first4 extracts4 margins translated."
+    "PA62-IA1 lower, Locus IIII Question III, Augustine Book of Meditations Chapter7 beginning Quid commisisti dulcissime puer, remains untranslated. QuestionIII first10 extracts10 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

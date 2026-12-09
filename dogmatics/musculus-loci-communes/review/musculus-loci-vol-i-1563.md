@@ -4466,7 +4466,51 @@ You grieve, Lord, not over your wounds but mine, not over your death but my infi
 
 As man he had righteousness, which he took upon himself with that disposition; he suffers with me, he is righteous for me, he grieves for me. Therefore he grieved for me and in me, who had nothing for himself over which to grieve. You grieve, therefore, Lord Jesus, over my wounds, not yours, because you grieve not for yourself but for me.[^iv-q3-ambrose-faith3]
 
-<!-- RESUME: PA62 top, Locus IIII Question III, Ambrose On the Faith Book2 Chapter3 beginning Mea est tristitia, remains untranslated. QuestionII complete16 extracts16 margins; QuestionIII first4 extracts4 margins translated. -->
+<!-- source: BNBBAAAAcAAJ, PA62 -->
+
+### Ambrose, On the Faith, Book 2, Chapter 3
+
+*Margin: Christ grieves over our wounds, not his own.*
+
+Mine is the sorrow which he took upon himself with my disposition. For no one about to die exults. He suffers with me, he is sorrowful for me, he grieves for me. Therefore he grieved for me and in me, who had nothing for himself over which to grieve. You grieve, therefore, Lord Jesus, not over your wounds but mine, not over your death but our infirmity, as the prophet says: “Because he grieves for us.” And we, Lord, reckoned you to be in sorrows, although you grieve not for yourself but for me. And what wonder if he grieved for all, who wept for one? What wonder if he is distressed when about to die for all, who weeps when about to raise Lazarus?[^iv-q3-ambrose-faith2-3]
+
+### In the Same Place, Chapter 4
+
+*Margin: The sufferings of the Son of God in the flesh are medicine for our sins.*
+
+O faith, richer than all treasures! O faith, a more excellent medicine for our wounds and sins! Let us consider that it profits us to believe rightly. For it profits me to know that for my sake Christ took upon himself infirmities, underwent the sufferings of my body, became sin for me—that is, for every man—and a curse for me, and for me and in me was subordinated and subjected; for me a lamb, for me a vine, for me a stone, for me a servant, for me the son of a handmaid, for me ignorant of the day of judgment, for me not knowing the day and hour. For how could he not know the day, who made days and times?[^iv-q3-ambrose-faith2-4a]
+
+### In the Same Place
+
+*Margin: The Son of God truly suffered and died in the flesh.*
+
+He wept, so that you, O man, might not weep long. He suffered wrongs, so that you might not grieve over your own wrong. It is a great remedy to have consolation from Christ. He patiently bore these things for us, and are we such that we cannot bear them patiently for his name? Who, when assailed, would not learn to forgive, when Christ, even crucified, prayed for his persecutors? Do you not see that those things which you regard as Christ’s weaknesses are your strengths? Why do we raise a question against him about our remedies? Those tears wash us, that weeping cleanses us, and that doubt strengthens us, so that, if you begin to doubt, you may not despair. The greater the wrong, the more abundant is the grace owed. Yet even in the wrongs themselves recognize his divinity. He hung upon the cross, and all the elements served him: the sun fled, the day fell, darkness was poured out and spread around; the earth trembled, but he who hung did not tremble. What else do these things signify but reverence for their Author? You see that he is on the cross; do you not see that he gives the kingdom of God? You read that he tasted death; do you not read that he also invited the thief to paradise? You look at the women weeping at the tomb; do you not look at the angels keeping watch? You read what he said; do you not read what he did?[^iv-q3-ambrose-faith2-4b]
+
+### Ambrose, On the Cross of Christ, Sermon 55
+
+*Margin: The mystery, power and efficacy of the cross are confirmed by the fable of Ulysses.*
+
+The fables of the world relate that the famous Ulysses, who, tossed for ten years by the perils of the sea, could not reach his homeland, was brought by the course of his ship to a certain place in which the Sirens’ cruel song resounded with sweet variety, and so soothed those who approached with its pleasing melody that they encountered not so much a spectacle of pleasure as the shipwreck of their safety. For such was their delight
+
+<!-- source: BNBBAAAAcAAJ, PA62-IA1; extract continues -->
+
+in the song that whoever heard the sound of the voice, captured as it were by a certain enticement, no longer made for the harbour he desired, but went towards the destruction he did not desire. Therefore, when Ulysses encountered this sweet shipwreck and wished to avoid the danger of that sweetness, he is said, after wax had been put into his companions’ ears, to have bound himself to the ship’s mast, so that they might be free from the destructive lure of hearing and he might remove himself from danger by the course of the ship.
+
+If, then, the fable relates of that Ulysses that being bound to a mast freed him from danger, how much more ought that which truly happened to be proclaimed! That is, that today the tree of the cross rescued the whole human race from the danger of death. For ever since Christ the Lord was bound upon the cross, from that time we pass through the enticing perils of the world as though with closed ears. We are not detained by the destructive hearing of the world, nor do we turn the course of a better life towards the rocks of pleasure.[^iv-q3-ambrose-cross55a]
+
+### In the Same Place
+
+*Margin: The cross is compared to the mast in a ship.*
+
+For the cross in the Church is a kind of mast in a ship, which alone is preserved unharmed amid the alluring and destructive shipwrecks of the whole world. Therefore, in this ship, whoever has first bound himself to the mast of the cross, or closed his ears with the divine Scriptures, will not fear the sweet storm of lust.[^iv-q3-ambrose-cross55b]
+
+### Ambrose, On the Cross of Christ, Sermon 56
+
+*Margin: The efficacy and power of the cross are compared to a ship’s mast.*
+
+Great, therefore, is the mystery of the cross, and, if we understand it, through this sign even the world itself is saved. For when the sea is cleft by sailors, they first raise a mast and spread a sail, so that, the Lord’s cross being formed, the streams of the waters may be broken; and, secure through this wood of the Lord, they seek the harbour of salvation and escape the peril of death. For the sail suspended from the mast is a kind of figure of the mystery, as though Christ were lifted up on the cross; and therefore, with confidence coming from the mystery, men disregard the storms of the winds and undertake vows of pilgrimage. But just as the Church cannot stand without the cross, so a ship without a mast is weak. For immediately the devil troubles [the Church], and the wind dashes the ship. But where the wood of the cross is raised, immediately the devil’s wickedness is repelled and the storm of winds is lulled.[^iv-q3-ambrose-cross56]
+
+<!-- RESUME: PA62-IA1 lower, Locus IIII Question III, Augustine Book of Meditations Chapter7 beginning Quid commisisti dulcissime puer, remains untranslated. QuestionIII first10 extracts10 margins translated. -->
 
 
 
@@ -5353,3 +5397,15 @@ As man he had righteousness, which he took upon himself with that disposition; h
 [^iv-q3-ambrose-luke]: PA61-IA1. Printed work-title retained; exact Luke commentary section remains unverified. Closely related wording occurs in Ambrose’s On the Faith2.7.54, but that parallel does not establish this specific Luke citation. The source’s singular *meam infirmitatem*, “my infirmity,” is retained rather than changed to the parallel’s “our infirmity.”
 
 [^iv-q3-ambrose-faith3]: PA61-IA1. An enlarged crop confirms the consequential readings *iustitiam … in eo … mihi iustus est* (“righteousness … with that disposition … righteous for me”). Compare [On the Faith2.7.53–54](https://catholiclibrary.org/library/view?chunk.id=00000061&docId=Synchronized-EN/npnf.000797.AmbroseOfMilan.ExpositionoftheChristianFaith.html), which reads *tristitia … meo … mihi tristis est* (“sorrow … with my disposition … sorrowful for me”); a repeated extract on the next Musculus page likewise has the sorrow wording. The anomalous printed readings and historical Book3 heading are retained, not silently emended. The contextual and parallel evidence strongly suggests corruption in this excerpt, but its precise transmission has not been established.
+
+[^iv-q3-ambrose-faith2-3]: PA62. Printed Book2, Chapter3 retained; the parallel is [On the Faith2.7.53–55](https://www.newadvent.org/fathers/34042.htm). This witness here prints *tristitia … meo … tristis*, unlike the anomalous preceding Book3 extract. Isaiah53:4 supplies the prophetic grief imagery, but the source’s wording is retained rather than expanded or replaced by the KJV. The reference to weeping for one concerns Lazarus in John11; the final question is preserved.
+
+[^iv-q3-ambrose-faith2-4a]: PA62. Historical Chapter4 retained; the parallel is On the Faith2.11.92–94. The full repeated “for me” sequence and its “for every man” explanation are retained. The biblical terms include sin, curse, lamb, vine, stone, servant, handmaid’s son, and ignorance of the day/hour. The excerpt ends after the question about making days and times, before the parallel’s further explanation; that omitted source material is not inserted into Musculus.
+
+[^iv-q3-ambrose-faith2-4b]: PA62. Parallel located in [On the Faith2.11.94–96](https://www.clerus.org/bibliaclerusonline/en/b14.htm). Musculus explicitly prints *ne … desperes*, “so that … you may not despair”; this is retained, despite the consulted English parallel’s defective affirmative “you will despair.” *Gratia* is rendered “grace,” with “gratitude” also possible in this context; the exact force remains open. The source omits the parallel’s direct address to an Arian and ends before its further example of the Canaanite woman; neither is imported.
+
+[^iv-q3-ambrose-cross55a]: PA62–PA62-IA1. Historical attribution and Sermon55 retained. The excerpt explicitly labels the Ulysses account a fable and contrasts it with its Christian application. The ten years, wax in the companions’ ears, binding to the mast, and the concluding application are all retained. *Arbor* shifts between mast and tree in the comparison; it has been translated accordingly. Exact independent homily location and authorship remain unresolved here.
+
+[^iv-q3-ambrose-cross55b]: PA62-IA1. The new “In the Same Place” is retained as a separate extract with its own margin. The Church/ship comparison, the mast of the cross, and closing the ears with the Scriptures are preserved; no explanatory replacement has been substituted for the historical imagery.
+
+[^iv-q3-ambrose-cross56]: PA62-IA1. A Latin parallel is transmitted among the Maximus of Turin homilies; compare the [digital text](https://legeverbum.com/en/r/latin-patristic/maximus-turin/45), which also reproduces an attribution discussion distinguishing Maximus from Ambrose. The site's page45 is a digital locator, not asserted here as the historical homily number. Musculus’s Ambrose/Sermon56 heading remains. “[The Church]” marks the implied object of *Diabolus inquietat*, paired with the wind’s effect on the ship. *Peregrinationis vota suscipiunt* is retained as “undertake vows of pilgrimage”; the precise nuance remains open to collation.
