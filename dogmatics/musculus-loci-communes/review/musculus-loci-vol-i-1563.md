@@ -3566,7 +3566,55 @@ But as to our frequently, indeed always, proclaiming the only-begotten Son of Go
 
 But although our infirmity was assumed by the only-begotten God, yet his nature did not so forget its divinity that he did not pass through all these infirm things with the dignity of his majesty preserved; while he endured all the things belonging to our death and fear in such a way that these fell upon him rather than inhered in him, since the infirmity is ours rather than natural in God.[^iv-q1-hilary53b]
 
-<!-- RESUME: PA47-IA1 bottom, Locus IIII Question I, Hilary Book on the Unity of the Father and Son beginning Nam tametsi in partu et passione et morte, remains untranslated. QuestionI first7 extracts7 margins translated. -->
+### Hilary, Book on the Unity of the Father and Son
+
+For although in birth and suffering and death he experienced the things belonging to our nature,
+
+<!-- source: BNBBAAAAcAAJ, PA48; extract continues -->
+
+nevertheless he performed all these very things by the power of his own nature: while he himself is the source of his own birth; while he wills to suffer what, indeed, it is not permitted to suffer; while he dies who lives.
+
+*Margin: An explanation of the mystery of the union of Christ’s two natures in his birth and suffering.*
+
+And yet, when God does these things through man, born through himself, suffering through himself, and dead of himself, he did not fail also to act as man, since he was both born and suffered and died. These sacraments of heavenly mysteries were established before the creation of the world: that the only-begotten God should will to be born man, man remaining eternally in God; that God should will to suffer, lest the devil, raging through the sufferings of human infirmity, should redeem the law of sin in us, God assuming our infirmity; that God should will to die, lest there should be any insolent power against God, or it should be able to usurp in itself the nature of created power, since the immortal God had placed himself under the law of death. Therefore God is born for our assumption, but suffers for innocence. Finally, he dies for vengeance, while our manhood remains in God, and the sufferings of our infirmities are shared with God, and the powers of spiritual wickedness and malice are subjected to the triumph of the flesh, God dying through the flesh.[^iv-q1-hilary-unity]
+
+### Hilary, On the Trinity
+
+*Margin: How the Son was glorified by the Father amid such great humility, disgrace, and calamity, from infancy to the tomb.*
+
+The Lord had said, “Father, the hour is come.” He had indicated the hour of his suffering, for he was speaking these things at the very moment. Then he added, “Glorify thy Son.” But how was the Son to be glorified? For, born of a virgin, from the cradle and infancy he had come to full manhood; through sleep, hunger, thirst, weariness, and tears he had acted as man; he was still to be spat upon, scourged, and crucified. What then? Were these things to testify to us only to man in Christ? Yet they are not put to shame by the cross; we are not condemned by scourges; we are not defiled by spitting. The Father glorifies the Son. How, then? He is fastened to the cross. Then what follows? The sun does not set, but flees. But why do I say that it fled? It was not received into a cloud, but failed in the course of its work; and with it the remaining elements of the world felt their own destruction. And lest those heavenly operations should take part in this crime, they escaped the necessity of this participation by a certain abolition of themselves. But what did the earth do? It trembled at the burden of the Lord hanging upon the wood, testifying that it could not contain within itself him who was about to die. Do the rocks and stones also yield their portion? But they burst apart, shattered, and lose their nature, and confess that the altar hewn out of them cannot contain the body to be laid within it. What of these things? The centurion of the cohort, the keeper of the cross, also cries out, “Truly this was the Son of God.” O creation is freed from participation in this crime; the stones do not retain their firmness and strength. Those who had fastened him to the cross confess that he is truly the Son of God.[^iv-q1-hilary-trinity3]
+
+### In the Same Place
+
+*Margin: How the Son of God is born, crucified, and dies.*
+
+The Son of God is born man, but the power of God is in the virgin’s giving birth. The Son of God is seen as man, but God is present in the works of man. The Son of God is crucified, but God conquers death in the cross of man. Christ the Son of God dies, but all flesh is made alive in Christ. The Son of God is in hell, but man is brought back to heaven.[^iv-q1-hilary-trinity3b]
+
+<!-- source: BNBBAAAAcAAJ, PA48-IA1 -->
+
+### In the Same Place, Book 5
+
+*Margin: The imprudence of heretics concerning Christ’s reproaches.*
+
+O heretical imprudence and foolish wisdom of the world, which does not understand that Christ’s reproach is the power of God, and does not perceive that the foolishness of faith is the wisdom of God! Is Christ therefore not God for you because he who was is born; because he who is unchangeable grows in age; because the impassible suffers; because the living dies; because the dead lives; because all things in him are contrary to nature? I ask, what else is this than to be almighty, which is what God is? I do not yet touch you, O holy and venerable Gospels, so that from us Christ Jesus may be God in these sufferings.[^iv-q1-hilary-trinity5]
+
+### In the Same Place, Book 6
+
+*Margin: Even a Gentile soldier confesses that Christ is truly the Son of God.*
+
+Nevertheless, receive also the faith of the Gentiles in him. For amid the cruel guards of the cross you hear a soldier of the Roman cohort subdued to faith. For, having seen works of such great power, the centurion says, “Truly this was the Son of God.” After the spirit was given up, the rent veil of the temple, the shaken earth, the split rocks, the opened tombs, and the rising dead testify to this; and a man of Gentile unbelief confesses it. He recognizes the nature of the power in the deeds; he professes the truth of the nature in the name. So great is the reason of truth, and so great the force of faith, that the necessity of truth overcomes the will, and not even he who had crucified Christ would deny that the Lord of eternal glory is truly the Son of God.[^iv-q1-hilary-trinity6]
+
+### In the Same Place, Book 10
+
+*Margin: Christ is not divided.*
+
+For he who dies and he who reigns are not different; nor is he who commends his spirit different from him who breathes his last; nor is he who is buried different from him who rises again; nor are he who descends and he who ascends other than one. Hear in this the faith of the apostolic teaching, instructed not by the understanding of the flesh, but by the gift of the Spirit, when it speaks to Greeks demanding wisdom and Jews demanding signs: “But we preach Christ Jesus crucified, unto the Jews a stumblingblock, and unto the Gentiles foolishness; but unto them which are called, both Jews and Greeks, Christ Jesus the power of God, and the wisdom of God.” Is Christ divided, so that Jesus crucified is one, and Christ, the power and wisdom of God, another?[^iv-q1-hilary-trinity10]
+
+### In the Same Place
+
+Or does he divide Christ, so that the Lord of majesty is one and Jesus crucified another? But he contradicts this most foolish and most impious opinion, saying: “For I determined not to know any thing among you, save Christ Jesus, and him crucified.” The Apostle knows nothing else, nor does he determine to know anything else.[^iv-q1-hilary-trinity10b]
+
+<!-- RESUME: PA48-IA1 lower, Locus IIII Question I, Hilary On the Trinity Book10 next IBIDEM beginning Unus quoque nobis Iesus Christus sit, continues onto PA49; remains untranslated. QuestionI first14 extracts13 margins translated. -->
 
 
 
@@ -4207,3 +4255,18 @@ But although our infirmity was assumed by the only-begotten God, yet his nature 
 [^iv-q1-hilary53]: PA47-IA1. The passage is identifiable in Hilary’s exposition of Psalm53; a Latin edition search located the same extended argument. Musculus’s *incongruentium*, rendered “incongruous,” differs from the parallel’s *ingruentium*, “assailing”; direct edition collation remains pending. The claims about penal office, sensation and divine impassibility are retained in full, without harmonizing them to an editorial account of Hilary’s theology. The opening *naturalis et aeternus sit* is likewise retained as printed.
 
 [^iv-q1-hilary53b]: PA47-IA1. The separately headed continuation preserves the contrast between things falling upon Christ and inhering in him, and between our infirmity and what is natural in God. The nature is the subject of “did not forget its divinity”; this has not been reversed into a passive statement. Exact external section collation remains open.
+
+
+[^iv-q1-hilary-unity]: PA47-IA1–PA48. The historical Unity heading is retained; the passage is located in [Hilary, On the Trinity9.7](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/9). The scan reads *perceperit*, *res ipsa omnes*, *quod enim pati non licet*, *per se natus*, and *redimeret* where the parallel has *peregerit*, *res ipsas omnes*, *quod eum pati non licet*, *ex se natus*, and *retineret*. The consequential “redeem the law of sin” follows printed *redimeret*; the parallel means that the devil should not “retain” that law when God assumes our infirmity. The printed sentence is anomalous and must not be used as an unqualified account of Hilary’s meaning. Likewise *creata … virtutis* is irregular beside the parallel *creatae … virtutis*; “created power” is the provisional grammatical interpretation. No silent doctrinal emendation has been made.
+
+[^iv-q1-hilary-trinity3]: PA48. Located in [On the Trinity3.10–11](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/3). The scan reads *confunduntur*, “they are put to shame,” amid first-person plurals; the parallel has *confundimur*, “we are put to shame.” The shift is retained with its subject unresolved. Printed *aram*, “altar,” differs from the parallel *arcam*, a chest or coffin; the burial context supports the latter, but it is not silently substituted. The isolated printed *O* before *creatura* is retained. “Participation” renders *intercessio* here; the creation withdraws from participation in the crime, rather than interceding for it. John17:1 and Matthew27:54 supply the quoted biblical clauses; the source’s excerpt boundaries are retained.
+
+[^iv-q1-hilary-trinity3b]: PA48. Located in On the Trinity3.15 at the preceding link. All five contrasts are preserved, including the final descent and return; the heading remains a separate In the Same Place entry.
+
+[^iv-q1-hilary-trinity5]: PA48-IA1. Located in [On the Trinity5.18](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/5). The scan prints *ex nobis*, “from us,” where the parallel reads *ex vobis*, “from you,” addressing the Gospels. The anomalous printed pronoun is retained; the probable intended sense is proof from the Gospels, not a claim that human testimony makes Christ divine. The excerpt ends before Hilary’s ensuing appeal to the Law.
+
+[^iv-q1-hilary-trinity6]: PA48-IA1. Located in [On the Trinity6.52](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/6). The signs and confession correspond to Matthew27:50–54; all signs listed by Musculus are retained. The centurion’s confession follows the KJV wording of Matthew27:54. The printed *audis* and *operibus* are retained in sense rather than replaced by the parallel’s imperative *audi* and *operationibus*.
+
+[^iv-q1-hilary-trinity10]: PA48-IA1. Located in [On the Trinity10.63–64](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/10). The quotation corresponds to 1Corinthians1:23–24. Its repeated “Jesus” and “Gentiles” follow the printed Latin rather than silently substituting the KJV’s shorter “Christ” and first “Greeks.” The question echoes 1Corinthians1:13. Musculus’s selection ends at the question; intervening material in Hilary is not part of this printed extract.
+
+[^iv-q1-hilary-trinity10b]: PA48-IA1. Located in On the Trinity10.64–65 at the preceding link. The independently headed extract has no accompanying marginal note. The opening “he” refers to the Apostle. The 1Corinthians2:2 quotation retains the printed order “Christ Jesus,” with the remaining English following the KJV. The final two clauses both remain; no continuation from Hilary’s fuller text is supplied.

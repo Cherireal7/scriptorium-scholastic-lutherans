@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first7 QuestionI extracts through Hilary Psalm53 on PA47-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA47-IA1 bottom, Locus IIII Question I, Hilary Book on the Unity of the Father and Son, “Nam tametsi in partu et passione et morte.”** QuestionI first7 extracts7 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first14 QuestionI extracts through Hilary Trinity10 on PA48-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA48-IA1 lower, Locus IIII Question I, Hilary On the Trinity Book10, next IBIDEM beginning “Unus quoque nobis Iesus Christus sit,” continuing onto PA49.** QuestionI first14 extracts13 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -210,3 +210,7 @@ LocusIIII title,4 outline items and entire Scripture catena complete (42 printed
 ## Tranche T33 — 2026-12-09
 
 LocusIIII QuestionI heading and first7 extracts7 margins complete through Hilary Psalm53 second extract. PA47 and PA47-IA1 enlarged scans compared directly. Tertullian Flesh5 Latin and Irenaeus Heresies3.18.3/6–7 parallels located; printed repetitions and significant variants disclosed. Origen final man clause and Hilary incongruentium remain flagged. Next Hilary Unity passage at PA47-IA1 bottom untranslated.
+
+## Tranche T34 — 2026-12-09
+
+QuestionI next7 extracts6 margins complete, Hilary Unity through Trinity10 Anne dividit Christum; QI14 extracts13 margins total. PA48 and PA48-IA1 enlarged scans compared with deficient OCR; opening carried from PA47-IA1. Latin parallels located in Trinity9.7,3.10–11/15,5.18,6.52,10.63–65. Consequential redimeret/retineret, aram/arcam, confunduntur/confundimur, ex nobis/ex vobis differences retained and disclosed. Next Unus quoque extract untranslated. Local checkpoint; GitHub remains batched.
