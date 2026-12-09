@@ -5379,7 +5379,53 @@ Rather, these things appeared as they ought fittingly to appear, the creature se
 
 The Holy Spirit appeared in fiery tongues because he makes all whom he fills both ardent and eloquent. Teachers have fiery tongues because, by preaching and loving God, they inflame the hearts of their hearers. For a teacher’s speech is idle if it cannot kindle the fire of love.[^vi-q4-gregory]
 
-<!-- RESUME: PA73 lower, LocusVI QuestionV heading Spiritus quot modis dicitur et quam diversas habet appellationes and Augustine On the Knowledge of True Life Chapter4 beginning Sex modis in scripturis spiritus substantialiter dicitur remain untranslated. QuestionIII complete15 extracts15 margins; QuestionIIII complete5 extracts5 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
+## Question V. In How Many Senses Is “Spirit” Used, and What Different Names Does It Have?
+
+**Answer.**
+
+### Augustine, On the Knowledge of True Life, Chapter 4
+
+*Margin: “Spirit” is used in six senses in the Scriptures.*
+
+In the Scriptures “spirit” is used of substance in six senses. First, God, supreme over all, is called spirit, as in John 4: “God is a Spirit: and they that worship him must worship him in spirit.” Second, angels are called spirits, as in Psalm 103: “Who maketh his angels spirits.” Third, souls are called spirits, as in Psalm 145: “His spirit shall go forth, and the flesh shall return to the earth.”[^vi-q5-six-senses]
+
+<!-- Source: PA73-IA1 -->
+
+Fourth, the life of brute animals is called spirit, as in Ecclesiastes 3: “Who knoweth whether the spirit of beasts goeth downward?” Fifth, winds are called spirits, as in Psalm 10: “The spirit of storms.” Sixth, air is written of as spirit, as in Psalm 118: “I opened my mouth, and drew in breath.”
+
+### Augustine, To Simplicianus, Book 2, Question 1
+
+*Margin: “The Spirit of God” in Scripture is everywhere to be understood as the Holy Spirit.*
+
+It should certainly be observed that “the evil spirit of God” is said with an addition. But when only “the Spirit of God” is said, even if “good” is not added, he is understood from this to be good. Hence it is apparent that the good Spirit is called the Spirit of God according to substance, but the evil spirit according to service. Yet it may still be asked whether, when “the Spirit of God” is said, and from this alone he is already understood to be good even if nothing is added, the one intended is the Holy Spirit who in the Trinity is consubstantial with the Father and the Son, of whom it is said, “Where the Spirit of the Lord is, there is liberty”; and again, “God hath revealed them unto us by his Spirit”; and this: “Even so the things of God knoweth no man, but the Spirit of God.” In many places “the Spirit of God” is said in this way and the Holy Spirit is understood, even if this is not added, since the surrounding words sufficiently indicate of whom it is said. Thus sometimes even “of God” is not added, and yet that Spirit of God who is holy in the highest sense is understood.[^vi-q5-simplicianus]
+
+### Gregory Nazianzen, On Theology, Book 5
+
+*Margin: The various names and operations of the Holy Spirit.*
+
+He is called the Spirit of God, the Spirit of Christ, the mind of Christ, the Spirit of the Lord, the Spirit of adoption, of truth, of liberty, the Spirit of wisdom, understanding, counsel, might, knowledge, godliness, and the fear of God, since he effects all these things, fills all things with his essence, and contains all things. He fills the world with his essence, although the world in turn cannot contain his powers.
+
+He is good, upright, sovereign by his own nature; sanctifying by no other’s authority, but not himself sanctified; measuring, but measured by no measure; imparting himself to others, but himself receiving nothing from elsewhere. He fills, but is not filled; contains, but is not contained; will be received as an inheritance; is glorified, is jointly bestowed, threatens.[^vi-q5-gregory-variants]
+
+Moreover, he is named the finger of God, and fire, as God is—this, I think, to indicate more expressly consubstantiality. Then he is the Spirit who has wrought all things, who makes kings, and that through baptism and through resurrection; who knows all things, teaches all things, breathes where and as much as he wills; who leads, speaks, sends, separates, is provoked, is tempted, reveals, illuminates. Indeed, he is light itself and life; he makes temples, makes gods, initiates, so as even to anticipate baptism. He does all that God does; he divides himself in fiery tongues, distributes gifts, makes envoys, prophets, evangelists, pastors, teachers. He is intelligible, manifold, manifest, transparent, pure from all defilement, subject to no one’s command.
+
+This is the same as saying that he is supremely wise, varied in his efficacy, the declarer and illuminator of all things, free by his own nature, unchangeable, capable of everything, beholding all things. Finally, he penetrates all spirits—intelligible, pure, most subtle, angelic powers, I think, and prophetic powers also. He himself is the same in different places, distributing different things in different places. This is evidence that he is uncircumscribable and incomprehensible.[^vi-q5-gregory-locus]
+
+<!-- Source: PA74 -->
+
+# VII. Of Creation
+
+**I.** With what marvellous wisdom God has manifested himself to men in the creation of the world, so that the invisible may be known from visible things, even so that he may be felt with the hands. Acts 12, etc.[^vii-outline-acts]
+
+**II.** What the cause of the world’s creation is, and how far this should be investigated.
+
+**III.** That God still creates today and governs created things; therefore from every creature we must return to the Creator and glorify him alone in all his works. Romans 1, etc.
+
+**IIII.** That all things were created for man’s benefit and to display God’s magnificence, even those which seem evil, harmful, and useless.
+
+**V.** With what reverence and diligence the creation of all things, and each thing separately, should be considered; and how greatly man surpasses the other creatures.
+
+<!-- RESUME: PA74 lower, LocusVII Creation Scripture catena heading CREATIO and Genesis1 In principio creavit Deus caelum et terram remain untranslated. LocusVI QuestionV complete3 extracts3 margins; LocusVII outline complete5 items. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -6492,3 +6538,12 @@ The Holy Spirit appeared in fiery tongues because he makes all whom he fills bot
 [^vi-q4-trinity2]: PA73. Located in [On the Trinity2.6.11](https://bkv.unifr.ch/de/works/cpl-329/versions/de-trinitate/divisions/23). The source prints declarative *Haud vero*, “Nor indeed,” where the independent text has interrogative *aut vero*; the printed construction is retained. Acts2:3–4 checked against the local KJV; Musculus’s omission of the intervening filling clause, and his wording “tongues” without “other,” are retained. *Habitum* is rendered “condition,” provisionally preserving the technical language of the union contrast. The excerpt ends before Augustine’s further examples.
 
 [^vi-q4-gregory]: PA73. The printed “Penultimate Homily” designation is retained. A parallel is located in [Gregory, Gospel Homilies2.30.4](https://monumenta.ch/latein/a.php?apparat=&domain=&id=Gregorius+Magnus%2C+Homiliae+in+Evangelia%2C+2%2C+++30%2C+++4&inframe=1&lang=1&nummer=&s=37062&sectio=4&string=&tabelle=Gregorius_Magnus&target=); the edition behind Musculus’s “penultimate” numbering remains unidentified. All three sentences, including the teacher’s need to kindle love, are retained.
+[^vi-q5-six-senses]: The historical Augustine attribution is retained; see the earlier attribution note for *On the Knowledge of True Life*. The references correspond to John 4:24; Psalms 104:4 and 146:4; Ecclesiastes 3:21; Psalms 11:6 and 119:131 in modern English numbering. The John excerpt omits “and in truth”; the Psalm 145 quotation explicitly says “the flesh,” rather than “he”; and the final two passages use *spiritus* of wind and breath. These differences are retained because the sixfold argument depends upon them. The Psalm number on PA73 is read as 103; its final old-style 3 resembles 5. The catchword repeats “Third,” but the next page’s body correctly begins “Fourth”; catchwords are not additional clauses.
+
+[^vi-q5-simplicianus]: Located in Augustine, *To Simplicianus* 2.1.5, and compared with the Latin text at https://www.augustinus.it/latino/questioni_simpliciano/questioni_simpliciano_2_libro.htm . The quotations are 2 Corinthians 3:17 and 1 Corinthians 2:10–11. Musculus stops before Augustine’s further examples and qualifications. The marginal assertion is stronger than the question in the extract; both are preserved. “According to service” renders *secundum ministerium*: the evil spirit serves the divine judgment, not the divine substance.
+
+[^vi-q5-gregory-variants]: The printed Latin reads *communeratur, comminatur* and subsequently *qui reges faciat*. These are rendered “is jointly bestowed, threatens” and “who makes kings,” without silently substituting a different text. The independent English translation of Oration 31.29 has “reckoned with the Father and the Son,” “held out as a threat,” and “creates anew.” A corrupt *connumeratur* and a division or corruption of a regeneration term are possible, but the exact Latin intermediary has not been established. The reading *communeratur* and its precise intended sense remain unresolved. “Consubstantiality” renders the abbreviated Greek expression in the scan.
+
+[^vi-q5-gregory-locus]: The heading is visibly Book 5, not the raw OCR’s 4. The passage is Gregory Nazianzen’s fifth theological oration, Oration 31.29; parallel consulted at https://www.newadvent.org/fathers/310231.htm . Musculus’s Latin has its own wording and omissions, including no separate mention of apostles at the end; none has been supplied from the parallel. Biblical language includes Isaiah 11:2–3, Wisdom 7:22–24, John 3:8, Acts 2:3 and Ephesians 4:11. Question V retains all three extracts and all three marginal notes, completing Locus VI’s translated text; this does not resolve the earlier Basil discontinuity or certify all historical citations.
+
+[^vii-outline-acts]: The scan reads Acts 12. The relevant passage about seeking and feeling after God is Acts 17:27; compare also Romans 1:20 for knowing the invisible through visible creation. The printed reference is preserved rather than silently corrected.
