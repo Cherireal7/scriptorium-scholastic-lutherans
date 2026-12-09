@@ -1,7 +1,7 @@
 {
-  "master_sha256": "4e5018f27e866a0397fafe07a196585ef4cf5983c469288019a1444411547805",
-  "word_count_including_notes_and_anchors": 117550,
-  "footnote_definitions": 529,
+  "master_sha256": "957af2e69048bd7d3e685c8864601d905ba1a23775b6e649b2dd442e0430aafb",
+  "word_count_including_notes_and_anchors": 119237,
+  "footnote_definitions": 538,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA72 lower, LocusVI QuestionIII Cyril On the Trinity Book7 beginning Sacrae literae hoc est divinitus inspiratae scripturae manifeste tradunt remains untranslated. QuestionIII first11 extracts11 margins translated; PA70-IA1/PA71 Basil source discontinuity still unresolved."
+    "PA73 lower, LocusVI QuestionV heading Spiritus quot modis dicitur et quam diversas habet appellationes and Augustine On the Knowledge of True Life Chapter4 beginning Sex modis in scripturis spiritus substantialiter dicitur remain untranslated. QuestionIII complete15 extracts15 margins; QuestionIIII complete5 extracts5 margins. Basil gap PA70-IA1/PA71 remains unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

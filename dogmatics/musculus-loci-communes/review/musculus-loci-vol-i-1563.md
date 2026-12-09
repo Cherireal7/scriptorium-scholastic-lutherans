@@ -5319,7 +5319,67 @@ The Spirit of Jesus, the good Spirit, the Holy Spirit, the right Spirit, the swe
 
 Therefore the inward teacher, from whom we receive the help of heavenly doctrine, not only opens the secrets of his words to us when we inquire, but also freely inspires the desire that we may seek. For we cannot hunger for that bread which descended from heaven unless hunger is given by him to us who have lost our appetite, he who deigns to give himself to make us hungry. From him also comes our running thirstily to the fountain, he who offers himself to us that we may drink. Therefore he must be praised for the grace of both gifts, whether he awakens us from sleep to seek him, or grants himself to be found by us when we seek. For he is certainly not found at all unless he himself arouses us to seek him.[^vi-q3-fulgentius-monimus]
 
-<!-- RESUME: PA72 lower, LocusVI QuestionIII Cyril On the Trinity Book7 beginning Sacrae literae hoc est divinitus inspiratae scripturae manifeste tradunt remains untranslated. QuestionIII first11 extracts11 margins translated; PA70-IA1/PA71 Basil source discontinuity still unresolved. -->
+### Cyril, On the Trinity, Book 7
+
+*Margin: How the Holy Spirit is said to be in the saints.*
+
+The sacred writings, that is, the divinely inspired Scriptures, plainly teach that the Spirit of God is in God, and that we partake of God in no other way than through the Holy Spirit. Hence our Lord Jesus Christ says, concerning every faithful and good man, as I think: “I and the Father will come, and make our abode with him.” And herein we know that he is in us, because he has given us of his Spirit. For it appears that he who has received the Spirit of God has received the true God, God by nature, dwelling within: not one alien and substantially separate, but him who is from God and in God, proper to him and equal to him, as bearing a property in common with him, and so named, as though taken in the Son’s place, because of their natural identity.[^vi-q3-cyril-trinity7]
+
+### The Same
+
+*Margin: God sends believers the Spirit of his own substance, not an alien spirit.*
+
+“Lo, I am with you all the days, even unto the end of the world.” But he sent us the Paraclete from heaven, through whom he is with us and dwells in us, pouring upon us no alien spirit, but the Spirit proper to his own substance and to his Father.[^vi-q3-cyril-withus]
+
+### Augustine, On the Epistle of John, Tractate 3
+
+*Margin: The spoken word strikes the ears, but the Spirit teaches within.*
+
+The sound of our words strikes the ears; the teacher is within. Do not suppose that any man learns anything from a man. We can admonish through the sound of our voice; if there is no one within to teach, our sound becomes empty. Indeed, brethren, do you wish to know? Have you not all heard this sermon? How many will depart from here untaught! As far as I am concerned, I have spoken to all; but those to whom that anointing does not speak within, whom the Holy Spirit does not teach within, return untaught. Teachings from without are certain helps and admonitions; he who teaches hearts has his chair in heaven.[^vi-q3-augustine-teacher]
+
+### The Same
+
+*Margin: It is the inward teacher who teaches.*
+
+Therefore it is the inward teacher who teaches. Christ teaches; his inspiration teaches. Where his inspiration and his anointing are absent, words resound outwardly in vain. What we say outwardly, brethren, is like the farmer’s work upon a tree: he works from without, applies water, and takes care in cultivation. Whatever he applies outwardly, does he form [the fruits]? Does he clothe the naked branches with the shade of leaves? Does he do any such thing within? But who does this? Hear the apostle, the farmer, and see what we are; and hear the inward teacher: “I have planted, Apollos watered; but God gave the increase.” Neither is he that planteth any thing, neither he that watereth, but God that giveth the increase. This, then, we say to you: whether we plant or water, by speaking we are not anything; but he, God, who gives the increase—that is, his anointing—teaches you concerning all things.[^vi-q3-augustine-tree]
+
+## Question IIII. How and Why Did the Holy Spirit Appear in the Form of a Dove and in Tongues of Fire?
+
+**Answer.**
+
+### Tertullian, Book on the Flesh of Christ
+
+*Margin: Where the dove’s body remained when the Spirit was taken back into heaven.*
+
+The Gospel of John proclaims that the Spirit descended in the body of a dove and settled upon the Lord. While the Spirit was this, he was as truly a dove as he was Spirit; nor had he destroyed his own substance by assuming a foreign substance. But you ask where the dove’s body is, when the Spirit has been taken back into heaven? Like those of the angels, it was withdrawn by the same means by which it had been brought forth. If you had seen it when it was brought forth from nothing, you would have known when it was withdrawn into nothing. If its beginning was not visible, neither was its end. Nevertheless, there was the solidity of a body at the moment when a body was seen.[^vi-q4-tertullian]
+
+### Chrysostom, On Matthew
+
+*Margin: Why the Holy Spirit assumed the form of a dove.*
+
+The Holy Spirit assumed the form of a dove because, above all animals, it cherishes love.[^vi-q4-chrysostom]
+
+### Augustine, On the Knowledge of True Life, Chapter 18
+
+*Margin: How the Holy Spirit assumed the dove’s body.*
+
+The substance of the Holy Spirit was not changed into a dove or fire, just as the substance of the Word was not transformed into flesh. Rather, the Holy Spirit formed the body of a dove, in which for a time he presented himself visibly to men as a testimony above the body inseparably united to himself; yet he himself remained invisibly and inseparably in the essence of the Father and the Word. Possessing also the disciples’ souls inwardly, he outwardly displayed the appearance of fire or light to men’s eyes as a sign, and yet did not depart from the substance of the Father and the Son.[^vi-q4-true-life18]
+
+### Augustine, On the Trinity, Book 2, Chapter 6
+
+*Margin: How the Holy Spirit appeared in a dove and in fire.*
+
+Therefore the creature in which the Holy Spirit appeared was not assumed in the same way as that flesh and that human form from the Virgin Mary were assumed. For the Spirit did not beatify the dove, or that breath, or that fire, and unite it to himself and his person in unity and condition for eternity. Nor indeed is the Holy Spirit’s nature mutable and changeable, so that these things were not made from creation, but he himself was changeably turned into this or that, as water into ice.
+
+Rather, these things appeared as they ought fittingly to appear, the creature serving the Creator and being changed and transformed at the bidding of him who remains unchangeably in himself, to signify and manifest him as he ought to be signified and manifested to mortals. Therefore, although that dove was called the Spirit, and when it was said of that fire, “There appeared unto them,” he says, “cloven tongues, like as of fire, which also sat upon each of them; and they began to speak with tongues, as the Holy Spirit gave them utterance,” to show that the Spirit was manifested through that fire as through the dove, nevertheless we cannot say that the Holy Spirit is both God and a dove, or both God and fire, as we say that the Son is both God and man.[^vi-q4-trinity2]
+
+### Gregory, Penultimate Homily
+
+*Margin: Why the Holy Spirit appeared in fiery tongues.*
+
+The Holy Spirit appeared in fiery tongues because he makes all whom he fills both ardent and eloquent. Teachers have fiery tongues because, by preaching and loving God, they inflame the hearts of their hearers. For a teacher’s speech is idle if it cannot kindle the fire of love.[^vi-q4-gregory]
+
+<!-- RESUME: PA73 lower, LocusVI QuestionV heading Spiritus quot modis dicitur et quam diversas habet appellationes and Augustine On the Knowledge of True Life Chapter4 beginning Sex modis in scripturis spiritus substantialiter dicitur remain untranslated. QuestionIII complete15 extracts15 margins; QuestionIIII complete5 extracts5 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -6414,3 +6474,21 @@ Therefore the inward teacher, from whom we receive the help of heavenly doctrine
 [^vi-q3-bernard74]: PA72. The same extract and Sermon74 attribution occur in [Manipulus florum, Spiritus sanctus](https://manipulus-project.wlu.ca/lemmata/Spiritus.html). This establishes a florilegium parallel, not the exact sermon concordance or Musculus’s immediate source. Related “sweet/strong Spirit” language is found in Bernard’s ascension material, but a complete independent sermon match remains unresolved. All six opening descriptions are retained.
 
 [^vi-q3-fulgentius-monimus]: PA72. The passage beginning *Internus igitur magister* is located in [Fulgentius, To Monimus, Book1, PL65](https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf). Exact chapter numbering remains to be recorded. *Fastidientibus* preserves the metaphor of lacking appetite; the source says that he gives himself to make us hungry, not merely to satisfy an already existing hunger. Both awakening to seek and being found are retained as distinct gifts.
+
+[^vi-q3-cyril-trinity7]: PA72. Historical Book7 retained; exact independent Latin collation remains outstanding. John14:23 and1John4:13 checked against the local KJV, with Musculus’s explicit “I and the Father” and abbreviated second quotation preserved. The difficult conclusion *quasi cum ipso proprietatem ferens … quasi in loco assumptus filij* is rendered closely and provisionally; it has not been rewritten into a smoother doctrinal proposition. “Natural identity” translates *identitatem naturalem*.
+
+[^vi-q3-cyril-withus]: PA72–PA72-IA1. The marginal note is on the continuation page and belongs to this separate *Ibidem* extract. Matthew28:20 checked against the local KJV; “all the days” preserves the printed *omnibus diebus*. The declaration of the Spirit’s relation to Christ’s and the Father’s substance is retained in full; exact independent collation remains open.
+
+[^vi-q3-augustine-teacher]: PA72-IA1. Located in [Augustine, On the Epistle of John3.13](https://www.augustinus.it/latino/commento_lsg/omelia_03_testo.htm). The contrast between outward instruction and the inward teacher is retained, including all the rhetorical questions. “Chair” renders *cathedram* as the teacher’s seat, without adding an unprinted institutional interpretation.
+
+[^vi-q3-augustine-tree]: PA72-IA1. Continuation of [On the Epistle of John3.13](https://www.augustinus.it/latino/commento_lsg/omelia_03_testo.htm), retained as Musculus’s separately headed extract. An enlarged crop confirms the problematic *Numquid prima format?* The translation supplies “[the fruits]” as an explicitly marked contextual emendation; the visible *prima* would literally mean “first things.” The independent Latin explicitly reads *poma*, “fruits,” supporting the marked emendation; Musculus’s Latin intermediary has not been established. 1Corinthians3:6–7 and1John2:27 checked against the local KJV; source boundaries retained.
+
+[^vi-q4-tertullian]: PA72-IA1. Located in [Tertullian, On the Flesh of Christ3.8–9](https://www.tertullian.org/articles/evans_carn/evans_carn_03latin.htm). The source’s substantial reality of the dove, continued reality of the Spirit, and withdrawal into nothing are all retained. Musculus’s short opening and endpoint are not expanded from the fuller work. “At the moment” follows printed *quo momento*, rather than silently substituting the independent *quoquo momento*.
+
+[^vi-q4-chrysostom]: PA72-IA1. The heading gives no homily number; exact independent location and authenticity remain unverified. *Cultrix charitatis* is rendered “cherishes love,” not expanded into a description of the bird’s mating or social behaviour.
+
+[^vi-q4-true-life18]: PA73. As noted earlier in this volume, *De cognitione verae vitae* is transmitted under Augustine but assigned to Honorius Augustodunensis in project citation research. The historical attribution and Chapter18 are retained. The syntax *super corpus sibi inseparabiliter unitum* is translated literally; the reflexive’s precise referent in this condensed account remains unresolved. No claim of a permanent hypostatic union between the Spirit and the dove has been inserted. Exact independent collation of this chapter remains open.
+
+[^vi-q4-trinity2]: PA73. Located in [On the Trinity2.6.11](https://bkv.unifr.ch/de/works/cpl-329/versions/de-trinitate/divisions/23). The source prints declarative *Haud vero*, “Nor indeed,” where the independent text has interrogative *aut vero*; the printed construction is retained. Acts2:3–4 checked against the local KJV; Musculus’s omission of the intervening filling clause, and his wording “tongues” without “other,” are retained. *Habitum* is rendered “condition,” provisionally preserving the technical language of the union contrast. The excerpt ends before Augustine’s further examples.
+
+[^vi-q4-gregory]: PA73. The printed “Penultimate Homily” designation is retained. A parallel is located in [Gregory, Gospel Homilies2.30.4](https://monumenta.ch/latein/a.php?apparat=&domain=&id=Gregorius+Magnus%2C+Homiliae+in+Evangelia%2C+2%2C+++30%2C+++4&inframe=1&lang=1&nummer=&s=37062&sectio=4&string=&tabelle=Gregorius_Magnus&target=); the edition behind Musculus’s “penultimate” numbering remains unidentified. All three sentences, including the teacher’s need to kindle love, are retained.

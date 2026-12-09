@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **496982c**, 2026-12-09; eight accumulated translation commits after3dd97d2 pushed and remote master verified. Covers T58–T65, through LocusVI QuestionII first11 extracts.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and complete QuestionII13 extracts13 margins and first11 extracts11 margins of QuestionIII translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA72 lower, LocusVI QuestionIII Cyril On the Trinity Book7 beginning Sacrae literae hoc est divinitus inspiratae scripturae manifeste tradunt.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and complete QuestionII13 extracts13 margins and complete QuestionIII15 extracts15 margins and QuestionIIII5 extracts5 margins translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA73 lower, LocusVI QuestionV heading and Augustine On the Knowledge of True Life Chapter4 beginning Sex modis in scripturis spiritus substantialiter dicitur.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -361,3 +361,11 @@ QuestionII complete13/13 with two Cyril extracts. QuestionIII heading and first3
 ## Tranche T67 — 2026-12-09
 
 QuestionIII next8 extracts8 margins translated; cumulative11/11. PA71-IA1 and PA72 scans/OCR compared. Cyprian Magnus14;Ambrosiaster Romans8:26;Ambrose Spirit1;uncertain Augustinian Meditations;Simplicianus2.1.1;Manipulus Spiritus Bernard74;Fulgentius Monimus1 parallels located. Enlarged Augustine crop confirms utique rather than independent ubique. Stuporem/pavorem and linteis/lineis variants retained; other reference uncertainties disclosed. Next Cyril Trinity7 PA72 lower untranslated. Basil gap remains open.
+
+## Tranche T68 — 2026-12-09
+
+QuestionIII final4/4 complete15/15; QuestionIIII heading and complete5/5 translated through PA73. Scans/OCR compared. Augustine EpistleJohn3.13;Trinity2.6.11;Tertullian Flesh3.8–9;Gregory Gospel30.4 parallels located. Enlarged crop confirms prima; fruit emendation bracketed. Cyril final syntax and TrueLife reflexive flagged; historical Chrysostom and chapter concordances partly open. Next QuestionV heading on PA73 remains untranslated. Local commits held for next bulk push.
+
+### Coverage at T68
+
+152 preceding identifiers passed and part of PA73 translated, out of554 (27.4 percent source-sequence coverage).401 later identifiers remain plus QuestionV on the current image. This is not word-weighted completion, and the flagged Basil gap prevents treating the passed range as physically complete. Three new local tranche commits are being held for the next bulk synchronization; last verified remote8cca9b4.
