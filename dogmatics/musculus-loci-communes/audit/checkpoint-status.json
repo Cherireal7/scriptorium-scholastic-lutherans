@@ -1,7 +1,7 @@
 {
-  "master_sha256": "eb4b94f082e1e5ec62330cde2e64845ef125b33f1483b0242d93dae7b463bc11",
-  "word_count_including_notes_and_anchors": 94243,
-  "footnote_definitions": 398,
+  "master_sha256": "743c8d43a7866630a2f68904cea353c930d9bd151e383ccf19b34e59c11bd50e",
+  "word_count_including_notes_and_anchors": 95693,
+  "footnote_definitions": 405,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA58-IA1 bottom, Locus IIII Question I, Cyril Homily8 beginning Nam etiamsi proprii sibi corporis passiones, remains untranslated. QuestionI first99 extracts98 margins translated."
+    "PA59-IA1 lower, Locus IIII Question II heading Quisnam est passionis et mortis Christi usus et fructus, and Origen In Various Homilies8 beginning Dei filius non habebat necessarium, remain untranslated. QuestionI complete106 extracts105 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

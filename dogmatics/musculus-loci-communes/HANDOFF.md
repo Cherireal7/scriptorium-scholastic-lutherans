@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first99 QuestionI extracts through Cyril Incarnation7 on PA58-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA58-IA1 bottom, Cyril Homily8, Nam etiamsi proprii sibi corporis passiones.** QuestionI first99 extracts98 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through the end of QuestionI on PA59-IA1 (Cyril Apology). Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA59-IA1 lower, QuestionII heading and Origen In Various Homilies8, Dei filius non habebat necessarium.** QuestionI complete:106 extracts105 margins. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -278,3 +278,7 @@ Next5 extracts5 margins translated: Letter10 twice; Homily1 twice; Homily8 acros
 ## Tranche T50 — 2026-12-09
 
 Next6 extracts6 margins translated: Declaration11; Apology; Athanasius quotation; To Enoplius twice; Incarnation7. QI99/98 total. PA58 and PA58-IA1 enlarged scans/OCR compared. Athanasius Against Arians3.32 parallel located; Cyril placement unresolved. 1Pet4:1 and firstfruits/firstborn allusions checked. Declaration grammatical break; Enoplius name and margin a parte; Incarnation exitu reading disclosed. Next repeated Homily8 untranslated. Local checkpoint; last bulk push00b2383.
+
+## Tranche T51 — 2026-12-09
+
+Final7 extracts7 margins translated: Homily8; Creed; Trinity5 and3; Right Faith; Declaration3; Apology. QuestionI complete106 extracts105 margins. PA58-IA1 bottom PA59 and PA59-IA1 scans/OCR compared. Right Faith to Theodosius21 Greek digital parallel located with OCR-source limitation disclosed. Isaiah50:6 variants retained; Trinity3 parenthesis and unpaired Apology sicut flagged. Next QuestionII heading and Origen untranslated. Local checkpoint; last bulk push00b2383.

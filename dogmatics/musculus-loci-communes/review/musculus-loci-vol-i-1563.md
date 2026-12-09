@@ -4246,7 +4246,57 @@ Would anyone, then, after these things doubt and fear in vain that the discourse
 
 The union of Emmanuel is such as one might understand the soul of a man to have with its own body. For the soul regards all the things of the body as its own, although in its own nature it is free from the sufferings of the body and the things that happen to it from outside. For the body is moved to natural desires, and the soul consents, in no way indeed participating in the desire, yet deriving its own delight from the outcome. And if perhaps it is weighed down or tormented by its own body, it indeed shares in grief because its body suffers, although in its own nature it suffers no torment at all. Nevertheless, we say that the union which took place in Emmanuel is above these things also. For it was necessary that his soul, united with his own body, should grieve, so that, while fearing sufferings, it might bow its neck in submission to God.[^iv-q1-cyril-incarnation7]
 
-<!-- RESUME: PA58-IA1 bottom, Locus IIII Question I, Cyril Homily8 beginning Nam etiamsi proprii sibi corporis passiones, remains untranslated. QuestionI first99 extracts98 margins translated. -->
+### Cyril, Homily 8
+
+For even if God the Word appropriates to himself the sufferings of his own body
+
+<!-- source: BNBBAAAAcAAJ, PA59; extract continues -->
+
+*Margin: The Word appropriated to himself the sufferings of his own body.*
+
+and transfers them to himself, nevertheless he himself remained within the bounds of impassibility. And if you hear him saying, “I gave my back to scourging and my cheeks to blows; I did not turn my face away from the foulness of spittle,” do not suppose that he suffered these things in his own nature, but rather that he appropriated to himself the scourges of his own body.[^iv-q1-cyril-homily8b]
+
+### Cyril, In the Exposition of the Creed
+
+*Margin: Christ suffered in his own flesh.*
+
+Therefore, following the footsteps of the fathers and not turning aside, we say that the only-begotten Son himself, born of God the Father, became incarnate and was made man, suffered, died, and rose from the dead on the third day. For the Word of God is indisputably impassible as regards his own nature; and no one is so senseless that he could think the nature which is above all capable of sufferings. But because he became man, he made [the flesh] which is from the holy Virgin his own. Therefore in this manner, following the words concerning the dispensation, we affirm that he who is beyond all suffering, as being God, suffered in his own flesh in a human manner.[^iv-q1-cyril-creed]
+
+### Cyril, On the Trinity, Book 5
+
+*Margin: What Christ was like before union with the flesh, and what he was like afterwards.*
+
+As long as the Only-begotten was without conjunction and union with the flesh, he was glorious in the dignities of divinity, as things proper and natural to him. But after he was joined to the flesh and became man, he then also accepted the things that belong to lowliness.[^iv-q1-cyril-trinity5d]
+
+### Cyril, On the Trinity, Book 3
+
+*Margin: A rule to be observed concerning the passion of the Son of God foretold before the incarnation.*
+
+If anyone thought it a small matter, and counted it as nothing, that in divine Scripture one ought to assign to each written statement its own fitting and most proper time, what would prevent one from saying—even if perhaps the only-begotten Word of God is understood to have become like us—that he died and endured the cross and the things upon it, even before he came into this earthly flesh; that the Jews raged impiously against him, and did and said the things which certainly befit their madness alone? For elsewhere Christ spoke as though he had already suffered: “I gave my back to scourges and my cheeks to blows; but I did not turn my face away from the shame of spittle.” Would it not rightly be mad and ridiculous to suppose that these things did not happen at the appropriate time? But it is manifest that it was at the time when the Son suffered with the flesh.[^iv-q1-cyril-trinity3b]
+
+### Cyril, On the Right Faith
+
+*Margin: The whole Word was united to our humanity.*
+
+Therefore we say that the Word from God was united whole to our humanity. For he did not count as nothing that which is better in us, that is, the soul, and expend the labour of his coming upon the flesh alone. But he accomplished the mystery of the dispensation through both, and used his own flesh as an instrument for the works of the flesh and natural infirmities and the other things free from blame, and his own soul for human and blameless affections. For he is said to have hungered and to have been wearied by many journeys,
+
+<!-- source: BNBBAAAAcAAJ, PA59-IA1; extract continues -->
+
+and to have endured terrors, fears, sorrow and anguish, and death on the cross. For, with no one compelling him, he laid down his own soul for us of his own accord, so that he might be Lord of both the dead and the living.[^iv-q1-cyril-rightfaith3]
+
+### Cyril, Declaration 3
+
+*Margin: In what sense all expressions concerning humanity and divinity are attributed to one person.*
+
+Therefore we apply all the expressions of the Gospels, both those concerning humanity and those concerning divinity, to one person. For we believe that there is one Son, Christ Jesus, that is, the Word of God made man and incarnate. Thus, even if Scripture says something human about Christ, we assign this to the measures of his humanity—for the humanity also is his, even if he is said to be God—believing that he who became man is God. Again, we assign the Gospel expressions which speak of human nature to the one Christ and Son. But those who divide him into two persons altogether invent two sons. For just as we do not divide a man such as we are into two persons, although he is understood to consist of soul and body, but he is one and the same man, so must it also be done in the case of Emmanuel. For since there is one Son and Lord, that Word of God incarnate and made man, his person also is altogether one. And to him we ascribe both human things, on account of his dispensation undertaken with the flesh, and divine things, on account of his ineffable generation which he has from the Father.[^iv-q1-cyril-declaration3]
+
+### Cyril, In the Apology
+
+*Margin: A most godly rule concerning the union of the natures.*
+
+But just as it is not fitting to assign the expressions to two persons, or two subsistences, or two sons, dividing the union, that is, the one Son … For the utmost union is indivisible and inseparable, and there is one Son according to every expression and manner and union. But if the utmost union is preserved and one Son and Christ and Lord is affirmed, the things said must be understood of one and the same Son. Certainly it is fitting to apply the things said to the one Son according to the power of the united natures. Therefore, while the utmost unity is preserved, what duality could creep in, or even an imagined division be attributed to him?[^iv-q1-cyril-apology2]
+
+<!-- RESUME: PA59-IA1 lower, Locus IIII Question II heading Quisnam est passionis et mortis Christi usus et fructus, and Origen In Various Homilies8 beginning Dei filius non habebat necessarium, remain untranslated. QuestionI complete106 extracts105 margins translated. -->
 
 
 
@@ -5079,3 +5129,17 @@ The union of Emmanuel is such as one might understand the soul of a man to have 
 [^iv-q1-cyril-enoplius2]: PA58-IA1. The margin’s compressed *a parte in carne* is retained as “in part, in the flesh,” not silently erased; its exact intended force remains open to independent collation. The opening potential subjunctives *dubitaret … formidaret* are rendered as a rhetorical question. The source’s *propriae … fiunt* has an implied possessor, supplied as “his own.” 1Peter4:1 checked against the local KJV; only the quoted opening is given.
 
 [^iv-q1-cyril-incarnation7]: PA58-IA1. Printed Chapter7 retained; exact independent section remains unverified. The scan’s difficult *tamen exitu delectationem propriam ducit* is provisionally rendered “yet deriving its own delight from the outcome.” The distinction between sharing grief and suffering no torment in the soul’s own nature, and the statement that Emmanuel’s union is above the comparison, are preserved without doctrinal smoothing. The final clause concerns the soul united with his body; it has not been omitted or substituted with a generalized statement about obedience.
+
+[^iv-q1-cyril-homily8b]: PA58-IA1–PA59. This second extract under Homily8 is retained separately. Isaiah50:6 checked against the local KJV; the Latin has cheeks receiving blows and the “foulness of spittle,” rather than the KJV’s plucking of hair and its coordinated “shame and spitting.” The printed wording is translated rather than silently replaced by the KJV. Exact independent homily location remains open.
+
+[^iv-q1-cyril-creed]: PA59. Printed work-title retained; exact independent section remains unverified. “[The flesh]” supplies the noun implied by *propriam fecit, quae ex sancta virgine*. The sequence of incarnation, suffering, death and third-day resurrection is retained without adding other clauses from a creed.
+
+[^iv-q1-cyril-trinity5d]: PA59. Printed Book5 retained; exact independent location remains open. The temporal contrast concerns union with the flesh. “Without conjunction and union” renders *a copula et unione … abfuit*, without adding a claim that he had lacked divinity. All the margin’s before/after wording is preserved.
+
+[^iv-q1-cyril-trinity3b]: PA59. Printed Book3 retained. The awkward parenthesis *si intelligatur forte nobis similem factum unigenitum Dei verbum* is translated provisionally; independent collation is needed to determine its exact connection in the larger argument. The argument distinguishes the time of a prophetic utterance from the time of the foretold suffering; the extract’s historical anti-Jewish wording is preserved. Isaiah50:6 checked; its Latin wording differs from the KJV, as in the preceding Homily8 extract.
+
+[^iv-q1-cyril-rightfaith3]: PA59–PA59-IA1. A parallel is located in *On the Right Faith to Theodosius*21; compare the [displayed Greek text](https://sophiascriptura.com/fathers/cyril-alexandria-recta-fide-theodosium/14/), beginning *Holon oun holē*. This digital Greek is OCR-derived and has not been collated here against the underlying PG scan; the site's generated English is not the translation authority. Musculus’s excerpt stops at lordship over the dead and living, before the parallel’s further ransom discussion. The source’s *animam* is retained as “soul,” and all four terms for distress are translated separately. The closing wording recalls Romans14:9.
+
+[^iv-q1-cyril-declaration3]: PA59-IA1. Printed Declaration3 retained; exact independent numbered location remains open. The repeated reference to expressions concerning “human nature” in *Rursus … de humana natura* is what the scan prints and has not been changed to “divine nature.” The source’s statement that the same person owns the humanity and the divinity is preserved in full.
+
+[^iv-q1-cyril-apology2]: PA59-IA1. The opening *Sicut autem … non convenit* lacks its expected completing clause before the next sentence. The editorial ellipsis marks that syntactic break, not omitted source text. All three pairs—persons, subsistences and sons—and the subsequent terms for expression, manner and union are retained. Exact independent apology and section remain unverified. This concludes QuestionI in the witness.
