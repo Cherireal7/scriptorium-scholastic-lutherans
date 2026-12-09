@@ -4138,7 +4138,39 @@ Admittedly, Christ’s death is saving. But if he were not God, how will he alon
 
 For the nature of the Word is unchangeable, not avoiding even the measure of humiliation. For he who endured voluntary self-emptying for our sake is in no way ashamed of the conditions of his own flesh. Therefore he must both be seen conspicuous in the dignities of divinity and, on account of his humanity, not wholly estranged from our lowliness, since the dispensation so requires.[^iv-q1-cyril-queens10]
 
-<!-- RESUME: PA57 top, Locus IIII Question I, Cyril To the Queens Book2 In the Same Place beginning Non factus esset unus pretium pro omnibus, remains untranslated. QuestionI first83 extracts82 margins translated. -->
+<!-- source: BNBBAAAAcAAJ, PA57 -->
+
+### In the Same Place
+
+*Margin: Because God suffered in the flesh, the ransom for sin is sufficient.*
+
+One would not have become the ransom for all if he were merely a man. But if he is understood as God incarnate, who suffered in his own flesh, all creation is small in comparison with him, and the death of one flesh suffices for the redemption of the world. For it belonged to the Word born of God the Father.[^iv-q1-cyril-queens11]
+
+### In the Same Place
+
+*Margin: The Word of God suffered willingly in the flesh.*
+
+Therefore it is necessary to understand that the Word of God, having become like us, suffered willingly in the flesh. For thus we have been baptized into his death, because the Son is one: impassible according to the nature of the Godhead, but passible according to the flesh.[^iv-q1-cyril-queens12]
+
+### Cyril, Volume 4, Letter 1
+
+*Margin: How God is said to have suffered is beautifully explained.*
+
+Therefore we do not say that the temple which is from the Virgin was assumed in the place of an instrument. Rather, adhering to the faith of the sacred Scriptures and to the utterances of the saints, according to the judgments already handed down to us many times before, we hold that the Word became incarnate. For in this manner he laid down his life for us. For since his death was saving for the world, he endured the cross, despising the shame, although by nature he was Life and God. How, then, is Life said to have died? By suffering death, certainly, in his own flesh, so that by restoring it to life he might be manifested as Life. For tell me, I pray: if the manner of dying is investigated even in ourselves, will not every person of understanding say that souls do not perish along with earthly bodies? But I think that this is doubtful to no mortal. And yet what happens is called the death of a man. You will think in this manner about Emmanuel himself also. For the Word was in his own body, which is from a woman, and at the appointed time delivered it to death, suffering nothing indeed in his own nature, but so appropriating to himself the things of the flesh that the suffering is said to have been his also. And he alone, surpassing all in dignity, died for all, and redeemed with his own blood whatever is under heaven.[^iv-q1-cyril-letter1a]
+
+### In the Same Place
+
+*Margin: God descended with us into death through the flesh.*
+
+For he who knew no death descended with us into death through the flesh, so that we also might ascend with him to life. For he returned to life, having despoiled hell, not as a man of our condition, but as God with us and above us in the flesh. In him first the nature of the flesh gained incorruption, and death was crushed through that body of Life, falling into the punishment fitting for an enemy.[^iv-q1-cyril-letter1b]
+
+### In the Same Place
+
+*Margin: The Lord of glory was crucified.*
+
+Moreover, he who was crucified was also called the Lord of glory. How, then, does anyone hesitate to call the blessed Virgin the Mother of God? Worship Christ as one, and do not divide him into two after the union. Then the mad Jew will laugh in vain; then he will truly be guilty of the Lord’s death, and will be found to have sinned not against one who is of our condition, but against God himself, the Saviour of all.[^iv-q1-cyril-letter1c]
+
+<!-- RESUME: PA57-IA1 top, Locus IIII Question I, Cyril Volume4 Letter10 beginning Confitemur autem, remains untranslated. QuestionI first88 extracts87 margins translated. -->
 
 
 
@@ -4939,3 +4971,13 @@ For the nature of the Word is unchangeable, not avoiding even the measure of hum
 [^iv-q1-cyril-queens9]: PA56-IA1. *Pretium* is rendered “ransom” in the context of the preceding redemption argument. The final phrase explicitly says “by the death of his flesh”; the translation preserves that qualification. Exact independent patristic section remains open.
 
 [^iv-q1-cyril-queens10]: PA56-IA1. The new printed Book2 heading is retained. *Exinanitionem* is rendered “self-emptying,” recalling Philippians2:7; it is not a verbatim KJV quotation. “Conditions of his own flesh” renders *propriae carnis rationes*. The opening participial construction is retained with the implied “is.” Exact independent edition and section remain unverified.
+
+[^iv-q1-cyril-queens11]: PA57. The repeated “In the Same Place” continues the printed Book2 reference. *Unius carnis mors* is preserved as “the death of one flesh,” with the following sentence identifying that flesh as the Word’s own. Exact independent patristic section remains unverified.
+
+[^iv-q1-cyril-queens12]: PA57. Romans6:3 checked against the local KJV; the extract’s baptismal wording is an allusion, not the entire verse. The source’s distinction between impassibility according to the Godhead and passibility according to the flesh is retained. Exact independent patristic section remains open.
+
+[^iv-q1-cyril-letter1a]: PA57. The historical heading “Volume4, Letter1” is retained; its correspondence to an independently verified letter/section has not been established. The phrase *pudore contempto crucem pertulit* echoes Hebrews12:2, checked against the local KJV. *Secundum tempus* is rendered “at the appointed time”; the source does not specify a date. The comparison with the human soul and body and the final redemption of all under heaven are retained in full.
+
+[^iv-q1-cyril-letter1b]: PA57. The “body of Life” renders the printed *corpus illud vitae*, referring back to the identification of the Word as Life. The descent, despoiling of hell, acquisition of incorruption and punishment of death are all retained. The exact independent location of this “In the Same Place” passage remains unverified.
+
+[^iv-q1-cyril-letter1c]: PA57. “The Lord of glory” recalls 1Corinthians2:8, checked against the local KJV. *Deiparam* is translated “Mother of God”; *post unionem* is explicitly “after the union.” The extract’s historical anti-Jewish polemic is preserved as source text, not adopted as an editorial judgment. Exact independent letter/section remains unverified.

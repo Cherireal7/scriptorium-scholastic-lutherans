@@ -1,7 +1,7 @@
 {
-  "master_sha256": "44a2047bee192b708d1a61fc3e89a0f7b501f32eebf9f16933759a517833e792",
-  "word_count_including_notes_and_anchors": 90943,
-  "footnote_definitions": 382,
+  "master_sha256": "6e4e390da6634f056d1e23a1dfc1209302d5069bbdfcba552f5eae06fecafbef",
+  "word_count_including_notes_and_anchors": 91780,
+  "footnote_definitions": 387,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA57 top, Locus IIII Question I, Cyril To the Queens Book2 In the Same Place beginning Non factus esset unus pretium pro omnibus, remains untranslated. QuestionI first83 extracts82 margins translated."
+    "PA57-IA1 top, Locus IIII Question I, Cyril Volume4 Letter10 beginning Confitemur autem, remains untranslated. QuestionI first88 extracts87 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first83 QuestionI extracts through Cyril To the Queens Book2 Inconvertibilis on PA56-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA57 top, Locus IIII Question I, Cyril To the Queens Book2 In the Same Place, “Non factus esset unus pretium pro omnibus.”** QuestionI first83 extracts82 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first88 QuestionI extracts through Cyril Volume4 Letter1 Dictus est on PA57. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA57-IA1 top, Locus IIII Question I, Cyril Volume4 Letter10, “Confitemur autem.”** QuestionI first88 extracts87 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -266,3 +266,7 @@ Next6 extracts6 margins translated: Cyril Right Faith two selections and To the 
 ## Tranche T47 — 2026-12-09
 
 Next6 extracts6 margins translated: Cyril To the Queens Redempti through Book2 Inconvertibilis. QI83/82 total. PA56-IA1 full enlarged scan compared; raw OCR consulted. Galatians3:13–14 and Hebrews13:12 checked against local KJV; Adam and self-emptying allusions distinguished from quotations. Printed resuscitandi construction and missing participes verbal connection explicitly disclosed with minimal bracketed supplements. Exact independent Cyril sections remain unresolved. Next PA57 Non factus esset untranslated. Local checkpoint; last bulk push00b2383.
+
+## Tranche T48 — 2026-12-09
+
+Next5 extracts5 margins translated: two further To the Queens Book2 extracts and three Volume4 Letter1 extracts. QI88/87 total. PA57 enlarged scan compared against fragmentary raw OCR. Romans6:3;Hebrews12:2;1Corinthians2:8 checked against local KJV. Historical letter numbering retained; exact independent Cyril locations remain unverified after targeted searches. Next PA57-IA1 Confitemur autem untranslated. At checkpoint121 of554 source images passed;433 images remain including the next image (approximately21.8 percent source-sequence coverage; blanks/duplicates included). Whole-volume review and final exports remain incomplete. Local checkpoint; last bulk push00b2383.
