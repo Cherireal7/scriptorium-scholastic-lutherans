@@ -5425,7 +5425,121 @@ This is the same as saying that he is supremely wise, varied in his efficacy, th
 
 **V.** With what reverence and diligence the creation of all things, and each thing separately, should be considered; and how greatly man surpasses the other creatures.
 
-<!-- RESUME: PA74 lower, LocusVII Creation Scripture catena heading CREATIO and Genesis1 In principio creavit Deus caelum et terram remain untranslated. LocusVI QuestionV complete3 extracts3 margins; LocusVII outline complete5 items. Basil gap PA70-IA1/PA71 remains unresolved. -->
+## Creation: Scripture Testimonies
+
+**Genesis 1.** In the beginning God created the heaven and the earth. See the whole chapter; see also chapter 2.
+
+**Genesis 9.** The fear of you and the dread of you shall be upon every beast of the earth, etc.
+
+**3 Esdras 8.** For thou alone art, O Lord, and we are one work fashioned by thy hands.[^vii-catena-esdras]
+
+**Job 12.** Who knoweth not that the hand of the Lord hath made all these things? In whose hand is the soul of every living thing, and the spirit of all human flesh.
+
+**Psalm 8.** When I consider thy heavens, the work of thy fingers, the moon and the stars, which thou hast ordained.
+
+**Psalm 18.** The heavens declare the glory of God; and the firmament sheweth his handywork.
+
+**Psalm 32.** By the word of the Lord were the heavens established, and all their host by the spirit of his mouth. He gathereth the waters of the sea as in a skin, laying up the depths in storehouses. For he spake, and they were made; he commanded, and they were created.[^vii-catena-psalm32]
+
+**Psalm 65.** See the Psalm.
+
+**Psalm 46.** For all the beasts of the forests are mine, the cattle on the mountains, and the oxen. I know all the birds of heaven, and the beauty of the field is mine.
+
+**Psalm 88.** The heavens are thine, the earth also is thine: thou hast founded the world and its fulness. Thou hast created the north and the sea.
+
+**Psalm 110.** In the beginning, O Lord, thou didst lay the foundation of the earth, and the heavens are the works of thy hands. They shall perish, but thou remainest; and all shall grow old like a garment.
+
+**Psalm 139.** See the Psalm.
+
+**Psalm 103.** Thou stretchest out the heaven like a skin, and coverest its upper parts with waters. Thou makest the cloud thy chariot; thou walkest upon the wings of the winds. Thou makest thy angels spirits, and thy ministers a flaming fire. Thou hast founded the earth upon its stability; it shall not be moved for ever and ever. See the whole Psalm.[^vii-catena-psalmrefs]
+
+<!-- Source: PA74-IA1 -->
+
+**Ecclesiasticus 15.** He himself created man from the beginning, and left him to the choice of his own counsel, adding his commandments and precepts, etc.
+
+**Ecclesiasticus 18.** He that liveth for ever created all things together. More in the same place.
+
+**Ecclesiasticus 38.** The Most High hath created medicines from the earth, and a prudent man will not abhor them.
+
+**Wisdom 1.** For God created all things that they might exist, and made the nations of the world capable of healing.
+
+**Wisdom 2.** He created man imperishable, and made him in the image of his own likeness.
+
+**Wisdom 11.** But thou hast ordered all things by measure, number, and weight.[^vii-catena-wisdom]
+
+**Isaiah 65.** For, behold, I create new heavens and a new earth: and the former shall not be remembered.
+
+**Malachi 2.** Have we not all one father? Hath not one God created us?
+
+**Matthew 4.** Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.
+
+**Matthew 5.** He maketh his sun to rise on the good and on the evil.
+
+**Matthew 6.** Therefore I say unto you, Take no thought for your life, what ye shall eat, or what ye shall drink; nor yet for your body, what ye shall put on. Is not the life more than meat, and the body than raiment? Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns; yet your heavenly Father feedeth them. Consider the lilies of the field, how they grow, etc.
+
+**John 5.** My Father worketh hitherto, and I work, etc.
+
+**Acts 14.** See the chapter.
+
+**Acts 17.** God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life and breath through all things. He hath made of one blood the whole human race, to dwell on all the face of the earth; he hath determined the appointed times and fixed the bounds of their habitation, that they should seek God, if haply they might feel after him, and find him, though he be not far from every one of us. For through him we live, and move, and have our being.[^vii-catena-acts]
+
+**Romans 1.** Because that which may be known of God is manifest in them; for God hath shewed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead.
+
+**1 Timothy 4.** Commanding to abstain from meats, which God hath created to be received with thanksgiving of them which believe and know the truth; for every creature of God is good, and nothing to be refused, if it be received with thanksgiving. For it is sanctified by the word of God and prayer.
+
+**Hebrews 4.** Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto his eyes.[^vii-catena-boundaries]
+
+## Question I. What Is That Marvellous Wisdom by Which God Has Manifested Himself to Men in the Creation of the World, so That the Invisible May Be Known from Visible Things, Even so That He May Be Felt with the Hands? Acts 12, etc.
+
+**Answer.**
+
+### Origen, On First Principles, Book 1, Chapter 1
+
+*Margin: How God is known from creatures is shown by a comparison.*
+
+Sometimes our eyes cannot gaze upon the very nature of light, that is, the substance of the sun. Yet, looking at its brightness or rays poured perhaps through windows and into certain other small receptacles, we can consider how great is the very source and fountain of bodily light. So, therefore, the works of divine providence and of this universe are like certain rays of God’s nature, in comparison with his substance and nature.
+
+<!-- Source: PA75 -->
+
+Since, therefore, our mind cannot behold God himself in himself as he is, it understands the Father of the universe from the beauty of his works and the comeliness of his creatures.[^vii-q1-origen]
+
+### Jerome, On Isaiah, Chapter 11
+
+*Margin: God is to be known from creatures.*
+
+Since, therefore, the Creator’s power and majesty are so great, to what likeness do you compare God? And do you not rather understand the Maker from the greatness of his creatures? If you do not believe words, at least believe your eyes, and from the service of the heavens and all the elements consider the power of the Lord, who brings forth the host of heaven by number and calls all the stars by name.[^vii-q1-jerome-isaiah]
+
+### Jerome, On Ecclesiastes, Chapter 3
+
+*Margin: The divinity and providence of God are known from creatures.*
+
+Therefore God has regulated all things by a definite principle and commanded the elements to serve human uses, so that men, seeing these things, may understand that there is providence and fear before God, while from the uniformity, course, order, and constancy of things they understand the Creator. For the invisible things of God are seen, being understood through the things that are made, also his everlasting power and Godhead.[^vii-q1-jerome-ecclesiastes]
+
+### Ambrose, On Romans, Chapter 1
+
+*Margin: From the structure of heaven it is known that God exists, how great he is, and how wonderful.*
+
+“The wrath of God is revealed,” etc. For from the very structure of heaven God is seen to be angry. For he made the stars so beautiful for this reason: that from them it might be known how great and how admirable their Creator is, and that he alone might be adored. Hence it is written, Psalm 18: “The heavens declare the glory of God; and the firmament sheweth his handywork.”
+
+### In the Same Place
+
+*Margin: God, invisible by nature, made himself visible in creatures.*
+
+God, who is invisible by nature, made a work so that he might be known from visible things, a work which by its own visibility would manifest its Maker, so that through what is certain the uncertain might be known, and he might be believed to be the God of all.[^vii-q1-ambrose]
+
+### Augustine, On the Trinity, Book 25, Chapter 4
+
+*Margin: The whole nature of things proclaims that God exists.*
+
+For not only does the authority of the divine books proclaim that God exists, but the whole universal nature of things which surrounds us, and to which we ourselves also belong, proclaims that it has a most excellent Maker, who has given us mind and natural reason.[^vii-q1-trinity]
+
+### Augustine, On Free Choice, Book 3, Chapter 22
+
+*Margin: The form of every creature cries out everywhere that the Creator must be known.*
+
+Indeed, if you attend piously and diligently, every form and movement of a creature that comes within the consideration of the human mind speaks for our instruction, through different movements and affections, as though in a certain variety of languages, crying out and rebuking us on every side that the Creator must be known.[^vii-q1-freechoice]
+
+<!-- RESUME: PA75 lower, LocusVII QuestionI Augustine On True Religion Chapter28 beginning Non enim frustra et inaniter intueri oportet pulchritudinem caeli remains untranslated and continues PA75-IA1. QI first7 extracts7 margins translated. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -6547,3 +6661,25 @@ This is the same as saying that he is supremely wise, varied in his efficacy, th
 [^vi-q5-gregory-locus]: The heading is visibly Book 5, not the raw OCR’s 4. The passage is Gregory Nazianzen’s fifth theological oration, Oration 31.29; parallel consulted at https://www.newadvent.org/fathers/310231.htm . Musculus’s Latin has its own wording and omissions, including no separate mention of apostles at the end; none has been supplied from the parallel. Biblical language includes Isaiah 11:2–3, Wisdom 7:22–24, John 3:8, Acts 2:3 and Ephesians 4:11. Question V retains all three extracts and all three marginal notes, completing Locus VI’s translated text; this does not resolve the earlier Basil discontinuity or certify all historical citations.
 
 [^vii-outline-acts]: The scan reads Acts 12. The relevant passage about seeking and feeling after God is Acts 17:27; compare also Romans 1:20 for knowing the invisible through visible creation. The printed reference is preserved rather than silently corrected.
+[^vii-catena-esdras]: The printed heading is “3 Esdras 8.” The passage is 4 Esdras 8:7 in Latin numbering, corresponding to 2 Esdras 8:7 in the English Apocrypha. Compare the Latin at https://scriptura.fsspx.org/en/vulgata/4esr/8 . Musculus adds *Domine* and prints *una plasmatio nos sumus manuum tuarum*: “we are one work fashioned by thy hands.” Genesis references are 1:1 and 9:2; Job is 12:9–10. The excerpt limits and the Job wording “all human flesh” are retained.
+
+[^vii-catena-psalm32]: Psalm 32:6–7, 9 in the source’s numbering corresponds to Psalm 33:6–7, 9. The Latin has *sicut in utre*, “as in a skin,” rather than the KJV’s “as an heap,” and “they were created” rather than “it stood fast.” These readings, and the omission of verse 8, are preserved.
+
+[^vii-catena-psalmrefs]: The quotations are Psalms 8:3; 19:1 (printed 18); 50:10–11 (printed 46); 89:11–12 (printed 88); 102:25–26 (printed 110); and 104:2–5 (printed 103). The printed reference-only pointers 65 and 139 are retained without supplying passages that Musculus did not quote. The Psalm 46 heading is anomalous even under Latin numbering, where 49 would be expected; Psalm 110 would ordinarily be 101. The Latin’s “birds of heaven,” “beauty of the field,” “north and the sea,” and the skin and upper-waters imagery differ from the KJV and remain in the text. Psalm 103’s *superiora eius* refers to the heaven’s upper parts; the English does not silently replace it with the KJV’s “his chambers.”
+
+[^vii-catena-wisdom]: Ecclesiasticus (Sirach) 15:14–15 in Latin division includes the additional clause about commandments and precepts; the other excerpts are 18:1 and 38:4. Wisdom passages are 1:14, 2:23, and 11:21 in Latin numbering (11:20 in common English numbering). The rendering preserves *simul* (“together”), *sanabiles … nationes* (“nations … capable of healing”), and *inexterminabilem* (“imperishable”), without substituting the different English biblical wording. *Simul* can convey simultaneity or collective inclusion; the excerpt does not decide the interpretation.
+
+[^vii-catena-acts]: Acts 17:24–28. The scan prints *vitam et halitum per omnia*, rendered “life and breath through all things,” rather than the KJV’s “life, and breath, and all things”; it also reads *genus humanum*, *quaererent Deum*, and *per ipsum*. These differences are retained. The separate Acts 14 entry is a reference-only pointer, not a missing quotation.
+
+[^vii-catena-boundaries]: Remaining quotations checked against their identified passages: Isaiah 65:17; Malachi 2:10; Matthew 4:4, 5:45, 6:25–26 and 28; John 5:17; Romans 1:19–20; 1 Timothy 4:3–5; Hebrews 4:13. Matthew 5 reverses the KJV order of “evil” and “good”; Matthew 6 omits intervening questions; Romans stops before “so that they are without excuse”; 1 Timothy starts after the clause about forbidding marriage; Hebrews stops without “with whom we have to do.” None of these absent clauses has been supplied. The complete Creation catena contains thirty entries, including three reference-only pointers; all are retained.
+[^vii-q1-origen]: *Periarchon* in the printed heading denotes *On First Principles*. The parallel was located in the Latin Rufinus translation, Book 1, Chapter 1, in the Redepenning text: https://www.documentacatholicaomnia.eu/03d/0185-0254%2C_Origenes%2C_De_principiis_%28Rufino_interprete%29_%28Redepenning_edente%29%2C_LT.pdf . The passage crosses PA74-IA1/PA75 continuously. Musculus prints *corporei luminis*, “bodily light”; this has not been replaced with “corporeal sun.” The question heading repeats Acts 12; as in the outline, Acts 17:27 is the relevant passage.
+
+[^vii-q1-jerome-isaiah]: The printed heading is “On Isaiah, Chapter 11.” The passage is associated with Isaiah 40:25–26, and the opening was located in Jerome’s Isaiah commentary, https://documentacatholicaomnia.eu/03d/0347-0420%2C_Hieronymus%2C_In_Isaiam_Pars_3%2C_LT.pdf . The historical heading is retained; the exact intermediary numbering remains unestablished. The words about the host and names of the stars follow Isaiah 40:26.
+
+[^vii-q1-jerome-ecclesiastes]: The closing quotation is Romans 1:20. The printed reference to Ecclesiastes 3 is retained; the exact subdivision within Jerome’s commentary remains to be independently collated. *Aequalitas* is rendered “uniformity” in the sequence “uniformity, course, order, and constancy,” not as a claim that all creatures have equal rank.
+
+[^vii-q1-ambrose]: Both excerpts retain the historical Ambrose attribution for the Romans commentary transmitted under his name (commonly identified as Ambrosiaster). The first begins with Romans 1:18 and quotes Psalm 19:1, numbered 18 in the source. The second’s contrast is expressly *per certum incertum*, “through what is certain the uncertain”; it has not been silently changed to “through the visible the invisible.” Exact independent collation of these two excerpts remains open.
+
+[^vii-q1-trinity]: The scan appears to print Book 25, although Augustine’s work has fifteen books. The passage is located at *On the Trinity* 15.4.6, https://www.augustinus.it/latino/trinita/trinita_15_libro.htm . The faulty historical reference is preserved in the heading and corrected here. Musculus ends at “natural reason,” before the ensuing list of comparisons.
+
+[^vii-q1-freechoice]: The sentence was located in Augustine’s *On Free Choice*, Book 3, at https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm . The printed Chapter 22 reference is retained. Musculus prints *a diversis motibus et affectionibus*, where the independent transcription has *diversis motibus et affectionibus*. The translation follows the sense of instruction through these varied movements and affections. All seven extracts and seven marginal notes from the opening of Question I through this point are retained.

@@ -425,6 +425,20 @@
       "unit": "LocusVII-outline",
       "expected_outline_items": 5,
       "actual_outline_items": 5
+    },
+    {
+      "unit": "LocusVII-scripture-catena",
+      "expected_entries": 30,
+      "actual_entries": 30,
+      "expected_reference_only_entries": 3,
+      "actual_reference_only_entries": 3
+    },
+    {
+      "unit": "LocusVII-QI-first7-only",
+      "expected_extracts": 7,
+      "actual_extracts": 7,
+      "expected_marginal_notes": 7,
+      "actual_marginal_notes": 7
     }
   ]
 }
