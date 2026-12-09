@@ -1,7 +1,7 @@
 {
-  "master_sha256": "743c8d43a7866630a2f68904cea353c930d9bd151e383ccf19b34e59c11bd50e",
-  "word_count_including_notes_and_anchors": 95693,
-  "footnote_definitions": 405,
+  "master_sha256": "8c9c58b0dc5b118a0d5d482fe420673d14dd7be344ce0218bc4916a18e995800",
+  "word_count_including_notes_and_anchors": 97070,
+  "footnote_definitions": 413,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA59-IA1 lower, Locus IIII Question II heading Quisnam est passionis et mortis Christi usus et fructus, and Origen In Various Homilies8 beginning Dei filius non habebat necessarium, remain untranslated. QuestionI complete106 extracts105 margins translated."
+    "PA60-IA1 middle, Locus IIII Question II, Cyril On John Book8 Chapter17 beginning Sicut Moyses exaltavit serpentem, remains untranslated. QuestionII first8 extracts8 margins translated; QuestionI complete106/105."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

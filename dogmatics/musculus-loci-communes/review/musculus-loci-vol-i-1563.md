@@ -4296,7 +4296,67 @@ Therefore we apply all the expressions of the Gospels, both those concerning hum
 
 But just as it is not fitting to assign the expressions to two persons, or two subsistences, or two sons, dividing the union, that is, the one Son … For the utmost union is indivisible and inseparable, and there is one Son according to every expression and manner and union. But if the utmost union is preserved and one Son and Christ and Lord is affirmed, the things said must be understood of one and the same Son. Certainly it is fitting to apply the things said to the one Son according to the power of the united natures. Therefore, while the utmost unity is preserved, what duality could creep in, or even an imagined division be attributed to him?[^iv-q1-cyril-apology2]
 
-<!-- RESUME: PA59-IA1 lower, Locus IIII Question II heading Quisnam est passionis et mortis Christi usus et fructus, and Origen In Various Homilies8 beginning Dei filius non habebat necessarium, remain untranslated. QuestionI complete106 extracts105 margins translated. -->
+## Question II. What Is the Use and Fruit of Christ’s Passion and Death?
+
+*Answer.*
+
+### Origen, In Various Homilies, Homily 8
+
+*Margin: Christ’s cross is our victory; his gibbet is our triumph.*
+
+The Son of God had no need to be born and baptized. For neither had he committed a sin which should be forgiven him in baptism. But his lowliness is our exaltation. His cross is our victory; his gibbet is our triumph. Rejoicing, let us lift this sign upon our shoulders; let us carry the banners of victories; let us bear the immortal washing upon our foreheads. When the demons see it, they will tremble. They who do not fear gilded Capitols fear the cross. They who despise royal sceptres, the purple robes of Caesars and banquets greatly fear a Christian’s squalor and fasts.[^iv-q2-origen-various8]
+
+<!-- source: BNBBAAAAcAAJ, PA60 -->
+
+### Origen, Exposition on the Book of Job
+
+*Margin: God endured suffering in a human body.*
+
+This suffering our Lord Jesus Christ, coming to earth, endured in a human body for the salvation of all men, so that through suffering he might indeed put death to death, but through the resurrection show his renewed life to all.[^iv-q2-origen-job]
+
+### Lactantius, On True Wisdom, Book 4, Chapter 25
+
+*Margin: Why God willed his Son to undergo a shameful kind of death.*
+
+For perhaps someone may say: Why, if he was God and willed to die, did he not at least undergo some honourable kind of death? Why especially the cross? Why an infamous kind of punishment, which seems unworthy even of a free man, however guilty? First, because he who had come in lowliness, to bring help to the humble and the lowest and to show the hope of salvation to all, had to undergo the kind which the humble and lowest ordinarily undergo, so that there might be no one at all who could not imitate him. Next, so that his body might be preserved intact, since he had to rise from the dead on the third day.[^iv-q2-lactantius4-25]
+
+### Basil, Last Letter
+
+*Margin: What the mystery of redemption by Christ’s death is.*
+
+He was born through a woman, so that he might regenerate those who are born. He was willingly crucified, so that he might take down those unwillingly crucified. He willingly died, so that he might raise those who had died unwillingly. He took upon himself the death which he did not receive, so that he might give life to those who are under death. Death swallowed him in ignorance; when it had swallowed him, it recognized him whom it had not swallowed. It swallowed Life; it was swallowed by Life. It swallowed one together with all; because of one it lost all. It seized like a lion; its teeth were broken. Therefore it is also despised as powerless. For we no longer fear it as a lion, but trample upon it as a skin.[^iv-q2-basil-last]
+
+### Ambrose, In a Sermon on the Passion
+
+*Margin: What testament Christ distributed as he died.*
+
+The Author of godliness, hanging on the cross, made a testament, distributing works of godliness to each: persecution to the apostles, his body to the Jews, his spirit to the Father, an attendant to the Virgin, paradise to the thief, hell to the sinner, and the cross to penitent Christians.[^iv-q2-ambrose-passion]
+
+### Ambrose, On Matthew, Chapter 28
+
+*Margin: Christ came to free us, not himself.*
+
+O foolish and blind flock of priests, was it impossible for him to come down from a little wooden stake, who came down from the height of the heavens? Could your bonds hold him whom the heavens cannot contain? He did not come to free himself, who was not under servitude, but to redeem us from servitude.[^iv-q2-ambrose-matthew28]
+
+### Ambrose, Book on the Mystery of Easter, Chapter 4
+
+*Margin: The Saviour’s passion is the salvation of human life.*
+
+Thus the Saviour’s passion is the salvation of human life. For to this end he willed to die for us, so that we, believing in him, might live for ever. He willed to become for a time what we are, so that we, having obtained the promise of his eternity, might live with him for ever.[^iv-q2-ambrose-easter4]
+
+### Ambrose, On the Cross of Christ, Sermon 55
+
+*Margin: The mystery of the cross was prefigured by the bronze serpent.*
+
+“As Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up.” Therefore, if the serpent fastened to the wood brought healing to the children of Israel, how much more does the Lord crucified on the gibbet grant salvation to the peoples? And if the figure benefited them so much, how much do we believe
+
+<!-- source: BNBBAAAAcAAJ, PA60-IA1; extract continues -->
+
+the reality benefits them? Therefore the serpent is crucified first. Quite rightly, so that, because the devil had been the first to sin against God, he should be the first struck by the sentence of the cross. For he is crucified on wood. This was reasonably done, so that, because man in paradise had been deceived through the tree of desire, he should now be saved through the tree of wood, and the same material which had been the cause of death should be a remedy for health. Then, after the serpent, man himself is crucified in the Saviour, namely, so that after the author the crime also may be punished. For through the first cross vengeance was taken upon the serpent; through the second, upon the serpent’s poisons. That is, first the author himself is punished, then his malice is condemned.
+
+Therefore, having the Lord Jesus, who freed us by his passion, let us always look upon him, and in his sign let us hope for medicine for our wounds.[^iv-q2-ambrose-cross55]
+
+<!-- RESUME: PA60-IA1 middle, Locus IIII Question II, Cyril On John Book8 Chapter17 beginning Sicut Moyses exaltavit serpentem, remains untranslated. QuestionII first8 extracts8 margins translated; QuestionI complete106/105. -->
 
 
 
@@ -5143,3 +5203,19 @@ But just as it is not fitting to assign the expressions to two persons, or two s
 [^iv-q1-cyril-declaration3]: PA59-IA1. Printed Declaration3 retained; exact independent numbered location remains open. The repeated reference to expressions concerning “human nature” in *Rursus … de humana natura* is what the scan prints and has not been changed to “divine nature.” The source’s statement that the same person owns the humanity and the divinity is preserved in full.
 
 [^iv-q1-cyril-apology2]: PA59-IA1. The opening *Sicut autem … non convenit* lacks its expected completing clause before the next sentence. The editorial ellipsis marks that syntactic break, not omitted source text. All three pairs—persons, subsistences and sons—and the subsequent terms for expression, manner and union are retained. Exact independent apology and section remain unverified. This concludes QuestionI in the witness.
+
+[^iv-q2-origen-various8]: PA59-IA1. Historical attribution and Homily8 retained; exact location and authenticity remain unverified. An enlarged crop confirms *immortale lavacrum*, “immortal washing,” an unusual expression in this context of a sign on the forehead. It has not been silently changed to a laurel or trophy; independent collation is needed. *Sordes* is retained as “squalor,” rather than softened into a different ascetic practice. All the paired contrasts in the source and margin are retained.
+
+[^iv-q2-origen-job]: PA60. Historical attribution to Origen’s Job exposition retained; the precise work and authenticity have not been established. The extract begins with the relative *Quam passionem*, rendered “This suffering” to retain its connection without inventing a missing antecedent. *Suam recidivam vitam* is translated “his renewed life.”
+
+[^iv-q2-lactantius4-25]: PA60. The printed Chapter25 is retained; the passage is found under [Divine Institutes4.26](https://www.newadvent.org/fathers/07014.htm), in the discussion of why Christ suffered crucifixion. The excerpt ends with the preservation of his body intact; the parallel’s following explanation is not imported. “Rise from the dead” renders *resurgere ab inferis* here.
+
+[^iv-q2-basil-last]: PA60. Printed “Last Letter” retained; no independent letter number or authenticated Basil text has been established. The difficult *Suscepit, quam non suscipiebat mortem* and *cognovit, quem non devoravit* are rendered closely rather than silently rewritten into a smoother theological explanation. The latter’s “had not swallowed” is the printed negative, despite the preceding “had swallowed.” The lion/skin image is also retained literally. These readings require independent collation.
+
+[^iv-q2-ambrose-passion]: PA60. Historical attribution retained; exact sermon and authenticity remain unverified. All seven recipients and bequests are retained. *Paranymphum* denotes a bridal attendant; “an attendant” preserves the role without converting it into “a husband.” The bequest evokes the entrusting of Mary to the disciple in John19:26–27, but the wording is the sermon’s, not a Gospel quotation.
+
+[^iv-q2-ambrose-matthew28]: PA60. The witness prints Chapter28, though the mockery concerning descent from the cross is related to Matthew27:40–43. Neither the heading nor Ambrose’s historical attribution has been silently corrected; exact independent work and section remain unresolved.
+
+[^iv-q2-ambrose-easter4]: PA60. Printed work-title and Chapter4 retained; exact independent location and attribution remain unverified. The temporal contrast between becoming what we are for a time and our living for ever is preserved in both sentences.
+
+[^iv-q2-ambrose-cross55]: PA60–PA60-IA1. Historical Ambrose/Sermon55 heading retained. A Latin parallel occurs in the collection transmitted under Maximus of Turin, [Homilies](https://documentacatholicaomnia.eu/02m/0370-0470%2C_Maximus_Taurinensis_Episcopus%2C_Homiliae_In_Quatuor_Classes_Distributae%2C_MLT.pdf), around PDF page60; definitive authorship and numbering remain to be resolved. John3:14 checked against the local KJV, with the initial conjunction absent in the Latin likewise omitted. The two crosses, the punishment of the serpent and its poisons, and the closing exhortation are retained in full.
