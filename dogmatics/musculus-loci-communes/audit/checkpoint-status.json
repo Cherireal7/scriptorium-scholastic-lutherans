@@ -1,7 +1,7 @@
 {
-  "master_sha256": "cecccaff21e62d7a8efc0005d0dfb34426ede4a0a98b6788a1f2086c018467ea",
-  "word_count_including_notes_and_anchors": 98339,
-  "footnote_definitions": 418,
+  "master_sha256": "9e605790275fdffcfcca6b8b168f4fb02fd277a747b353c5267d9cc02893a180",
+  "word_count_including_notes_and_anchors": 99307,
+  "footnote_definitions": 425,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA61 bottom, Locus IIII Question II, Bernard In the Same Place beginning Sedebas o homo in tenebris, remains untranslated. QuestionII first13 extracts13 margins translated; QuestionI complete106/105."
+    "PA62 top, Locus IIII Question III, Ambrose On the Faith Book2 Chapter3 beginning Mea est tristitia, remains untranslated. QuestionII complete16 extracts16 margins; QuestionIII first4 extracts4 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified bulk push: **2481683**, 2026-12-09 ~15:45+03;17 accumulated commits pushed from00b2383. Later tranches remain local until the next batch.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; first13 QuestionII extracts through Bernard Sentences Triplici morbo on PA61. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA61 bottom, QuestionII, Bernard In the Same Place, Sedebas o homo in tenebris.** QuestionI complete:106 extracts105 margins. QuestionII first13 extracts13 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; all16 QuestionII extracts through Jerome Letter32 on PA61-IA1; first4 QuestionIII extracts through Ambrose Faith3 on PA61-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA62 top, QuestionIII, Ambrose On the Faith Book2 Chapter3, Mea est tristitia.** QuestionI complete:106 extracts105 margins. QuestionII complete:16 extracts16 margins. QuestionIII first4 extracts4 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -291,3 +291,7 @@ QuestionII heading and first8 extracts8 margins translated through Ambrose Cross
 ## Tranche T53 — 2026-12-09
 
 Next5 extracts5 margins translated: Cyril John8.17 twice including fifteen figures; Bernard Epiphany1; Knights11; Sentences Triplici. QII13/13 total. PA60-IA1 and PA61 enlarged scan/OCR compared; biblical narratives checked. Bernard Epiphany1 and Knights11.22 Latin parallels located; Musculus added filium and shortened Knights sentence retained and disclosed. Cyril exact location and Bernard Sentences section remain open. Next Sedebas untranslated. Bulk push2481683 confirmed before this tranche;17 accumulated commits reached GitHub.
+
+## Tranche T54 — 2026-12-09
+
+Completed QuestionII with3 extracts3 margins (16/16 total); translated QuestionIII heading and first4 extracts4 margins. PA61 bottom and PA61-IA1 enlarged scans/OCR compared. Enlarged crop confirms Ambrose iustitiam/in eo/iustus versus independent Faith2.7.53–54 tristitia/meo/tristis and next Musculus page. Consequential printed corruption retained and explicitly flagged. Bernard22 and Jerome32 headings checked; exact historical loci remain open. All doxology and biblical pointers retained. Next PA62 Mea est tristitia untranslated. Last verified bulk push2481683; T53–T54 remain local for next batch.

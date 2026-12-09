@@ -4416,7 +4416,57 @@ Now who could doubt his willingness? For he who both put on our flesh and underw
 
 The human race suffers from a threefold disease, in its beginning, middle and end, that is, in birth, life and death. Birth is unclean; life, perverse; death, perilous. Christ came and against this threefold disease brought a threefold remedy. For he was born, lived and died; and his birth cleansed ours, his death destroyed ours, and his life instructed ours.[^iv-q2-bernard-sentences1]
 
-<!-- RESUME: PA61 bottom, Locus IIII Question II, Bernard In the Same Place beginning Sedebas o homo in tenebris, remains untranslated. QuestionII first13 extracts13 margins translated; QuestionI complete106/105. -->
+### In the Same Place
+
+*Margin: The fruit of Christ’s passion.*
+
+You sat, O man, in darkness and the shadow of death through ignorance of the truth; you sat bound with the chains of sins. He descended to you into prison, not to torment you but to rescue you from the power of darkness;
+
+<!-- source: BNBBAAAAcAAJ, PA61-IA1; extract continues -->
+
+and first, as Teacher of truth, he dispelled the shadow of your ignorance by the light of his wisdom. Then, through the righteousness which is of faith, he loosed the cords of sins, freely justifying the sinner.[^iv-q2-bernard-sentences2]
+
+### Bernard, Sermon 22 on the Song of Songs
+
+*Margin: How Christ became wisdom, redemption, righteousness and sanctification.*
+
+Christ was made for us wisdom, righteousness, sanctification and redemption: wisdom in preaching; righteousness in the absolution of sins; sanctification in the manner of life which he had among sinners; redemption in the passion which he endured for sinners.[^iv-q2-bernard-song22]
+
+### Jerome, Letter 32
+
+*Margin: The pelican is an image of Christ.*
+
+Pelicans, when they find their young killed by a serpent, mourn and strike themselves and their own sides; and when blood is shaken out upon the bodies of the dead, they thus come to life again. Christ did the same. John 3: “As Moses lifted up the serpent,” etc.[^iv-q2-jerome32]
+
+## Question III. How Great Is the Price of Redemption, and with What Veneration Should Meditation on the Passion Be Embraced?
+
+*Answer.*
+
+### Origen, In Various Homilies, Homily 8
+
+*Margin: The power and efficacy of Christ’s cross against Satan.*
+
+Let us therefore exult, dearest brethren, and lift holy hands to heaven in the likeness of the cross. When the demons see us thus armed, they will be overwhelmed. When Moses held his hands upright, Amalek was being conquered. If they sank a little, he grew stronger. The yardarms of ships, the horns of sails, fly in the figure of our cross. The birds themselves also, when they fly to the heights and hang in the air, imitate the cross with outstretched wings. But the trophies themselves also, and the victories of triumphs, are adorned crosses, which we ought to have not only upon our foreheads but also in our souls, so that when we are thus armed we may tread upon the asp and the basilisk in Christ Jesus. To him be glory with God the Father and the Holy Spirit, for ever and ever. Amen.[^iv-q3-origen-various8]
+
+### Jerome, On Matthew
+
+*Margin: All creation suffers with the dying Christ.*
+
+All creation suffers with Christ as he dies. The sun is darkened; the earth is moved; the rocks are split; the veil of the temple is divided; the tombs are opened. Only wretched man does not suffer with him, for whose sake alone Christ suffers.[^iv-q3-jerome-matthew]
+
+### Ambrose, On Luke
+
+*Margin: Christ grieves over our wounds, not his own.*
+
+You grieve, Lord, not over your wounds but mine, not over your death but my infirmity.[^iv-q3-ambrose-luke]
+
+### Ambrose, On the Faith, Book 3
+
+*Margin: Christ grieves in our flesh, not over his wounds but ours.*
+
+As man he had righteousness, which he took upon himself with that disposition; he suffers with me, he is righteous for me, he grieves for me. Therefore he grieved for me and in me, who had nothing for himself over which to grieve. You grieve, therefore, Lord Jesus, over my wounds, not yours, because you grieve not for yourself but for me.[^iv-q3-ambrose-faith3]
+
+<!-- RESUME: PA62 top, Locus IIII Question III, Ambrose On the Faith Book2 Chapter3 beginning Mea est tristitia, remains untranslated. QuestionII complete16 extracts16 margins; QuestionIII first4 extracts4 margins translated. -->
 
 
 
@@ -5289,3 +5339,17 @@ The human race suffers from a threefold disease, in its beginning, middle and en
 [^iv-q2-bernard-temple11]: PA61. Parallel located in [To the Knights of the Temple11.22](https://www.deltacomweb.it/templari/bernardus-claraevallensis.de-laude-novae-militiae.pdf). After *iam solvit*, Musculus joins directly to *et reddidit vitam*, omitting an intervening sentence present in the parallel about giving righteousness and paying the debt of death. The awkward resulting question is preserved rather than silently filled from the other text. The excerpt also ends before the parallel’s further sentence on the imputation of Christ’s righteousness.
 
 [^iv-q2-bernard-sentences1]: PA61. Printed general reference *In Senten.* retained; exact collection and section remain unverified. Both sequences—birth/life/death and birth/death/life—are preserved in their printed order; the closing verbs are cleansing, destroying and instructing respectively.
+
+[^iv-q2-bernard-sentences2]: PA61–PA61-IA1. Historical “In the Same Place” continues the Sentences reference; exact collection and section remain unverified. The imagery includes the shadow of death, imprisonment, and the power of darkness; compare Colossians1:13 and Romans3:24, checked against the local KJV. The source’s explicit justification freely through righteousness of faith is retained.
+
+[^iv-q2-bernard-song22]: PA61-IA1. The enlarged heading reads Sermon22. The opening follows 1Corinthians1:30, checked against the local KJV, but the excerpt’s wording and four explanations are retained as printed. Exact collation with Bernard’s complete sermon remains open; the numbering is not inferred solely from the biblical allusion.
+
+[^iv-q2-jerome32]: PA61-IA1. Printed Letter32 retained; its independent identification and authenticity remain unresolved. The pelican story is historical animal lore in the source, preserved as such rather than asserted as verified natural history. The printed John3 pointer and its “etc.” are retained; the quotation stops after “serpent,” rather than being expanded into John3:14–15. This concludes QuestionII.
+
+[^iv-q3-origen-various8]: PA61-IA1. Printed attribution and Homily8 retained; exact work and authenticity remain unverified. The nautical expression *antennae navium, velorum cornua … volitant* is rendered closely, including its unusual verb. The trophies and *victoriae triumphorum* are retained without substituting an inferred technical term. Exodus17:11 supplies the raised hands; the asp/basilisk pairing follows the Latin tradition of Psalm90:13 (KJV91:13 has “lion and adder”). The full concluding doxology and Amen are retained.
+
+[^iv-q3-jerome-matthew]: PA61-IA1. Printed attribution retained; exact independent commentary location remains unverified. Matthew27:45,51–52 checked for the five signs listed. The final contrast between creation’s sympathy and human insensitivity is the excerpt’s formulation and is not presented as a biblical quotation.
+
+[^iv-q3-ambrose-luke]: PA61-IA1. Printed work-title retained; exact Luke commentary section remains unverified. Closely related wording occurs in Ambrose’s On the Faith2.7.54, but that parallel does not establish this specific Luke citation. The source’s singular *meam infirmitatem*, “my infirmity,” is retained rather than changed to the parallel’s “our infirmity.”
+
+[^iv-q3-ambrose-faith3]: PA61-IA1. An enlarged crop confirms the consequential readings *iustitiam … in eo … mihi iustus est* (“righteousness … with that disposition … righteous for me”). Compare [On the Faith2.7.53–54](https://catholiclibrary.org/library/view?chunk.id=00000061&docId=Synchronized-EN/npnf.000797.AmbroseOfMilan.ExpositionoftheChristianFaith.html), which reads *tristitia … meo … mihi tristis est* (“sorrow … with my disposition … sorrowful for me”); a repeated extract on the next Musculus page likewise has the sorrow wording. The anomalous printed readings and historical Book3 heading are retained, not silently emended. The contextual and parallel evidence strongly suggests corruption in this excerpt, but its precise transmission has not been established.
