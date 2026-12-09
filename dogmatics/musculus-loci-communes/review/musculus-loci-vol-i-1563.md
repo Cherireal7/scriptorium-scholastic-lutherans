@@ -3094,7 +3094,109 @@ Hold most firmly, and do not doubt at all, that Christ’s flesh was not conceiv
 
 When it is read, “The Word was made flesh,” in the Word I understand the true Son of God; in the flesh I acknowledge the true son of man; and both together as one person, God and man, joined by the bounty of ineffable grace.[^iii-q4-augustine]
 
-<!-- RESUME: PA41-IA1 top, Locus III Question IIII, next Augustine extract remains untranslated. Question III complete; Question IIII first6 extracts6 margins translated. -->
+<!-- source: BNBBAAAAcAAJ, PA41-IA1 -->
+
+### Augustine, On the Trinity, Book 1
+
+*Margin: What the union of Christ’s natures is like.*
+
+Because the form of God received the form of a servant, both are God, both man; but both are God because of God who receives, and both man because of the man received.[^iii-q4-trinity1]
+
+### Augustine, Against Maximinus, Book 1
+
+*Margin: Christ is one person of a twofold substance.*
+
+Christ is one person of a twofold substance, by which he is both God and man. Yet neither God nor man can be called a part of this substance; otherwise the Son of God, being God, was not whole before he assumed the form of a servant, and grew when man was added to his divinity.[^iii-q4-maximinus]
+
+### Augustine, On Faith to Peter
+
+*Margin: Christ was born once from the Father, and once from his mother.*
+
+God the Father begot from his own nature God the Son, coequal and coeternal with himself. And the same only-begotten God was born twice, once from the Father and once from his mother. For he was born from the Father as the Word of God. He was born from his mother as the Word made flesh. Therefore one and the same Son of God was born before the ages and was born in time, and both births belong to the one Son of God, namely, the divine and the human.[^iii-q4-faith-peter-births]
+
+### Gregory Nazianzen, Oration
+
+*Margin: Rules to be observed concerning the union of Christ’s natures.*
+
+If anyone, therefore, believes that the Virgin Mary is in no wise the God-bearer, let him also be separated from the deity. If anyone says that Christ ran through the Virgin’s womb as through a channel, and was not formed in her both divinely and humanly—divinely, indeed, because without a man, but humanly according to the law of birth—let him likewise be held impious. If anyone says that the man was formed and then God entered into him, let him be condemned. For this is in no wise generation, but an evasion of generation. If anyone introduces two sons, one indeed from God and the Father, but a second from the mother, and not one and the same, let him fall away from the adoption as sons promised to those who believe rightly. For in their nature God and man are two, since soul and body are also two; but there are not two sons, nor two gods, for neither here are there two men.[^iii-q4-gregory1]
+
+### In the Same Place
+
+*Margin: Rules to be observed concerning Christ’s incarnation.*
+
+If anyone says that in Christ, as in a prophet, an operation took place according to grace, and was not joined and mingled according to essence, let him be empty of the better operation, or rather full of the contrary. If anyone does not adore the crucified one, let him be anathema and be numbered among the slayers of God. If anyone says that Christ was sanctified by works, or after baptism, or after the resurrection from the dead was made worthy of divine sonship, like those whom the Greeks call enrolled by addition, let him be anathema. For that which can be restrained, or advanced, or sanctified, is in no wise God, even if it is so called for the sake of a slight indication. If anyone says that Christ has now laid aside his holy flesh, and that his divinity is bare of a body, and that he neither will come nor is with flesh, he does not see the glory of his coming.[^iii-q4-gregory2]
+
+### In the Same Place
+
+If anyone says that Christ drew his flesh from heaven, and that it is not from here
+
+<!-- source: BNBBAAAAcAAJ, PA42; extract continues -->
+
+and from us, let him be anathema.
+
+*Margin: Rules to be observed concerning Christ’s incarnation.*
+
+For that saying, “The second man is from heaven,” and “As is the heavenly, such are they also that are heavenly,” and so forth, and “No man hath ascended up to heaven, unless he came down from heaven, that Son of man,” and anything else of this kind, must be considered to be spoken on account of the heavenly union; just as we say that all things were made through Christ, and that Christ dwells in our hearts, not because God appears, but because he is known.[^iii-q4-gregory3]
+
+### Cyril
+
+*Margin: Let him be anathema who divides two substances in Christ.*
+
+If anyone divides the substances in the one Christ after the unity, connecting them only by association according to dignity, or authority, or power, and not rather by a coming together into natural unity, let him be anathema.[^iii-q4-cyril]
+
+### Bernard, On Consideration, Book 5
+
+*Margin: How closely the union of Christ’s two natures has been made.*
+
+Finally, that person in whom God and man are one Christ displays in himself so great and so manifest a power of union that, if you predicate those two of one another, you will not err, truly and catholically pronouncing God to be man and man to be God. But you cannot similarly predicate either flesh of soul or soul of flesh without the greatest absurdity, although soul and flesh are likewise one man.[^iii-q4-bernard1]
+
+### In the Same Place
+
+*Margin: Inseparable unity remained in separation, even in the dead man.*
+
+Inseparable unity remained in separation. For the separation which occurred in part could not set a limit to the unity which remained in all three. Whether the two were joined or disjoined, personal unity nevertheless persevered in the three; and equally one Christ and one person, Word, soul, and flesh, endured even when the man was dead.[^iii-q4-bernard2]
+
+### Maxentius
+
+*Margin: The union of Christ’s two natures, which must be apprehended by faith.*
+
+Following in all things the faith of the holy Fathers, we confess one and the same Christ, the only-begotten Son of God, to be acknowledged in two natures without confusion, without change, without division, without separation; the distinction of the natures is in no respect to be destroyed on account of the truth, but rather the property of either nature is preserved, coming together in one person and one substance. He is not to be partitioned or divided into two persons, but is one and the same only-begotten Son, God the Word, the Lord Jesus, as from the beginning the prophets spoke to us concerning him, and Christ himself instructed us, and the Creed of the Fathers handed down.[^iii-q4-maxentius1]
+
+### Maxentius, In the Book On Faith
+
+*Margin: Christ has two births, but is one and the same Son of the Father and of his mother.*
+
+Therefore we also confess two births of God the Word: one before the ages from the Father according to divinity, but the other in the last times from the holy Virgin according to humanity; for we do not believe in one son of the mother and another of the Father, but acknowledge one and the same natural Son of the Father and natural son of the mother.[^iii-q4-maxentius2]
+
+### John of Damascus
+
+*Margin: The Word assumed all things which God planted in our nature.*
+
+The Word assumed all things which God planted in our nature, namely, the body and the intellectual soul and their attributes. For he, being whole, assumed the whole of me, that he might graciously bestow salvation upon the whole of me. For that which cannot be assumed cannot be healed.[^iii-q4-damascene1]
+
+### In the Same Place
+
+We confess one hypostasis of the Son of God, in two natures perfectly
+
+<!-- source: BNBBAAAAcAAJ, PA42-IA1; extract continues -->
+
+constituted, of deity and humanity, and that the same hypostasis became incarnate, and that these two natures are preserved and remain in Christ after the union; we do not posit each separately and in parts, but united to one another into one composite substantial hypostasis.
+
+*Margin: The union of Christ’s natures will remain inseparable for ever.*[^iii-q4-damascene2]
+
+### In the Same Place
+
+*Margin: What kind of union of natures was made in Christ.*
+
+The natures were united to one another without conversion and without alteration: neither did the divine nature depart from its own simplicity, nor was the human nature either converted into the nature of deity or dissolved into nonexistence; nor was one composite nature made from the two.[^iii-q4-damascene3]
+
+### In the Same Place
+
+*Margin: Christ’s two births are to be venerated.*
+
+Therefore we venerate Christ’s two births: one from the Father before the ages, which is above cause, reason, time, and nature; and one in the last times for us, and according to us, and above us.[^iii-q4-damascene4]
+
+<!-- RESUME: PA42-IA1 middle, Locus III Question V heading Estne Christus verus et perfectus Deus & homo, remains untranslated. Question IIII complete:21 extracts21 margins. -->
 
 
 
@@ -3606,6 +3708,37 @@ When it is read, “The Word was made flesh,” in the Word I understand the tru
 
 [^iii-q4-chrysostom]: PA41. Both separate extracts and margins are retained. John1:14 is quoted in KJV wording; the servant-form phrase alludes to Philippians2:7. The printed Homily10 reference remains to be collated with the external homily text.
 
-[^iii-q4-conception]: PA41. Consequential textual difficulty: the scan clearly prints *sine carnis acceptione*, “without the assumption of flesh,” which appears to conflict with the argument and following clause. This translation preserves the printed wording rather than conjecturally changing *sine* to *cum* or *simul*. The preceding *postquam susciperetur* is also awkward; “after which it was to be assumed” gives the apparent sequence of the rejected position, without silently emending the Latin. Both require external Latin collation. The heading’s Augustinian attribution is historical, not authenticated here.
+[^iii-q4-conception]: PA41. Consequential textual difficulty: the scan clearly prints *sine carnis acceptione*, “without the assumption of flesh,” which appears to conflict with the argument and following clause. This translation preserves the printed wording rather than conjecturally changing *sine* to *cum* or *simul*. The preceding *postquam susciperetur* is also awkward; “after which it was to be assumed” gives the apparent sequence of the rejected position, without silently emending the Latin. A subsequent comparison located the same passage in [Peter Lombard, Sentences3, distinction2, section3](https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli3.html), which reads *priusquam* (“before”) and *suae carnis acceptione* (“by the assumption of his own flesh”). These consequential variants clarify the intended argument but do not warrant silently replacing Musculus’s printed wording. The exact direct-source edition remains unresolved. The heading’s Augustinian attribution is historical, not authenticated here.
 
 [^iii-q4-augustine]: PA41. The source supplies only the author heading, without a work or chapter. The John1:14 phrase is retained; precise source identification remains open.
+
+
+[^iii-q4-trinity1]: PA41-IA1. The repeated *utrumque* (“both”) is preserved, referring to the form of God and the form of a servant. The source gives Book1 without a chapter. Exact external section collation remains open.
+
+[^iii-q4-maximinus]: PA41-IA1. The scan prints Book1 and “part of this substance” (*pars huius substantiae*). The latter is retained without conjecturally replacing substance with person. The twofold substance and the hypothetical increase are both preserved; exact Latin intermediary remains uncollated.
+
+[^iii-q4-faith-peter-births]: PA41-IA1. Both births and the repeated “once” are retained. No chapter is supplied in this heading. The historical attribution to Augustine is reproduced without asserting its authenticity.
+
+[^iii-q4-gregory1]: PA41-IA1. Located in [Gregory Nazianzen’s Letter101 to Cledonius](https://www.newadvent.org/fathers/3103a.htm), despite the source heading “Oration.” The printed selection ends after the two-men comparison; the intervening material of the full letter is not imported into Musculus’s next extract. The channel, formation, and adoption clauses are all retained.
+
+[^iii-q4-gregory2]: PA41-IA1. Continues the same Letter101, but as a separately headed extract. Printed *sanctificatum* is rendered “sanctified,” not silently conformed to the parallel translation’s “made perfect.” *Cohercibile* and *paruae demonstrationis gratia* are retained as “can be restrained” and “for the sake of a slight indication”; the latter is difficult and its exact Latin intermediary remains unresolved. The phrase concerning the Greeks is rendered literally as enrollment by addition; the broader context concerns acquired divine status, not a second natural Son.
+
+[^iii-q4-gregory3]: PA41-IA1–PA42. Third separate extract from Letter101. Its allusions to 1Corinthians15:47–48, John3:13, John1:3 and Ephesians3:17 preserve Musculus’s shortened and adapted wording. In particular, “Lord” and the final “which is in heaven” are absent here and are not supplied. The closing *non quod Deus appareat, sed cognoscatur* is retained as printed rather than expanded from the fuller parallel.
+
+[^iii-q4-cyril]: PA42. Another occurrence of the third anathema associated with Cyril’s third letter to Nestorius; repetition is deliberate. The printed *substantias* is rendered “substances,” not replaced with “persons,” and the margin’s “two” is retained separately from the body.
+
+[^iii-q4-bernard1]: PA42. The source specifies On Consideration Book5. The distinction between mutual predication of God/man and the noninterchangeability of soul/flesh is retained in full. Exact external section collation remains open.
+
+[^iii-q4-bernard2]: PA42. All occurrences of “three” and “two” are retained: the passage names Word, soul, and flesh, while the two that are separated in death are understood as soul and flesh. This explanatory identification is not inserted into the body. Exact external section collation remains open.
+
+[^iii-q4-maxentius1]: PA42. The passage follows the language of the Chalcedonian definition, but the heading is Maxentius and must not be replaced by a council heading. The scan reads *propter veritatem*, translated “on account of the truth,” not conjecturally emended to *propter unitatem*. The same text prints *una substantia*, “one substance.” Both consequential readings are retained; exact Maxentian source and intermediary require collation.
+
+[^iii-q4-maxentius2]: PA42. The source names On Faith without a chapter. Both occurrences of “natural son” are retained, as is the distinction between the two births and the one Son. Exact historical section remains unverified.
+
+[^iii-q4-damascene1]: PA42. Parallel located in [John of Damascus, Orthodox Faith3.6](https://www.newadvent.org/fathers/33043.htm). The source’s *inassumptibile* is literally “cannot be assumed,” not “has not been assumed.” The former wording also occurs in [Peter Lombard, Sentences3, distinction2](https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli3.html); this supplies a Latin parallel but does not prove Musculus’s immediate source. The first sentence’s printed punctuation distinguishes God who planted from the Word who assumed; it is retained.
+
+[^iii-q4-damascene2]: PA42–PA42-IA1. The entire extract, including “composite substantial hypostasis,” is preserved. The margin begins on the second source page and is retained with this extract. The exact location of this particular wording in the Damascene tradition remains to be collated; do not treat the identification of adjacent excerpts as full verification of this one.
+
+[^iii-q4-damascene3]: PA42-IA1. The rejection of conversion, alteration, nonexistence and a composite nature is retained without conflating the last phrase with the preceding extract’s composite hypostasis. Exact external Latin collation remains open.
+
+[^iii-q4-damascene4]: PA42-IA1. Parallel located in Orthodox Faith3.7 at the link above. Musculus ends after “for us, and according to us, and above us”; the fuller authorial explanations are not part of this extract and have not been imported.

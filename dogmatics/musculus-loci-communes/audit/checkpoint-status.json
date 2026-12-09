@@ -1,7 +1,7 @@
 {
-  "master_sha256": "dbb7a2b4d24daa9081a9f587eb8dac45a90558a2b707d79204826b401562d1a0",
-  "word_count_including_notes_and_anchors": 64068,
-  "footnote_definitions": 246,
+  "master_sha256": "e20305c3f3b39ea7f20a5b5b1aaa234f8e68298f839c1a0601e7f5d8e41affaf",
+  "word_count_including_notes_and_anchors": 66218,
+  "footnote_definitions": 261,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA41-IA1 top, Locus III Question IIII, next Augustine extract remains untranslated. Question III complete; Question IIII first6 extracts6 margins translated."
+    "PA42-IA1 middle, Locus III Question V heading Estne Christus verus et perfectus Deus & homo, remains untranslated. Question IIII complete:21 extracts21 margins."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
