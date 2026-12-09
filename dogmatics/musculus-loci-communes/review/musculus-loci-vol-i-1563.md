@@ -3394,7 +3394,123 @@ It is therefore one thing to say that the Word of God the Father, with the flesh
 
 He himself adored with us. For he says, “Ye worship ye know not what: we know what we worship.” He is also present as one to be adored, for every knee is bent to him. This also is according to one thing and another. For he adores because he assumed a nature which ought to adore. But the same is in turn adored as greater than the nature which adores, because he is understood to be God. Yet in adoration he is not to be divided separately into man and separately into God; nor do we say that the man is adored together with him as one joined to God by a worthy equality, divided in substances. For this is utterly full of extreme impiety. Rather, the Word of God made man and incarnate is to be adored as one, yet in such a way that we believe that the head united to him had a rational soul together with it. For almighty God has not commanded that two firstborn ought to be adored both by us and by the holy angels.[^iii-q6-adoration26]
 
-<!-- RESUME: PA46, Locus IIII heading Christi passio et in hac duarum naturarum mirabilis communicatio idiomatum, remains untranslated. Locus III complete; Question VI12 extracts12 margins. -->
+<!-- source: BNBBAAAAcAAJ, PA46 -->
+
+# Locus IIII. Christ’s Passion, and in It the Wonderful Communication of the Attributes of the Two Natures
+
+*Christi passio, et in hac duarum naturarum mirabilis communicatio idiomatum*
+
+I. What is the communication of the attributes of Christ’s natures which took place in his death and passion, to be adored and by no means searched out by reason, according to which the Son of God is truly said to have suffered and died in the flesh assumed, while remaining impassible and immortal in the divinity which he shares with God the Father. Against the ancient and new Nestorians, who say that not God, but the man Jesus, suffered and died, not without the greatest blasphemy and diminution of the greatness of redemption and of the price of the blood of the Son of God.
+
+II. The use and fruit of Christ’s passion and death.
+
+III. The greatness of the price of redemption, and with what veneration meditation upon the passion is to be embraced.
+
+IIII. Oracles of the Sibyls and Apollo concerning Christ’s passion and birth.
+
+## Christ’s Passion, and in It the Wonderful Communication of the Attributes of the Two Natures
+
+**Genesis 3.** “I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt lie in wait for his heel.”[^iv-catena-gen3]
+
+**Genesis 22.** See the chapter.
+
+**Genesis 49.** “Binding his foal unto the vine, and his ass, O my son, unto the vine; he shall wash his robe in wine, and his cloak in the blood of grapes. His eyes are more beautiful than wine, and his teeth whiter than milk.”[^iv-catena-gen49]
+
+**Exodus 12.** See the chapter.
+
+**Numbers 21.** See the chapter.
+
+**Judges 7.** See the chapter.
+
+**Psalm 2.** “Why do the heathen rage, and the people imagine a vain thing? The kings of the earth set themselves, and the rulers take counsel together, against the LORD, and against his Christ.”
+
+**Psalm 19.** “Moreover my flesh also shall rest in hope. For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.”[^iv-catena-ps19]
+
+**Psalm 22.** “God, my God, why hast thou forsaken me?”
+
+“But I am a worm, and no man; a reproach of men, and despised of the people.”
+
+<!-- source: BNBBAAAAcAAJ, PA46-IA1; Psalm22 selection continues -->
+
+“All they that see me laugh me to scorn: they shoot out the lip, they shake the head.”
+
+“They pierced my hands and my feet.”
+
+“They part my garments among them, and cast lots upon my vesture.”[^iv-catena-ps22]
+
+**Psalm 34.** “False witnesses did rise up; they laid to my charge things that I knew not.”
+
+**Psalm 40.** “Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me.”
+
+**Psalm 55.** See the psalm.
+
+**Psalm 59.** See the psalm.
+
+**Psalm 65.** “And I looked for some to take pity, but there was none; and for comforters, but I found none.”
+
+**Psalm 88.** See the psalm.
+
+**Psalm 109.** See the psalm.[^iv-catena-ps-numbering]
+
+**Wisdom 2.** “Let us therefore lie in wait for the righteous man, because he is unprofitable to us, and contrary to our works, and reproaches us with sins against the law, and declares against us the sins of our discipline. He professes to have the knowledge of God, and names himself the Son of God,” and so forth.
+
+“Let us therefore see whether his words are true, and let us test what shall happen to him, and we shall know what his end will be. For if he is the true Son of God, he will receive him and deliver him from the hands of his adversaries. Let us examine him with insult and torment, that we may know his reverence and prove his patience. Let us condemn him to a most shameful death.”[^iv-catena-wisdom]
+
+**Isaiah 45.** “But thou hast made me to serve with thy sins, thou hast wearied me with thine iniquities. I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.”
+
+**Isaiah 50.** “I gave my body to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting.”
+
+**Isaiah 53.** “He hath no form nor comeliness. And we saw him, and there was no beauty, and we desired him, despised and the last of men,” and so forth. “Surely he hath borne our griefs, and carried our sorrows. But he was wounded for our transgressions,” and so forth.[^iv-catena-isaiah]
+
+“I was like a gentle lamb that is brought to the sacrifice, and I knew not that they had devised counsels against me, saying: Let us put wood into his bread, and cut him off from the land of the living.”[^iv-catena-jeremiah]
+
+**Isaiah 63.** See the chapter.
+
+**Daniel 9.** “And after threescore and two weeks Christ shall be slain, and the people who will deny him shall not be his.”[^iv-catena-daniel]
+
+**Zechariah 11.** “And they weighed for my price thirty pieces of silver.”
+
+**Zechariah 13.** “Smite the shepherd, and the sheep shall be scattered.”
+
+**Hosea 13.** “I will be thy death, O death; I will be thy bite, O hell.”[^iv-catena-hosea]
+
+**Matthew 13.** “For as Jonas was three days and three nights in the whale’s belly; so shall the Son of man be three days and three nights in the heart of the earth.”[^iv-catena-matthew]
+
+**Matthew 16.** See the chapter.
+
+**Matthew 20.** “Behold, we go up to Jerusalem; and the Son of man shall be betrayed unto the chief priests and unto the scribes, and they shall condemn him to death, and shall deliver him to the Gentiles to mock, and to scourge, and to crucify him: and the third day he shall rise again.”
+
+**John 2.** “What sign shewest thou unto us, seeing that thou doest these things? Jesus answered and said unto them, Destroy this temple, and in three days I will raise it up.”
+
+**John 3.** “As Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: that whosoever believeth in him should not perish, but have eternal life.”
+
+**John 18 and 19.** See the chapters.
+
+**Luke 24.** “O fools, and slow of heart to believe all that the prophets have spoken: ought not Christ to have suffered these things, and to enter into his glory?”
+
+**2 Corinthians 13.** “For though he was crucified through weakness, yet he liveth by the power of God.”
+
+**Galatians 1.** “Who gave himself for our sins, that he might deliver us from this present evil world,” and so forth.
+
+**Hebrews 2.** See the chapter.
+
+<!-- source: BNBBAAAAcAAJ, PA47 -->
+
+**Hebrews 5.** “Who in the days of his flesh,” and so forth.
+
+**Hebrews 9.** “Christ was once offered to bear the sins of many; he shall be seen again without sin by those who look for him unto salvation.”
+
+**Hebrews 10.** See the chapter.
+
+**1 Peter 1.** “Forasmuch as ye know that ye were not redeemed with corruptible things, as silver and gold,” and so forth.
+
+**1 Peter 2.** “Because Christ also suffered for us, leaving us an example,” and so forth.
+
+**1 Peter 3.** “For Christ also hath once suffered for sins.”
+
+**1 Peter 4.** “Forasmuch then as Christ hath suffered for us in the flesh,” and so forth.[^iv-catena-nt]
+
+<!-- RESUME: PA47, Locus IIII Question I heading Quaenam est facta adoranda minimeque ratione perscrutanda, remains untranslated. LocusIIII outline4 items and complete Scripture catena43 units (42 labelled plus1 unlabelled Jeremiah extract) translated. -->
 
 
 
@@ -3995,3 +4111,28 @@ He himself adored with us. For he says, “Ye worship ye know not what: we know 
 [^iii-q6-apology2]: PA45-IA1. The printed *utpote nunc existens filius*, “as now existing as Son,” is retained without turning it into a claim that the Son first came into existence at the incarnation. Its exact Latin wording remains to be collated. The soul/body analogy and the one designation of the living being are preserved in full.
 
 [^iii-q6-adoration26]: PA45-IA1. The heading clearly gives chapter26. John4:22 is again excerpted in KJV wording; the final firstborn/angels language alludes to Hebrews1:6. The printed *caput ei adunatum*, “the head united to him,” is problematic in the rational-soul argument and may be a corruption for *corpus*, “body”; “head” is retained pending direct source collation. The preceding *aequalitate digna sit divisus substantiis* is also grammatically difficult; the translation retains equality and division of substances without silently repairing the Latin. Neither difficulty is counted as resolved by scan comparison.
+
+
+[^iv-catena-gen3]: PA46. Genesis3:15 compared with the local KJV. The source’s *insidiaberis*, “lie in wait,” differs from KJV’s second “bruise”; the difference is preserved. The printed clause lacks an expressed possessive before “head”; “thy” makes the contextual referent explicit.
+
+[^iv-catena-gen49]: PA46. Genesis49:11–12. The source’s address “O my son,” repeated vine, future washing, and comparative eyes/teeth language differ from KJV and are translated directly. No clause has been suppressed to conform the quotation to a modern version.
+
+[^iv-catena-ps19]: PA46. The printed heading is Psalm19, but the quotation corresponds to Psalm16:9–10 in KJV numbering. The source begins with the flesh clause, omitting the first two clauses of verse9. The label is retained with this correction disclosed. In the preceding Psalm2 quotation, *Christum eius* is retained as “his Christ,” corresponding to KJV’s “his anointed.”
+
+[^iv-catena-ps22]: PA46–PA46-IA1. These five separate excerpt paragraphs correspond to Psalm22:1a,6,7,16b,18 in KJV numbering. The first prints “God, my God”; all selection boundaries and the continuation across the page are retained. No intervening psalm verses are inserted.
+
+[^iv-catena-ps-numbering]: PA46-IA1. Printed Psalm34 corresponds to KJV35:11; Psalm40 to KJV41:9. The label Psalm65 precedes wording corresponding to KJV69:20b. All printed labels are retained rather than silently renumbered. Psalm55,59,88,109 are reference-only entries and remain so; their exact intended ranges are not asserted.
+
+[^iv-catena-wisdom]: PA46-IA1. Wisdom2:12–13,17–20 in the [Vulgate parallel](https://douayrheims.org/vulgata/sapientia/2/). The text is translated from Musculus, preserving his omitted verses, *reverentiam*, and shortened final verse. Later Vulgate agreement establishes the passage, not the exact Bible edition he used.
+
+[^iv-catena-isaiah]: PA46-IA1. Printed Isaiah45 quotes Isaiah43:24b–25 in KJV numbering. Isaiah50:6 prints *corpus*, “body,” rather than KJV’s “back.” Isaiah53:2–5 is selectively excerpted; “we desired him, despised and the last of men” follows the source’s materially different wording. Corresponding KJV clauses are used where they agree; omissions and “and so forth” are retained.
+
+[^iv-catena-jeremiah]: PA46-IA1. This paragraph has no new author/chapter label in the print. It is Jeremiah11:19, not an additional Isaiah53 verse. The [Vulgate parallel](https://www.biblindex.org/en/bible/vulgata/jr-11) confirms the distinctive wood/bread wording, unlike KJV’s tree/fruit. The missing label is explained here rather than invented in the body.
+
+[^iv-catena-daniel]: PA46-IA1. Daniel9:26 is materially different from KJV. Compare the [Vulgate text](https://webfiles.acu.edu/users/goebeld/web/public_html/vulgata/oldtest/daniel/dan9.htm): Musculus prints *negaturus est* in the source sequence, so the people are those who will deny him. His explicit Christ-language and belonging-to-him clause are retained.
+
+[^iv-catena-hosea]: PA46-IA1. Hosea13:14. The source’s death/bite language differs from KJV’s plagues/destruction and is retained literally. Zechariah11:12 and13:7 immediately preceding are quoted only to the printed limits.
+
+[^iv-catena-matthew]: PA46-IA1. The source labels the Jonas passage Matthew13; it is Matthew12:40. Printed label retained with the discrepancy disclosed; KJV wording used for the quotation. Matthew16 remains a reference-only notice.
+
+[^iv-catena-nt]: PA46-IA1–PA47. John2:18–19 begins within verse18; John3:14–15, Luke24:25–26, 2Corinthians13:4a, Galatians1:4a, Hebrews5:7 opening, Hebrews9:28, and 1Peter1:18;2:21;3:18;4:1 were checked against the repository KJV. Quotation boundaries and abbreviated endings are preserved. Hebrews9:28 follows the printed “again” rather than importing KJV’s “the second time”; the reference-only entries to John18–19 and Hebrews2/10 remain intact.

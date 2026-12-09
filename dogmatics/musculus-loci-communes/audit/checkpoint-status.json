@@ -1,7 +1,7 @@
 {
-  "master_sha256": "11e88b9280447ffa85186bb804c41154279ccc122ae6c7dc587d20c64f90f3dc",
-  "word_count_including_notes_and_anchors": 71493,
-  "footnote_definitions": 287,
+  "master_sha256": "55e53dd8daaf22c2d82912a96e8e79b7220550a0889fd1de558ff347fa50b87b",
+  "word_count_including_notes_and_anchors": 73202,
+  "footnote_definitions": 299,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA46, Locus IIII heading Christi passio et in hac duarum naturarum mirabilis communicatio idiomatum, remains untranslated. Locus III complete; Question VI12 extracts12 margins."
+    "PA47, Locus IIII Question I heading Quaenam est facta adoranda minimeque ratione perscrutanda, remains untranslated. LocusIIII outline4 items and complete Scripture catena43 units (42 labelled plus1 unlabelled Jeremiah extract) translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

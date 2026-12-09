@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA46, Locus IIII heading “Christi passio, et in hac duarum naturarum mirabilis communicatio idiomatum.”** LocusIII complete:6 questions173 extracts170 margins, plus48 Scripture-catena entries and6 outline items. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline and complete Scripture catena through PA47. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA47, Locus IIII Question I heading “Quaenam est facta adoranda minimeque ratione perscrutanda.”** LocusIIII outline4 items and Scripture catena43 units (42 labelled entries plus1 unlabelled Jeremiah quotation) complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -202,3 +202,7 @@ Completed QuestionV with both Fulgentius extracts (14 extracts14 margins total) 
 ## Tranche T31 — 2026-12-09
 
 LocusIII completed, with the final10 QuestionVI extracts and10 margins (QuestionVI12/12 total). PA44-IA1 through PA45-IA1 compared against enlarged scans and OCR. Retained both nested Athanasius quotations; historical attribution unresolved. Right Faith18 located in Greek transcription; uncertain Against Julian negative construction and On Adoration26 caput/head reading explicitly flagged. KJV boundaries checked for Matthew14:33 and John4:22. LocusIII structural count:6 questions,173 extracts,170 margins;48 catena entries and6 outline items. Next LocusIIII heading on PA46 visually confirmed, not yet translated. Rough source-image coverage about18%; this is not a word-weighted or finished-production percentage. Local commit; bulk-push policy unchanged.
+
+## Tranche T32 — 2026-12-09
+
+LocusIIII title,4 outline items and entire Scripture catena complete (42 printed reference labels plus1 unlabelled Jeremiah11:19 quotation), PA46–PA47 upper. Enlarged images compared; raw OCR severely incomplete. Canonical quotations compared with local KJV; meaningful Vulgate differences retained and annotated. Printed Psalm19/65, Isaiah45 and Matthew13 reference anomalies disclosed. Wisdom2, Jeremiah11:19 and Daniel9:26 Vulgate parallels checked. Next QuestionI heading untranslated.
