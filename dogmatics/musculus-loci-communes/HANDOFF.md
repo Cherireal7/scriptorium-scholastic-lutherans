@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first44 QuestionI extracts through Augustine On Psalm70 on PA53. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA53 upper, Locus IIII Question I, Augustine without work-title, “Absit ut sic senserit Christus mortem.”** QuestionI first44 extracts43 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first48 QuestionI extracts through Augustine On Psalm148 on PA53-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA53-IA1 middle, Locus IIII Question I, Augustine On the Faith chapter13, “Firmissime tene et nullatenus dubites.”** QuestionI first48 extracts47 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -238,3 +238,7 @@ QuestionI next7 extracts7 margins complete, Rufinus Sed dicit through Ambrose In
 ## Tranche T40 — 2026-12-09
 
 QuestionI next6 extracts6 margins complete, Ambrose Unde illud through Augustine Psalm70; QI44 extracts43 margins total. PA52-IA1 and PA53 upper scans compared with deficient OCR. Ambrose Faith2.7.58/2.9.77 and Incarnation5.36–37; Augustine Letter238.2.17 and Psalm70.2.10 located. Printed permixtione against parallel permansione retained and flagged; Homily35 located in supplementary Sermones315.2, attribution unresolved. Psalm70 excerpt boundaries and in te variant recorded. Next Absit untranslated. Local checkpoint; last bulk push00b2383.
+
+## Tranche T41 — 2026-12-09
+
+QuestionI next4 extracts4 margins complete, Augustine Absit, Psalm129, Psalm130 and Psalm148; QI48 extracts47 margins total. PA53 and PA53-IA1 scans compared with fragmentary OCR. Lombard3 d21 c1–2 and Augustine Psalm130.10–11/148.8 located; KJV checked. Absit historical attribution flagged against Contra Felicianum/Vigilius attribution in critical apparatus. Psalm129 reference discrepancy open. Psalm130 shortened garment sentence minimally supplemented in brackets; missing parallel premise not imported. Printed induit preserved. Next Firmissime tene untranslated. Local checkpoint; last bulk push00b2383.

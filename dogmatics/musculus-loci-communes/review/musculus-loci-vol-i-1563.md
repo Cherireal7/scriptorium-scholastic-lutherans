@@ -3856,7 +3856,37 @@ He assumed in you that in which he might die for you; he took from you that whic
 
 are to rise again. By his example he taught what you should not fear and what you should hope for. You feared death: he died. You despaired of resurrection: he rose again.[^iv-q1-augustine-ps70]
 
-<!-- RESUME: PA53 upper, Locus IIII Question I, Augustine without work-title beginning Absit ut sic senserit Christus mortem, remains untranslated. QuestionI first44 extracts43 margins translated. -->
+### Augustine
+
+*Margin: How and in what respect the Son of God experienced death.*
+
+Far be it that Christ should have experienced death in such a way that, insofar as he is life in himself, he lost life. For if this were so, the fountain of life would have dried up. He therefore experienced death by sharing in the human affection which he had willingly assumed; he did not lose the power of his own nature, through which he gives life to all things. Thus Christ did not abandon his flesh in the tomb by dying with it, just as he formed it in the Virgin’s womb by being born with it.[^iv-q1-augustine-absit]
+
+### Augustine, On Psalm 129
+
+*Margin: The communication of attributes in Christ’s passion.*
+
+“The Word was made flesh,” so that through the flesh the heavenly bread might pass to infants; and according to this the Word himself was crucified, but he was not changed into man. Man was changed in him, so that he might become better than he was. Therefore, through that in which he was man, God died; and through that in which he was God, man was raised up and rose again. Whatever man suffered, it cannot be said that God did not suffer, since God was man; just as you cannot say that you have suffered no injury if your garment is cut, although you are not your garment. Much more, therefore, whatever the flesh united to the Word suffers, God must be said to suffer, although the Word could neither die nor be corrupted nor be changed; but whatever of these things he suffered, he suffered in the flesh.[^iv-q1-augustine-ps129]
+
+### Augustine, On Psalm 130
+
+*Margin: A beautiful explanation of the mystery of the union and the communication of attributes in the passion.*
+
+“In the beginning was the Word, and the Word was with God, and the Word was God.” And because “the Word was made flesh,” the Word himself was also crucified; but he was not changed into man: man was changed in him. Man was changed in him so that he might become better than he was, not so that he might be converted into the very substance of the Word. Therefore, through that in which he was man, God died; and through that in which he was God, man was raised up, and rose again, and ascended into heaven. Whatever man suffered, it cannot be said that God did not suffer, because he was God assuming man. But he was not changed into man. Just as you cannot say that you have suffered no injury if your garment is torn, and when you complain either to friends or in court, you say this to the judge: “He tore me.” You do not say, “He tore my cloak,” but, “He tore me.” If your garment could and deserved [to be so called], how much more did Christ’s flesh, the temple of the Word united with the Word, deserve to hear this?
+
+And whatever he suffered in the flesh, God himself suffered, although the Word could neither die nor be corrupted nor be changed nor be killed; but whatever of these things he suffered, he suffered in the flesh. And do not wonder that the Word suffered nothing. Nor can a man’s soul suffer anything when the flesh is killed, as the Lord himself says: “Fear not them which kill the body, but are not able to kill the soul.” Could the Word of God be killed? And yet what does he say? “He scourged me, struck me with his fists, struck me, tore me.” All this does not happen in the soul, and yet he says only “me,” because of the unity of that fellowship. Therefore our Lord
+
+<!-- source: BNBBAAAAcAAJ, PA53-IA1; extract continues -->
+
+Jesus Christ, who is bread, made himself milk for us, becoming incarnate and appearing mortal, so that death might be ended in him, and we might not stray from the Word, believing in the flesh which the Word became. From this let us grow; by this very milk let us be nourished. Before we are strong enough to grasp the Word, let us not depart from faith in our milk.[^iv-q1-augustine-ps130]
+
+### Augustine, On Psalm 148
+
+*Margin: How God, although immortal, became mortal.*
+
+He died for you. What did he promise? That you should live with him. It is more incredible that the eternal one died than that a mortal should live for eternity. We already possess that which is more incredible. If God died for man, will man not live with God? Will the mortal not live for eternity, for whose sake he who lives for eternity died? But how did God die, and from what did God die? And can God die? He took from you that from which he might die for you. He could not die except as flesh; he could not die except as a mortal body. He clothed himself with that in which he might die for you; he clothes you with that in which you may live with him.[^iv-q1-augustine-ps148]
+
+<!-- RESUME: PA53-IA1 middle, Locus IIII Question I, Augustine On the Faith chapter13 beginning Firmissime tene et nullatenus dubites, remains untranslated. QuestionI first48 extracts47 margins translated. -->
 
 
 
@@ -4578,3 +4608,12 @@ are to rise again. By his example he taught what you should not fear and what yo
 [^iv-q1-augustine-hom35]: PA52-IA1. Printed Homily35 retained. The five sentences are located in [Sermones315.2, supplementary collection](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=4&links=1&rumpfid=Augustinus,+Sermones,+41,++315&tabelle=Augustinus). The text is transmitted among sermons attributed to Augustine, including the *Sermones suppositi* tradition; this location does not establish genuine Augustinian authorship. Historical attribution remains disclosed.
 
 [^iv-q1-augustine-ps70]: PA52-IA1–PA53. Located in [On Psalm70, sermon2, section10](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_089_testo.htm). Musculus’s opening *in te* (“in you”) is retained against the parallel’s *a te* (“from you”). Musculus omits intervening explanation after the second *pro te* and the parallel’s explicit clause that the flesh died and rose in the Word; the latter survives in his marginal summary. These are boundaries of Musculus’s excerpt, not omissions from this translation. The source’s final resurrection antithesis is retained in full.
+
+
+[^iv-q1-augustine-absit]: PA53. Musculus supplies no work-title. The passage occurs under the historical Augustine attribution in [Peter Lombard, Sentences3, distinction21, chapter1](https://reader.lombardpress.org/text/lombardsententia/pl-l3d21c1). The [critical edition’s apparatus](https://book.fwoar.co/Philosophy_Theology/02_Scholastic/Lombard/Lombard%20Bk.%203.pdf#page=56) identifies *Contra Felicianum*14 (alternative numbering20), attributed there to Vigilius of Thapsus, rather than genuine Augustine. Full verification against an edition of that work remains open. *Commoriendo* and *connascendo* are retained as “dying with it” and “being born with it”; the passage asserts continued union, not death of the divine life.
+
+[^iv-q1-augustine-ps129]: PA53. Printed Psalm129 retained. The excerpt is located nearly verbatim in [Peter Lombard, Sentences3, distinction21, chapter2](https://reader.lombardpress.org/text/lombardsententia/pl-l3d21c2). Its argument parallels Augustine On Psalm130.9–10, but the short formulation and heavenly-bread opening are not a verbatim continuous excerpt of the consulted Augustine text. Direct dependence and the reason for the printed Psalm129 reference remain unresolved. John1:14 checked against the KJV; Musculus’s excerpt boundaries retained.
+
+[^iv-q1-augustine-ps130]: PA53–PA53-IA1. Located in [On Psalm130.10–11](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_188_testo.htm). After *Si potuit et meruit vestis tua*, the scan proceeds directly to *quando potius meruit audire*: the consulted parallel supplies *dici tu, quae non est tu, sed vestis tua; quanto potius*. The minimal English supplement “[to be so called]” is marked; the printed *quando* is interpreted comparatively in context, with *quanto* in the parallel. Musculus also omits the parallel’s conditional premise that the soul cannot be killed before asking whether the Word could be killed. These source abbreviations have not been silently expanded. The garment, soul and milk arguments are retained in full as printed. John1:1,14 and Matthew10:28 checked against the KJV, preserving the printed quotation boundaries.
+
+[^iv-q1-augustine-ps148]: PA53-IA1. Located in [On Psalm148.8](https://www.monumenta.ch/latein/text.php?domain=&hilite_id=&id=&inframe=1&lang=0&level=&links=1&rumpfid=Augustinus,+Enarrationes+in+Psalmos,+148&tabelle=Augustinus). Musculus ends before the following questions about the mother’s virginity and the Father’s equality. The scan prints *induit te*, rendered as present “he clothes you,” whereas the consulted parallel has future *induet te*. The source’s repeated rhetorical questions and mortality contrasts are all retained.

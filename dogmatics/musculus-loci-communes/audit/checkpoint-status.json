@@ -1,7 +1,7 @@
 {
-  "master_sha256": "d4ef7df2cc4d6c3eb3c423e2a41dc46831fe89831f5989a0e6b1b01590931a95",
-  "word_count_including_notes_and_anchors": 83636,
-  "footnote_definitions": 343,
+  "master_sha256": "ce4044a75a8b61542f55a3cfa5684f0f7d33e72adb120625251968fd375506bc",
+  "word_count_including_notes_and_anchors": 84784,
+  "footnote_definitions": 347,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA53 upper, Locus IIII Question I, Augustine without work-title beginning Absit ut sic senserit Christus mortem, remains untranslated. QuestionI first44 extracts43 margins translated."
+    "PA53-IA1 middle, Locus IIII Question I, Augustine On the Faith chapter13 beginning Firmissime tene et nullatenus dubites, remains untranslated. QuestionI first48 extracts47 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
