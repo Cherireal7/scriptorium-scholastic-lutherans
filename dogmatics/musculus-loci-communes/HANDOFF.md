@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first48 QuestionI extracts through Augustine On Psalm148 on PA53-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA53-IA1 middle, Locus IIII Question I, Augustine On the Faith chapter13, “Firmissime tene et nullatenus dubites.”** QuestionI first48 extracts47 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first56 QuestionI extracts through Leo Letter to Flavian first extract on PA54. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA54 bottom, Locus IIII Question I, Leo In the Same Place, “Propter hanc ergo unitatem personae.”** QuestionI first56 extracts55 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -242,3 +242,7 @@ QuestionI next6 extracts6 margins complete, Ambrose Unde illud through Augustine
 ## Tranche T41 — 2026-12-09
 
 QuestionI next4 extracts4 margins complete, Augustine Absit, Psalm129, Psalm130 and Psalm148; QI48 extracts47 margins total. PA53 and PA53-IA1 scans compared with fragmentary OCR. Lombard3 d21 c1–2 and Augustine Psalm130.10–11/148.8 located; KJV checked. Absit historical attribution flagged against Contra Felicianum/Vigilius attribution in critical apparatus. Psalm129 reference discrepancy open. Psalm130 shortened garment sentence minimally supplemented in brackets; missing parallel premise not imported. Printed induit preserved. Next Firmissime tene untranslated. Local checkpoint; last bulk push00b2383.
+
+## Tranche T42 — 2026-12-09
+
+Next8 extracts8 margins translated, Augustine/Fulgentius Faith13 through Leo Flavian first extract. QI56/55 total. PA53-IA1 and PA54 compared directly with scans and raw OCR; Leo immortalitas checked in enlarged crop. Fulgentius Faith13/Thrasamund3.2/3.6, Bernard Various57.2, Proclus Armenian fragmentI and Leo28.3 parallels located. Maxentius exact location and full first Proclus opening remain open. Bernard missing agnus and Leo immortalitas retained and disclosed; no silent source correction. Next Propter hanc untranslated. Local checkpoint; last bulk push00b2383.

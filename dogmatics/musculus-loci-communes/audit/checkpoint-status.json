@@ -1,7 +1,7 @@
 {
-  "master_sha256": "ce4044a75a8b61542f55a3cfa5684f0f7d33e72adb120625251968fd375506bc",
-  "word_count_including_notes_and_anchors": 84784,
-  "footnote_definitions": 347,
+  "master_sha256": "318a3babfb0b39d00dd388ce2f36b4596f8f8e4c0b696c84526846d5f6bdd4ce",
+  "word_count_including_notes_and_anchors": 86253,
+  "footnote_definitions": 355,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA53-IA1 middle, Locus IIII Question I, Augustine On the Faith chapter13 beginning Firmissime tene et nullatenus dubites, remains untranslated. QuestionI first48 extracts47 margins translated."
+    "PA54 bottom, Locus IIII Question I, Leo In the Same Place beginning Propter hanc ergo unitatem personae, remains untranslated. QuestionI first56 extracts55 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

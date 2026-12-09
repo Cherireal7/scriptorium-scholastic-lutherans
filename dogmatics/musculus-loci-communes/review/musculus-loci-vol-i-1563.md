@@ -3886,7 +3886,61 @@ Jesus Christ, who is bread, made himself milk for us, becoming incarnate and app
 
 He died for you. What did he promise? That you should live with him. It is more incredible that the eternal one died than that a mortal should live for eternity. We already possess that which is more incredible. If God died for man, will man not live with God? Will the mortal not live for eternity, for whose sake he who lives for eternity died? But how did God die, and from what did God die? And can God die? He took from you that from which he might die for you. He could not die except as flesh; he could not die except as a mortal body. He clothed himself with that in which he might die for you; he clothes you with that in which you may live with him.[^iv-q1-augustine-ps148]
 
-<!-- RESUME: PA53-IA1 middle, Locus IIII Question I, Augustine On the Faith chapter13 beginning Firmissime tene et nullatenus dubites, remains untranslated. QuestionI first48 extracts47 margins translated. -->
+### Augustine, On the Faith, Chapter 13
+
+*Margin: Christ was born essentially of the Father, and born essentially of the Virgin.*
+
+Hold most firmly, and in no way doubt, that one person of the Trinity, that is, the Son of God, who alone was born of the nature of God the Father and is of one and the same nature with the Father, was himself, in the fullness of time, according to the assumption of the form of a servant, willingly conceived in the Virgin and born of the Virgin, the Word made flesh; that he himself is also the one who was born essentially of the Father and was essentially conceived and born of the Virgin; and that he himself is one and of one nature with the Virgin.[^iv-q1-augustine-faith13]
+
+### Bernard, Sermon 14, in the Short Sermons
+
+*Margin: How the immortal God suffered.*
+
+Therefore the impassible God suffered on the cross, and the immortal Son of God died and was buried in our mortal flesh. But behold, on the third day he rose from the dead; and he who had been in the passion became a lion in the resurrection. The lion of the tribe of Judah rose and conquered: he who, by rising in his own power, trampled upon the death which he endured through our infirmity.[^iv-q1-bernard14]
+
+### Fulgentius, To King Thrasamund, Book 3
+
+*Margin: How the properties of the natures are not confused in the passion of the Son of God.*
+
+For we, holding fast the faith of evangelical truth, acknowledge the things proper to each nature in the mediator of God and men, the man Christ Jesus, in such a way that we in no way divide the unity of the person. We know that the property of each substance remained united in Christ in such a way that the impassible God, suffering in the flesh, both experienced a true passion in true flesh, because he willed it, and remained altogether impassible in his divinity; and that no other suffered in the flesh than he who remained wholly impassible in the true passion of the flesh; nor did any other deign to deliver himself to death than he who could thus conquer death by dying, and could not experience death in death.[^iv-q1-fulgentius-thrasamund3a]
+
+### In the Same Place
+
+One and the same Christ, therefore, the Son of God and of man, both emptied himself and remained full of grace and truth, truly became mutable while remaining immutable, truly suffered while not being subject to
+
+<!-- source: BNBBAAAAcAAJ, PA54; extract continues -->
+
+suffering, truly died while not experiencing death but extinguishing it.
+
+*Margin: How Christ suffered without being subject to suffering, and died without experiencing death.*
+
+But one Christ both did and endured all these things, because in one and the same Christ the true nature of divinity and of humanity remained, while God, not confused with man but united to him, thus displayed in one person the signs of each abiding nature, so that true God, full of true and divine powers, might shine forth in the man assumed, and the reality of human infirmity might show forth a true and complete man in God.[^iv-q1-fulgentius-thrasamund3b]
+
+### Maxentius, On the Faith
+
+*Margin: The character of the union of Christ’s natures.*
+
+We therefore believe and confess, according to the tradition of the holy fathers, that these two natures of God the Word, our Lord Jesus Christ, that is, divinity and humanity, are united naturally or substantially, because the inviolable nature of God the Word is united to a passible nature.[^iv-q1-maxentius-faith]
+
+### Proclus, Bishop of Constantinople
+
+*Margin: When Christ was crucified and died, how and why the Father and the Holy Spirit ought not to be said to have been crucified.*
+
+But if you bring this against me, saying, “He who confesses the Son of God crucified also confesses the Father and the Holy Spirit crucified,” you write upon water and build upon sand. Attend, therefore, to the vigour of the catholic faith, and wash away your impudence. For what is it that we hold? In that essence in which the Son subsists and is united to the Father and the Spirit, we do not say that he suffered, but in the flesh which he became from us and for us. Yet no other became flesh than one of the Trinity; and he was crucified in the flesh which he became, and did not suffer in the divinity in which he is united to the Father and the Spirit, so that we should call them also crucified. But if we said that he was crucified in his divinity, we would indeed introduce suffering into the Trinity. But if we say that the Word underwent sufferings in the flesh, we confess both that he who suffered is one of the Trinity and that the Trinity remained impassible in nature.[^iv-q1-proclus1]
+
+### In the Same Place
+
+*Margin: Christ suffered in the flesh which he assumed, while the divinity remained impassible.*
+
+That was crucified which was incarnate. But if that which was incarnate was crucified, whereas the Father and the Spirit were not crucified, then one of the Trinity was crucified. Yet he preserved impassible the divinity which he shares with God the Father and the Spirit. But in the flesh, which he alone became, in that flesh the very same one alone suffered.[^iv-q1-proclus2]
+
+### Pope Leo, Letter to Flavian
+
+*Margin: The mystery of the assumption of flesh by the Son, who is God.*
+
+Therefore, with the property of each nature preserved and coming together into one person, lowliness was assumed by majesty, infirmity by power, immortality by eternity; and to discharge the debt of our condition, an inviolable nature was united to a passible nature, so that—as befitted our healing—one and the same mediator of God and men, the man Christ Jesus, could both die from the one and be unable to die from the other. Therefore true God was born in the entire and perfect nature of true man, complete in what is his, complete in what is ours.[^iv-q1-leo-flavian1]
+
+<!-- RESUME: PA54 bottom, Locus IIII Question I, Leo In the Same Place beginning Propter hanc ergo unitatem personae, remains untranslated. QuestionI first56 extracts55 margins translated. -->
 
 
 
@@ -4617,3 +4671,19 @@ He died for you. What did he promise? That you should live with him. It is more 
 [^iv-q1-augustine-ps130]: PA53–PA53-IA1. Located in [On Psalm130.10–11](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_188_testo.htm). After *Si potuit et meruit vestis tua*, the scan proceeds directly to *quando potius meruit audire*: the consulted parallel supplies *dici tu, quae non est tu, sed vestis tua; quanto potius*. The minimal English supplement “[to be so called]” is marked; the printed *quando* is interpreted comparatively in context, with *quanto* in the parallel. Musculus also omits the parallel’s conditional premise that the soul cannot be killed before asking whether the Word could be killed. These source abbreviations have not been silently expanded. The garment, soul and milk arguments are retained in full as printed. John1:1,14 and Matthew10:28 checked against the KJV, preserving the printed quotation boundaries.
 
 [^iv-q1-augustine-ps148]: PA53-IA1. Located in [On Psalm148.8](https://www.monumenta.ch/latein/text.php?domain=&hilite_id=&id=&inframe=1&lang=0&level=&links=1&rumpfid=Augustinus,+Enarrationes+in+Psalmos,+148&tabelle=Augustinus). Musculus ends before the following questions about the mother’s virginity and the Father’s equality. The scan prints *induit te*, rendered as present “he clothes you,” whereas the consulted parallel has future *induet te*. The source’s repeated rhetorical questions and mortality contrasts are all retained.
+
+[^iv-q1-augustine-faith13]: PA53-IA1. Historical Augustine heading retained. Located in [Fulgentius, On the Faith13, rule10, section54 in the Migne text](https://la.wikisource.org/wiki/De_fide_%28Fulgentius_Ruspensis%29). Musculus has “Son of God” where the parallel has “God the Son,” and omits the parallel’s final *cum Patre, et unius naturae* before *cum Virgine*. The Migne apparatus reports that this latter phrase is absent from earlier printed editions; the shorter source reading has therefore not been silently expanded. “Essentially” preserves *essentialiter* in both the margin and body.
+
+[^iv-q1-bernard14]: PA53-IA1. Printed Sermon14 in the Short Sermons retained. Located in [Bernard, Sermons on Various Subjects57.2](https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Sanctis._De_Diversis%2C_MLT.pdf#page=44), PL183,681. Musculus prints *qui extiterat in passione* without the parallel’s *agnus* (“lamb”); the resulting incomplete contrast is retained, not silently repaired. “The lion of the tribe of Judah” alludes to Revelation5:5, but “rose and conquered” is the excerpt’s expanded wording rather than a verbatim KJV quotation.
+
+[^iv-q1-fulgentius-thrasamund3a]: PA53-IA1. Located in [To Thrasamund3.2](https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf#page=136), PL65,269–270. The final clause prints *et mortem non posset* where the parallel has *ut mortem non posset*: the source’s conjunction is retained. The wording about the mediator echoes 1Timothy2:5; this is incorporated into Fulgentius’s sentence, not expanded into the whole verse.
+
+[^iv-q1-fulgentius-thrasamund3b]: PA53-IA1–PA54. Located in the preceding work3.6, PL65,273. The margin begins on PA54 beside the concluding antitheses and is retained with its extract. All the mutable/immutable and passible/impassible contrasts are preserved; “emptied himself” retains the Latin allusion to Philippians2:7 instead of importing a longer biblical quotation.
+
+[^iv-q1-maxentius-faith]: PA54. Historical heading and full extract retained. An exact independent edition location has not yet been established. The technical pairing *naturaliter sive substantialiter* is translated directly as “naturally or substantially”; it has not been replaced with “personally.” The inviolable/passible contrast resembles the Leo passage below, but resemblance does not establish the precise Maxentius locus or textual dependence.
+
+[^iv-q1-proclus1]: PA54. The latter part is located in [Fragments of Proclus’s Letter to the Armenians, fragmentI, transmitted through John Maxentius](https://www.documentacatholicaomnia.eu/20vs/103_migne_gm/0412-0487%2C_Proclus%2C_Epistolae_ac_Fragmenta_%28MPG_65_0851_0890%29%2C_GM.pdf#page=19). That collected fragment has a differently abbreviated opening; a complete independent parallel for Musculus’s opening through the essence/flesh distinction remains unverified. The strong rebuke, water/sand comparison and conditional argument are all retained. “Build upon sand” recalls Matthew7:26 without constituting a full quotation.
+
+[^iv-q1-proclus2]: PA54. Located in the same fragmentI of the preceding Proclus collection. The historical “In the Same Place” heading and its separate marginal note are retained. Musculus begins at *Hoc crucifixum est* and does not include the parallel’s preceding explanation of the incarnation’s relation to the cross.
+
+[^iv-q1-leo-flavian1]: PA54. Located in [Leo, Letter28 to Flavian, chapter3](https://la.wikisource.org/wiki/Epistolae_%28Leo_I%29/3). An enlarged scan confirms *immortalitas* (“immortality”), against the parallel’s *mortalitas* (“mortality”). The source reading is retained with this warning: it disrupts the series of contrasts and is probably a printing error. Musculus also omits *et substantiae* after *naturae*. The mediator clause alludes to 1Timothy2:5. No silent correction has been made to the consequential immortality/mortality reading.
