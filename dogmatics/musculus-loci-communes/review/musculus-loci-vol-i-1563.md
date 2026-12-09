@@ -4510,7 +4510,39 @@ For the cross in the Church is a kind of mast in a ship, which alone is preserve
 
 Great, therefore, is the mystery of the cross, and, if we understand it, through this sign even the world itself is saved. For when the sea is cleft by sailors, they first raise a mast and spread a sail, so that, the Lord’s cross being formed, the streams of the waters may be broken; and, secure through this wood of the Lord, they seek the harbour of salvation and escape the peril of death. For the sail suspended from the mast is a kind of figure of the mystery, as though Christ were lifted up on the cross; and therefore, with confidence coming from the mystery, men disregard the storms of the winds and undertake vows of pilgrimage. But just as the Church cannot stand without the cross, so a ship without a mast is weak. For immediately the devil troubles [the Church], and the wind dashes the ship. But where the wood of the cross is raised, immediately the devil’s wickedness is repelled and the storm of winds is lulled.[^iv-q3-ambrose-cross56]
 
-<!-- RESUME: PA62-IA1 lower, Locus IIII Question III, Augustine Book of Meditations Chapter7 beginning Quid commisisti dulcissime puer, remains untranslated. QuestionIII first10 extracts10 margins translated. -->
+### Augustine, Book of Meditations, Chapter 7
+
+*Margin: What the cause of Christ’s sufferings and wounds is.*
+
+What have you committed, sweetest child, that you should be judged thus? What have you committed, most loving youth, that you should be treated so? What is your crime? What is your offence? What is the cause of your death? What is the occasion of your condemnation? For I am the wound of your pain, the guilt of your slaughter. I am the desert of your death, the crime for which vengeance falls upon you. I am the bruise of your passion, the anguish of your torment.[^iv-q3-aug-medit7a]
+
+### Augustine, Sermon 114 for the Seasons
+
+*Margin: What the greatness of the price of redemption is, and how great it is.*
+
+For let us believe without doubt that he redeemed the whole world who gave more than the whole world was worth. For the dignity of the surpassing price exceeded the worth of the redeemed recompense. Between the redeemed and the Redeemer there was a dispensation, but no equivalent exchange. Therefore he who had no sins of his own fittingly blotted out those of others. He alone fell as a merciful victim for all, that he might raise all; and because he alone had no debt, he rightly paid out the interest of mercy on behalf of debtors.[^iv-q3-aug-temp114]
+
+### Augustine, Sermon 112 for the Seasons
+
+*Margin: What gratitude ought to be shown to Christ for such love toward us, displayed in his passion.*
+
+Let us therefore give thanks to his mercy, who from his own humanity prepared a life-giving medicine for our infirmity. Let us magnify him, because, while coming to our aid, he caused no diminution of his divine power. Truly merciful, truly a Saviour, who so loved his work, who so valued his servant, that he expiated the servant’s guilt by his own scourging and healed his wounds by his own bruise.[^iv-q3-aug-temp112]
+
+### Augustine, Questions on the Old and New Testaments, Question 55
+
+*Margin: At what time of year the Son of God suffered.*
+
+The Saviour did all things in their proper places and times. For, to teach that he had rightly established all things at the Father’s bidding, he willed to redeem and restore the world by his passion at the time when he had also created it: that is, at the equinox, from which the world took its beginning and the day began to increase over the night. Therefore, living in the Roman empire, he ought to have suffered on no other day than the eighth day before the Kalends of April, when the Romans have their equinox. For then this part of the world was first illuminated, and from that time the day began to increase; and therefore, through the Saviour’s passion also, it was then brought from darkness to light. Thus no reproach of the Creator can appear, since he restored the fallen creation at the same time as he had made it. For the beginning of the creation of the fallen thing cannot be blamed when its restoration returns to that same point. For he willed the joy of renewal to be on the same day on which the joy of dedication had been.[^iv-q3-aug-questions55]
+
+### In the Same Place, Chapter 7
+
+*Margin: A most beautiful antithesis between man sinning and Christ redeeming.*
+
+O wonderful arrangement of judgment, and ineffable ordering of the mystery! The unrighteous man sins, and the righteous is punished. The guilty man transgresses, and the innocent is scourged. The impious man offends, and the pious is condemned. What the evil man deserves, the good man suffers; what the servant perpetrates, the Lord pays for; what man commits, God bears. How far, O Son of God, how far has your humility descended? How far has your charity burned? How far has your mercy advanced? How far has your kindness grown? How far has your love reached? How far has your compassion come?
+
+I have acted unrighteously; you are visited with punishment. I have committed the deed; you are struck by vengeance. I have perpetrated the crime; you are subjected to torture. I have been proud; you are humbled. I have swollen with pride; you are diminished. I have been disobedient; you, obedient, pay for the crime of disobedience. I have obeyed gluttony; you are afflicted with hunger. The tree swept me away into unlawful desire; perfect charity led you to the cross. I presumed upon what was forbidden; you underwent the piercing point. I delight in food; you labour on the gibbet. I enjoy pleasures; you are torn by nails. I taste the sweetness of the fruit; you taste the bitterness of gall. Eve, laughing, rejoices with me; Mary, weeping, suffers with you. Behold, King of glory, behold my impiety and your manifest mercy. See my unrighteousness, and your righteousness is evident.[^iv-q3-aug-medit7b]
+
+<!-- RESUME: PA63 bottom, Locus IIII Question III, Bernard Sermon on the Lord's Passion beginning Mirabilis passio tua Domine Iesu, remains untranslated. QuestionIII first15 extracts15 margins translated. -->
 
 
 
@@ -5409,3 +5441,13 @@ Great, therefore, is the mystery of the cross, and, if we understand it, through
 [^iv-q3-ambrose-cross55b]: PA62-IA1. The new “In the Same Place” is retained as a separate extract with its own margin. The Church/ship comparison, the mast of the cross, and closing the ears with the Scriptures are preserved; no explanatory replacement has been substituted for the historical imagery.
 
 [^iv-q3-ambrose-cross56]: PA62-IA1. A Latin parallel is transmitted among the Maximus of Turin homilies; compare the [digital text](https://legeverbum.com/en/r/latin-patristic/maximus-turin/45), which also reproduces an attribution discussion distinguishing Maximus from Ambrose. The site's page45 is a digital locator, not asserted here as the historical homily number. Musculus’s Ambrose/Sermon56 heading remains. “[The Church]” marks the implied object of *Diabolus inquietat*, paired with the wind’s effect on the ship. *Peregrinationis vota suscipiunt* is retained as “undertake vows of pilgrimage”; the precise nuance remains open to collation.
+
+[^iv-q3-aug-medit7a]: PA62-IA1. Parallel located in the historically attributed [Book of Meditations, Chapter7](https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Meditationum_%5BIncertus%5D%2C_MLT.pdf), PL40, cols.906–907; the consulted collection labels the work of uncertain authorship. The first-person identification with the wounds and guilt is retained. Musculus places the death/vengeance pair before the passion/torment pair; that order is preserved against the parallel’s reverse order. No definitive modern authorship is asserted.
+
+[^iv-q3-aug-temp114]: PA62-IA1–PA63. Parallel located in the [supposititious sermons transmitted under Augustine, Sermon153.1](https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++153&tabelle=Augustinus). Musculus’s historical Sermon114 heading is retained. The unusual *redemptae mercedis* is also present in that parallel: “redeemed recompense” is a close provisional rendering, not a silent emendation to *mercis*, “merchandise.” The monetary metaphors in *compensatio* and *foenus* are retained. Definitive authorship and the precise force of *mercedis* remain open.
+
+[^iv-q3-aug-temp112]: PA63. Parallel located in the [supposititious sermons transmitted under Augustine, Sermon156.1](https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++156&tabelle=Augustinus). Historical Sermon112 retained. Musculus omits the parallel’s explanation “that is, the whole human race” after “his servant”; it has not been imported. “From his own humanity” renders *de homine suo*. The scourging/bruise imagery recalls Isaiah53:5; no additional biblical quotation is supplied. Attribution remains historical.
+
+[^iv-q3-aug-questions55]: PA63. Historical attribution and Question55 retained; independent collation and authorship verification remain outstanding. The Roman inclusive date, eight days before the Kalends of April, is March25. The equinox and creation chronology are the excerpt’s historical claims, not an independently verified date for the Crucifixion or a statement of the modern astronomical equinox. Both the creation and renewal arguments are retained.
+
+[^iv-q3-aug-medit7b]: PA63. The printed *Ibidem cap.7* is retained, although it follows the Questions citation. The text is located in the same Meditations7 parallel cited above, immediately after the first extract; thus the pointer returns to that work. Musculus prints *aculeum*, “piercing point,” where the parallel has *equuleum*, “rack”; the source reading is retained. It also has *clara pietas*, “manifest mercy,” against the parallel’s *claret pietas*, “mercy shines forth,” and changes the tree/desire construction. All six judicial contrasts, six questions, and the full first-person antitheses are retained. The parallel continues with another paragraph, which is outside Musculus’s excerpt and has not been added.

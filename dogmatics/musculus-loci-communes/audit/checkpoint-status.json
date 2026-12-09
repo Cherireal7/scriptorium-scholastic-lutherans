@@ -1,7 +1,7 @@
 {
-  "master_sha256": "c7ec360ca9c35ca26903ac2903a025e184ae16a72691c037d1e840db7aacfa25",
-  "word_count_including_notes_and_anchors": 100838,
-  "footnote_definitions": 431,
+  "master_sha256": "386eaca3b2b4652e29d7638ebedf4ebf1d83cb7064a7908e1c9a3400fff5eb82",
+  "word_count_including_notes_and_anchors": 101983,
+  "footnote_definitions": 436,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA62-IA1 lower, Locus IIII Question III, Augustine Book of Meditations Chapter7 beginning Quid commisisti dulcissime puer, remains untranslated. QuestionIII first10 extracts10 margins translated."
+    "PA63 bottom, Locus IIII Question III, Bernard Sermon on the Lord's Passion beginning Mirabilis passio tua Domine Iesu, remains untranslated. QuestionIII first15 extracts15 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
