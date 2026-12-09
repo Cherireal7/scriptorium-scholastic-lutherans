@@ -3816,7 +3816,47 @@ Therefore he took from us what he might offer as his own for us, so that he migh
 
 Therefore he offered himself according to our nature, so that he might work beyond our nature. The sacrifice is from what is ours; the reward is from what is his.[^iv-q1-ambrose-incarnation6]
 
-<!-- RESUME: PA52-IA1 upper, Locus IIII Question I, Ambrose On the Faith Book2 Chapter4 beginning Unde illud quod lectum est Dominum maiestatis crucifixum esse, remains untranslated. QuestionI first38 extracts37 margins translated. -->
+### Ambrose, On the Faith, Book 2, Chapter 4
+
+*Margin: How the Lord of majesty is said to have been crucified.*
+
+Hence that which has been read, that the Lord of majesty was crucified, is not to make us suppose that he was crucified in his majesty; but because the same one is God and the same one man—God through divinity, man through the assumption of flesh—Jesus Christ, the Lord of majesty, is said to have been crucified, because, sharing in both natures, that is, the human and the divine, he underwent suffering in the nature of man, so that he who suffered is called without distinction both the Lord of majesty and the son of man, as it is written: “Who came down from heaven.”[^iv-q1-ambrose-faith2b]
+
+### In the Same Place
+
+*Margin: A rule for discerning the communication of attributes.*
+
+Let us preserve the distinction of divinity and flesh. One Son of God speaks in both, because both natures are in the same one; and although the same one speaks, he does not always speak in one manner. Consider in him now the glory of God, now the sufferings of man. As God he speaks the things which are divine, because he is the Word. As man he says the things which are human, because he was speaking in my substance.[^iv-q1-ambrose-faith2c]
+
+### Ambrose, On the Mystery of the Lord’s Incarnation
+
+*Margin: How it is to be understood that Christ suffered and did not suffer, died and did not die.*
+
+For the same one suffered and did not suffer, died and did not die, was buried and was not buried, rose again and did not rise again: because he raised his own body; because that which fell rises again, and that which did not fall does not rise again. For he rose again according to the flesh, which, having died, rose again. He did not rise again according to the Word, which had not been dissolved into earth, but always remained with God. Therefore he died according to the assumption of our nature, and did not die according to the substance of eternal life; and he suffered according to the assumption of the body, so that the reality of the assumed body might be believed, and did not suffer according to the impassible divinity of the Word, in which he is free from all pain.[^iv-q1-ambrose-incarnation2]
+
+### Augustine, Letter 174
+
+*Margin: How the Son of God is said to have been crucified.*
+
+But we call the same one the son of man whom we call the Son of God, not, however, because of the form of God, in which he is equal to God the Father, but because of the form of a servant which he received, in respect of which the Father is greater. And because we call the same one the son of man, for this reason we also confess that the Son of God was crucified, not from the power of divinity but from the infirmity of humanity, not from a mingling of his own nature but from the assumption of ours.[^iv-q1-augustine174]
+
+### Augustine, Homily 35
+
+*Margin: The mystery by which the Son of God conquered death through death.*
+
+To kill death, he clothed himself in death. For death could not die except in life. Bitterness does not die except in sweetness. Cold does not die except in heat. Death did not die except in life.[^iv-q1-augustine-hom35]
+
+### Augustine, On Psalm 70
+
+*Margin: The Word did not die, but the flesh died in the Word.*
+
+He assumed in you that in which he might die for you; he took from you that which he might offer for you. The Word did not die and rise again. Christ died there where you are to die, and Christ rose again there where you
+
+<!-- source: BNBBAAAAcAAJ, PA53; extract continues -->
+
+are to rise again. By his example he taught what you should not fear and what you should hope for. You feared death: he died. You despaired of resurrection: he rose again.[^iv-q1-augustine-ps70]
+
+<!-- RESUME: PA53 upper, Locus IIII Question I, Augustine without work-title beginning Absit ut sic senserit Christus mortem, remains untranslated. QuestionI first44 extracts43 margins translated. -->
 
 
 
@@ -4525,3 +4565,16 @@ Therefore he offered himself according to our nature, so that he might work beyo
 [^iv-q1-ambrose-incarnation1]: PA52. Located in [On the Mystery of the Lord’s Incarnation5.44](https://la.wikisource.org/wiki/De_incarnationis_Dominicae_sacramento). The difficult *vel* construction is also present in the Latin parallel and is retained as “or,” without silently replacing it with an explanatory paraphrase. The 1Peter4:1 quotation lacks “for us” in this printed excerpt; that phrase has not been imported.
 
 [^iv-q1-ambrose-incarnation6]: PA52–PA52-IA1. Located in the preceding Latin work6.54. *Divina sua largitate* modifies the bestowal, “by his divine generosity,” and is not translated as a separate object “divine things.” The source ends at the sacrifice/reward contrast; Ambrose’s following examples are not part of Musculus’s excerpt.
+
+
+[^iv-q1-ambrose-faith2b]: PA52-IA1. Printed Book2 chapter4 retained; located in [On the Faith2.7.58](https://www.newadvent.org/fathers/34042.htm). “Lord of majesty” renders the printed *Dominum maiestatis*, corresponding to 1Corinthians2:8 (“Lord of glory” in the KJV). The concluding fragment is John3:13; its short printed boundary is retained.
+
+[^iv-q1-ambrose-faith2c]: PA52-IA1. The printed “In the Same Place” is retained. Parallel located in the preceding work2.9.77, although the immediately preceding selection corresponds to2.7.58. *In mea substantia* is rendered “in my substance,” preserving the theological terminology rather than silently substituting “nature.”
+
+[^iv-q1-ambrose-incarnation2]: PA52-IA1. Located in [On the Mystery of the Lord’s Incarnation5.36–37](https://la.wikisource.org/wiki/De_incarnationis_Dominicae_sacramento). The successive apparent contradictions are all retained with their explanations. Musculus prints *qua* in the closing clause, against *quod* in the consulted Latin parallel; the translation follows the printed reference to the impassible divinity.
+
+[^iv-q1-augustine174]: PA52-IA1. Historical Letter174 retained; located in [Letter238.2.17](https://www.augustinus.it/latino/lettere/lettera_246_testo.htm). The parallel reads *qua minor est Patre* where Musculus has *qua maior est pater*, expressing the comparison from the opposite side. More consequentially, Musculus prints *permixtione* (“mingling”), whereas the consulted Latin edition has *permansione* (“remaining”). The printed reading is translated without silent emendation; whether this difference arose in Musculus’s exemplar or in printing remains unresolved.
+
+[^iv-q1-augustine-hom35]: PA52-IA1. Printed Homily35 retained. The five sentences are located in [Sermones315.2, supplementary collection](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=4&links=1&rumpfid=Augustinus,+Sermones,+41,++315&tabelle=Augustinus). The text is transmitted among sermons attributed to Augustine, including the *Sermones suppositi* tradition; this location does not establish genuine Augustinian authorship. Historical attribution remains disclosed.
+
+[^iv-q1-augustine-ps70]: PA52-IA1–PA53. Located in [On Psalm70, sermon2, section10](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_089_testo.htm). Musculus’s opening *in te* (“in you”) is retained against the parallel’s *a te* (“from you”). Musculus omits intervening explanation after the second *pro te* and the parallel’s explicit clause that the flesh died and rose in the Word; the latter survives in his marginal summary. These are boundaries of Musculus’s excerpt, not omissions from this translation. The source’s final resurrection antithesis is retained in full.

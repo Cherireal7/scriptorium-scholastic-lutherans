@@ -1,6 +1,6 @@
 # Current state — 2026-12-09
 
-See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches all of Locus III, Locus IIII’s outline and Scripture catena, and Question I’s first38 extracts; resume at Ambrose Faith Unde illud on PA52-IA1. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
+See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches all of Locus III, Locus IIII’s outline and Scripture catena, and Question I’s first44 extracts; resume at Augustine Absit on PA53. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
 
 # Andreas Musculus — Loci communes theologici
 

@@ -1,7 +1,7 @@
 {
-  "master_sha256": "9d9d2a6ba6388b0caab8c51c2b43fdce845c5de8dae3d830f3da7a15985999d5",
-  "word_count_including_notes_and_anchors": 82672,
-  "footnote_definitions": 337,
+  "master_sha256": "d4ef7df2cc4d6c3eb3c423e2a41dc46831fe89831f5989a0e6b1b01590931a95",
+  "word_count_including_notes_and_anchors": 83636,
+  "footnote_definitions": 343,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA52-IA1 upper, Locus IIII Question I, Ambrose On the Faith Book2 Chapter4 beginning Unde illud quod lectum est Dominum maiestatis crucifixum esse, remains untranslated. QuestionI first38 extracts37 margins translated."
+    "PA53 upper, Locus IIII Question I, Augustine without work-title beginning Absit ut sic senserit Christus mortem, remains untranslated. QuestionI first44 extracts43 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
