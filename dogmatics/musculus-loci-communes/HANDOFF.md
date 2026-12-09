@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first31 QuestionI extracts through the first Jerome/Rufinus Creed extract on PA51-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA51-IA1 bottom, Locus IIII Question I, Jerome In the Creed of Rufinus, next IBIDEM beginning “Sed dicit aliquis Nunquid haec de Domino intelligenda sunt,” continuing onto PA52.** QuestionI first31 extracts30 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first38 QuestionI extracts through Ambrose Incarnation6 on PA52-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA52-IA1 upper, Locus IIII Question I, Ambrose On the Faith Book2 Chapter4, “Unde illud quod lectum est Dominum maiestatis crucifixum esse.”** QuestionI first38 extracts37 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -230,3 +230,7 @@ QuestionI next4 extracts4 margins complete: Epiphanius77 Nihil enim, Heresy80, a
 ## Tranche T38 — 2026-12-09
 
 QuestionI next3 extracts3 margins complete: two further Ancoratus excerpts and first Jerome/Rufinus Creed passage; QI31 extracts30 margins total. PA51 lower and PA51-IA1 enlarged scans compared with OCR. Hebrews5:1 and1Peter/1Corinthians quotation boundaries checked. Jerome heading retained but Rufinus Creed17 parallel identified and attribution caveat added. Ancoratus sustinente and unam constructions explicitly open. Next Sed dicit aliquis extract untranslated. Local checkpoint only; last bulk push00b2383.
+
+## Tranche T39 — 2026-12-09
+
+QuestionI next7 extracts7 margins complete, Rufinus Sed dicit through Ambrose Incarnation6; QI38 extracts37 margins total. PA52 and PA52-IA1 upper enlarged scans compared with deficient OCR; opening on PA51-IA1 retained. Rufinus21, Lombard3 d15 c1 and Ambrose Faith2.11.90–91/Incarnation5.44/6.54 located. Hedibia120.8 parallel located but rough English version is not Latin verification. Historical headings and quotation differences retained; Explanation of Faith authorship/syntax open. Next Unde illud untranslated. Local checkpoint; last bulk push00b2383.

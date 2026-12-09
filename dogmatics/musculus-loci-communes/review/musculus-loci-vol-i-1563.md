@@ -3764,7 +3764,59 @@ For the Word was made flesh, not undergoing change, nor the divinity being trans
 
 Therefore Christ suffers in the flesh without any loss or injury to the divinity; but, that he might work salvation through the infirmity of the flesh, the divine nature descended into death, not to be detained by death according to the law of mortals, but that, rising again through himself, he might open the gates of death.[^iv-q1-rufinus17]
 
-<!-- RESUME: PA51-IA1 bottom, Locus IIII Question I, Jerome In the Creed of Rufinus next IBIDEM beginning Sed dicit aliquis Nunquid haec de Domino intelligenda sunt, continues onto PA52; remains untranslated. QuestionI first31 extracts30 margins translated. -->
+### In the Same Place
+
+But someone says: Are these things to be understood of the Lord? Could the Lord be held by men and dragged to judgment?
+
+<!-- source: BNBBAAAAcAAJ, PA52; extract continues -->
+
+The same prophet will convince you of this also, for he speaks in these words: “The Lord will enter into judgment with the elders and princes of the people.” Therefore the Lord is judged according to the prophet’s testimony; and not only is he judged, but he is also beaten with scourges, struck in the face with the palms of hands, and spat upon, and for us endures every reproach of indignity.
+
+*Margin: Scripture proclaims that the Lord of glory was truly crucified and afflicted with every outrage.*
+
+And because these things would amaze everyone when they were preached by the Apostles, therefore the prophet also cries out in their person and says: “Lord, who hath believed our report?” For it is incredible that God the Son of God should be said and proclaimed to have suffered these things. Therefore they are also foretold through the prophets, lest any doubt should arise in those who would believe. Thus Christ the Lord himself says in his own person: “I gave my back to scourges, and my cheeks to blows of the hand, and did not turn my face away from the shame of spitting.”[^iv-q1-rufinus21]
+
+### Jerome, To Hedibia, Question 8
+
+*Margin: The centurion recognizes the Son of God hanging upon the cross.*
+
+The centurion, hearing that he had said to the Father, “Into thy hands I commend my spirit,” and had immediately given up his spirit of his own will, was moved by the greatness of the sign and said: “Truly this was the Son of God.”[^iv-q1-jerome-hedibia8a]
+
+### In the Same Place
+
+*Margin: The earthquake and the split rocks bear witness to the Son of God hanging upon the cross.*
+
+The earth shook, unable to bear its Lord hanging upon it. And the rocks were split, to indicate the hardness of the Jews, who would not recognize the Son of God present before them.[^iv-q1-jerome-hedibia8b]
+
+### Jerome, In the Explanation of Faith
+
+*Margin: The Son of God suffered, not in appearance but truly, the divinity remaining impassible.*
+
+We say that a passible man was assumed by the Son of God in such a way that the divinity remained impassible. For the Son of God suffered, not in appearance but truly, all the things to which Scripture bears witness, according to that which could suffer, namely, according to the substance assumed. Therefore, although the person of the Son of God assumed a passible man, yet in his indwelling that person suffered nothing according to substance, just as the whole Trinity, which must necessarily be confessed impassible.[^iv-q1-jerome-explanation]
+
+### Ambrose, On the Faith, Book 2, Chapter 4
+
+*Margin: God assumed flesh so that, as God, he might suffer through the flesh.*
+
+For by divine counsel he assumed this flesh, to show that the law of the flesh is subject to the law of the mind. He assumed flesh so that he who would instruct men might conquer as man. What would it have profited me if, as God, by exerting his power he had merely demonstrated his divinity to be inviolable? Or why should he have assumed flesh, unless to allow himself to be tempted under the condition of my nature and infirmity? He had to be tempted; he had to suffer with me, so that I might know how to conquer when tempted and to escape when sharing in suffering.[^iv-q1-ambrose-faith2a]
+
+### Ambrose, On the Mystery of the Lord’s Incarnation
+
+*Margin: How the Word suffered in the flesh.*
+
+For what the flesh of the Word suffered, or what God the Word, remaining in the flesh, suffered in the flesh—as it is written, “Christ hath suffered in the flesh”—he certainly referred to himself by reason of the assumption of the body, so that he himself might take upon himself the things which are ours, and clothe human things with his own.[^iv-q1-ambrose-incarnation1]
+
+### In the Same Place, Chapter 6
+
+*Margin: The Son of God offered himself in our nature.*
+
+Therefore he took from us what he might offer as his own for us, so that he might redeem us out of what is ours, and by his divine generosity bestow upon us from what is his own that which was not ours.
+
+<!-- source: BNBBAAAAcAAJ, PA52-IA1; extract continues -->
+
+Therefore he offered himself according to our nature, so that he might work beyond our nature. The sacrifice is from what is ours; the reward is from what is his.[^iv-q1-ambrose-incarnation6]
+
+<!-- RESUME: PA52-IA1 upper, Locus IIII Question I, Ambrose On the Faith Book2 Chapter4 beginning Unde illud quod lectum est Dominum maiestatis crucifixum esse, remains untranslated. QuestionI first38 extracts37 margins translated. -->
 
 
 
@@ -4458,3 +4510,18 @@ Therefore Christ suffers in the flesh without any loss or injury to the divinity
 [^iv-q1-epiphanius-ancoratus4]: PA51-IA1. Musculus prints *suam sanctam perfectionem ac Deitatem in unam*, “his holy perfection and divinity into one,” with an elliptical feminine *unam*. The translation preserves that ellipsis without supplying a second nature or a new technical definition. The complete sequence of suffering, resurrection, ascension, session and future judgment is retained. Exact external section and historical Latin intermediary remain uncollated.
 
 [^iv-q1-rufinus17]: PA51-IA1. The heading prints *Hieron. in Symbolo Ruffini* and is preserved as “Jerome, In the Creed of Rufinus.” The passage is found in [Rufinus, Commentary on the Apostles’ Creed17](https://www.newadvent.org/fathers/2711.htm), not established here as an independent work of Jerome. The historical heading should therefore not be taken as a verified attribution. The English parallel includes “through the flesh” beside the divine nature’s descent; Musculus’s excerpt lacks that additional phrase and is translated as printed. Exact early Latin intermediary remains unverified.
+
+
+[^iv-q1-rufinus21]: PA51-IA1–PA52. Located in [Rufinus, Commentary on the Apostles’ Creed21](https://www.newadvent.org/fathers/2711.htm); the preceding printed Jerome heading continues, with the attribution caveat already recorded. Isaiah3:14 and53:1 are adapted; the latter includes “Lord,” as in Romans10:16. Isaiah50:6 prints scourges and blows of the hand, rather than the KJV’s smiters and plucking of hair. Source wording and boundaries are retained. Musculus stops before Rufinus’s following discussion of being led to Pilate.
+
+[^iv-q1-jerome-hedibia8a]: PA52. Located in Letter120, question8, through the [available rough English rendering](https://www.ccel.org/ccel/pearse/morefathers/files/jerome_hedibia_2_trans.htm). Its editor explicitly warns that the rendering is unreliable in detail; it establishes a parallel, not completed Latin collation. The Latin witness governs this translation. Luke23:46 and Matthew27:54 supply the biblical clauses, checked against the KJV.
+
+[^iv-q1-jerome-hedibia8b]: PA52. The second separately headed selection belongs to the same Letter120, question8. The earthquake and rocks correspond to Matthew27:51; the following interpretation is Jerome’s printed argument, retained in full. Latin-edition collation remains open.
+
+[^iv-q1-jerome-explanation]: PA52. The whole passage appears under the same historical Jerome attribution in [Peter Lombard, Sentences3, distinction15, chapter1](https://reader.lombardpress.org/text/lombardsententia/pl-l3d15c1). This verifies a transmission parallel, not authorship of the Explanation of Faith. In the last sentence the feminine *passa est* is provisionally read with *persona* as subject, and *ut tota Trinitas* as a comparison; the compressed syntax remains disclosed. Musculus omits *suam* before *substantiam* found in the Lombard parallel. The word “person” does not mean that the assumed human substance was impassible; the preceding sentence expressly states its passibility.
+
+[^iv-q1-ambrose-faith2a]: PA52. Printed Book2, chapter4 retained; the parallel is [On the Faith2.11.90–91](https://www.newadvent.org/fathers/34042.htm). The margin’s assertion about God suffering through flesh is retained. Musculus ends with *compassus evaderem*, literally escaping after sharing suffering, whereas the English parallel interprets escape under pressure. The Latin source’s shared-suffering wording governs here.
+
+[^iv-q1-ambrose-incarnation1]: PA52. Located in [On the Mystery of the Lord’s Incarnation5.44](https://la.wikisource.org/wiki/De_incarnationis_Dominicae_sacramento). The difficult *vel* construction is also present in the Latin parallel and is retained as “or,” without silently replacing it with an explanatory paraphrase. The 1Peter4:1 quotation lacks “for us” in this printed excerpt; that phrase has not been imported.
+
+[^iv-q1-ambrose-incarnation6]: PA52–PA52-IA1. Located in the preceding Latin work6.54. *Divina sua largitate* modifies the bestowal, “by his divine generosity,” and is not translated as a separate object “divine things.” The source ends at the sacrifice/reward contrast; Ambrose’s following examples are not part of Musculus’s excerpt.

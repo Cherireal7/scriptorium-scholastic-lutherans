@@ -1,7 +1,7 @@
 {
-  "master_sha256": "45a337d2bce3fbe2aa0d3ccef8b2a082a4bc565767d3531190f292ca901a215e",
-  "word_count_including_notes_and_anchors": 81532,
-  "footnote_definitions": 330,
+  "master_sha256": "9d9d2a6ba6388b0caab8c51c2b43fdce845c5de8dae3d830f3da7a15985999d5",
+  "word_count_including_notes_and_anchors": 82672,
+  "footnote_definitions": 337,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA51-IA1 bottom, Locus IIII Question I, Jerome In the Creed of Rufinus next IBIDEM beginning Sed dicit aliquis Nunquid haec de Domino intelligenda sunt, continues onto PA52; remains untranslated. QuestionI first31 extracts30 margins translated."
+    "PA52-IA1 upper, Locus IIII Question I, Ambrose On the Faith Book2 Chapter4 beginning Unde illud quod lectum est Dominum maiestatis crucifixum esse, remains untranslated. QuestionI first38 extracts37 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
