@@ -8,9 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
+- Latest verified bulk push: **2481683**, 2026-12-09 ~15:45+03;17 accumulated commits pushed from00b2383. Later tranches remain local until the next batch.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; first8 QuestionII extracts through Ambrose Sermon55 on PA60-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA60-IA1 middle, QuestionII, Cyril On John Book8 Chapter17, Sicut Moyses exaltavit serpentem.** QuestionI complete:106 extracts105 margins. QuestionII first8 extracts8 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and all106 QuestionI extracts through its conclusion on PA59-IA1; first13 QuestionII extracts through Bernard Sentences Triplici morbo on PA61. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA61 bottom, QuestionII, Bernard In the Same Place, Sedebas o homo in tenebris.** QuestionI complete:106 extracts105 margins. QuestionII first13 extracts13 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -286,3 +287,7 @@ Final7 extracts7 margins translated: Homily8; Creed; Trinity5 and3; Right Faith;
 ## Tranche T52 — 2026-12-09
 
 QuestionII heading and first8 extracts8 margins translated through Ambrose Cross Sermon55. PA59-IA1 bottom PA60 and PA60-IA1 upper scans/OCR compared; enlarged crop confirms Origen lavacrum. Lactantius4.26 parallel located against printed25; Maximus transmitted homily parallel located for Ambrose55 but definitive attribution open. Basil negative swallowing clause and historical Origen/Ambrose references disclosed as unresolved. KJV John3:14 checked. Next Cyril On John8.17 untranslated. Last bulk push00b2383; accumulated commits ready for bulk push.
+
+## Tranche T53 — 2026-12-09
+
+Next5 extracts5 margins translated: Cyril John8.17 twice including fifteen figures; Bernard Epiphany1; Knights11; Sentences Triplici. QII13/13 total. PA60-IA1 and PA61 enlarged scan/OCR compared; biblical narratives checked. Bernard Epiphany1 and Knights11.22 Latin parallels located; Musculus added filium and shortened Knights sentence retained and disclosed. Cyril exact location and Bernard Sentences section remain open. Next Sedebas untranslated. Bulk push2481683 confirmed before this tranche;17 accumulated commits reached GitHub.

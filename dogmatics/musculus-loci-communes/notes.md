@@ -1,6 +1,6 @@
 # Current state — 2026-12-09
 
-See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches all of Locus III, Locus IIII’s outline and Scripture catena, and Question I in full (106 extracts/105 margins) and Question II’s first8 extracts/8 margins; resume at Cyril On John8.17 on PA60-IA1. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
+See [HANDOFF.md](HANDOFF.md) for the authoritative resume point, source inventory, corrections, and outstanding work. Volume I translation now reaches all of Locus III, Locus IIII’s outline and Scripture catena, and Question I in full (106 extracts/105 margins) and Question II’s first13 extracts/13 margins; resume at Bernard Sedebas on PA61. Latest verified bulk push:2481683 (2026-12-09); subsequent tranches local. Keep local tranche commits; batch GitHub pushes only after several hours of work, per the editor’s latest instruction. All 554 listed images acquired; physical completeness remains unverified. Andreae is finished at ee67c7c and is out of scope. The older notes below are historical and superseded where they conflict.
 
 # Andreas Musculus — Loci communes theologici
 

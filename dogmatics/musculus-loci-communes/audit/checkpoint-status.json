@@ -1,7 +1,7 @@
 {
-  "master_sha256": "8c9c58b0dc5b118a0d5d482fe420673d14dd7be344ce0218bc4916a18e995800",
-  "word_count_including_notes_and_anchors": 97070,
-  "footnote_definitions": 413,
+  "master_sha256": "cecccaff21e62d7a8efc0005d0dfb34426ede4a0a98b6788a1f2086c018467ea",
+  "word_count_including_notes_and_anchors": 98339,
+  "footnote_definitions": 418,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA60-IA1 middle, Locus IIII Question II, Cyril On John Book8 Chapter17 beginning Sicut Moyses exaltavit serpentem, remains untranslated. QuestionII first8 extracts8 margins translated; QuestionI complete106/105."
+    "PA61 bottom, Locus IIII Question II, Bernard In the Same Place beginning Sedebas o homo in tenebris, remains untranslated. QuestionII first13 extracts13 margins translated; QuestionI complete106/105."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

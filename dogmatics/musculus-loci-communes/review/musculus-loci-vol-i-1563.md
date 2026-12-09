@@ -4356,7 +4356,67 @@ the reality benefits them? Therefore the serpent is crucified first. Quite right
 
 Therefore, having the Lord Jesus, who freed us by his passion, let us always look upon him, and in his sign let us hope for medicine for our wounds.[^iv-q2-ambrose-cross55]
 
-<!-- RESUME: PA60-IA1 middle, Locus IIII Question II, Cyril On John Book8 Chapter17 beginning Sicut Moyses exaltavit serpentem, remains untranslated. QuestionII first8 extracts8 margins translated; QuestionI complete106/105. -->
+### Cyril, On John, Book 8, Chapter 17
+
+*Margin: A beautiful explanation of the lifting up of the serpent.*
+
+“As Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up.” But since through this lifting up on the cross the prince of the world was cast out, it is evident to all that through the banner of the cross Christ defeated the demonic hosts, so that, just as through wood the ancient serpent had conquered the first Adam, whence death passed to all, so through wood the same serpent should be conquered by the second Adam, whence all life and grace flowed to us. Hence it came about that the sinner was caught in his own snare and pierced, as they say, with his own weapons.[^iv-q2-cyril-john8-17a]
+
+### In the Same Place
+
+*Margin: Christ’s cross was prefigured by many figures.*
+
+Indeed, the cross itself is the sling with which David laid Goliath low upon the ground, dreadful in his arms and fearsome to behold.
+
+It is the sign Tau marked upon the foreheads of the men who groaned, by which, being protected, they were rescued from destruction, while all the others were killed.
+
+It is, I say, the sign with which the angel of the Lord marked the servants of God upon their foreheads, so that ruin or destruction should not be brought upon them.
+
+The woman of Zarephath, gathering two pieces of wood, received the prophet into her house, and for some time lived without diminution of her oil and flour. The mind marked with the cross is plentifully fed with heavenly nourishment and the grace of the Holy Spirit.
+
+Elisha, by casting in wood, brought the iron sunk to the bottom of the water up to the surface, floating. The holy cross has raised us to the stars, who had been pressed down to the depths of the abyss.
+
+For this is the tree of life which Scripture records as planted in the midst of paradise, because from it life-giving and vital medicine has come to us.
+
+This is Noah’s ark, through which we are saved from the flood of the overflowing water of vices and preserved unharmed.
+
+This is Jacob’s ladder, stretched from earth into heaven, upon which the Lord leaned, through which it is granted to us to ascend to the heavenly kingdoms.
+
+It was signified by the wood which Isaac carried upon his shoulders when he was to be sacrificed as a burnt offering. For the cross borne upon Christ’s shoulders carried upon itself the ransom of the whole world.
+
+<!-- source: BNBBAAAAcAAJ, PA61; extract continues -->
+
+This is depicted in figure by the doorposts and lintels of the Israelites’ houses, which, smeared with the lamb’s blood, kept the destroyer of the Egyptians’ firstborn from entering.
+
+This is Moses’ rod, which, striking the Red Sea, divided the waters and, after God’s people had been brought across, drowned the king of Egypt with all his cavalry.
+
+This same rod, striking the rock twice, brought forth water in a copious stream.
+
+It is likewise the wood which, cast into the river Marah, changed the bitterness of the water into sweetness. Moses, representing its figure and form with outstretched hands, defeated proud Amalek, who was stirring up battle and leading an army against God’s people, by making prayer to God.
+
+Finally, it is that wood upon which the bronze serpent was suspended in the wilderness and restored health from the serpents’ bite to all who looked upon it. For whoever turns the eyes of his mind to Christ crucified will immediately be healed of every wound of sin.
+
+Finally, through the cross itself salvation was restored to the human race, and our redemption and reconciliation were accomplished. Through it medicine was brought for our pain, and strength and might were given to man, so that, covered with this breastplate and helmet, he might fearlessly enter the contest with the enemy whom our Lord, by the benefit of the saving cross, cast out, utterly defeated, and thoroughly crushed.[^iv-q2-cyril-john8-17b]
+
+### Bernard, Sermon 1 on the Epiphany
+
+*Margin: Christ, a sack of mercy sent by the Father, to be cut open in the passion.*
+
+Behold, God the Father sent his Son to earth as a sack full of his mercy—a sack, I say, to be cut open in the passion, so that our ransom, which lies hidden within it, might be poured out.[^iv-q2-bernard-epiphany1]
+
+### Bernard, Sermon to the Knights of the Temple, Chapter 11
+
+*Margin: Confidence concerning the free forgiveness of sins is to be drawn from the Son’s passion.*
+
+Now who could doubt his willingness? For he who both put on our flesh and underwent death—do you think he will deny us his righteousness? Will he who willingly became incarnate, willingly suffered, willingly was crucified, withhold only righteousness from us? Therefore, what his divinity establishes that he was able to do, his humanity has made known that he was also willing to do. But whence, again, are we confident that he took away death? From this plainly: that he himself, who did not deserve it, endured it. For on what grounds would that be demanded of us again which he has already paid for us, and restored life? For thus, when death has died, life returns, just as, when sin has been taken away, righteousness returns.[^iv-q2-bernard-temple11]
+
+### Bernard, In the Sentences
+
+*Margin: The human race, suffering a threefold disease, has been restored by a threefold remedy.*
+
+The human race suffers from a threefold disease, in its beginning, middle and end, that is, in birth, life and death. Birth is unclean; life, perverse; death, perilous. Christ came and against this threefold disease brought a threefold remedy. For he was born, lived and died; and his birth cleansed ours, his death destroyed ours, and his life instructed ours.[^iv-q2-bernard-sentences1]
+
+<!-- RESUME: PA61 bottom, Locus IIII Question II, Bernard In the Same Place beginning Sedebas o homo in tenebris, remains untranslated. QuestionII first13 extracts13 margins translated; QuestionI complete106/105. -->
 
 
 
@@ -5219,3 +5279,13 @@ Therefore, having the Lord Jesus, who freed us by his passion, let us always loo
 [^iv-q2-ambrose-easter4]: PA60. Printed work-title and Chapter4 retained; exact independent location and attribution remain unverified. The temporal contrast between becoming what we are for a time and our living for ever is preserved in both sentences.
 
 [^iv-q2-ambrose-cross55]: PA60–PA60-IA1. Historical Ambrose/Sermon55 heading retained. A Latin parallel occurs in the collection transmitted under Maximus of Turin, [Homilies](https://documentacatholicaomnia.eu/02m/0370-0470%2C_Maximus_Taurinensis_Episcopus%2C_Homiliae_In_Quatuor_Classes_Distributae%2C_MLT.pdf), around PDF page60; definitive authorship and numbering remain to be resolved. John3:14 checked against the local KJV, with the initial conjunction absent in the Latin likewise omitted. The two crosses, the punishment of the serpent and its poisons, and the closing exhortation are retained in full.
+
+[^iv-q2-cyril-john8-17a]: PA60-IA1. The historical Book8, Chapter17 heading is retained; its independent location and the transmission of the following typological compilation remain unverified. John3:14 and12:31 checked against the local KJV. The first/second Adam comparison and “the sinner” caught by his own weapons are the extract’s exposition; no additional biblical wording is supplied.
+
+[^iv-q2-cyril-john8-17b]: PA60-IA1–PA61. All fifteen typological examples and the concluding application are retained, including two distinct forehead-marking passages and the separate rod miracles. Biblical narratives checked against the local KJV include 1Samuel17:49; Ezekiel9:4–6; Revelation7:3; 1Kings17:12,16; 2Kings6:6; Genesis2:9,22:6,28:12–13; Exodus12:23,14:21,28,15:25,17:11; Numbers20:11,21:9. “Tau” is the Latin-tradition designation of the mark in Ezekiel; the KJV says “a mark.” “Upon which the Lord leaned” and “river Marah” preserve the source’s wording rather than changing it to the KJV’s formulations. The exegetical identifications are retained as the historical author’s, not presented as direct biblical quotations. Exact independent patristic location remains open.
+
+[^iv-q2-bernard-epiphany1]: PA61. Parallel located in [Bernard, Epiphany Sermon1](https://ancientlibrary.net/bernard-of-clairvaux-sermones-in-epiphania-domini/). Musculus explicitly inserts *filium*, “his Son,” where the consulted parallel says that the Father sent a sack to earth. This source wording is retained. The excerpt ends at *pretium nostrum*; the parallel’s further description of the small but full sack is not added.
+
+[^iv-q2-bernard-temple11]: PA61. Parallel located in [To the Knights of the Temple11.22](https://www.deltacomweb.it/templari/bernardus-claraevallensis.de-laude-novae-militiae.pdf). After *iam solvit*, Musculus joins directly to *et reddidit vitam*, omitting an intervening sentence present in the parallel about giving righteousness and paying the debt of death. The awkward resulting question is preserved rather than silently filled from the other text. The excerpt also ends before the parallel’s further sentence on the imputation of Christ’s righteousness.
+
+[^iv-q2-bernard-sentences1]: PA61. Printed general reference *In Senten.* retained; exact collection and section remain unverified. Both sequences—birth/life/death and birth/death/life—are preserved in their printed order; the closing verbs are cleansing, destroying and instructing respectively.
