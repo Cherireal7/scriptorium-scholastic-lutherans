@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first14 QuestionI extracts through Hilary Trinity10 on PA48-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA48-IA1 lower, Locus IIII Question I, Hilary On the Trinity Book10, next IBIDEM beginning “Unus quoque nobis Iesus Christus sit,” continuing onto PA49.** QuestionI first14 extracts13 margins complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first18 QuestionI extracts through Epiphanius Heresy69 on PA49-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA49-IA1 upper, Locus IIII Question I, Epiphanius Heresy69, next IBIDEM beginning “Deus meus Deus meus ut quid dereliquisti me.”** QuestionI first18 extracts17 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -214,3 +214,7 @@ LocusIIII QuestionI heading and first7 extracts7 margins complete through Hilary
 ## Tranche T34 — 2026-12-09
 
 QuestionI next7 extracts6 margins complete, Hilary Unity through Trinity10 Anne dividit Christum; QI14 extracts13 margins total. PA48 and PA48-IA1 enlarged scans compared with deficient OCR; opening carried from PA47-IA1. Latin parallels located in Trinity9.7,3.10–11/15,5.18,6.52,10.63–65. Consequential redimeret/retineret, aram/arcam, confunduntur/confundimur, ex nobis/ex vobis differences retained and disclosed. Next Unus quoque extract untranslated. Local checkpoint; GitHub remains batched.
+
+## Tranche T35 — 2026-12-09
+
+QuestionI next4 extracts4 margins complete: Hilary Trinity10 Unus quoque and first3 Epiphanius extracts, PA48-IA1 lower through PA49-IA1 upper; QI18 extracts17 margins total. Enlarged PA49 and PA49-IA1 compared with deficient OCR; opening read on PA48-IA1. Hilary10.65–67 and Greek Panarion24.9/69.24/69.42 parallels located. Biblical excerpt boundaries checked against local KJV; Musculus variants retained. Epiphanius prius clause remains explicitly unresolved. Next Deus meus extract untranslated. Prepare one bulk push of accumulated local checkpoints after checks, rather than individual tranche pushes.

@@ -3614,7 +3614,41 @@ For he who dies and he who reigns are not different; nor is he who commends his 
 
 Or does he divide Christ, so that the Lord of majesty is one and Jesus crucified another? But he contradicts this most foolish and most impious opinion, saying: “For I determined not to know any thing among you, save Christ Jesus, and him crucified.” The Apostle knows nothing else, nor does he determine to know anything else.[^iv-q1-hilary-trinity10b]
 
-<!-- RESUME: PA48-IA1 lower, Locus IIII Question I, Hilary On the Trinity Book10 next IBIDEM beginning Unus quoque nobis Iesus Christus sit, continues onto PA49; remains untranslated. QuestionI first14 extracts13 margins translated. -->
+### In the Same Place
+
+*Margin: One Jesus Christ, the Son of God and the son of man, etc.*
+
+Let Jesus Christ also be one for us: both the Son of God and the son of man, both God the Word and man in the flesh, both having suffered and died and been buried, and rising again, and received into heaven, and sitting at the right hand of God; having in his one and same self, through dispensation and nature, in the form of God and in the form of a servant, no partition of himself in that he is man, and no division in that he is God.
+
+Therefore the Apostle, strengthening the faith of our incautious and ignorant opinion,
+
+<!-- source: BNBBAAAAcAAJ, PA49; extract continues -->
+
+spoke thus of the mystery of this confession: “For though he was crucified through weakness, yet he liveth by the power of God.” For, proclaiming the son of man as the Son of God, who, although he was man by dispensation, nevertheless remained God by nature, he says that the same one was crucified through weakness who lived by the power of God: so that, since weakness was in the form of a servant and nature remained from the form of God, and he who was in the form of God had assumed the form of a servant, it might not be doubtful in what mystery he both suffered and lived. Thus, since in the same one there was both weakness for suffering and the power of God for life, he who both suffered and lived was not another, or divided from himself. The only-begotten God indeed suffered the things which men can suffer. But let us use the Apostle’s faith and saying.[^iv-q1-hilary-trinity10c]
+
+### Epiphanius, Against Heresies, Book 1, Volume 2, Heresy 24
+
+*Margin: That the Lord of glory was crucified is proved by testimony from Moses.*
+
+Thus Moses also foretold, saying: “Ye shall see our life hanging before you on a tree.” But our life is not Simon of Cyrene, but our Lord, who suffered to dissolve our sufferings, and died the death of the flesh to break the sting of death, and descended into the lower regions to shatter the adamantine bars. What did he do there? He led out the captivity of souls and emptied hell.[^iv-q1-epiphanius24]
+
+### In the Same Place, Book 2, Volume 2, Heresy 69
+
+*Margin: The impassible Son of God received a passible body, in which he consented to suffer.*
+
+And as for Christ’s having suffered, he did suffer, but he was not changed in nature; rather, his divinity remained in its freedom from suffering. Therefore, since he had willed of his own good will to suffer for the human race, seeing that the divinity could not suffer, being in itself free from suffering, he received our passible body, since he was wisdom, so that in it he might consent to suffer and take upon himself our sufferings, the divinity coexisting in the flesh. For the divinity does not suffer. For how could he who said, “I am the life,” die? But God remains free from suffering. Yet he suffers with the flesh, so that the suffering is referred to the divinity, although the divinity does not suffer: that our salvation may be in God, but the suffering in the flesh; that we may not have a passible God, but one free from suffering, referring the suffering to himself according to will and not according to necessity.[^iv-q1-epiphanius69a]
+
+### In the Same Place
+
+*Margin: In the passion the divinity must in no way be separated from the humanity.*
+
+For from his saying, “This Jesus, whom ye have crucified,” it is manifest that he speaks of the flesh which they crucified; for they crucified the flesh. And therefore the Lord says in the Gospel: “But now ye seek to kill me, a man that hath told you the truth, which I have heard of my Father,” yet without separating the divinity from the humanity. For the divinity was not outside the humanity when he was about to suffer, nor was the advent in the flesh abandoned by the Word in suffering; yet neither did the Word, free from suffering, suffer, being previously in the suffering flesh. For there is one true name in both, both in the divinity and in the humanity. For Christ is the incarnation of the Word himself; and Christ is in that very advent in the flesh. But the suffering itself is in the flesh, as Peter said, “Christ hath suffered for us in the flesh,” to show
+
+<!-- source: BNBBAAAAcAAJ, PA49-IA1; extract continues -->
+
+the divinity’s freedom from suffering. And again: “Dead in the flesh, but quickened by the Spirit.” Therefore, “This Jesus, whom ye have crucified,” lest the holy dispensation in the flesh should be abandoned by the impassible and uncreated Word, but that it should be united above with the uncreated Word. Therefore God made both Lord and Christ that which was conceived of Mary and united with the divinity.[^iv-q1-epiphanius69b]
+
+<!-- RESUME: PA49-IA1 upper, Locus IIII Question I, Epiphanius Heresy69 next IBIDEM beginning Deus meus Deus meus ut quid dereliquisti me, remains untranslated. QuestionI first18 extracts17 margins translated. -->
 
 
 
@@ -4270,3 +4304,12 @@ Or does he divide Christ, so that the Lord of majesty is one and Jesus crucified
 [^iv-q1-hilary-trinity10]: PA48-IA1. Located in [On the Trinity10.63–64](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/10). The quotation corresponds to 1Corinthians1:23–24. Its repeated “Jesus” and “Gentiles” follow the printed Latin rather than silently substituting the KJV’s shorter “Christ” and first “Greeks.” The question echoes 1Corinthians1:13. Musculus’s selection ends at the question; intervening material in Hilary is not part of this printed extract.
 
 [^iv-q1-hilary-trinity10b]: PA48-IA1. Located in On the Trinity10.64–65 at the preceding link. The independently headed extract has no accompanying marginal note. The opening “he” refers to the Apostle. The 1Corinthians2:2 quotation retains the printed order “Christ Jesus,” with the remaining English following the KJV. The final two clauses both remain; no continuation from Hilary’s fuller text is supplied.
+
+
+[^iv-q1-hilary-trinity10c]: PA48-IA1–PA49. Located in [Hilary, On the Trinity10.65–67](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/10). The opening *habens* construction is elliptical; the translation preserves its sequence of nature, dispensation and forms. Musculus prints *firmans*, “strengthening,” against the parallel *formans*, “forming.” The biblical sentence is 2Corinthians13:4, first sentence only, checked against the KJV. The final invitation to use the Apostle’s saying is the actual end of this printed extract; Hilary’s ensuing quotation is not supplied.
+
+[^iv-q1-epiphanius24]: PA49. Located in [Epiphanius, Panarion24.9, Greek text](https://patrologia-lib.ru/patrolog/epiphan/panarion.htm). The reference to Moses adapts Deuteronomy28:66; the KJV does not contain the tree wording. Musculus prints “our life,” whereas the Greek quotation has “your life”; his Latin is retained. Simon of Cyrene belongs to the refutation of Basilides’s substitution account. Exact historical Latin intermediary remains uncollated.
+
+[^iv-q1-epiphanius69a]: PA49. Located in Panarion69.24 in the Greek text linked above. The explicit “suffers with the flesh” is retained together with the assertions of divine impassibility. They form one argument in the source, not alternatives from which the translator may select. “I am the life” is the short clause from John14:6. Exact historical Latin intermediary remains uncollated.
+
+[^iv-q1-epiphanius69b]: PA49–PA49-IA1. Located in Panarion69.42 in the Greek text linked above. The printed *prius in carne patiente existens*, “being previously in the suffering flesh,” has difficult temporal syntax. The Greek parallel itself presents a textually difficult clause with an editorially supplied exception; no exception or reordered negation is silently imported here. The reading remains unresolved pending Latin-edition collation. The biblical passages are Acts2:36, John8:40, 1Peter4:1 and3:18. Musculus’s “my Father” differs from the KJV’s “God”; “dead” follows printed *mortuus* rather than the KJV’s “being put to death.” The excerpt boundaries and the suspended “This Jesus” clause are retained.
