@@ -3510,7 +3510,63 @@ IIII. Oracles of the Sibyls and Apollo concerning Christ’s passion and birth.
 
 **1 Peter 4.** “Forasmuch then as Christ hath suffered for us in the flesh,” and so forth.[^iv-catena-nt]
 
-<!-- RESUME: PA47, Locus IIII Question I heading Quaenam est facta adoranda minimeque ratione perscrutanda, remains untranslated. LocusIIII outline4 items and complete Scripture catena43 units (42 labelled plus1 unlabelled Jeremiah extract) translated. -->
+<!-- source: BNBBAAAAcAAJ, PA47 -->
+
+## Question I. What Is the Communication of the Attributes of Christ’s Natures in His Death and Passion, Which Is to Be Adored and by No Means Searched Out by Reason, according to Which the Son of God Is Truly Said to Have Suffered and Died in the Flesh Assumed, while Remaining Impassible and Immortal in the Divinity Which He Shares with God the Father?
+
+Against the ancient and new Nestorians, who say that not God, but the man Jesus, suffered and died, not without the greatest blasphemy and diminution of the greatness of redemption and of the price of the blood of the Son of God.
+
+**Answer.**
+
+### Tertullian, On the Flesh of Christ
+
+*Margin: God was truly crucified and died.*
+
+But now answer here, murderer of truth: was not God truly crucified? Was he not truly dead and truly crucified? Was he not truly raised? So that, namely, he truly died: falsely did Paul determine to know among us the whole crucified one; falsely did he press upon us his burial; falsely did he inculcate his resurrection. Therefore our faith also is false, and the whole of what we hope from Christ is a phantom. Most wicked of men, you who excuse the slayers of God! For Christ suffered nothing from them if he truly suffered nothing. Spare the sole hope of the whole world, you who destroy the necessary honour of faith. Whatever is unworthy of God is profitable to me. I am saved if I am not ashamed of my Lord.[^iv-q1-tertullian1]
+
+### In the Same Place
+
+*Margin: God truly suffered and died in the flesh.*
+
+The Son of God was born: I am not ashamed, because it is shameful. And the Son of God died: it is altogether credible, because it is unfitting. And, having been buried, he rose again: it is certain, because it is impossible. But how will these things have been true in him, if he himself was not true, if he did not truly have in himself that which could be crucified, which could die, which could be buried and raised again? Namely, this flesh, suffused with blood, supported by bones, interwoven with veins, entwined with veins, which knows birth and death: human, without doubt, as born of man.[^iv-q1-tertullian2]
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 20
+
+*Margin: Christ did not descend impassibly into Jesus.*
+
+Christ did not descend impassibly into Jesus; but Jesus himself, since he was Christ, suffered for us, he who lay down and rose again, who descended and ascended, the Son of God made son of man.[^iv-q1-irenaeus1]
+
+### In the Same Place
+
+For our Lord alone is truly master, and good, and truly
+
+<!-- source: BNBBAAAAcAAJ, PA47-IA1; extract continues -->
+
+the Son of God, and the suffering Word of God the Father, made son of man.
+
+*Margin: In the redemption of the human race it was necessary for Christ’s two natures to be inseparably united to one another.*
+
+For he wrestled and conquered, for he was man contending for the fathers and paying for disobedience through obedience; for he bound the strong one and loosed the weak, and bestowed salvation upon his own handiwork, destroying sin. For he is a most pious and merciful Lord, loving the human race. Therefore, as we said before, he made man cleave to him and united him. For if man had not conquered man’s enemy, the enemy would not have been justly conquered. Again, unless God had bestowed salvation, we would not possess it securely; and unless man had been joined to our God, he could not have become a partaker of incorruptibility. For the mediator between God and men had, through his familiarity with both, to bring both back into friendship and concord, and to bring it about that God should assume man and man should give himself to God. For how could we have become partakers of his adoption as sons, unless through the Son we had received from him that communion which is with him, unless his Word, made flesh, had entered into communion with us?[^iv-q1-irenaeus2]
+
+### Origen, On Matthew, Homily 35
+
+*Margin: How sorrow applies to Christ.*
+
+Therefore he did indeed begin to be sorrowful according to the human nature, which is subject to such passions, but not according to the divine power, which is far removed from a passion of this kind. And we say these things of Jesus, lest you suppose, as certain heresies do, that he was a man.[^iv-q1-origen35]
+
+### Hilary, On Psalm 53
+
+*Margin: How the Son of God received suffering in his flesh.*
+
+But as to our frequently, indeed always, proclaiming the only-begotten Son of God as condemned both to the cross and to death—him who, in the birth which he has from the eternal Father, is natural and eternal—he must be understood to have been subjected to suffering, not from a necessity of nature, but rather from the mystery of human salvation, and to have willed to be subjected to suffering rather than to have been compelled. And although that suffering was not of such a condition and kind as to assail the immutable nature of God with any force of injurious disturbance, yet it was voluntarily assumed, indeed fulfilling the penal office itself, but not injuring the sufferer by the sensation of punishment. Not that it lacked a nature capable of injuring, according to the quality of the suffering itself, but because the nature of divinity does not feel pain. God therefore suffered because he voluntarily subjected himself to suffering; but, receiving the natural powers of sufferings incongruous with himself, by which pain must necessarily be inflicted upon those who suffer, he nevertheless did not fall away from the power of his own nature so as to feel pain.[^iv-q1-hilary53]
+
+### In the Same Place
+
+*Margin: How the Son of God received the pains of death.*
+
+But although our infirmity was assumed by the only-begotten God, yet his nature did not so forget its divinity that he did not pass through all these infirm things with the dignity of his majesty preserved; while he endured all the things belonging to our death and fear in such a way that these fell upon him rather than inhered in him, since the infirmity is ours rather than natural in God.[^iv-q1-hilary53b]
+
+<!-- RESUME: PA47-IA1 bottom, Locus IIII Question I, Hilary Book on the Unity of the Father and Son beginning Nam tametsi in partu et passione et morte, remains untranslated. QuestionI first7 extracts7 margins translated. -->
 
 
 
@@ -4136,3 +4192,18 @@ IIII. Oracles of the Sibyls and Apollo concerning Christ’s passion and birth.
 [^iv-catena-matthew]: PA46-IA1. The source labels the Jonas passage Matthew13; it is Matthew12:40. Printed label retained with the discrepancy disclosed; KJV wording used for the quotation. Matthew16 remains a reference-only notice.
 
 [^iv-catena-nt]: PA46-IA1–PA47. John2:18–19 begins within verse18; John3:14–15, Luke24:25–26, 2Corinthians13:4a, Galatians1:4a, Hebrews5:7 opening, Hebrews9:28, and 1Peter1:18;2:21;3:18;4:1 were checked against the repository KJV. Quotation boundaries and abbreviated endings are preserved. Hebrews9:28 follows the printed “again” rather than importing KJV’s “the second time”; the reference-only entries to John18–19 and Hebrews2/10 remain intact.
+
+
+[^iv-q1-tertullian1]: PA47. Located in On the Flesh of Christ5; compare the [Latin edition edited by Ernest Evans](https://roger-pearse.com/tertullian/articles/evans_carn/evans_carn_03latin.htm). Musculus prints a repeated crucifixion question, *Ut vere scilicet mortuus*, and *totum crucifixum*. These yield an awkward sequence retained here; the parallel instead has *ut vere scilicet crucifixus* and *tantum Iesum crucifixum*. The “whole crucified one” reading is therefore a disclosed printed variant, not a confident reconstruction of Tertullian’s original. The repeated “falsely” argument is rhetorical and conditional upon the opponent’s denial; it is not the author’s denial of the resurrection. Exact early intermediary remains unresolved.
+
+[^iv-q1-tertullian2]: PA47. The second separate extract is also from On the Flesh of Christ5. The opening birth/death/resurrection sequence is preserved without replacing it by the familiar later slogan “I believe because it is absurd,” which is not printed here. The scan repeats *venis* in two consecutive clauses; the parallel Latin distinguishes nerves and veins. The repetition is retained rather than silently corrected. *Ineptum* is rendered “unfitting.”
+
+[^iv-q1-irenaeus1]: PA47. The source labels Against Valentinus3.20; the parallel is [Irenaeus, Against Heresies3.18.3](https://www.newadvent.org/fathers/0103318.htm). Historical heading and numbering are retained. The source’s *discubuit* is translated “lay down”; the parallel specifies lying in the tomb. “Impassibly” follows the printed *impassibilis* construction without importing the surrounding Valentinian argument.
+
+[^iv-q1-irenaeus2]: PA47–PA47-IA1. Located in Against Heresies3.18.6–7 at the preceding link. The complete selection and the margin on the second page are retained. *Patiens* is rendered “suffering” in this context; it also carries the sense of endurance. Musculus’s *ut Deus assumeret hominem* is retained as God’s assumption of man, rather than replaced with the different wording of the English parallel. The printed excerpt stops before the fuller work’s next sentence.
+
+[^iv-q1-origen35]: PA47-IA1. The historical Homily35 reference is retained. The final clause prints simply *hominem eum fuisse*, “that he was a man”; the likely intended rejection of his being merely human is not silently supplied in the text. Exact homily identification and Latin collation remain open.
+
+[^iv-q1-hilary53]: PA47-IA1. The passage is identifiable in Hilary’s exposition of Psalm53; a Latin edition search located the same extended argument. Musculus’s *incongruentium*, rendered “incongruous,” differs from the parallel’s *ingruentium*, “assailing”; direct edition collation remains pending. The claims about penal office, sensation and divine impassibility are retained in full, without harmonizing them to an editorial account of Hilary’s theology. The opening *naturalis et aeternus sit* is likewise retained as printed.
+
+[^iv-q1-hilary53b]: PA47-IA1. The separately headed continuation preserves the contrast between things falling upon Christ and inhering in him, and between our infirmity and what is natural in God. The nature is the subject of “did not forget its divinity”; this has not been reversed into a passive statement. Exact external section collation remains open.

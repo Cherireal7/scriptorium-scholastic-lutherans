@@ -9,8 +9,8 @@
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline and complete Scripture catena through PA47. Repeated excerpts, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA47, Locus IIII Question I heading “Quaenam est facta adoranda minimeque ratione perscrutanda.”** LocusIIII outline4 items and Scripture catena43 units (42 labelled entries plus1 unlabelled Jeremiah quotation) complete. Continue without approval prompts.
+- Latest translation: all preliminary matter PP1–PP8; complete Loci I–III, including Locus III outline, Scripture catena and all six questions through PA45-IA1; LocusIIII outline, complete Scripture catena and first7 QuestionI extracts through Hilary Psalm53 on PA47-IA1. Repeated excerpts, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA47-IA1 bottom, Locus IIII Question I, Hilary Book on the Unity of the Father and Son, “Nam tametsi in partu et passione et morte.”** QuestionI first7 extracts7 margins complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -206,3 +206,7 @@ LocusIII completed, with the final10 QuestionVI extracts and10 margins (Question
 ## Tranche T32 — 2026-12-09
 
 LocusIIII title,4 outline items and entire Scripture catena complete (42 printed reference labels plus1 unlabelled Jeremiah11:19 quotation), PA46–PA47 upper. Enlarged images compared; raw OCR severely incomplete. Canonical quotations compared with local KJV; meaningful Vulgate differences retained and annotated. Printed Psalm19/65, Isaiah45 and Matthew13 reference anomalies disclosed. Wisdom2, Jeremiah11:19 and Daniel9:26 Vulgate parallels checked. Next QuestionI heading untranslated.
+
+## Tranche T33 — 2026-12-09
+
+LocusIIII QuestionI heading and first7 extracts7 margins complete through Hilary Psalm53 second extract. PA47 and PA47-IA1 enlarged scans compared directly. Tertullian Flesh5 Latin and Irenaeus Heresies3.18.3/6–7 parallels located; printed repetitions and significant variants disclosed. Origen final man clause and Hilary incongruentium remain flagged. Next Hilary Unity passage at PA47-IA1 bottom untranslated.

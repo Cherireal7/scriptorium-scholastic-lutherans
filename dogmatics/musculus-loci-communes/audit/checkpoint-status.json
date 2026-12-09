@@ -1,7 +1,7 @@
 {
-  "master_sha256": "55e53dd8daaf22c2d82912a96e8e79b7220550a0889fd1de558ff347fa50b87b",
-  "word_count_including_notes_and_anchors": 73202,
-  "footnote_definitions": 299,
+  "master_sha256": "ae8354f3456eaf0bd85e45c8c78eb856eff76478c719aa15204a1259befe9abe",
+  "word_count_including_notes_and_anchors": 74696,
+  "footnote_definitions": 306,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA47, Locus IIII Question I heading Quaenam est facta adoranda minimeque ratione perscrutanda, remains untranslated. LocusIIII outline4 items and complete Scripture catena43 units (42 labelled plus1 unlabelled Jeremiah extract) translated."
+    "PA47-IA1 bottom, Locus IIII Question I, Hilary Book on the Unity of the Father and Son beginning Nam tametsi in partu et passione et morte, remains untranslated. QuestionI first7 extracts7 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

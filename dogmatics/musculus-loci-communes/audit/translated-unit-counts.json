@@ -126,6 +126,13 @@
       "actual_extracts": 12,
       "expected_marginal_notes": 12,
       "actual_marginal_notes": 12
+    },
+    {
+      "unit": "LocusIIII-QI-first7-only",
+      "expected_extracts": 7,
+      "actual_extracts": 7,
+      "expected_marginal_notes": 7,
+      "actual_marginal_notes": 7
     }
   ]
 }
