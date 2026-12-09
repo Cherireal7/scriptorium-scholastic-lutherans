@@ -4759,7 +4759,95 @@ Let us listen most attentively to other Sibylline verses, which demonstrate Chri
 | And then, coming forth from the dead, he came into the light,
 | First he showed to those called back the beginning of resurrection.[^iv-q4-augustine16]
 
-<!-- RESUME: PA65-IA1, heading CHRISTI RESURRECTIO ET ASCENSIO remains untranslated; LocusIIII QuestionIIII complete8 extracts8 margins, including both language layers of seven quotations and final17-line Latin collection. -->
+# Locus V. Christ’s Resurrection and Ascension
+
+## Outline
+
+**I.** Explanation of the mystery of the resurrection and ascension of Christ, the Son of the living God.
+
+**II.** With what faith Christ’s resurrection is to be embraced.
+
+**III.** The fruit and significance of Christ’s resurrection and ascension.
+
+## Christ’s Resurrection and Ascension: Scripture Testimonies
+
+**Psalm 8.** For a little while thou hast made him lower than God; thou hast crowned him with so great glory and honour, etc.[^v-catena-ps8]
+
+**Psalm 15.** For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.[^v-catena-psalms]
+
+**Psalm 21.** I will declare thy name unto my brethren: in the midst of the congregation will I praise thee.
+
+**Psalm 24.** See the Psalm.
+
+**Psalm 110.** The LORD said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool. He shall drink of the brook in the way: therefore shall he lift up the head.
+
+**Psalm 118.** The right hand of the LORD is exalted: the right hand of the LORD doeth valiantly. I shall not die, but live, and declare the works of the LORD. The stone which the builders refused is become the head stone of the corner.
+
+**Psalm 68.** Thou hast ascended on high, thou hast led captivity captive: thou hast received gifts for men.
+
+**1 Samuel 17.** See the chapter.
+
+**Isaiah 11.** In that day the root of Jesse, which stands as a sign of the peoples, shall be sought by the Gentiles; and his sepulchre shall be glorious.[^v-catena-isaiah]
+
+**Isaiah 53.** If he lays down his soul for sin, he shall see a long-lived seed; and the will of the Lord shall be directed in his hand. Because his soul has laboured, he shall see and be satisfied.
+
+**Hosea 13.** I will be thy death, O death; I will be thy sting, O hell.[^v-catena-hosea]
+
+**Matthew 13.** An evil and adulterous generation seeketh after a sign; and there shall no sign be given to it, but the sign of the prophet Jonas.[^v-catena-matthew13]
+
+**Matthew 17.** Tell the vision to no man, until the Son of man be risen again from the dead.
+
+**Matthew 20.** Behold, we go up to Jerusalem; and the Son of man shall be betrayed unto the chief priests and unto the scribes, and they shall condemn him to death, And shall deliver him to the Gentiles to mock, and to scourge, and to crucify him: and the third day he shall rise again.
+
+**Matthew 28.** Fear not ye: for I know that ye seek Jesus, which was crucified. He is not here: for he is risen, as he said.
+
+**Mark 16.** So then after the Lord had spoken unto them, he was received up into heaven, and sat on the right hand of God.
+
+**John 2.** Destroy this temple, and in three days I will raise it up.
+
+**John 20.** See the chapter.
+
+**John 20.** Touch me not; for I am not yet ascended to my Father: but go and say: I ascend unto my Father, and your Father; and to my God, and your God.[^v-catena-john20]
+
+**Matthew 12.** For as Jonas was three days and three nights in the whale's belly; so shall the Son of man be three days and three nights in the heart of the earth.
+
+**Luke 24.** Thus it is written, and thus it behoved Christ to suffer, and to rise from the dead the third day.
+
+**Acts 1.** And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.
+
+**Acts 2.** Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain: Whom God hath raised up, having loosed the pains of death.
+
+**Acts 2.** This Jesus hath God raised up, whereof we all are witnesses.
+
+**Acts 3.** Ye killed the Prince of life, whom God hath raised from the dead.
+
+**Acts 4.** Whom ye crucified, whom God raised from the dead.
+
+**Acts 10.** Whom they slew and hanged on a tree: Him God raised up the third day, and shewed him openly; Not to all the people, but unto witnesses chosen before God, even to us, who did eat and drink with him after he rose from the dead.
+
+**Acts 13.** And when they had fulfilled all that was written of him, they took him down from the tree, and laid him in a sepulchre. But God raised him from the dead: And he was seen many days.
+
+**Romans 1.** Who was declared to be the Son of God with power, according to the spirit of sanctification, by his resurrection from the dead—Jesus Christ our Lord.[^v-catena-romans]
+
+**Romans 4.** Who was delivered for our sins, and was exalted for our justification.
+
+**Romans 6.** Knowing that Christ being raised from the dead dieth no more; death hath no more dominion over him.
+
+**1 Corinthians 15.** For I delivered unto you first of all that which I also received, how that Christ died for our sins according to the scriptures; And that he was buried, and that he rose again the third day according to the scriptures: And that he was seen of Cephas, then of the twelve: After that, he was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep. After that, he was seen of James; then of all the apostles. And last of all he was seen of me also, as of one born out of due time.
+
+**1 Thessalonians 1.** That ye might serve the living and true God; and wait for his Son from heaven, whom he raised from the dead, even Jesus, which delivered us from the wrath to come.
+
+**Ephesians 1.** When he raised him from the dead, and set him at his own right hand in the heavenly places, far above all principality, and power, and might, and dominion, and every name that is named, not only in this world, but also in that which is to come.
+
+**1 Peter 1.** Whereby a good conscience may answer before God, by the resurrection of Jesus Christ, who is at the right hand of God, having gone into heaven, angels and authorities and powers being made subject unto him.[^v-catena-peter]
+
+**Philippians 2.** Wherefore God also hath highly exalted him, and given him a name which is above every name: That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth; And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.
+
+**Hebrews 1.** See the chapter.
+
+**Hebrews 2.** See the chapter.[^v-catena-boundaries]
+
+<!-- RESUME: PA66 bottom, LocusV QuestionI heading Quaenam est mysterii resurrectionis et ascensionis Christi filii Dei viventis explicatio and Hilary Trinity10 beginning Fit caro verbum remain untranslated. LocusV outline3 and Scripture catena38 complete. -->
 
 
 
@@ -5706,3 +5794,21 @@ Let us listen most attentively to other Sibylline verses, which demonstrate Chri
 [^iv-q4-sibyl-resurrection]: PA65. Three Greek lines and four Latin lines are present: the Latin’s final statement about acquiring life has no corresponding Greek line here and is nevertheless retained. Parallel in Divine Institutes4.19; the exact Greek construction *apophthimenōn analysas* is difficult, and “released from the dead” is provisional, supported by the accompanying Latin *a mortuis egressus*. The Greek third-day wording is distinguished from Latin *triduum*, three days. No missing Greek verse has been invented.
 
 [^iv-q4-augustine16]: PA65. The whole seventeen-line Latin collection is retained despite its repetition of preceding quotations. The printed historical Augustine/Against the Jews16 reference has not yet been independently collated or its authorship settled. The scan prints *moralibus mentibus*, “moral minds,” rather than expected *mortalibus*; *mortis factum*, “the deed of death,” rather than earlier *fatum*; and the grammatically incomplete *trium dierum suscepto*, for which “[a span]” marks a provisional supplement. The source’s shifts between future and past tenses are preserved, including *venit* and *ostendit* in the final lines. These readings require further historical collation and are not silently normalized from the preceding Lactantius extracts. The source line break after *die* is retained. The bottom-page CHRISTI is a catchword for the following heading, not an additional independent paragraph.
+
+[^v-catena-ps8]: PA65-IA1. Psalm8:5 checked against the local KJV. Musculus prints *Deo*, “God,” rather than the KJV’s “angels”; his *tantâ* (“so great”) and *etc.* are also retained. *Paullulum … quo* is provisionally rendered temporally, “for a little while”; a degree sense, “a little lower,” is also possible. The source variant is not silently normalized to the KJV.
+
+[^v-catena-psalms]: PA65-IA1. Psalm15:10 corresponds to KJV16:10 and Psalm21:22 to KJV22:22. The source mixes Psalm-numbering conventions; its printed labels are retained. Psalm24 and 1Samuel17 are reference-only pointers, not omissions to be filled with whole chapters. The following extracts use Psalm110:1,7;118:16–17,22;68:18, checked against the local KJV and restricted to the printed boundaries.
+
+[^v-catena-isaiah]: PA65-IA1. Isaiah11:10 and53:10–11 checked against the local KJV. The source’s “sepulchre” differs from the KJV’s “rest”; its conditional laying down of the soul, long-lived seed, and direction of the Lord’s will also differ in expression. These source readings are retained rather than overwritten with a longer or differently worded KJV verse.
+
+[^v-catena-hosea]: PA65-IA1. Hosea13:14 checked. The printed Latin has death/sting/hell, against KJV plagues/destruction/grave. Only the two printed clauses are translated; neither the preceding ransom promise nor the following repentance clause is added.
+
+[^v-catena-matthew13]: PA65-IA1. The scan labels this Matthew13; the quotation corresponds to Matthew12:39. The historical label remains. Matthew17:9;20:18–19;28:5–6 and Mark16:19 were also checked against the local KJV; omitted introductory and concluding clauses are not restored.
+
+[^v-catena-john20]: PA65-IA1–PA66. John2:19 and20:17 checked against the local KJV. In John20 the source omits “unto my brethren”; that phrase has not been imported. The separate preceding “See the chapter” entry is retained. The quotation continues across the page break through the repeated Father/God pairs.
+
+[^v-catena-romans]: PA66. Romans1:4 and4:25 checked against the local KJV. The source has *spiritum sanctificationis*, “spirit of sanctification,” and expressly appends Jesus Christ our Lord to the former; it prints *exaltatus*, “exalted,” in the latter, against KJV “raised again.” These distinctions are retained.
+
+[^v-catena-peter]: PA66. The printed heading is 1Peter1, while the passage corresponds to 1Peter3:21–22. Its initial *Quo fit, ut bona conscientia respondeat apud Deum* is translated as printed; the preceding baptism clause is absent and is not supplied. The historical chapter label and source order of the ascension and right-hand clauses remain.
+
+[^v-catena-boundaries]: PA65-IA1–PA66. All38 entries, including five reference-only pointers, are retained in printed order. Remaining quotations checked against local KJV: Matthew12:40;Luke24:46;Acts1:9;2:23–24,32;3:15;4:10;10:39–41;13:29–31;Romans6:9;1Corinthians15:3–8;1Thessalonians1:9–10;Ephesians1:20–21;Philippians2:9–11. The two separate Acts2 entries and two John20 entries are not merged. Only the initial clause of Acts13:31 is present; the rest is not imported. Hebrews1 and2 remain reference-only pointers. Outline items I–III are complete.

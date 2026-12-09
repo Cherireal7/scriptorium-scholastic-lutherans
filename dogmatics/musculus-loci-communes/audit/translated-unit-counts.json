@@ -315,6 +315,13 @@
       "actual_extracts": 8,
       "expected_marginal_notes": 8,
       "actual_marginal_notes": 8
+    },
+    {
+      "unit": "LocusV-scripture-catena",
+      "expected_entries": 38,
+      "actual_entries": 38,
+      "expected_outline_items": 3,
+      "actual_outline_items": 3
     }
   ]
 }
