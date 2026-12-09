@@ -1,7 +1,7 @@
 {
-  "master_sha256": "66ca2661d28543a858a02ff4d805c65ee55cd294ac891e040db5b49de890e4c4",
-  "word_count_including_notes_and_anchors": 114413,
-  "footnote_definitions": 514,
+  "master_sha256": "2e73858803e5c831625fb5a6143769393d62d2e686a3099e0c3c36b2d49f808f",
+  "word_count_including_notes_and_anchors": 116025,
+  "footnote_definitions": 520,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA70 bottom, LocusVI QuestionII Cyril On John Book2 Chapter2 beginning Omnia enim a seipso absque alicuius doctrina remains untranslated; continues on PA70-IA1. QuestionII first11 extracts11 margins translated."
+    "PA71-IA1 top, LocusVI QuestionIII Cyprian Letters Book4 Letter7 beginning Quin imo spiritus sanctus non de mensura datur remains untranslated. QuestionII complete13 extracts13 margins; QuestionIII first3 extracts3 margins translated, with PA70-IA1/PA71 Basil textual discontinuity explicitly flagged."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

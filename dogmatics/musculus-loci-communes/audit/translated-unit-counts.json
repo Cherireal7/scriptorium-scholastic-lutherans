@@ -378,6 +378,20 @@
       "actual_extracts": 11,
       "expected_marginal_notes": 11,
       "actual_marginal_notes": 11
+    },
+    {
+      "unit": "LocusVI-QII",
+      "expected_extracts": 13,
+      "actual_extracts": 13,
+      "expected_marginal_notes": 13,
+      "actual_marginal_notes": 13
+    },
+    {
+      "unit": "LocusVI-QIII-first3-only",
+      "expected_extracts": 3,
+      "actual_extracts": 3,
+      "expected_marginal_notes": 3,
+      "actual_marginal_notes": 3
     }
   ]
 }

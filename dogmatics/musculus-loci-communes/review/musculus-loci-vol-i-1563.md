@@ -5225,7 +5225,49 @@ Christ received the Holy Spirit as man, and poured him forth as God. We, however
 
 On the fiftieth day after the Passover the law was given; and on the fiftieth day after the passion, which that Passover prefigured, the Holy Spirit, the promised Paraclete, was given.[^vi-q2-faustus15]
 
-<!-- RESUME: PA70 bottom, LocusVI QuestionII Cyril On John Book2 Chapter2 beginning Omnia enim a seipso absque alicuius doctrina remains untranslated; continues on PA70-IA1. QuestionII first11 extracts11 margins translated. -->
+### Cyril, On John, Book 2, Chapter 2
+
+*Margin: The Holy Spirit teaches unknown, future, and hidden things.*
+
+For God alone knows all things from himself, without anyone’s teaching. But every creature learns, not from itself, but from another’s instruction. And the Spirit, dwelling in holy men, supplies what nature cannot, and bestows his own good upon human nature; and thus illuminated, it knows future and hidden mysteries.[^vi-q2-cyril2]
+
+### The Same, Book 6, Chapter 10
+
+*Margin: Whether the Holy Spirit was also given before Christ’s glorification, and what difference there is between the earlier and later giving of the Spirit.*
+
+But perhaps you will object: How is it that before Christ’s glorification and exaltation to the Father’s right hand the Spirit was not given? Did not the prophets speak by inspiration of the Holy Spirit? Did not the Holy Spirit come upon the most holy Virgin Mary when she was about to conceive the Son of God? Was not John the Baptist filled with the Holy Spirit while still in his mother’s womb? Likewise, we read in the Gospel that his parents also were filled with the grace of the Holy Spirit, and indeed long before Christ’s glorification. Again, after the resurrection Jesus breathed upon his disciples, saying: “Receive ye the Holy Ghost.” Yet he had not yet ascended triumphantly into heaven.
+
+The Holy Spirit was indeed given to many before Christ was glorified, but not with that manifestation and bestowal with which he was given after the glorification. The present passage of Scripture is understood of this particular manner and mode. For never before had the Holy Spirit appeared in the form of fiery tongues; nor had he made those upon whom he descended skilled in all languages, or taught them all truth, or made them heralds of the Gospel throughout the whole world, fearless and strong against the persecutions of the wicked, as the Holy Spirit made the apostles after Christ’s ascension. It is therefore not the case that there had never before been a giving of the Holy Spirit; rather, there had never been such a giving as occurred after Christ’s ascension. And because of this new manner of giving the Spirit, he is said not to have been given before.[^vi-q2-cyril6]
+
+## Question III. What Is the Holy Spirit’s Working, Power, and Efficacy in the Saints, and How Great Is It?
+
+**Answer.**
+
+### Basil, Homily on Faith
+
+*Margin: An ample and elegant description of the Holy Spirit’s gifts and offices.*
+
+But just as giving heat is inseparable from fire, and shining from light, so sanctifying, giving life, goodness, and uprightness are inseparable from the Spirit. There, therefore, the Spirit stands, there in the blessed nature; he is not numbered with a multitude, but is beheld in the Trinity. He is proclaimed singly, not included in a multitude and company. For just as the Father is one and the Son one, so also the Holy Spirit is one. But the ministering spirits show us in each order a multitude difficult to number.
+
+Therefore do not seek among creatures that which is above creation; do not mingle him who sanctifies with those who are sanctified. This Spirit fills angels, fills archangels, sanctifies powers, and gives life to all things. He is distributed to all creation, and while different persons partake of him in different ways, he is not diminished at all by those who partake. For he bestows grace from himself upon all, yet is not consumed by being shared; rather, those who have received are filled, and he himself is by no means deficient. And just as [text discontinuous at the page boundary] … bestowing grace from himself [recipient unclear], he remains whole and undivided.[^vi-q3-basil-gap] He enlightens all to the understanding of God, inspires prophets, teaches lawgivers wisdom, perfects priests, makes kings strong, perfects the righteous, adorns the temperate, works gifts of healings, gives life to the dead, releases the bound, and adopts the estranged as sons.
+
+He works these things through birth from above. If he takes hold of a believing publican, he makes him an evangelist. If he is in a fisherman, he makes him a theologian. If he finds a persecutor repenting, he makes him an apostle of the Gentiles, a herald of the faith, a chosen vessel. Through him the weak become strong, the poor grow rich, and the unlearned in eloquence become wiser than the wise. Paul was weak, but through the Spirit’s presence the handkerchiefs from his body brought healing to those who received them. Peter himself also was marked by bodily weakness; but because of the indwelling grace of the Spirit, the shadow falling from his body drove away the diseases of the sick. Peter and John were poor, for they had neither silver nor gold; but they bestowed health far more excellent than all gold. For although that lame man had received gold from many, he was still a beggar; but when he received the benefit from Peter, he ceased to beg, leaping like a hart and praising God. John did not know the wisdom of the world, but through the Spirit’s power he spoke words which no wisdom can behold.[^vi-q3-basil-faith]
+
+This Spirit stands in heaven, fills the earth, is present everywhere, and is contained nowhere. He dwells whole in each person, and is whole with God. He does not administer gifts merely as a servant, but distributes benefits by his own power. For, he says, he divides to each severally as he wills. He is indeed sent in the manner of a steward and dispenser, but works by his own power and authority. Let us desire him to be present in our souls and never to leave us, in the grace of our Lord Jesus Christ, to whom be glory and dominion for ever and ever. Amen.
+
+### Basil, On the Holy Spirit
+
+*Margin: The Holy Spirit’s operations in men.*
+
+For just as the striking of the sun’s rays causes clouds to be illuminated and shine, putting on a golden appearance, so also the Holy Spirit, entering a man’s body, gives life, gives immortality, gives sanctification, and raises up what lies prostrate. That living being, moved with perpetual motion by the Holy Spirit, becomes holy. And the man in whom the Spirit dwells has the dignity of a prophet, an apostle, an angel of God, though before he was earth and ashes.[^vi-q3-basil-rays]
+
+### Basil, Book on the Holy Spirit, Chapter 15
+
+*Margin: How many good things are bestowed upon believers through the Holy Spirit.*
+
+Through the Holy Spirit comes restoration to paradise, ascent to the kingdom of heaven, return to the adoption of sons, confidence to call God thy Father, participation in Christ’s grace, being called a son of light, sharing in eternal glory, and, in sum, being in all fullness of blessing, both in this world and in the world to come: blessings laid up for us in promises, whose grace we receive through faith, contemplating it as in a mirror, as though they were already present. For if such is the earnest, how great will that which is perfect be? And if such are the firstfruits, what will the consummation of doctrine be?[^vi-q3-basil15]
+
+<!-- RESUME: PA71-IA1 top, LocusVI QuestionIII Cyprian Letters Book4 Letter7 beginning Quin imo spiritus sanctus non de mensura datur remains untranslated. QuestionII complete13 extracts13 margins; QuestionIII first3 extracts3 margins translated, with PA70-IA1/PA71 Basil textual discontinuity explicitly flagged. -->
 
 
 
@@ -6290,3 +6332,15 @@ On the fiftieth day after the Passover the law was given; and on the fiftieth da
 [^vi-q2-received-poured]: PA70. Located in [On the Trinity15.26.46](https://www.thelatinlibrary.com/augustine/trin15.shtml). Musculus supplies “Christ received the Holy Spirit” as the opening subject and object, where the fuller passage has *Accepit quippe ut homo* in context. The whole printed selection is retained; no wider discussion of anointing or baptism is imported.
 
 [^vi-q2-faustus15]: PA70. Located in [Against Faustus15.4](https://www.augustinus.it/latino/contro_fausto/libro_15_testo.htm). Musculus substitutes “the law” for “those tablets,” abbreviates “the passion of thy bridegroom,” and omits “the finger of God”; these are the source’s abridgments, not omissions made by this translation. Its fiftieth-day reckoning from the passion is retained, without silently changing “passion” to “resurrection.”
+
+[^vi-q2-cyril2]: PA70–PA70-IA1. The word *doctrina* crosses the page boundary; both parts are retained in the rendering. The feminine *illuminata* refers to human nature. Historical Book2/Chapter2 heading retained; exact independent collation remains outstanding.
+
+[^vi-q2-cyril6]: PA70-IA1. The historical Book6/Chapter10 citation is retained, but this division has not been reconciled with the independent commentary. The argument explains John7:39; John20:22’s quoted words checked against the local KJV. The other allusions concern Luke1:15,35,41,67, 2Peter1:21 and Acts2. All objections and the repeated distinction between a prior giving and a new manner of giving are retained, without importing a further account of the Spirit’s operation.
+
+[^vi-q3-basil-gap]: PA70-IA1–PA71. Both the base and enlarged PA70-IA1 scans end the body with *Et quem-* and give *admodum* as catchword. PA71 begins *nibus de seipso gratiam exhibens integer manet et indivisus*. Thus the visible source does not supply a continuous sentence: the expected continuation after “And just as” and the beginning of the word ending *-nibus* are absent at this junction. The bracketed notice and uncertain recipient mark the discontinuity; no analogy or missing Latin has been invented. Determine from another witness whether this is a printing omission or a source-image/sequence defect before closing the physical-completeness audit. The complete comparison has not yet been recovered.
+
+[^vi-q3-basil-faith]: PA70-IA1–PA71. A parallel to the opening is located in [Basil, Homily on Faith, PG31,469](https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000005); exact collation of Musculus’s entire Latin selection remains outstanding, especially the page-boundary discontinuity recorded separately. Acts19:12,5:15,3:6–8, Isaiah35:6 and1Corinthians12:11 checked against the local KJV. The source’s “gold from many,” rather than an editorially substituted “alms,” and “leaping like a hart” are retained. *Absolvit* is rendered “perfects” in the catalogue of spiritual operations. *Quae nulla sapientia aspicere potest* is rendered literally as words “which no wisdom can behold,” with its reference to unaided wisdom left implicit.
+
+[^vi-q3-basil-rays]: PA71. The heading supplies no chapter; the precise independent location and attribution of this sun-ray comparison remain unverified. All three gifts and the prophet/apostle/angel sequence are retained. *Animal* denotes a living being here, not an inserted contrast between man and beast.
+
+[^vi-q3-basil15]: PA71. Parallel located in [On the Holy Spirit15.36](https://www.newadvent.org/fathers/3203.htm). The source’s singular “thy Father” and “son of light” are retained. The final words visibly read *doctrinae consummatio*, “consummation of doctrine,” rather than the independent English parallel’s more general “complete fulfilment”; this difference is disclosed without silently deleting “doctrine.” The promise/faith/mirror construction is compressed in the printed Latin and rendered as such. The passage ends here; the independent work’s next baptismal comparison is not imported.

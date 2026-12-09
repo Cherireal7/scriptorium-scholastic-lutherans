@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **496982c**, 2026-12-09; eight accumulated translation commits after3dd97d2 pushed and remote master verified. Covers T58–T65, through LocusVI QuestionII first11 extracts.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and first11 extracts11 margins of QuestionII translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA70 bottom, LocusVI QuestionII Cyril On John Book2 Chapter2 beginning Omnia enim a seipso absque alicuius doctrina.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and complete QuestionII13 extracts13 margins and first3 extracts3 margins of QuestionIII translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA71-IA1 top, LocusVI QuestionIII Cyprian Letters Book4 Letter7 beginning Quin imo spiritus sanctus non de mensura datur.** LocusV QuestionI complete9/9 extracts/margins; QuestionII4/4; QuestionIII6/6. LocusVI outline5 complete. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -20,6 +20,8 @@
 Inventory: PP1–PP8; PA1–PA269 with paired `-IA1` identifiers; additional PA118-IA2/IA3; PT1–PT6. Google identifiers are not consistently printed folio numbers or physical sequence.
 
 Important visual findings requiring repair/mapping before a complete source claim:
+
+- PA70-IA1/PA71: Basil Homily on Faith has a textual discontinuity (*Et quem-* with catchword *admodum*, then *nibus de seipso*). Base and enlarged images agree. Translation marks the gap; compare another witness to distinguish printing omission from image/sequence defect.
 
 - PA118 and PA118-IA2 show the same printed recto (118) in different captures. PA118-IA3 supplies the verso beginning *tionis adscribere*; PA118-IA1 instead begins *actualis absolu…* and includes Question VI. Determine its correct physical position by catchwords and neighbouring scans. Do not translate both duplicate rectos or silently discard the differently placed verso.
 - PA261-IA1 and PA262-IA1 visibly repeat the A-index page, although byte hashes differ. Determine proper index sequence using catchwords; a simple checksum duplicate test is insufficient.
@@ -351,3 +353,7 @@ Next8 extracts8 margins of QuestionII translated; cumulative11/11. PA70 scan/OCR
 ### Source coverage and bulk synchronization after T65
 
 At PA70 bottom:146 preceding identifiers passed and most of identifier147 translated, out of554 (26.4 percent conservative source-sequence coverage).407 later identifiers remain, plus the current Cyril extract. This includes blank/duplicate/displaced images; not word-weighted completion. Physical mapping, whole-volume checks and final PDF/DOCX remain outstanding. Origin/master verified at496982c050054c01daa8993dd121f7cf01411cc0 after one bulk push of eight translation commits. Resume Cyril On John2.2 at PA70 bottom.
+
+## Tranche T66 — 2026-12-09
+
+QuestionII complete13/13 with two Cyril extracts. QuestionIII heading and first3 Basil extracts3 margins translated through PA71. Scans/OCR compared; base and enlarged captures confirm a textual discontinuity at PA70-IA1/PA71: Et quem- (catchword admodum) does not join PA71 nibus de seipso. Missing wording not invented; flagged in master and physical audit. Basil Faith opening and Holy Spirit15.36 parallels located; other exact loci and doctrinae consummatio remain open. Next Cyprian Letters4.7 PA71-IA1. Local checkpoint; latest bulk remote8cca9b4.
