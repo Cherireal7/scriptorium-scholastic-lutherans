@@ -5267,7 +5267,59 @@ For just as the striking of the sun’s rays causes clouds to be illuminated and
 
 Through the Holy Spirit comes restoration to paradise, ascent to the kingdom of heaven, return to the adoption of sons, confidence to call God thy Father, participation in Christ’s grace, being called a son of light, sharing in eternal glory, and, in sum, being in all fullness of blessing, both in this world and in the world to come: blessings laid up for us in promises, whose grace we receive through faith, contemplating it as in a mirror, as though they were already present. For if such is the earnest, how great will that which is perfect be? And if such are the firstfruits, what will the consummation of doctrine be?[^vi-q3-basil15]
 
-<!-- RESUME: PA71-IA1 top, LocusVI QuestionIII Cyprian Letters Book4 Letter7 beginning Quin imo spiritus sanctus non de mensura datur remains untranslated. QuestionII complete13 extracts13 margins; QuestionIII first3 extracts3 margins translated, with PA70-IA1/PA71 Basil textual discontinuity explicitly flagged. -->
+### Cyprian, Letters, Book 4, Letter 7
+
+*Margin: How the Holy Spirit is poured into the hearts of believers.*
+
+Indeed, the Holy Spirit is not given by measure, but is poured whole upon the believer. For if day dawns equally upon all, and if the sun spreads over all with like and equal light, how much more does Christ, the true sun and day, bestow the light of eternal life equally in his Church? We see the sacrament of this equality celebrated in Exodus, when manna flowed down from heaven, and the nourishment of heavenly bread, prefiguring things to come, displayed the food of the coming Christ. For there an omer was gathered equally by each, without distinction of sex or age. From this it was evident that Christ’s pardon and the heavenly grace that was to follow afterward were distributed equally to all, without difference of sex, distinction of years, or respect of persons; that the grace of the spiritual gift was poured upon all God’s people. Certainly this same spiritual grace, which believers receive equally in baptism, is afterward either diminished or increased in our manner of life and conduct. Thus in the Gospel the Lord’s seed is sown equally, but according to the diversity of the soil some is consumed, while some is heaped up into manifold abundance, with fruit overflowing thirtyfold, sixtyfold, or a hundredfold.[^vi-q3-cyprian-letter]
+
+### Ambrose, On Romans, Chapter 8
+
+*Margin: Why the Holy Spirit is given to the godly.*
+
+The Spirit given to us pours himself over our prayers, so that by his movement he may cover our ignorance and lack of foresight, and ask of God for us those things that benefit us.[^vi-q3-romans8]
+
+### Ambrose, On the Holy Spirit, Book 1
+
+*Margin: Why the godly are sealed with the Holy Spirit.*
+
+Just as we die in Christ so that we may be born again, so also we are sealed with the Spirit, that we may retain his splendour, image, and grace; this is indeed a spiritual seal. For although we are sealed outwardly in the body, we are nevertheless sealed in truth in the heart, so that the Holy Spirit may impress in us the likeness of the heavenly image.[^vi-q3-seal]
+
+### Augustine, Book of Meditations, Chapter 9
+
+*Margin: The Holy Spirit, dwelling in the godly, establishes a dwelling for the Father and the Son.*
+
+I believe, therefore, that in whomever thou dwellest, thou establishest a dwelling for the Father and likewise the Son. Blessed is he who shall be deemed worthy to have thee as his guest, because through thee the Father and the Son make their abode with him.[^vi-q3-meditations9]
+
+### Augustine, To Simplicianus, Book 2, Question 1
+
+*Margin: In how many ways, and in what ways, the Holy Spirit affects men.*
+
+For the Spirit breathes where he wills, and contact with any souls cannot defile the Spirit of prophecy. For he touches, indeed, by reason of his purity.[^vi-q3-simplician-variants] He affects all, not in the same way, but some by forming their human spirit, where images of things are shown; others through the fruit of the mind unto understanding; others by both kinds of inspiration; and others even without their knowing it.
+
+Through the formation of the spirit, he does so in two ways: either through a dream, as not only many saints, but also Pharaoh and Nebuchadnezzar each saw what neither of them was able to understand, although each was able to see it; or through a manifestation in ecstasy, which some Latin writers translate as “stupor”—I doubt whether precisely, yet approximately—for it is the mind’s withdrawal from the bodily senses, so that the human spirit, taken up by the divine Spirit, may be free to receive and contemplate images. Thus something was shown to Daniel which he did not understand, and to Peter that vessel lowered from heaven on four linen cloths; for he too learned afterward what that manifestation signified.
+
+But through the fruit of the mind unto understanding, he does so in one way: when it is revealed what these very things shown in images signify and to what they refer. This is the more certain prophecy, for it is rather this that the apostle calls prophecy. Thus Joseph was granted to understand what Pharaoh was granted only to see; and Daniel explains to the king what the latter sees and does not know.[^vi-q3-simplician]
+
+### Cyril, On John, Book 9, Chapter 45
+
+*Margin: The Holy Spirit’s operations in the godly.*
+
+Therefore the Spirit of Christ is given by the Father to our souls as an unbroken shield; he fulfils in us the grace, presence, and power of the Father and the Son. For it is impossible that any good should be accomplished by us, or that the disturbances of the soul should be overcome, or that the Devil’s cruel snares should be avoided, unless, fortified by the Spirit’s grace, we have him in us for this very purpose.[^vi-q3-cyril-shield]
+
+### Bernard, Sermon 74
+
+*Margin: The Holy Spirit’s efficacy in the godly.*
+
+The Spirit of Jesus, the good Spirit, the Holy Spirit, the right Spirit, the sweet Spirit, the strong Spirit, strengthening the weak, smoothing the rough, purifying hearts: whatever in this evil world seems difficult and constricting, he makes light; and he judges the reproach inflicted here to be joy, persuading us that being despised is exaltation.[^vi-q3-bernard74]
+
+### Fulgentius, To Monimus, Book 1
+
+*Margin: The Holy Spirit, teacher of heavenly doctrine, not only opens its secrets to those who inquire, but also inspires the desire to seek.*
+
+Therefore the inward teacher, from whom we receive the help of heavenly doctrine, not only opens the secrets of his words to us when we inquire, but also freely inspires the desire that we may seek. For we cannot hunger for that bread which descended from heaven unless hunger is given by him to us who have lost our appetite, he who deigns to give himself to make us hungry. From him also comes our running thirstily to the fountain, he who offers himself to us that we may drink. Therefore he must be praised for the grace of both gifts, whether he awakens us from sleep to seek him, or grants himself to be found by us when we seek. For he is certainly not found at all unless he himself arouses us to seek him.[^vi-q3-fulgentius-monimus]
+
+<!-- RESUME: PA72 lower, LocusVI QuestionIII Cyril On the Trinity Book7 beginning Sacrae literae hoc est divinitus inspiratae scripturae manifeste tradunt remains untranslated. QuestionIII first11 extracts11 margins translated; PA70-IA1/PA71 Basil source discontinuity still unresolved. -->
 
 
 
@@ -6344,3 +6396,21 @@ Through the Holy Spirit comes restoration to paradise, ascent to the kingdom of 
 [^vi-q3-basil-rays]: PA71. The heading supplies no chapter; the precise independent location and attribution of this sun-ray comparison remain unverified. All three gifts and the prophet/apostle/angel sequence are retained. *Animal* denotes a living being here, not an inserted contrast between man and beast.
 
 [^vi-q3-basil15]: PA71. Parallel located in [On the Holy Spirit15.36](https://www.newadvent.org/fathers/3203.htm). The source’s singular “thy Father” and “son of light” are retained. The final words visibly read *doctrinae consummatio*, “consummation of doctrine,” rather than the independent English parallel’s more general “complete fulfilment”; this difference is disclosed without silently deleting “doctrine.” The promise/faith/mirror construction is compressed in the printed Latin and rendered as such. The passage ends here; the independent work’s next baptismal comparison is not imported.
+
+[^vi-q3-cyprian-letter]: PA71-IA1. Historical Book4/Letter7 retained. Parallel located in the letter to Magnus on baptism, section14, numbered75 in [the ANF translation](https://www.ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf), and69 in other arrangements. Exodus16:18 and Matthew13:8 checked against the local KJV; the source’s ascending order thirty/sixty/hundred and its statement about grace increasing or diminishing are retained. “Sacrament” renders *sacramentum*, here the sign of equality in the manna episode.
+
+[^vi-q3-romans8]: PA71-IA1. Located in the [commentary transmitted under Ambrosiaster, on Romans8:26](https://monumenta.ch/latein/text.php?domain=&hilite_id=&id=&inframe=1&lang=1&level=4&links=1&rumpfid=Ambrosiaster%2C+In+Epistolas+Beati+Pauli%2C+01%2C++++8&tabelle=Ambrosiaster). Musculus’s “Ambrose” heading remains unchanged, with the attribution distinction recorded here. The covering metaphor in *operiat* is retained.
+
+[^vi-q3-seal]: PA71-IA1. Parallel located in [Ambrose, On the Holy Spirit, Book1](https://monumenta.ch/latein/text.php?domain=&hide_apparatus=&inframe=1&lang=0&level=&links=1&rumpfid=Ambrosius%2C+De+Spiritu+Sancto%2C+1&tabelle=Ambrosius&translation_links=1). Exact section concordance remains to be recorded. *Specie* is rendered “outwardly,” retaining the contrast with *veritate*, “in truth”; no specific unprinted ritual is added.
+
+[^vi-q3-meditations9]: PA71-IA1. Parallel located in [the Meditations transmitted among uncertain Augustinian works](https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Meditationum_%5BIncertus%5D%2C_MLT.pdf). The historical attribution and Chapter9 are retained, without treating Augustine’s authorship as established. The direct address to the Spirit is preserved. The final clause alludes to John14:23, checked against the local KJV.
+
+[^vi-q3-simplician-variants]: PA71-IA1. An enlarged crop confirms *Attingit enim utique propter suam munditiem*, “For he touches, indeed, by reason of his purity”; the independent Latin has *ubique*, “everywhere,” in its echo of Wisdom7:24. The following printed *Afficit enim omnes, non eodem modo* differs in word order and connective from the independent *Afficit autem non omnes eodem modo*. Both source readings are retained. John3:8 is applied to the Spirit, so its *spiritus* is not silently replaced with the KJV’s “wind.”
+
+[^vi-q3-simplician]: PA71-IA1–PA72. Located in [To Simplicianus2.1.1](https://www.augustinus.it/latino/questioni_simpliciano/questioni_simpliciano_2_libro.htm). Musculus prints *stuporem* where the cited independent Latin has *pavorem*, and *quatuor linteis*, “four linen cloths,” where it has *quattuor lineis*, “four cords.” These variants are retained; Acts10:11’s “four corners” is not substituted. Daniel8:27 and Acts10:11 checked against the local KJV. The source’s *quod nemo eorum* and its excerpt endpoint at the king’s lack of understanding are retained, without adding the independent work’s further categories of prophecy.
+
+[^vi-q3-cyril-shield]: PA72. Historical Book9/Chapter45 retained; exact independent collation remains open. *Infractus* is rendered in its privative sense, “unbroken,” in the shield metaphor; its opposed possible sense, “broken,” is not adopted without supporting context. All three negative clauses—accomplishing good, overcoming disturbances, avoiding snares—are preserved.
+
+[^vi-q3-bernard74]: PA72. The same extract and Sermon74 attribution occur in [Manipulus florum, Spiritus sanctus](https://manipulus-project.wlu.ca/lemmata/Spiritus.html). This establishes a florilegium parallel, not the exact sermon concordance or Musculus’s immediate source. Related “sweet/strong Spirit” language is found in Bernard’s ascension material, but a complete independent sermon match remains unresolved. All six opening descriptions are retained.
+
+[^vi-q3-fulgentius-monimus]: PA72. The passage beginning *Internus igitur magister* is located in [Fulgentius, To Monimus, Book1, PL65](https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf). Exact chapter numbering remains to be recorded. *Fastidientibus* preserves the metaphor of lacking appetite; the source says that he gives himself to make us hungry, not merely to satisfy an already existing hunger. Both awakening to seek and being found are retained as distinct gifts.

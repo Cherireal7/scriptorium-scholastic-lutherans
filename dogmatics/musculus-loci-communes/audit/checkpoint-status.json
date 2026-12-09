@@ -1,7 +1,7 @@
 {
-  "master_sha256": "2e73858803e5c831625fb5a6143769393d62d2e686a3099e0c3c36b2d49f808f",
-  "word_count_including_notes_and_anchors": 116025,
-  "footnote_definitions": 520,
+  "master_sha256": "4e5018f27e866a0397fafe07a196585ef4cf5983c469288019a1444411547805",
+  "word_count_including_notes_and_anchors": 117550,
+  "footnote_definitions": 529,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA71-IA1 top, LocusVI QuestionIII Cyprian Letters Book4 Letter7 beginning Quin imo spiritus sanctus non de mensura datur remains untranslated. QuestionII complete13 extracts13 margins; QuestionIII first3 extracts3 margins translated, with PA70-IA1/PA71 Basil textual discontinuity explicitly flagged."
+    "PA72 lower, LocusVI QuestionIII Cyril On the Trinity Book7 beginning Sacrae literae hoc est divinitus inspiratae scripturae manifeste tradunt remains untranslated. QuestionIII first11 extracts11 margins translated; PA70-IA1/PA71 Basil source discontinuity still unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
