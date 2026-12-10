@@ -1,7 +1,7 @@
 {
-  "master_sha256": "9aeb93a69e7d609d5230813911bd0c6b7a5ecc9f0372681683ff7110a7504372",
-  "word_count_including_notes_and_anchors": 177171,
-  "footnote_definitions": 875,
+  "master_sha256": "e50bc6aed7004318eaf84174017e405a806fe9558a7f02f9ef4e48a579982956",
+  "word_count_including_notes_and_anchors": 182298,
+  "footnote_definitions": 908,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA107-IA1 bottom, LocusXI QuestionIIII Ambrose Epistle54, Quis enim sine auxilio gratiae; continues PA108. QIII complete46 extracts46 margins; QIIII first9 extracts9 margins. Basil gap PA70-IA1/PA71 unresolved."
+    "PA110-IA1, LocusXI QuestionV heading Liberum arbitrium sauciatum a quo et quomodo sanatur; first extract Augustine Spirit and Letter30. QIIII complete42 extracts42 margins. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

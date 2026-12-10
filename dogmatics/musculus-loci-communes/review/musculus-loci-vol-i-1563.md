@@ -8020,7 +8020,226 @@ He did not say, “I gave them the power of free choice, so that they themselves
 
 Let us know that we are nothing unless he himself preserves in us what he has given, as the Apostle says: “It is not of him that willeth, nor of him that runneth, but of God that sheweth mercy.” To will and to run are mine; but this very thing that is mine will not be mine without God’s continual help. For the same Apostle says: “It is God which worketh in us both to will and to do.” And the Saviour in the Gospel: “My Father worketh hitherto, and I work.” He is always the bestower, always the giver. What he has given once does not suffice for me unless he gives continually. I ask that I may receive; and when I have received, I ask again. I am greedy to receive God’s benefits: neither does he fail in giving, nor am I satisfied in receiving. The more I drink, the more I thirst.[^xi-q4-ctesiphon]
 
-<!-- RESUME: PA107-IA1 bottom, LocusXI QuestionIIII Ambrose Epistle54, Quis enim sine auxilio gratiae; continues PA108. QIII complete46 extracts46 margins; QIIII first9 extracts9 margins. Basil gap PA70-IA1/PA71 unresolved. -->
+
+### Ambrose, Epistle 54
+
+*[Marginal note: Freedom of choice in evil things, but not in good things.]*
+
+For who can bear the fruit of righteousness without the help of grace? Or who dares say that he is not separated from Christ, when he denies that Christ works in him? Or must we perhaps fear that we seem to take away free choice when we say that all things by which God is appeased must be referred to him? This is shown by no means to follow from the truth. For when the Spirit of God works, choice is helped, not taken away. And grace brings this about: that the will, corrupted by sin, drunk with vanities, and beset by deceptions, does not remain in its infirmities, but, healed through the aid of the merciful Physician, recovers its strength and rejoices that it was taught without asking and sought without seeking.[^xi-q4-ambrose54]
+
+<!-- source: BNBBAAAAcAAJ, PA108 -->
+
+### Augustine, On the Calling of the Gentiles, Book 2, Chapter 9
+
+*[Marginal note: By God’s help we believe and remain in faith.]*
+
+Just as those who believe are helped to remain in faith, so those who have not yet believed are helped to believe. And just as the former have it in their power to depart, so the latter have it in their power not to come. And it becomes manifest that in diverse and innumerable ways he wills all men to be saved and to come to the knowledge of the truth. But those who come are directed by God’s help; those who do not come resist through their own obstinacy. See more in the same place.[^xi-q4-calling29]
+
+### Augustine, Homily 14
+
+*[Marginal note: Nothing is our own except evil things.]*
+
+“I have fought a good fight”: this is a work. “I have finished my course”: this is a work. “I have kept the faith”: this is a work. “There remaineth for me a crown of righteousness”: this is a reward. But in the reward thou doest nothing; in the work thou dost not act alone. Thy crown comes from him; the work comes from thee, but only with his help. “I have finished my course”: did he not also grant thee to finish thy course? “I have kept the faith”: thou hast kept it; I acknowledge and approve it. I confess that thou hast kept it. Yet with his help and his giving thou hast fought a good fight, finished thy course, and kept the faith. Pardon me, Apostle: I know nothing that is thine own except evil things.[^xi-q4-homily14]
+
+### Augustine, On Grace and Free Choice, Chapter 16
+
+*[Marginal note: God brings it about that we act.]*
+
+It is certain that we act when we act; but he brings it about that we act, furnishing the will with most effectual powers—he who said: “I will cause you to walk in my statutes, and ye shall keep my judgments, and do them.” When he says, “I will cause you to do,” what else does he say but, “I will take away the stony heart, on account of which ye did not act, and give a heart of flesh, by which ye may act”? And what is this but, “I will take away the hard heart, on account of which ye did not act, and give an obedient heart, by which ye may act”?[^xi-q4-grace16-act]
+
+### Augustine, On Rebuke and Grace, Chapter 3
+
+*[Marginal note: Three things to be known concerning freedom of choice.]*
+
+O man, in the command learn what thou oughtest to have. In rebuke learn that it is through thine own fault that thou hast it not. In prayer learn whence thou mayest receive what thou wishest to have.[^xi-q4-rebuke3]
+
+### The Same, Chapter 8
+
+*[Marginal note: The will obtains not grace through freedom, but freedom through grace.]*
+
+For the human will obtains not grace through freedom, but rather freedom through grace, and delightful continuance, so that it may persevere.[^xi-q4-rebuke8]
+
+### Augustine, On Ecclesiastical Dogmas, Chapter 27
+
+*[Marginal note: Every good thought of the will comes from God.]*
+
+God so works in men’s hearts and in free choice itself that holy thought, godly counsel, and every movement of good will come from God, because through him we can do something good, without whom we can do nothing.[^xi-q4-dogmas27]
+
+<!-- source: BNBBAAAAcAAJ, PA108-IA1 -->
+
+### The Same, Chapter 32
+
+*[Marginal note: God is the author of all good arts.]*
+
+We confess God as the author of all good affections and works, of all endeavours, and of all virtues by which, from the beginning of faith, one tends toward God. And we do not doubt that all man’s merits are preceded by his grace, through which it comes about that we begin both to will and to do something good.[^xi-q4-dogmas32]
+
+### Augustine, On the Merits of Sins, Book 2, Chapter 5
+
+*[Marginal note: Turning away is ours; conversion is God’s work.]*
+
+For we are not helped by God to sin; but we cannot act righteously, or fulfill the commandment of righteousness in every respect, unless we are helped by God. For just as the bodily eye is not helped by the light to withdraw from that same light, closed or turned away, but is helped by it to see, and cannot do this at all unless the light helps it, so God, who is the light of the inward man, helps the gaze of our mind, so that we may do something good according not to our righteousness but to his. But if we turn away from him, that is ours, and then we mind the things of the flesh. God therefore helps those who have turned and forsakes those who have turned away; but he also helps them to turn.[^xi-q4-merits25]
+
+### Augustine, On Deuteronomy, Chapter 15
+
+*[Marginal note: God works; man cooperates.]*
+
+He therefore works; we cooperate. For he does not take away, but helps, the choice of a good will.[^xi-q4-deuteronomy15]
+
+### Augustine, On John, Tractate 81
+
+*[Marginal note: By a comparison he demonstrates that without God we can do nothing through free choice.]*
+
+The branch cannot bear fruit of itself unless it remains in the vine. For he who supposes that he bears fruit of himself is not in the vine. He who is not in the vine is not in Christ. He who is not in Christ is not a Christian. Therefore, whether little or much, it cannot be done without him; for even if the branch has borne little, the Husbandman purges it so that it may bear more. Yet unless it has remained in the vine and lived from the root, it cannot bear any fruit whatever of itself.[^xi-q4-john81]
+
+### Augustine, Against the Pelagians, Book 3
+
+*[Marginal note: God precedes by his grace; man does not precede by his will.]*
+
+Therefore man, by his own will, still limping in the corruption of free choice, does not precede God so as to know and seek him, as though he were going to receive grace for his merits. Rather, by his most merciful grace God precedes the will of free choice in man, who is ignorant of him and does not yet seek him, so that he may cause that man to know and seek him.[^xi-q4-hypo-precedes]
+
+### The Same
+
+*[Marginal note: In every holy work God’s will is first; that of free choice follows.]*
+
+Therefore in every holy work God’s will is first, and that of free choice follows; that is, God works, man cooperates.[^xi-q4-hypo-cooperates]
+
+### The Same
+
+*[Marginal note: If we can do anything through grace, we must glory not in ourselves, but in the Lord.]*
+
+Therefore every Christian to whom it has already been granted through grace to be able to do God’s will ought to abound in good works, because his labour will not be in vain in the Lord. Yet he must do so in such a way that he glories not in himself but always in the Lord, by whose grace, as I have said, he is taught to deny ungodliness and worldly lusts, so that he may live soberly, righteously, and godly in this world.[^xi-q4-hypo-works]
+
+### The Same
+
+*[Marginal note: Free choice is compared to a beast of burden.]*
+
+For I think that free choice is rightly compared to a beast of burden, and grace to its rider.
+
+<!-- source: BNBBAAAAcAAJ, PA109 -->
+
+For just as a beast of burden, a most lively animal, is caught wandering from the herd so that it may be tamed for work necessary to man, and through the care of its tamer begins to improve according to his will, so also free choice, which lives wounded in man, is seized by God’s grace from the herd of this world’s luxury, in which it wandered under the devil as its shepherd through unfitting desires.
+
+It is therefore seized by grace, as I have said, so that free choice may be tamed, and, laying aside the wildness of an evil manner of life, may be humbled and corrected to obey in work necessary to the Lord, and thus through his continual care may begin to advance in God’s will. For just as that beast of burden, while directed upon the way, is governed by its rider’s hand, so that it may walk a straight course according to the will of him who sits upon it, so also free choice, when it has begun to be upon the way, that is, in Christ, is governed by the rule of grace, so that it may walk with an upright heart in the paths of the Lord, until it reaches the promised kingdom of heaven. And just as that animal, when sometimes, fed with more abundant food under its rider, it leans against the bridle and grows unruly in its running, is struck with the rider’s whip so that it may walk according to his will, so also free choice, when a man becomes forgetful of God’s grace in prosperity and is lifted up as though glorying in his own ability, is corrected by his scourge, when it is brought somewhat into subjection amid various tribulations and afflictions, so that the humbled man in his humility may return to the help of grace.[^xi-q4-hypo-beast]
+
+### The Same, Book 1, Chapter 125
+
+*[Marginal note: God works ability, willing, and working in us.]*
+
+For God has not only given and helped our ability, but also works in us both willing and working—not because we do not will, or because we do not act, but because without his help we neither will anything good nor do it.[^xi-q4-book1-125]
+
+### Augustine, Epistle 89
+
+*[Marginal note: Free choice is not taken away because it is helped.]*
+
+For the choice of the will is not taken away because it is helped; rather, it is helped because it is not taken away.[^xi-q4-letter89]
+
+### The Same, Epistle 91
+
+*[Marginal note: The work of re-creation, like that of creation, must be attributed to God alone.]*
+
+For what can be so unjust, so barbarous, so ignorant of all religion, so hostile to Christian minds, as that thou shouldest deny that thou owest whatever thou obtainest in daily grace to him to whom thou thyself confessest that thou owest thy birth? Wilt thou therefore be more excellent in providing for thyself than he can be toward thee who caused thee to exist? And since thou thinkest that thou owest him thy life, how dost thou think that thou dost not owe him the fact that, by obtaining his daily grace, thou livest in such a manner?[^xi-q4-letter91]
+
+### Augustine, On Psalm 142
+
+*[Marginal note: Through free choice we can work nothing except evil.]*
+
+Do not think that thou workest anything except insofar as thou art evil. Turn away from thine own work to the work of him who made thee: let him form thee, and let him re-form what he had formed and thou hast destroyed. For that thou existest, he has worked; that thou art good, if thou art good, he works.[^xi-q4-psalm142]
+
+### Augustine, On True Innocence, Chapter 22
+
+*[Marginal note: God works good things in us and with us.]*
+
+It is of the divine gift both when we think rightly and when we restrain our feet
+
+<!-- source: BNBBAAAAcAAJ, PA109-IA1 -->
+
+from falsehood and unrighteousness. For whenever we do good things, God works in us and with us, so that we may work.[^xi-q4-innocence22]
+
+### Augustine, Reply to Articles Falsely Imputed to Him, Response 10
+
+*[Marginal note: That we do evil, we have from ourselves; that we work good is given by God alone.]*
+
+When men commit evil things, they serve their own lusts and desires, which they have contracted from that stain of the first voluntary transgression. But when they depart from evil and do good, the steps of a man are directed by the Lord, that he may will his way.[^xi-q4-articles10]
+
+### Bernard, On Grace and Free Choice
+
+*[Marginal note: A passage concerning God’s operations in Paul and concerning Paul’s merits is explained.]*
+
+The Apostle says: “Do ye seek a proof of Christ speaking in me?” If therefore Christ or the Holy Spirit speaks in Paul, does he not likewise work in him? For he says: “I do not speak of things which God does not accomplish through me.” What then, if both the words and the works belong not to Paul but to God speaking in Paul or working through Paul—where now are Paul’s merits? Where is that which he said with such confidence: “I have fought a good fight, I have finished my course, I have kept the faith: henceforth there is laid up for me a crown of righteousness,” etc.? Does he perhaps trust that a crown is laid up for him because those things were done through him? But many good things are done through evil beings, whether angels or men, and yet they are not reckoned to them as merits. Is it rather because they were done with him, that is, with his good will? For he says: “If I preach the gospel unwillingly, a dispensation is committed unto me; but if willingly, I have glory.” Yet if even the will itself, upon which all merit depends, does not come from Paul himself, how does he call the crown which he confidently expects to be laid up for him a crown of righteousness? Is it because whatever is promised, even freely, is now required in justice as a debt? Finally he says: “I know whom I have believed, and am certain that he is able to keep my deposit.” He calls God’s promise his deposit; and because he has believed the one who promises, he confidently claims the promise—a promise indeed made from mercy, but now to be paid in justice. The crown which Paul awaits is therefore a crown of righteousness, but of God’s righteousness, not his own. For it is just that he should render what he owes; and he owes what he has promised.[^xi-q4-bernard-paul]
+
+### The Same
+
+*[Marginal note: God is the author of our good will and merit.]*
+
+If therefore will and merit come from God, there is no doubt that both willing and accomplishing according to good will come from God. God is therefore the author of merit, who both applies the will to the work and carries out the work for the will. Otherwise, if they are properly named, the things which we call our merits are certain seedbeds of hope, incentives to charity, signs of hidden predestination, foretastes of future happiness, the way to the kingdom, not the cause of reigning. Finally, those whom he justified—not those whom he found just—he also glorified.[^xi-q4-bernard-merit]
+
+### The Same
+
+*[Marginal note: What free choice does in justification is beautifully explained.]*
+
+For what—didst thou perhaps think that thy merits had created thee, or that thy righteousness could save thee, when thou canst not even say “Lord Jesus” except in the Holy Spirit? Hast thou so forgotten who said, “Without me ye can do nothing,” and, “It is neither of him that runneth, nor of him that willeth, but of God that showeth mercy”? “What then,” thou sayest, “does free choice do?” I answer briefly: it is saved. Take away free choice, and there will be nothing to be saved. Take away
+
+<!-- source: BNBBAAAAcAAJ, PA110 -->
+
+grace, and there will be no means by which it may be saved. This work cannot be accomplished without two: one by whom it is done, and the other for whom, or in whom, it is done. God is the author of salvation; free choice is only capable of receiving it. None but God can give it, and none but free choice can receive it. Therefore that which is given by God alone and to free choice alone can no more exist without the consent of the receiver than without the grace of the giver. And thus free choice is said to cooperate with grace working salvation when it consents, that is, when it is saved; for to consent is to save.[^xi-q4-bernard-saved]
+
+### The Same
+
+*[Marginal note: How willing is present in us.]*
+
+Willing is present in us from free choice, but not also the ability to do what we will. I do not say willing good or willing evil, but only willing. For willing good is progress, and willing evil is failure; but willing simply is itself that which either progresses or fails. Now creating grace made it so that it should exist; saving grace makes it advance; that it fails, it casts itself down. Therefore free choice makes us willing, grace makes us well-willing. From the former we have willing; from the latter, good willing, etc.[^xi-q4-bernard-willing]
+
+### The Same
+
+*[Marginal note: God works three things in us: the first without us, the second with us, the third through us.]*
+
+The words are not mine but the Apostle’s, who attributes to God, not to his own choice, everything that can be good, that is, thinking, willing, and accomplishing according to good will. If therefore God works these three things in us—that is, thinking, willing, and accomplishing good—he certainly does the first without us, the second with us, and the third through us.[^xi-q4-bernard-three]
+
+### The Same
+
+*[Marginal note: The beginning of salvation comes from God, neither through us nor with us; yet not without us.]*
+
+Therefore the beginning of our salvation undoubtedly comes from God, neither through us, certainly, nor with us. But consent and work, although they do not come from us, are nevertheless no longer without us.[^xi-q4-bernard-beginning]
+
+### Fulgentius, To Monimus, Book 1
+
+*[Marginal note: We receive from God both willing and doing good.]*
+
+For he himself freely gives grace to the unworthy, by which the ungodly man, justified, is enlightened with the gift of a good will and the ability to work well, so that, through preceding mercy, he may begin to will good, and, through following mercy, may be able to do the good which he wills.[^xi-q4-fulgentius-gift]
+
+### The Same
+
+*[Marginal note: It is God’s gift both that we will to do good and that we are able.]*
+
+It is of God both that we will to do good and that we are able to do good.[^xi-q4-fulgentius-will]
+
+### The Same
+
+*[Marginal note: We cannot do the things given to be done unless God works the things he has bestowed.]*
+
+Whatever things God gives us to do, just as we cannot have them unless he himself bestows them upon us, so we cannot do them unless he himself works in us the things he has bestowed. Therefore we are by no means permitted—indeed, we are salutarily forbidden—to claim anything for ourselves as our own, either in our faith or in our work.[^xi-q4-fulgentius-claim]
+
+### The Same
+
+*[Marginal note: God’s grace begins man’s good merit unto righteousness and completes it unto glory.]*
+
+It is the same operation of grace which both begins man’s good merit unto righteousness and completes it unto glory: first beginning a good will in man, then helping that same will which has been begun, so that the same will may both be good by a divine gift and be able by divine help to overcome evil desire.[^xi-q4-fulgentius-operation]
+
+<!-- source: BNBBAAAAcAAJ, PA110-IA1 -->
+
+### The Same
+
+*[Marginal note: It is of God that we will to do good and are able to do good.]*
+
+Hence we know that it is of God both that we will to do good and that we are able to do good. David wholly agrees with this meaning, showing that the grace of willing well is bestowed by the direction of divine generosity: “The steps of a man shall be directed by the Lord, and he shall will his way.” He also declares that good work is done only by God in us, and by us in God, saying: “Confirm, O God, this which thou hast wrought in us.”[^xi-q4-fulgentius-david]
+
+### The Same
+
+*[Marginal note: God works every good work in us.]*
+
+Therefore every work which is done by us in God, God works in us. For of him, and through him, and in him are all things. From him therefore come both a good will and good working. The Teacher of the Gentiles affirms this in these words: “For it is God which worketh in you both to will and to accomplish according to good will.”[^xi-q4-fulgentius-every]
+
+<!-- RESUME: PA110-IA1, LocusXI QuestionV heading Liberum arbitrium sauciatum a quo et quomodo sanatur; first extract Augustine Spirit and Letter30. QIIII complete42 extracts42 margins. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -9735,3 +9954,70 @@ Let us know that we are nothing unless he himself preserves in us what he has gi
 [^xi-q4-jerome-kept]: The heading invokes John 17:12. The first sentence is a formulation the author denies Christ said, not a scriptural quotation; its counterfactual status is preserved. The source supplies no book or chapter for this Jerome reference; exact location remains open.
 
 [^xi-q4-ctesiphon]: Located in Jerome, Letter 133, in the discussion of continued dependence upon divine aid. Romans 9:16, Philippians 2:13, and John 5:17 were compared with the local KJV. Musculus's “in us” differs from KJV Philippians' “in you,” and the quotation omits “of his good pleasure”; these source boundaries and wording are retained. The repeated asking, receiving, drinking, and thirsting are all preserved.
+
+
+[^xi-q4-ambrose54]: The passage is independently found in the *Letter to Demetrias*, also transmitted among works attributed to Leo, rather than securely authenticated here as Ambrose. Musculus’s historical heading is retained; the precise intermediary and authorship remain open. The independent Latin reads *luce veritatis* (“by the light of truth”), where this print omits *luce*, leaving the awkward sentence translated above. It also includes “impeded by difficulties,” absent here. Neither omission has been silently supplied. Compare https://la.wikisource.org/wiki/Epistola_ad_Demetriadem .
+
+[^xi-q4-calling29]: The printed heading is Book 2, Chapter 9. The work circulated under Augustine but is commonly assigned to Prosper of Aquitaine; the exact passage’s correspondence with modern subdivisions remains uncollated. The distinctions between remaining and departing, believing and not coming, and divine help and human resistance are retained. The reference to all men’s salvation recalls 1 Timothy 2:4. Musculus’s closing direction to read further is part of the source.
+
+[^xi-q4-homily14]: Located in Augustine, *Sermon* 333.2–3, against the printed Homily 14. The repeated clauses are all retained. The wording of 2 Timothy 4:7–8 is adapted in the source: *superest mihi* is translated “There remaineth for me,” rather than silently substituting the KJV’s “laid up.” The source excerpt does not include every sentence of the independent sermon.
+
+[^xi-q4-grace16-act]: Compare Augustine, *On Grace and Free Choice* 16.32, https://www.augustinus.it/latino/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm . Ezekiel 36:26–27 underlies both the quotation and its explanatory paraphrases. Both the stony/flesh and hard/obedient contrasts belong to the passage and are retained.
+
+[^xi-q4-rebuke3]: Located in *On Rebuke and Grace* 3.5; the English collection at https://www.newadvent.org/fathers/1513.htm labels this Chapter 5 [III]. The threefold distinction between command, rebuke, and prayer is preserved.
+
+[^xi-q4-rebuke8]: Compare *On Rebuke and Grace* 8.17. Musculus retains “delightful continuance” but omits the independent text’s further “invincible fortitude.” The shorter printed extract has not been expanded.
+
+[^xi-q4-dogmas27]: The work *On Ecclesiastical Dogmas* is transmitted under Augustine but commonly assigned to Gennadius of Marseille. Chapter 27 is located at https://la.wikisource.org/wiki/De_ecclesiasticis_dogmatibus . The independent text has *ex cordibus* where the print reads *in cordibus*; the latter is translated. The heading records Musculus’s attribution, not an authentication of it.
+
+[^xi-q4-dogmas32]: Chapter 32 of the same work. The print reads *per quam*, referring to grace, where the independent text has *per quem*. The marginal word is printed *artium*, “arts,” while the body enumerates affections, works, endeavours, and virtues; the margin has not been assimilated to the body.
+
+[^xi-q4-merits25]: Located in *On the Merits and Forgiveness of Sins* II.5.5, https://www.augustinus.it/latino/castigo_perdono/castigo_perdono_2_libro.htm . Musculus abbreviates the passage. His *iuste agere* (“act righteously”) and concluding *convertantur* (“they turn”) are retained against the independent *iusta agere* and *convertamur*. The omitted explanatory clauses have not been imported.
+
+[^xi-q4-deuteronomy15]: Located in Augustine, *Questions on the Heptateuch*, Book V, question 15, https://www.augustinus.it/latino/questioni_ettateuco/quest_ettateuco_5_libro.htm . The heading’s 15 identifies the question, not Deuteronomy chapter 15; the surrounding discussion concerns the tablets of Deuteronomy 10.
+
+[^xi-q4-john81]: Located in *Tractates on John* 81, https://www.augustinus.it/latino/commento_vsg/omelia_081_testo.htm . Musculus joins portions of the exposition of John 15. The compiler’s extract boundaries, repeated vine/Christ/Christian inference, and little/much distinction are retained without inserting intervening material.
+
+[^xi-q4-hypo-precedes]: Located in Book III of the pseudo-Augustinian *Hypomnesticon*, https://la.wikisource.org/wiki/Hypomnesticon . The historical Augustine heading is retained with this attribution qualification. The wounded or limping condition of choice and the reversal of who precedes whom are both explicit in the source.
+
+[^xi-q4-hypo-cooperates]: Located in the same work, Book III, in the discussion of God working and man cooperating. This is a separately headed extract in Musculus and is preserved separately, although its formulation has already occurred in the collection.
+
+[^xi-q4-hypo-works]: Located in the same work, Book III. The passage draws upon 1 Corinthians 15:58 and Titus 2:12. Its third-person form and “will not be in vain” are retained; the biblical allusions are not substituted for the author’s complete sentence.
+
+[^xi-q4-hypo-beast]: Located in *Hypomnesticon* III.20, https://la.wikisource.org/wiki/Hypomnesticon . Musculus omits several biblical citations and explanatory clauses, including later discussion of the rider’s completed journey; only the full extract as printed here is translated. The print reads *voluntates* (“desires”) against the independent *voluptates* (“pleasures”), and ends *in sua humilitate* (“in his humility”) against *in sua infirmitate* (“in his weakness”). Both printed readings are retained. The damaged OCR was checked against PA108-IA1 and PA109 enlarged scans.
+
+[^xi-q4-book1-125]: The printed chapter numeral appears as 125 and is retained, but the passage is located in Augustine, *On the Grace of Christ and Original Sin*, I.25.26, https://www.augustinus.it/latino/grazia_cristo/grazia_cristo_1_libro.htm . Thus “The Same” does not establish that this comes from Book I of the preceding *Hypomnesticon*. The distinction between ability, willing, and acting is explicit.
+
+[^xi-q4-letter89]: Located in Augustine’s Letter 157 to Hilary, in the discussion of grace helping rather than abolishing choice; compare https://www.augustinus.it/latino/lettere/lettera_158_testo.htm . The historical Epistle 89 heading is retained.
+
+[^xi-q4-letter91]: This passage belongs to Innocent I’s reply to the African bishops, included as Letter 181 in Augustine’s correspondence: https://romanletters.org/letters/augustine_hippo/181/?view=original . Musculus’s “The Same, Epistle 91” is preserved as the historical heading, not as an assertion that Augustine wrote this letter. The distinction between owing one’s existence and owing one’s manner of life is retained.
+
+[^xi-q4-psalm142]: The printed Psalm 142 heading is retained (Psalm 143 in Hebrew/KJV numbering). The passage is located in the exposition of Psalm 142 at https://www.monumenta.ch/latein/text.php?rumpfid=Augustinus%2C+Enarrationes+in+Psalmos%2C+142&tabelle=Augustinus . The independent text has *exterminasti* against the printed *interminasti*, with the same sense of destruction; precise intermediary collation remains open. The print’s *interminasti* is rendered “hast destroyed”; its contrast between formation and re-formation is not reduced to a general paraphrase about grace.
+
+[^xi-q4-innocence22]: The opening sentence is located in Prosper’s *Book of Sentences*, sentence 22: https://www.intratext.com/IXT/LAT0610/_PM.HTM . The combined wording is also transmitted in the Second Council of Orange, canon 9. Musculus’s attribution to Augustine and his full two-sentence extract are retained; the precise historical intermediary remains open.
+
+[^xi-q4-articles10]: The printed attribution and response number are retained. The work belongs to the tradition of replies defending Augustine against disputed articles; the excerpt is found in Prosper’s *Responses to the Vincentian Objections*, response 10, in the Latin printed in PL51. The historical attribution is not an authentication of Augustine’s authorship. Its final clause echoes Psalm 36:23 in Latin numbering (KJV Psalm 37:23); the source’s statement about willing his way is retained rather than replaced with the KJV wording.
+
+[^xi-q4-bernard-paul]: Located in Bernard, *On Grace and Free Choice*, in the discussion of Paul’s merits and God’s promise: https://mercaba.org/DOCTORES/BERNARDO/liber_de_gratia_et_libero_arbitr.htm . The source adapts 2 Corinthians 13:3, Romans 15:18, 2 Timothy 4:7–8, 1 Corinthians 9:17, and 2 Timothy 1:12. Notably it says “God,” “I have glory,” and “my deposit”; these have not been silently changed to the KJV’s wording. All the questions and the distinction between a promise made in mercy and fulfilled in justice are retained.
+
+[^xi-q4-bernard-merit]: Located in the same work. Musculus prints *iudicia* (“judgments” or evidences), rendered “signs” in the series concerning hidden predestination; precise intermediary collation remains open. The contrast “the way to the kingdom, not the cause of reigning” and the qualification of Romans 8:30 (“not those whom he found just”) belong to the source and are retained.
+
+[^xi-q4-bernard-saved]: Compare Bernard, *On Grace and Free Choice*, opening discussion: https://mercaba.org/DOCTORES/BERNARDO/liber_de_gratia_et_libero_arbitr.htm . The passage invokes 1 Corinthians 12:3, John 15:5, and Romans 9:16, with the source’s order retained. The print ends *consentire enim, salvare est* (“for to consent is to save”), where the expected passive *salvari* would give “to be saved,” consistent with the preceding *salvatur*. The active printed reading is retained and flagged, not silently corrected.
+
+[^xi-q4-bernard-willing]: The distinction between willing simply and willing well is retained, together with the sequence of creating grace, saving grace, and self-caused failure. The final “etc.” belongs to the printed extract. Compare Bernard’s *On Grace and Free Choice* at the preceding link.
+
+[^xi-q4-bernard-three]: The three operations and the three distinct relationships—without us, with us, through us—are retained in both the body and margin. The passage combines the thought of 2 Corinthians 3:5 and Philippians 2:13 rather than quoting one continuous biblical verse.
+
+[^xi-q4-bernard-beginning]: The body distinguishes the beginning of salvation from subsequent consent and work. The margin compresses the distinction into one sentence; it is retained as printed, rather than rewritten to eliminate the apparent tension between “neither with us” and “not without us.”
+
+[^xi-q4-fulgentius-gift]: Located in Fulgentius, *To Monimus*, Book I.7, https://la.wikisource.org/wiki/Libri_ad_Monimum . The distinction between preceding mercy enabling good willing and following mercy enabling good action is retained; the surrounding independent discussion is not imported.
+
+[^xi-q4-fulgentius-will]: Located in *To Monimus* I.9; a separate short extract under “The Same” in Musculus. Both the body and its nearly identical marginal note are retained, rather than merging them with the preceding paragraph.
+
+[^xi-q4-fulgentius-claim]: Located in *To Monimus* I.14–15. The source’s stronger second formulation, “indeed, we are salutarily forbidden,” is retained after “we are by no means permitted.” Both faith and work are explicitly included.
+
+[^xi-q4-fulgentius-operation]: Located in *To Monimus* I.8. Musculus begins with the dependent formulation *Eadem sit operatio gratiae*, rendered as a complete assertion in this extract. The good will’s beginning, continued help, and struggle against evil desire are all retained. Precise collation of the historical intermediary remains open.
+
+[^xi-q4-fulgentius-david]: Located in *To Monimus* I.9. The source repeats at greater length the assertion quoted separately on PA110. Psalm 36:23 and 67:29 in Latin numbering correspond to KJV Psalms 37:23 and 68:28. The print’s “in us” and the wording about willing his way are retained, rather than replaced by the KJV’s wording.
+
+[^xi-q4-fulgentius-every]: Located in *To Monimus* I.10. Romans 11:36 is given with “in him” rather than KJV “to him”; Philippians 2:13 is adapted in the source. Both differences and the repeated attribution of good willing and working to God are preserved. This concludes Question IIII.
