@@ -730,6 +730,27 @@
       "actual_entries": 42,
       "expected_reference_only_entries": 1,
       "actual_reference_only_entries": 1
+    },
+    {
+      "unit": "LocusXI-scripture-complete",
+      "expected_entries": 47,
+      "actual_entries": 47,
+      "expected_reference_only_entries": 1,
+      "actual_reference_only_entries": 1
+    },
+    {
+      "unit": "LocusXI-QI",
+      "expected_extracts": 2,
+      "actual_extracts": 2,
+      "expected_marginal_notes": 2,
+      "actual_marginal_notes": 2
+    },
+    {
+      "unit": "LocusXI-QII",
+      "expected_extracts": 4,
+      "actual_extracts": 4,
+      "expected_marginal_notes": 5,
+      "actual_marginal_notes": 5
     }
   ]
 }

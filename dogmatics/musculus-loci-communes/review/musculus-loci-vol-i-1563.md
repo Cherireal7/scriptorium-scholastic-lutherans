@@ -7590,7 +7590,82 @@ V. By whom, and how, wounded free choice is healed.
 
 **Romans 7.** *“For we know that the law is spiritual: but I am carnal, sold under sin. For that which I do, I approve not: for what I would, that do I not; but what I hate, that do I.”*[^xi-romans7-first]
 
-<!-- RESUME: PA103 top, LocusXI Scripture catena Romans7 continuation labelled Ibidem. LocusX complete; LocusXI outline5 and first42 Scripture entries (one pointer) translated. Basil gap PA70-IA1/PA71 unresolved. -->
+
+<!-- source: BNBBAAAAcAAJ, PA103 -->
+
+**Romans 7.** *“For I know that in me, that is, in my flesh, dwelleth no good thing. For to will is present with me, but to do good I find not. For not the good which I do, but the evil which I would not, that I do.”*
+
+*“I see another law in my members, rebelling against the law of my mind and bringing me captive to the law of sin which is in my members.”*[^xi-romans7-last]
+
+**1 Corinthians 3.** *“Neither is he that planteth any thing, neither he that watereth; but God that giveth the increase.”*
+
+**1 Corinthians 4.** *“What hast thou that thou didst not receive? If thou didst receive it, why dost thou glory, as if thou hadst not received it?”*
+
+**2 Corinthians 3.** *“Not that we are sufficient of ourselves to think any thing as of ourselves; but if we are sufficient for any thing, it is of God.”*
+
+**Philippians 2.** *“For it is God which worketh in us both to will and to do according to the good purpose of his mind.”*[^xi-catena-close]
+
+## Question I. What is free choice?
+
+### Answer
+
+### Augustine, On the Spirit and the Letter, Chapter 33
+
+*[Marginal note: What free choice is.]*
+
+Free choice, naturally bestowed by the Creator upon the rational soul, is that intermediate power which can either be directed toward faith or inclined toward unbelief.[^xi-q1-spirit33]
+
+### Augustine, Against the Pelagians, Book 3
+
+*[Marginal note: Whence free choice is named.]*
+
+I think that free choice received its name from judging by rational consideration, or discerning what it should choose and what it should refuse; or it is called free choice because it is placed in its own power, having the ability to do what it wills, which is the movement of the living and rational soul.[^xi-q1-pelagians3]
+
+## Question II. How many kinds of will are there in man?
+
+### Answer
+
+### Ambrose, On the Calling of the Gentiles, Book 1, Chapter 2
+
+*[Marginal note: An excellent statement concerning the threefold will in man.]*
+
+In every human soul there is naturally a will of some kind, by which what pleases is sought or what displeases is avoided. Of this will, so far as it concerns the natural movement weakened by the fault of the first transgression, there are two kinds, according to which man’s will is either sensual or natural. But when grace is present, a third kind is added to it through the gift of the Spirit, so that it can become spiritual and through this more excellent movement judge all affections, whencesoever they arise, by the law of heavenly reason.
+
+The sensual will, therefore, which we may also call carnal, does not rise above the movement that arises from the bodily senses.
+
+The natural will, before it is moved by the Spirit of God, even though it can raise itself above the sensual manner, nevertheless, without participation in its own love, is occupied with earthly and perishable things. In this condition, even human minds, if they do not shamefully serve the body and pleasure, and if they restrain their desires by the laws of justice and uprightness, acquire nothing beyond the reward of temporal glory. And although they fittingly adorn the present life, they nevertheless do not have the reward of eternal blessedness, because they do not refer their upright actions and good endeavors to the praise and honor of him from whom they received the ability, in that very natural discernment, to understand more loftily and shine more excellently than others.
+
+<!-- source: BNBBAAAAcAAJ, PA103-IA1 -->
+
+Since, therefore, such men fall back into love of themselves, and in their exaltation please themselves in such a way that they refer all that they judge praiseworthy in themselves not to God’s gifts but claim it for themselves, they are exiled far from that spiritual will, and have nothing in themselves by which they may be advanced to eternal life.
+
+This will, therefore—wandering, uncertain, unstable, unskilled, weak in accomplishing, ready to dare, blind in desires, swollen in honors, anxious with cares, restless with suspicions—has nothing within its own powers except readiness for peril. As long, therefore, as man is pleased by things that displease God, his will is natural. For even if he acts with good morals, he still lives badly. This is the peculiar and chief characteristic of the godly: that they glory in the Lord and love themselves only in God. For those love themselves well who love God’s works in themselves. For God also loves in us what he himself has made, and hates what he himself has not made.[^xi-q2-calling2]
+
+### The Same, Chapter 3
+
+*[Marginal note: Created good, we are born evil.]*
+
+We were all created without fault in the first man, and we all lost the soundness of our nature through that same man’s transgression. From this came inherited mortality; from this the manifold corruption of body and mind; from this ignorance and difficulty, useless cares, unlawful desires, etc.
+
+*[Marginal note: Nature, good in itself, has become evil in quality.]*
+
+Therefore, with these and other evils rushing into human nature, faith lost, hope abandoned, understanding blinded, the will captive, no one finds in himself the means of restoration. For even if there has been someone who by natural understanding endeavored to struggle against vices, he adorned only the life of this age, and that fruitlessly; he did not advance to true virtues and eternal blessedness. For without the worship of the true God, even what seems to be virtue is sin; nor can anyone please God without God, etc. That which was good by nature has therefore become evil in quality. Let it not, then, trust in its own powers, which did not stand even when they were whole; but let it seek victory through him who alone was not conquered, and conquered for all.[^xi-q2-calling3]
+
+### Augustine, On the Merits of Sins, Book 2, Chapter 18
+
+*[Marginal note: What the evil will and the good will are.]*
+
+That we turn away from God is our own doing, and this is the evil will. But that we turn toward God we cannot do unless he himself stirs and helps us, and this is the good will.[^xi-q2-merits18]
+
+### Augustine, The City of God, Book 14, Chapter 6
+
+*[Marginal note: Four kinds of will.]*
+
+For the will is in them all; indeed, they are all nothing else than acts of will. For what are desire and joy but the will’s consent to those things which we will? And what are fear and sorrow but the will’s dissent from those things which we do not will? But when we consent by seeking what we will, it is desire; when we consent by enjoying what we will, it is called joy. Likewise, when we dissent from what we do not wish to happen, such a will is fear. But when we dissent from what has happened against our will, such a will is sorrow. And altogether, according to the variety of the things sought and shunned, as man’s will is attracted or offended, so it is changed and turned into these or those affections.[^xi-q2-city14]
+
+<!-- source: BNBBAAAAcAAJ, PA104 -->
+
+<!-- RESUME: PA104 QuestionIII heading and Origen On Romans Book7, Si enim ipse quem vult eligit. LocusXI Scripture47 entries1pointer complete; QI2/2; QII4extracts5margins complete. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -9179,3 +9254,19 @@ V. By whom, and how, wounded free choice is healed.
 [^xi-john12]: John 12:39–40, invoking Isaiah 6:10. Musculus’s printed quotation omits “and hardened their heart,” which appears in KJV John 12:40. The omission is disclosed, not silently filled. John 9 is 9:39; the later entries are a reference-only pointer to John 15, then John 16:13 and 19:11.
 
 [^xi-romans7-first]: Romans 7:14–15. *Non probo* is rendered “I approve not,” clarifying the source’s wording in place of KJV’s “I allow not.” This ends PA102-IA1; a further separately labelled Romans quotation follows on PA103. So far the catena has forty-two labelled entries, including one reference-only pointer; John 3 contains two quotation blocks within its one entry.
+
+[^xi-romans7-last]: Romans 7:18–19 and 23 appear in two quotation blocks under one label. The PA102-IA1 catchword is *Ibidem*, but PA103 repeats *Roman. 7* as the actual heading. The scan reads *Non enim quod facio bonum, sed quod non volo malum, hoc ego*, a defective first clause differing from KJV “For the good that I would I do not.” Its awkward wording is retained and flagged; no absent *volo* or second negative has been inserted. The excerpt’s final *ego* is represented by the elliptical “I do.”
+
+[^xi-catena-close]: 1 Corinthians 3:7; 4:7; 2 Corinthians 3:5; Philippians 2:13, checked against the local KJV. The conditional clause in 2 Corinthians and Philippians’ “in us” (*in nobis*, against KJV “in you”) and “good purpose of his mind” are retained. This completes the catena: forty-seven labelled entries, one reference-only pointer (John 15), and two quotation blocks each under John 3 and the final Romans 7 entry.
+
+[^xi-q1-spirit33]: Located in Augustine, *On the Spirit and the Letter* 33.58. Musculus extracts the definition without the surrounding question and the following explanation of God’s calling; the omitted context has not been inserted into the translation. “Intermediate power” renders *media vis*.
+
+[^xi-q1-pelagians3]: The definition is transmitted in the pseudo-Augustinian *Hypomnesticon* against the Pelagians and Celestians, also cited historically as *De quinque responsionibus*. Its wording is independently attested in Hincmar, *De praedestinatione*, and in medieval discussions of free choice. Musculus’s heading “Augustine … Book 3” is retained; exact collation of his intermediary remains open. The source’s *vitalis et rationalis animae motus* is rendered “movement of the living and rational soul.”
+
+[^xi-q2-calling2]: *De vocatione omnium gentium* is printed here under Ambrose but published in modern editions under Prosper of Aquitaine; the historical heading is retained. *Animalis* is rendered “natural,” distinguished from “sensual” and “spiritual,” not as the modern zoological “animal.” The scan prints *sine sui amoris participatione*, “without participation in its own love”; the independent Latin has *sine summi amoris participatione*, “without participation in the highest love.” This consequential source anomaly is retained and flagged. Musculus also abbreviates the fuller discussion; no omitted examples are supplied.
+
+[^xi-q2-calling3]: Located in Book I, Chapter 7 of the independent *De vocatione* text, against the printed Chapter 3; the source’s two marginal notes and both “etc.” omissions are retained. The distinction between nature and acquired quality, and the final claim that even uninjured powers did not stand, are kept without doctrinal paraphrase. Exact full collation of the historical Latin intermediary remains open.
+
+[^xi-q2-merits18]: Located in Augustine, *On the Merits and Forgiveness of Sins* II.18.31. The printed heading reads 18, not the raw OCR’s 19. The excerpt stops before the following question about receiving God’s gifts.
+
+[^xi-q2-city14]: Located in Augustine, *The City of God* XIV.6. The opening pronouns refer to the affections enumerated in the passage; The scan prints the awkward genitive *voluntatis*, while the independent Latin has plural *voluntates*, “wills”; “acts of will” represents the intended construction, with the printed anomaly disclosed. Desire, joy, fear, and sorrow are all retained, together with the distinction between an unwanted future event and one already suffered. The extract crosses PA103-IA1/PA104 without a textual gap. Question II has four extracts and five marginal notes.
