@@ -5739,7 +5739,199 @@ Almighty God, who possesses supreme power over things, being supremely good, wou
 
 By the supremely, equally, and unchangeably good Trinity all things were created, neither supremely nor equally nor unchangeably good, yet nevertheless good even individually; but all together are very good, because from them all consists the admirable beauty of the universe. Within it, even that which is called evil, ordered as good and set in its own place, commends good things more eminently, so that they please more and are more praiseworthy when compared with evils.[^vii-q4-enchiridion]
 
-<!-- RESUME: PA78 lower, LocusVII QuestionV heading Quantanam veneratione et sedulitate and Chrysostom On Genesis Homily8 beginning Ne mireris dilecte homo enim inter visibilia omnia remain untranslated and continue PA78-IA1. QuestionIIII complete8 extracts8 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
+## Question V. With What Reverence and Diligence Should the Creation of All Things, and Each Thing Separately, Be Considered, and How Greatly Does Man Surpass the Other Creatures?
+
+**Answer.**
+
+### Chrysostom, On Genesis, Homily 8
+
+*Margin: Since man surpasses all other creatures, why he was made so late.*
+
+Do not wonder, beloved, for among all visible things man excels in dignity. For his sake all these things were founded: heaven, earth, sea, sun, moon, stars, creeping things, beasts of burden, and all brute animals. And why, you ask, was man created
+
+<!-- Source: PA78-IA1 -->
+
+later, if he surpasses the rest in dignity? Fittingly so. For when a king is about to enter a city, it is worthwhile to send his attendants and everyone else ahead, so that, with the palace well adorned, the king may dwell there more honourably. In the same way, as though about to appoint a king and prince over earthly things, he first fashioned all this adornment and at last introduced man to be set over it, showing by these deeds how highly he values this living creature.
+
+### In the Same Place, Homily 9
+
+*Margin: Why heaven was first created perfect, but the earth formless.*
+
+You have learned why he brought forth heaven perfect, but the earth formless. For we then stated two reasons: that, recognizing the Lord’s power in this superior element, you should no longer entertain the doubt that it was done through his lack of power; the other, that the earth was made our mother and nurse, and from it we are fed and exist, enjoy all other things, and return to it. For it is both our homeland and our tomb.[^vii-q5-chrysostom]
+
+### Ambrose, Hexaemeron, Book 3, Chapter 8
+
+*Margin: How God provided for human benefit through the earth’s fertility, by which it returns with interest what it receives.*
+
+What shall I say of how God’s clemency has provided for human benefit? The earth restores what it has received on loan, multiplied by an accumulation of interest. Men often deceive, and perhaps defraud their lender even of the principal; the earth remains faithful. And if at some time it has not paid, if perhaps harsh cold, excessive drought, or an immense force of rain has opposed it, in another year it compensates for the previous year’s losses. Thus even when the yield disappoints the farmer’s hope, the earth commits no fault; and when abundance smiles, the offspring of a fruitful mother pours forth, so that it never inflicts any loss upon its creditor. But what is the appearance of a full field! What fragrance! What sweetness! What delight for farmers! What can we adequately explain, if we use our own speech?[^vii-q5-fertility]
+
+### In the Same Place
+
+*Margin: Herbal remedies are known even to brutes.*
+
+A sick deer chews little olive branches and becomes well. Gnawed olive leaves also free locusts from sickness. Bramble leaves thrown upon a serpent kill it. Gnats will not touch you if you boil wormwood with oil and anoint yourself with it.[^vii-q5-herbs]
+
+### Ambrose, Book 6, Epistle 38
+
+*Margin: Why man was created after the founding of all things.*
+
+Thus heaven was founded first, and man last, as a kind of heavenly creature upon earth. For although in body he is compared with beasts, in soul he is numbered with heavenly beings. For as we have borne the image of the earthly, let us also bear the image of the heavenly. How is he not heavenly who was made in the image and likeness of God? Rightly, therefore, in the establishment of the world, heaven is first and heaven last, in which God, who is beyond heaven, is the God of heaven. Indeed, “Heaven is my throne” is understood rather of this. For God does not sit upon an element, but in man’s heart. Hence the Lord also says, “We will come unto him, and make our abode with him.” Therefore heaven is the beginning of the world’s work, and man its end. Heaven is of the world; man is above the world. For the former is a portion of the world; the latter is an inhabitant of Paradise, Christ’s possession.[^vii-q5-letter38]
+
+<!-- Source: PA79 -->
+
+### In the Same Place
+
+*Margin: What man’s excellence among all creatures is, and how great it is.*
+
+Yet man came forth last of all creatures, pleasing in appearance, exalted in mind, to be a marvel to every creature. In him, after the likeness of the eternal God, there was to be an invisible mind clothed in human form. Hence there is *nous*, the soul’s vigour, claiming for itself, as a ruler, dominion over soul and body. Although the other animals do not see it, they nevertheless stand in dread of it, just as we fear God whom we do not see, and fear him all the more because we do not see him.[^vii-q5-nous]
+
+### In the Same Place
+
+*Margin: Even after the Fall, animals recognize man’s excellence and dominion.*
+
+By this vigour of mind, therefore—to return whence I digressed—he both subdues things outside himself and sees things separate and distant, and subjects animals stronger in bodily might. He inspires in the others such reverence for himself that they tremble as though before a king, obey his voice, and, although irrational, recognize reason; and he impresses upon them a discipline which nature did not bestow. Indeed, wild beasts, seeing his gentleness, become tame at his command. Often they have restrained their bites at the restraining sound of a human voice.
+
+We see hares caught without injury by dogs’ harmless teeth; lions themselves release their prey if a human voice rings out; leopards and bears are urged on and recalled by voices; horses neigh at men’s applause and soften their pace in silence. Indeed, often unwhipped horses pass those that have been whipped, so much more strongly does the tongue’s lash urge them on. But what shall I say of their gifts? The ram grows its fleece to please man and is plunged into the river to increase its brightness. Sheep also choose better pasture so that, full of milk, they may swell their udders with sweeter nourishment; they undergo the pains of birth to bring man their gifts. Bulls groan all day with the plough pressed down into the furrows. Camels, besides their service in bearing burdens, offer themselves to be shorn, like rams, so that the different animals may bring him their tribute as to a king and pay an annual tax. The horse, proud of so great a rider, gathers its haughty steps, and, bending its back for the master to mount, spreads its back beneath its lord’s seat.[^vii-q5-dominion]
+
+### Gregory Nazianzen, On Theology, Book 2
+
+*Margin: How great is the diversity of creatures’ natures and properties.*
+
+Therefore, leaving these things aside, consider for me that swimming nature which is borne through the waters with a gliding balance and, as it were, flies through the liquid element. While it moves in its own watery air as in its delights, it is endangered in this air of ours, just as we are endangered in water. Then consider the habits of that kind, its pursuits, matings, births, sizes, beauties, fixed dwellings, wanderings of those that roam, gatherings and withdrawals—in short, the properties of each, almost no less varied than those of earthly creatures. Consider also the friendships and factions of some among themselves, and the oppositions of others both in appearance and in name. After these things, weigh also the flocks and varieties of birds, whether you consider their form or their colours.
+
+### In the Same Place
+
+*Margin: Wonderful variety in creatures.*
+
+Who gave the cicada a plectrum in its breast? Who gave the songs and chirpings with which the branches of trees resound, when those creatures, cheered by the sun’s warmth, pay in the groves their appointed task of midday music
+
+<!-- Source: PA79-IA1 -->
+
+with such sweetness to the hearers that by their voice they sometimes detain travellers from their intended journey? With whom leading the song does the swan weave its melody, when, spreading its wings into the breeze like pipes, it makes its tunes? Then—to pass over forced voices and whatever arts they devise in imitation of nature.[^vii-q5-gregory-song]
+
+### In the Same Place
+
+*Margin: The peacock’s nature and beauty.*
+
+By whose authorship is the peacock, a thoroughly proud and curious bird, so attentive to its beauty and so ambitious that—for it is aware of its own beauty—if it ever notices anyone present, or, as they say, strives to court females, it raises its neck and spreads its feathers in a circle, glittering with the appearance of gold and the brightness of stars, displaying them to its admirers as a spectacle, with a certain proud gait arranged for this purpose?
+
+### In the Same Place
+
+*Margin: The wonderful nature of birds and bees.*
+
+If you can, explain by what ingenuity birds construct their nests on cliffs, in trees, and on roofs, not only to protect themselves from the injuries of the weather, but also to be pleasing in form and suited to nourishing their young. Next, whence do bees and spiders have so much industry and art? The former join their honeycombs in cells and fasten them together through six-angled tubes, which, leaving equal spaces between, they build in such a way that in their midst, as though with a wall interposed, through the joining of right angles they establish dwellings for themselves. These they fashion in hives so dark, by an unseen art of construction.
+
+The latter, meanwhile, though nothing is visible from which they begin their weaving, nevertheless weave intricate, inextricable webs through threads so fine and almost airy, drawn out in manifold forms. These provide at once a dwelling by no means mean and a wonderful trap for catching weaker living creatures as food. And what Euclid, occupied otherwise in fashioning lines which exist nowhere, and anxiously labouring over demonstrations, has attained this ingenuity by imitation?[^vii-q5-gregory-art]
+
+### Bernard, in the Book On Loving God
+
+*Margin: Re-creation is greater than creation.*
+
+If I owe my whole self for having been made, what shall I now add for having been remade in this way? For I was not remade as easily as I was made. In the first work he gave me to myself; in the second, himself; and where he gave himself, he restored me to myself. Given and restored, therefore, I owe myself for myself, and I owe myself twice.[^vii-q5-bernard]
+
+### Anselm, On God’s Mercy
+
+*Margin: Man is the most excellent of all creatures.*
+
+I admonish you to remember without ceasing how sweet and how good your Creator is toward you. How great was his goodness, that, when you did not exist, he created you; and that he made you not a beast or a creature without sensation, but that creature which could understand and love him and possess with him his eternity and eternal happiness![^vii-q5-anselm]
+
+<!-- Source: PA80 -->
+
+# VIII. Of Angels
+
+**I.** What angels are, whence they have holiness, when they were created, and whether all are equal in dignity.
+
+**II.** How angels assume human bodies and lay aside the bodies they have assumed.
+
+**III.** Angels’ offices toward men.
+
+**IIII.** Angels appointed as guardians to individual godly persons.
+
+**V.** What kind of life should be lived because of the guardianship and presence of angels.
+
+**VI.** In what respects angels differ from men.
+
+## Angels: Scripture Testimonies
+
+**Genesis 19.** See the chapter.
+
+**Genesis 28.** Jacob saw angels descending and ascending by a ladder, and the Lord leaning upon the ladder.
+
+**Genesis 24.** He shall send his angel before thee.
+
+**Genesis 32.** Jacob went on his way, and angels met him. When Jacob saw them, he said, “This is God’s camp.”
+
+**Genesis 48.** The Angel which redeemed me from all evil, bless these lads.[^viii-catena-genesis]
+
+**Exodus 14.** The angel of the Lord, which went before the camp of Israel, removed and went behind them.
+
+**Exodus 23.** Behold, I will send my angel to go before thee, and keep thee in the way, and bring thee into the place which I have prepared for thee.
+
+**Exodus 32.** Mine angel shall go before thee.
+
+**Joshua 5.** See the chapter.
+
+**Judges 2.** The angel of the Lord came up from Gilgal to the place of weeping, and said, “I brought you out of Egypt, and brought you into the land.”
+
+**2 Kings 24.** When the angel of the Lord stretched out his hand over Jerusalem to destroy it, the Lord had pity upon the affliction, and said to the angel striking the people, “It is enough: stay thy hand.”
+
+**4 Kings 6.** Fear not: for they that be with us are more than they that be with them. And Elisha prayed, and said, “Lord, open this servant’s eyes, that he may see.” And the Lord opened the servant’s eyes, and he saw; and behold, the mountain was full of horses and chariots of fire round about Elisha.
+
+**4 Kings 19.** It came to pass that night that the angel of the Lord came and smote in the camp of the Assyrians an hundred fourscore and five thousand.[^viii-catena-histories]
+
+**Tobit 3.** The holy angel of the Lord, Raphael, was sent to heal them both.
+
+**Tobit 5.** Tobias said to them, “Go well, and may God be on your journey, and may his angel accompany you.”
+
+<!-- Source: PA80-IA1 -->
+
+**Tobit 9.** Tobias called to himself the angel, whom indeed he supposed to be a man.[^viii-catena-tobit]
+
+**Job 23.** If there is an angel speaking for him, one of thousands, to declare the man’s uprightness, he will have mercy on him and say, “Deliver him, that he go not down into corruption.”
+
+**Psalm 33.** The angel of the Lord is round about them that fear him, and delivers them.
+
+**Psalm 90.** He hath given his angels charge over thee, to keep thee in all thy ways, lest thou dash thy foot against a stone.
+
+**Psalm 103.** Thou makest thy angels spirits, and thy ministers a burning fire.
+
+**Isaiah 63.** In all their affliction he was not afflicted, and the angel of his presence saved them.[^viii-catena-job-psalms]
+
+**Judith 13.** The Lord himself liveth, for his angel hath guarded me both as I went hence, and as I remained there, and as I returned hither from there.
+
+**Baruch.** But my angel is with you.
+
+**Daniel 3.** The angel of the Lord descended with Azariah and his companions into the furnace.
+
+**Daniel 10.** God hath sent his angel, and hath shut the lions’ mouths, and they have not hurt me.
+
+But the prince of the kingdom of Persia withstood me one and twenty days.
+
+And behold, Michael, one of the chief princes, came to my aid.
+
+And now I will return to fight against the prince of Persia.
+
+**Daniel 13.** Behold, the angel of God, having received the sentence from him, shall cut thee in half.
+
+**2 Maccabees 11.** As they went forth together from Jerusalem with ready spirit, there appeared before them a horseman in white clothing, with golden armour, brandishing a spear.[^viii-catena-apocrypha]
+
+**Matthew 4.** And, behold, angels came and ministered unto him.
+
+**Matthew 18.** Their angels behold the face of my Father.
+
+**Matthew 26.** Thinkest thou that I cannot now pray to my Father, and he shall give me more than twelve legions of angels?
+
+**Luke 16.** It came to pass that the beggar died, and was carried by the angels into Abraham’s bosom.
+
+**Hebrews 1.** Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation?
+
+**Acts 5.** But the angel of the Lord by night opened the prison doors, etc.
+
+**Jude.** Yet Michael the archangel, when contending with the devil he disputed about the body of Moses, etc.
+
+**Revelation 12.** See the chapter.[^viii-catena-nt]
+
+<!-- RESUME: PA80-IA1 lower, LocusVIII QuestionI heading Angeli quid sunt unde sanctitatem habent and Origen Periarchon Book1 Chapter1 beginning Est etiam illud in Ecclesiastica praedicatione remain untranslated. Angels Scripture catena complete35 labelled entries including3 reference-only pointers; Daniel10 includes4 quotation blocks. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -6918,3 +7110,33 @@ By the supremely, equally, and unchangeably good Trinity all things were created
 [^vii-q4-freechoice]: The scan reads Book 3, Chapter 13, rather than the corrupted raw OCR. *Vitium* is rendered “defect,” retaining its general application to nature rather than restricting it to moral wrongdoing. The final sentence is located at *On Free Choice* 3.13.38, https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm . The initial assertion about nature’s goodness is retained as printed; its exact joining with the following sentence remains open to collation.
 
 [^vii-q4-enchiridion]: These passages correspond to Augustine’s *Enchiridion* 11 and 10–11 respectively, in reversed excerpt order; compared with https://www.augustinus.it/latino/enchiridion/enchiridion_libro.htm . The scan prints *bonum ordinatum*, rendered “ordered as good,” where the familiar independent text reads *bene ordinatum*, “well ordered”; the apparent corruption is disclosed rather than silently repaired. The marginal note says creatures are individually and collectively “very good,” while the body distinguishes individually “good” from collectively “very good”; both are retained. Question IIII contains eight extracts and eight marginal notes, all preserved.
+[^vii-q5-chrysostom]: Both historical homily references are retained. The second extract’s *non ultra ambigas, propter impotentiam illius factum esse* is awkward: the translation treats the claim of divine impotence as the doubt to be dismissed, in view of the preceding appeal to God’s power. The Latin construction remains open to independent collation; it has not been turned into an assertion that God was powerless.
+
+[^vii-q5-fertility]: The scan’s book numeral is poorly printed and is read as 3, consistent with the preceding *Hexaemeron* material; Chapter 8 is clear. The loan, principal, interest, creditor, and compensation imagery is preserved. Exact independent collation of this extract remains open.
+
+[^vii-q5-herbs]: These historical claims are retained as quoted assertions, not present-day medical or veterinary guidance. The text says olive leaves, locusts, bramble, and wormwood; none has been replaced with a presumed botanical correction. The full short extract was located and compared in *Hexaemeron* 3, Chapter 8, at https://la.wikisource.org/wiki/Hexaemeron/III .
+
+[^vii-q5-letter38]: The printed heading is Book 6, Epistle 38. The following group has parallels in Ambrose’s letters, including the passage beginning *Processit tamen postremus* at https://la.wikisource.org/wiki/Epistolarum_classis_I_%28Ambrosius%29/5 . Historical numbering and the exact intermediary edition remain unestablished. Biblical allusions are 1 Corinthians 15:49, Genesis 1:26, Isaiah 66:1, and John 14:23. The Pauline clause is hortatory, *portemus*, “let us bear,” rather than the KJV’s future “we shall also bear.” The difficult phrase ends *Deus coeli est*, as also in the independent parallel; “the God of heaven” supplies the understood divine title. The preceding *quod ultra coelum est* construction remains awkward and is rendered as referring to God beyond heaven.
+
+[^vii-q5-nous]: An enlarged crop of PA79 confirms Greek *nous* (mind) in both sentences, also present in the independent Ambrose parallel cited above. The first occurrence is translated “mind”; the second is retained with its immediate explanation, “the soul’s vigour.” Musculus reads *Hinc est* (“Hence there is”), where the parallel has *Hic est* (“This is”); the printed reading is retained.
+
+[^vii-q5-dominion]: The entire second Ambrose continuation is retained, including the animals’ gifts and tribute imagery. The scan reads *ut arietes* after the camels’ being shorn, rendered “like rams.” This clause and the natural-history claims have not been modernized. The parallel’s exact variants remain to be collated.
+
+[^vii-q5-gregory-song]: The four Gregory extracts correspond to the second theological oration, Oration 28.24–25; parallel located at https://www.newadvent.org/fathers/310228.htm . The source’s long Latin restatement is translated in its own order and wording. The cicada’s *plectrum* is the instrument used to strike strings; the musical metaphor is retained. The final *Tum, ut praetermittam* clause is grammatically suspended in the printed excerpt; it is not completed with invented text. The boundary PA79/PA79-IA1 repeats *persolvunt* as a catchword and body word; it is translated once.
+
+[^vii-q5-gregory-art]: The nest, honeycomb, spiderweb, and Euclid comparisons belong to Oration 28.25. The wording about bees’ angles and walls is retained without imposing a modern geometric reconstruction. *Lineis, quae nusquam sunt* is rendered “lines which exist nowhere,” preserving the contrast with abstract geometry. The marginal heading names birds and bees, although the body also treats spiders; it has not been expanded.
+
+[^vii-q5-bernard]: The passage also appears under “Creation” in the *Manipulus florum*, https://manipulus-project.wlu.ca/lemmata/Creacio.html , attributed to Bernard’s *On Loving God*. Musculus ends at “I owe myself twice”; the further questions in the parallel have not been added. *Recreatio* in the margin is re-creation or restoration, not recreation as amusement.
+
+[^vii-q5-anselm]: The historical heading “Anselm, On God’s Mercy” is retained. Exact work, location, and attribution remain unresolved; the heading alone does not authenticate the passage. Question V preserves thirteen extracts and thirteen marginal notes, completing the translated text of Locus VII. Locus VIII’s six outline items are also retained; its Scripture catena has not yet been translated.
+[^viii-catena-genesis]: References are Genesis 28:12–13, 24:7, 32:1–2, and 48:16; Genesis 19 is a reference-only pointer. The source reverses “ascending and descending” and describes the Lord as *innixum scalae*, “leaning upon the ladder,” rather than substituting the KJV’s “stood above it.” “Camp” renders *castra* in Genesis 32. The source order 28 before 24 is retained.
+
+[^viii-catena-histories]: Exodus 14:19, 23:20, 32:34; Judges 2:1; 2 Samuel 24:16 (printed 2 Kings); 2 Kings 6:16–17 and 19:35 (printed 4 Kings). Joshua 5 is a reference-only pointer. Judges translates Bochim as “the place of weeping”; the Samuel excerpt says the Lord had pity on the affliction rather than the KJV wording “repented him of the evil.” The source’s wording and limits are preserved.
+
+[^viii-catena-tobit]: The three excerpts retain the Latin Tobit tradition: Raphael is explicitly called the holy angel of the Lord; the elder Tobias blesses the travellers; the younger Tobias still supposes his companion human. The printed chapter references 3, 5, and 9 are retained; exact verse mapping varies between Latin and English traditions and remains open to edition-specific collation.
+
+[^viii-catena-job-psalms]: Printed Job 23 is Job 33:23–24; the erroneous reference is retained. The angel speaking for the sufferer and “corruption” follow the Latin. Psalms 33, 90, and 103 correspond to Psalms 34:7, 91:11–12, and 104:4. The Psalm 90 excerpt omits the clause about bearing the person in their hands; Psalm 103 uses the second person. Isaiah 63:9 explicitly includes *non*, “not,” unlike the KJV’s “he was afflicted”; the negation is retained, not harmonized away.
+
+[^viii-catena-apocrypha]: Judith’s extended assertion follows the Latin tradition in Chapter 13. Baruch gives no chapter in print; the clause is Baruch 6:6, compared at https://www.biblindex.org/en/bible/vulgata/ba-6 . Daniel 3’s Azariah passage belongs to the additions, commonly Latin 3:49. The first sentence under printed Daniel 10 actually comes from Daniel 6:22; the next three blocks are Daniel 10:13 and 20. Daniel 13:55 belongs to Susanna. The horseman is 2 Maccabees 11:8; compare https://www.biblegateway.com/passage/?search=II+Machabaeorum+11&version=VULGATE . All four quotation blocks under the single Daniel 10 label remain in their printed sequence.
+
+[^viii-catena-nt]: Matthew 4:11, 18:10, 26:53; Luke 16:22; Hebrews 1:14; Acts 5:19; Jude 9. The scan reads Matthew 18, not the raw OCR’s 15, and Revelation 12, not its 11. Matthew 18 omits “always” and the surrounding heavenly-location clauses; Matthew 26 omits “presently.” Jude and Acts explicitly end with “etc.” Revelation 12 is a reference-only pointer. The complete catena contains thirty-five labelled entries, including three reference-only pointers; Daniel 10 has four quotation blocks under one label. Canonical passages were compared with the project’s local KJV text, preserving substantive Latin differences.
