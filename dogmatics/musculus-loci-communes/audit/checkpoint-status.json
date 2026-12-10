@@ -1,7 +1,7 @@
 {
-  "master_sha256": "fd969a311b0ef9759cb095aebc747994bc1ce96a0ea46b6f5add9f6e3dae1e0d",
-  "word_count_including_notes_and_anchors": 152372,
-  "footnote_definitions": 717,
+  "master_sha256": "b8daef57ea232bcf869a2dea2efad3639cb4cac8fb983b5836e33c01f9193169",
+  "word_count_including_notes_and_anchors": 154913,
+  "footnote_definitions": 732,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA93-IA1 lower, LocusIX QuestionVI third Tertullian extract, IBIDEM / Videamus nunc, continues PA94. QVI first5 extracts5 margins complete. QIII5/5 QIIII7/7 QV3/3 complete. Basil gap PA70-IA1/PA71 unresolved."
+    "PA95 middle, LocusX DE HOMINE DEQUE EIUS VITA ET FRAGILITATE heading and outline. LocusIX complete: outline7 Scripture7 QI10/10 QII16/16 plus Luther5 pairs1 margin QIII5/5 QIIII7/7 QV3/3 QVI16/16 QVII4/4. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

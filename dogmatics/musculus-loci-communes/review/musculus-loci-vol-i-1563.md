@@ -6872,7 +6872,118 @@ For what use of nature, what fruit of the world, what savor of the elements does
 
 Furthermore, if all things are subject to the soul through the flesh, they must also be subject to the flesh through which you use them. Thus the flesh, while reckoned the soul’s minister and handmaid, is found to be its partner and coheir: if of temporal things, why not also of eternal things? And these considerations, drawn as it were from the common form of the human condition, may have procured support for the flesh.[^ix-q6-tertullian-end7]
 
-<!-- RESUME: PA93-IA1 lower, LocusIX QuestionVI third Tertullian extract, IBIDEM / Videamus nunc, continues PA94. QVI first5 extracts5 margins complete. QIII5/5 QIIII7/7 QV3/3 complete. Basil gap PA70-IA1/PA71 unresolved. -->
+
+### The Same
+
+<!-- source: BNBBAAAAcAAJ, PA93-IA1 lower -->
+
+*[Marginal note: Whether the flesh is more excellent than the soul.]*
+
+Let us now consider also, from the distinctive character of the Christian name, how great a privilege this trifling and sordid substance has with God—even though it would have been sufficient for it that no soul at all can obtain salvation unless it has believed while in the flesh. So truly is the flesh the hinge of salvation. When the soul is bound to God through the flesh, it is the flesh itself that makes it possible for the soul to be bound. The flesh is also washed, so that the soul may be cleansed. The flesh is anointed, so that the soul may be consecrated. The flesh is signed, so that the soul also may be fortified. The flesh is overshadowed by the laying on of the hand, so that the soul also may be illuminated by the Spirit. The flesh
+
+<!-- source: BNBBAAAAcAAJ, PA94 -->
+
+feeds upon the body and blood of Christ, so that the soul also may be nourished by God. Therefore those whom works unite cannot be separated in their reward.[^ix-q6-tertullian8]
+
+### The Same
+
+*[Marginal note: The flesh falls, whence it is called a fallen body and a corpse from falling; the soul neither collapses nor falls.]*
+
+Indeed, it is the flesh that is overthrown by death, so that from falling it is accordingly called a corpse. The soul, however, neither falls in the meaning of the word nor collapses in its condition. It is itself what brings collapse upon the body when it has breathed forth, just as it is itself what raised the body from the earth when it entered. What raised it by entering cannot fall. What strikes it down by departing cannot collapse. I shall state it more closely: the soul does not fall even into sleep with the body; not even then is it laid low with the flesh. Rather, it is active and tossed about in dreams; but it would be still if it lay prostrate. Thus it does not fall in the reality of death, since it does not collapse even in death’s image.[^ix-q6-tertullian18]
+
+### The Same
+
+*[Marginal note: Neither the soul without the flesh nor the flesh without the soul is called man.]*
+
+Furthermore, the soul by itself is not man, since it was inserted afterward into the fashioned thing already called man; nor is the flesh without the soul man, since after the soul’s departure it is designated a corpse. Thus the word “man” is in a certain manner a clasp binding together two substances, under which designation they cannot exist except as joined together.[^ix-q6-tertullian-man]
+
+### The Same
+
+*[Marginal note: Without the soul there is no sensation, and therefore the flesh’s sensations must be referred to the soul.]*
+
+But if there is no sensation without the soul, understand that the sensation of the flesh must be referred to the soul, sometimes assigned to the flesh—“assigned to another roots” [text uncertain]—because it is administered for the flesh’s sake and through the flesh. And therefore he says that transgression dwells in the flesh, because the soul also is brought into transgression. It is a tenant of the flesh, which has indeed been put to death, but not on its own account, rather on account of transgression. For elsewhere also he says: “How is it that even now, as though living in the world, you pass sentence?” He is writing not to the dead but to those who ought to cease living in a worldly manner.[^ix-q6-tertullian46]
+
+### Chrysostom, On Genesis, Homily 13
+
+*[Marginal note: The body is the soul’s instrument, which has the soul to move it.]*
+
+Therefore, when you hear Scripture saying, “God formed man,” consider the same power as when it says, “Let there be.” And again, when you hear, “He breathed into his face the breath of life,” consider this again to be the work that seemed good to him. And just as he brought forth incorporeal powers, so certainly he commanded that body made from dust to have a rational soul that could use its bodily members. For this body, formed according to the Lord’s command, was like an instrument that needed someone to move it. Indeed, it was like a lyre, which needs someone able by his art and knowledge to produce the melody suitable to it.[^ix-q6-genesis13]
+
+### Chrysostom, On John, Homily 1
+
+*[Marginal note: How the soul, disturbed by various affections, performs its office less well, if it is offended by sloth.]*
+
+For just as the sight of the eyes, when pure and clear, sees everything sharply and does not struggle even to detect the smallest objects, but, if some unhealthy fluid descends from the head or some mist rises to the eye, a dense cloud is placed before the pupil that does not allow it to see even larger bodies, so it happens with the soul’s use. When every disturbance that had offended it has been purged away, it intently
+
+<!-- source: BNBBAAAAcAAJ, PA94-IA1 -->
+
+sees all useful things. But when it is troubled by very many affections, it loses all that power, so that it cannot perceive anything lofty. Rather, as soon as a cloud has been put in its way, together with sleep and sloth, it despises the things useful for virtue and life, having no eagerness to pursue them.[^ix-q6-john1]
+
+### The Same, Chapter 23
+
+*[Marginal note: The soul, disturbed by affections, can accomplish nothing great.]*
+
+For the soul entangled in affections certainly cannot perceive anything great or noble; rather, disturbed as though by a certain inflammation of the eyes, it dwells in darkness.[^ix-q6-john23]
+
+### Augustine, The City of God, Book 14
+
+*[Marginal note: Pains and affections belong to the soul, not to the body.]*
+
+The pains called pains of the flesh belong to the soul in the flesh and arise from the flesh. For what does the flesh by itself, without the soul, suffer or desire? But that which does not desire, or is said to suffer pain, is either the man himself or something of the soul that an affection of the flesh affects.[^ix-q6-city14-repeat]
+
+### Augustine, On the Spirit and the Soul, Chapter 3
+
+*[Marginal note: The soul, which moves the senses, retains its rational faculty without the flesh.]*
+
+Man consists of two substances, soul and flesh: soul with reason, flesh with its senses. Yet the flesh does not move those senses without the soul’s fellowship; but the soul retains its rational faculty without the flesh.[^ix-q6-spirit3]
+
+### Jerome, Against Jovinian, Book 2
+
+*[Marginal note: The senses are like horses; the soul, like a charioteer, holds the reins of the runners.]*
+
+The bodily senses are like horses running without reason; the soul, however, like a charioteer, holds the reins of the runners. And just as horses without a driver rush headlong, so the body without reason and the soul’s command is borne toward its own destruction.[^ix-q6-jerome-horses]
+
+### The Same
+
+*[Marginal note: The soul is compared to a tutor, the body to a boy.]*
+
+Another comparison of body and soul is also put forward by the philosophers, who say that the body is a boy and the soul a tutor. Hence the historian also says: “We chiefly employ the soul’s command and the body’s service.”[^ix-q6-jerome-tutor]
+
+## Question VII. What is the state of souls after departure from the body?
+
+### Answer
+
+### Chrysostom, On Matthew, Homily 29
+
+<!-- source: BNBBAAAAcAAJ, PA94-IA1 lower -->
+
+*[Marginal note: It is proved that the souls of the departed do not wander here after death.]*
+
+For a soul separated from the body cannot wander in these regions. For the souls of the righteous are in the hand of God. But if the souls of the righteous are there, those of infants are there likewise, for they have not sinned. The souls of sinners, however, are led away immediately after this departure, as is made plain by Lazarus and the rich man. But elsewhere also the Lord says: “Today they will require your soul from you.” Therefore, when a soul has departed from the body, it cannot wander here among us; and this is not without reason. For if those who travel upon the familiar and known earth, clothed with a body, do not know where they are to go when they enter unknown regions unless they have a guide, how much more will the soul, having left the body and entered a life and way entirely new to itself, be ignorant of where it is to go unless it obtains a guide? From many passages of Scripture it can be proved that the souls of righteous
+
+<!-- source: BNBBAAAAcAAJ, PA95 -->
+
+men do not wander here after death. For Stephen says: “Receive my spirit.” And Paul desired to depart and to be with Christ. Concerning the patriarch also Scripture said: “And he was gathered to his fathers, nourished in a good old age.”[^ix-q7-chrysostom]
+
+### The Same
+
+*[Marginal note: That the souls of the unrighteous do not wander here either is proved by the rich man’s example.]*
+
+But that the souls of sinners also cannot remain here, you may hear from the rich man, who earnestly asks for this yet obtains nothing. For if the souls of men could dwell here, he himself would have come, as he desired, and would have informed his own people about the torments of hell. From this passage of Scripture it is also plainly evident that, after their departure from the body, souls are led to a certain fixed place, whence they cannot return of their own will, but await there the terrible day of judgment.[^ix-q7-richman]
+
+### Augustine, On the Spirit and the Soul, Chapter 30
+
+*[Marginal note: The soul’s state after release from the body.]*
+
+The soul, stripped of the flesh, lives, sees, and hears, and vigorously retains all its senses and faculties, being pure, subtle, swift, and perpetual. And just as God is everywhere in himself, so the soul is in a certain manner everywhere in itself; and hence, after the body, the soul will be where it was active in the body.[^ix-q7-spirit30]
+
+### Bernard, Sermon 107
+
+*[Marginal note: The three states of souls.]*
+
+You have observed that there are three states of holy souls: the first, namely, in a corruptible body; the second, without the body; the third, in a body already glorified. The first is in warfare; the second in rest; the third in consummated blessedness.[^ix-q7-bernard107]
+
+<!-- RESUME: PA95 middle, LocusX DE HOMINE DEQUE EIUS VITA ET FRAGILITATE heading and outline. LocusIX complete: outline7 Scripture7 QI10/10 QII16/16 plus Luther5 pairs1 margin QIII5/5 QIIII7/7 QV3/3 QVI16/16 QVII4/4. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -8308,3 +8419,20 @@ Furthermore, if all things are subject to the soul through the flesh, they must 
 [^ix-q6-city21]: The passage is located in Augustine, *City of God* 21.3. The closing reference is to the rich man in Luke 16:23–24; the source’s *apud inferos* is rendered “in the underworld.” The repeated distinction between the soul’s suffering with the body, in the body, and apart from the body is preserved.
 [^ix-q6-tertullian7]: This extract and the next belong to Tertullian, *On the Resurrection of the Flesh* 7. “Sprinkled with divine power” renders Musculus’s *divina potestate respersa*. The speech clause, including silent prior speech, is retained rather than paraphrased away; the precise Latin intermediary remains unestablished.
 [^ix-q6-tertullian-end7]: Musculus presents this as a separate extract with its own marginal note; it has not been merged with the preceding passage. The next separately headed extract begins the discussion corresponding to chapter 8.
+
+[^ix-q6-tertullian8]: Tertullian, *On the Resurrection of the Flesh* 8.1–3. The separate bodily actions—washing, anointing, signing, laying on of the hand, and feeding—are all retained. Musculus prints *anima alligi possit*, “the soul may be bound,” where the independent Latin has *anima eligi possit a deo*, “the soul may be chosen by God.” The printed reading is retained. The first phrase *de propria … forma* is rendered as the distinctive character of the Christian name.
+[^ix-q6-tertullian18]: Located in *On the Resurrection of the Flesh* 18. The wordplay associates *cadaver* (“corpse”) with *cadere* (“to fall”). The marginal note additionally uses *caduca*, rendered “fallen body”; neither term is silently omitted. The repeated entering/departing and falling/raising contrasts are retained.
+[^ix-q6-tertullian-man]: Located in Tertullian, *On the Resurrection of the Flesh* 40. The image of the *fibula*, a clasp or brooch, expresses the conjunction of the two substances under the name “man.” The source’s assertion that the formed body was already called man is retained.
+[^ix-q6-tertullian46]: The enlarged scan prints the garbled sequence *carni interdum deputatum alij radices deputatum*. The independent Latin of *On the Resurrection of the Flesh* 46 has only *carni interdum deputatum*. The additional words are represented and flagged, not silently dropped or treated as a secure sentence. Musculus also prints *quia et anima delinquentiae inducitur*, whereas the independent text reads *quia et anima, a qua delinquentia inducitur*, “because the soul also, from which transgression is introduced.” The printed wording is retained. The final quotation recalls Colossians 2:20 but is not the KJV wording; it has not been silently harmonized.
+[^ix-q6-genesis13]: The references are to Genesis 2:7 and the creation commands of Genesis 1. The source’s “face,” rather than the KJV’s “nostrils,” is retained. Historical homily number 13 and the Latin lyre comparison have not been independently collated in full.
+[^ix-q6-john1]: The eye-and-cloud analogy is also found in the transmitted *Homilies on John*. The exact historical homily correspondence remains open. The source’s concluding *contemnit* (“despises”) and references to sleep and sloth are retained. The long marginal note is reproduced separately from the body; neither is used to replace the other.
+[^ix-q6-john23]: Musculus prints *cap.* 23, not an explicit homily heading. The number and the separate short extract are preserved. Its precise location in an independent edition remains open.
+[^ix-q6-city14-repeat]: This repeats part of *City of God* 14.15 already excerpted in Question IIII. Musculus now prints *Sed quod non concupiscit, vel dolere dicitur*, containing an affirmative *non* that is absent from the earlier excerpt and the independent Latin *Sed quod concupiscere caro dicitur vel dolere*. The resulting awkward negation is retained and flagged rather than silently corrected. Both occurrences are preserved.
+[^ix-q6-spirit3]: The heading is retained as printed; *On the Spirit and the Soul* is a medieval pseudo-Augustinian work. This passage distinguishes the flesh’s sensory activity from the soul’s retention of reason apart from the flesh. The historical chapter division has not been independently collated here.
+[^ix-q6-jerome-horses]: Independently located in Jerome, *Against Jovinian* II.10. The horses, reins, and driver are all present in the Latin; the image has not been condensed into a general statement about self-control.
+[^ix-q6-jerome-tutor]: This immediately follows the preceding comparison in *Against Jovinian* II.10. “The historian” is Sallust, *The Conspiracy of Catiline* 1.2. Musculus ends after the command/service sentence; the next sentence of Jerome and Sallust is not part of this excerpt and has not been inserted.
+
+[^ix-q7-chrysostom]: The two Chrysostom extracts correspond to *Homilies on Matthew* 28.3 in the comparison edition; Musculus’s heading gives 29. Scriptural allusions are Wisdom 3:1; Luke 16:19–31; Luke 12:20; Acts 7:59; Philippians 1:23; and the patriarchal death traditions, especially Genesis 25:8 and 15:15. “Today they will require” is retained from the excerpt rather than changed to the KJV’s “This night thy soul shall be required.” The assertion about infants and the composite wording about the patriarch are retained as part of the quoted author’s argument.
+[^ix-q7-richman]: This continues the same Chrysostom passage, but Musculus separates it under its own heading and marginal note. Luke 16:27–28 has the rich man asking that Lazarus be sent to his father’s house; the statement that the rich man himself would have come is the homilist’s argument, not a verbatim biblical statement. The distinction is retained.
+[^ix-q7-spirit30]: The historical attribution to Augustine is retained; this is the medieval pseudo-Augustinian *On the Spirit and the Soul*. Musculus prints *cita* (“swift”), not the OCR’s misreading, and *post corpus*, literally “after the body.” The final spatial expression is translated without supplying an unprinted account of where the separated soul resides. Exact independent chapter collation remains open.
+[^ix-q7-bernard107]: Musculus’s historical sermon number 107 is retained. Its correspondence to modern arrangements of Bernard’s sermons remains unestablished. The narrowing lines in the source are a prose ending, not verse; all three states and their corresponding warfare, rest, and blessedness are retained.

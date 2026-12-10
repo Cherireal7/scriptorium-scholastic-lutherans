@@ -93,5 +93,7 @@ T89,PA91-IA1 QIII heading,PA91-IA1 end,QIII first4 extracts4 margins,translated,
 T90,PA92 Bernard,PA92-IA1 QIIII end,QIII final1/1 total5/5;QIIII7/7,translated,PA92–PA92-IA1 enlarged scans/OCR compared,Bernard81;JeromeII8;AugustineLetter166.2.5;City14.3/15;source errors disclosed,Complete QIII and QIIII
 T91,PA92-IA1 QV,PA93 QV end,QV3 extracts3 margins,translated,PA92-IA1–PA93 scans/OCR compared,Hilary Psalm118 location;AugustineLetter166.2.4;DSA affirmative divisa flagged,Complete QV
 T92,PA93 QVI,PA93-IA1 second Tertullian extract,QVI first5 extracts5 margins,translated,PA93–PA93-IA1 enlarged scans/OCR compared,IrenaeusII33.4;City21.3;TertullianResurrection7;Cyprian attribution open,Continue third Tertullian Videamus nunc
-PENDING,PA93-IA1 lower QVI Videamus nunc,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Translate in source order with physical-sequence corrections
+T93,PA93-IA1 Videamus nunc,PA94-IA1 Jerome tutor,QVI final11 extracts11 margins;total16/16,translated,PA93-IA1–PA94-IA1 enlarged scans/OCR compared,Tertullian8/18/40/46;JeromeII10;Sallust1.2;garbled readings retained,Complete QVI
+T94,PA94-IA1 QVII,PA95 Bernard107 end,QVII4 extracts4 margins;LocusIX complete,translated,PA94-IA1–PA95 enlarged scans/OCR compared,ChrysostomMatthew28.3 versus printed29;biblical paraphrases disclosed;Bernard numbering open,Continue LocusX heading PA95 middle
+PENDING,PA95 middle LocusX heading,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Translate in source order with physical-sequence corrections
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim
