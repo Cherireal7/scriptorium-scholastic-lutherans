@@ -8,7 +8,7 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **c86a7bb**, 2026-12-10; five accumulated commits covering T70–T74 pushed together and remote master verified. Translation reaches the end of LocusVII QuestionIIII.
+- Latest verified translation bulk push: **ce44db5**, 2026-12-10; eight accumulated commits covering T75–T96 pushed together and remote master verified. Translation reaches LocusX QuestionII end, PA96-IA1.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. LocusX outline6, Scripture35 entries7 pointers, QI4/4 and QII3/3 complete. Repetitions, marginalia, verse and source-reference anomalies retained.
 - **Exact next untranslated point: PA96-IA1 lower, LocusX QuestionIII heading and Lactantius On the Origin of Error Book2 Chapter11, Ita rebus omnibus; continues PA97.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
@@ -441,3 +441,7 @@ Completed LocusIX: QuestionVI final11 extracts/margins (16/16 total), and Questi
 ### T95–T96 — 2026-12-10
 
 Translated LocusX six-item outline;35-entry Scripture catena including seven reference-only entries;QuestionI4/4 and QuestionII3/3. PA95–PA96-IA1 enlarged scans/OCR compared; localKJV and independent Sirach Latin consulted. Printed Genesis2/9, Psalm130 and Eccles13 reference errors retained and mapped;bird/warfare/face and other wording variants retained;Sirach18 operabitur versus aporiabitur flagged. IrenaeusIV14.1 and LactantiusVI1/10/Anger14 located;AugustineCity14.4 compared. Bernard Declamation and untitled Chrysostom identities remain open. Resume QuestionIII onPA96-IA1 lower. Coverage199 earlier identifiers plus part of200 out of554, about36.0% of source sequence;354 later identifiers plus remainder ofPA96-IA1. Not word-weighted completion or final verification.
+
+### Bulk-push verification — 2026-12-10
+
+Eight accumulated translation commits T75–T96 pushed together through ce44db5. `git ls-remote origin refs/heads/master` matched local HEAD ce44db5ceb2870a3111962202250cad087a67f51. Earlier statements that this batch was local are historical. No finished PDF/DOCX or full-volume audit claim.
