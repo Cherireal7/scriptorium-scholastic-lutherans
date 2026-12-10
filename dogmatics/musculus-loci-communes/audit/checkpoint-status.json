@@ -1,7 +1,7 @@
 {
-  "master_sha256": "7107f3b33a885876899218f189bf71b5f64f4d924e183413cbc649c5ce606c14",
-  "word_count_including_notes_and_anchors": 206980,
-  "footnote_definitions": 1064,
+  "master_sha256": "b2d9dad3139946bd2d28f397fd048036a3a2c950c4b5a7626fa931df60977e36",
+  "word_count_including_notes_and_anchors": 209443,
+  "footnote_definitions": 1079,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA125-IA1 top, LocusXIII QuestionIIII TertullianOnDressOfWomen In doloribus et anxietatibus. QIII complete13 extracts13 margins; earlier Basil gap unresolved."
+    "PA126-IA1 bottom, LocusXIII QuestionVI next Ibidem Iamne discernis continuing PA127. QV complete5 extracts5 margins; QVI first4 extracts4 margins translated; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

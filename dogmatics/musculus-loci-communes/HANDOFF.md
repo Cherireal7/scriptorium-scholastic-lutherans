@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **a1b062f**, 2026-12-10; accumulated T134–T149 translation commits pushed together. Remote master verified as a1b062f0131ec13302d8a268bd88f2b1b3d2d4bf.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XII translated. XII complete: outline7 and Scripture16 labels; QI1/1,QII11/10,QIII19/19,QIIII15/15,QV13/12,QVI16/15,QVII17/16 (92 extracts88 margins). XIII Original Sin: outline8 and Scripture25 labels3 reference-only pointers complete; QI6/6,QII16/15,QIII13/13 complete. T143–T149 add42 extracts40 margins plus the outline and Scripture catena. All repetitions and six additional verse lines retained.
-- **Exact next untranslated point: PA125-IA1 top, LocusXIII QuestionIIII, Tertullian On the Dress of Women, In doloribus et anxietatibus.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XII translated; XIII outline and Scripture catena, Questions I–V complete. QIIII6/6,QV5/5;QVI first4/4. T150–T151 add15 extracts15 marginal notes.
+- **Exact next untranslated point: PA126-IA1 bottom, LocusXIII QuestionVI, final Ibidem Iamne discernis, continuing PA127.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -530,3 +530,7 @@ Added42 complete extracts40 marginal notes and6 verse lines, completing XII Pred
 ### Bulk-push verification — T134–T149
 
 Accumulated commits6346eb1,428e855,a1b062f pushed together. Remote master SHA verified as a1b062f0131ec13302d8a268bd88f2b1b3d2d4bf, matching translation HEAD. Earlier local-only statements are historical. This verification note is retained locally for the next bulk push.
+
+### T150–T151 — 2026-12-10
+
+T150–T151 added15 complete extracts15 marginal notes: XIII QIIII6/6 and QV5/5 complete;QVI first4/4. Enlarged PA125-IA1–PA126-IA1 scans and raw OCR compared. TertullianI1,HypomnesticonV3.6,MarriageI17.19–19.21 and Sermon294.16.16 located;printed book/chapter differences and defective generation sentence disclosed. Some exact Bernard/Questions citations and two QVI heading numerals remain open. Resume PA126-IA1 bottom final Ibidem Iamne discernis, continuing PA127. Coverage261 earlier identifiers plus part262/554 (about47.2% source sequence);292 later identifiers plus current remainder. Not word-weighted or physical-page completion. T150–T151 local for next bulk push;last verified remotea1b062f. Earlier Basil gap unresolved;no finishedPDF/DOCX.

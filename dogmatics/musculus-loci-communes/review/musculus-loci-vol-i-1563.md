@@ -9353,7 +9353,121 @@ We are begotten in filth, cherished in darkness, brought forth in pains. Before 
 
 The serpent's cunning, the woman's blandishments, and the man's weakness conspired and gathered together against the Lord and against his Christ. Hence they also spoke to one another, namely, the Lord and his Christ: “Behold, Adam is become as one of us,” because, to the injury of both, he had yielded to sinners who enticed him. In this day we are all born. Indeed, we all bear impressed upon us the brand of the ancient conspiracy, since Eve still lives in our flesh; through its hereditary concupiscence the serpent strives with diligent solicitude to claim our consent for his faction.[^xiii-q3-bernard72]
 
-<!-- RESUME: PA125-IA1 top, LocusXIII QuestionIIII TertullianOnDressOfWomen In doloribus et anxietatibus. QIII complete13 extracts13 margins; earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA125-IA1 -->
+
+## Question IIII. How Great Is Original Sin?
+
+### Answer
+
+### Tertullian, On the Dress of Women
+
+*[Marginal note: How many evils Eve brought upon all her posterity.]*
+
+In pains and anxieties thou bringest forth, O woman; and thy turning is unto thy husband, and he ruleth over thee. And dost thou not know that thou art Eve? God's sentence upon this sex lives in this world; its guilt must therefore live also. Thou art the devil's gateway; thou art she who broke the seal of that tree; thou art the first deserter of the divine law; thou art she who persuaded him whom the devil was not able to assail. Thou didst so easily dash down man, the image of God. Because of thy desert, that is, death, even the Son of God had to die; and dost thou have it in mind to adorn thyself beyond thy coats of skins?[^xiii-q4-tertullian]
+
+### Augustine, Against the Pelagians, Book 4
+
+*[Marginal note: Infants also are tormented with various pains because of original sin.]*
+
+For they are weighed down with the labour and burden of various sufferings, which we see them endure while still at the breast, and we marvel. For sometimes they are vexed by demons; they are tormented with various pains and wounds; they are afflicted, as I have said, with many kinds of miseries. And in all these things, although they cannot say what they suffer, yet in a certain manner they declare that they are tormented with various punishments, when, punished by the sting of pains, they utter confused cries of wailing.
+
+If they suffer these things without having been struck by the sting of the sin of the first-formed parents, of whose sinful flesh they are flesh, then, according to your error, God made nature such that the soul should be saddened by penal sufferings; or assuredly he is unjust, in permitting holy innocence, liable to no fault whatever, to be pressed by such great perils, and sometimes deprived of life amid them. Unless ye believe that they suffer these things because of original sin, ye undoubtedly accuse God, who made all things very good.[^xiii-q4-hypomnesticon]
+
+### Augustine, Questions on the Old and New Testament, Question 127
+
+*[Marginal note: The kind of the original offence cannot be known.]*
+
+It can be known that the offence was great, yet the kind of the offence cannot be understood.[^xiii-q4-questions]
+
+### Bernard, Sermon 1 on the Purification of Mary
+
+*[Marginal note: How great is the misery of men after the fall, and how much compassion they need in it.]*
+
+Thus, then, are we all born: first, wholly ignorant of the way to a city of habitation; next, weak and slothful, so that, even if the way of life were known to us, we should nevertheless be hindered and held back by our own sluggishness; finally, captives under a most wicked and most cruel tyrant, so that, even if we were wise and strong, we should nevertheless be oppressed by the very condition of our miserable bondage.
+
+Does not such great misery need mercy and much compassion? Or assuredly, if we are already saved from this threefold wrath through Christ, who is made unto us wisdom from God the Father, and righteousness, and sanctification, and redemption, how much watchfulness do we need, most beloved, lest perchance—which God forbid—our last state be found worse than the first, if we should happen to fall into wrath again, seeing that we
+
+<!-- source: BNBBAAAAcAAJ, PA126 -->
+
+are now children of wrath not by nature, but by our own will? Let us therefore embrace the mercy which we have received in the midst of the temple, and with blessed Anna let us not depart from the temple.[^xiii-q4-bernard-purification]
+
+### Bernard, Sermon for Wednesday in the Week of Pentecost
+
+*[Marginal note: Original sin is grievous, but personal sin more grievous.]*
+
+And indeed that original offence is something altogether grievous, since it infected not only the person, but also nature. Yet personal sin is more grievous for each man, when, the reins being now loosened, we everywhere yield our members as instruments of unrighteousness unto sin, being now fettered not only by another's crime, but also by our own.[^xiii-q4-bernard-week]
+
+### Bernard, Sermon 3 on the Nativity of the Lord
+
+*[Marginal note: The greatness of sin is to be recognized from the wounds of Christ.]*
+
+Behold, whence comes shame? Whence grief and fear? Surely from this: that by considering the remedy I estimate the greatness of my peril. I did not know; I seemed to myself to be sound. And behold, the Virgin's Son, the Son of God Most High, is sent and commanded to be slain, that my wounds may be healed with the precious balm of his blood. Acknowledge, O man, how grievous are the wounds for which it is necessary that the Lord Christ be wounded. If these did not tend unto everlasting death, the Son of God would never die for their remedy.[^xiii-q4-bernard-nativity]
+
+## Question V. Why Are Children Born of Regenerate and Holy Parents Not Holy, but Unclean and Needing to Be Washed by Baptism? Etc.
+
+### Answer
+
+### Augustine, On Marriage and Concupiscence, Book 1, Chapter 17
+
+*[Marginal note: Why holy children are not born of the holy and of the children of God.]*
+
+But the concupiscence of the flesh is not to be imputed to marriage, but to be tolerated. For it is not a good proceeding from natural wedlock, but an evil supervening from ancient sin. Hence, therefore, it comes to pass that even from the righteous and lawful marriages of the children of God there are begotten, not children of God, but children of the world; because those also who beget, if they have already been begotten, do not beget in respect of their being children of God, but in respect of their still being children of the world.[^xiii-q5-marriage17]
+
+### In the Same Work, Chapter 19
+
+*[Marginal note: We are born unto the world; we are born again unto God.]*
+
+Whatever, therefore, is born of this concupiscence of the flesh is assuredly born unto the world, not unto God. But it is born unto God when it is born of water and of the Holy Ghost. Regeneration alone remits the guilt of this concupiscence, which generation contracts.[^xiii-q5-marriage19]
+
+### In the Same Work
+
+*[Marginal note: Why a sinner is born of a holy man.]*
+
+Just as a wild olive is begotten from the seed of a wild olive, and nothing but a wild olive from the seed of an olive, although there is a very great difference between a wild olive and an olive: so from the flesh of a sinner and from the flesh of a righteous man a sinner is begotten in either case, although there is a very great difference between a sinner and a righteous man. But the sinner who is begotten is as yet no sinner in act, and is new in birth, but old in guilt: a man from the Creator, a captive from the deceiver, needing a Redeemer.[^xiii-q5-olive]
+
+<!-- source: BNBBAAAAcAAJ, PA126-IA1; running title erroneously De praedestinatione -->
+
+### Augustine, Sermon 14 on the Words of the Apostle
+
+*[Marginal note: Why righteous children are not born of the baptized.]*
+
+If sinners were born of a sinner, why are not righteous children born of one who is baptized and now faithful, to whom all sins have been remitted? Answer quickly: a righteous child is not born of one who is baptized because he does not beget from that whence he was regenerated, but from that whence he was generated.[^xiii-q5-sermon14]
+
+### In the Same Work
+
+*[Marginal note: Why a sinner is born from the seed of a righteous man.]*
+
+Thou wonderest why a sinner is born from the seed of a righteous man; does it not please thee to wonder why a wild olive is born from the seed of an olive? Take another similitude. Set down the righteous baptized man as a cleansed grain. Dost thou not observe that from a cleansed grain wheat is born with chaff, without which it is sown? Next, why should there be in the offspring of those born of spiritual generation [the source's construction is defective] such a thing as a baptized child being born of one who is baptized, when thou seest that a circumcised child is not born of one who is circumcised?[^xiii-q5-grain]
+
+## Question VI. How Is Sin Remitted and Taken Away in Baptism?
+
+### Answer
+
+### Augustine, Against the Two Letters of the Pelagians, Book 1, Chapter 13
+
+*[Marginal note: How sin is remitted in baptism.]*
+
+And this very concupiscence of the flesh is so remitted in baptism that, although it has been contracted by those who are born, it does no harm to those who are born again. Yet from these, if they beget children carnally, it is contracted anew, and will again harm those who are born, unless it be remitted in the same manner to those who are born again.[^xiii-q6-letters1]
+
+### In the Same Work, Book 3, Chapter 3
+
+*[Marginal note: Baptism washes away all sins, but does not take them away.]*
+
+Baptism therefore indeed washes away all sins, absolutely all: of deeds, words, and thoughts, whether original or added, those which are unknown or those which have been knowingly committed. But it does not take away the infirmity which the regenerate man resists when he wrestles in the good fight, and to which he consents when, as a man, he is overtaken in some offence.[^xiii-q6-letters3]
+
+### Augustine, Against Julian, Book 2
+
+*[Marginal note: Sin is remitted in baptism, and remains in mortal flesh.]*
+
+For this law of sin, which is in the members of the body of this death, has both been remitted by spiritual regeneration and remains in mortal flesh: remitted, namely, because its guilt has been dissolved by the sacrament in which the faithful are born again; but it remains because it works desires against which even the faithful fight.[^xiii-q6-julian-law]
+
+### In the Same Work
+
+*[Marginal note: Sin is remitted in baptism as to guilt, and remains in act.]*
+
+But if thou hadst been willing to consider attentively and without obstinacy, thou wouldst assuredly find, even in the very force of habit, how concupiscence is remitted as to guilt and remains in act. For it is not that nothing is being done in a man when he is disquieted by the goads of his concupiscences, even those to which he does not consent.[^xiii-q6-julian-habit]
+
+<!-- RESUME: PA126-IA1 bottom, LocusXIII QuestionVI next Ibidem Iamne discernis continuing PA127. QV complete5 extracts5 margins; QVI first4 extracts4 margins translated; earlier Basil gap unresolved. -->
 
 
 
@@ -11450,3 +11564,33 @@ The serpent's cunning, the woman's blandishments, and the man's weakness conspir
 [^xiii-q3-bernard-week]: Located in Bernard's Sermon for Wednesday of Holy Week, paragraph 6. The source heading's abbreviated *Serm. 4. Ebdo. poenosae serm.* is retained as its historical reference rather than silently replaced with the modern title. The threefold list and the extended description of original sin are preserved. The heavy-yoke passage recalls Sirach/Ecclesiasticus 40:1; the source stops before the further Job quotation in the independent text.
 
 [^xiii-q3-bernard72]: Located in Bernard, *Sermons on the Song of Songs* 72.7–8. The enlarged heading reads 72, not the OCR's 71. The opening adapts Psalm 2:2, followed by Genesis 3:22; the interpretive identification of the speakers as the Lord and his Christ belongs to the source and is preserved. *Lactantibus* here means enticing or cajoling, not suckling.
+
+[^xiii-q4-tertullian]: Located in Tertullian, *On the Apparel of Women* I.1.1–2, https://www.thelatinlibrary.com/tertullian/tertullian.cultu1.shtml . The opening adapts Genesis 3:16; the closing recalls Genesis 3:21. The source's direct address and argument are retained. Its heading supplies no book numeral.
+
+[^xiii-q4-hypomnesticon]: Located in the anonymous *Hypomnesticon* V.3.6, https://la.wikisource.org/wiki/Hypomnesticon . Musculus prints Book 4 and attributes the work to Augustine; both are retained as historical citation. The print's *puniti*, “punished,” differs from *puncti*, “pricked,” in the comparison text; its *contristetur*, “should be saddened,” likewise differs from *convexetur*, “should be afflicted.” The source's shorter “of whose sinful flesh they are flesh” is retained.
+
+[^xiii-q4-questions]: The scan reads Question 127. The historical attribution and sentence are retained; the exact independent location and textual context remain unresolved. The distinction between the offence's magnitude and its kind is not expanded into a definition absent from the source.
+
+[^xiii-q4-bernard-purification]: The source's allusions include Psalm 107:7, 1 Corinthians 1:30, 2 Peter 2:20, Ephesians 2:3, Psalm 48:9, and Luke 2:36–37. Its threefold misery and threefold wrath are retained. At the PA126 join the print has *se propria voluntate*, apparently *sed* with the final letter omitted; the translation supplies the clearly required “but.” Exact independent passage collation remains open.
+
+[^xiii-q4-bernard-week]: The heading visibly reads *PENTE.*, retained as Pentecost. The passage is identified in Bernard's sermon for Wednesday in Holy Week, section 7, following the original/personal/singular distinction quoted in Question III. Romans 6:13 underlies the members/instruments language. The historical heading is not silently corrected.
+
+[^xiii-q4-bernard-nativity]: The source's Christological argument, rhetorical questions, and distinction between apparent health and mortal wounds are retained. Exact independent sermon subdivision remains to be collated. This completes Question IIII: six extracts and six marginal notes.
+
+[^xiii-q5-marriage17]: Compare Augustine, *On Marriage and Concupiscence* I.17.19–18.20, https://www.augustinus.it/latino/nozze_concupiscenza/nozze_concupiscenza_1_libro.htm . The scan prints *si iam generati sunt*, “if they have already been begotten,” where the comparison text has *si iam regenerati sunt*, “if they have already been born again.” The printed reading is retained and the consequential omission disclosed.
+
+[^xiii-q5-marriage19]: Compare *On Marriage and Concupiscence* I.18.20. Musculus's chapter 19 is retained. The water-and-Spirit language echoes John 3:5; the source explicitly says Holy Spirit. Generation and regeneration are kept distinct.
+
+[^xiii-q5-olive]: Compare *On Marriage and Concupiscence* I.19.21. The repeated olive analogy and the concluding threefold Creator/deceiver/Redeemer distinction are retained in full. The source's *actu adhuc nullus* concerns the absence of sinful acts, not the nonexistence of the child.
+
+[^xiii-q5-sermon14]: Located in Augustine, Sermon 294.16.16, https://www.augustinus.it/latino/discorsi/discorso_413_testo.htm ; the historical Sermon 14 designation is retained. The print's plural imperative *respondete*, “answer,” is preserved. The running title on PA126-IA1 unexpectedly reads “On Predestination”; the text continues Original Sin without a break.
+
+[^xiii-q5-grain]: In Sermon 294.16.16 the independent text distinguishes carnal generation in the propagation of those born from spiritual generation in the propagation of those reborn, then asks why the reader wants a baptized child to be born of a baptized parent. The scan instead has the compressed and grammatically defective *Deinde, cur sit in propagine natorum spiritalis generationis, ut de baptizato baptizatus nascatur*. The defective construction is disclosed rather than silently reconstructed from the longer parallel. Both agricultural examples and the circumcision analogy are retained. Question V is complete: five extracts and five marginal notes.
+
+[^xiii-q6-letters1]: The source heading is read as Chapter 13; its small final numeral is less distinct than the body text and needs a final typography check. Exact independent subdivision remains to be collated. The repeated contrasts of birth/rebirth and contraction/remission are retained without condensation.
+
+[^xiii-q6-letters3]: The marginal note says that baptism washes away all sins but does not take them away; the body more precisely says that it does not take away infirmity. The distinction between the actual marginal wording and the body is preserved. The final clause echoes Galatians 6:1. Exact independent collation remains open.
+
+[^xiii-q6-julian-law]: The small printed book numeral is provisionally read as 2; the raw OCR gives 5. The wording was read from the enlarged image, but the heading numeral and independent subdivision still require confirmation. Romans 7:23–24 underlies “law of sin” and “body of this death.” Remission of guilt is distinguished from continuing desires.
+
+[^xiii-q6-julian-habit]: The contrast *in reatu / in actu* is preserved as “as to guilt / in act,” followed by the author's explanation that unconsented desires still disturb a person. Exact independent subdivision remains open.

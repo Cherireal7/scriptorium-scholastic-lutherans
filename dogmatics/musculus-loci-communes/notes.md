@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md). Preliminary matter and Loci I–XII translated; XIII outline8, Scripture25 labels3 pointers, and QuestionsI–III complete (6/6,16/15,13/13 extracts/margins). Resume PA125-IA1 top QIIII Tertullian On the Dress of Women, In doloribus et anxietatibus. Coverage259/554 source identifiers (46.8%);295 remain. Not word-weighted or physical-page completion. T134–T149 bulk-pushed and remote verified througha1b062f. Basil gap, disclosed readings/citations, and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below superseded where conflicting.
+See [HANDOFF.md](HANDOFF.md). T150–T151 added15 complete extracts15 marginal notes: XIII QIIII6/6 and QV5/5 complete;QVI first4/4. Enlarged PA125-IA1–PA126-IA1 scans and raw OCR compared. TertullianI1,HypomnesticonV3.6,MarriageI17.19–19.21 and Sermon294.16.16 located;printed book/chapter differences and defective generation sentence disclosed. Some exact Bernard/Questions citations and two QVI heading numerals remain open. Resume PA126-IA1 bottom final Ibidem Iamne discernis, continuing PA127. Coverage261 earlier identifiers plus part262/554 (about47.2% source sequence);292 later identifiers plus current remainder. Not word-weighted or physical-page completion. T150–T151 local for next bulk push;last verified remotea1b062f. Earlier Basil gap unresolved;no finishedPDF/DOCX.
 
 # Andreas Musculus — Loci communes theologici
 
