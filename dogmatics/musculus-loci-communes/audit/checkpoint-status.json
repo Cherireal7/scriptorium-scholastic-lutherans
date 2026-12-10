@@ -1,7 +1,7 @@
 {
-  "master_sha256": "f5e3d7812807b30eaa4f7926f17fba1e58c539aaad6e139ba6838fb85a2487ed",
-  "word_count_including_notes_and_anchors": 145469,
-  "footnote_definitions": 683,
+  "master_sha256": "f48759de7f8ed4cf8726341b34f34ad8d73c5c663bd14200f2eb1e6ec74a5758",
+  "word_count_including_notes_and_anchors": 149224,
+  "footnote_definitions": 699,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA89 lower, LocusIX QuestionII Augustine Questions of the Old and New Testament Chapter23 beginning Inhonestum puto remains untranslated and continues PA89-IA1. QuestionII first15 extracts15 margins translated; QuestionI complete10/10. Basil gap PA70-IA1/PA71 remains unresolved."
+    "PA92 top, LocusIX QuestionIII Bernard continuation. QIII first4 extracts4 margins complete through PA91-IA1. QuestionII complete16/16 plus Luther supplement5 argument/reply pairs1 margin. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

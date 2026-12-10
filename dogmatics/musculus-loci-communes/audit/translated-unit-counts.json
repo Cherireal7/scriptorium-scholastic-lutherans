@@ -573,6 +573,27 @@
       "actual_extracts": 15,
       "expected_marginal_notes": 15,
       "actual_marginal_notes": 15
+    },
+    {
+      "unit": "LocusIX-QII-patristic-complete",
+      "expected_extracts": 16,
+      "actual_extracts": 16,
+      "expected_marginal_notes": 16,
+      "actual_marginal_notes": 16
+    },
+    {
+      "unit": "LocusIX-QII-Luther-supplement",
+      "expected_argument_reply_pairs": 5,
+      "actual_argument_reply_pairs": 5,
+      "expected_marginal_notes": 1,
+      "actual_marginal_notes": 1
+    },
+    {
+      "unit": "LocusIX-QIII-first4-only",
+      "expected_extracts": 4,
+      "actual_extracts": 4,
+      "expected_marginal_notes": 4,
+      "actual_marginal_notes": 4
     }
   ]
 }

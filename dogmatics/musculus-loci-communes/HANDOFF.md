@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **c86a7bb**, 2026-12-10; five accumulated commits covering T70–T74 pushed together and remote master verified. Translation reaches the end of LocusVII QuestionIIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VIII through PA86-IA1; LocusIX outline7, Scripture7, QuestionI complete10/10, and QuestionII first15/15 extracts/margins. LocusVIII: outline6; Scripture35 labelled entries including3 pointers; QuestionI27/27; QII4/4; QIII18/18; QIIII8/8; QV6/6; QVI2/2 extracts/margins. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA89 lower, LocusIX QuestionII Augustine Questions of the Old and New Testament Chapter23, Inhonestum puto; continues PA89-IA1.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VIII through PA86-IA1; LocusIX outline7, Scripture7, QuestionI complete10/10, and QuestionII complete16/16 extracts/margins plus Luther supplement5 argument/reply pairs1 margin; QuestionIII first4/4. LocusVIII: outline6; Scripture35 labelled entries including3 pointers; QuestionI27/27; QII4/4; QIII18/18; QIIII8/8; QV6/6; QVI2/2 extracts/margins. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA92 top, LocusIX QuestionIII Bernard continuation.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -425,3 +425,7 @@ Began LocusIX On the Soul: complete seven-item outline and seven-entry Scripture
 ### T86 — 2026-12-10
 
 Six further QuestionII extracts and margins, PA88-IA1 Chapter16 through PA89 Letter157 (15/15 so far). Scans/OCR compared; Augustine Soul and Its Origin Books1/4 independently compared. Chapter19 source announces four prohibitions but omits the first; omission explicitly disclosed, not silently filled. Chapter4.6 historical division and Letter157 correspondence open. Resume PA89 Questions Old/New Testament23.
+
+### T87–T89 — 2026-12-10
+
+Completed QuestionII with Questions23 (Ambrosiaster under Augustine heading) and entire Luther supplement: five argument/reply pairs and one marginal note, retaining subsidiary objection and repetitions. PA89–PA91 scans/OCR compared. WA39/II parallel identifies Hegemon disputation3July1545 against printed1546; repaired fac nostrum using facere nostrum; retained suos against nos; disclosed omitted bodily-propagation sentence explaining awkward inference. Questions23 Exodus formed/unformed distinction retained. Began QuestionIII with four extracts/four margins on PA91-IA1; enlarged scan/OCR compared; Tertullian Resurrection7 located. Exact Basil and pseudo-Augustinian chapter collation and Augustine circumcision reference remain open. Resume PA92 top Bernard. Coverage:190 of554 source identifiers preceding resume, about34.3% of source sequence; 364 identifiers remain. This is not word-weighted completion or final verification. T75–T89 local for next bulk push.
