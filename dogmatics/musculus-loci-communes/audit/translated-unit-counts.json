@@ -887,6 +887,46 @@
       "actual_extracts": 10,
       "expected_marginal_notes": 10,
       "actual_marginal_notes": 10
+    },
+    {
+      "unit": "LocusXII-QVII-complete",
+      "expected_extracts": 17,
+      "actual_extracts": 17,
+      "expected_marginal_notes": 16,
+      "actual_marginal_notes": 16
+    },
+    {
+      "unit": "LocusXIII-outline",
+      "expected_outline_items": 8,
+      "actual_outline_items": 8
+    },
+    {
+      "unit": "LocusXIII-scripture-complete",
+      "expected_entries": 25,
+      "actual_entries": 25,
+      "expected_reference_only_entries": 3,
+      "actual_reference_only_entries": 3
+    },
+    {
+      "unit": "LocusXIII-QI",
+      "expected_extracts": 6,
+      "actual_extracts": 6,
+      "expected_marginal_notes": 6,
+      "actual_marginal_notes": 6
+    },
+    {
+      "unit": "LocusXIII-QII",
+      "expected_extracts": 16,
+      "actual_extracts": 16,
+      "expected_marginal_notes": 15,
+      "actual_marginal_notes": 15
+    },
+    {
+      "unit": "LocusXIII-QIII",
+      "expected_extracts": 13,
+      "actual_extracts": 13,
+      "expected_marginal_notes": 13,
+      "actual_marginal_notes": 13
     }
   ]
 }

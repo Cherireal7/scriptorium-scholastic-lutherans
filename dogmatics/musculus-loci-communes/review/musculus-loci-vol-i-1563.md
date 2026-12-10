@@ -8971,7 +8971,389 @@ God's predestination, although uncertain to us while we are engaged amid the dan
 
 Hold most firmly, and do not doubt at all, that all whom God by his gratuitous goodness made vessels of mercy were predestinated by God before the foundation of the world unto the adoption of the children of God; and that none of those whom God predestinated to the kingdom of heaven can perish, nor can any of those whom he did not predestinate to life be saved by any means. For that predestination is the preparation of the gratuitous gift, by which the Apostle says that we were predestinated unto the adoption of the children of God through Jesus Christ unto himself.[^xii-q7-faith35]
 
-<!-- RESUME: PA120-IA1 bottom, LocusXII QuestionVII Augustine Enchiridion Chapter99 Ergo cuius vult; continues PA121. QVII first10 extracts10 margins; Basil gap unresolved. -->
+### Augustine, Enchiridion, Chapter 99
+
+Therefore God hath mercy on whom he will, and whom he will he hardeneth. He has mercy, indeed, with great goodness, and hardens without any iniquity, so that neither the delivered man may glory in his own merits, nor the condemned man complain except of his own merits.
+
+<!-- source: BNBBAAAAcAAJ, PA121 -->
+
+For grace alone distinguishes the redeemed from the lost, whom a common cause derived from their origin had gathered together into one mass of perdition.[^xii-q7-enchir99]
+
+### Augustine, On Predestination and Grace, Chapter 5
+
+*[Marginal note: The effect of God's foreknowledge.]*
+
+For his divinity foreknew us, his wisdom created us, his justice condemned us, his grace delivered us.[^xii-q7-predgrace5]
+
+### Augustine, On the Predestination of the Saints, Book 1, Chapter 17
+
+*[Marginal note: We are elected not because we believe; rather, because we are elected, we therefore believe.]*
+
+Let us therefore understand the calling by which men become elect: not those who are elected because they have believed, but those who are elected that they may believe. For if they had been elected because they had believed, they themselves would assuredly have chosen him first, by believing in him, so that they might deserve to be elected.[^xii-q7-saints17]
+
+### Fulgentius, To Monimus, Book 1
+
+*[Marginal note: Sin is neither in God nor from God.]*
+
+As, therefore, sin is not in him, so sin is not from him. But what is not from him is assuredly not his work; and what is never in his work was never in his predestination. The wicked, therefore, have not been predestinated to that which they do wickedly, drawn away and enticed by their own lust, but to that which they justly suffer against their will. For the name of predestination expresses no compulsory necessity of the human will, but declares the everlasting, merciful, and just ordering of God's future work.[^xii-q7-monimus-sin]
+
+### In the Same Work
+
+*[Marginal note: God's good will alone is the cause of election in many.]*
+
+This is the cause of divine predestination in the saints: namely, the preparation of undeserved justification and adoption. Since man's evil will did not deserve this, its cause is none other than God's good will alone.[^xii-q7-monimus-cause]
+
+### In the Same Work
+
+*[Marginal note: By the hidden, yet not unjust, counsel of his will, God bestows gratuitous mercy on the miserable and repays due justice to the unjust.]*
+
+Now the Church sings mercy and judgment unto God, whose work in man is this: by the hidden, yet not unjust, counsel of his will, either to bestow gratuitous mercy on the miserable or to repay due justice to the unjust. Indeed, either mercifully to forgive the debtor what, if he wished, he could justly exact, or justly to exact with interest what is his, and to render to the wicked debtor what is due to his iniquities; and thus either to come beforehand with mercy to this wholly unworthy man. For he himself freely gives grace to the unworthy, by which the ungodly man, justified, is enlightened with the gift of a good will and the ability to work well, so that, through preceding mercy, he may begin to will good, and, through following mercy, may be able to do the good which he wills. God prepared both by predestinating them in that unchangeable will in which he so ordained the future effect of man's renewal that his will cannot be new in a new work.[^xii-q7-monimus-mercy]
+
+### In the Same Work
+
+*[Marginal note: In predestination God has always held the beginnings of calling, the increases of justification, and the rewards of glorification.]*
+
+All these things, namely, the beginnings of our calling, the increases of justification, and the rewards of glorification, God has always held in predestination, because in the calling, justification, and glorification of the saints he foreknew the future works of his grace. For this reason the Apostle assigns the whole to God, saying: “For whom he foreknew and predestinated, them he also called; and whom he called, them he also justified; and whom he justified, them he also glorified.”[^xii-q7-monimus-calling]
+
+<!-- source: BNBBAAAAcAAJ, PA121-IA1 -->
+
+# XIII. On Original Sin
+
+## Outline of Questions
+
+**I.** What original sin is.
+
+**II.** Whence original sin comes.
+
+**III.** What the propagation of original sin is like.
+
+**IIII.** How great the magnitude of original sin is.
+
+**V.** Why holy children are not born of regenerate and holy parents, but unclean children who must be washed by Baptism.
+
+**VI.** How sin is remitted and taken away in Baptism.
+
+**VII.** How the things lost through Adam are restored through Christ, and the evils brought in through the former are taken away through Christ.
+
+**VIII.** Of what kind and how great are the concupiscence and conflict of the flesh against the spirit which remain in the saints after baptism.
+
+## Scripture Testimonies: Original Sin
+
+**Genesis 3.** Now the serpent was more subtil than all the animals which the Lord God had made. And he said unto the woman: Why hath God commanded you not to eat of every tree of Paradise? The woman answered him: We eat of the fruit of the trees which are in Paradise; but of the fruit of the tree which is in the midst of Paradise, God hath commanded us not to eat, neither to touch it, lest perchance we die. And the serpent said unto the woman: Ye shall not surely die; for God knoweth that in whatsoever day ye eat thereof, your eyes shall be opened, and ye shall be as gods, knowing good and evil. The woman therefore saw that the tree was good for food, and beautiful to the eyes and delightful to behold; and she took of its fruit and did eat, and gave unto her husband, who did eat; and the eyes of them both were opened, etc.[^xiii-scripture-gen3]
+
+**Genesis 5.** And Adam lived an hundred and thirty years, and begat a son in his own likeness, after his own image.
+
+**Genesis 6.** See the chapter.
+
+**Job 4.** Shall man be justified in comparison with God, or shall a man be purer than his maker?
+
+<!-- source: BNBBAAAAcAAJ, PA122 -->
+
+Behold, those who serve him are not steadfast, and in his angels thou findest perversity; how much more those who dwell in houses of clay, who have an earthly foundation?[^xiii-scripture-job4]
+
+**Job 5.** For vanity came not forth from the dust, neither did trouble spring out of the earth; but it was laid upon Adam that he should beget unto trouble, and a spark flyeth upward.[^xiii-scripture-job5]
+
+**Job 9.** I know of a truth that it is so, and that man is not justified before God. If he will contend with him, he cannot answer him one of a thousand.
+
+If I will justify myself, mine own mouth shall condemn me. If I show myself innocent, he shall prove me perverse.
+
+I feared all my works, etc.
+
+If I be washed as with waters of snow, and my hands shine never so clean, yet shalt thou plunge me in filth, and mine own garments shall abhor me.[^xiii-scripture-job9]
+
+**Job 14.** Who shall bring forth the clean from an unclean mass? Not one indeed shall be able to bring it forth.
+
+**Job 13.** Nevertheless I will plead my ways in his sight, and he himself shall be my saviour.
+
+How many iniquities and sins have I? Show me my crimes and my offences.[^xiii-scripture-job13]
+
+**Job 15.** What is man, that he should be spotless, and that one born of a woman should appear righteous? Behold, among his saints none is unchangeable, and the heavens are not clean in his sight; how much more abominable and unprofitable is man, who drinketh iniquity as water?
+
+**Job 25.** Can man be justified when compared with God, or can one born of a woman appear clean? Behold, even the moon shineth not, and the stars are not clean in his sight; how much more man, who is rottenness, and the son of man, who is a worm?[^xiii-scripture-job15-25]
+
+**Job 54.** Who can make clean one conceived of unclean seed?[^xiii-scripture-job54]
+
+**Wisdom 13.** See the chapter.
+
+**Ecclesiasticus 17.** See the chapter.
+
+**Psalm 18.** Who understandeth offences? Cleanse thou me from my hidden faults, and spare thy servant from those of others.[^xiii-scripture-ps18]
+
+**Psalm 50.** For behold, I was conceived in iniquities, and in sins did my mother conceive me.[^xiii-scripture-ps50]
+
+**4 Esdras 3.** For Adam, endowed with an evil mind, was overcome and defeated, and all who sprang from him; and infirmity became lasting, joined with the law to the heart of the people, with the wickedness of the root; that which is good failed, and evil was left.
+
+**4 Esdras 3.** For the first Adam, bearing an evil heart, transgressed and was defeated, and likewise all who were born of him; and infirmity became lasting, and the law was with the heart of the people, with the wickedness of the root; that which is good departed, and evil remained.[^xiii-scripture-esdras3]
+
+**Proverbs 20.** Who can say: My heart is clean, I am pure from sin?
+
+**John 3.** Unless a man be born again: that which is born of the flesh is flesh.[^xiii-scripture-john3]
+
+**Romans 3.** For, having given the reasons beforehand, we have shown that Jews and Greeks are all subject to sin, as it is written: There is none righteous, no, not one; there is none that understandeth, there is none that seeketh after God; they are all gone out of the way, they are together become unprofitable, etc.
+
+For all have sinned, and come short of the glory of God.
+
+**Romans 5.** As by one man sin entered into the world, and death by sin, and so death passed upon all men, inasmuch as all have sinned, etc.
+
+**Romans 7.** For I know that in me, that is, in my flesh, dwelleth no good thing.
+
+**Romans 8.** The affection of the flesh is death.
+
+Because the affection of the flesh is enmity against God: for it is not subject to the law, neither indeed can be.[^xiii-scripture-romans]
+
+**Ephesians 2.** We were by nature the children of wrath, even as others. More in the same place.
+
+**1 John 1.** If we say that we have no sin, we deceive ourselves, and the truth is not in us.
+
+<!-- source: BNBBAAAAcAAJ, PA122-IA1 -->
+
+## Question I. What Is Original Sin?
+
+### Answer
+
+### Epiphanius, Against Heresies, Book 1, Tome 3, Heresy 36
+
+*[Marginal note: Sin alone is without God; it has no root, nor does it remain unto the end.]*
+
+For all his foolishness has fallen through this: that all openly confess that the Lord of all is good, and has foreknowledge, and can do all things, and that every nature which has been created was well made by him. For it is not possible that anything should exist without God, except sin alone, which has no root, nor remains unto the end, but arises in us by being introduced, and again ceases from us, as I have demonstrated everywhere in speaking against all heresies.[^xiii-q1-epiphanius]
+
+### Ambrose
+
+*[Marginal note: What sin is.]*
+
+Sin is transgression of the divine law and disobedience to the heavenly commandments.[^xiii-q1-ambrose]
+
+### Augustine
+
+*[Marginal note: What sin is.]*
+
+Sin is a turning away from the unchangeable good and an undue turning towards a changeable good.[^xiii-q1-augustine]
+
+### Augustine, Against the Pelagians, Book 4
+
+*[Marginal note: Lust is not a natural good in men, but an evil which befell them through the sin of the first parents.]*
+
+Lust is not a natural good in men, but an evil and shameful thing which befell them through the sin of the first men; its author is not God, but the devil. You, erring and leading others into error, therefore call it a natural good because you believe God to be the author of this plague, not the devil. For everything which is good by nature was made out of nothing by God, who is supremely good, not by the devil. But we say and believe that lust is not a natural good, but a natural evil. We call it a natural evil, however, not because it was born together with nature through God's workmanship, but because from a sinning nature it passed into a sinful nature; that is, because it is the fault of a sinning nature, not nature itself. For no evil is a nature, but something befalling it in act through a defect of good.[^xiii-q1-pelagians4]
+
+### Fulgentius, To Monimus, Book 1
+
+*[Marginal note: The beginning of sin is the disordered love of disordered things.]*
+
+If the beginning of sin be considered, I think it is nothing other than the rational creature's disordered love of disordered things; by voluntarily losing the order of love, it lost salvation also.[^xiii-q1-fulgentius]
+
+### Thomas
+
+*[Marginal note: What sin is.]*
+
+Sin is an act departing from the order of its due end, contrary to the rule of nature, reason, or the eternal law.[^xiii-q1-thomas]
+
+<!-- source: BNBBAAAAcAAJ, PA123 -->
+
+## Question II. Whence Comes Original Sin?
+
+### Answer
+
+### Tertullian, On Patience
+
+*[Marginal note: Whence original sin comes.]*
+
+He was innocent, God's intimate friend, and an inhabitant of Paradise. But when once he fell beneath impatience, he ceased to savour the things of God, he ceased to be able to endure heavenly things. Thenceforth man, given over to the earth and cast out from God's sight, began readily to be employed by impatience in everything that would offend God.[^xiii-q2-tertullian]
+
+### Cyprian, Sermon on Circumcision
+
+*[Marginal note: What the conflict of flesh and spirit is like.]*
+
+Indeed, spirit and flesh wrestle in daily conflict, and reason complains against the evil within its own house, that it exercises such dominion within it, as though nature were itself a fault and the first creation had brought sin along with it. The first condition certainly did not experience this; rather, punishment followed the transgressor, and an inseparable penalty cleaved to sin.[^xiii-q2-cyprian]
+
+### Lactantius, On the Origin of Error, Book 2, Chapter 13
+
+*[Marginal note: The Sibyl also expressed the fall of the first parents in verse.]*
+
+Death therefore followed man according to God's sentence, as the Sibyl also teaches in her poem, saying:
+
+| Man first fashioned in God's own hands,
+| Whom the serpent deceitfully led astray, to come unto the lot
+| Of death and to receive knowledge of good and evil.[^xiii-q2-sibyl-greek]
+
+That is:
+
+| Man was fashioned by God's hands,
+| Whom the serpent also deceitfully seduced, that he might come unto the fate
+| Of death, and receive understanding of good and evil.[^xiii-q2-sibyl-latin]
+
+### Chrysostom, Sermon on the Prohibition of the Tree
+
+*[Marginal note: Man deservedly fell into death; let him not transfer the fault to God.]*
+
+Man indeed deservedly fell into death, since he both despised the Lord who provided for him and consented to the devil who harmed him. Let no one, therefore, no one turn the first-formed man's fault against God; let no one ascribe man's contempt to God his maker. For the devil could persuade man; he could not give him the will to consent.[^xiii-q2-chrysostom]
+
+### Jerome, On Isaiah, Chapter 47
+
+*[Marginal note: Man erred, not by nature, but by the choice of his mind.]*
+
+From this it is plain that those good by nature become evil by their will. Man erred within himself, not by nature, but by the choice of his mind.[^xiii-q2-jerome]
+
+### Ambrose, Apology for David
+
+*[Marginal note: We are conceived in sins, and in the same are born.]*
+
+“Behold, I was conceived in iniquities,” etc. Before we are born, we are stained by contagion; before we enjoy the light, we receive the injury of our very origin: we are conceived in iniquity. He did not specify whether it is our parents' or our own. And in offences each man's mother brings him forth. Nor did he explain here whether the mother gives birth in her own offences, or whether there are already some offences of the child being born. But consider whether both are to be understood. Neither is conception free from iniquity, since the parents also are not without a fall. And thus, not even an infant of one day is without sin; much more are those days of conception in the mother without sin.[^xiii-q2-ambrose-negative] We are therefore conceived in
+
+<!-- source: BNBBAAAAcAAJ, PA123-IA1 -->
+
+the sin of our parents, and are born in their offences; but birth itself also has its contagions.[^xiii-q2-ambrose-apology]
+
+### In the Same Work
+
+*[Marginal note: In those being born, the stain precedes life.]*
+
+Rightly, therefore, did David tearfully bewail in himself the very defilements of nature, because the stain begins in man before life.[^xiii-q2-ambrose-stain]
+
+### Augustine, On Nature and Grace, Chapter 3
+
+*[Marginal note: Whence sin in the flesh comes.]*
+
+For man's nature was created at first blameless and without any fault. But this nature of man, in which each person is born from Adam, therefore needs a physician because it is not sound. All the good things which it has in its formation, life, senses, and mind it has from the supreme God, its creator and artificer. But the fault which darkens and weakens these natural goods, so that there is need of illumination and healing, was contracted not from the blameless artificer, but from original sin, which was committed by free choice.[^xiii-q2-nature3]
+
+### Augustine, On John, Tractate 3
+
+*[Marginal note: From the first man's fall we all derive sin.]*
+
+Because he was born with the transmission of sin and death: born from Adam, he brought with him what was conceived there. The first man fell, and all who were born from him derived from him the concupiscence of the flesh.[^xiii-q2-john3]
+
+### Augustine, Against the Pelagians, Book 2
+
+*[Marginal note: Sin arises not by imitation of conduct, but from conception through seed.]*
+
+Thou sayest: The Apostle said that sin entered the world through one man, not by propagation of seed, but by imitation of conduct. I answer: If sin consists in imitation of conduct, tell me whom the devil imitated in order to transgress, who is found to be the first sinner. For if I ask about Adam, perhaps you will answer that he imitated the devil. Granted that Adam imitated the devil in order to sin: tell me whom the devil imitated, since you maintain that sin consists in imitation of conduct.[^xiii-q2-pelagians-imitation]
+
+### In the Same Work
+
+*[Marginal note: The origin of sin is not from imitation of conduct, but from the sowing of seed.]*
+
+Truly, it is established that sin entered the world through one man, not by imitation of conduct, but by the sowing of seed. We all, therefore, derive the first-formed man's sin, not by imitation of conduct, but by conception through seed, as it is written: “For behold, I was conceived in iniquities.”[^xiii-q2-pelagians-seed]
+
+### Augustine, Against Julian
+
+*[Marginal note: Sin from will or from nature.]*
+
+Julian says: If sin entered the world through man, sin is either from the will or from nature. If it is from the will, the will which produces sin is evil. But if it is from nature, nature is evil. To him I answer: Sin is from the will. Perhaps he asks whether original sin is from the will. I answer: Original sin is indeed from the will, because it was sown from the first man's will, so that it should be in him and pass into all.[^xiii-q2-julian]
+
+### Fulgentius, To Monimus, Book 1
+
+*[Marginal note: What the beginning of sin is.]*
+
+That we may know whether the just God predestinated the wicked to do that which he will punish when done in them, or whether he justly predestinated the unjust to punishment because, although he foreknew their evil works as future, he did not himself predestinate them to come to pass, since he did not himself cause them to be done. Therefore, if the beginning of sin is sought,
+
+<!-- source: BNBBAAAAcAAJ, PA124 -->
+
+nothing other than pride is found. For Scripture says: “Pride is the beginning of all sin.” It therefore took its beginning when the angel, lifted up against God and cast down by that very exaltation, through concupiscence—which is the root of all evils—willed to usurp what had not been given him by God, departed from God, and fell. Had he stood in God, he would not have fallen; but through evil concupiscence, by which he desired more outside himself, he became less within himself. Although he could not fulfil that concupiscence in deed, he nevertheless retained it in his will.[^xiii-q2-fulgentius-pride]
+
+### In the Same Work
+
+*[Marginal note: What man's transgression was like.]*
+
+This happens in man, whom the devil himself cast down by serpentine cunning. For, dissenting from the good Lord and consenting to the evil servant, he could not attain the full effect of his evil will, because that wickedness itself was not from God.[^xiii-q2-fulgentius-man]
+
+### In the Same Work
+
+*[Marginal note: Pride is the beginning of an evil will.]*
+
+Therefore, because the beginning of an evil will is pride, which is not from God, it is plainly clear that the destruction of evil action is not from God for men, but that the destruction of vengeance is repaid to the wicked by the just judge. But the just condemnation of the unjust angel and man belongs to the most equitable judge. Rightly, therefore, has the judge's severity followed where the sinner's iniquity went before, because God is the avenger of that thing of which he is not the author.[^xiii-q2-fulgentius-vengeance]
+
+### Augustine, On the Epistle of John, Tractate 4
+
+Adam was made by God; but inasmuch as he consented to the devil, he was born of the devil, and begat all such as he himself was. We were born with that very concupiscence, and before we add anything from our own life, we are born from that condemnation. For if we are not born with that sin, why do men run with infants to baptism, that they may be loosed? Therefore, brethren, attend to the two births, Adam and Christ. They are two men; but one of them is man who is man, the other man who is God. Through the man who is man we are sinners; through the man who is God we are justified. That birth sank down unto death; this birth raised up unto life. That birth brings sin with it; this birth delivers from sin. For this reason Christ came as man, that he might loose men's sins.[^xiii-q2-epistlejohn4]
+
+## Question III. What Is the Propagation of Original Sin Like?
+
+### Answer
+
+### Origen, On Leviticus, Homily 12
+
+*[Marginal note: It is elegantly shown that every man is defiled in father and mother.]*
+
+Everyone who enters this world is said to come into a certain defilement; therefore Scripture also says: “No one is clean from filth, even if his life be but one day.” By this very fact, therefore, that he is placed in his mother's womb and takes his bodily matter from the origin of his father's seed, he can be said to be defiled in father and mother. Or dost thou not know that, when a male child is forty days old, he is offered at the altar, that he may there be purified, as one who was defiled in the very conception, whether of the father's seed or of the mother's womb? Every man, therefore, is defiled in father and mother; but Jesus my Lord alone entered this generation clean: in his mother he was not defiled.[^xiii-q3-origen12]
+
+<!-- source: BNBBAAAAcAAJ, PA124-IA1 -->
+
+### Ambrose, On Romans, Chapter 7
+
+*[Marginal note: Why man is born unhappy.]*
+
+“O wretched man that I am! who shall deliver me,” etc. He calls the man unhappy who is born under sin. Is not the man truly unhappy who has succeeded to this inheritance of transgression, having sin as a guest with him, through which Satan has access to him? For Adam built steps by which the despoiler ascends to his children.[^xiii-q3-ambrose7]
+
+### Augustine, On the Merits of Sins, Book 2, Chapter 23
+
+*[Marginal note: How sin is propagated.]*
+
+For thus this law, the beginning of death, passed from them into their descendants, just as did the labour by which all men toil upon the earth, and just as into women came childbearing with pains.[^xiii-q3-merits223]
+
+### Augustine, On Marriage and Concupiscence, Book 1, Chapter 20
+
+*[Marginal note: Sin in infants is mortal unless washed away by baptism.]*
+
+But infants have committed no sin of their own in their life. Original sin therefore remains, through which they are captives under the devil's power, unless they are redeemed from it by the washing of regeneration and Christ's blood.[^xiii-q3-marriage120]
+
+### Augustine, On the Merits of Sins, Book 1
+
+*[Marginal note: From Adam we have derived original sin only. From Christ we obtain remission of original and actual sin.]*
+
+From Adam, in whom we all sinned, we derived not all our sins, but original sin only. But from Christ, in whom we are all justified, we obtain remission not only of that original sin, but also of the other sins which we ourselves have added.[^xiii-q3-merits1]
+
+### Augustine, Against the Pelagians, Book 2
+
+*[Marginal note: What the propagation of sin is like.]*
+
+But when man sinned, nature sinned, and nature became sinful: that is, having the fault of sin, not itself made into fault or sin. After sin, therefore, man was called a sinner, not man called sin. For a sinner is so called from sinning, not from not sinning; and therefore sinful man undoubtedly begat sinful man, because from a nature corrupted by sin, as I have said, none but a faulty, that is, sinful, nature is born.[^xiii-q3-pelagians2]
+
+### In the Same Work, Book 5
+
+*[Marginal note: In our mother's womb we are bound by the hereditary right of sin.]*
+
+Eve therefore borrowed sin from the devil; Adam by consenting made the bond; interest increased for posterity. Hence it is that the infant in its mother's womb is bound by hereditary right before it promises the debt, before it acknowledges its father's bond, or even its parent as a debtor.[^xiii-q3-pelagians5]
+
+### Augustine, Against Julian, Book 2
+
+*[Marginal note: How sin, lying dormant in the regenerate, revives.]*
+
+But an infant, in whom there is as yet no use of reason, is by its own will neither in good nor in evil, because it is occupied with no thought of either. But both lie dormant and inactive in it: [the following phrase is defective in the source] the natural thing of reason and the evil of sin. But as the years advance and reason awakens, the commandment comes and sin revives; when it has begun to fight against the growing child, then what lay hidden in the infant will appear, and either it conquers and will rule, or it is conquered and will be healed.[^xiii-q3-julian2]
+
+<!-- source: BNBBAAAAcAAJ, PA125; printed folio 124 -->
+
+### Augustine, Sermon 14 on the Words of the Apostle
+
+*[Marginal note: What the propagation of sin from Adam into us is like.]*
+
+Because, according to the propagation of the flesh, we were all in him before we were born, we were there as in a parent, as in a root. Thus was that tree honoured, in which we were.[^xiii-q3-sermon14]
+
+### Augustine, On the Baptism of Infants
+
+*[Marginal note: Adam infected all.]*
+
+Adam, besides providing an example for imitation, also infected in himself all who were to come from his stock by the hidden corruption of his carnal concupiscence.[^xiii-q3-baptism]
+
+### Augustine, Against the Pelagians, Book 5
+
+*[Marginal note: Sin passes into infants not by action, but by conception.]*
+
+This is our faith. We confess without hesitation sin in infants, and that through sin death has passed into all men. Infants also are men by nature, because they die on account of sin, which passed into them not by action, but by the last conception. For they would not die if they were not nourished by the mire of sin. For through sin—as must often be repeated—comes death. Not without sin, by this death [the source's construction is defective], lest they perish eternally, they are redeemed by the Lord's death. From this mire of sin, in which they are born filthy, they are cleansed through baptism by Christ's spotless blood, that they may enter the kingdom of heaven.[^xiii-q3-pelagians5-faith]
+
+### Bernard, Sermon 4 of the Week of Suffering
+
+*[Marginal note: Sins are threefold: original, personal, and singular. And how great and how destructive is the propagation of original sin.]*
+
+The first I would call original; the second, personal; the third, singular. And original sin is called that greatest offence which we contract from the first Adam, in whom we all sinned, for which we all die. Greatest indeed, because it so occupies not only the whole human race but also each member of that race that there is none who escapes, not even one. It extends from the first man unto the last, and in each person this poison is diffused from the sole of the foot unto the crown of the head. Yet in another way also it extends throughout the whole of life: namely, from the day on which each man's own mother conceives him until that on which the common mother receives him. Otherwise, whence comes the heavy yoke upon all the sons of Adam, upon them wholly, and that from the day of their coming out of their mother's womb until the day of burial in the mother of all?
+
+We are begotten in filth, cherished in darkness, brought forth in pains. Before coming forth, we burden our miserable mothers; in coming forth, we tear them like vipers: it is a wonder that we are not ourselves torn likewise. We utter our first voice in weeping, rightly indeed, since we have entered the valley of weeping.[^xiii-q3-bernard-week]
+
+### Bernard, Sermon 72 on the Song of Songs
+
+*[Marginal note: Three things concurred in original sin.]*
+
+The serpent's cunning, the woman's blandishments, and the man's weakness conspired and gathered together against the Lord and against his Christ. Hence they also spoke to one another, namely, the Lord and his Christ: “Behold, Adam is become as one of us,” because, to the injury of both, he had yielded to sinners who enticed him. In this day we are all born. Indeed, we all bear impressed upon us the brand of the ancient conspiracy, since Eve still lives in our flesh; through its hereditary concupiscence the serpent strives with diligent solicitude to claim our consent for his faction.[^xiii-q3-bernard72]
+
+<!-- RESUME: PA125-IA1 top, LocusXIII QuestionIIII TertullianOnDressOfWomen In doloribus et anxietatibus. QIII complete13 extracts13 margins; earlier Basil gap unresolved. -->
 
 
 
@@ -10956,3 +11338,115 @@ Hold most firmly, and do not doubt at all, that all whom God by his gratuitous g
 [^xii-q7-articles12]: The historical attribution and response number are retained; the exact independent subdivision remains to be collated. Scriptural echoes include Romans 11:29, 2 Timothy 2:19, 1 Corinthians 6:15, Matthew 12:29, Colossians 1:13, and 1 John 2:19. The source's contrast between foreknowledge of falling and predestination to final perseverance is retained in full.
 
 [^xii-q7-faith35]: Independently located in Fulgentius, *On Faith to Peter* 35.76 (Rule 32); the source's Augustine attribution is historical. The print reads *fecit* (“made”) against the independent *facit* (“makes”), and includes *Dei* (“of God”) in the final adoption phrase. Both printed readings are retained. The final allusion is Ephesians 1:5.
+
+[^xii-q7-enchir99]: Independently located in Augustine, *Enchiridion* 25.99. The opening quotes Romans 9:18. The extract begins on PA120-IA1 and continues on PA121; the broken *liberatus* is one word across the page boundary. No marginal note accompanies this extract. Both the positive and adverse senses of “merits” are preserved.
+
+[^xii-q7-predgrace5]: The independent text is *On Predestination and Grace* 5.5, an anonymously transmitted work printed among Augustinian material. The historical attribution is retained, without treating it as authenticated Augustine. All four parallel clauses, including “his justice condemned us,” are present in the scan although the OCR drops part of the sentence.
+
+[^xii-q7-saints17]: Located in Augustine, *On the Predestination of the Saints* 17.34. Musculus omits the intervening quotation of John 15:16; it has not been imported into his extract. The source's Book 1 designation and complete final conditional sentence are retained.
+
+[^xii-q7-monimus-sin]: Located in Fulgentius, *To Monimus* I.6–7. The source joins the end of Chapter 6 to the beginning of Chapter 7. “Drawn away and enticed” recalls James 1:14. The distinction between wicked action and unwilling suffering is retained without harmonization.
+
+[^xii-q7-monimus-cause]: Located in Fulgentius, *To Monimus* I.22. “In many” belongs to the printed marginal note and is retained there; the body says “in the saints.”
+
+[^xii-q7-monimus-mercy]: Located in Fulgentius, *To Monimus* I.7. The print omits the balancing clause *aut illum ira dignum inveniat* (“or find that man worthy of wrath”) after *aut istum … praeveniat*, leaving “either” without its second limb. The omission is disclosed rather than silently repaired. The opening recalls Psalm 101:1 (Vulgate 100:1), and the debtor with interest recalls Matthew 25:27. The repeated grace passage has already appeared in Locus XI and is translated again here as printed.
+
+[^xii-q7-monimus-calling]: Located in Fulgentius, *To Monimus* I.11. The source shortens Romans 8:29–30, joining foreknowledge and predestination directly to calling and omitting conformity to the Son and the repeated predestination clause. The shortened wording is preserved rather than replaced by the full biblical verses.
+
+[^xiii-scripture-gen3]: Genesis 3:1–7, ending after the opening clause of verse 7. Compared with the KJV; the source's “Why,” “Paradise,” “lest perchance,” and “delightful to behold” have been retained rather than replaced with materially different wording. Genesis 5 quotes 5:3 only through the birth of a son, without Seth's name.
+
+[^xiii-scripture-job4]: Job 4:17–19 spans the two source images. The source speaks of justification “in comparison with God,” the servants' lack of steadfastness, and perversity found in angels; the KJV has “more just than God,” “put no trust,” and “charged with folly.” The source ends before the moth comparison in verse 19.
+
+[^xiii-scripture-job5]: Job 5:6–7. The scan reads *Adae irrogatum est, ut generaret ad molestiam* (“it was laid upon Adam that he should beget unto trouble”), unlike the KJV's “man is born unto trouble.” This consequential wording is preserved, together with the source's singular spark.
+
+[^xiii-scripture-job9]: Job 9:2–3, 20, 28, 30–31, with the printed omissions retained. “All my works” reflects *omnia opera mea*, not the KJV's “all my sorrows.” The source's changes of person in verse 20 and its “filth” are likewise preserved.
+
+[^xiii-scripture-job13]: The heading reads Job 13, not the OCR's 15. It combines the end of 13:15, the beginning of 13:16, and 13:23, omitting the intervening text. The previous entry is Job 14:4, with the source's explicit “unclean mass.”
+
+[^xiii-scripture-job15-25]: Job 15:14–16 and 25:4–6. Compared with the KJV; “none is unchangeable,” “unprofitable,” and “rottenness” preserve the printed Latin rather than the different KJV expressions.
+
+[^xiii-scripture-job54]: The source prints “Job 54,” although Job has only 42 chapters. The wording corresponds to the Latin tradition of Job 14:4. The erroneous historical label is retained and disclosed, not silently corrected.
+
+[^xiii-scripture-ps18]: Psalm 19:12–13 in modern/KJV numbering. The Latin *ab alienis* is rendered “from those of others,” preserving the source instead of substituting the KJV's “presumptuous sins.” The quotation stops before the following clause.
+
+[^xiii-scripture-ps50]: Psalm 51:5 in modern/KJV numbering. The source says “conceived” in both clauses and uses plurals “iniquities” and “sins”; these have been retained.
+
+[^xiii-scripture-esdras3]: Both differently worded quotations of 4 Esdras 3:21–22 (2 Esdras in KJV Apocrypha numbering) are present in the print and retained separately. The second was compared with the independent Latin in the IRHT *Gloss-e* edition. The first version's exact intermediary translation remains unidentified. Neither repetition nor the awkward connection of law, heart, and wicked root is omitted.
+
+[^xiii-scripture-john3]: The source joins an unfinished excerpt from John 3:3 directly to the first clause of 3:6. No missing apodosis or intervening verses have been supplied. Proverbs 20:9 likewise has “my heart is clean,” not the KJV's “I have made my heart clean.”
+
+[^xiii-scripture-romans]: Romans 3:9–12, 23; 5:12; 7:18; 8:6–7, compared with the local KJV. The source's excerpt boundaries, Greek/Jew terminology, *quatenus* (“inasmuch as”), and *affectus carnis* (“affection of the flesh”) are retained. The source omits “of God” after “law” in Romans 8:7. The closing entries are Ephesians 2:3 and 1 John 1:8; the compiler's “More in the same place” is retained.
+
+[^xiii-q1-epiphanius]: The enlarged heading clearly reads Heresy 36. The historical reference and the opening “his” are retained; the exact corresponding Greek section and Latin intermediary have not yet been independently collated. *Inductitio modo* describes sin as introduced, rather than an independently created nature.
+
+[^xiii-q1-ambrose]: Located in Ambrose, *On Paradise* 8.39. Musculus turns the original rhetorical question into a definition and supplies no work title in his heading; his form is retained.
+
+[^xiii-q1-augustine]: The source supplies only the author's name. The conceptual contrast is Augustinian, but the exact sentence and intermediary location remain unidentified; the heading is not expanded into a conjectural citation.
+
+[^xiii-q1-pelagians4]: Located in the pseudo-Augustinian *Hypomnesticon*, Response IV.1, rather than treated as authenticated Augustine. The source reads *actu accidens* (“befalling in act”), while the independent text has *actus accidens* (“an act arising”); the printed reading is retained.
+
+[^xiii-q1-fulgentius]: Compare Fulgentius, *To Monimus* I.20. The independent Latin reads *ordinatarum a Deo rerum* (“things ordered by God”); Musculus prints *inordinatarum rerum* (“disordered things”), echoed by his margin. Both source occurrences are retained and the substantial difference disclosed.
+
+[^xiii-q1-thomas]: The source provides no work or section. The definition is retained as printed; its exact Thomistic location remains unresolved. The unpunctuated *naturae rationis* is construed as the traditional list “nature, reason,” not silently changed into *naturalis rationis* (“natural reason”).
+
+[^xiii-q2-tertullian]: Located in Tertullian, *On Patience* 5.13–14. The source begins with Adam's former innocence and ends before the succeeding catalogue of sins; no omitted context is imported.
+
+[^xiii-q2-cyprian]: The historical Cyprian attribution and unnumbered sermon title are retained. Exact independent identification of this sermon passage remains open; the attribution is not here certified as authentic Cyprian.
+
+[^xiii-q2-sibyl-greek]: The source prints three Greek lines, followed by a separate Latin rendering; both are translated. The Greek's opening appears to read *Ἄνθρωπον πρῶ πλασθὲν θεοῦ παλάμαις ἐν αὐταῖς*; the abbreviated or defective *πρῶ* and form *πλασθὲν* remain uncertain. The English renders the apparent sense, “Man first fashioned in God's own hands,” without pretending the Greek is fully resolved. The independent Lactantius text has a different first line, *ἄνθρωπον πλασθέντα θεοῦ παλάμαις ἁγίαισιν* (“man fashioned by God's holy hands”). It has not been silently substituted.
+
+[^xiii-q2-sibyl-latin]: The passage is located in Lactantius, *Divine Institutes* II.12.20, against the source's Chapter 13. The independent Greek confirms the serpent, deceit, death, and knowledge of good and evil. Musculus's separate Latin wording, including *rationem*, is retained as a second three-line rendering rather than discarded as a duplicate.
+
+[^xiii-q2-chrysostom]: The source provides an unnumbered sermon title. Exact independent location and historical attribution remain unresolved. The repeated “no one” and the distinction between persuasion and giving the will to consent are retained.
+
+[^xiii-q2-jerome]: The opening sentence is independently located in Jerome's Isaiah commentary at Isaiah 47. The source joins it to the statement about man's own choice; the exact intervening-text relationship remains to be collated.
+
+[^xiii-q2-ambrose-negative]: The source reads *Et sic, nec unius diei infans sine peccato, multo magis illi materni conceptus dies sine peccato sunt*: it lacks the second negative. The resulting reversal (“much more … without sin”) is retained and explicitly flagged. The independent text reads *Et si … multo magis nec …*, “And if … much less are those days … without sin.” The apparent error in Musculus's print is not silently repaired.
+
+[^xiii-q2-ambrose-apology]: Located in Ambrose, *Apology for David* 11.56. The opening is Psalm 51:5 (Vulgate 50:7), abridged as in the source. The passage continues across PA123/PA123-IA1 and stops after the statement about birth's own contagions.
+
+[^xiii-q2-ambrose-stain]: Located in the same work, 11.57. Musculus excerpts the concluding sentence separately and changes the independent text's past subjunctive *inciperet* to *incipiat*; the present wording is retained.
+
+[^xiii-q2-nature3]: Located in Augustine, *On Nature and Grace* 3.3. The source's *ideo* (“therefore”) replaces the independent *iam* (“already”) before “needs a physician.” The distinction between created goods and their subsequently contracted fault is preserved.
+
+[^xiii-q2-john3]: Located in Augustine, *Tractates on John* 3.12. The printed heading reads 3, not the OCR's 5. Musculus begins with “Because” after omitting the preceding question; the fragmentary opening is retained.
+
+[^xiii-q2-pelagians-imitation]: Located in the pseudo-Augustinian *Hypomnesticon*, Response II, Chapter 4, paragraph 4. The source's historical attribution and “Book 2” are retained. The objection is distinguished from the reply; the argument stops at the source's chosen boundary.
+
+[^xiii-q2-pelagians-seed]: Also *Hypomnesticon* II.4.4. Musculus joins two non-contiguous portions, omitting the discussion of Cain between them. Neither that discussion nor the rest of Psalm 51:5 has been inserted into his extract.
+
+[^xiii-q2-julian]: Independently located in Augustine, *On Marriage and Concupiscence* II.28.48. The source instead labels it “Against Julian” and expands the introductory dialogue. Its wording and historical heading are retained; its attribution to Augustine is not the disputed point here.
+
+[^xiii-q2-fulgentius-pride]: Located in Fulgentius, *To Monimus* I.17. Musculus starts with a dependent “That we may know,” omitting its introductory sentence. The quotation is Sirach/Ecclesiasticus 10:15 in the Latin numbering (10:13 in KJV Apocrypha); the root-of-evils phrase recalls 1 Timothy 6:10 but is applied here to concupiscence. The independent text has *quam concupiscentiam* where the source prints *qua concupiscentia*; the latter's faulty case does not change the intelligible reference to the concupiscence retained in the will.
+
+[^xiii-q2-fulgentius-man]: Located in the same chapter, I.17. The source reads present *contingit* (“happens”) against independent past *contigit* (“happened”), and omits “of the will” after “wickedness.” These source readings are retained.
+
+[^xiii-q2-fulgentius-vengeance]: Located in Fulgentius, *To Monimus* I.19. The source omits the sentence between the first and second translated sentences which states that an evil will does not belong to the best creator. Its two contrasting kinds of *interitus* (“destruction”) are retained without merging moral ruin with judicial punishment.
+
+[^xiii-q2-epistlejohn4]: Located in Augustine, *Tractates on the Epistle of John* 4.11. The source reads *quomodo* (“inasmuch as”) where the independent text has *quando* (“when”). The source's *de vita nostra* (“from our own life”) differs from independent *debita nostra* (“our own debts”). It also prints *defecit* (“sank down” or “failed”) against independent *deiecit* (“cast down”). There is no marginal note for this extract; the repeated *homo homo* and contrast with *homo Deus* are retained.
+
+[^xiii-q3-origen12]: The historical Origen citation and all its claims about conception and purification are retained. The quotation is the Greek/Old Latin form associated with Job 14:4–5, which differs from the KJV. The forty-day purification recalls Leviticus 12:2–6 and Luke 2:22–24; the source expressly describes the child as being purified. Exact independent homily subdivision remains to be collated.
+
+[^xiii-q3-ambrose7]: Located in Ambrosiaster's Romans commentary at Romans 7:24. The historical Ambrose attribution is retained. The source prints *hospitem* (“guest”), whereas the independent text reads *hostem* (“enemy”); the source's different image is preserved. The compiler ends before the ensuing exception concerning grace through Christ.
+
+[^xiii-q3-merits223]: Located in Augustine, *On the Merits and Remission of Sins* II.23.37. The chapter numeral is 23 in the enlarged print, not the OCR's 33. The fragment retains its opening “For thus” and its reference to the first parents by “them.”
+
+[^xiii-q3-marriage120]: Located in Augustine, *On Marriage and Concupiscence* I.20.22. The scan reads Chapter 20, not OCR 10. The extract stops before the transition into the Redeemer's kingdom in the independent text. “Mortal” is the compiler's marginal description, retained as such.
+
+[^xiii-q3-merits1]: Located in Augustine, *On the Merits and Remission of Sins* I.13.16. The distinction between inherited original sin and personally added sins is retained, as is the corresponding marginal note.
+
+[^xiii-q3-pelagians2]: Located in the pseudo-Augustinian *Hypomnesticon* II.1.1. The print reads *Peccator enim a peccando, non a non peccando dicitur* (“a sinner is so called from sinning, not from not sinning”), whereas the independent text has *non homo a peccando dicitur* (“man is not so called from sinning”). The printed wording is retained; its distinction between nature and fault is not silently restated.
+
+[^xiii-q3-pelagians5]: Located in *Hypomnesticon* V.1.2. The financial imagery is retained throughout. Musculus prints *antequam promittat debitum, quam …* (“before it promises the debt, before …”), against independent *ante promittat debitum, quam …* (“promises the debt before …”). The altered sequence in the print is preserved and disclosed.
+
+[^xiii-q3-julian2]: Located in Augustine, *Against Julian* II.4.8. The source's margin reads “in the regenerate,” although the body discusses infants. The enlarged source has the defective phrase *et ab omni naturale rationis*, where the independent text reads *et bonum naturale rationis* (“both the natural good of reason”); the unresolved source phrase is explicitly marked rather than silently repaired. The source omits *originale* before “sin” and has *dominabitur* (“will rule”), whereas the independent text has *damnabitur* (“will be condemned”). Romans 7:9 supplies the commandment-and-revival allusion.
+
+[^xiii-q3-sermon14]: Located in Augustine, Sermon 294.15; the source uses the older Sermon 14 on the Words of the Apostle reference. The enlarged scan reads *venerata* (“honoured”), whereas the independent text reads *venenata* (“poisoned”). The anomalous printed word is retained and disclosed. This image is labelled PA125 by Google but is printed folio 124, repeating the preceding recto's number; the textual sequence remains continuous.
+
+[^xiii-q3-baptism]: Located in Augustine, *On the Merits and Remission of Sins and the Baptism of Infants* I.9.10. Musculus gives the shorter title and recasts the opening to name Adam; the hidden-corruption image and excerpt boundary are retained.
+
+[^xiii-q3-pelagians5-faith]: Located in the pseudo-Augustinian *Hypomnesticon* V.2.4. Musculus abridges the independent passage after “men by nature.” Several consequential source readings are retained: *ultima conceptione* (“last conception”), where the independent text has a form of “uterine conception”; *alerentur* (“were nourished”), against *necarentur* (“were killed”); and the defective *Non sine peccato hac morte*, where the independent text separates *non sine peccato* from *ab morte* (“from death”). The translation marks the last construction rather than inventing a missing preposition. Romans 5:12 underlies the repeated death-through-sin assertion.
+
+[^xiii-q3-bernard-week]: Located in Bernard's Sermon for Wednesday of Holy Week, paragraph 6. The source heading's abbreviated *Serm. 4. Ebdo. poenosae serm.* is retained as its historical reference rather than silently replaced with the modern title. The threefold list and the extended description of original sin are preserved. The heavy-yoke passage recalls Sirach/Ecclesiasticus 40:1; the source stops before the further Job quotation in the independent text.
+
+[^xiii-q3-bernard72]: Located in Bernard, *Sermons on the Song of Songs* 72.7–8. The enlarged heading reads 72, not the OCR's 71. The opening adapts Psalm 2:2, followed by Genesis 3:22; the interpretive identification of the speakers as the Lord and his Christ belongs to the source and is preserved. *Lactantibus* here means enticing or cajoling, not suckling.

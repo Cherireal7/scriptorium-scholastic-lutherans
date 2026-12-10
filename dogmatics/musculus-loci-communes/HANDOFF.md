@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **936074c**, 2026-12-10; accumulated T123–T133 translation commits pushed together. Remote master verified as 936074c524a42e932d6d3b5785193ed6c3ef3aaa.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–X. LocusX: outline6, Scripture35 entries7 pointers; QI4/4, QII3/3, QIII9/9, QIIII15/15, QV21/21, QVI1/1; total53 extracts53 margins. LocusXI outline5 and complete47-entry Scripture catena (one reference-only pointer; John3 and finalRomans7 each two quotation blocks); QI2 extracts2 margins and QII4 extracts5 margins complete. QIII complete46 extracts46 margins; QIIII complete42 extracts42 margins and QV complete9/9 through PA111; LocusXI complete103 extracts104 margins. T109–T133 pushed. XII outline7 and16-entry Scripture catena complete; QI1/1 and QII11 extracts10 margins complete;QIII complete19/19;QIIII complete15/15;QV complete13/12;QVI complete16/15;QVII first10/10 through PA120-IA1 Faith35. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA120-IA1 bottom, LocusXII QuestionVII Augustine Enchiridion99 Ergo cuius vult; continues PA121.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XII translated. XII complete: outline7 and Scripture16 labels; QI1/1,QII11/10,QIII19/19,QIIII15/15,QV13/12,QVI16/15,QVII17/16 (92 extracts88 margins). XIII Original Sin: outline8 and Scripture25 labels3 reference-only pointers complete; QI6/6,QII16/15,QIII13/13 complete. T143–T149 add42 extracts40 margins plus the outline and Scripture catena. All repetitions and six additional verse lines retained.
+- **Exact next untranslated point: PA125-IA1 top, LocusXIII QuestionIIII, Tertullian On the Dress of Women, In doloribus et anxietatibus.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -25,6 +25,7 @@ Important visual findings requiring repair/mapping before a complete source clai
 
 - PA117–PA119 sequence resolved by enlarged scan comparison: PA118-IA1 duplicates PA117-IA1, and PA118-IA2 duplicates PA118. Translate PA117 → PA117-IA1 → PA118 → PA118-IA3 → PA119. Catchwords actualis / tionis / Quod confirm joins. Audit: `audit/source-sequence-PA117-119.json`. No text omitted; repeated captures translated once.
 - PA261-IA1 and PA262-IA1 visibly repeat the A-index page, although byte hashes differ. Determine proper index sequence using catchwords; a simple checksum duplicate test is insufficient.
+- PA125 is printed **124**, repeating the previous recto numeral; PA124 → PA124-IA1 → PA125 → PA125-IA1 is textually continuous.
 - PA257 is printed **357**, an apparent foliation error. PA257-IA1 concludes Lord’s Supper Question IX and has ΤΕΛΟΣ. PA258 and PA258-IA1 are blank apart from show-through. PA259 begins the original index of loci/questions. PA261 contains its conclusion and begins the subject/word index. PT1 continues the P-index; PT6 is blank apart from show-through.
 - The title promises **two indexes**. Both must be translated and retained, not replaced by the English generated TOC.
 - `*-large.png` files request width 1600 for difficult readings; they are supplementary captures, not extra leaves. Default images are mostly ~575 pixels wide and inadequate for some Greek/marginal work. Reacquire enlarged pages as needed through the signed `src` in metadata, appending `&w=1600`.
@@ -521,3 +522,7 @@ Completed PA120 remaining two extracts and two margins; QVII7/7. Enlarged scan c
 ### T142 — 2026-12-10
 
 Three complete extracts and three margins added on PA120-IA1;QVII10/10. Enlarged scan/OCR compared. Prosper ResponseIII versus printed4 and Fulgentius35.76 attribution recorded;Response12 exact independent subdivision remains open. Resume PA120-IA1 bottom Enchiridion99 Ergo cuius vult continuingPA121. Coverage249 preceding identifiers plus part250/554 (about45.0%);304 later identifiers plus current remainder. T134–T142 local for next bulk push.
+
+### T143–T149 — 2026-12-10
+
+Added42 complete extracts40 marginal notes and6 verse lines, completing XII Predestination and XIII OriginalSin QuestionsI–III, plus XIII eight-question outline and25 labelled Scripture entries (3 reference-only pointers; repeated Esdras versions retained). Enlarged scans and raw OCR compared throughPA125. PrintedPA125 repeats folio124; identifier and physical text sequence distinguished. AuditP212–P218 records independent locations and unresolved references. Consequential print variants retained: Ambrose missing negative; Fulgentius disordered things; Julian defective reason phrase; Augustine venerata rather than venenata; Hypomnesticon ultima/alerentur and broken death phrase. Greek Sibyl firstline uncertain and flagged. ResumePA125-IA1 top QIIII Tertullian In doloribus et anxietatibus. Coverage259/554 source identifiers preceding resume (46.8%);295 identifiers remain, plus earlier unresolved Basil gap. This is not word-weighted or physical-page completion. T134–T149 prepared for bulk push. No finished PDF/DOCX.

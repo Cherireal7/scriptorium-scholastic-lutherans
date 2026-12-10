@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md). Preliminary matter and Loci I–XI translated. XII QI–QVI complete;QVII first10/10. Resume PA120-IA1 bottom Enchiridion99 Ergo cuius vult continuingPA121. About45.0% source-sequence coverage;304 later identifiers plus current remainder. Two duplicate captures in this count are now mapped;not a physical-page or word-weighted completion measure. T134–T142 local for next bulk push;latest verified936074c. All marginalia retained;uncertain references and defective source readings disclosed. Basil gap and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below superseded where conflicting.
+See [HANDOFF.md](HANDOFF.md). Preliminary matter and Loci I–XII translated; XIII outline8, Scripture25 labels3 pointers, and QuestionsI–III complete (6/6,16/15,13/13 extracts/margins). Resume PA125-IA1 top QIIII Tertullian On the Dress of Women, In doloribus et anxietatibus. Coverage259/554 source identifiers (46.8%);295 remain. Not word-weighted or physical-page completion. T134–T149 accumulated for bulk push;latest verified936074c. Basil gap, disclosed readings/citations, and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below superseded where conflicting.
 
 # Andreas Musculus — Loci communes theologici
 

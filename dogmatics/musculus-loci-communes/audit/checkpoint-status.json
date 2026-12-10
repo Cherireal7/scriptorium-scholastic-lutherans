@@ -1,18 +1,18 @@
 {
-  "master_sha256": "c416d3609f505901c95468bda05ec2bcba3c1de9b800519be8a45567a12ea330",
-  "word_count_including_notes_and_anchors": 199395,
-  "footnote_definitions": 1008,
+  "master_sha256": "7107f3b33a885876899218f189bf71b5f64f4d924e183413cbc649c5ce606c14",
+  "word_count_including_notes_and_anchors": 206980,
+  "footnote_definitions": 1064,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 114,
+  "body_verse_lines": 120,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA120-IA1 bottom, LocusXII QuestionVII Augustine Enchiridion Chapter99 Ergo cuius vult; continues PA121. QVII first10 extracts10 margins; Basil gap unresolved."
+    "PA125-IA1 top, LocusXIII QuestionIIII TertullianOnDressOfWomen In doloribus et anxietatibus. QIII complete13 extracts13 margins; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
