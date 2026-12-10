@@ -8,7 +8,7 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **ce44db5**, 2026-12-10; eight accumulated commits covering T75–T96 pushed together and remote master verified. Translation reaches LocusX QuestionII end, PA96-IA1.
+- Latest verified translation bulk push: **5b03690**, 2026-12-10; four accumulated translation commits covering T97–T108 pushed together and remote master verified as 5b03690a797a8b044f704cee9ac7707cc41d4a84. Translation reaches LocusXI QuestionII end, PA104 upper.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: preliminary matter PP1–PP8 and complete Loci I–X. LocusX: outline6, Scripture35 entries7 pointers; QI4/4, QII3/3, QIII9/9, QIIII15/15, QV21/21, QVI1/1; total53 extracts53 margins. LocusXI outline5 and complete47-entry Scripture catena (one reference-only pointer; John3 and finalRomans7 each two quotation blocks); QI2 extracts2 margins and QII4 extracts5 margins complete. Repetitions, marginalia, verse and source-reference anomalies retained.
 - **Exact next untranslated point: PA104, QuestionIII heading and Origen On Romans Book7, Si enim ipse quem vult eligit.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
@@ -469,3 +469,7 @@ Completed LocusX: QV final3/3 (21/21 total), QVI1/1. LocusX total53 extracts53 m
 ### T107–T108 — 2026-12-10
 
 Completed XI Scripture catena47 labels1pointer;QI2/2;QII4 extracts5 margins. PA103–PA104 enlarged scans/OCR compared. Romans7 defective clause retained;Hypomnesticon pseudoAugustinian identification disclosed;AmbroseCalling identified underProsper;printedChapter3 mapsI7;source sui versus summi amoris retained and flagged;City14.6 voluntatis variant disclosed. AugustineSpirit33.58/MeritsII18.31/CityXIV6 independently located. Resume PA104 QIII OrigenRomans7. Coverage214 earlier identifiers plus part of215 out of554, about38.8%;339 later identifiers plus remainder ofPA104. Not word-weighted or final completion. Accumulated T97–T108 prepared for bulk push.
+
+### Bulk-push verification — T97–T108
+
+Four accumulated translation commits pushed through5b03690. Remote master SHA matched local HEAD5b03690a797a8b044f704cee9ac7707cc41d4a84. Earlier statements that T97–T108 were local are historical. This verification note is saved locally for the next bulk batch.
