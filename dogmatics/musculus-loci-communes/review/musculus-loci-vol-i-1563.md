@@ -7316,7 +7316,141 @@ Shall we never return to our senses, even late? Shall we never cast off folly, n
 
 The present time is filled with contrary events of every kind. Things that are now born die a little later; things planted are afterward uprooted; things now healed are afterward destroyed. Those who now weep laugh at another time; dances follow mourning. Now earthly things are heaped up, afterward thrown away. He who now rages with desire for a woman pursues her with hatred a little later; and what someone now seeks eagerly he afterward loses. He who now kills is afterward killed; he who now speaks is afterward silent; he who now loves afterward hates. Human affairs are at one time occupied with war, at another retain peace; and things that now seem best suddenly fall into manifest evils.[^x-q4-gregory-metaphrase]
 
-<!-- RESUME: PA99 bottom, LocusX QuestionIIII Augustine On John Tractate7, Laetitia seculi vanitas; continues PA99-IA1. QIII complete9/9; QIIII first14/14. Basil gap PA70-IA1/PA71 unresolved. -->
+
+### Augustine, On John, Tractate 7
+
+The joy of the world is vanity. It is hoped for with great expectation, and cannot be held when it has come. For this day, which is joyful for the lost in this city today, will certainly not exist tomorrow. Nor will they themselves be tomorrow what they are today. All things pass away and fly away, vanishing like smoke; and woe to those who love such things. For every soul follows what it loves. For all flesh is grass, and all the honor of flesh is as the flower of grass: the grass has withered, the flower has fallen; but the word of the Lord abides forever. Behold what you should love, if you wish to abide forever.[^x-q4-augustine-john7]
+
+<!-- source: BNBBAAAAcAAJ, PA99-IA1 -->
+
+*[Marginal note: All things in this world are vain and transitory. Let us therefore love eternal things.]*
+
+## Question V. How great are the brevity and calamity of this life?
+
+### Answer
+
+### Lactantius, Divine Institutes, Book 2
+
+*[Marginal note: Man’s three times.]*
+
+For all things must be contained in three times: past, present, and future. To the past belongs origin; to the present, subsistence; to the future, dissolution. All these appear in individual men. For we begin when we are born, we exist when we live, and we cease when we perish. Hence the poets also wished there to be three Fates: one who orders man’s life; another who weaves it; a third who breaks and ends it. These are contained in this little verse:
+
+| Clotho bears the distaff, Lachesis draws the thread, Atropos cuts it.[^x-q5-lactantius-fates]
+
+### Cyprian, Sermon 3, On the Good of Patience
+
+*[Marginal note: By the sentence pronounced upon our first parents, we are all bound to labors, sorrow, and calamities.]*
+
+“In the sweat of thy face shalt thou eat thy bread, till thou return unto the earth from which thou wast taken: for earth thou art, and unto earth shalt thou go.” We are all tied and bound by the bond of this sentence, until, death having been discharged, we depart from this world. We must be in sorrow and groaning all the days of our life.
+
+We must eat bread with sweat and labor. Hence each person, when he is born and received into the lodging of this world, takes his beginning from tears. Although still unknowing and ignorant of everything, he knows nothing else at that very first birth but to weep. With a natural foresight the untried soul laments the anxieties and labors of mortal life, and immediately at its beginning bears witness by weeping and groaning to the storms of the world which it enters. For there is sweat and toil as long as one lives here.[^x-q5-cyprian-patience]
+
+### Chrysostom, On Genesis, Homily 8
+
+*[Marginal note: The highest virtue is to despise all human things as perishable and to think of future things every hour.]*
+
+Virtue is to despise all human things, to think of future things every hour, to be greatly moved by none of the present things, but to know that all human things are a shadow and a dream, and anything more worthless than these. Virtue is to care no more for the affairs of this life than if you were dead, especially those things that can harm the soul’s salvation; but to do only those things that belong to the spirit and to live by these alone, as Paul also said: “I live; yet not I, but Christ liveth in me.”[^x-q5-chrysostom8]
+
+### The Same, Homily 19
+
+Man is so beastlike when he has turned aside into sin. For just as this rational animal is great and venerable, especially when he strives along the way of virtue, so, when he turns aside to evil, he imitates the cruelty of savage beasts. Indeed, when he has taken on their fierce ways, although he is a rational and tame animal, nevertheless in many respects he surpasses their ferocity.[^x-q5-chrysostom19]
+
+<!-- source: BNBBAAAAcAAJ, PA100 -->
+
+*[Marginal note: After the fall, man surpasses even the beasts in ferocity.]*
+
+### Chrysostom
+
+*[Marginal note: Individual animals have one evil; man alone has them all.]*
+
+Above all evils, this is the worst evil: each beast has one evil, and that its own particular evil, but man has them all.[^x-q5-chrysostom-evils]
+
+### Ambrose, Sermon 42
+
+*[Marginal note: Why God willed this life of trouble and labor to be short.]*
+
+I have often admonished you, brethren, that, while it is permitted and while there is time, you should in every way take thought for your salvation and provide eternal life for yourselves in this short road. For every wise man understands that this life of men was given not for rest but for labor: that is, that one should labor here and rest at the last. Here, however, there is no rest. For this life is filled with such great evils that, in comparison with it, death is thought to be a remedy, not a punishment. God therefore made it short, so that its troubles, which could not be ended by prosperity, might be ended by the shortness of time.[^x-q5-ambrose42]
+
+### Ambrose, On the Good of Death, Chapter 2
+
+*[Marginal note: The calamity of this life.]*
+
+For what is there in this life to delight us, full as it is of afflictions and anxieties, in which there are countless slanders, many troubles, and many tears of those afflicted by troubles? Therefore Ecclesiastes praises the dead more than the living; and he says that better than both is he who has not yet been born, who has not seen this evil. Elsewhere the same Ecclesiastes declares that he whom his mother cast forth in miscarriage is better than a long-lived man, because he has not seen these evils that are in this world, nor come into this darkness, nor walked in the vanity of the world. Therefore he who has not come into this life will have more rest than he who has come. For what good is there for man in this life, who lives in a shadow and cannot be satisfied in his desires? Even if he is filled with riches, he loses the fruit of rest, because he is compelled to guard what he has sought with miserable greed, so that he possesses them more miserably, though they cannot benefit him. For what is more miserable than that their custody should torment him whom their abundance does not profit?[^x-q5-ambrose-death]
+
+### Augustine, Book of Meditations, Chapter 21
+
+*[Marginal note: The miseries of human life.]*
+
+This life, miserable life, perishable life, uncertain life, laborious life, unclean life, life the mistress of evils, queen of the proud, full of miseries and errors, ought not to be called life, but death. In it, through the various failings of mutability, we die every moment by diverse kinds of death.[^x-q5-meditations21]
+
+### The Same
+
+Can we therefore call what we live in this world life? Humors swell it, pains waste it, heat dries it up, the air makes it sick, foods puff it up, fasts emaciate it, jests dissolve it, sorrows consume it, anxiety constricts it, security dulls it, riches puff it up and toss it about, poverty casts it down, youth exalts it, old age bends it. After all these evils, raging death follows.[^x-q5-meditations-humors]
+
+<!-- source: BNBBAAAAcAAJ, PA100-IA1 -->
+
+*[Marginal note: This life ought not to be called life.]*
+
+### Augustine, Homily 28
+
+*[Marginal note: Man is more fragile than clay.]*
+
+Do we not carry our misfortunes with us in this flesh? Are we not more fragile than if we were made of glass? For glass, although fragile, nevertheless lasts a long time when preserved; and you find cups from grandfathers and great-grandfathers from which grandsons and great-grandsons drink. Such fragility has been guarded through the years. But we men walk about fragile amid such great daily misfortunes; and even if those sudden misfortunes did not come upon us, we nevertheless could not live long, etc. See more in the same place.[^x-q5-augustine-glass]
+
+### Augustine, On Contrition, Chapter 1
+
+*[Marginal note: How diligently the brevity and vanity of this life should be weighed.]*
+
+Nothing is more certain than death, nothing more uncertain than the hour of death. Let us therefore consider how short our life is, how slippery the way, how certain death, and how uncertain the hour of death. Let us consider with how much bitterness anything sweet or pleasant is mingled that plays before us when we meet it in the midst of this life. How deceptive and suspect, how unstable and transitory is whatever the love of this life disturbs, whatever temporal appearance or beauty promises. Let us also consider what is the sweetness or delight of the heavenly homeland, and let us attend and weigh whence we have fallen back and where we lie, what we have lost and what we have found; and from both let us understand how much we must mourn in this exile.[^x-q5-contrition1]
+
+### Jerome, To a Sick Friend
+
+*[Marginal note: All men have a like entrance into life and departure from it.]*
+
+When at last the tent of our mother’s womb showed us to the world, we learned to know the world weeping, so that in our first tears we might taste, as it were, the firstfruits of evils. Solomon the prophet bears witness by this declaration: “I,” he says, “when born, received the common age, and fell upon the earth made alike for all; weeping, I uttered my first voice, like all others. I was nourished in swaddling clothes and with great care. For none of the kings had another beginning of birth. There is therefore one entrance into life for all, and a like departure.” For he who has come must pass away where he leads the life of a stranger, especially since Solomon thus declares: “There is one entrance into life,” he says, “and a like departure.”[^x-q5-jerome-sick]
+
+
+### The Same
+
+*[Marginal note: In this life, which we enter with weeping, nothing of prosperity or joy should be hoped for.]*
+
+What prosperity and joy, then, can meet us where we first learn to weep, and amid the very cradle of newborn infancy, at the very threshold of life, nothing new from the world meets us except weeping? We have trodden the threshold of the world with weeping; surely we shall weep as we pass away.
+
+O narrow and exceedingly anxious span of mortal life, where the end is named together with the beginning! We receive our beginning together with our end. He who has been born is already captured by death. The dead are witnesses, since they do not deny that they will die. Therefore, since we come only to depart, after the manner of travelers, let us, as those passing through, overcome by endurance whatever happens within the lodging of the world. Evils laid upon us are overcome when borne with good devotion. For evil harms more grievously if it is borne badly; even good things harm if they are borne badly.[^x-q5-jerome-weeping]
+
+<!-- source: BNBBAAAAcAAJ, PA101 -->
+
+### Bernard, Meditations, Chapter 15
+
+*[Marginal note: How many evils man suffers from three enemies.]*
+
+My flesh is of clay, and therefore from it I have muddy and voluptuous thoughts; from the world, vain and curious thoughts; from the devil, evil and malicious ones. These three enemies assail and persecute me, sometimes openly, sometimes secretly, but always maliciously. For the devil trusts more in the help of the flesh, since a household enemy does more harm. The flesh has entered into a covenant with him for my overthrow, being born of sin and nourished in sin, corrupted by vices from its very origin, but far more corrupted by evil habit.[^x-q5-bernard-meditations15]
+
+### Bernard, On the Psalm “He That Dwelleth,” etc., Sermon 17
+
+*[Marginal note: This life of man is death.]*
+
+For this life which we live is rather death; it is not life simply, but mortal life. We say that a man is dying when he is most certainly approaching death. But what do we do from the moment we first begin to live, except approach death and begin to die?[^x-q5-bernard-psalm17]
+
+### Bernard, On the Interior House, Chapter 17
+
+*[Marginal note: The folly of gathering treasures in this life, which passes away without delay.]*
+
+Man’s days are like a shadow upon earth, and there is no abiding; and precisely when he seems to stand, he is properly nothing. Why, then, does man lay up treasure upon earth, when both what is gathered and he himself who gathers it pass away without delay? And you, man, what fruit do you expect in the world, whose fruit is ruin, whose end is death?[^x-q5-interior-house17]
+
+### Bernard, Sermon on the Lord’s Supper
+
+*[Marginal note: Man’s conception, birth, and life are miserable and calamitous.]*
+
+We are begotten in filth, nurtured in darkness, brought forth in pain. Before our coming forth we burden our miserable mothers; in coming forth we tear them in the manner of a viper. We utter our first voice in weeping, and deservedly, since we have entered the valley of weeping, so that the saying of holy Job may be applied to us in every respect: “Man that is born of a woman, living a short time, is filled with many miseries.” How true this saying is, not words but blows have taught us. “Man,” he says, “born of a woman”: nothing is more abject. And lest he should perhaps flatter himself with the very pleasure of the bodily senses which he draws from sensible things, at his very entrance he is at once terribly admonished also concerning his departure, when it is said: “Living a short time.” But lest he should think that the little span left between entrance and departure is free for him, he says: “He is filled with many miseries.” Many and manifold miseries, I say: miseries of the body, miseries of the heart. When he sleeps, he is amid miseries; while he wakes, amid miseries, whichever way he turns.[^x-q5-bernard-supper]
+
+### Bernard, Book of Meditations
+
+*[Marginal note: Man is a sack of dung.]*
+
+Man is nothing else than foul-smelling seed, a sack of dung, and food for worms. After man comes the worm; after the worm, stench and horror. Thus every man is changed into this form.[^x-q5-bernard-worms]
+
+<!-- RESUME: PA101-IA1 top, LocusX QuestionV next Bernard extract after Book of Meditations worm passage. QIIII complete15/15; QV first18/18. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -8823,3 +8957,41 @@ The present time is filled with contrary events of every kind. Things that are n
 [^x-q4-gregory-oration]: Located by its distinctive sequence of winds, ship’s wake, dreams, and children’s sand figures in Gregory Nazianzen, Oration 14, *On Love for the Poor*, section 18. Musculus gives no oration number. The exact Latin intermediary and the rendering of faintheartedness remain to be collated.
 
 [^x-q4-gregory-metaphrase]: The printed heading attributes the passage to Gregory Nazianzen. It corresponds to the opening of Chapter 3 of the *Metaphrase of Ecclesiastes* transmitted and published under Gregory Thaumaturgus. The heading is preserved, with this attribution discrepancy disclosed. Musculus’s excerpt is shorter than the independent full paraphrase; the additional clauses there are not supplied here. In particular, the printed sequence “healed … destroyed” is retained without importing the independent version’s separate healing/killing and building/demolition pairs.
+
+[^x-q4-augustine-john7]: Located in Augustine, *Tractates on John* 7.1. The printed *perditis*, “for the lost,” is retained. The scriptural close echoes Isaiah 40:6–8 / 1 Peter 1:24–25; Musculus’s “honor of flesh” is retained against KJV “glory of man.” This concludes Question IIII: fifteen extracts and fifteen marginal notes.
+
+[^x-q5-lactantius-fates]: The prose is located in Lactantius, *Divine Institutes* II.10. The verse beginning *Clotho colum baiulat* follows it in Musculus; its ultimate authorship has not been established. The source prints *occat*, rendered here in the contextual sense of ending/cutting the thread of life; the precise history of this mnemonic verse remains open. The verse is retained separately and not silently assigned to Lactantius as an original composition.
+
+[^x-q5-cyprian-patience]: Located in Cyprian, *On the Good of Patience* 11–12; the printed “Sermon 3” is retained. Genesis 3:19 is quoted in the source’s form (*terra*, “earth,” versus KJV “dust”). *Morte expuncta* is rendered “death having been discharged,” retaining the source’s language of completing or settling an obligation rather than supplying a claim that bodily death has already disappeared.
+
+[^x-q5-chrysostom8]: Galatians 2:20 supplies the concluding quotation, with the opening *Vivo autem* retained as “I live.” The printed Homily 8 and its precise Latin intermediary remain to be independently collated. The qualification concerning harm to the soul belongs to the affairs for which one should not care, not to the works one should perform.
+
+[^x-q5-chrysostom19]: The extract crosses PA99-IA1/PA100 without a textual gap. Printed Homily 19 retained; exact independent passage collation remains open.
+
+[^x-q5-chrysostom-evils]: Musculus gives the author’s name alone. No work or homily number has been invented; the short aphorism and its marginal note are retained as a separate extract.
+
+[^x-q5-ambrose42]: Printed “Sermon 42.” Exact identification and authenticity within the historical Ambrose sermon collections remain open. The source’s *prosperitate*, “by prosperity,” is retained in the final antithesis with the shortness of time.
+
+[^x-q5-ambrose-death]: The passages from Ecclesiastes correspond to 4:2–3 and 6:3–5; the further discussion recalls the insatiability and burden of wealth in Ecclesiastes 5–6. The compiler’s printed *De bono mortis*, Chapter 2, is retained. Precise chapter boundaries and the Latin intermediary remain to be collated.
+
+[^x-q5-meditations21]: Printed attribution to Augustine retained. The *Meditationes* circulated among pseudo-Augustinian devotional works and must not be treated without qualification as an authentic composition by Augustine. The precise source compilation and authorship of this chapter remain open.
+
+[^x-q5-meditations-humors]: The humors are the bodily fluids of historical medicine, not moods. Every member of the printed list is retained. This is the second separate extract from the same chapter; its repetition and separate marginal note are preserved.
+
+[^x-q5-augustine-glass]: The passage is located in Augustine, Sermon 17, section 7, though Musculus prints Homily 28. The marginal note says *luto*, “clay”; the body compares man to glass. Both are retained without harmonization. The closing “etc. See more in the same place” belongs to the printed compilation and is retained.
+
+[^x-q5-contrition1]: The parallel appears in *De contritione cordis* 1, catalogued as an uncertain-author text among works transmitted under Augustine and Anselm. The independent Latin reads *quidquid huius mundi amor parturit* (“whatever the love of this world brings forth”); Musculus prints *quidquid huius vitae amor perturbat* (“whatever the love of this life disturbs”). The latter is retained and flagged, not silently repaired. Printed *recidimus* also differs from the parallel’s *cecidimus*.
+
+[^x-q5-jerome-sick]: The quotation is Wisdom 7:3–6, repeated in part at the close. The scan reads *communem aetatem*, “the common age,” whereas the biblical text has *communem aerem*, “the common air.” The printed reading is retained as an unresolved textual anomaly. *Ad amicum aegrotum* is catalogued among pseudo-Hieronymian works (AGAPE, CPL-225.1/CPL-633.5); the precise historical version and authorship of this extract remain to be established. The source’s attribution of the scriptural speech to Solomon is preserved.
+
+[^x-q5-jerome-weeping]: The source prints *Testes sunt mortui, cum non negant se morituri*, an awkward construction represented here as “The dead are witnesses, since they do not deny that they will die.” The reading is not silently changed to “the living” or “they have died.” The underlying version of the pseudo-Hieronymian sick-friend text requires collation. Both occurrences of bearing things badly, including the second concerning good things, are retained.
+
+[^x-q5-bernard-meditations15]: Printed Chapter 15, not the raw OCR’s 14. The *Meditationes* transmitted under Bernard include pseudo-Bernardine material; this historical attribution is retained without claiming authentic Bernardine authorship. The flesh’s origin in sin and its further corruption through habit are distinct clauses in the printed text, both retained.
+
+[^x-q5-bernard-psalm17]: The psalm incipit is Psalm 90 Vulgate / KJV 91. The printed reference is Sermon 17; precise independent Latin collation remains open. The distinction between “life simply” and “mortal life” is retained.
+
+[^x-q5-interior-house17]: *De interiori domo* is catalogued as pseudo-Bernardine (for example, Yale Beinecke MS 512 and the BnF work record). The compiler’s attribution and Chapter 17 remain in the heading. The opening recalls 1 Chronicles 29:15, but the following argument is prose, not an expanded biblical quotation.
+
+[^x-q5-bernard-supper]: Job 14:1 is quoted in the source’s Vulgate form, “filled with many miseries,” compared with KJV “full of trouble”; its repeated clauses are all retained. The scan’s *verbe … verbara* is read as the evident wordplay *verba … verbera*, “words … blows.” The exact sermon title and historical numbering remain to be independently established. The viper comparison belongs to the source’s rhetoric.
+
+[^x-q5-bernard-worms]: The heading supplies no chapter. The short passage, its deliberately harsh bodily imagery, and the separate marginal note are retained without abridgment. Exact location within the pseudo-Bernardine devotional collection remains open.

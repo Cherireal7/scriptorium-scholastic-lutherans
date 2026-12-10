@@ -1,18 +1,18 @@
 {
-  "master_sha256": "779a46739d4f6f25fa45cfdde1db498ad44ea98664e2ba92722a548c782a218f",
-  "word_count_including_notes_and_anchors": 161832,
-  "footnote_definitions": 771,
+  "master_sha256": "bb254588b61fe62049e4e85de481b7a3b944e2221698936477b6c1445b121726",
+  "word_count_including_notes_and_anchors": 165111,
+  "footnote_definitions": 790,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 108,
+  "body_verse_lines": 109,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA99 bottom, LocusX QuestionIIII Augustine On John Tractate7, Laetitia seculi vanitas; continues PA99-IA1. QIII complete9/9; QIIII first14/14. Basil gap PA70-IA1/PA71 unresolved."
+    "PA101-IA1 top, LocusX QuestionV next Bernard extract after Book of Meditations worm passage. QIIII complete15/15; QV first18/18. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

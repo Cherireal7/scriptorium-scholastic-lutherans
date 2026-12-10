@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **ce44db5**, 2026-12-10; eight accumulated commits covering T75–T96 pushed together and remote master verified. Translation reaches LocusX QuestionII end, PA96-IA1.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. LocusX outline6, Scripture35 entries7 pointers, QI4/4, QII3/3 and QIII9/9 complete; QIIII first14 extracts14 margins translated. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA99 bottom, LocusX QuestionIIII, Augustine On John Tractate7, Laetitia seculi vanitas; continues PA99-IA1.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. LocusX outline6, Scripture35 entries7 pointers, QI4/4, QII3/3 and QIII9/9 complete; QIIII complete15 extracts15 margins; QV first18 extracts18 margins translated. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA101-IA1 top, LocusX QuestionV next Bernard extract after the Book of Meditations worm passage.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -453,3 +453,11 @@ Completed LocusX QIII9 extracts9 margins, including Greek and repeated Latin Sib
 ### T100 — 2026-12-10
 
 Four further QIIII extracts and four margins, through Gregory Metaphrase on PA99 (14/14 so far). PA98-IA1/PA99 scans compared with OCR; PA99 raw OCR substantially defective, translated from enlarged scan. AugustineMerits located I68–69 against printed36; Gregory Apolog passage located Oration7.19; other Oration14.18 located. Metaphrase3 independently published under Gregory Thaumaturgus versus printed Nazianzen; attribution discrepancy disclosed, omitted clauses not imported. Resume PA99 bottom AugustineJohnTractate7 Laetitia seculi vanitas. Coverage204 earlier identifiers plus part of205 of554, about36.9% of source sequence;349 later identifiers plus remainder ofPA99. T97–T100 local for next bulk push.
+
+### T101–T102 — 2026-12-10
+
+Completed QIIII with AugustineJohn7.1 (15/15 total); QV first12 extracts12 margins through first Jerome sick-friend extract. PA99-IA1–PA100-IA1 enlarged scans compared with defective raw OCR; PA99 opening previously viewed. One Fates verse retained separately. CyprianPatience11–12 located;AugustineHomily28 located Sermon17.7. Meditationes and Contrition attribution qualified from catalogue/text records. Contrition perturbat versus parturit and Wisdom communem aetatem versus aerem retained and disclosed. Historical Chrysostom homilies and Ambrose sermon identification remain open. Resume PA100-IA1 lower, LocusX QuestionV second Jerome To a Sick Friend extract, Quid ergo prosperitatis; continues PA101. Coverage207 earlier identifiers plus part of208 out of554, about37.5% of source sequence;346 later identifiers plus remainder ofPA100-IA1. Not word-weighted completion or final verification. T97–T102 local for next bulk push.
+
+### T103 — 2026-12-10
+
+Six more QV extracts/margins through PA101 end;18/18 so far. PA100-IA1/PA101 enlarged scans/OCR compared. Jerome mortui/morituri incongruity retained and flagged. Bernard Meditation15 numeral corrected from OCR14;InteriorHouse pseudoBernardine catalogue status disclosed;Job14:1 repeated clauses retained;verba/verbera typographical reading explained. Exact sermon/meditation passage collation remains open. Resume PA101-IA1 top nextBernard. Coverage209 of554 source identifiers preceding resume, about37.7%;345 identifiers remain. Not word-weighted or final completion. T97–T103 local for next bulk push.
