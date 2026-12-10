@@ -7450,7 +7450,147 @@ We are begotten in filth, nurtured in darkness, brought forth in pain. Before ou
 
 Man is nothing else than foul-smelling seed, a sack of dung, and food for worms. After man comes the worm; after the worm, stench and horror. Thus every man is changed into this form.[^x-q5-bernard-worms]
 
-<!-- RESUME: PA101-IA1 top, LocusX QuestionV next Bernard extract after Book of Meditations worm passage. QIIII complete15/15; QV first18/18. Basil gap PA70-IA1/PA71 unresolved. -->
+
+<!-- source: BNBBAAAAcAAJ, PA101-IA1 -->
+
+### Bernard, On the Consideration of Human Baseness
+
+*[Marginal note: Seven things belong to man’s essence.]*
+
+There are seven things concerning man’s essence which, if man considered them, he would never sin: namely, base matter, shameful operation, lamentable birth, unstable condition, sorrowful death, miserable dissolution, detestable damnation, and the consideration of ineffable glory.[^x-q5-bernard-seven]
+
+### Bernard, Sermon on the Feast of Saint Martin
+
+*[Marginal note: All Adam’s posterity bears the sentence of death.]*
+
+Hear, all you earthborn and sons of men: we speak to you, and of you. On earth we arise, on earth we die, returning into that from which we were taken. Here our entrance is narrow, our stay short, death alone certain. The whole of Adam is compelled to seek the judgment which he has deserved. He has been greatly extended, multiplied, and has filled the earth. Yet, willing or unwilling, however much he kicks against it, he still bears to all the sentence which he received: “Earth thou art,” he says, “and unto earth shalt thou go.”[^x-q5-bernard-martin]
+
+### Bernard, Sermon 7 on the Advent of the Lord
+
+*[Marginal note: Man’s threefold misery.]*
+
+The misery common to the human race is threefold; and all those whom we have spoken of in the region of the shadow of death, in the infirmity of the body, in the place of temptation—if we attend diligently, we labor miserably under this threefold disadvantage. For we are easily led astray, weak in acting, and frail in resisting. If we wish to distinguish between good and evil, we are deceived. If we attempt to do good, we fail. If we endeavor to resist evil, we are cast down and overcome.[^x-q5-bernard-advent7]
+
+## Question VI. By what wondrous mercy has God in great part mitigated the calamities of this life?
+
+### Answer
+
+### Chrysostom, On Genesis, Homily 9
+
+*[Marginal note: How God, in great mercy, mitigated the punishment imposed upon Adam.]*
+
+But you, dearly beloved, consider also from this God’s ineffable mercy: how Adam overturned the entire commandment and transgressed the whole law, yet merciful God, overcoming our offenses by his goodness, did not take away all honor or cast him down from his entire dominion. He removed from our power only those animals which do not contribute much to the usefulness of this life. But those which greatly serve our life and are useful and necessary he left in their servitude and subjection.
+
+He therefore left us herds of oxen, so that we might draw the plough, sow, and furrow the earth. He also left many kinds of beasts of burden to help us convey all useful things. He left flocks of sheep, so that we might have enough to clothe us. He also left other kinds of living creatures, from which many conveniences are supplied to us. For, punishing man for his disobedience, he said: “In the sweat of thy face shalt thou eat thy bread.” So that this sweat and labor of ours might not be intolerable, he lightened the troubles of sweat and the burden of labor by the multitude of beasts of burden which labor together with us and bear the troubles.[^x-q6-chrysostom9]
+
+<!-- source: BNBBAAAAcAAJ, PA102 -->
+
+# XI. On Free Choice
+
+## Contents of This Locus
+
+I. What free choice is.
+
+II. How many kinds of will there are in man.
+
+III. Whether man has free choice to act well and badly, or only badly.
+
+IIII. If free choice concerns evil things alone, whence comes the good will in those born again for good and godly action?
+
+V. By whom, and how, wounded free choice is healed.
+
+## Free Choice and Man’s Powers
+
+**Genesis 6.** *“And God saw that the wickedness of man was great in the earth, and that every thought of the heart was intent upon evil continually; and it repented him that he had made man on the earth.”*[^xi-genesis6]
+
+**Genesis 20.** *“And therefore I withheld thee, that thou shouldest not sin against me, neither suffered I thee to touch her.”*
+
+**Genesis 45.** *“Not by your counsel, but by the will of God was I sent hither.”*[^xi-genesis45]
+
+**Genesis 50.** *“Fear not: for can we resist the will of God? Ye thought evil against me; but God turned it unto good.”*[^xi-genesis50]
+
+**Exodus 4.** *“I will harden his heart.”*
+
+**Exodus 9.** *“For this cause have I set thee up, that I might show in thee my power.”*
+
+**Exodus 11.** *“And the Lord will procure favor for the people in the sight of the Egyptians,”* etc.[^xi-exodus11]
+
+**Exodus 33.** *“I will have mercy on whom I will, and I will be gracious to whom it shall please me.”*[^xi-exodus33]
+
+**Deuteronomy 8.** *“And after he afflicted and proved thee, at the last he had mercy on thee, lest thou shouldest say in thine heart: My power and the might of my hand have furnished me all these things. But thou shalt remember the Lord thy God, for he himself hath given thee strength, that he might fulfill his covenant.”*[^xi-deuteronomy8]
+
+**Psalm 36.** *“With the Lord shall a man’s steps be directed, and he shall will his way.”*[^xi-psalm36]
+
+**Proverbs 16.** *“It is man’s part to prepare the soul, and the Lord’s to govern the tongue. All the ways of a man are open to his eyes; the Lord is the weigher of spirits. Reveal thy works unto the Lord, and thy thoughts shall be directed. The Lord hath wrought all things for himself, even the wicked for the evil day.”*[^xi-proverbs16]
+
+**Proverbs 16.** *“A man’s heart disposeth his way, but it is the Lord’s to direct his steps.”*
+
+**Proverbs 19.** *“There are many thoughts in a man’s heart, but the will of the Lord shall abide forever.”*[^xi-proverbs19]
+
+**Proverbs 20.** *“A man’s steps are directed by the Lord; but what man can understand his own way?”*
+
+
+<!-- source: BNBBAAAAcAAJ, PA102-IA1 -->
+
+**Proverbs 21.** *“As the divisions of waters, so is the king’s heart in the hand of the Lord: whithersoever he will, he shall incline it.”*
+
+**Ecclesiasticus 15.** *“He himself created man from the beginning, and left him to the choice of his own counsel, adding his commandments and precepts,”* etc.[^xi-sirach]
+
+**Ecclesiasticus 33.** *“Like clay, which the potter holds in his hand at his own will and directs according to all his purposes, so are men in the hand of God their Creator,”* etc.
+
+**Isaiah 10.** *“Shall the axe glory against him that cutteth with it? Or shall the saw exalt itself against him by whom it is drawn? As if the rod should lift itself against him that lifteth it, and the staff, which is certainly wood, should exalt itself.”*[^xi-isaiah10]
+
+**Isaiah 41.** *“Do good or evil, if ye can, and let us speak and see together. Behold, ye are of nothing, and your work of that which is not.”*[^xi-isaiah41]
+
+**Isaiah 45.** *“Woe unto him that contradicteth his Maker, a potsherd of the earthen vessels. Shall the clay say to its potter: What doest thou? And thy work is without hands?”*[^xi-isaiah45]
+
+**Isaiah 63.** *“O Lord, why hast thou made us to err from thy ways, and hardened our heart, that we should not fear thee?”*
+
+**Isaiah 64.** *“And now, O Lord, thou art our father; we are the clay, and thou our Maker, and we all are the works of thy hands.”*
+
+**Jeremiah 10.** *“O Lord, I know that man’s way is not his own, nor is it man’s to walk and direct his steps.”*
+
+**Jeremiah 18.** *“Cannot I do with you as this potter, O house of Israel? saith the Lord. Behold, as clay in the hand of the potter, so are ye, O house of Israel, in my hand.”*
+
+**Jeremiah 20.** *“O Lord, thou hast deceived me, and I was deceived.”*
+
+**Jeremiah 24.** *“Moreover I will give them a heart, that they may know me, that I am the Lord,”* etc.
+
+**Jeremiah 31.** *“Turn thou me, and I shall be turned, for thou art the Lord my God. For after thou hadst turned me, I repented.”*[^xi-jeremiah]
+
+**Ezekiel 36.** *“I will take away the stony heart out of your flesh, and I will give you a heart of flesh, and I will put my Spirit in the midst of you, and cause you to walk in my precepts and keep my judgments.”*
+
+**Malachi 1.** *“Was not Esau Jacob’s brother? saith the Lord: and I loved Jacob, but Esau I hated.”*
+
+**Matthew 10.** *“Take no thought how or what ye shall speak: for it shall be given you in that hour what ye shall speak. For it is not ye that speak, but the Spirit of your Father which speaketh in you.”*
+
+**Matthew 16.** *“Flesh and blood hath not revealed it unto thee, but my Father which is in heaven.”*
+
+**Luke 10.** *“A certain man went down from Jerusalem to Jericho, and fell among thieves, which stripped him of his raiment and inflicted wounds upon him, and departed, leaving him half dead.”*[^xi-gospels]
+
+**John 1.** *“But as many as received him, to them gave he power to become the sons of God, namely, to those who had believed on his name: which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God.”*
+
+**John 3.** *“Verily I say unto you, Except a man be born of water and the Spirit, he cannot enter into the kingdom of God: but that which is born of the flesh is flesh.”*
+
+*“A man can receive nothing, except it be given him from heaven.”*[^xi-john3]
+
+**John 6.** *“No man can come to me, except the Father which hath sent me draw him,”* etc.
+
+**The Same.** *“And they shall be all taught of God. Every man therefore that hath heard, and hath learned of the Father, cometh unto me.”*
+
+**John 9.** *“For judgment I am come into this world, that they which see not might see, and that they which see might become blind.”*
+
+**John 12.** *“Therefore they could not believe, because Isaiah said again: He hath blinded their eyes, lest they should see with their eyes, and understand with their heart, and be converted, and I should heal them.”*[^xi-john12]
+
+**John 15.** See the whole chapter.
+
+**John 16.** *“When that Spirit of truth is come, he will lead you into all truth.”*
+
+**John 19.** *“Thou couldest have no power against me, except it were given thee from above.”*
+
+**Romans 7.** *“For we know that the law is spiritual: but I am carnal, sold under sin. For that which I do, I approve not: for what I would, that do I not; but what I hate, that do I.”*[^xi-romans7-first]
+
+<!-- RESUME: PA103 top, LocusXI Scripture catena Romans7 continuation labelled Ibidem. LocusX complete; LocusXI outline5 and first42 Scripture entries (one pointer) translated. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -8995,3 +9135,47 @@ Man is nothing else than foul-smelling seed, a sack of dung, and food for worms.
 [^x-q5-bernard-supper]: Job 14:1 is quoted in the source’s Vulgate form, “filled with many miseries,” compared with KJV “full of trouble”; its repeated clauses are all retained. The scan’s *verbe … verbara* is read as the evident wordplay *verba … verbera*, “words … blows.” The exact sermon title and historical numbering remain to be independently established. The viper comparison belongs to the source’s rhetoric.
 
 [^x-q5-bernard-worms]: The heading supplies no chapter. The short passage, its deliberately harsh bodily imagery, and the separate marginal note are retained without abridgment. Exact location within the pseudo-Bernardine devotional collection remains open.
+
+[^x-q5-bernard-seven]: Both body and margin announce seven, but the printed list has eight members when the concluding consideration of glory is counted. All eight are retained; the number has not been silently altered. *Exitus* is rendered “birth” in this sequence before condition, death, and dissolution, as in the preceding discussion of coming forth from the womb. The precise identity and authorship of the work under this abbreviated Bernardine title remain unestablished.
+
+[^x-q5-bernard-martin]: The heading is retained without an invented sermon number. “The whole of Adam” describes Adam with his multiplied posterity in the passage’s own singular language. Genesis 3:19 appears with *terra*, “earth,” rather than KJV “dust.” The historical sermon and its precise authorship remain to be independently collated.
+
+[^x-q5-bernard-advent7]: Located in Bernard, *Sermons on the Advent of the Lord* 7.1 (PL 183, columns 55–56). The independent Latin has *quotquot degimus*, “all of us who dwell,” where the scan prints *quotquot diximus*, “all those whom we have spoken of.” The awkward printed reading is retained and disclosed. This completes Question V: twenty-one extracts and twenty-one marginal notes.
+
+[^x-q6-chrysostom9]: Genesis 3:19 is quoted in abbreviated form. The print has first-person plural *trahamus*, “we might draw,” not a verb making the oxen its grammatical subject; the wording is retained. *In servitute et subiectione sua* is rendered as the animals’ servitude and subjection, in light of the preceding contrast with their removal from human power. Exact collation of the historical Homily 9 remains open. This sole extract completes Question VI and Locus X.
+
+[^xi-genesis6]: Genesis 6:5–6, compared with the local KJV. The source compresses the clauses and omits the final grief clause; it does not contain KJV “only.” No omitted wording has been supplied. The following Genesis 20 quotation is 20:6 and preserves its purpose clause.
+
+[^xi-genesis45]: Genesis 45:8. The source explicitly contrasts “your counsel” and “the will of God,” rather than KJV “not you … but God.” This consequential wording is retained in a locus concerning free choice.
+
+[^xi-genesis50]: Genesis 50:19–20. The printed question “can we resist the will of God?” differs materially from KJV “am I in the place of God?” and is retained, not silently harmonized. The source says that God “turned” the intended evil into good.
+
+[^xi-exodus11]: Exodus 11:3; the print’s future *conciliabit*, “will procure,” is retained against the past-tense narrative in KJV. The “etc.” belongs to the source. The preceding brief citations are Exodus 4:21 and 9:16; their unprinted continuations are not supplied.
+
+[^xi-exodus33]: Exodus 33:19. The source expresses the two clauses through God’s will and pleasure and puts mercy before graciousness. That order and emphasis are retained against the differently ordered KJV wording.
+
+[^xi-deuteronomy8]: Deuteronomy 8:16–18, abbreviated and recast in the source. Its past-tense affliction, trial, and mercy, “all these things,” and “strength” are retained. KJV has the purpose “to do thee good at thy latter end” and explicitly “power to get wealth.” The manna and concluding oath clauses are absent here.
+
+[^xi-psalm36]: Psalm 36:23 Vulgate / KJV 37:23. The source reads *Apud Dominum gressus hominis dirigentur, et viam eius volet*. Its future wording and the pronoun’s unresolved antecedent are retained; KJV reads “he delighteth in his way.” No adjective “good,” absent from the printed quotation, has been inserted.
+
+[^xi-proverbs16]: Proverbs 16:1–4. The source’s division of preparing the soul and governing the tongue differs from KJV’s syntax and is consequential here; it is retained. Its *patent*, “are open,” differs from KJV “are clean,” and *Revela*, “Reveal,” from KJV “Commit.” The second separate Proverbs 16 entry is verse 9; both entries remain separate.
+
+[^xi-proverbs19]: Proverbs 19:21. The source prints “will” and “shall abide forever,” against KJV “counsel … shall stand”; both are retained. The following entry is Proverbs 20:24. This tranche covers only the first fourteen labelled Scripture entries; the catena continues on PA102-IA1.
+
+[^xi-sirach]: The printed abbreviation *Eccles.* here means Ecclesiasticus (Sirach), not Ecclesiastes. The first excerpt corresponds to Sirach 15:14–15 in Vulgate numbering and preserves the explicit addition of commandments and precepts. The second recasts Sirach 33:13–14, compared with independent Vulgate Latin; its plural “men,” creator designation, and potter’s purposes are retained rather than replaced by another version’s wording. Both “etc.” markers are printed.
+
+[^xi-isaiah10]: Isaiah 10:15. The final source clause says the staff “is certainly wood,” *qui utique lignum est*, rather than KJV’s hypothetical “as if it were no wood.” This consequential difference is retained. The following Isaiah references are 41:23–24; 45:9; 63:17; and 64:8.
+
+[^xi-isaiah41]: The source reads *et loquamur*, “and let us speak,” against KJV “that we may be dismayed.” It also adds the express challenge “if ye can.” The printed reading is preserved without conjectural correction.
+
+[^xi-isaiah45]: The source’s last clause is *et opus tuum absque manibus est*, “and thy work is without hands.” This differs from KJV’s “or thy work, He hath no hands?” The source’s syntax and reference to the work are preserved; no subject is silently replaced.
+
+[^xi-jeremiah]: The five Jeremiah entries correspond to 10:23; 18:6; 20:7; 24:7; and 31:18–19. The final quotation explicitly makes God the agent, “after thou hadst turned me,” against KJV’s passive “after that I was turned.” Ezekiel 36:26–27 likewise retains the source’s “in the midst of you” and abbreviated close; no missing promise or concluding clause has been supplied.
+
+[^xi-gospels]: Malachi 1:2–3; Matthew 10:19–20 and 16:17; Luke 10:30. Each is compared with the local KJV, with the compiler’s abbreviated boundaries retained. The Luke narrative is preserved as printed, without inserting an allegorical interpretation into the quotation. John 1:12–13 follows, with the source’s past “had believed.”
+
+[^xi-john3]: John 3:5–6 and 3:27 appear as two quotation blocks under a single printed chapter label. The source has a single *Amen* and plural *vobis*, “unto you,” against KJV’s doubled “Verily” and singular “thee.” The second half of verse 6 is absent. The two following entries are John 6:44 and 6:45, separately labelled.
+
+[^xi-john12]: John 12:39–40, invoking Isaiah 6:10. Musculus’s printed quotation omits “and hardened their heart,” which appears in KJV John 12:40. The omission is disclosed, not silently filled. John 9 is 9:39; the later entries are a reference-only pointer to John 15, then John 16:13 and 19:11.
+
+[^xi-romans7-first]: Romans 7:14–15. *Non probo* is rendered “I approve not,” clarifying the source’s wording in place of KJV’s “I allow not.” This ends PA102-IA1; a further separately labelled Romans quotation follows on PA103. So far the catena has forty-two labelled entries, including one reference-only pointer; John 3 contains two quotation blocks within its one entry.

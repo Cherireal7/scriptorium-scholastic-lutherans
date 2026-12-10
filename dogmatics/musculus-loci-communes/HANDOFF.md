@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **ce44db5**, 2026-12-10; eight accumulated commits covering T75–T96 pushed together and remote master verified. Translation reaches LocusX QuestionII end, PA96-IA1.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. LocusX outline6, Scripture35 entries7 pointers, QI4/4, QII3/3 and QIII9/9 complete; QIIII complete15 extracts15 margins; QV first18 extracts18 margins translated. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA101-IA1 top, LocusX QuestionV next Bernard extract after the Book of Meditations worm passage.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–X. LocusX: outline6, Scripture35 entries7 pointers; QI4/4, QII3/3, QIII9/9, QIIII15/15, QV21/21, QVI1/1; total53 extracts53 margins. LocusXI outline5 and first42 labelled Scripture entries (one reference-only pointer; John3 two quotation blocks) translated. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA103 top, LocusXI Scripture catena, Romans7 continuation labelled Ibidem.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -461,3 +461,7 @@ Completed QIIII with AugustineJohn7.1 (15/15 total); QV first12 extracts12 margi
 ### T103 — 2026-12-10
 
 Six more QV extracts/margins through PA101 end;18/18 so far. PA100-IA1/PA101 enlarged scans/OCR compared. Jerome mortui/morituri incongruity retained and flagged. Bernard Meditation15 numeral corrected from OCR14;InteriorHouse pseudoBernardine catalogue status disclosed;Job14:1 repeated clauses retained;verba/verbera typographical reading explained. Exact sermon/meditation passage collation remains open. Resume PA101-IA1 top nextBernard. Coverage209 of554 source identifiers preceding resume, about37.7%;345 identifiers remain. Not word-weighted or final completion. T97–T103 local for next bulk push.
+
+### T104–T106 — 2026-12-10
+
+Completed LocusX: QV final3/3 (21/21 total), QVI1/1. LocusX total53 extracts53 margins, outline6 and Scripture35 entries7 pointers. PA101-IA1 enlarged scan/OCR compared; seven/eight list mismatch and BernardAdvent7 diximus/degimus variant disclosed. Began XI FreeChoice: outline5 and first42 labelled Scripture entries incl1 reference-only pointer; John3 has2 blocks under1label. PA102/PA102-IA1 enlarged scans/OCR compared; localKJV and independentSirachLatin checked. Consequential Genesis50/Proverbs16/Isaiah10/41/45/Jeremiah31/John12 variants retained with notes. Resume PA103 top Romans7 Ibidem. Coverage212 of554 identifiers preceding resume, about38.3%;342 identifiers remain. Not word-weighted completion or final verification. T97–T106 local for next bulk push.

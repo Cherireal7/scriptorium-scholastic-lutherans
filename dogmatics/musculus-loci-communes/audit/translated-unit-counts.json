@@ -704,6 +704,32 @@
       "actual_extracts": 18,
       "expected_marginal_notes": 18,
       "actual_marginal_notes": 18
+    },
+    {
+      "unit": "LocusX-QV-complete",
+      "expected_extracts": 21,
+      "actual_extracts": 21,
+      "expected_marginal_notes": 21,
+      "actual_marginal_notes": 21
+    },
+    {
+      "unit": "LocusX-QVI",
+      "expected_extracts": 1,
+      "actual_extracts": 1,
+      "expected_marginal_notes": 1,
+      "actual_marginal_notes": 1
+    },
+    {
+      "unit": "LocusXI-outline",
+      "expected_outline_items": 5,
+      "actual_outline_items": 5
+    },
+    {
+      "unit": "LocusXI-scripture-first42-only",
+      "expected_entries": 42,
+      "actual_entries": 42,
+      "expected_reference_only_entries": 1,
+      "actual_reference_only_entries": 1
     }
   ]
 }

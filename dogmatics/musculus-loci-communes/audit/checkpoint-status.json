@@ -1,7 +1,7 @@
 {
-  "master_sha256": "bb254588b61fe62049e4e85de481b7a3b944e2221698936477b6c1445b121726",
-  "word_count_including_notes_and_anchors": 165111,
-  "footnote_definitions": 790,
+  "master_sha256": "9100983da3812d6299638d691ae6bde44d3c21b34837273e65a53ded38084c33",
+  "word_count_including_notes_and_anchors": 167937,
+  "footnote_definitions": 812,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA101-IA1 top, LocusX QuestionV next Bernard extract after Book of Meditations worm passage. QIIII complete15/15; QV first18/18. Basil gap PA70-IA1/PA71 unresolved."
+    "PA103 top, LocusXI Scripture catena Romans7 continuation labelled Ibidem. LocusX complete; LocusXI outline5 and first42 Scripture entries (one pointer) translated. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
