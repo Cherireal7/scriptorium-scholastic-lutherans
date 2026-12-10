@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **c86a7bb**, 2026-12-10; five accumulated commits covering T70–T74 pushed together and remote master verified. Translation reaches the end of LocusVII QuestionIIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VIII through PA86-IA1. LocusVIII: outline6; Scripture35 labelled entries including3 pointers; QuestionI27/27; QII4/4; QIII18/18; QIIII8/8; QV6/6; QVI2/2 extracts/margins. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA87 top, next locus De anima heading and following matter.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VIII through PA86-IA1; LocusIX outline7, Scripture7, QuestionI complete10/10, and QuestionII first15/15 extracts/margins. LocusVIII: outline6; Scripture35 labelled entries including3 pointers; QuestionI27/27; QII4/4; QIII18/18; QIIII8/8; QV6/6; QVI2/2 extracts/margins. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA89 lower, LocusIX QuestionII Augustine Questions of the Old and New Testament Chapter23, Inhonestum puto; continues PA89-IA1.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -417,3 +417,11 @@ Completed LocusVIII QuestionIII (18 extracts/18 margins), PA84–PA85-IA1 top, a
 ### T83 — 2026-12-10
 
 Completed LocusVIII QuestionsV–VI, PA86 lower–PA86-IA1 end: six/six and two/two extracts/margins. Repeated Bernard passages fully retained. Enlarged scans/OCR compared; heading crop confirms Gregory Book2. Basil lachrymosum and Gregory distincti retained and flagged. This completes the Angels locus, with 65 extracts and 65 marginal notes across its six questions. Resume PA87 De anima.
+
+### T84–T85 — 2026-12-10
+
+Began LocusIX On the Soul: complete seven-item outline and seven-entry Scripture catena; QuestionI complete10 extracts10 margins through PA88 upper; QuestionII first9/9 through PA88-IA1 Chapter15. PA87–PA88-IA1 enlarged scans/OCR compared. KJV catena comparison complete; printed Genesis3 for2:7 retained. De spiritu et anima identified as pseudo-Augustinian using BnF/BL records. Gregory Dialogues4.3 located. Consequential discovery: headed Jerome Letter32 passage quotes Rufinus in Jerome Apology2.8; note discloses speaker. Lactantius passage located in Workmanship19; printed Reward7.26 and corrupt servantur/servandarum retained and flagged. Resume Chapter16 at foot PA88-IA1.
+
+### T86 — 2026-12-10
+
+Six further QuestionII extracts and margins, PA88-IA1 Chapter16 through PA89 Letter157 (15/15 so far). Scans/OCR compared; Augustine Soul and Its Origin Books1/4 independently compared. Chapter19 source announces four prohibitions but omits the first; omission explicitly disclosed, not silently filled. Chapter4.6 historical division and Letter157 correspondence open. Resume PA89 Questions Old/New Testament23.

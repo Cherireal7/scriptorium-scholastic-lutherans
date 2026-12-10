@@ -6389,7 +6389,211 @@ Therefore it is established that angels truly exist, and clearly know all things
 
 In this the angelic nature is distinguished from the condition of our nature: we are both circumscribed by place and confined by the ignorance of blindness. But the spirits of angels are indeed circumscribed by place; nevertheless their knowledge is incomparably enlarged far beyond ours. They are distinguished by knowing things inwardly and outwardly, because they contemplate the very fountain of knowledge. For what do they not know of the things that ought to be known, who know him who knows all things?[^viii-q6-gregory]
 
-<!-- RESUME: PA87 top, next locus DE ANIMA heading and following matter remain untranslated. LocusVIII complete: outline6;Scripture35 entries including3 pointers;QI27/27;QII4/4;QIII18/18;QIIII8/8;QV6/6;QVI2/2 extracts/margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
+<!-- Source: PA87 -->
+
+# IX. On the Soul
+
+I. What the soul is and what it is like.
+
+II. Whence the soul derives its origin.
+
+III. What kind of union takes place between soul and body.
+
+IIII. Whence the soul derives its vices and defilement.
+
+V. The soul is whole in each part of the body.
+
+VI. What the soul's activities in the flesh are like.
+
+VII. What the state of souls is after departure from the body.
+
+## The Soul: Scripture Testimonies
+
+**Genesis 3.** He breathed into his face the breath of life; and man became a living soul.[^ix-catena-genesis]
+
+**Job 33.** The Spirit of God hath made me, and the breath of the Almighty hath given me life. Behold, God hath made me as well as thee, and I also am formed out of the same clay.[^ix-catena-job]
+
+**Psalm 145.** His spirit shall go forth, and he shall return to his earth.[^ix-catena-psalm]
+
+**Ecclesiastes 3.** Who knoweth whether the spirit of the sons of Adam goeth upward, and whether the spirit of beasts goeth downward?[^ix-catena-ecclesiastes]
+
+**Ecclesiastes 12.** And the dust shall return to its earth, whence it was; and the spirit shall return unto God who gave it.
+
+**Matthew 10.** Fear not them which kill the body, but are not able to kill the soul.[^ix-catena-nt]
+
+**1 Corinthians 15.** The first man Adam was made a living soul; the last Adam a quickening spirit.
+
+## Question I. What Is the Soul, and What Is It Like?
+
+**Answer.**
+
+### Basil, Sermon on Temporal Things
+
+*Margin: The body is the soul's vehicle.*
+
+The soul, by which we live, is subtle and intellectual, and has no need of things that weigh it down. And the body is a vehicle given to it by the Creator for life. For this is man: a mind bound to suitable and fitting flesh.[^ix-q1-basil]
+
+<!-- Source: PA87-IA1 -->
+
+### Chrysostom, On Genesis, Homily 13
+
+*Margin: What the breath of life is.*
+
+“He breathed into his face the breath of life; and man became a living soul.” What does “he breathed the breath of life” mean? He willed and commanded that this body should possess a vital power, which became for the living creature a living soul, that is, one operating effectively and able to show its skill by the movement of the members.[^ix-q1-chrysostom-breath]
+
+### The Same Work
+
+*Margin: The difference between the creation of man and of the other living creatures.*
+
+And see also in this very matter the difference between this marvellous rational living creature and the creation of the other, irrational creatures. For of those he says: “Let the waters bring forth creeping things of living souls”; and animated living creatures came forth from the waters. Likewise of the earth: “Let the earth bring forth a living soul.” But not so concerning man: first the body is formed from the earth, and afterwards a vital power is given to it, which is indeed the substance of the soul. And therefore Moses said of the beasts: “Its blood is its soul.” But in man there is a certain incorporeal and immortal substance, surpassing the body by a great distance, and by as much as incorporeal things excel corporeal things.[^ix-q1-chrysostom-creation]
+
+### Augustine, On Spirit and Soul, Chapter 19
+
+*Margin: The soul is invisible and incorporeal.*
+
+The soul is invisible and incorporeal. For if it were visible, it would be corporeal; and if it were corporeal, it would be divisible and would have its being in parts, nor could it be wholly present at once in one place. For no body can either be touched as a whole at once or touch as a whole at once; but the soul is wholly present at once in all its movements or acts.[^ix-q1-spirit19]
+
+### The Same Work
+
+*Margin: The soul is not a part of God, nor was it made from the elements; its origin is unknown.*
+
+The soul must be believed to be not a part but a creature of God; nor was it created from God's substance or from any matter of the elements, but from nothing. For if God had made it from himself, it would by no means be faulty, changeable, or miserable. But if it had been made from the elements, it would be corporeal, whereas it is incorporeal, having an unknown origin. It has a beginning; it has no end. And since it is a spiritual nature, it has nothing mixed and solidified and earthly, nothing watery, aerial, or fiery.[^ix-q1-spirit-origin]
+
+### The Same Work, Chapter 6
+
+*Margin: The soul bears within itself the likeness of all things.*
+
+The soul, made in the likeness of all wisdom, bears within itself the likeness of all things; hence it has been defined by the Philosopher as the likeness of all things. For it has within itself powers by which it apprehends or investigates all things, and is like all things. Although it is one, it is like the earth through sense, water through imagination, air through reason, the firmament through intellect, and the heaven of heavens through intelligence. It is like stones through essence, trees through life, animals through sense and imagination, men through reason, angels through intellect, and God through intelligence.[^ix-q1-spirit6]
+
+### The Same Work, Chapter 8
+
+*Margin: What the soul is.*
+
+The soul is a rational, intellectual substance, made spiritual by God, not from God's nature but rather his creature, made from nothing, capable of turning to good and evil.[^ix-q1-spirit8]
+
+<!-- Source: PA88 -->
+
+### The Same Work, Chapter 34
+
+*Margin: The soul's different names.*
+
+The whole inner man is called the soul, by which that clay mass, moistened with fluids, is given life, ruled, and held together, lest it dry up and fall apart. Therefore, while it gives life to the body, it is soul; while it wills, it is animus; while it knows, it is mind; while it recollects, it is memory; while it judges, it is reason; while it breathes or contemplates, it is spirit; while it perceives, it is sense.[^ix-q1-spirit34]
+
+### Augustine, On the Magnitude of the Soul
+
+*Margin: The soul was made like God.*
+
+The soul was made like him, because God made it immortal and indissoluble. Therefore image pertains to form, likeness to nature.[^ix-q1-magnitude]
+
+### Gregory, Dialogues, Book 4
+
+*Margin: Three living spirits created by God.*
+
+Almighty God created three living spirits: one which is not clothed in flesh; another which is clothed in flesh, but does not die with the flesh; a third which is clothed in flesh, and is clothed with flesh, and dies with the flesh. The first is that of angels; the second, of men; the third, of brute animals.[^ix-q1-gregory]
+
+## Question II. Whence Does the Soul Derive Its Origin?
+
+**Answer.**
+
+### Origen, On First Principles, Book 1
+
+*Margin: The origin of souls is known to God alone.*
+
+But concerning the soul—whether it is derived from the seed of propagation, so that its principle or substance is held to be inserted in the bodily seeds themselves; or whether it has some other beginning, and whether this beginning itself is begotten or unbegotten; or, indeed, whether it is introduced into the body from within or not—these matters are not distinguished by sufficiently clear teaching.[^ix-q2-origen]
+
+### Lactantius, On the Divine Reward, Book 7, Chapter 26
+
+*Margin: The origin of souls is known to God alone.*
+
+This also may come into question: whether the soul is generated from the father, or rather from the mother, or indeed from both. But I claim the right to remove this from uncertainty. For none of these three things is true, because neither from both nor from either one are the souls of the body preserved. A body can be born from bodies, since something is contributed from each; a soul cannot be born from souls, because nothing can be taken away from a subtle and incomprehensible thing. Therefore the manner of preserving souls is subject to the one and only God.[^ix-q2-lactantius]
+
+### Jerome, Letter 32
+
+*Margin: Various opinions concerning the origin of the soul.*
+
+I hear also that questions have been raised concerning the soul. If I am asked what I think, I confess that on this question I have read differing things in very many writers. For I have read some saying that, together with the body, the soul also is infused through the propagation of human seed; I think that among the Latins Tertullian held this. Others assert that, when bodies have been formed in the womb, God daily makes new souls and infuses them. Others say that souls were made long ago, that is, when God created all things from nothing, and that he now distributes them into bodies according to his judgment. Origen and some other Greeks hold this.
+
+<!-- Source: PA88-IA1 -->
+
+But although I have read all these things, I say with God as my witness that up to the present I hold nothing certain or definite on this question; but I leave it to God to know what is true, and to anyone to whom he himself may deign to reveal it. Yet I do not deny that I have read all these things, and I confess that I am still ignorant, except for this, which the church plainly teaches: that God is the Creator of both souls and bodies.[^ix-q2-jerome]
+
+### Ambrose, On Paradise, Chapter 11
+
+*Margin: A soul is not propagated from a soul.*
+
+Consider that he took a rib from the body, not a portion from the soul; that is, not soul from soul, but “bone of my bones, and flesh of my flesh: she shall be called Woman.”[^ix-q2-ambrose]
+
+### Augustine, On Spirit and Soul, Chapter 41
+
+*Margin: New souls are made daily from nothing.*
+
+But we say that rational souls, with respect to their essence, are made new daily from nothing; but with respect to their similar nature, by divine establishment, they are by no means new. For such as God in the beginning gave to the male and female on the sixth day, such he daily breathes into individuals: new by creation from nothing, not new by establishment.[^ix-q2-spirit41]
+
+### The Same Work, Chapter 45
+
+*Margin: What the origin of souls is like.*
+
+We believe that souls neither existed from the beginning with angels nor were created together with them, as Origen imagines. Nor are they sown with bodies through intercourse, as the Luciferians and Cyril and some presumptuous Latins affirm. But we say that the Creator of all alone knows their creation; that only the body is sown through marital union, and by God's judgment is coagulated in the mother's womb, put together, and formed; and that, when the body has already been formed, the soul is created and infused, so that a man lives in the womb, consisting of soul and body, and comes forth alive from the womb, a complete human substance.[^ix-q2-spirit45]
+
+### The Same Work, Chapter 39
+
+*Margin: The soul is made from nothing: a rational breath of life from God's image.*
+
+Life was indeed breathed by God into man, made by him not from pre-existing matter but from nothing. Of the other living creatures Scripture says: “Let the earth bring forth a living soul.” But neither water nor earth produced the soul; rather God breathed it in—not, however, a living soul into a living being, but a rational breath of life from God's image, made in God's likeness.[^ix-q2-spirit39]
+
+### Augustine, On the Origin of the Soul, Book 1, Chapter 6
+
+*Margin: Four opinions concerning the origin of souls.*
+
+There are four opinions concerning the soul's embodiment: whether the rest are propagated from that one which was given to the first man; whether new souls are even now made for each individual; or whether, already existing somewhere else, they are either sent by God or fall of their own accord into bodies.[^ix-q2-origin6]
+
+### The Same Work, Chapter 15
+
+*Margin: The origin of souls cannot be known.*
+
+Therefore I say even concerning my own soul: I do not know how it came into my body, for I did not give it to myself. He who gave it knows whether he derived it from my father, or created it new, as for the first man.[^ix-q2-origin15]
+
+### The Same Work, Chapter 16
+
+What if, therefore, man's soul and spirit also are thus given by God whenever they are given,
+
+<!-- Source: PA89 -->
+
+and yet are given through the propagation of their own kind? This I neither defend nor refute; but if it is to be defended or refuted, I warn that this must be done by clear, not ambiguous, testimonies.[^ix-q2-origin16]
+
+*Margin: Whether the origin of souls is through propagation.*
+
+### The Same Work, Chapter 18
+
+*Margin: One must judge cautiously concerning the origin of souls.*
+
+In like manner we also admonish those who reject the propagation of souls to establish by sure evidence that new souls are breathed in by God.[^ix-q2-origin18]
+
+### The Same Work, Chapter 19
+
+*Margin: What difficulties must be avoided when asserting the infusion of souls rather than propagation.*
+
+Therefore, whoever wishes to defend the statement that new souls are breathed into those being born, rather than derived from their parents, must by every means avoid any of those four things which I mentioned above. That is, they must not say that little children who have departed without baptism can afterwards attain eternal life and the kingdom of heaven, original sin having been loosed by any other means; nor must they say that souls sinned somewhere before the flesh, and for this desert were thrust down into sinful flesh; nor must they say that sins which were not found in them were deservedly punished, when they had not been permitted to reach the life in which they would commit them. Therefore, saying none of these four things, since any of them is false and impious, let them also find the surest testimonies of Scripture, and defend this opinion of theirs, not only without my forbidding it, but even with my favour and thanks.[^ix-q2-origin19]
+
+### The Same Work, Book 4, Chapter 6
+
+*Margin: Whether inquiry into the origin of souls belongs to this life.*
+
+Would that, just as thou dost not know whence souls originate, I at least knew whether I ought to know it in this life. For if it is among those higher things which we are forbidden to inquire into and investigate, we must fear lest we sin in this matter not by being ignorant, but by seeking.[^ix-q2-origin4-6]
+
+### The Same Work, Chapter 11
+
+*Margin: It is better to leave the origin of souls in doubt than to assert it as certain.*
+
+For if I cannot know what we are inquiring about concerning the origin of souls, with neither God nor any spiritual man teaching me, I am more ready to defend the position that God has rightly willed us not to know this also, as many other things, than rashly to say something so obscure that not only can I not bring it to the understanding of others, but I do not understand it myself.[^ix-q2-origin4-11]
+
+### Augustine, Letter 157
+
+*Margin: When the origin of souls is hidden, it is enough for their redemption to be clear.*
+
+Let it remain hidden whence the soul originates: provided its redemption is clear, there is no danger. For we do not believe in Christ in order to be born, but to be born again, however we may have been born.[^ix-q2-letter157]
+
+<!-- RESUME: PA89 lower, LocusIX QuestionII Augustine Questions of the Old and New Testament Chapter23 beginning Inhonestum puto remains untranslated and continues PA89-IA1. QuestionII first15 extracts15 margins translated; QuestionI complete10/10. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -7722,3 +7926,63 @@ In this the angelic nature is distinguished from the condition of our nature: we
 [^viii-q6-knowledge]: The historical Augustine attribution remains subject to the reservation already noted for *On the Knowledge of True Life*, also catalogued under Honorius Augustodunensis. The printed universal claim about foreknowledge of causes is translated without silently qualifying it. Exact independent Chapter 6 collation remains open.
 
 [^viii-q6-gregory]: A magnified crop confirms the heading as Book 2. The closing maxim is independently located in the Latin *Moralia* tradition: https://www.documentacatholicaomnia.eu/01p/0590-0604%2C_SS_Gregorius_I_Magnus%2C_Moralia_Pars_01%2C_LT.pdf . The scan reads *interius et exterius sciendo distincti sunt*, “they are distinguished by knowing things inwardly and outwardly”; an independently indexed quotation has *diffusi* rather than *distincti*. The printed reading is retained, with the exact historical Latin collation unresolved. The narrowing lines at the end are prose. Question VI's two extracts and two marginal notes complete Locus VIII; the catchword announces *De anima* on the next page.
+
+[^ix-catena-genesis]: The printed heading is Genesis 3, but the passage is Genesis 2:7. “Face” follows *faciem*, rather than the KJV's “nostrils.” The source begins with the breathing clause and does not include the preceding formation from dust. The seven Scripture entries were compared with the project's local KJV text; substantive Latin differences remain.
+
+[^ix-catena-job]: Job 33:4 and 6 are joined under one heading. Verse 6 follows the Latin's common creation by God and “same clay,” rather than the KJV's “according to thy wish in God's stead.” No intervening verse is supplied.
+
+[^ix-catena-psalm]: Psalm 145:4 in Latin numbering, 146:4 in English. The source says “spirit” and uses future verbs; it omits the clause about thoughts perishing.
+
+[^ix-catena-ecclesiastes]: Ecclesiastes 3:21 and 12:7. The first asks *si*, “whether,” twice and omits “to the earth” after downward. The second says the dust returns to “its earth, whence it was.” These differences from the KJV are preserved.
+
+[^ix-catena-nt]: Matthew 10:28 ends before the warning about destroying soul and body in hell. First Corinthians 15:45 omits “And so it is written.” The original excerpt boundaries are retained.
+
+[^ix-q1-basil]: The historical title is abbreviated *Serm. de rebus tempora.*; “Sermon on Temporal Things” is a provisional expansion. *Tenuis* is rendered “subtle,” without specifying a material composition. Exact work identification and independent collation remain open.
+
+[^ix-q1-chrysostom-breath]: The heading is read as Homily 13. Genesis 2:7 is again quoted with “face.” The awkward *quae facta est animali in animam viventem* is translated without replacing it with a reconstructed Greek formulation. Exact independent collation of the Latin intermediary remains open.
+
+[^ix-q1-chrysostom-creation]: Genesis 1:20, 1:24, and the blood/life identification in Leviticus 17:14 or Deuteronomy 12:23 underlie the quotations. “Living souls” and “its blood is its soul” preserve the repeated *anima* on which the argument turns; these are not silently replaced with different terminology. The distinct human and animal claims remain in full.
+
+[^ix-q1-spirit19]: *On Spirit and Soul* is pseudo-Augustinian; authorship remains disputed, including proposals of Alcher of Clairvaux and Peter Comestor. See the BnF authority record https://catalogue.bnf.fr/ark%3A/12148/cb17818818x and British Library Royal MS 7 B IX https://searcharchives.bl.uk/catalog/040-002106217 . Musculus's Augustine heading is retained as a historical attribution. The compressed *per partes haberet* is rendered “would have its being in parts”; exact Latin collation of this construction remains open.
+
+[^ix-q1-spirit-origin]: The text asserts creation from nothing while also calling the origin unknown; both statements and the corresponding marginal note are retained. No doctrinal reconciliation has been inserted. The source's elemental vocabulary is historical.
+
+[^ix-q1-spirit6]: The scan reads Chapter 6, not the corrupted raw OCR. *Intellectus* and *intelligentia* are kept distinct as “intellect” and “intelligence.” Both complete series of analogies are retained. The unnamed Philosopher's precise citation remains unresolved; it is not automatically identified as a verbatim Aristotelian definition.
+
+[^ix-q1-spirit8]: The scan reads Chapter 8. *In bonum malumque convertibilis* is rendered as capacity to turn to good and evil, without suppressing either term.
+
+[^ix-q1-spirit34]: The seven functional designations are retained. The Latin *animus* is left in transliteration to preserve its contrast with *anima*, “soul,” and *mens*, “mind”; the immediate definition is the willing function. “Breathes” renders *spirat*, preserving the wording rather than silently substituting “aspires.”
+
+[^ix-q1-magnitude]: The source's “like” has no explicit complement in the body; “him” is supplied from God in the following clause and in the margin. A parallel is transmitted in Peter Lombard's *Sentences*, Book 2, https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli2.html . Exact independent location in Augustine's *On the Magnitude of the Soul* remains open; the historical heading is not thereby authenticated.
+
+[^ix-q1-gregory]: Located at *Dialogues* 4.3, https://monumenta.ch/latein/text.php?nf=1&rumpfid=Gregorius+Magnus%2C+Dialogi%2C+4%2C++++3&tabelle=Gregorius_Magnus . Musculus repeats the clothing clause for the third kind (*qui carne tegitur, et cum carne tegitur*); both clauses are retained. He condenses the final enumeration and calls the third kind “brute animals”; the fuller independent wording is not added. Question I contains ten extracts and ten marginal notes.
+
+[^ix-q2-origen]: This belongs to the prefatory catalogue of unsettled questions in *On First Principles*. The historical Book 1 heading is retained. The print appears to have *gemitum* for the first *genitum* in the paired question about being begotten; “begotten or unbegotten” renders the evident opposition, with the apparent typographical error disclosed. *Intrinsecus* is retained as “from within,” rather than silently changed to “from outside.” Exact Latin intermediary collation remains open.
+
+[^ix-q2-lactantius]: The passage is actually located in *On the Workmanship of God* 19, rather than the printed *On the Divine Reward* 7.26: https://catholiclibrary.org/library/view?chunk.id=00000045&docId=%2FFathers-OR%2FPL.007.html . A magnified scan confirms *servantur animae corporis* and the later *servandarum*, rendered “the souls of the body are preserved” and “preserving souls.” The independent Latin instead reads *seruntur animae* and *serendarum*, concerning souls being sown or generated. Musculus's apparently corrupt preservation wording is retained provisionally; it is not a clear statement of the independent text's argument. Musculus also has *meo iure*, where the independent text reads *in eo iure*. The heading and all consequential differences are disclosed rather than silently corrected.
+
+[^ix-q2-jerome]: This is a consequential speaker-attribution problem. The passage is found in Jerome's *Apology against Rufinus* 2.8, where Jerome **quotes Rufinus's statement** before criticizing it; see https://la.wikisource.org/wiki/Apologia_adversus_libros_Rufini_%28Hieronymus%29 . The historical heading “Jerome, Letter 32” is preserved, but the profession of uncertainty must not be presented as Jerome's own position. Musculus omits material present in the independent quotation, including the reference to Lactantius; the translation follows Musculus's actual excerpt and does not add it. The PA88/PA88-IA1 continuation is complete.
+
+[^ix-q2-ambrose]: Genesis 2:23 supplies the quotation. The inference about the soul's origin is preserved separately from the biblical wording. Exact independent Chapter 11 collation remains open.
+
+[^ix-q2-spirit41]: The attribution reservation for the pseudo-Augustinian *On Spirit and Soul* applies here and to the next two extracts. The distinction between new individual creation and an already established common nature is retained. *Sexto* is understood as the sixth day in the creation account.
+
+[^ix-q2-spirit45]: The historical claims concerning Origen, the Luciferians, Cyril, and unnamed Latin writers are retained as claims of the quoted text. No identification of which Cyril is intended is asserted; attribution and exact historical reference remain unresolved. The sequence of bodily formation and soul infusion is translated as printed, without substituting a modern account of embryology.
+
+[^ix-q2-spirit39]: Genesis 1:24 underlies the quotation. The compressed *non tamen vivam ad viventem* is rendered with the understood soul supplied, “not, however, a living soul into a living being.” Its precise construction remains uncertain. The image/likeness clauses and the distinction from the generation of other creatures remain present.
+
+[^ix-q2-origin6]: “Embodiment” renders *incarnatio* here; it does not refer specifically to Christ's Incarnation. The source announces four opinions: propagation, individual new creation, divine sending of pre-existing souls, and voluntary descent of pre-existing souls. The last pair remains within one printed sentence. Exact independent work and chapter correspondence for this historical *On the Origin of the Soul* heading remains open.
+
+[^ix-q2-origin15]: The source's limited confession concerning the speaker's own soul and the broader marginal claim that the origin cannot be known are both retained without harmonization. Exact independent chapter collation remains open. Nine extracts and nine marginal notes of Question II are translated through this point; Chapter 16 begins at the foot of the same page and continues on PA89.
+
+[^ix-q2-origin16]: Located in Augustine's *On the Soul and Its Origin* 1.16.26, https://www.augustinus.it/latino/anima_origine/anima_origine_1_libro.htm . The question begins on PA88-IA1 and continues on PA89; the marginal note is beside the continuation. The following independent rebuke to the opponent is outside Musculus's excerpt and is not added.
+
+[^ix-q2-origin18]: The warning to opponents of propagation is retained as a distinct extract with its own margin. The historical Chapter 18 reference belongs to the same Book 1 sequence; precise paragraph collation remains open.
+
+[^ix-q2-origin19]: Compared with the closing passage of Book 1 at https://www.augustinus.it/latino/anima_origine/anima_origine_1_libro.htm . Musculus announces four prohibited claims but prints only three successive prohibitions: he omits the independent text's first prohibition, that God makes souls sinful through another's original sin. He also omits “because they were foreknown” from the final prohibition. These are omissions in the source excerpt, not omissions in this translation; the missing clauses have not been inserted. The count “four” is therefore preserved with this explanation.
+
+[^ix-q2-origin4-6]: The passage is located in Book 4, at the end of the section preceding 5.6 in the independent text, https://www.augustinus.it/latino/anima_origine/anima_origine_4_libro.htm . Musculus's Chapter 6 heading is retained despite the differing division. The allusion to forbidden inquiry recalls Sirach 3:21–22; no direct quotation has been supplied.
+
+[^ix-q2-origin4-11]: Located in Book 4 at https://www.augustinus.it/latino/anima_origine/anima_origine_4_libro.htm . Musculus ends before the independent passage's further alternative about helping heretics; that continuation is not part of his excerpt and is not added. His *quod recte* is represented as “the position that ... rightly,” rather than substituted from the independent *quam recte*.
+
+[^ix-q2-letter157]: The historical Letter 157 reference is retained. Exact independent letter-number correspondence remains unresolved. The contrast between being born and being born again recalls John 3, but the passage is not presented as a direct biblical quotation. Fifteen extracts and fifteen marginal notes of Question II are now translated.

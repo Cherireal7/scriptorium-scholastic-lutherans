@@ -1,7 +1,7 @@
 {
-  "master_sha256": "ca46bbbdf29c808c8eeb94dde9307e73ef1b2dbd2265bec0fa78aa098af4393a",
-  "word_count_including_notes_and_anchors": 141421,
-  "footnote_definitions": 653,
+  "master_sha256": "f5e3d7812807b30eaa4f7926f17fba1e58c539aaad6e139ba6838fb85a2487ed",
+  "word_count_including_notes_and_anchors": 145469,
+  "footnote_definitions": 683,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA87 top, next locus DE ANIMA heading and following matter remain untranslated. LocusVIII complete: outline6;Scripture35 entries including3 pointers;QI27/27;QII4/4;QIII18/18;QIIII8/8;QV6/6;QVI2/2 extracts/margins. Basil gap PA70-IA1/PA71 remains unresolved."
+    "PA89 lower, LocusIX QuestionII Augustine Questions of the Old and New Testament Chapter23 beginning Inhonestum puto remains untranslated and continues PA89-IA1. QuestionII first15 extracts15 margins translated; QuestionI complete10/10. Basil gap PA70-IA1/PA71 remains unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
