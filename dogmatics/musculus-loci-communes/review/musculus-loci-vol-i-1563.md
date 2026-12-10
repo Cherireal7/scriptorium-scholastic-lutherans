@@ -6983,7 +6983,162 @@ The soul, stripped of the flesh, lives, sees, and hears, and vigorously retains 
 
 You have observed that there are three states of holy souls: the first, namely, in a corruptible body; the second, without the body; the third, in a body already glorified. The first is in warfare; the second in rest; the third in consummated blessedness.[^ix-q7-bernard107]
 
-<!-- RESUME: PA95 middle, LocusX DE HOMINE DEQUE EIUS VITA ET FRAGILITATE heading and outline. LocusIX complete: outline7 Scripture7 QI10/10 QII16/16 plus Luther5 pairs1 margin QIII5/5 QIIII7/7 QV3/3 QVI16/16 QVII4/4. Basil gap PA70-IA1/PA71 unresolved. -->
+
+<!-- source: BNBBAAAAcAAJ, PA95 middle -->
+
+# X. On Man, His Life and Frailty
+
+I. Why man was created by God.
+
+II. Why man was created naked by God.
+
+III. What man’s creation is like, and how far he excels all other creatures.
+
+IIII. How great is the vanity of this life.
+
+V. How great are the brevity and calamity of this life.
+
+<!-- source: BNBBAAAAcAAJ, PA95-IA1 -->
+
+VI. With what wonderful mercy God has mitigated the calamities of this life to a great extent.
+
+## Man: Scripture Testimonies
+
+**Genesis 1.** Let us make man in our image and likeness, that he may rule over the fishes of the sea, and the birds of heaven, and the beasts, and the whole earth, and every creeping thing that moveth upon the earth. And God created man in the image; in the image of God created he him; male and female created he them.[^x-catena-creation]
+
+**Genesis 2.** Therefore the Lord God formed man of the clay of the earth, and breathed into his face the breath of life; and man became a living soul.
+
+It is not good that man should be alone; let us make him a helper like himself. Therefore the Lord God sent a deep sleep upon Adam. And when he had fallen asleep, he took one of his ribs, and filled up flesh in its place. And the Lord built the rib which he had taken from Adam into a woman, and brought her to Adam. And Adam said: This now is bone of my bones, and flesh of my flesh. For this cause she shall be called woman, because she was taken out of man.
+
+**Genesis 2.** And Adam lived an hundred and thirty years, and begat a son in his own image and likeness.[^x-catena-genesis-refs]
+
+**Genesis 3.** Dust thou art, and unto dust shalt thou return.
+
+**Genesis 9.** My spirit shall not remain in man for ever, because he is flesh.
+
+**Genesis 9.** Increase and multiply, and replenish the earth; and let the fear and dread of you be upon all the living creatures of the earth, etc.
+
+**Genesis 47.** The days of the years in which I have been a pilgrim are an hundred and thirty. Few indeed and evil have been the days of the years of my life.
+
+**Numbers 23.** God is not as a man, that he should lie, nor as a son of man, that he should change.[^x-catena-numbers-kings]
+
+**3 Kings 8.** There is no man that sinneth not.
+
+**Job 4.** Shall man be justified in comparison with God, or shall a man be purer than his Maker? Behold, those who serve him are not steadfast, and in his angels he found perversity. How much more shall those who dwell in houses of clay, whose foundation is earthly, be consumed as by a moth?[^x-catena-job]
+
+**Job 5.** Man is born unto labor, and a bird unto flight.
+
+**Job 7.** Man’s life upon earth is warfare, and his days are like those of a hireling.
+
+Spare me, O Lord, for my days are nothing. What is man, that thou magnifiest him, or why dost thou set thy heart upon him?
+
+**Job 10.** See the chapter.
+
+**Job 14.** Man, born of a woman, living for a short time, is filled with many miseries; he cometh forth like a flower and is crushed, and fleeth like a shadow, and never remaineth in the same state.
+
+Man’s days are short; the number of his months is with thee; thou hast appointed his bounds, which cannot be passed.
+
+**Job 25.** Man is rottenness, and the son of man a worm.
+
+**Psalm 8.** What is man, that thou art mindful of him, or the son of man, that thou visitest him?[^x-catena-psalms]
+
+**Psalm 38.** Behold, thou hast made my days measurable, and my substance is as nothing before thee. Nevertheless, every living man is altogether vanity. Surely man passeth along in an image, yet is disquieted in vain; he heapeth up treasure, and knoweth not for whom he shall gather it.
+
+**Psalm 48.** Man, when he was in honor, did not understand; he was compared to senseless beasts and became like them.
+
+**Psalm 90.** See the psalm.
+
+**Psalm 130.** He hath remembered that we are dust. Man is as grass; his days are as the flower of the field: so shall he flourish.
+
+**Psalm 115.** I said in my transport: Every man is a liar.
+
+**Psalm 139.** See the psalm.
+
+**Psalm 143.** Lord, what is man, that thou hast made thyself known to him, or the son of man, that thou regardest him? Man hath become like vanity; his days pass away like a shadow.
+
+<!-- source: BNBBAAAAcAAJ, PA96 -->
+
+**Ecclesiastes 1 and 2.** See the chapters.[^x-catena-eccles-labels]
+
+**Ecclesiastes 7.** See the chapter.
+
+**Ecclesiastes 9.** Man knoweth not his end; but as fishes are caught with a hook, and birds are taken in a snare, so men are caught in an evil time, when it suddenly cometh upon them.
+
+**Ecclesiasticus 10.** For when man dieth, he shall inherit serpents, beasts, and worms.
+
+**Ecclesiastes 11.** If a man live many years and be glad in them all, he ought to remember the dark time and the many days; when these shall come, the things past will be convicted of vanity.
+
+**Ecclesiastes 13.** Therefore one is the destruction of men and beasts, and equal is the condition of both. As man dieth, so do they die; all breathe alike, and man hath nothing more than the beast. All things are subject to vanity, and all go unto one place.
+
+**Ecclesiasticus 18.** When man hath finished, then shall he begin; and when he hath rested, he shall work. What is man, and what is his grace? Or what is his good, or what is his evil? The number of man’s days is at most an hundred years. As a drop of the sea’s water they are reckoned, and as a pebble of sand, so are a few years in the day of eternity.[^x-catena-sirach18]
+
+**Ecclesiasticus 40.** See the chapter.
+
+**Proverbs 14.** Even in laughter the heart is sorrowful, and the end of joy is sadness.
+
+**Wisdom 2.** See the chapter.
+
+**Wisdom 9.** For the thoughts of mortals are sluggish, and our opinions fallible, since the frail body weigheth down the soul, and the tender dwelling presseth down the mind full of cares, so that we scarcely attain by conjecture the things that are upon earth, and laboriously apprehend the things that are at hand.[^x-catena-wisdom]
+
+**Jeremiah 17.** The heart of man is perverse and unsearchable; who shall know it?[^x-catena-jeremiah]
+
+## Question I. Why was man created by God?
+
+### Answer
+
+### Irenaeus, Against Valentinus, Book 4, Chapter 29
+
+<!-- source: BNBBAAAAcAAJ, PA96 middle -->
+
+*[Marginal note: Man was created by God so that he might bestow his benefits upon him.]*
+
+In the beginning God fashioned the man Adam, not as though he were in need, but so that he might have someone upon whom to bestow his benefits.[^x-q1-irenaeus]
+
+### Lactantius, On True Worship, Book 6, Chapter 1
+
+*[Marginal note: For what purpose man was created.]*
+
+For this is man’s duty: to worship God. In this alone consist the sum of all things and the whole principle of a blessed life. Indeed, we were made and breathed into by him for this purpose—not that we might see the heaven and the sun, as Anaxagoras thought, but that we might worship God, the Maker of the sun and heaven, with a pure and upright mind.[^x-q1-lactantius6]
+
+### Lactantius, On the Anger of God, Chapter 14
+
+*[Marginal note: God created man to be his worshiper.]*
+
+Man alone, possessing sensation and capable of reason, can understand God, admire his works, and perceive his strength and power. For this reason he was endowed with counsel, mind, and prudence. Therefore he alone, beyond the other living creatures, was made with an upright body and posture, so that he might seem to have been raised up to contemplate his Parent. Therefore he alone received speech and a tongue to interpret thought, so that he might declare the majesty of his Lord. Finally, all things were subjected to him for this reason: that he himself might be subject to God, his Maker and Craftsman.[^x-q1-anger14]
+
+### Bernard, In the Declamation
+
+A man born for labor, if he flees from labor, does not do that for which he was
+
+<!-- source: BNBBAAAAcAAJ, PA96-IA1 -->
+
+*[Marginal note: Man was born for labor.]*
+
+born, for which he came into the world. What will he answer to him who sent him, who appointed him to labor?[^x-q1-bernard]
+
+## Question II. Why was man created naked by God?
+
+### Answer
+
+### Lactantius, On True Worship, Book 6, Chapter 10
+
+*[Marginal note: Why man was created naked.]*
+
+God, who did not give wisdom to the other animals, brought them forth with natural defenses, making them safer from assault and danger. But because he formed man naked and frail, so that he might equip him rather with wisdom, he gave him, in addition to other things, this affection of kindness: that one man should protect, love, and cherish another, and should both receive and provide help against every danger. Therefore humanity is the highest bond among men; whoever breaks it must be considered impious and a murderer of his own kin. For if we all arise from one man whom God fashioned, we are certainly blood relatives; and therefore to hate a man, even a guilty one, must be considered the greatest crime.[^x-q2-lactantius]
+
+### Chrysostom
+
+*[Marginal note: Why man is naked and unarmed.]*
+
+God created every sentient creature armed and fortified: some by swiftness of foot, some by claws, some by wings, some by horns. Man alone he so ordered that God himself should be his strength. And in the very respect in which he made him inferior, he willed him to be stronger in himself, so that, compelled by the necessity of his weakness, he should always have need to seek his Lord.[^x-q2-chrysostom]
+
+### Augustine, The City of God, Book 14, Chapter 4
+
+*[Marginal note: A man living according to himself is like the devil.]*
+
+When man lives according to man, not according to God, he is like the devil. When man lives according to truth, he does not live according to himself but according to God. For it is God who said: “I am the truth.” But when he lives according to himself—that is, according to man, not according to God—he certainly lives according to a lie. Man was made upright so that he might live not according to himself but according to him by whom he was made; that is, so that he might do God’s will rather than his own. But not to live in the way in which he was made to live: this is a lie.[^x-q2-augustine]
+
+<!-- RESUME: PA96-IA1 lower, LocusX QuestionIII heading and Lactantius On the Origin of Error Book2 Chapter11, Ita rebus omnibus; continues PA97. LocusX outline6 Scripture35 entries7 pointers QI4/4 QII3/3 complete. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -8436,3 +8591,21 @@ You have observed that there are three states of holy souls: the first, namely, 
 [^ix-q7-richman]: This continues the same Chrysostom passage, but Musculus separates it under its own heading and marginal note. Luke 16:27–28 has the rich man asking that Lazarus be sent to his father’s house; the statement that the rich man himself would have come is the homilist’s argument, not a verbatim biblical statement. The distinction is retained.
 [^ix-q7-spirit30]: The historical attribution to Augustine is retained; this is the medieval pseudo-Augustinian *On the Spirit and the Soul*. Musculus prints *cita* (“swift”), not the OCR’s misreading, and *post corpus*, literally “after the body.” The final spatial expression is translated without supplying an unprinted account of where the separated soul resides. Exact independent chapter collation remains open.
 [^ix-q7-bernard107]: Musculus’s historical sermon number 107 is retained. Its correspondence to modern arrangements of Bernard’s sermons remains unestablished. The narrowing lines in the source are a prose ending, not verse; all three states and their corresponding warfare, rest, and blessedness are retained.
+
+[^x-catena-creation]: Genesis 1:26–27 and 2:7, 18, 21–23. The Latin wording differs from the KJV at several points: “clay,” “face,” “let us make,” and “built … into a woman” are retained. The first creation entry omits “his own” before “image.” *Virago/vir* expresses the woman/man wordplay in Genesis 2:23. The omitted verses and portions of verses are not silently supplied.
+[^x-catena-genesis-refs]: The second heading “Genesis 2” introduces Genesis 5:3; the first “Genesis 9” introduces Genesis 6:3. Both erroneous printed references are retained. The source’s “remain” differs from the KJV’s “strive.” The following references are Genesis 3:19, 9:1–2, and 47:9; source excerpt boundaries are preserved.
+[^x-catena-numbers-kings]: Numbers 23:19: the source prints “change” rather than the KJV’s “repent.” “3 Kings 8” corresponds to 1 Kings 8:46 in the KJV; the historical book designation is retained.
+[^x-catena-job]: The quoted passages are Job 4:17–19; 5:7; 7:1, 16–17; 14:1–2, 5; and 25:6. The source’s bird flying in 5:7 differs from the KJV’s sparks; its “warfare” in 7:1 differs from “appointed time.” The “rottenness” of 25:6 and the statements about angels in 4:18 are retained. Job 10 is only a reference pointer in the source, not a missing quotation.
+[^x-catena-psalms]: The quoted passages correspond to KJV Psalms 8:4; 39:5–6; 49:20; 103:14–15; 116:11; and 144:3–4. Musculus prints “130” over the Psalm 103 extract (Latin Psalm 102). This reference error is retained. His other psalm numbers and the pointers to Psalms 90 and 139 are preserved without guessing an intended replacement. Significant wording differences include “measurable,” “substance,” “in an image,” “in my transport,” and “thou hast made thyself known to him”; these are not silently replaced by KJV readings.
+[^x-catena-eccles-labels]: The source abbreviates both Ecclesiastes and Ecclesiasticus as *Eccles.*; the expanded names follow the identifiable contents. The pointers to chapters 1–2 and 7 are retained as Ecclesiastes in this sequence; their intended book is not otherwise specified. The entry headed “13” quotes Ecclesiastes 3:19–20, not a thirteenth chapter; that printed number is retained. The other quotations are Ecclesiastes 9:12, Ecclesiasticus/Sirach 10:11 in common English numbering, and Ecclesiastes 11:8. The hook rather than net, and the source’s account of past things being convicted of vanity, are retained.
+[^x-catena-sirach18]: Sirach 18:6–8 in the Latin numbering (compare 18:7–10 in the KJV Apocrypha). Musculus prints *operabitur*, “he shall work,” where the familiar Latin text has *aporiabitur*, “he shall be at a loss.” The printed reading is retained, not silently corrected. The shortened ending about a few years and the day of eternity follows this source rather than substituting the KJV’s thousand years.
+[^x-catena-wisdom]: Wisdom 9:14–16. The source’s *tenerum domicilium*, “tender dwelling,” differs from the familiar “earthly tabernacle”; *plenum curarum* gives “full of cares.” Both are retained. The entries directing the reader to Ecclesiasticus 40 and Wisdom 2 contain no further quoted text in the source.
+[^x-catena-jeremiah]: Jeremiah 17:9. “Perverse and unsearchable” follows the source rather than the KJV’s “deceitful above all things, and desperately wicked.” The collection contains 35 separately labelled entries, including seven reference-only entries; Genesis 2, Job 7, and Job 14 each contain more than one quotation block.
+
+[^x-q1-irenaeus]: Located in Irenaeus, *Against Heresies* IV.14.1 in modern numbering. Musculus’s historical title “Against Valentinus” and chapter 29 are retained. The sentence affirms God’s lack of need while identifying the bestowal of benefits as the purpose of Adam’s formation.
+[^x-q1-lactantius6]: Located in Lactantius, *Divine Institutes* VI.1, whose book title is *On True Worship*. The statement about Anaxagoras is Lactantius’s report and is preserved; its ultimate classical source has not been separately established in this tranche.
+[^x-q1-anger14]: Located in Lactantius, *On the Anger of God* 14. The sequence of reason, upright posture, speech, and dominion is retained in full. “Parent” translates the author’s *parens*, referring to God.
+[^x-q1-bernard]: Musculus gives only *In declamatione*. The exact work, section, and attribution of this text have not been independently established here. The repeated “for which” clauses cross the source-page boundary and are both retained; the marginal note appears on PA96-IA1.
+[^x-q2-lactantius]: Located in Lactantius, *Divine Institutes* VI.10. *Humanitas* is rendered “humanity,” meaning humane regard for fellow human beings; *parricida* is rendered as a murderer of his own kin in light of the following shared-descent argument. The consequential qualification “even a guilty one” is retained.
+[^x-q2-chrysostom]: Musculus supplies no title or homily number. The precise work and authenticity remain unestablished. In “stronger in himself,” the final reflexive refers to God as the strength of the otherwise unarmed human being; the source’s contrast between natural weakness and dependence upon God is preserved.
+[^x-q2-augustine]: Independently located in Augustine, *City of God* 14.4. The quotation is from John 14:6. This extract is retained in Question II, where Musculus places it, although it concerns the right ordering of human life rather than bodily nakedness directly.

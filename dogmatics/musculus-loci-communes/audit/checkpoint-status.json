@@ -1,7 +1,7 @@
 {
-  "master_sha256": "b8daef57ea232bcf869a2dea2efad3639cb4cac8fb983b5836e33c01f9193169",
-  "word_count_including_notes_and_anchors": 154913,
-  "footnote_definitions": 732,
+  "master_sha256": "b9479169607b1919474e234819bae29f89b577a299eb0ce0a77fc99bd89f19e6",
+  "word_count_including_notes_and_anchors": 157490,
+  "footnote_definitions": 748,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA95 middle, LocusX DE HOMINE DEQUE EIUS VITA ET FRAGILITATE heading and outline. LocusIX complete: outline7 Scripture7 QI10/10 QII16/16 plus Luther5 pairs1 margin QIII5/5 QIIII7/7 QV3/3 QVI16/16 QVII4/4. Basil gap PA70-IA1/PA71 unresolved."
+    "PA96-IA1 lower, LocusX QuestionIII heading and Lactantius On the Origin of Error Book2 Chapter11, Ita rebus omnibus; continues PA97. LocusX outline6 Scripture35 entries7 pointers QI4/4 QII3/3 complete. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

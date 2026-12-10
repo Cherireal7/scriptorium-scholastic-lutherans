@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **c86a7bb**, 2026-12-10; five accumulated commits covering T70–T74 pushed together and remote master verified. Translation reaches the end of LocusVII QuestionIIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA95 middle, LocusX DE HOMINE DEQUE EIUS VITA ET FRAGILITATE heading and outline.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. LocusX outline6, Scripture35 entries7 pointers, QI4/4 and QII3/3 complete. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA96-IA1 lower, LocusX QuestionIII heading and Lactantius On the Origin of Error Book2 Chapter11, Ita rebus omnibus; continues PA97.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -437,3 +437,7 @@ Completed QuestionIII with Bernard81 (5/5 total); QuestionIIII seven extracts/se
 ### T93–T94 — 2026-12-10
 
 Completed LocusIX: QuestionVI final11 extracts/margins (16/16 total), and QuestionVII4/4. Compared enlarged scans PA93-IA1–PA95 against OCR. Tertullian Resurrection8/18/40/46 Latin consulted; alligi/eligi discrepancy, garbled alii radices, and altered anima delinquentiae clause disclosed. Repeated Augustine City14.15 negative non retained and flagged. JeromeII10 and SallustCatiline1.2 located. ChrysostomMatthew28.3 corresponds to printed29; Luke12:20 today and rich-man inference retained with notes. DSA and Bernard historical chapter/sermon details remain open. LocusIX total61 patristic extracts61 margins plus Luther5 argument/reply pairs1 margin, outline7 Scripture7. Resume LocusX heading PA95 middle. Coverage196 earlier identifiers plus part of197 out of554, about35.4% of source sequence;357 later identifiers plus remainder ofPA95. Not word-weighted completion or finished volume. Local tranche commits await next bulk push.
+
+### T95–T96 — 2026-12-10
+
+Translated LocusX six-item outline;35-entry Scripture catena including seven reference-only entries;QuestionI4/4 and QuestionII3/3. PA95–PA96-IA1 enlarged scans/OCR compared; localKJV and independent Sirach Latin consulted. Printed Genesis2/9, Psalm130 and Eccles13 reference errors retained and mapped;bird/warfare/face and other wording variants retained;Sirach18 operabitur versus aporiabitur flagged. IrenaeusIV14.1 and LactantiusVI1/10/Anger14 located;AugustineCity14.4 compared. Bernard Declamation and untitled Chrysostom identities remain open. Resume QuestionIII onPA96-IA1 lower. Coverage199 earlier identifiers plus part of200 out of554, about36.0% of source sequence;354 later identifiers plus remainder ofPA96-IA1. Not word-weighted completion or final verification.
