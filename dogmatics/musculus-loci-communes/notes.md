@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md) for authoritative progress. Preliminary matter and Loci I–XI translated. XII outline7 and Scripture16 entries complete; QI1/1,QII11/10,QIII19/19,QIIII15/15 complete;QV first4/4. Resume PA116-IA1 bottom ChrysostomGenesis3 Quid enim miserius;continuesPA117. Coverage239 earlier images plus part240/554 (about43.3% source sequence);314 later images plus current remainder, not word-weighted completion. T123–T133 accumulated locally for bulk push; last verified remote9ea6809 throughT122. All marginalia and source comparisons retained; unresolved references disclosed. Basil gap and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below are superseded where conflicting.
+See [HANDOFF.md](HANDOFF.md) for authoritative progress. Preliminary matter and Loci I–XI translated. XII outline7 and Scripture16 entries complete; QI1/1,QII11/10,QIII19/19,QIIII15/15 complete;QV first4/4. Resume PA116-IA1 bottom ChrysostomGenesis3 Quid enim miserius;continuesPA117. Coverage239 earlier images plus part240/554 (about43.3% source sequence);314 later images plus current remainder, not word-weighted completion. T123–T133 pushed in bulk; verified remote936074c524a42e932d6d3b5785193ed6c3ef3aaa. All marginalia and source comparisons retained; unresolved references disclosed. Basil gap and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below are superseded where conflicting.
 
 # Andreas Musculus — Loci communes theologici
 
