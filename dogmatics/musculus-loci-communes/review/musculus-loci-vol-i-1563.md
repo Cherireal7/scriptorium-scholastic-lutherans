@@ -8570,7 +8570,155 @@ Why that man and that man, why not that man and that man—I do not wish thee to
 
 Two little children are born: if thou askest about the debt, both belong to the mass of perdition. But why does the mother carry one to grace, while a mother sleeping suffocates the other? Wilt thou tell me? What did the one who was carried to grace merit? What did the one whom the mother suffocates in her sleep merit? Neither merited any good; but the potter has power over the clay to make from the same mass one vessel unto honour, another unto dishonour. Dost thou wish to dispute with me? Rather marvel with me, and cry out with me: “O the depth of the riches!” Let us agree in our common trembling, lest we perish in error.[^xii-q3-sermon11-infants]
 
-<!-- RESUME: PA114-IA1 bottom, LocusXII QuestionIII Augustine Sermon20, Cum pervenerimus ad speciem; continues PA115. XII outline7;Scripture16 entries;QI1/1 and QII11/10 complete;QIII first18 extracts18 margins. Basil gap PA70-IA1/PA71 unresolved. -->
+### The Same, Sermon 20
+
+*[Marginal note: The mystery of predestination, now hidden, will be revealed in the other life.]*
+
+When we have come to sight, we shall see the equality of God. Then thou wilt no longer have to say: Why did he help this man and not this man? Why was this one brought by God's governance to be baptized, while that one, although he had lived well as a catechumen, died in a sudden collapse and did not attain baptism? But that other man, although he had lived wickedly, although he had been dissolute, although an adulterer, was baptized and departed; sin was proved against him.
+
+<!-- source: BNBBAAAAcAAJ, PA115 -->
+
+Seek merits: thou wilt find nothing but punishment. Seek grace. O the depth of the riches! Peter denies; the thief believes. O the depth of the riches![^xii-q3-sermon20]
+
+## Question IIII. Is God's foreknowledge the cause of sin? And does it impose a fatal necessity?
+
+### Answer
+
+### Origen, On Romans, Book 7
+
+*[Marginal note: How God foreknows evil things.]*
+
+For even if we understand foreknowledge according to the common understanding, a thing will not therefore be because God knows that it will be; rather, because it will be, it is known by God before it comes to pass. For even if, for example, we suppose that God does not foreknow something, it was nevertheless undoubtedly going to happen. Thus, as I think, Judas became a traitor, and the prophets foretold that this would happen in this way. Judas did not therefore betray because the prophets had foretold it; rather, because he would be a traitor, the prophets foretold those things which he was going to do from the purpose of his own wickedness, although Judas certainly had it in his power to be like Peter and John, if he had wished. But he chose the desire of money rather than the glory of fellowship with the apostles.[^xii-q4-origen7]
+
+### The Same
+
+*[Marginal note: God knows and foreknows the wills of all, which he uses as a steward in accomplishing works.]*
+
+It is certain that God not only knows each person's purpose and will, but also foreknows them. Knowing and foreknowing, however, as a good and just steward he uses each person's impulses and purpose to accomplish those works which each person's mind and will chooses. For example, if we speak of a householder—if he is wise and just, having many servants—will he not consider them with as much discernment as possible?[^xii-q4-origen-steward]
+
+### Cyril, On John, Book 8, Chapter 20
+
+*[Marginal note: Whether God compels anyone to sin because he knows and foreknows the future sins of men.]*
+
+But some whisper among themselves: What fault was it of the Jews that they did not believe, if it was necessary that the word of Isaiah should be fulfilled? To them we answer that God, foreknowing future things, foretold the unbelief of the Jews through the prophet; he did not cause it. For God does not compel anyone to sin because he already knows the future sins of men. He foreknew their sins, not his own. The Jews therefore committed the sin which he, from whom nothing is hidden, foretold that they would commit. The word “that” in the text is therefore not causal, but indicates the outcome. For they did not fail to believe because Isaiah said it; rather, because they were not going to believe, Isaiah therefore said it.[^xii-q4-cyril820]
+
+### Epiphanius, Book 1, Heresy 38
+
+*[Marginal note: Whether the predictions of the prophets imposed upon Judas and the Jews the necessity of betraying and crucifying Christ.]*
+
+So also concerning the cross: the Jews did not crucify, and Judas did not betray the Saviour, because divine Scripture had said it. Rather, because Judas was going to betray and the Jews were going to crucify, for that reason Scripture foretold it in the Old Testament, and the Lord in the Gospel. Therefore Judas did not betray the Lord from knowledge of so great a benefit to the world, as those men say; he indeed knew that he was his Lord, and unaware that salvation was to come to the world in this way.[^xii-q4-epiphanius38]
+
+<!-- source: BNBBAAAAcAAJ, PA115-IA1 -->
+
+### Jerome, Against the Pelagians, Book 3
+
+*[Marginal note: We do not sin because God foreknows; rather, because we sin, he therefore foreknows.]*
+
+Ask him why he chose Judas the traitor, why he entrusted the money-bag to him whom he knew to be a thief. Dost thou wish to hear the reason? God judges present things, not future things; nor does he condemn from foreknowledge the man whom he knows will be such as afterwards to displease him. Rather, he is of such goodness and ineffable clemency that he chooses the man whom he sees to be good for the time being, although he knew that he would become evil, giving him the power of conversion and repentance, according to that saying of the Apostle: “Knowest thou not that the goodness of God leadeth thee to repentance?”
+
+For Adam did not sin because God knew that this would happen; rather, God, as God, foreknew what he was going to do by his own will.[^xii-q4-jerome3]
+
+### Augustine, On the Articles Falsely Imputed to Him, Response 13
+
+*[Marginal note: By his foreknowledge God imposes upon no one either the necessity or the will to sin.]*
+
+But it is impious to ascribe to God the causes of such falls. Although from eternal knowledge he has foreknown what he will repay to the merits of each, yet by that whereby he cannot be deceived he has imposed upon no one either the necessity or the will to sin. If anyone therefore falls away from righteousness and piety, he is carried headlong by his own choice, drawn by his own desire, deceived by his own persuasion. There the Father does nothing, the Son nothing, the Holy Spirit nothing; nor does anything of the divine will intervene in such a matter. By his aid we know that many have been restrained from falling, but none have been driven to fall.[^xii-q4-articles13]
+
+### Augustine, On John, Tractate 55
+
+*[Marginal note: Whether God's foreknowledge of evils is the cause of sin.]*
+
+“God gave them the spirit of compunction, eyes that they should not see, and ears that they should not hear, unto this day.” Ye have heard the question proposed, my brethren; indeed ye see how deep it is, but we answer as we can. They could not believe because Isaiah the prophet foretold this. But the prophet foretold this because God foreknew that it would happen. Yet if I am asked why they could not, I answer at once: because they would not. For God foresaw their evil will, and he to whom future things cannot be hidden announced it beforehand through the prophet.[^xii-q4-john55]
+
+### Augustine, On True Innocence, Chapter 379
+
+*[Marginal note: God's foreknowledge does not compel men to sin.]*
+
+God compels no one to sin, yet he foresees those who will sin by their own will. Why, then, should he not as the just one punish those things which, as the foreknower, he does not compel to be done? For just as no one by his memory compels those things which are future to be done, and just as a man remembers certain things which he does, yet does not do everything that he remembers, so God foreknows all things of which he himself is the author, yet is not himself the author of everything that he foreknows. Of those things of which he is not the evil author, he is the just avenger.[^xii-q4-innocence379]
+
+### Augustine, On Free Choice, Book 3, Chapter 3
+
+*[Marginal note: God's foreknowledge does not take away the power of the will.]*
+
+Thus it comes about that we both do not deny that God foreknows all future things, and yet we will what we will. For since he foreknows our will, that very will which he foreknows will exist. There will therefore be a will, because he foreknows a will. Hence by his foreknowledge my power is not taken from me; it will be present to me with all the greater certainty,
+
+<!-- source: BNBBAAAAcAAJ, PA116 -->
+
+because he whose foreknowledge is not deceived foreknew that it would be present to me.[^xii-q4-freechoice33]
+
+### The Same
+
+*[Marginal note: God, foreseeing those who sin, does not compel them to sin by his foreknowledge.]*
+
+For, unless I am mistaken, thou wouldest not thereby compel to sin the man whom thou didst foreknow would sin; nor would thy foreknowledge itself compel him to sin, although he would undoubtedly sin, for otherwise thou wouldest not foreknow that it would happen. Therefore, just as these two things do not contradict one another—that thou knowest by thy foreknowledge what another is going to do by his own will—so God, compelling no one to sin, nevertheless foresees those who will sin by their own will. Why, then, should he not as the just one punish those things which, as the foreknower, he does not compel to be done?[^xii-q4-freechoice-again]
+
+### Fulgentius, To Monimus, Book 1
+
+*[Marginal note: God foreknows sinners, but does not predestine them to sin.]*
+
+Accordingly, it befits the faithful to believe and confess that the good and just God indeed foreknew that men would sin, because none of the things to come could be hidden from him. For they would not even be future things if they had not been in his foreknowledge. Yet he has not predestined any man to sin. For if God predestined a man to any sin, he would not punish the man for sins. For by God's predestination either the merciful remission of sins or the just punishment of sinners has been prepared.[^xii-q4-monimus1]
+
+### The Same
+
+*[Marginal note: God is not the author, but the orderer, of evil wills.]*
+
+Therefore, although God is not the author of evil thoughts, he is nevertheless the orderer of evil wills; and from the evil work of any evil man he himself does not cease to work good.[^xii-q4-monimus-orderer]
+
+### Justin, Question 58 to the Orthodox
+
+*[Marginal note: Christ was not the cause of the betrayal, but the betrayal was the cause of foreknowledge.]*
+
+If Christ had to be betrayed by one of his disciples so that what was written might take place, Christ is the cause of the fulfilment of Scripture, not of Judas's betrayal. For Judas himself was the author of this; God, knowing that it would happen, foretold it through the writings. Nor is foreknowledge the cause of that which was going to happen; rather, that which was going to happen is the cause of foreknowledge. For the future thing does not follow foreknowledge; foreknowledge follows the future thing. Nor in any way is the one who foreknows the cause of the future thing. Therefore Christ is not the cause of the betrayal, but the betrayal is the cause of the Lord's foreknowledge.[^xii-q4-justin58]
+
+### Augustine, On Predestination, Chapter 2
+
+*[Marginal note: Predestination flows from foreknowledge of offence or virtue, not the reverse.]*
+
+There is one who says: How can sin be the cause of predestination, when predestination existed before man sinned? Let him hear that God considers all things, before they come to pass, as though already done, and judges in his foreknowledge whether they are to be punished or rewarded. Behold, unhappy man is bound to death, not through God's predestination, but through his own offence. For although predestination precedes the offence in time, the offence nevertheless precedes predestination in its effect. For predestination would not take place unless an offence were going to take place. Because he foreknew that offence, he, as a just judge, predestined vengeance for the offence. Therefore from foreknowledge of offence flowed the predestination of vengeance, just as from foreknowledge of virtue the predestination of reward is wont to be made.[^xii-q4-predestination2]
+
+<!-- source: BNBBAAAAcAAJ, PA116-IA1 -->
+
+### Augustine, The City of God, Book 5, Chapter 8
+
+*[Marginal note: The fates lead the willing, drag the unwilling.]*
+
+These verses, unless I am mistaken, are Annaeus Seneca's:
+
+| Lead me, highest Father, ruler of lofty Olympus,
+| Whithersoever it please thee; there is no delay in obeying.
+| I am here, ready; make me unwilling, and I shall follow groaning,
+| And, being evil, shall suffer to do what I might have done being good.
+| The fates lead the willing, drag the unwilling.[^xii-q4-seneca]
+
+## Question V. Does anything take place without God's foreknowledge?
+
+### Answer
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 41
+
+*[Marginal note: God has providence over all things.]*
+
+God has providence over all things; for this reason he also gives counsel. But in giving counsel he is present to those who exercise care over their conduct. It is therefore necessary that those things which are provided for and governed should know their governor—those, indeed, which are not irrational or vain, but have received awareness of God's providence.[^xii-q5-irenaeus341]
+
+### Origen, On Genesis, Homily 3, Chapter 17
+
+*[Marginal note: Many things are done without God's will, but nothing without his providence.]*
+
+Remember that we said that nothing is done without his providence, not without his will. For many things are done without his will, but nothing without his providence. Providence is that whereby he cares for, disposes, and provides for the things which are done; will, however, is that whereby he wills something or does not will it.[^xii-q5-origen317]
+
+### Basil, On Psalm 49, Sermon 13
+
+*[Marginal note: The cause which compels some to deny God's providence.]*
+
+When thou seest the unjust man growing rich, but the just man in need, do not fear within thyself or be dismayed in mind, as though there were indeed no providence of God which watches over our affairs. Or: There is perhaps a divine oversight, but it does not reach this earthly place to look upon our affairs. For if there were providence, it would distribute to each his own, so that the just, who know how to use riches, would be rich, while the wicked, who have riches as the instrument of their own depravity, would be poor. Since, therefore, there are many among the nations and the earthborn who think in this way, and because of the apparent inequality in the division of goods and the resources of life suspect that the world is governed without providence—[^xii-q5-basil49]
+
+### Epiphanius, Book 2, Heresy 69
+
+*[Marginal note: In God there is no deliberation about the future, but with him things begotten are always begotten.]*
+
+We have further shown that in God there is no deliberation about the future, but all things in him are perfect together. He does not first will before he acts, nor does he act without counsel; he does not deliberate in order to prepare something, nor does his preparation stand in need of counsel. Therefore with him that which is begotten is always begotten, and did not begin in time, but always exists begotten with the Father, and never fails.[^xii-q5-epiphanius69]
+
+<!-- RESUME: PA116-IA1 bottom, LocusXII QuestionV Chrysostom On Genesis Homily3, Quid enim miserius; continues PA117. QIII19/19 and QIIII15/15 complete;QV first4 extracts4 margins. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -10445,3 +10593,43 @@ Two little children are born: if thou askest about the debt, both belong to the 
 [^xii-q3-sermon7-tremble]: Located in *Sermon* 165.7 at the preceding link. Musculus gives it as a separate extract despite its relation to the preceding passage. The repeated demonstratives and all four first-person verbs are retained. The closing words echo Romans 11:33.
 
 [^xii-q3-sermon11-infants]: Located in Augustine, *Sermon* 26.13, https://www.augustinus.it/latino/discorsi/discorso_034_testo.htm , against the printed Sermon 11. The source reads *ambo tenent massam perditionis*, a reading also attested in the independent tradition, while another text has *ambo tenet massa perditionis*. “Both belong to the mass of perdition” conveys the former without silently replacing its grammar. Musculus abbreviates the exclamations at the close. The account of accidental suffocation, the questions concerning merit, and the clay/vessel comparison are all retained.
+
+[^xii-q3-sermon20]: Located in Augustine, Sermon 27.6, against the printed Sermon 20: https://www.augustinus.it/latino/discorsi/discorso_035_testo.htm . The source's *aequalitatem* is retained as “equality”; another Latin witness reads *aequitatem* (“equity”). After “sin was proved against him,” Musculus omits the independent text's further statement that sin was blotted out in him. Other omitted descriptions have likewise not been supplied. The contrasting examples and repeated Romans 11:33 exclamation are retained.
+
+[^xii-q4-origen7]: The passage is independently attested in Origen's Latin commentary on Romans, Book VII: https://www.e-rara.ch/download/pdf/2840115.pdf . Exact subsection and intermediary edition remain uncollated. The hypothetical “God does not foreknow something” and the distinction between prediction and causation are explicit in the enlarged source scan and have not been softened.
+
+[^xii-q4-origen-steward]: The extract ends with the householder's discernment question. Musculus does not include the continuation of that illustration. The unusual association of the steward's administration with the works chosen by individual wills is retained. Exact independent subsection remains open.
+
+[^xii-q4-cyril820]: The enlarged heading reads Chapter 20, not the raw OCR's 10. The passage concerns John 12:38 and Isaiah 53:1. Its historical Cyril attribution and Book 8 numbering are retained; the exact Latin intermediary and attribution require further checking. Similar wording in Augustine's John exposition is not sufficient to silently replace Musculus's heading. The contrast between causal and resultative “that” translates the explicit comment on Latin *ut*.
+
+[^xii-q4-epiphanius38]: Located in Epiphanius, *Panarion* 38.7.1–2, against the Cainites: https://www.orcuttchristian.org/Panarion%20Epiphanius%20COMPLETE.pdf . The enlarged scan reads *gnarus quidem* (“indeed knowing”), followed by *ignarus autem* (“but unaware”); both sides of the contrast are preserved. The Cainite interpretation is being rejected in the quoted passage. The translator follows Musculus's Latin, not the modern English translation.
+
+[^xii-q4-jerome3]: Independently located in Jerome's *Dialogue Against the Pelagians*, Book III: https://web.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Dialogus_Adversus_Pelagianos%2C_MLT.pdf . The money-bag, present judgment, and subsequent Adam example are retained as printed. Romans 2:4 is an adapted question; the source's *adducit* is present tense. The exact subsection number remains uncollated.
+
+[^xii-q4-articles13]: Located in Prosper's *Responses to the Chapters of the Vincentian Objections*, response 13: https://www.documentacatholicaomnia.eu/02m/0390-0463%2C_Prosperus_Aquitanus%2C_Pro_Augustino_Responsiones_Ad_Capitula_Objectionum_Vincentianarum%2C_MLT.pdf . Musculus's historical Augustine attribution is retained. His *ope* (“aid”) differs from *opere* (“work”) in the independent text. The preceding objection and the opening of Prosper's response are not part of Musculus's extract and have not been added.
+
+[^xii-q4-john55]: Located in Augustine, *Tractates on John* 53.5–6, against the source's Tractate 55: https://www.augustinus.it/latino/commento_vsg/omelia_053_testo.htm . The opening is Romans 11:8, with *compunctionis* retained as “compunction,” rather than silently replaced by the KJV's “slumber.” The ensuing explanation belongs to the discussion of John 12:39. Musculus ends before the further objection and reply.
+
+[^xii-q4-innocence379]: The historical *On True Innocence* heading belongs to the collection transmitted under Augustine, not a securely independent Augustinian work. The parallel is Augustine, *On Free Choice* III.4.10–11: https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm . The source's memory sentence reads *cogit facienda, quae futura sunt* (“compels those things which are future to be done”), conflating the independent text's memory of past actions with God's foreknowledge of future actions. The defective sentence and ensuing present-tense verbs are retained rather than silently repaired. Exact numbering in the intermediate collection remains uncollated.
+
+[^xii-q4-freechoice33]: Located in Augustine, *On Free Choice* III.3.8 at the preceding link. Musculus omits two intervening sentences connecting will and power, then resumes the conclusion. The source's complete surviving argument is translated without restoring those omitted sentences. The sentence runs across PA115-IA1/PA116.
+
+[^xii-q4-freechoice-again]: Located in *On Free Choice* III.4.10–11. The direct address, hypothetical human foreknowledge, and final justice question are retained. The repeated material also present in the preceding *True Innocence* extract has not been suppressed.
+
+[^xii-q4-monimus1]: Located in Fulgentius, *To Monimus* I.23: https://la.wikisource.org/wiki/Libri_ad_Monimum . The parenthetical assertion that things would not even be future if absent from divine foreknowledge is retained alongside the denial of predestination to sin; neither has been assimilated to the wording of neighbouring authors.
+
+[^xii-q4-monimus-orderer]: Located in *To Monimus* I.26 at the preceding link. *Ordinator* is rendered “orderer,” distinguishing the governance of evil wills from authorship of their evil. The distinction between thoughts and wills is preserved.
+
+[^xii-q4-justin58]: The source attributes the passage to Justin's *Questions to the Orthodox*, Question 58. The historical heading is retained; authorship and exact independent question numbering remain unresolved in this tranche. All repetitions of the contrast between foreknowledge and its object are preserved; the logical claim has not been harmonized with other extracts.
+
+[^xii-q4-predestination2]: Located in the work transmitted as *On the Predestination of God*, III.4, against the source's Chapter 2: https://la.wikisource.org/wiki/De_praedestinatione_Dei_(PL_045) . The source's Augustine heading is a historical attribution, not an authentication here. The printed *quia praescivit esse* has a defective join where the independent text has *qui praescivit esse*; the English follows the apparent causal construction while retaining the foreknown offence as object. The distinction between precedence *tempore* and *effectione* is rendered “in time” and “in its effect.” The final Romans 8:29 quotation in the independent text is absent from Musculus and has not been added.
+
+[^xii-q4-seneca]: Located in Augustine, *City of God* V.8: https://www.augustinus.it/latino/cdd/cdd_05_libro.htm . The source has *altī dominator Olympi* against the independent *altique dominator poli*, and *placuerit* against *placuit*; its wording is retained. All five verse lines and Augustine's qualified attribution to Annaeus Seneca are retained. The historical marginal note is part of Musculus's text; this extract does not include Augustine's ensuing discussion of the use of the word “fate.”
+
+[^xii-q5-irenaeus341]: Located in Irenaeus, *Against Heresies* III.25.1: https://www.newadvent.org/fathers/0103325.htm . The source's title *Against Valentinus* and Chapter 41 are retained. *Morum providentiam* refers here to care for conduct; the passage distinguishes rational recipients of counsel from irrational things.
+
+[^xii-q5-origen317]: The passage is attested in the early printed Origen collection: https://idus.us.es/server/api/core/bitstreams/b14398db-4f45-489a-ab3c-4c5ee9e62b90/content . The unusual printed reference “On Genesis, Homily 3, Chapter 17” is retained; precise identification within the transmitted homilies and the intermediary numbering remains open. The distinction between providence and will is translated throughout.
+
+[^xii-q5-basil49]: The enlarged source gives Psalm 49, Sermon 13. The final sentence begins *Quandoquidem igitur* (“Since, therefore”) but ends without its main clause before the next author's heading; the dash marks the unfinished construction rather than supplying a conclusion. The objections about wealth are presented as the reasoning which the passage warns against. Exact independent homily collation remains open.
+
+[^xii-q5-epiphanius69]: The source gives Book 2, Heresy 69. *Genitura* is rendered “that which is begotten,” preserving the eternal-generation argument and its distinction from deliberation before action. The initial *ad quod* is syntactically awkward; “further” conveys its apparent connective function without inventing a referent. Exact section and Latin intermediary remain uncollated.

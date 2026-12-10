@@ -1,18 +1,18 @@
 {
-  "master_sha256": "07dd939a03c4dc27889478febb7958a1a410f1a5560458bfe4147f00219c5fdb",
-  "word_count_including_notes_and_anchors": 189217,
-  "footnote_definitions": 953,
+  "master_sha256": "333499616b87f224ce446f336a1363451143f224308d5e6456d17ec6dca8e6d8",
+  "word_count_including_notes_and_anchors": 192766,
+  "footnote_definitions": 973,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 109,
+  "body_verse_lines": 114,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA114-IA1 bottom, LocusXII QuestionIII Augustine Sermon20, Cum pervenerimus ad speciem; continues PA115. XII outline7;Scripture16 entries;QI1/1 and QII11/10 complete;QIII first18 extracts18 margins. Basil gap PA70-IA1/PA71 unresolved."
+    "PA116-IA1 bottom, LocusXII QuestionV Chrysostom On Genesis Homily3, Quid enim miserius; continues PA117. QIII19/19 and QIIII15/15 complete;QV first4 extracts4 margins. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
