@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **c86a7bb**, 2026-12-10; five accumulated commits covering T70–T74 pushed together and remote master verified. Translation reaches the end of LocusVII QuestionIIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VII through PA79-IA1; LocusVIII heading and all6 outline items plus complete35-entry Scripture catena translated. LocusVII totals: Scripture30 entries including3 pointers; QI12/12 extracts/margins; QII4/4; QIII8/8; QIIII8/8; QV13/13. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA80-IA1 lower, LocusVIII QuestionI heading Angeli quid sunt unde sanctitatem habent and Origen Periarchon Book1 Chapter1 beginning Est etiam illud in Ecclesiastica praedicatione.** Angels Scripture complete35 labelled entries including3 reference-only pointers and four quotation blocks under Daniel10. Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VII through PA79-IA1; LocusVIII heading and all6 outline items plus complete35-entry Scripture catena and QuestionI complete27 extracts27 margins and QuestionII complete4 extracts4 margins translated. LocusVII totals: Scripture30 entries including3 pointers; QI12/12 extracts/margins; QII4/4; QIII8/8; QIIII8/8; QV13/13. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA84 top, LocusVIII QuestionIII.** QuestionI complete27 extracts27 margins and QuestionII complete4 extracts4 margins translated. Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -397,3 +397,15 @@ Completed LocusVII QuestionV:13 extracts and13 margins, preserving Gregory’s e
 ## T76 — 2026-12-10
 
 Completed Angels Scripture catena:35 labelled entries,3 reference-only pointers,4 quotation blocks under Daniel10. PA80/PA80-IA1 scans/OCR compared. KJV comparison preserves source variants, printed Job23 and misplaced Daniel6 quotation under Daniel10, and Isaiah63:9 non. Baruch6:6 and 2Macc11:8 Latin located; precise Tobit verse mapping remains open. Resume QuestionI heading and Origen Periarchon1.1 on PA80-IA1 lower. Coverage:167 earlier identifiers plus part of image168 out of554, about30.1% of source sequence;386 later identifiers plus remainder of PA80-IA1. Not word-weighted completion. T75–T76 saved locally for next bulk push.
+
+## T77–T78 — 2026-12-10
+
+Translated first16 QuestionI extracts and16 marginal notes through PA82, including both versions of Basil’s cautery/angelic-nature passage. Scans/OCR PA80-IA1–PA82 compared. Origen preface, Hilary5, Lactantius2.17 and Basil Spirit16 parallels located; Epiphanius Weights catalogue compared in outline with independent translation. Historical Psalm homily numbering, Basil Eunomius, Panarion subdivisions and Chrysostom exact collation remain open. Resume PA82-IA1 Chrysostom Hebrews1 Homily3. Coverage:171 earlier identifiers out of554 (through PA82), about30.9% of source sequence;383 identifiers remain. Not word-weighted completion. T75–T78 remain local for next bulk push.
+
+### T79 — 2026-12-10
+
+Completed LocusVIII QuestionI with eleven further extracts and eleven marginal notes (27/27 total), PA82-IA1 through upper PA83. Both enlarged scans compared against OCR. Chrysostom Hebrews3 and Athenagoras Plea10 independently located; Orosius parallel compared. Printed Psalm13, praesentiae/sive stabilitatem, and Gregory ut nos retained with uncertainty notes. QuestionII begins lower PA83 and remains untranslated. No full-volume or final-format completion claim.
+
+### T80 — 2026-12-10
+
+Completed QuestionII, four Tertullian extracts and four margins, PA83 lower–PA83-IA1 end, against enlarged scans/OCR. Flesh of Christ3 and6 located independently. Consequential substantiae reading retained against the independent English parallel; Resurrection exact chapter collation open. Resume PA84 top QuestionIII.

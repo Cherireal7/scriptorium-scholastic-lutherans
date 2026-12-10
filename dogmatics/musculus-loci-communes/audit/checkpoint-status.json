@@ -1,7 +1,7 @@
 {
-  "master_sha256": "53062d18e0e2ae8efa633b06984fe1427a88411ea9dddaa878d9884dae82c9fd",
-  "word_count_including_notes_and_anchors": 131265,
-  "footnote_definitions": 590,
+  "master_sha256": "1276f32f63685e893e5a04811930743128715c3dba8b759bdc29bcd3b9543c15",
+  "word_count_including_notes_and_anchors": 136570,
+  "footnote_definitions": 619,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA80-IA1 lower, LocusVIII QuestionI heading Angeli quid sunt unde sanctitatem habent and Origen Periarchon Book1 Chapter1 beginning Est etiam illud in Ecclesiastica praedicatione remain untranslated. Angels Scripture catena complete35 labelled entries including3 reference-only pointers; Daniel10 includes4 quotation blocks. Basil gap PA70-IA1/PA71 remains unresolved."
+    "PA84 top, LocusVIII QuestionIII remains untranslated. QuestionI complete27 extracts27 margins; QuestionII complete4 extracts4 margins. Basil gap PA70-IA1/PA71 remains unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

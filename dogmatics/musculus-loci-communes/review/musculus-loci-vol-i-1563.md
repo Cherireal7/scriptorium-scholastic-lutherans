@@ -5931,7 +5931,229 @@ And now I will return to fight against the prince of Persia.
 
 **Revelation 12.** See the chapter.[^viii-catena-nt]
 
-<!-- RESUME: PA80-IA1 lower, LocusVIII QuestionI heading Angeli quid sunt unde sanctitatem habent and Origen Periarchon Book1 Chapter1 beginning Est etiam illud in Ecclesiastica praedicatione remain untranslated. Angels Scripture catena complete35 labelled entries including3 reference-only pointers; Daniel10 includes4 quotation blocks. Basil gap PA70-IA1/PA71 remains unresolved. -->
+## Question I. What Are Angels? Whence Do They Have Holiness? When Were They Created? Are All Equal in Dignity?
+
+**Answer.**
+
+### Origen, On First Principles, Book 1, Chapter 1
+
+*Margin: That angels are ministers to men is certain, but when they were created is uncertain.*
+
+This also belongs to ecclesiastical preaching: that there are certain angels of God and good powers which minister to him for the accomplishment of men’s salvation. But when these were created and what their manner of being is are not sufficiently and clearly distinguished.[^viii-q1-origen]
+
+### Hilary, On the Trinity, Book 5
+
+*Margin: “Angel” is a name of office, not of nature.*
+
+For in “angel” an office rather than a nature is understood. The Psalmist is my witness, saying, “Who maketh his angels spirits, and his ministers a burning fire.” The burning fire, however—these are his ministers; and his spirits are his angels. For through these words the nature or power of the messengers, who are called angels, or of the ministers is shown. Therefore this spirit becomes an angel, or this burning fire
+
+<!-- Source: PA81 -->
+
+a minister of God; and this nature of theirs receives the office of messenger and minister.[^viii-q1-hilary]
+
+### Lactantius, On the Origin of Error, Book 2
+
+*Margin: The honour and power of angels are in God.*
+
+But that guardian of the world and ruler of the universe, who knows all things, from whose divine eyes nothing is hidden, alone possesses with his Son power over all things. There is nothing in angels except the necessity of obedience. Therefore they wish no honour to be attributed to themselves, whose honour is in God.[^viii-q1-lactantius]
+
+### Basil, On the Holy Spirit, Chapter 16
+
+*Margin: Angels have holiness not by nature, but from the Holy Spirit.*
+
+For the powers of heaven are not holy by nature; otherwise they would certainly have no difference from the Holy Spirit. Rather, according to the proportion of their eminence among themselves, they have their measure of sanctification from the Spirit. For just as a cautery is understood together with fire, yet the underlying material is one thing and the fire another, so also in the heavenly powers their essence is an aerial spirit or immaterial fire, according to what is written: “Who maketh his angels spirits, and his ministers a flaming fire.”[^viii-q1-basil-nature]
+
+### In the Same Place
+
+*Margin: Angels are holy through communion with the Spirit.*
+
+Therefore they are also in a place and become visible, appearing in the form of their own bodies to those who are worthy. But sanctification, existing outside their essence, brings perfection to them through communion with the Spirit. They preserve their dignity through perseverance in the good, having free choice in their purpose, yet never falling away from fellowship with the truly good.
+
+Therefore, if in your reasoning you remove the Spirit, the dances and sanctification of angels are dissolved, the presidencies of archangels and sanctifications and prophecies are taken away, and all things are thrown into confusion. Their life, therefore, is also without laws, disordered and undefined.[^viii-q1-basil-communion]
+
+### In the Same Place
+
+*Margin: Angels also need the Holy Spirit’s assistance.*
+
+For how could the angels have said, “Glory to God in the highest,” without receiving power from the Spirit? For no one can say “Lord Jesus” except in the Holy Spirit, and no one speaking in the Spirit of God says “Jesus is accursed.” This is indeed what evil and hostile spirits have said, whose defection confirms my statement that the invisible powers possess free choice and have an equal inclination toward virtue and vice, and therefore need the Spirit’s assistance.
+
+I also judge that Gabriel foretells future things in no other way than by the Spirit’s foreknowledge. For prophecy itself is one of the gifts which the Spirit distributes. But he who was commanded to announce the mysteries of the vision to the man of desires—whence did he obtain wisdom to teach hidden things, except through the Holy Spirit, since the revelation of mysteries belongs peculiarly to the Spirit, according to what is written: “God hath revealed them unto us by his Spirit”?[^viii-q1-basil-gabriel]
+
+### In the Same Place
+
+Thrones, dominions, principalities, and powers,
+
+<!-- Source: PA81-IA1 -->
+
+*Margin: By comparisons it is shown how angels need the Holy Spirit’s help.*
+
+how could they live that blessed life if they did not always behold the face of the Father who is in heaven? But beholding does not occur without the Spirit. For just as at night, if you take the light from a house, the eyes are blind and their faculties are left ineffective, unable to recognize the worth of things, while gold and iron are equally trampled upon through ignorance, so also in intelligible governance that lawful life cannot remain without the Spirit—certainly no more than an army’s military discipline can remain when its commander is absent, or a choir’s harmony if its leader does not arrange the harmonies.
+
+### In the Same Place
+
+*Margin: Angels accomplish their office by the Holy Spirit’s power.*
+
+How could the seraphim have said, “Holy, Holy, Holy, Lord,” if they had not been taught by the Spirit how many times it is pious to proclaim this hymn of glorification? Therefore, whether all his angels praise God and all his powers praise him together, this comes about through the Spirit’s action; or whether a thousand thousands of angels stand by, or a hundred times a hundred thousand angels minister to him, they accomplish their office blamelessly by the Spirit’s power. Therefore it would be impossible to preserve that whole supercelestial and ineffable harmony, both in ministries and the worship of God and in the mutual concord of the powers above the world, if the Spirit did not preside.[^viii-q1-basil-harmony]
+
+### Basil, On Psalm 32, Homily 8
+
+*Margin: What the creation of angels was like.*
+
+Thus the Word, Maker and Creator of all things, brought forth the angels’ coming into being; but the Holy Spirit bestowed sanctification upon them. For angels were not created as infants and then gradually perfected by exercise and so made worthy to receive the Spirit. Rather, in the first composition and, as it were, mass of their substance, they had the beginnings of holiness laid down together with it. Therefore they can also pass over to wickedness only with difficulty, being immediately strengthened by sanctification as by a certain dye, and possessing stability toward virtue from the Holy Spirit’s gift.[^viii-q1-basil-psalm32]
+
+### In the Same Place, On Psalm 44, Sermon 11
+
+*Margin: Angels remain unchangeable in the state of their creation.*
+
+For angels do not undergo change. None of them is a boy, none a youth, none an old man; rather, they remain in the state in which they were created at the beginning, their substance preserved whole and unchanged.[^viii-q1-basil-psalm44]
+
+### Basil, Book on the Holy Spirit, Chapter 16
+
+*Margin: How the sanctification and essence of angels differ from the Holy Spirit.*
+
+For the powers of heaven are not holy by nature; otherwise they would certainly have no difference from the Holy Spirit. Rather, according to the proportion of their eminence among themselves, they have their measure of sanctification from the Spirit. For just as a cautery is understood together with fire, yet the underlying material is one thing and the fire another, so also in the heavenly powers their essence is an aerial spirit or immaterial fire, according to what is written: “Who maketh his angels spirits, and his ministers a flaming fire.” Therefore they are also in a place and become visible, appearing in the form of their own bodies to those who are worthy.[^viii-q1-basil-repeat]
+
+<!-- Source: PA82 -->
+
+### Basil, Against the Apology of Eunomius, Book 3
+
+*Margin: One angel surpasses another in dignity.*
+
+All angels, just as they have one designation, also have altogether the same nature. Yet some of them preside over nations, while others attend individual believers. By as much as a whole nation surpasses one man, by so much greater must the dignity of the angel presiding over nations be than that of the one to whom the oversight of individuals has been entrusted.[^viii-q1-eunomius]
+
+### Epiphanius, Against Heresies, Book 2, Tome 2
+
+*Margin: When angels were created.*
+
+For unless angels also had been created together with heaven and earth, he would certainly not have said to Job, “When the stars were brought forth, all my angels praised me with their voice.” Thus “before the morning star,” as though he were saying, before anything existed and had been created. For the Word was always with the Father. For through him all things were made, and without him nothing was made.
+
+But someone may say: You have shown that angels existed before the stars, and you have said that they were made together with heaven and earth. Tell us, whence do you make this demonstration? Were they, then, created at all before heaven and earth? For nowhere does Scripture clearly indicate the time of the angels’ creation. And you have indeed well shown that they existed before the stars. For unless they had existed, how could they have praised God in hymns for the creation of the stars?[^viii-q1-epiphanius-time]
+
+### In the Same Place
+
+*Margin: Angels were made neither after the stars nor before heaven and earth.*
+
+For divine Scripture clearly indicates that angels were made neither after the stars nor before heaven and earth, since this saying is plainly unassailable: before heaven and earth there was nothing among created things. For in the beginning God made heaven and earth, so that this is the beginning, and nothing among created things is before it.
+
+### Epiphanius, Book on Measures and Weights
+
+*Margin: The distinct offices of angels.*
+
+But the sacred measure is nothing other than the twenty-two works which God made in the six days of the week. On the first day he made the upper heavens, earth, and water—from which elements also come crystal, hail, and ice—and the spirits ministering before him, who are these: angels before his face, angels of glory, angels of blowing winds, angels of clouds and mists, of snow, hail, and ice, and angels of voices, thunders, lightnings, cold, heat, winter, autumn, spring, summer, and of all spirits, his creatures which are in heaven and on earth; the abysses, then the things beneath the earth, then the darkness of the chaos itself, evening, night, the light of day and dawn. These seven great works God made on the first day.[^viii-q1-epiphanius-measures]
+
+### Chrysostom, On the Incomprehensible Nature of God, Homily 3
+
+*Margin: Whence “angel,” “archangel,” and “powers” are so called.*
+
+For he is called an angel because he *angellei* God’s judgments to men, that is, announces them. And he is called an archangel because he *archei* the angels, that is, commands or presides over them. Likewise those powers also receive names which signify their wisdom, purity, and a certain mark of their nobility. And just as they express the eminence of the angels’ first nature, so Gabriel himself is represented as flying—not because God founded winged angels, but so that you may understand that he came from his supreme dwelling and heavenly company to the earth and the human race.[^viii-q1-chrysostom-names]
+
+<!-- Source: PA82-IA1 -->
+
+### Chrysostom, On Hebrews 1, Homily 3
+
+*Margin: Angels are servants of the Son of God and of all the godly.*
+
+Angels are servants of the Son of God, and are very often sent for our sake, and carry out their ministries for our salvation. Since these things are so, it is clear that the angels are our fellow servants. Yet consider how he assigns no great difference to the creatures, although there is a great difference between angels and men. Nevertheless, he makes them closely related to us, so that he almost seems to say that they labour for us, run to and fro for our sake, and discharge their office for us: this is their ministry, to be sent everywhere for our sake.[^viii-q1-hebrews]
+
+### Ambrose, Hexaemeron, Book 1
+
+*Margin: When the creation of the angels took place.*
+
+But the Word of God was in the beginning, and always was; yet the angels also, dominions and powers, although they began at some time, nevertheless already existed when this world was fashioned. For all things were created and established, visible and invisible, whether thrones, or dominions, or principalities, or powers.[^viii-q1-ambrose-time]
+
+### Augustine, Question 17 to Orosius
+
+*Margin: Whether the angels were created equal or unequal.*
+
+**Question.** Were all the angels created equal or unequal? And if equal, why were they not all firm and steadfast? But if unequal, by what merit did some deserve to receive the stability of their presence, while others could not at all foresee the coming fall of their own ruin?[^viii-q1-orosius]
+
+**Answer.** All the angels were indeed created equal. But when those fell through pride, the rest clung to the Lord in devout obedience, receiving certain knowledge or stability, which those never possessed. And they are so surrounded in all things by the grace of God that they can never fall from the blessed life which they enjoy as they cling to the Lord.
+
+### Augustine, Psalm 13
+
+*Margin: Angel is the name of an office; spirit is the name of a nature.*
+
+Yet we know by faith that angels exist, and we read and hold what is written, that they have appeared to many. Nor is it lawful for us to doubt this. Now angels are spirits; and now they are spirits, they are not angels. When they are sent, they are angels. For angel is the name of an office, not of a nature. Do you ask the name of his nature? He is a spirit. Do you ask his office? An angel. From what he is, he is a spirit; from what he does, he is an angel.[^viii-q1-augustine-psalm]
+
+### Augustine, On the Knowledge of True Life, Chapter 6
+
+*Margin: What an angel is.*
+
+Now an angel is a spirit, an incorporeal, invisible, sentient, rational, intellectual, immortal substance: in the good, luminous and incapable of suffering; in the evil, dark and capable of suffering.[^viii-q1-true-life6]
+
+### Augustine, On Genesis
+
+*Margin: Satan did not live with the holy angels, but fell from the beginning.*
+
+It may be thought, not without reason, that the devil fell from the beginning of time, and never lived at peace and blessed with the holy angels, but immediately apostatized. Hence the Lord says: “He was a murderer from the beginning, and abode not in the truth.” Thus we are to understand that he did not stand in the truth, and was created as one who would have stood, if he had wished to stand.[^viii-q1-genesis-fall]
+
+### Gregory, Homily on “They Were Drawing Near”
+
+The designation “angels” is the name of an office, not of a nature. For those holy spirits of the heavenly homeland are always spirits, but they cannot always be called
+
+<!-- Source: PA83 -->
+
+angels. They are angels only when something is announced through them. Hence the Psalm: “Who maketh his angels spirits.” Those, therefore, who announce the least things are called angels; those who announce the greatest things, archangels. For in the Greek language angels are called messengers, but archangels chief messengers. They are therefore designated by particular names, such as Michael, Gabriel, Raphael, so that these names also may signify what they accomplish in that operation.[^viii-q1-gregory-names]
+
+*Margin: Angels are always spirits, and never angels except when something is announced through them.*
+
+### Gregory, Morals
+
+*Margin: How angels go forth from the divine vision.*
+
+The angels, therefore, always see the face of the Father, and yet come to us, because, like us, they go forth outwardly by a particular presence, and yet by inward contemplation keep themselves there, whence they had withdrawn. For they do not go forth from the divine vision in such a way as to be deprived of the joys of inward contemplation.[^viii-q1-gregory-vision]
+
+### Bernard, Homily 3 on “Was Sent,” etc.
+
+*Margin: The nature of angels.*
+
+Walls do not obstruct angelic spirits, but all visible things yield to them. All bodies alike, however solid or dense, are penetrable and passable to them.[^viii-q1-bernard-sent]
+
+### Bernard, Psalm “He That Dwelleth,” etc., Sermon 12
+
+*Margin: How near the angels are to God.*
+
+The supreme Majesty gave command to angels, and gave command to his own angels: to those lofty beings, so blessed, cleaving so closely to him, adhering so intimately, and truly members of God's household.[^viii-q1-bernard-dwelleth]
+
+### Athenagoras, Embassy for the Christians
+
+*Margin: That there is a great number of angels, and for what purpose it was appointed.*
+
+But we also confess that there is a great number of angels and ministers of God, whom God, the maker and architect of the world, arranged by his Word as though in divisions, and formed into companies of a hundred, so that they might govern the elements, the heavens, the world, and the things in the world, and the changes and order of all things.[^viii-q1-athenagoras]
+
+## Question II. How Do Angels Assume Human Bodies and Lay Them Aside Once Assumed?
+
+**Answer.**
+
+### Tertullian, On the Flesh of Christ
+
+*Margin: How angels assumed human form.*
+
+You have at some time read, and believed, that the Creator's angels were changed into human form, and bore such reality of body that Abraham even washed their feet, and Lot was rescued from the Sodomites by their hands. An angel also wrestled with a man with the whole weight of his body, and desired to be released, so firmly was he held. What, therefore, was permitted to angels, who are inferior to God—that, changed into human bodily substance, they should nevertheless remain angels—this you take away from the more powerful God, as though Christ could not, having truly put on man, continue to be God! Or did those angels also appear as a phantom of flesh? But you will not dare to say this.[^viii-q2-flesh-first]
+
+### The Same Work
+
+*Margin: How angels assume bodies and lay them aside.*
+
+For if in your view the Creator's angels are thus, just as Christ is, Christ will be of the same substance as the angels: the angels such as
+
+<!-- Source: PA83-IA1 -->
+
+Christ also is. If you had not deliberately rejected some Scriptures and corrupted others which oppose your opinion, the Gospel of John would have confounded you on this point, proclaiming that the Spirit descended in the body of a dove and settled upon the Lord. This Spirit, while he was this, was as truly a dove as he was a spirit; nor had he destroyed his own substance by assuming a foreign substance. But you ask where the body of the dove is, once the Spirit has been taken back into heaven? Like that of the angels, it was removed by the same means by which it had been brought in. If you had seen when it was brought forth out of nothing, you would have known when it was withdrawn into nothing. If the beginning was not visible, neither was the end. Nevertheless, there was solidity of body at the moment when the body was seen.[^viii-q2-flesh-dove]
+
+### Tertullian, On the Resurrection of the Flesh
+
+*Margin: How angels assumed human form.*
+
+For angels also were at times as men, eating and drinking and offering their feet to be washed. For they had put on a human outward form, their own substance remaining intact within. Therefore, if angels, made as men, underwent bodily handling in the same substance of spirit, why should not men also, made as angels, undergo a spiritual condition in the same substance of flesh, no more subject to the customary activities of flesh beneath angelic clothing than the angels then were to the customary activities of spirit beneath human clothing? Nor will they fail to remain in the flesh because they will not also remain in the customary activities of the flesh, since neither did the angels fail to remain in spirit because they did not also remain in the customary activities of spirit. Finally, he did not say, “They shall be angels,” lest he deny that they are men, but “as angels,” so that he might preserve them as men. He did not take away the substance to which he attributed the likeness.[^viii-q2-resurrection]
+
+### Tertullian, On the Flesh of Christ
+
+*Margin: What sort of flesh the angels appearing in the form of men bore, and what afterwards became of that flesh.*
+
+It is established that angels bore flesh that was not their own, being by nature of spiritual substance, and, even if of some body, yet of its own kind; but they were capable of being transformed for a time into human flesh, so that they could be seen and meet with men. Therefore, since it has not been related whence they took flesh, it remains for our understanding not to doubt that this belongs to angelic power: to take for itself a body out of no matter. “How much more,” you say, “out of some matter!” That is certain. But nothing is established about this, because Scripture does not set it forth. Moreover, those who can make themselves what they are not by nature—why should they not also be able to make substance out of nothing? If they become what they are not, why should they not become so out of what is not? But what is not, when it comes to be, is out of nothing. Therefore it is neither asked nor shown what afterwards became of their bodies. What was out of nothing became nothing. Those who were able to turn themselves into flesh can turn nothing itself into flesh. It is a greater thing to change nature than to make matter. But if it had been necessary for angels to take flesh from matter, it is surely more credible that it was from earthly matter than from any kind of heavenly substances, since it was of such an earthly quality that it fed on earthly food.[^viii-q2-flesh-matter]
+
+<!-- RESUME: PA84 top, LocusVIII QuestionIII remains untranslated. QuestionI complete27 extracts27 margins; QuestionII complete4 extracts4 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -7140,3 +7362,59 @@ And now I will return to fight against the prince of Persia.
 [^viii-catena-apocrypha]: Judith’s extended assertion follows the Latin tradition in Chapter 13. Baruch gives no chapter in print; the clause is Baruch 6:6, compared at https://www.biblindex.org/en/bible/vulgata/ba-6 . Daniel 3’s Azariah passage belongs to the additions, commonly Latin 3:49. The first sentence under printed Daniel 10 actually comes from Daniel 6:22; the next three blocks are Daniel 10:13 and 20. Daniel 13:55 belongs to Susanna. The horseman is 2 Maccabees 11:8; compare https://www.biblegateway.com/passage/?search=II+Machabaeorum+11&version=VULGATE . All four quotation blocks under the single Daniel 10 label remain in their printed sequence.
 
 [^viii-catena-nt]: Matthew 4:11, 18:10, 26:53; Luke 16:22; Hebrews 1:14; Acts 5:19; Jude 9. The scan reads Matthew 18, not the raw OCR’s 15, and Revelation 12, not its 11. Matthew 18 omits “always” and the surrounding heavenly-location clauses; Matthew 26 omits “presently.” Jude and Acts explicitly end with “etc.” Revelation 12 is a reference-only pointer. The complete catena contains thirty-five labelled entries, including three reference-only pointers; Daniel 10 has four quotation blocks under one label. Canonical passages were compared with the project’s local KJV text, preserving substantive Latin differences.
+[^viii-q1-origen]: The passage belongs to the ecclesiastical teaching catalogue in the preface to Origen’s *On First Principles*, rather than the first doctrinal chapter in modern division. Latin parallel located at https://ancientlibrary.net/origen-de-principiis/ . The printed Book 1, Chapter 1 heading remains. “What their manner of being is” renders *quomodo sint*, without supplying a theory of angelic substance.
+
+[^viii-q1-hilary]: Located in Hilary’s *On the Trinity*, Book 5, at https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/5 . Psalm 104:4 supplies the quotation. The argument depends on the distinction between the messengers’ nature and their office; “angel” and “messenger” are therefore both retained where the Latin uses them. The physical page boundary PA80-IA1/PA81 is continuous.
+
+[^viii-q1-lactantius]: Located at *Divine Institutes* 2.17, the book titled *On the Origin of Error*: https://catholiclibrary.org/library/view?chunk.id=00000089&docId=%2FSynchronized-EN%2Fanf.000168.Lactantius.TheDivineInstitutes.html . Musculus includes *suo*, “his,” with Son, and ends after the statement about angelic honour. No surrounding discussion has been supplied.
+
+[^viii-q1-basil-nature]: The Basil sequence has parallels in *On the Holy Spirit* 16.38, consulted at https://www.newadvent.org/fathers/3203.htm . The cautery is a heated instrument: material and fire are distinguished even when united. “Aerial spirit” and “immaterial fire” preserve Musculus’s Latin and have not been replaced with a later scholastic account of angelic substance. Psalm 104:4 is quoted.
+
+[^viii-q1-basil-communion]: Musculus prints *Choreae*, rendered “dances,” and *sanctificationes ac prophetiae*, “sanctifications and prophecies”; these have not been silently converted into different orders or activities from an independent translation. *Si subtraxeris rationi spiritum* is rendered as a removal in the argument or reasoning, not an assertion that the Spirit can actually cease to exist. This extract’s precise Latin intermediary remains open.
+
+[^viii-q1-basil-gabriel]: Luke 2:14; 1 Corinthians 12:3 and 2:10; Gabriel’s prophetic ministry and Daniel as the “man of desires,” notably Daniel 9:21–23 and 10:11. *Vir desideriorum* is the biblical designation, not a reference to disordered desires. The source’s equal inclination toward virtue and vice is preserved rather than harmonized with the later statements about perseverance.
+
+[^viii-q1-basil-harmony]: Isaiah 6:3, Psalm 148:2, Matthew 18:10, and Daniel 7:10 underlie these passages. Musculus’s *centies centena milia* is retained literally as “a hundred times a hundred thousand,” without replacing it by the KJV’s different numerical expression. All separate headings and marginal notes in this Basil sequence remain distinct.
+
+[^viii-q1-basil-psalm32]: The heading is read as Psalm 32, Homily 8; the raw OCR corrupts both numbers. The passage concerns simultaneous creation and sanctification, and explicitly says angels can turn to wickedness only “with difficulty,” not that this is impossible. Exact independent collation of the Psalm homily and its historical numbering remains open.
+
+[^viii-q1-basil-psalm44]: The scan reads Psalm 44, Sermon 11. The extract specifically illustrates the absence of successive ages: boyhood, youth, and old age. It has not been expanded into a claim that angels are immutable in every respect. Exact independent collation remains open.
+
+[^viii-q1-basil-repeat]: This separately headed extract repeats the earlier nature/sanctification argument and includes the following sentence about place and visibility. It is retained in full with its own margin, as required by the source. The eleven extracts and eleven marginal notes from the opening of Question I through PA81-IA1 are present; Question I continues on PA82.
+[^viii-q1-eunomius]: The historical title and Book 3 reference are retained. The argument distinguishes common nature from differing dignity according to the scope of angelic oversight. Exact independent collation and intermediary numbering remain open.
+
+[^viii-q1-epiphanius-time]: The first quotation follows the Greek/Latin angelic wording of Job 38:7, not the KJV’s “sons of God”; “before the morning star” alludes to Psalm 109:3 in Latin numbering (Psalm 110 in English), and the Word passage to John 1:1–3. The objection and subsequent separately headed reply are both retained. The historical Book 2, Tome 2 citation requires further collation; no more precise *Panarion* identification is asserted here.
+
+[^viii-q1-epiphanius-measures]: The list parallels *On Weights and Measures*, in the enumeration of twenty-two works; compare the translation and Greek-variant notes at https://www.tertullian.org/fathers/epiphanius_weights_03_text.htm . Musculus’s Latin enumeration is preserved rather than replaced by the Syriac version’s differently arranged list. “These seven great works” follows the Latin’s sevenfold claim despite the many subdivisions in the preceding catalogue. *Crystallus* is rendered “crystal”; *infra terram* as “the things beneath the earth,” with the understood object supplied. The exact Latin intermediary and some list punctuation remain unresolved.
+
+[^viii-q1-chrysostom-names]: The Greek verbs are retained in transliteration with the source’s own immediate glosses: *angellei*, “announces,” and *archei*, “commands.” The flying Gabriel recalls Daniel 9:21. The printed *Angelorum primae naturae eminentiam* is rendered “the eminence of the angels’ first nature”; the precise force of *primae* remains uncertain and has not been replaced with an invented angelic rank. Exact independent homily collation remains open. Sixteen extracts and sixteen marginal notes of Question I are now retained through PA82; the question continues.
+
+[^viii-q1-hebrews]: The passage parallels Chrysostom's *Homily 3 on Hebrews*, especially the discussion of Hebrews 1:14: https://www.newadvent.org/fathers/240203.htm . Musculus's opening explicitly calls the angels servants of the Son. The contrast between angels and human fellow servants is retained without expanding the extract with the examples that follow in the independent text.
+
+[^viii-q1-ambrose-time]: The quotation recalls Colossians 1:16 and John 1:1. The claim that the angels already existed when this world was fashioned is retained, although the preceding Epiphanius extracts argue a different chronology. Exact independent collation of this *Hexaemeron* passage remains open.
+
+[^viii-q1-orosius]: The printed heading and the distinct question and answer are preserved. The scan appears to read *praesentiae suae stabilitatem*, literally “the stability of their presence”; this difficult reading is retained provisionally. A parallel in Abelard's *Sic et non*, https://la.wikisource.org/wiki/Sic_et_non , has language of foreknowledge and *certam scientiam suae stabilitatis*, whereas Musculus prints *certam scientiam sive stabilitatem*, “certain knowledge or stability.” These differences have not been silently harmonized. The work transmitted as the *Questions of Orosius and Answers of Augustine* has disputed authorship; the historical Augustine heading does not establish authenticity. Exact collation and the first difficult reading remain open.
+
+[^viii-q1-augustine-psalm]: The scan's abbreviated Psalm number is read as 13, rather than the raw OCR's corrupt numeral. The familiar office/nature passage is associated with the exposition of Psalm 103 (104 in English numbering), but the printed reference is retained; exact independent collation and confirmation of the printed numeral remain open. The apparently abrupt *et nunc spiritus sunt, non sunt Angeli* is preserved, rather than rewriting the sentence from a more familiar version.
+
+[^viii-q1-true-life6]: As with earlier extracts from this work, the historical Augustine attribution is retained without authenticating it; the work is also catalogued under Honorius Augustodunensis. *Sensibilis* here is rendered “sentient,” not “visible” or “corporeal”; *passibilis* and *impassibilis* concern capacity for suffering. Exact independent collation of Chapter 6 remains open.
+
+[^viii-q1-genesis-fall]: John 8:44 is quoted only through the clause about not standing in the truth. The extract's proposed immediate fall is retained as a possibility, as signalled by *putari potest*, rather than asserted as the sole opinion of Augustine. Related material is in *On the Literal Meaning of Genesis*, Book 11; the exact historical extract and its joining of clauses remain open to collation.
+
+[^viii-q1-gregory-names]: The historical homily is identified by its Gospel incipit, *Erant appropinquantes* (Luke 15:1). Psalm 104:4 is quoted. The text crosses PA82-IA1/PA83 continuously; the catchword *Angeli* is not counted as a repeated body word. The margin is printed beside the continuation and retained separately. The source says *minima*, “the least things”; this has not been replaced with a different ranking from another version. Exact independent homily collation remains open.
+
+[^viii-q1-gregory-vision]: The scan reads *quia, ut nos, speciali praesentia foras exeunt*, rendered literally “because, like us, they go forth outwardly by a particular presence.” The phrase *ut nos* is awkward and may be corrupt; it is not silently replaced by *ad nos*. Matthew 18:10 underlies the opening. The historical *Morals* citation supplies no book or chapter; precise independent location remains unresolved.
+
+[^viii-q1-bernard-sent]: The heading gives Homily 3 on *Missus est*, the incipit from Luke 1:26. The source's categorical statements concerning angelic passage through bodies are retained. Exact independent collation remains open.
+
+[^viii-q1-bernard-dwelleth]: The scan reads Sermon 12. *Qui habitat* is Psalm 90 in Latin numbering, Psalm 91 in English; the command to angels recalls verse 11, and “members of God's household” recalls Ephesians 2:19. Exact independent sermon collation remains open.
+
+[^viii-q1-athenagoras]: Located in *A Plea for the Christians*, Chapter 10, https://www.newadvent.org/fathers/0205.htm . “Formed into companies of a hundred” retains the military image of Musculus's *centuriavitque*, rather than claiming an independently counted angelic census. This concludes Question I: twenty-seven extracts and twenty-seven marginal notes, including the repeated Basil material, are retained.
+
+[^viii-q2-flesh-first]: The first two extracts correspond to *On the Flesh of Christ*, Chapter 3; located at https://www.newadvent.org/fathers/0315.htm . Genesis 18:4, 19:16, and 32:24–26 underlie the three examples. Musculus's separate “The Same Work” heading and marginal note are retained, although the argument continues. The book heading provides no chapter number.
+
+[^viii-q2-flesh-dove]: The scan prints *eiusdem substantiae erit Christus, cuius Angeli*, explicitly “Christ will be of the same substance as the angels.” The independent English rendering of Chapter 3 instead speaks of belonging to the same God; Musculus's consequential *substantiae* reading is retained rather than silently replaced. The dove passage refers to John 1:32; the source itself names John's Gospel. *Quo momento* is rendered “at the moment when,” preserving the printed wording. The page-boundary catchword *Christus* is not duplicated in the body. Exact collation of the Latin intermediary remains open.
+
+[^viii-q2-resurrection]: The argument distinguishes continued substance from changed activities or condition; *solemnia* is therefore rendered “customary activities.” The Gospel's “as angels” recalls Matthew 22:30 and Mark 12:25. Musculus supplies no chapter number for *On the Resurrection of the Flesh*; exact independent location and Latin collation remain open. All the negative clauses are retained.
+
+[^viii-q2-flesh-matter]: Located in *On the Flesh of Christ*, Chapter 6, https://www.newadvent.org/fathers/0315.htm . The entire argument, including the dialogue with the objector, the angels' spiritual substance and body of its own kind, and their alleged power to assume flesh from nothing, is retained without harmonizing it with later doctrinal distinctions. The compressed *ex nulla substantiam facere* is rendered “make substance out of nothing,” understanding the omitted *materia* from the preceding argument. The narrowing lines at the foot of PA83-IA1 are prose, not a separate poem. This completes Question II's four extracts and four marginal notes.
