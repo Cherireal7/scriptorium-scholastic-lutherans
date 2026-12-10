@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md). Preliminary matter and Loci I–XI translated. XII QI–QVI complete;QVII first5/5. Resume PA120 middle CallingII9 Firmum fundamentum Dei stat. Source sequence248/554 identifiers (44.8%);306 remain. Two duplicate captures in this count are now mapped;not a physical-page or word-weighted completion measure. T134–T139 local for next bulk push;latest verified936074c. All marginalia retained;uncertain references and defective source readings disclosed. Basil gap and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below superseded where conflicting.
+See [HANDOFF.md](HANDOFF.md). Preliminary matter and Loci I–XI translated. XII QI–QVI complete;QVII first10/10. Resume PA120-IA1 bottom Enchiridion99 Ergo cuius vult continuingPA121. About45.0% source-sequence coverage;304 later identifiers plus current remainder. Two duplicate captures in this count are now mapped;not a physical-page or word-weighted completion measure. T134–T142 local for next bulk push;latest verified936074c. All marginalia retained;uncertain references and defective source readings disclosed. Basil gap and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below superseded where conflicting.
 
 # Andreas Musculus — Loci communes theologici
 

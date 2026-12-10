@@ -1,7 +1,7 @@
 {
-  "master_sha256": "2da664b2c6bd55982ca10fe2609178a28b2b98ece439d4286cc7a90da1723338",
-  "word_count_including_notes_and_anchors": 198101,
-  "footnote_definitions": 1003,
+  "master_sha256": "c416d3609f505901c95468bda05ec2bcba3c1de9b800519be8a45567a12ea330",
+  "word_count_including_notes_and_anchors": 199395,
+  "footnote_definitions": 1008,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA120 middle, LocusXII QuestionVII Ambrose Calling Gentiles Book2 Chapter9, Firmum fundamentum Dei stat. QVII first5 extracts5 margins. QV13/12 and QVI16/15 complete;Basil gap unresolved."
+    "PA120-IA1 bottom, LocusXII QuestionVII Augustine Enchiridion Chapter99 Ergo cuius vult; continues PA121. QVII first10 extracts10 margins; Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

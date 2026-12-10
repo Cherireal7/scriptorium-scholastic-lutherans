@@ -8939,7 +8939,39 @@ Whether, therefore, we contemplate the latest ages, or the first, or those betwe
 
 Look also at the whole multitude of infants, in whom, apart from that offence in which the human race is born unto condemnation, neither past merits nor future ones can be reckoned. For all those of whom we are now speaking, before any use of understanding, before free choice of the will, pass on—some, regenerated, to eternal blessedness; others, not reborn, to perpetual misery. If thou confessest original guilt, the whole number is under guilt. If thou askest about moral innocence, the entire multitude is without fault. Human justice does not find wherein they differ, but God's ineffable grace has that which it may choose. The counsel is hidden, but the gift is not concealed; loving-kindness displays the work, power conceals the cause.[^xii-q7-calling5]
 
-<!-- RESUME: PA120 middle, LocusXII QuestionVII Ambrose Calling Gentiles Book2 Chapter9, Firmum fundamentum Dei stat. QVII first5 extracts5 margins. QV13/12 and QVI16/15 complete;Basil gap unresolved. -->
+### In the Same Work, Book 2, Chapter 9
+
+*[Marginal note: God has always foreknown the number of those to be saved and of those to be condemned, so that there is no boasting in merit and no excuse for the ungodly.]*
+
+The firm foundation of God stands, and the building of the temple which shall abide for ever does not waver, the truth and mercy of God having passed over all; by him that which is both denied to none and owed to none is accomplished in those whom he has promised. For he himself works all things in all, but assuredly all things just and good. For all the ways of the Lord are mercy and truth. Just as he foreknew before the ages how great a multitude of men throughout the whole world, whether enjoying common gifts or aided by special helps, yet turning aside from the way of truth and life, would enter the broad expanse of error and death, so he has always foreknown how great a number of the godly, through the help of grace and the service of obedience, would attain eternal blessedness. Thus, none falling away from the fullness of those promised, he who was neither to be deceived concerning their progress nor to fail in his help would glorify above all those whom he chose out of all. For, as we have abundantly proved, God's manifold and ineffable goodness has always so provided, and still provides, for the whole of mankind that none of those who perish has an excuse that the light of truth was denied him, nor is anyone free to boast of his own righteousness, since their own wickedness sinks the former into punishment, and God's grace brings the latter to glory.[^xii-q7-calling29]
+
+### Ambrose, On Romans, Chapter 9
+
+*[Marginal note: There is no respect of persons in God's foreknowledge; and therefore the wicked were often formerly good, and the good formerly wicked.]*
+
+There is no respect of persons in God's foreknowledge. For foreknowledge is that by which he has determined what each man's future will shall be, in which he shall remain, through which he shall either be condemned or be crowned. Indeed, those whom he knows will remain in good are frequently wicked beforehand; and those whom he knows will remain wicked are sometimes good beforehand.[^xii-q7-ambrose-rom9]
+
+<!-- source: BNBBAAAAcAAJ, PA120-IA1 -->
+
+### Augustine, On Articles Falsely Imputed to Him, Response 4
+
+*[Marginal note: No one is created by God in order to perish, because the cause of being born is one thing, and the cause of perishing another.]*
+
+God is indeed the creator of all men, but no one was created by him for the purpose of perishing. For the cause of being born is one thing, and the cause of perishing another. That men are born is a benefit; but that they perish is the transgressor's fault. For in Adam, in whom the nature of all men was preformed, all sinned, and are bound by the same sentence that he received. Nor are they released from this bond, even if they are without sins of their own, unless they are born again through the Holy Spirit in the sacrament of Christ's death and resurrection. He is therefore exceedingly ungodly and unlearned who does not distinguish nature's fault from nature's author, from whom whatever is to be condemned in each person is wholly alien. For he creates that men may exist, nor does he withhold his workmanship from the multiplying successions of generations; according to the counsel of his good will, he will restore in many what he himself made, and punish in many what he himself did not make.[^xii-q7-articles4]
+
+### In the Same Work, Response 12
+
+*[Marginal note: Predestination is the cause of standing, not the cause of falling, and of the devil's children becoming God's children, not the reverse.]*
+
+God's predestination, although uncertain to us while we are engaged amid the dangers of the present life, nevertheless remains unchangeable with him who has made the things which are to come. Nor does it blind what it has enlightened, destroy what it has built, or uproot what it has planted. For the gifts and calling of God are without repentance. And the firm foundation of God stands, having this seal: “The Lord knoweth them that are his.” In no way, therefore, does God's predestination cause any of God's children to become children of the devil, or temples of demons to be made from the temple of the Holy Spirit, or members of a harlot from members of Christ. Rather, predestination causes children of the devil to become children of God, the temple of the Holy Spirit to be made from the temple of demons, and members of Christ from members of a harlot. For he himself binds the strong man and seizes his vessels, rescuing them from the power of darkness and transferring them from dishonour into glory. But those of whom it is said, “They went out from us, but they were not of us: for if they had been of us, they would surely have remained with us,” went out of their own will and fell back of their own will. And because they were foreknown as going to fall, they were not predestinated. They would, however, have been predestinated if they were going to return and remain in holiness and truth. Thus God's predestination is for many the cause of standing, but for none the cause of falling.[^xii-q7-articles12]
+
+### Augustine, On Faith to Peter, Chapter 35
+
+*[Marginal note: Those predestinated to life cannot perish, and conversely.]*
+
+Hold most firmly, and do not doubt at all, that all whom God by his gratuitous goodness made vessels of mercy were predestinated by God before the foundation of the world unto the adoption of the children of God; and that none of those whom God predestinated to the kingdom of heaven can perish, nor can any of those whom he did not predestinate to life be saved by any means. For that predestination is the preparation of the gratuitous gift, by which the Apostle says that we were predestinated unto the adoption of the children of God through Jesus Christ unto himself.[^xii-q7-faith35]
+
+<!-- RESUME: PA120-IA1 bottom, LocusXII QuestionVII Augustine Enchiridion Chapter99 Ergo cuius vult; continues PA121. QVII first10 extracts10 margins; Basil gap unresolved. -->
 
 
 
@@ -10914,3 +10946,13 @@ Look also at the whole multitude of infants, in whom, apart from that offence in
 [^xii-q7-calling28]: The historical Ambrose attribution and chapter numbering are retained; the work is presented under Prosper in the modern edition used elsewhere in this volume. Exact independent subsection and the slightly indistinct printed chapter numeral require follow-up. The marginal assertion, all three periods of history, and the compiler's “More in the same place” are preserved.
 
 [^xii-q7-calling5]: The source prints “Book” without a numeral. The distinction between inherited guilt and innocence of personal conduct, and the different outcomes asserted for infants, are translated as stated. The final antithesis repeats the marginal note and is retained in both places. Exact independent subdivision remains uncollated.
+
+[^xii-q7-calling29]: The printed *praeterita super omnes veritate & misericordia Dei* is rendered literally, “the truth and mercy of God having passed over all.” The independent edition reads *praetenta* (“extended over”), which gives a different and more intelligible construction; the source has not been silently emended. The historical Ambrose attribution is retained; the independent edition presents the work under Prosper. The opening echoes 2 Timothy 2:19; “all the ways” echoes Psalm 25:10 (Vulgate 24:10).
+
+[^xii-q7-ambrose-rom9]: The passage is independently located in the Romans commentary transmitted as Ambrose's and now designated Ambrosiaster, Chapter 9. Its distinction between foreknowledge and the future persistence of the will, including both reversals of moral condition, is retained.
+
+[^xii-q7-articles4]: The source attributes these responses to Augustine. The first passage corresponds to Response III in Prosper's replies to the Vincentian objections, against the printed Response 4. The printed *vitium* (“fault”) is retained; the independent text's *meritum* is not substituted. The allusion to all sinning in Adam recalls Romans 5:12.
+
+[^xii-q7-articles12]: The historical attribution and response number are retained; the exact independent subdivision remains to be collated. Scriptural echoes include Romans 11:29, 2 Timothy 2:19, 1 Corinthians 6:15, Matthew 12:29, Colossians 1:13, and 1 John 2:19. The source's contrast between foreknowledge of falling and predestination to final perseverance is retained in full.
+
+[^xii-q7-faith35]: Independently located in Fulgentius, *On Faith to Peter* 35.76 (Rule 32); the source's Augustine attribution is historical. The print reads *fecit* (“made”) against the independent *facit* (“makes”), and includes *Dei* (“of God”) in the final adoption phrase. Both printed readings are retained. The final allusion is Ephesians 1:5.

@@ -141,5 +141,7 @@ T137,PA118-IA3 Fulgentius,PA118-IA3 Fulgentius end,QVI next2/2 total12/11,transl
 T138,PA118-IA3 CityV9,PA119 CyrilII second end,QVI next3/3 total15/14,translated,Enlarged scans and raw OCR compared,CityV9.2–3 extra negative;CyrilII38–39 variants retained,Continue
 T139,PA119 CyrilIII,PA119-IA1 ChrysostomAll end,QVI final1/1 total16/15;QVII first3/3,translated,Enlarged scans and raw OCR compared,Cyril3 lucentia;CyrilJohn21 and Chrysostom exactreferences open;scripture adapted,Resume PA120 top AmbroseCallingII8
 T140,PA120 top,PA120 Calling5 end,QVII next2/2 total5/5,translated,Enlarged scan and raw OCR compared,Historical numbering and exact independent subdivisions open,Resume Firmum fundamentum Dei stat
-PENDING,PA120 QVII CallingII9 Firmum fundamentum Dei stat,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Translate in source order with physical-sequence corrections
+T141,PA120 middle,PA120 end,QVII next2/2 total7/7,translated,Enlarged scan compared,Calling variant and Ambrosiaster attribution disclosed,Resume PA120-IA1 top
+T142,PA120-IA1 top,PA120-IA1 Faith35 end,QVII next3/3 total10/10,translated,Enlarged scan and OCR compared,Prosper numbering and Fulgentius attribution;Response12 exact collation open,Resume Enchiridion99
+PENDING,PA120-IA1 QVII Enchiridion99 Ergo cuius vult,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Translate in source order with physical-sequence corrections
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim
