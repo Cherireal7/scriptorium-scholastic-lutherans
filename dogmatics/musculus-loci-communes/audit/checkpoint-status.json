@@ -1,7 +1,7 @@
 {
-  "master_sha256": "55eca105fd66170db43910b518f0cd28826af66ec932c24bcc2cdbe5664070a7",
-  "word_count_including_notes_and_anchors": 183577,
-  "footnote_definitions": 917,
+  "master_sha256": "07dd939a03c4dc27889478febb7958a1a410f1a5560458bfe4147f00219c5fdb",
+  "word_count_including_notes_and_anchors": 189217,
+  "footnote_definitions": 953,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA111-IA1 top, LocusXII On Predestination: seven-item outline, then Scripture catena. LocusXI complete: QI2/2 QII4/5 QIII46/46 QIIII42/42 QV9/9. Basil gap PA70-IA1/PA71 unresolved."
+    "PA114-IA1 bottom, LocusXII QuestionIII Augustine Sermon20, Cum pervenerimus ad speciem; continues PA115. XII outline7;Scripture16 entries;QI1/1 and QII11/10 complete;QIII first18 extracts18 margins. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

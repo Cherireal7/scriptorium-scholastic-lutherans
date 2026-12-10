@@ -8302,7 +8302,275 @@ Those who understand rightly confess a threefold operation, not indeed of free c
 
 Since therefore consummation is to take place concerning us, or also in us, but not by us, whereas creation took place even without us, reformation alone, which in a certain manner takes place with us because of our voluntary consent, will be reckoned to us as merit.[^xi-q5-bernard-consent]
 
-<!-- RESUME: PA111-IA1 top, LocusXII On Predestination: seven-item outline, then Scripture catena. LocusXI complete: QI2/2 QII4/5 QIII46/46 QIIII42/42 QV9/9. Basil gap PA70-IA1/PA71 unresolved. -->
+
+<!-- source: BNBBAAAAcAAJ, PA111-IA1 -->
+
+# XII. On Predestination
+
+## Contents of This Locus
+
+I. What it means to be predestined, foreknown, and provided for.
+
+II. The difference between providence, foreknowledge, predestination, purpose, etc.
+
+III. The secrets of predestination must not be investigated too curiously.
+
+IIII. Whether God’s foreknowledge is the cause of sin, and whether it imposes fatal necessity.
+
+V. Whether anything takes place without God’s foreknowledge.
+
+VI. Whether God remains righteous, and there is no unrighteousness in him in electing and rejecting, condemning and saving.
+
+VII. What is the cause of election and reprobation; and whether the elect can perish, and conversely, etc.
+
+## Predestination, Foreknowledge, Providence
+
+**Jeremiah, Lamentations 3.** *“Who hath said that anything cometh to pass which the Lord commandeth not? Do not good and evil proceed out of the mouth of the Most High?”*[^xii-catena-lam]
+
+**Proverbs 16.** *“The LORD worketh all things for himself, even the wicked for the evil day.”*
+
+**The Same.** *“A man’s heart deliberateth concerning his way: but the LORD directeth his steps.”*
+
+**Proverbs 19.** *“There are many thoughts in a man’s heart; but the counsel of the LORD standeth firm.”*
+
+**Proverbs 21.** *“There is no wisdom nor understanding nor counsel against the LORD.”*
+
+**Daniel 13.** *“God, who knowest hidden things, who knowest all things before they come to pass.”*[^xii-catena-daniel]
+
+**Matthew 11.** *“I thank thee, Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes. Yea, Father, for so was thy good pleasure.”*
+
+**Matthew 20.** *“For many are called, but few are chosen.”*[^xii-catena-matt20]
+
+**Luke 12.** *“Fear not, little flock; for it is your Father’s good pleasure to give you the kingdom.”*
+
+**John 6.** *“No man can come to me, except the Father which hath sent me draw him.”*
+
+**John 17.** *“I have manifested thy name unto the men which thou gavest me out of the world. Thine they were, and thou gavest them me.”*
+
+*“Those that thou gavest me I have kept, and none of them is lost, but that son of perdition.”*[^xii-catena-john17]
+
+**Acts 13.** *“And as many as were ordained to eternal life believed.”*
+
+**Romans 8.** *“For whom he did foreknow, he also predestined to be conformed to the image of his Son,
+
+<!-- source: BNBBAAAAcAAJ, PA112 -->
+
+that he might be the firstborn among many brethren. Moreover whom he predestined, them he also called; and whom he called, them he also justified.”*[^xii-catena-rom8]
+
+**Romans 9.** *“For the children being not yet born, neither having done any good or evil, that the purpose of God according to election might stand, not of works, but of him that calleth, it was said unto her, The elder shall serve the younger; as it is written, Jacob have I loved, but Esau have I hated.”*[^xii-catena-rom9]
+
+**Ephesians 1.** *“According as he hath chosen us in him before the foundations of the world were laid.”*
+
+**2 Timothy 2.** *“Nevertheless the firm foundation of God standeth, having this seal, The Lord knoweth them that are his.”*
+
+## Question I. What does it mean to be predestined, foreknown, and provided for?
+
+### Answer
+
+### Origen, On Romans, Book 1
+
+*[Marginal note: What it means to be destined, predestined, and foreknown.]*
+
+For he who exists is destined; but he who does not yet exist is predestined, as with those concerning whom the Apostle says: “Whom he did foreknow, them he also predestined.” Those who do not yet exist can be foreknown and predestined. But he who exists, and always exists, is not predestined, but destined.[^xii-q1-origen]
+
+## Question II. What is the difference between providence, foreknowledge, predestination, purpose, etc.?
+
+### Answer
+
+### Origen, On Romans, Book 1
+
+*[Marginal note: In what foreknowledge and predestination differ.]*
+
+“For whom he did foreknow, he also predestined to be conformed to the image of the Son of God”—plainly showing that those whom God foreknew would be such as to conform themselves to Christ in sufferings, he also predestined to be conformed and like to his image and glory. Therefore God’s foreknowledge precedes, through which those are known who will have labours and virtues in themselves; and thus predestination follows. Yet again, foreknowledge will not be regarded as the cause of predestination. For what is weighed among men as each person’s merit from past deeds is judged with God from future deeds. And he is very ungodly who does not believe God in this: that what we see in the past, he sees in the future.[^xii-q2-origen]
+
+### Jerome, On Ephesians, Chapter 1
+
+*[Marginal note: The difference between predestination and purpose.]*
+
+Those who are accustomed to examine words assert that this is the difference between predestination and purpose: predestination of a thing prefigures what is to come long beforehand in the mind of him who destines it; purpose, however, is when the execution is already near, and the effect almost follows upon the thought.[^xii-q2-jerome]
+
+### Augustine, On the Spirit and the Letter, Chapter 5
+
+*[Marginal note: The stages of God’s foreknowledge.]*
+
+He foreknew that he might predestine; he predestined that he might call; he called that he might justify; he justified that he might glorify.[^xii-q2-spirit5]
+
+### Augustine, Against the Pelagians, Book 6
+
+*[Marginal note: Predestination in God is essence, not accident.]*
+
+For predestination is so called from foreseeing and anticipating, or preordaining, something future.
+
+<!-- source: BNBBAAAAcAAJ, PA112-IA1 -->
+
+And therefore God, to whom foreknowledge is not an accident but has always been, and is, essence, also predestines whatever he thus foreknows before it takes place; and he predestines it because he foreknows what sort of thing it will be. Yet he does not predestine everything which he foreknows. For he only foreknows evil things, and does not predestine them; but good things he both foreknows and predestines.[^xii-q2-hypo6]
+
+### Augustine, On the Predestination of the Saints, Chapter 10, Book 1
+
+*[Marginal note: The difference between predestination, foreknowledge, and grace.]*
+
+Now between grace and predestination there is only this difference: predestination is the preparation of grace, while grace is the gift itself. Predestination is that which cannot exist without foreknowledge; but foreknowledge can exist without predestination. For by predestination God foreknew the things which he himself was going to do; but he is able to foreknow even the things which he himself does not do.[^xii-q2-saints10]
+
+### Bernard, On the Words of the Book of Wisdom
+
+*[Marginal note: How the kingdom of God is said to be granted, promised, shown, and received.]*
+
+The kingdom of God is granted, promised, shown, and received. It is granted in predestination, promised in calling, shown in justification, and received in glorification. Hence also that saying: “Come, ye blessed of my Father, receive the kingdom of God.” For thus says the Apostle: “Whom he predestined, them he also called; and whom he called, them he also justified, them he also glorified.” In predestination there is grace; in calling, power; in justification, joy; in glorification, glory.[^xii-q2-bernard]
+
+### Fulgentius, To Monimus, Book 1
+
+*[Marginal note: God foreknew men’s wills, both good and evil, but predestined only the good.]*
+
+But God has not promised everything which he foretold, although he foretold everything which he promised; just as he did not predestine everything which he foreknew, although he foreknew everything predestined. For he foreknew men’s wills, both good and evil; but he predestined not the evil, but only the good.[^xii-q2-fulgentius-wills]
+
+### The Same
+
+*[Marginal note: Why God foretold everything predestined, yet did not promise everything predestined.]*
+
+But if anyone asks why God foretold everything predestined, yet did not promise everything predestined, we answer that a promise cannot be spoken of except when something is foretold as to be done for this purpose: that it may benefit the one to whom it is promised when it has been done. And a promise always concerns a gift, but does not always concern judgment, since the generosity of a promise always gladdens, whereas the severity of judgment sometimes saddens.[^xii-q2-fulgentius-promise]
+
+### The Same
+
+*[Marginal note: What God’s predestination is, and how it concerns the godly and the ungodly.]*
+
+Therefore in the saints the Lord will bring to completion what he freely gave so that they might be good. But what he foreknew that he would give, he predestined in the eternal disposition of his goodness. For this is God’s predestination: namely, the everlasting disposition of God’s future work. But in the wicked whom he will punish, he neither gave them their being evil nor predestined them to any unrighteousness, because he himself was not going to give them the will to act unrighteously. And because the persevering unrighteousness of an evil will ought not to remain unpunished, he predestined such persons to destruction, because for such persons he justly prepared the punishment of retribution.[^xii-q2-fulgentius-disposition]
+
+### The Same
+
+*[Marginal note: God predestines good things, and foreknows both evil and good things.]*
+
+Therefore God foreknew all men’s works, whether good or evil,
+
+<!-- source: BNBBAAAAcAAJ, PA113 -->
+
+because nothing could be hidden from him. But he predestined only the good things which he foreknew that he would do in the children of grace; whereas the future evil works of those whom he did not predestine to the kingdom, but foreknew unto destruction, he foreknew by his most mighty Godhead and ordered by his provident goodness.[^xii-q2-fulgentius-works]
+
+### The Same
+
+God’s predestination, therefore, is always unto good, pertaining either to the retribution of justice or to the bestowal of grace.[^xii-q2-fulgentius-good]
+
+## Question III. Are the secrets of predestination to be investigated too curiously?
+
+### Answer
+
+### Chrysostom, On Romans, Chapter 9
+
+*[Marginal note: The causes of things must not be demanded from God, the supreme Maker.]*
+
+God, with that infinite wisdom, who alone knows all things clearly, does not await men’s conjecture, but from his own exact and incorrupt wisdom pronounces judgment concerning all. And therefore he chooses both the publican, the thief, and the harlot; but priests and rulers of the presbyters he despised and rejected. One may plainly see this happening also among the martyrs: here many who had been utterly despised were crowned in the time of their contests; and conversely, those who were thought great among our people were overthrown and fell away. Therefore do not demand the causes of things from this Maker.[^xii-q3-chrysostom-choice]
+
+### The Same
+
+*[Marginal note: God’s judgments ought not to be reproved by us.]*
+
+Thou grantest the potter the right to make different things from the same mass of clay, and reprovest him for none of these things. Yet from God thou demandest the reasons both for punishments and for honours, not granting him that he knows who is worthy or unworthy.[^xii-q3-chrysostom-potter]
+
+### Ambrose, On the Calling of the Gentiles, Book 1, Chapter 7
+
+*[Marginal note: God’s providence is unsearchable to us.]*
+
+For no studies, no powers of intellect are permitted to investigate by what judgment and counsel God—immutably good, immutably righteous, always foreknowing, always almighty—has therefore concluded all in unbelief so that he might have mercy upon all; and yet in those ages in which he instructed Israel alone deferred enlightening innumerable ungodly peoples, and now allows that same Israel to be blinded until the fullness of the Gentiles comes in, etc.[^xii-q3-calling17]
+
+### The Same, Book 2, Chapter 8
+
+*[Marginal note: The secrets of predestination must not be searched out curiously.]*
+
+Since God wills all men to be saved, why is it that so great a multitude of infants, and so many thousands of human beings in that age, are left outside eternal life, alienated from everlasting salvation—as though they were created only for this by him who created no one in hatred: that, because they came into this world with the flesh of sin, they should fall into the bonds of an insoluble guilt, without guilt arising from their own action? What can be deeper than this? What can be more wonderful? And it is more astonishing, and more wonderful, that where action does not offend, where choice does not resist, where the same misery and a like cause of weakness are common, there is not one judgment amid so great an equality, and election adopts persons of the same kind as rejection repudiates. Nevertheless, our heart will not be troubled concerning this depth of God’s discrimination if with firm and stable faith we believe every judgment of God to be righteous, and do not seek to know what he willed to be secret, so that it cannot be investigated. As to why he judges thus, let it suffice to know who judges.[^xii-q3-calling28]
+
+<!-- source: BNBBAAAAcAAJ, PA113-IA1 -->
+
+### Ambrose, On the Calling of the Gentiles, Book [unspecified], Chapter 5
+
+*[Marginal note: No knowledge can comprehend God’s hidden will in electing and rejecting. Therefore let us reverence what is done, because it is safe not to know what is concealed.]*
+
+One portion of mankind is delivered while another perishes. And if we wish to ascribe this to the merits of their wills, so that grace may seem to have neglected the evil and chosen the good, the case of innumerable peoples stands against us, upon whom for so many ages no proclamation of heavenly doctrine shone. Nor can we say that their descendants were better, concerning whom it is written: “Therefore what the ancestors did not merit is not bestowed upon the merits of their descendants.” For equal ungodliness accused both fathers and sons, and the same blindness of ignorance plunged them all together into the same errors. But why God has not had mercy upon the former and has had mercy upon the latter—what knowledge can comprehend it? What wisdom can investigate it? The reason for this discrimination is hidden, but the discrimination itself is not hidden. We do not understand him judging, but we see him working. Why do we cavil at hidden justice, when we owe thanks to manifest mercy? Let us praise and reverence what is done, because it is safe not to know what is concealed.[^xii-q3-calling5]
+
+### Augustine
+
+*[Marginal note: The difference between Pharaoh and Nebuchadnezzar under God’s scourges.]*
+
+Nebuchadnezzar obtained fruitful repentance: did he not, after innumerable impieties, repent when scourged, and receive again the kingdom which he had lost? Pharaoh, however, became harder amid the very scourges and perished. Here let him give me an account who judges divine counsel with a heart too loftily wise: why a medicine prepared by one Physician availed for one man’s destruction and another’s salvation—unless because the good savour of Christ is to some a savour of life unto life, and to others a savour of death unto death. As to nature, both were men; as to dignity, both kings; as to their cause, both held God’s people captive; as to punishment, both were mercifully admonished by scourges. What then made their ends different, except that one, feeling God’s hand, groaned in remembrance of his own unrighteousness, while the other fought by free choice against God’s most merciful truth?[^xii-q3-nebuchadnezzar]
+
+### Augustine, On John, Tractate 26
+
+*[Marginal note: God’s judgments in predestining must not be judged by us.]*
+
+A great commendation of grace: no one comes unless drawn. Whom he draws and whom he does not draw, why he draws this man and does not draw that man—do not wish to judge, if thou dost not wish to err. Receive and understand this once for all: if thou art not drawn, pray that thou mayest be drawn.[^xii-q3-john26]
+
+### Augustine, Against the Pelagians, Book 6
+
+*[Marginal note: God’s judgments of predestination, hidden from us, are demonstrated by examples.]*
+
+We have known some, even those perfected by the labour of many years, to fall at the end of their life and perish. But we have known others, from their earliest age, to persist in every crime and damnably endure even unto decrepit age, and suddenly, salvation having been breathed into them from heaven, to be caught up into the rest of the kingdom of heaven. We have also known little children, who have no use of free choice by which we might judge their good or evil merits, to be carried in their parents’ hands to the grace of holy baptism; and while the mystery of faith was being fulfilled in one of them through the priest’s hands, sometimes the other became lifeless in the parents’ hands, deprived of the Saviour’s grace. Who is wise and understands these things, or who will be able to give an account of them?[^xii-q3-hypo-examples]
+
+<!-- source: BNBBAAAAcAAJ, PA114 -->
+
+### The Same
+
+*[Marginal note: Because of the secret of predestination, let no one despair, but humble himself before God.]*
+
+From this let no one glory, let no one despair. For the Lord alone knows who are his. But insofar as we can, let us exhort all men to good work; let us give no one cause for despair; let us pray for one another; let us humble ourselves in God’s sight, saying: “Thy will be done.” It will belong to the judgment of his power to change in us the debt of condemnation and to bestow the unowed grace of predestination.[^xii-q3-hypo-despair]
+
+### Augustine, On Free Choice, Book 2, Chapter 2
+
+*[Marginal note: Two blasphemous and ungodly opinions concerning providence.]*
+
+We should believe that the greatest part of mankind is tormented by this question for no other reason than that they do not inquire godly, being quicker to excuse than to confess their sins. For either they readily suppose that no divine providence presides over human affairs, or, when they do not dare deny that God’s providence presides over human life, they nevertheless prefer to believe by a wicked error that it is either weak, or unjust, or evil, rather than confess their own sins with supplicant piety.[^xii-q3-freechoice22]
+
+### Augustine, On the Predestination of the Saints, Book 2, Chapter 9
+
+*[Marginal note: God’s judgment is unsearchable: that this one is called, that one is not called, etc.]*
+
+Therefore, of two little children equally bound by original sin, why is this one taken and that one left? And of two ungodly persons already grown in age, why is this one called in such a way that he follows the caller, while that one either is not called, or is not called in such a way that he follows the caller? God’s judgments are unsearchable. But of two godly persons, why is it given to this one? God’s judgments are more unsearchable still.[^xii-q3-saints29]
+
+### The Same, Chapter 11
+
+*[Marginal note: The mercy by which he has mercy, and the truth by which he hardens, are unsearchable.]*
+
+Therefore unsearchable is the mercy by which he has mercy upon whom he wills, with no preceding merits of that person; and unsearchable is the truth by which he hardens whom he wills, with preceding merits indeed, but often shared with him upon whom he has mercy. Just as two twins, of whom one is taken and the other left, have different outcomes, but merits in common; yet in these, one is so delivered by God’s great goodness that the other is condemned without unrighteousness on his part. Therefore let us without doubt believe his mercy in those who are delivered, and his truth in those who are punished. And let us attempt neither to search out the unsearchable nor to investigate the uninvestigable.[^xii-q3-saints211]
+
+### Augustine, Confessions, Book 6
+
+*[Marginal note: With God the causes of all things are immutable.]*
+
+With thee are the causes of all unstable things; and the immutable origins of all mutable things remain; and the everlasting reasons of all irrational and temporal things live.[^xii-q3-confessions6]
+
+### Augustine, Against Faustus, Book 21, Chapter 3
+
+*[Marginal note: God’s judgment is hidden from us, by which he condemns the ungodly and justifies the ungodly.]*
+
+It is hidden, it is deep, it is shut off from human thought by an inaccessible secret: how God both condemns the ungodly and justifies the ungodly. For the truth of the holy Scriptures speaks both things concerning him.[^xii-q3-faustus213]
+
+
+### Augustine, On the Good of Perseverance, Chapter 7
+
+*[Marginal note: The predestination of the saints is election in Christ.]*
+
+In this matter let the Church by no means await laborious disputations, but attend to our daily prayers. She prays that unbelievers may believe; therefore God turns them to faith. She prays that believers may persevere;
+
+<!-- source: BNBBAAAAcAAJ, PA114-IA1 -->
+
+therefore God gives perseverance unto the end. God foreknew that this would take place. This is the predestination of the saints, whom he chose in Christ before the foundation of the world, that they should be holy and without blemish before him in love, predestining them unto the adoption of children through Jesus Christ unto himself, according to the good pleasure of his will, to the praise of the glory of his grace, wherein he bestowed grace upon them in his beloved Son. In him they have redemption through his blood, the forgiveness of sins, according to the riches of his grace, which abounded unto them in all wisdom and prudence, that he might show them the mystery of his will, according to his good will which he purposed in him, in the dispensation of the fullness of times, to restore all things in Christ, things in heaven and things on earth, in him; in whom also we have obtained an inheritance, being predestined according to the purpose of him who works all things. Against this trumpet of truth, so clear, what man of sober and watchful faith would admit any human voices?[^xii-q3-perseverance7]
+
+### Augustine, Sermon 7 on the Words of the Apostle
+
+*[Marginal note: The abyss and depth of predestination can be proclaimed in wonder, but cannot be demonstrated by disputation.]*
+
+But why that man and not that man is far beyond me: it is an abyss, it is the depth of the cross. I can cry out in wonder; I cannot demonstrate it by disputation. What can I cry out concerning that depth? “How great are thy works, O Lord!” The Gentiles are enlightened, the Jews are blinded. Some little children are washed by the sacrament of baptism, but other little children are left in the death of the first man. “How great are thy works, O Lord! Thy thoughts are made exceeding deep.”[^xii-q3-sermon7-depth]
+
+### The Same
+
+*[Marginal note: The depth of predestination is to be trembled at, not searched out.]*
+
+Why that man and that man, why not that man and that man—I do not wish thee to ask me. I am a man: I perceive the depth of the cross; I do not penetrate it. I tremble; I do not search it out. His judgments are unsearchable; his ways are uninvestigable.[^xii-q3-sermon7-tremble]
+
+### The Same, Sermon 11
+
+*[Marginal note: The incomprehensible depth of predestination is demonstrated by an example.]*
+
+Two little children are born: if thou askest about the debt, both belong to the mass of perdition. But why does the mother carry one to grace, while a mother sleeping suffocates the other? Wilt thou tell me? What did the one who was carried to grace merit? What did the one whom the mother suffocates in her sleep merit? Neither merited any good; but the potter has power over the clay to make from the same mass one vessel unto honour, another unto dishonour. Dost thou wish to dispute with me? Rather marvel with me, and cry out with me: “O the depth of the riches!” Let us agree in our common trembling, lest we perish in error.[^xii-q3-sermon11-infants]
+
+<!-- RESUME: PA114-IA1 bottom, LocusXII QuestionIII Augustine Sermon20, Cum pervenerimus ad speciem; continues PA115. XII outline7;Scripture16 entries;QI1/1 and QII11/10 complete;QIII first18 extracts18 margins. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -10103,3 +10371,77 @@ Since therefore consummation is to take place concerning us, or also in us, but 
 [^xi-q5-bernard-operations]: Located near the close of the same work. Musculus prints *a Christo* (“by Christ”) where the independent text has *in Christo* (“in Christ”); the source reading is retained. The separate prepositions by, through, and with Christ are therefore intentional, not normalized to a single expression.
 
 [^xi-q5-bernard-consent]: Located in the same work immediately following the threefold-operation discussion, with intervening material omitted by Musculus. Creation without us, consummation in us, and reformation with our consent are separately retained. This concludes Question V and Locus XI.
+
+
+[^xii-catena-lam]: Lamentations 3:37–38. The printed order is “good and evil,” against the KJV’s “evil and good”; the question’s wording is also adapted. The prophetic book is introduced as Jeremiah’s Lamentations. Proverbs 16:4, 16:9, 19:21, and 21:30 below were likewise checked against the local KJV; the Latin’s present “worketh,” “deliberateth,” and “thoughts” are retained.
+
+[^xii-catena-daniel]: Daniel 13:42 in the Latin numbering is Susanna 42, in the additions to Daniel. The print abbreviates Susanna’s prayer and omits “eternal”; neither the omitted word nor the rest of her prayer has been supplied.
+
+[^xii-catena-matt20]: Matthew 20:16 in the KJV contains this closing clause. The printed reference is therefore retained, not silently changed to the parallel Matthew 22:14. Matthew 11:25–26 above retains the Latin’s expression of the Father’s good pleasure.
+
+[^xii-catena-john17]: Two quotation blocks share the John 17 heading, corresponding to verses 6 and 12. Their omitted opening and closing clauses are not supplied. John 6:44 likewise stops before the resurrection promise. This is one labelled entry with two blocks.
+
+[^xii-catena-rom8]: Romans 8:29–30 stops at justification in the source, omitting the final glorification clause. The page break falls within “his Son”; the English sentence continues across the source marker without adding any text.
+
+[^xii-catena-rom9]: Romans 9:11–13 omits the intervening reference to Rebecca and quotes the elder/younger and Jacob/Esau sayings consecutively. Ephesians 1:4 and 2 Timothy 2:19 below are also excerpts, not complete verses. Their boundaries and the source’s plural “foundations” and adjective “firm” are retained.
+
+[^xii-q1-origen]: The distinction concerns *destinari* and *praedestinari*, not merely two interchangeable English words. The passage is transmitted in Origen’s Latin commentary on Romans, Book I, in the discussion of Romans 1:4; it also appears in Abelard’s *Sic et Non*. The eternal subject of the final sentence belongs to that christological context. The source’s heading includes providence although the extract itself explains destiny and foreknowledge. Precise collation of the historical intermediary remains open.
+
+[^xii-q2-origen]: The printed negative *nec … causa* is retained: foreknowledge “will not be regarded as the cause” of predestination. It must not be silently reversed to harmonize the preceding sentences. The passage is associated with the Latin *Commentary on Romans* I.5; exact intermediary collation remains open. The print reads *qui in se labores et virtutes habituri sint*, translated as persons who will have labours and virtues, rather than substituting a different reading of the clause.
+
+[^xii-q2-jerome]: Located in Jerome’s *Commentary on Ephesians*, Book I, on Ephesians 1:11, https://la.wikisource.org/wiki/Commentaria_in_Epistolam_ad_Ephesios_(Hieronymus) . The distinction between prior conception and execution near at hand is retained. The print has *cogitatione* where the independent text has *cogitationem*; this does not alter the sequence of thought and effect.
+
+[^xii-q2-spirit5]: Located in Augustine, *On the Spirit and the Letter* 5.7, https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm . The four clauses adapt Romans 8:29–30. All four purposeful constructions (“that he might”) are retained, rather than replacing them with the biblical verse.
+
+[^xii-q2-hypo6]: Located in the pseudo-Augustinian *Hypomnesticon* VI.2, https://la.wikisource.org/wiki/Hypomnesticon . The historical Augustine heading is retained. The sweeping initial formulation and subsequent qualification about evil are both printed and both retained. Musculus adds explicit “and does not predestine them” after foreknowing evil and omits an intervening Pauline quotation found in the independent text. “Accident” is the technical contrast to essence.
+
+[^xii-q2-saints10]: Located in *On the Predestination of the Saints* 10.19, https://www.augustinus.it/latino/predestinazione_santi/predestinazione_santi_libro.htm . The print joins the grace/preparation distinction to the foreknowledge discussion, omitting intervening matter. The source’s Book 1 heading is retained; the companion work on perseverance circulated as its second book.
+
+[^xii-q2-bernard]: Located among Bernard’s sermons on the words of Wisdom 10:10, in the sermon beginning “Justum deduxit Dominus per vias rectas”; compare the Latin collection https://www.mercaba.es/germania/homilias_I_de_bernardo.pdf . Exact sermon numbering remains open. Matthew 25:34 and Romans 8:30 are adapted: the source says “kingdom of God,” and compresses the final Pauline clauses. The four parallel stages, with grace, power, joy, and glory, are all retained.
+
+[^xii-q2-fulgentius-wills]: Located in Fulgentius, *To Monimus* I.24, https://la.wikisource.org/wiki/Libri_ad_Monimum . The passage distinguishes promising from foretelling and predestining from foreknowing; neither distinction has been collapsed.
+
+[^xii-q2-fulgentius-promise]: Located in *To Monimus* I.25. The two occurrences of “everything predestined” are printed and retained. The distinction between gift and judgment explains why foretelling need not amount to a beneficial promise.
+
+[^xii-q2-fulgentius-disposition]: Located in *To Monimus* I.26. The printed sentence concerning the wicked is syntactically compressed; the translation preserves both that God did not give their evil and that he will punish them. The independent text has *justae punitionis* (“just punishment”) where the print reads *iuste punitionis*; “justly prepared the punishment” follows the printed adverb.
+
+[^xii-q2-fulgentius-works]: Located in *To Monimus* I.24, earlier than the immediately preceding extract. Musculus’s order is retained. The distinction between evil works foreknown and God’s ordering of them is not replaced with predestination of the evil acts.
+
+[^xii-q2-fulgentius-good]: A separate short extract from the same work. No separate marginal note is visible beside this extract on PA113; none has been invented. This concludes Question II.
+
+[^xii-q3-chrysostom-choice]: Located in Chrysostom, *Homily 16 on Romans*, in the exposition of Romans 9, https://www.newadvent.org/fathers/210216.htm . Musculus’s heading denotes the biblical chapter, not Homily 9. The source reads “priests and rulers of the presbyters,” whereas the consulted independent English lists priests, elders, and rulers separately. The printed wording is retained. The judgments described are the historical author’s assertions.
+
+[^xii-q3-chrysostom-potter]: Located later in the same homily, on Romans 9:20–21. The independent exposition explicitly limits the potter analogy’s application; Musculus prints only this short extract. No surrounding argument has been silently imported into the translation.
+
+[^xii-q3-calling17]: *On the Calling of the Gentiles* circulated under Ambrose and Augustine and is edited under Prosper; Musculus’s attribution is retained. The Latin passage is located in the Teske–Weber edition, https://austriaca.at/0xc1aa5572_0x003e8c1d.pdf , printed page 120. The source abbreviates it and ends “etc.” It draws on Romans 11:25 and 11:32. The exact correspondence of its historical Book 1, Chapter 7 numbering remains open.
+
+[^xii-q3-calling28]: The historical Book 2, Chapter 8 reference and Ambrose attribution are retained. The exact passage’s modern subdivision remains uncollated. The distinction between inherited guilt and guilt from personal action, and the contrast of election and rejection among those in the same condition, are all retained. These are the quoted author’s theological assertions, not editorial conclusions.
+
+[^xii-q3-calling5]: The source prints *LIB.* without a visible book numeral, followed by Chapter 5. The passage is located in Book II, section 31 (older chapter XV), in the Teske–Weber edition, printed pp.109–110. After “concerning whom it is written,” Musculus omits Isaiah 9:2/Matthew 4:16 and 1 Peter 2:9–10, leaving the author’s ensuing inference to appear as the quotation. That defective join is retained and disclosed; the missing biblical text has not been silently restored. Compare https://austriaca.at/0xc1aa5572_0x003e8c1d.pdf .
+
+[^xii-q3-nebuchadnezzar]: Located in *On Predestination and Grace* 15.17, transmitted among pseudo-Augustinian writings: https://la.wikisource.org/wiki/De_praedestinatione_et_gratia . The unqualified Augustine heading is Musculus’s. The opening *meruit* is rendered “obtained”; it does not by itself settle the passage’s account of merit. The text alludes to Daniel 4, Exodus 14, and 2 Corinthians 2:15–16. The print’s *nimium alte sapienti corde* is retained as a heart “too loftily wise,” against the independent construction *consilium nimium altum* (“counsel too deep”).
+
+[^xii-q3-john26]: Located in Augustine, *Tractates on John* 26.2, https://www.augustinus.it/latino/commento_vsg/omelia_026_testo.htm . The source abbreviates the discussion of John 6:44 and retains its closing counsel to pray. The reader is not directed to infer an individual’s final status from the excerpt.
+
+[^xii-q3-hypo-examples]: Located near the close of *Hypomnesticon* VI, https://la.wikisource.org/wiki/Hypomnesticon . The source retains all three examples: late falling, late conversion, and infants brought to baptism. The historical claim about the infant deprived of sacramental grace is translated as stated, without an added account of the child’s ultimate state.
+
+[^xii-q3-hypo-despair]: Located in the same work after the preceding examples. The allusions to 2 Timothy 2:19 and Matthew 6:10 are retained. *Debitum damnationis* is the “debt of condemnation,” contrasted with *indebitam* grace, which is not owed.
+
+[^xii-q3-freechoice22]: Located in Augustine, *On Free Choice* III.2.5, against Musculus’s printed Book 2: https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm . The source abridges the first opinion’s elaboration, then joins the second. Its introductory “we should believe” follows the print’s plural *crediderimus*, rather than the independent singular *crediderim*.
+
+[^xii-q3-saints29]: Located in *On the Gift of Perseverance* 9.21, circulated as the second book of *On the Predestination of the Saints*: https://www.augustinus.it/latino/dono_perseveranza/dono_perseveranza_libro.htm . Musculus’s final question is incomplete: after “why is it given to this one” he omits “perseverance unto the end, and not given to that one.” The incomplete question is retained with this disclosure, rather than silently supplying its object and contrast.
+
+[^xii-q3-saints211]: Located in *On the Gift of Perseverance* 11.25 at the preceding link. The Latin spelling *investigabilis* is used here in the negative sense demanded by the passage’s closing prohibition of investigation, and is rendered “unsearchable”; the independent Latin uses the same form. The parallel terms mercy/truth and the difference of outcomes despite shared merits are retained.
+
+[^xii-q3-confessions6]: Located in *Confessions* I.6.9, not Book VI: https://www.augustinus.it/latino/confessioni/conf_01_libro.htm . Musculus prints *sunt* (“are”) against *stant* (“stand”) in the independent text. Both the printed heading and this wording are retained; the technical *rationes* is rendered “reasons.”
+
+[^xii-q3-faustus213]: Located in *Against Faustus* XXI.3, https://la.wikisource.org/wiki/Contra_Faustum_Manichaeum_(ed._Migne) . Both condemnation and justification of the ungodly are explicit and are retained, together with the threefold description of the hidden judgment.
+
+
+[^xii-q3-perseverance7]: Located in *On the Gift of Perseverance* 7.15, https://www.augustinus.it/latino/dono_perseveranza/dono_perseveranza_libro.htm . The historical title *On the Good of Perseverance* is retained. Musculus prints *nostras* (“our”) prayers against the independent *suas* (“her own”). The ensuing Ephesians 1:4–11 quotation is adapted into third-person forms before returning to “we”; all the source’s pronoun changes are retained. The quotation ends before “after the counsel of his own will.” The complete passage was compared with the local KJV without replacing the source’s wording or supplying absent clauses.
+
+[^xii-q3-sermon7-depth]: Located in Augustine, *Sermon* 165.5, https://www.augustinus.it/latino/discorsi/discorso_215_testo.htm , against the historical Sermon 7 numbering. Psalm 91:6 in Latin numbering corresponds to KJV Psalm 92:5. The repeated exclamation and the phrase “depth of the cross” are retained; neither is an OCR error.
+
+[^xii-q3-sermon7-tremble]: Located in *Sermon* 165.7 at the preceding link. Musculus gives it as a separate extract despite its relation to the preceding passage. The repeated demonstratives and all four first-person verbs are retained. The closing words echo Romans 11:33.
+
+[^xii-q3-sermon11-infants]: Located in Augustine, *Sermon* 26.13, https://www.augustinus.it/latino/discorsi/discorso_034_testo.htm , against the printed Sermon 11. The source reads *ambo tenent massam perditionis*, a reading also attested in the independent tradition, while another text has *ambo tenet massa perditionis*. “Both belong to the mass of perdition” conveys the former without silently replacing its grammar. Musculus abbreviates the exclamations at the close. The account of accidental suffocation, the questions concerning merit, and the clay/vessel comparison are all retained.
