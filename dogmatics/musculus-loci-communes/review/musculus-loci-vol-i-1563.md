@@ -7138,7 +7138,185 @@ God created every sentient creature armed and fortified: some by swiftness of fo
 
 When man lives according to man, not according to God, he is like the devil. When man lives according to truth, he does not live according to himself but according to God. For it is God who said: “I am the truth.” But when he lives according to himself—that is, according to man, not according to God—he certainly lives according to a lie. Man was made upright so that he might live not according to himself but according to him by whom he was made; that is, so that he might do God’s will rather than his own. But not to live in the way in which he was made to live: this is a lie.[^x-q2-augustine]
 
-<!-- RESUME: PA96-IA1 lower, LocusX QuestionIII heading and Lactantius On the Origin of Error Book2 Chapter11, Ita rebus omnibus; continues PA97. LocusX outline6 Scripture35 entries7 pointers QI4/4 QII3/3 complete. Basil gap PA70-IA1/PA71 unresolved. -->
+
+## Question III. What is man’s creation like, and how far does he excel all other creatures?
+
+### Answer
+
+### Lactantius, On the Origin of Error, Book 2, Chapter 11
+
+<!-- source: BNBBAAAAcAAJ, PA96-IA1 lower -->
+
+*[Marginal note: Man’s creation in the image of God, observed even by the Gentiles.]*
+
+Thus, when all things had been arranged in a wonderful ordering, he determined to procure for himself an eternal kingdom and to bring forth innumerable souls to whom he might give immortality. Then he himself made for himself a sentient and intelligent likeness, that is,
+
+<!-- source: BNBBAAAAcAAJ, PA97 -->
+
+according to the form of his own image, than which nothing can be more perfect. He fashioned man from the clay of the earth, whence he was called *homo*, because he was made from *humus*. Finally, Plato says that the human form is “godlike,” and so does the Sibyl, who says:
+
+| Man is my image, possessing right reason.
+
+That is:
+
+| Man is my image, possessing right reason.[^x-q3-lactantius-image]
+
+### The Same
+
+*[Marginal note: The poets’ fables concerning man’s creation.]*
+
+Concerning this fashioning of man, the poets also handed down an account no different in substance, although corrupted; for they said that man was made from clay by Prometheus. The thing itself did not deceive them, but the name of the craftsman did. For they had touched none of the writings of truth. Rather, the things handed down by the prophets’ prediction and contained in God’s sanctuary they gathered from fables and obscure report, and, corrupted as truth commonly is when scattered among the multitude in various accounts, they incorporated them into their poems. And this they did foolishly indeed, in attributing so wonderful and so divine a workmanship to a man. For what need was there for man to be fashioned from clay, when he could have been begotten in the same manner in which Prometheus himself was born from Iapetus? If Prometheus was a man, he could beget a man, but could not make one. His punishment on Mount Caucasus, moreover, shows that he was not one of the gods.[^x-q3-prometheus]
+
+### Basil, Hexaemeron, Homily 10
+
+*[Marginal note: Man is created not by a command, as other things are, but with the preceding counsel of the Trinity.]*
+
+“Let us make man.” Learn thoroughly the things made in the beginning, and from them learn yourself. This expression has not yet been written concerning any other work. Light was made, and the command is simple: God said, “Let there be light, heaven.” And heaven was made without counsel, and the luminaries; and no counsel is previously introduced concerning the luminaries. The sea and the immense ocean were brought into being by a command; all the kinds of fishes were made at an order. As for wild beasts, cattle, and birds, he spoke and they were made. Here man does not yet exist, and counsel is taken concerning man. He did not say, as concerning other things, “Let man be.” Learn thoroughly your own dignity. He did not cast forth your generation by a command, but counsel is taken in God as to how this excellent living creature is to be brought into life. “Let us make man”: the wise one deliberates; the Craftsman considers.[^x-q3-basil10]
+
+### Ambrose, On Psalm 118, Sermon 10
+
+*[Marginal note: That man is God’s most excellent creature is apparent from man’s very form.]*
+
+Therefore, although the substance of our body is from clay, although we are clothed in flesh and the body is interwoven with bones and sinews, nevertheless no one will doubt that we are a most precious work of God. For if anyone wishes to consider the very structure of the human body, he will be able to judge nothing among these things more precious. Man is lofty in stature, comely in countenance, pleasing in his hair, not bent down toward his belly after the manner of the other animals, but upright by the very law of nature, looking toward heaven with a free gaze, not pressed toward the earth by any servitude of a captive neck, but as one conscious of his own liberty and an ample witness to his Maker.[^x-q3-ambrose-form]
+
+### The Same
+
+Finally, after God had made heaven, earth, and seas, after all creeping things, birds, and living creatures, he afterward made man,
+
+<!-- source: BNBBAAAAcAAJ, PA97-IA1 -->
+
+*[Marginal note: How man’s creation differs from the creation of the other creatures.]*
+
+whom he would set above the living creatures. Concerning him the heavenly declaration was not without cause repeated: “Let us make man in our image and likeness.” Of the other things he spoke, and they were made; he commanded, and they were created. For man to be made, a certain special exhortation of God is added, so that in this gift of creation the operation of God is signified as though he were laboring.[^x-q3-ambrose-counsel]
+
+### The Same
+
+*[Marginal note: Man’s nobility and excellence.]*
+
+Learn, O man, wherein you are great and precious. The earth shows you to be lowly, but virtue makes you glorious, faith rare, and the image precious. Is anything so precious as the image of God? This ought first to pour faith into you, so that a certain likeness of your Maker may shine forth in your heart, lest he who examines your mind fail to recognize its Maker.[^x-q3-ambrose-image]
+
+### The Same
+
+*[Marginal note: Whether man’s creation is more excellent even than that of angels.]*
+
+In man’s formation, that which sufficed for the whole world to be made seems not to suffice. One hand established heaven, as it is written; and both hands of God fashioned man, as we read. Heaven was not made in the likeness; man was made in the likeness. Angels, indeed, were made for ministry; man, in the image. Granted that angels also were made in the image, Scripture nevertheless has said concerning man that he is in the image. For we have something that perhaps the angels do not have. For where sin abounded, grace did much more abound. For us Christ was born of a virgin. For we read: “Unto us a child is born, unto us a son is given.” For us he assumed flesh—or rather, he assumed us in that flesh, when he placed the Son of Man on God’s throne. I do not read of angels on God’s throne except standing, except offering service. I do not read of angels, but of men, buried with Christ and raised up in Christ.[^x-q3-ambrose-angels]
+
+### Augustine, On John, Tractate 18
+
+*[Marginal note: The life of men is midway between the life of angels and that of beasts.]*
+
+One life is earthly, another heavenly; one is the life of beasts, another of men, another of angels. The life of beasts seethes with earthly pleasures; it seeks earthly things alone, and is bent down and prostrate upon them. The life of angels seeks heavenly things alone. The life of men is midway between that of angels and that of beasts. If man lives according to the flesh, he is compared to beasts. If he lives according to the spirit, he is joined to angels. When you live according to the spirit, inquire even in that angelic life whether you are little or great. For if you are still little, the angels say to you: “Grow; we eat bread; be nourished with milk, with the milk of faith, so that you may come to the food of hope.”[^x-q3-augustine18]
+
+### Augustine, On Salutary Instructions, Chapter 3
+
+*[Marginal note: From the excellence and dignity of the human condition, how much we owe to God.]*
+
+From the first honor of your creation understand how much you owe to your Creator, since the eternal Creator immediately bestowed upon you in your creation so great a privilege of dignity, so that you might love him the more ardently, the more wonderfully you understood yourself to have been created by him. Nor is it only that you were so excellently created by the Creator through the counsel of the Holy Trinity, but also that the Creator of all things himself created you in his own image and likeness—a thing he granted to no other creature, but to man
+
+<!-- source: BNBBAAAAcAAJ, PA98 -->
+
+alone. And this is the image of the unity and Trinity of almighty God that your soul has within itself: first, that according to God’s gift you live and possess understanding; second, that you were created in the image of your Creator; third, although you are called one man, nevertheless you have three dignities granted by the Father, Son, and Holy Spirit, namely, understanding, will, and memory. In these three our inner man wonderfully bears within his own nature the image of our Creator.[^x-q3-salutary]
+
+
+## Question IIII. How great is the vanity of this life?
+
+### Answer
+
+### Origen, On Psalm 38, Homily 2
+
+<!-- source: BNBBAAAAcAAJ, PA98 -->
+
+*[Marginal note: In this life of vanity man knows only in part.]*
+
+For all the things that belong to men in this life are vain, even if Moses is in this life. For he too knows in part and prophesies in part, and sees through a mirror in an enigma; he knows shadows and is taught figures, and does not yet see the truth. Therefore he is indeed living, but his life is vanity.[^x-q4-origen38]
+
+### The Same
+
+*[Marginal note: The vanity of this life is to be despised, and future blessedness sought.]*
+
+If, therefore, you have understood what it is to live in the flesh, even if someone is Moses, or whoever he may be, this life is burdensome to him. For one who is surrounded by a mortal and earthly body is not released from corruption. See, therefore, that every living man is altogether vanity. Let us despise this vain life and hasten toward the holy life, blessed and true; let us strive toward it in soul and mind, with all vanity dispelled, and let us not call sweet this light that we now enjoy. For those say this who are ignorant of the sweetness of the true light, who have not even perceived any first signs of the true radiance, and who do not know that an angelic life is to be hoped for by the soul when it has escaped from the vanity of this life.[^x-q4-origen-life]
+
+### Origen, On Various Subjects, Homily 4
+
+*[Marginal note: The things that are in use in this life are all perishable and fleeting.]*
+
+Nothing on earth is firm, nothing stable, nothing safe. All things are weak, all perishable, all temporal; and transitory life passes away. Youth grows old, honor is taken away, riches flee like some fugitive. Turning aside, they pass from one to another, feigning love in the manner of a harlot and keeping faith with no one. Therefore lay not up for yourselves treasures upon earth, where nothing is faithful, where there are enmities for money’s sake, where there are jealousy and wrath for the sake of desires, where a brother envies when he sees another richer, and one seeks to circumvent another through jealousy; where he who has and possesses treasures still gapes for more and heaps up for plunder, while the poor man endures want even unto death.[^x-q4-origen-various]
+
+
+### Lactantius, On True Worship, Book 6, Chapter 3
+
+*[Marginal note: Man’s life is likened to the letter Y.]*
+
+They say that the course of human life resembles Y, because each man, as soon as he has reached the beginning of youth and come to that place where the road divides into two branches, stands wavering and does not know to which side he should rather turn. If he finds a guide who directs him as he wavers toward better things, they maintain that he will pass an honorable and abundant life. But if he does not find a teacher of wickedness, he enters the left-hand road, which falsely presents the appearance of the better one, and will live amid every misery and disgrace.[^x-q4-lactantius-y]
+
+<!-- source: BNBBAAAAcAAJ, PA98-IA1 -->
+
+### Cyprian, In the Prologue On the Nativity of the Lord
+
+*[Marginal note: Why man strives toward what is forbidden: an insoluble question.]*
+
+This question seems insoluble: why rational man strives toward things denied and forbidden, and always delights in unlawful things. It is altogether vain and difficult to become good; it is easy and natural to incline toward evil. Without a teacher, without an example, we are imbued and instructed in this teaching immediately from the years of puberty.[^x-q4-cyprian-prologue]
+
+### Chrysostom, On Genesis, Homily 30
+
+*[Marginal note: After the fall, man desires loftier and greater things above himself and loses even what has been granted him.]*
+
+See how the human race cannot remain within its own limits, but, desiring more, seeks greater things above itself. And this is what especially destroys the human race: it will not acknowledge the measure of its own nature, but always desires greater things and conceives wishes for things that are above its own dignity.[^x-q4-chrysostom30]
+
+### Ambrose, On Luke, Book 4, Chapter 4
+
+*[Marginal note: All things of this life are so perishable and momentary that they flee even before they have arrived.]*
+
+Well are worldly and earthly things shown in a moment of time. For this indicates not so much the swiftness of the sight as it expresses the frailty of perishable power. In a moment all those things pass away, and often worldly honor has departed before it has arrived. For what belonging to the world can be lasting, when the ages themselves are not lasting? Here we are taught to despise the blasts of empty ambition, because every worldly dignity is subject to diabolical power, frail in its use and empty in its fruit.[^x-q4-ambrose-luke]
+
+### Ambrose, On the Institution of a Virgin, 2
+
+*[Marginal note: Two men: the old and the new.]*
+
+For there are two men, the old and the new. The old man is subject to sin and worn out, frayed and torn like an old garment; him we fasten to the cross in baptism. The old man is fastened there so that he may die to sin, so that the new man may rise again, who is renewed through grace.[^x-q4-ambrose-virgin]
+
+### Ambrose, On Psalm 118
+
+*[Marginal note: This life is a shadow of life.]*
+
+Therefore this life in the body is a shadow and image of life, not its truth. Indeed, man walks in an image, and we stand in the region of the shadow of death.[^x-q4-ambrose-psalm]
+
+### Ambrose, On the Complaint, Chapter 3
+
+*[Marginal note: The vanity of human life.]*
+
+How miserable is man’s condition! Like a hired servant, it labors for others, is itself in want, and cannot sustain itself except by another’s mercy. Daily, amid dread and fear, it endures grievous servitude; and, lest it be apprehended by the Lord, wandering and fugitive it thinks it can lurk beneath some shadow of this world.[^x-q4-ambrose-complaint]
+
+
+### Augustine, On the Merits of Sins, Book 1, Chapter 36
+
+*[Marginal note: Whether, before the fall, men would have been born as infants and in such infirmity.]*
+
+For the question arises whether, if those first men had not sinned, they would have had children such as could use neither tongue, nor hands, nor feet. Perhaps it was necessary that they should be born small because of the capacity of the womb. Yet, although a rib is a small part of the body, God did not on that account make a little wife for the man, whom he built into a woman. Hence the Creator’s omnipotence could also have made her children full-grown immediately upon their birth.
+
+<!-- source: BNBBAAAAcAAJ, PA99 -->
+
+And, to pass over this, he certainly could have granted what he has granted even to many beasts. Their young, although small and not advancing in mind as their bodies increase, since they have no rational soul, nevertheless run about even when very tiny and recognize their mothers. Nor are they brought to suck the teats by another’s care and assistance, but they themselves discover them with wonderful ease, although placed in a hidden part of their mothers’ bodies. By contrast, a newborn human being has neither feet fit for walking nor hands capable even of scratching; and unless the nipple is put between their motionless lips by the care of the one who nurses them, they do not perceive where the breasts are. Even with the breasts lying beside them, they are more able to weep in hunger than to suck.[^x-q4-augustine-merits]
+
+### Gregory Nazianzen, Apology
+
+*[Marginal note: How great is the vanity of this life.]*
+
+Such is our life, O brethren, and especially that of those who live for temporal things. Such is this game upon earth: those who do not exist are born, and those who have been born depart. We are a dream, in no wise lasting; an apparition that cannot be grasped; the flight of a bird passing by; a ship leaving no track in the sea; ashes, vapor, morning dew; a flower flourishing in its season and withering in its season. Man’s days are as grass, and he himself flourishes like a flower of the field.[^x-q4-gregory-apology]
+
+### Gregory Nazianzen, Oration
+
+*[Marginal note: It is great madness, because of this life’s inconstancy, not to seek eternal goods.]*
+
+Shall we never return to our senses, even late? Shall we never cast off folly, not to say faintheartedness? Shall we never consider human affairs? Shall we never order our own affairs better because of the calamities of others? For nothing in human affairs is stable by nature, nothing full, nothing sufficient, nothing that remains the same. Rather, a certain circle turns our affairs about, bringing one change after another in different ways, often in a single day, sometimes even in an hour. One should sooner trust unstable winds, the tracks of a ship running through the sea, the deceptive dreams of night whose charm quickly vanishes, and the things that children fashion in the sand at play, than human prosperity. Therefore those act prudently who put no confidence in present things, but lay up treasure for themselves for the future, and, because of the instability and unevenness of human prosperity, love goodness, which shall never fall.[^x-q4-gregory-oration]
+
+### Gregory Nazianzen, Metaphrase on Ecclesiastes, Chapter 3
+
+*[Marginal note: How great are the vanity and change of this life.]*
+
+The present time is filled with contrary events of every kind. Things that are now born die a little later; things planted are afterward uprooted; things now healed are afterward destroyed. Those who now weep laugh at another time; dances follow mourning. Now earthly things are heaped up, afterward thrown away. He who now rages with desire for a woman pursues her with hatred a little later; and what someone now seeks eagerly he afterward loses. He who now kills is afterward killed; he who now speaks is afterward silent; he who now loves afterward hates. Human affairs are at one time occupied with war, at another retain peace; and things that now seem best suddenly fall into manifest evils.[^x-q4-gregory-metaphrase]
+
+<!-- RESUME: PA99 bottom, LocusX QuestionIIII Augustine On John Tractate7, Laetitia seculi vanitas; continues PA99-IA1. QIII complete9/9; QIIII first14/14. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -8609,3 +8787,39 @@ When man lives according to man, not according to God, he is like the devil. Whe
 [^x-q2-lactantius]: Located in Lactantius, *Divine Institutes* VI.10. *Humanitas* is rendered “humanity,” meaning humane regard for fellow human beings; *parricida* is rendered as a murderer of his own kin in light of the following shared-descent argument. The consequential qualification “even a guilty one” is retained.
 [^x-q2-chrysostom]: Musculus supplies no title or homily number. The precise work and authenticity remain unestablished. In “stronger in himself,” the final reflexive refers to God as the strength of the otherwise unarmed human being; the source’s contrast between natural weakness and dependence upon God is preserved.
 [^x-q2-augustine]: Independently located in Augustine, *City of God* 14.4. The quotation is from John 14:6. This extract is retained in Question II, where Musculus places it, although it concerns the right ordering of human life rather than bodily nakedness directly.
+
+[^x-q3-lactantius-image]: Located in Lactantius, *Divine Institutes* II.11. Musculus retains the ancient etymological association of *homo* (“man”) with *humus* (“earth”); the Latin words are kept to make the wordplay visible. The printed Greek adjective describes the human form as “godlike.” The Sibylline line appears first in Greek and then in Latin translation; both occurrences are translated and retained, not collapsed into one. The Greek line begins *Εἰκὼν ἔστ᾽ ἄνθρωπος ἐμή* and ends *λόγον ὀρθὸν ἔχουσα*. The ultimate Platonic and Sibylline textual locations remain unestablished here.
+[^x-q3-prometheus]: This continues Lactantius, *Divine Institutes* II.11, as a separately headed extract. His explanation of pagan tradition and the argument from Prometheus’s parentage and punishment are reported as his claims, not independently established historical facts. The repeated contrast between begetting and making is retained.
+[^x-q3-basil10]: The historical heading *Homily 10, Hexaemeron* is retained; the exact Latin witness and the attribution of this continuation of the Hexaemeron remain to be established. Musculus prints *Fiat lux, coelum*, literally “Let there be light, heaven,” before speaking again of heaven’s creation. That awkward addition is retained rather than silently suppressed. The contrast between command and deliberation is the excerpt’s argument, not additional wording from Genesis.
+[^x-q3-ambrose-form]: The series is located in Ambrose, *Exposition of Psalm 118*, sermon 10 (Psalm 119 in KJV numbering). The detailed bodily description and its ancient posture comparison are retained without modernization. The historical numbering and heading are preserved.
+[^x-q3-ambrose-counsel]: The source’s “as though he were laboring” is an explicit comparison; it has not been turned into an unqualified statement that God experiences fatigue. The separate heading and marginal note, which follows the page break, are both retained.
+[^x-q3-ambrose-image]: The compact sequence “virtue … glorious, faith … rare, image … precious” follows Musculus’s *virtus … gloriosum, fides rarum, imago preciosum*. “Rare” has not been silently changed to an unrelated commendation.
+[^x-q3-ambrose-angels]: Compare the independent Latin in Ambrose’s tenth exposition of Psalm 118. The qualifications “granted that angels also” and “perhaps” are present in the source and retained. Allusions include Romans 5:20, Isaiah 9:6, and the burial/resurrection language of Romans 6:4 and Colossians 2:12. The one-hand/two-hands comparison evokes Isaiah 48:13 and Psalm 119:73; it is not presented as a single continuous biblical quotation.
+[^x-q3-augustine18]: Located in Augustine, *Tractates on John* 18. The source prints *cibum spei*, “food of hope,” while the independent Latin text of Tractate 18.7 reads *cibum speciei*, “food of sight,” reflecting the faith/sight contrast. The scan confirms *spei*; it is retained and disclosed rather than silently replaced. Exact collation of Musculus’s Latin intermediary remains open.
+[^x-q3-salutary]: *De salutaribus documentis* circulates under Augustine’s name but is catalogued as Paulinus of Aquileia’s *Liber exhortationis* (for example, Durham Cosin V.i.7 and Vatican Pal. lat. 222). Musculus’s attribution and chapter 3 are retained, with this qualification. A close parallel to the opening also occurs in Ivo of Chartres, *Decretum* XVII. Exact collation of the whole extract with Paulinus’s text remains open. The three numbered considerations and the subsequent three faculties are distinct enumerations and are all retained.
+
+[^x-q4-origen38]: The heading follows the Latin/Greek Psalm numbering: Psalm 38 corresponds to Psalm 39 in the KJV. The language of knowing and prophesying in part and seeing in a mirror recalls 1 Corinthians 13:9, 12. The historical homily division and full Latin wording have not yet been independently collated; the source’s emphatic application even to Moses is retained.
+[^x-q4-origen-life]: This is separately headed *Ibidem* and has its own marginal note. It continues the theme of Psalm 39:5 in KJV numbering. The exhortation and its light imagery are translated as printed; they are not abridged into a general statement about mortality.
+[^x-q4-origen-various]: Musculus gives the vague title *In varios*, homily 4. The exact work and authenticity remain unestablished. The injunction evokes Matthew 6:19; the subsequent language about envy, riches, plunder, and the poor is part of the attributed homily. The phrase *accumulat ad rapinam* is retained as “heaps up for plunder,” without silently resolving whether the plunder is inflicted by or upon the accumulator.
+
+[^x-q4-lactantius-y]: Located in Lactantius, *Divine Institutes* VI.3. The scan prints *doctorem fragilitatis*, literally “a teacher of frailty/wickedness,” where the independent translation has “a teacher of temperance.” The printed reading produces an incongruous negative condition and has been retained, not silently corrected. Musculus also omits explanatory clauses present in the fuller passage. The two-branch road quotation is embedded in prose in this witness.
+
+[^x-q4-cyprian-prologue]: The heading attributes this prologue to Cyprian; the precise authorship and edition remain unestablished. The scan reads *Omnino vanum est & difficile fieri bonum*; the unexpected *vanum*, “vain,” is retained. No conjectural replacement has been supplied.
+
+[^x-q4-chrysostom30]: Printed heading: *In Genes. Home. 30*. The numbered homily and precise Latin intermediary remain to be independently collated; the marginal reference to the fall has been retained in full.
+
+[^x-q4-ambrose-luke]: The opening concerns the temptation narrative, Luke 4:5, especially “in a moment of time.” The source’s separate *Book 4, Chapter 4* designation is retained; exact subdivision in an independent edition remains open. The universal wording concerning worldly dignity is the quoted source’s own claim.
+
+[^x-q4-ambrose-virgin]: Printed heading: *Lib. de institu. virgini. 2*. The numeral is retained without assigning an unprinted “book” or “chapter” designation. The old/new man and crucifixion language recalls Romans 6:6 and Ephesians 4:22–24; precise patristic subdivision remains open.
+
+[^x-q4-ambrose-psalm]: The heading assigns Psalm 118 (KJV 119), while the embedded “man walks in an image” echoes Psalm 38:7 Vulgate (KJV 39:6, “every man walketh in a vain shew”). The shadow-of-death wording recalls Isaiah 9:2. The cited commentary and its internal biblical quotations are not conflated.
+
+[^x-q4-ambrose-complaint]: The opening is independently located in Ambrose, *De interpellatione Job et David*, Book I, in the chapter on man’s miserable condition. The printed abbreviated title and chapter 3 are retained. The Latin feminine adjectives refer grammatically to *conditio*, “condition”; they do not introduce a separate female subject.
+
+[^x-q4-augustine-merits]: Located in Augustine, *On the Merits and Forgiveness of Sins* I.68–69 (the independent translation’s chapter divisions XXXVII–XXXVIII). Musculus prints Chapter 36. The excerpt begins within the argument and stops before the following doctrinal explanation; no absent material has been inserted. The comparison with newborn animals and every qualification are retained.
+
+[^x-q4-gregory-apology]: Despite the printed heading *Apolog.*, this passage is located in Gregory Nazianzen’s Oration 7.19, the funeral oration for Caesarius. The ending echoes Psalm 102:15 Vulgate / KJV 103:15. The source’s *cinis*, “ashes,” is retained; it is not silently replaced by the independent translation’s “dust.”
+
+[^x-q4-gregory-oration]: Located by its distinctive sequence of winds, ship’s wake, dreams, and children’s sand figures in Gregory Nazianzen, Oration 14, *On Love for the Poor*, section 18. Musculus gives no oration number. The exact Latin intermediary and the rendering of faintheartedness remain to be collated.
+
+[^x-q4-gregory-metaphrase]: The printed heading attributes the passage to Gregory Nazianzen. It corresponds to the opening of Chapter 3 of the *Metaphrase of Ecclesiastes* transmitted and published under Gregory Thaumaturgus. The heading is preserved, with this attribution discrepancy disclosed. Musculus’s excerpt is shorter than the independent full paraphrase; the additional clauses there are not supplied here. In particular, the printed sequence “healed … destroyed” is retained without importing the independent version’s separate healing/killing and building/demolition pairs.

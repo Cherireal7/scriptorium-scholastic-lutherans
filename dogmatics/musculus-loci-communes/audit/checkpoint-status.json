@@ -1,18 +1,18 @@
 {
-  "master_sha256": "b9479169607b1919474e234819bae29f89b577a299eb0ce0a77fc99bd89f19e6",
-  "word_count_including_notes_and_anchors": 157490,
-  "footnote_definitions": 748,
+  "master_sha256": "779a46739d4f6f25fa45cfdde1db498ad44ea98664e2ba92722a548c782a218f",
+  "word_count_including_notes_and_anchors": 161832,
+  "footnote_definitions": 771,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 106,
+  "body_verse_lines": 108,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA96-IA1 lower, LocusX QuestionIII heading and Lactantius On the Origin of Error Book2 Chapter11, Ita rebus omnibus; continues PA97. LocusX outline6 Scripture35 entries7 pointers QI4/4 QII3/3 complete. Basil gap PA70-IA1/PA71 unresolved."
+    "PA99 bottom, LocusX QuestionIIII Augustine On John Tractate7, Laetitia seculi vanitas; continues PA99-IA1. QIII complete9/9; QIIII first14/14. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

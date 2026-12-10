@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **ce44db5**, 2026-12-10; eight accumulated commits covering T75–T96 pushed together and remote master verified. Translation reaches LocusX QuestionII end, PA96-IA1.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. LocusX outline6, Scripture35 entries7 pointers, QI4/4 and QII3/3 complete. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA96-IA1 lower, LocusX QuestionIII heading and Lactantius On the Origin of Error Book2 Chapter11, Ita rebus omnibus; continues PA97.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–IX through PA95 upper. LocusIX: outline7; Scripture7; QI10/10; QII16/16 plus Luther supplement5 argument/reply pairs1 margin; QIII5/5; QIIII7/7; QV3/3; QVI16/16; QVII4/4. Total61 patristic extracts61 margins plus Luther supplement. LocusX outline6, Scripture35 entries7 pointers, QI4/4, QII3/3 and QIII9/9 complete; QIIII first14 extracts14 margins translated. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA99 bottom, LocusX QuestionIIII, Augustine On John Tractate7, Laetitia seculi vanitas; continues PA99-IA1.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -445,3 +445,11 @@ Translated LocusX six-item outline;35-entry Scripture catena including seven ref
 ### Bulk-push verification — 2026-12-10
 
 Eight accumulated translation commits T75–T96 pushed together through ce44db5. `git ls-remote origin refs/heads/master` matched local HEAD ce44db5ceb2870a3111962202250cad087a67f51. Earlier statements that this batch was local are historical. No finished PDF/DOCX or full-volume audit claim.
+
+### T97–T99 — 2026-12-10
+
+Completed LocusX QIII9 extracts9 margins, including Greek and repeated Latin Sibyl verses; began QIIII first10 extracts10 margins through Ambrose Complaint. Enlarged scans PA96-IA1–PA98-IA1 compared with OCR. AugustineJohn18.7 independent Latin speciei conflicts with printed spei; retained and disclosed. De salutaribus documentis catalogued under Paulinus of Aquileia; exact passage collation open. LactantiusVI3 fragilitatis conflicts with temperance in independent translation; printed reading retained. Cyprian vanum retained; Basil and historical homily subdivisions remain open. Resume PA98-IA1 lower, LocusX QuestionIIII, Augustine On the Merits of Sins Book1 Chapter36, Movet enim; continues PA99. Coverage203 earlier identifiers plus part of204 out of554, about36.6% of source sequence;350 later identifiers plus remainder ofPA98-IA1. Not word-weighted completion or final verification. T97–T99 saved locally for next bulk push.
+
+### T100 — 2026-12-10
+
+Four further QIIII extracts and four margins, through Gregory Metaphrase on PA99 (14/14 so far). PA98-IA1/PA99 scans compared with OCR; PA99 raw OCR substantially defective, translated from enlarged scan. AugustineMerits located I68–69 against printed36; Gregory Apolog passage located Oration7.19; other Oration14.18 located. Metaphrase3 independently published under Gregory Thaumaturgus versus printed Nazianzen; attribution discrepancy disclosed, omitted clauses not imported. Resume PA99 bottom AugustineJohnTractate7 Laetitia seculi vanitas. Coverage204 earlier identifiers plus part of205 of554, about36.9% of source sequence;349 later identifiers plus remainder ofPA99. T97–T100 local for next bulk push.
