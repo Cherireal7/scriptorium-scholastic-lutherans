@@ -8,7 +8,7 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **936074c**, 2026-12-10; accumulated T123–T133 translation commits pushed together. Remote master verified as 936074c524a42e932d6d3b5785193ed6c3ef3aaa.
+- Latest verified translation bulk push: **a1b062f**, 2026-12-10; accumulated T134–T149 translation commits pushed together. Remote master verified as a1b062f0131ec13302d8a268bd88f2b1b3d2d4bf.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: preliminary matter and Loci I–XII translated. XII complete: outline7 and Scripture16 labels; QI1/1,QII11/10,QIII19/19,QIIII15/15,QV13/12,QVI16/15,QVII17/16 (92 extracts88 margins). XIII Original Sin: outline8 and Scripture25 labels3 reference-only pointers complete; QI6/6,QII16/15,QIII13/13 complete. T143–T149 add42 extracts40 margins plus the outline and Scripture catena. All repetitions and six additional verse lines retained.
 - **Exact next untranslated point: PA125-IA1 top, LocusXIII QuestionIIII, Tertullian On the Dress of Women, In doloribus et anxietatibus.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
@@ -526,3 +526,7 @@ Three complete extracts and three margins added on PA120-IA1;QVII10/10. Enlarged
 ### T143–T149 — 2026-12-10
 
 Added42 complete extracts40 marginal notes and6 verse lines, completing XII Predestination and XIII OriginalSin QuestionsI–III, plus XIII eight-question outline and25 labelled Scripture entries (3 reference-only pointers; repeated Esdras versions retained). Enlarged scans and raw OCR compared throughPA125. PrintedPA125 repeats folio124; identifier and physical text sequence distinguished. AuditP212–P218 records independent locations and unresolved references. Consequential print variants retained: Ambrose missing negative; Fulgentius disordered things; Julian defective reason phrase; Augustine venerata rather than venenata; Hypomnesticon ultima/alerentur and broken death phrase. Greek Sibyl firstline uncertain and flagged. ResumePA125-IA1 top QIIII Tertullian In doloribus et anxietatibus. Coverage259/554 source identifiers preceding resume (46.8%);295 identifiers remain, plus earlier unresolved Basil gap. This is not word-weighted or physical-page completion. T134–T149 prepared for bulk push. No finished PDF/DOCX.
+
+### Bulk-push verification — T134–T149
+
+Accumulated commits6346eb1,428e855,a1b062f pushed together. Remote master SHA verified as a1b062f0131ec13302d8a268bd88f2b1b3d2d4bf, matching translation HEAD. Earlier local-only statements are historical. This verification note is retained locally for the next bulk push.
