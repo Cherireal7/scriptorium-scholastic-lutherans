@@ -1,0 +1,21 @@
+{
+  "status": "local sequence visually resolved; not whole-volume physical completeness",
+  "physical_order": [
+    "PA117",
+    "PA117-IA1",
+    "PA118",
+    "PA118-IA3",
+    "PA119",
+    "PA119-IA1"
+  ],
+  "duplicate_captures": {
+    "PA118-IA1": "PA117-IA1",
+    "PA118-IA2": "PA118"
+  },
+  "evidence": [
+    "PA117 ends originalis quam / catchword actualis; PA117-IA1 and PA118-IA1 both begin actualis absolvi and have same QVI four extracts.",
+    "PA118 ends indura- with catchword tionis; PA118-IA3 begins tionis adscribere.",
+    "PA118-IA3 ends quae fiunt with catchword Quod; PA119 begins Quod si ita est."
+  ],
+  "translation_rule": "Translate duplicate physical pages once; retain identifiers in source anchors."
+}

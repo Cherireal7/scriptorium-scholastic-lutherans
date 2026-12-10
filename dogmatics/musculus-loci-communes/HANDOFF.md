@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **936074c**, 2026-12-10; accumulated T123–T133 translation commits pushed together. Remote master verified as 936074c524a42e932d6d3b5785193ed6c3ef3aaa.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–X. LocusX: outline6, Scripture35 entries7 pointers; QI4/4, QII3/3, QIII9/9, QIIII15/15, QV21/21, QVI1/1; total53 extracts53 margins. LocusXI outline5 and complete47-entry Scripture catena (one reference-only pointer; John3 and finalRomans7 each two quotation blocks); QI2 extracts2 margins and QII4 extracts5 margins complete. QIII complete46 extracts46 margins; QIIII complete42 extracts42 margins and QV complete9/9 through PA111; LocusXI complete103 extracts104 margins. T109–T133 pushed. XII outline7 and16-entry Scripture catena complete; QI1/1 and QII11 extracts10 margins complete;QIII complete19/19;QIIII complete15/15;QV first4/4 through PA116-IA1 Epiphanius69. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA116-IA1 bottom, LocusXII QuestionV Chrysostom On Genesis Homily3, Quid enim miserius; continues PA117.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–X. LocusX: outline6, Scripture35 entries7 pointers; QI4/4, QII3/3, QIII9/9, QIIII15/15, QV21/21, QVI1/1; total53 extracts53 margins. LocusXI outline5 and complete47-entry Scripture catena (one reference-only pointer; John3 and finalRomans7 each two quotation blocks); QI2 extracts2 margins and QII4 extracts5 margins complete. QIII complete46 extracts46 margins; QIIII complete42 extracts42 margins and QV complete9/9 through PA111; LocusXI complete103 extracts104 margins. T109–T133 pushed. XII outline7 and16-entry Scripture catena complete; QI1/1 and QII11 extracts10 margins complete;QIII complete19/19;QIIII complete15/15;QV complete13/12;QVI complete16/15;QVII first5/5 through PA119-IA1. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA120 middle, LocusXII QuestionVII CallingGentilesII9 Firmum fundamentum Dei stat.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -23,7 +23,7 @@ Important visual findings requiring repair/mapping before a complete source clai
 
 - PA70-IA1/PA71: Basil Homily on Faith has a textual discontinuity (*Et quem-* with catchword *admodum*, then *nibus de seipso*). Base and enlarged images agree. Translation marks the gap; compare another witness to distinguish printing omission from image/sequence defect.
 
-- PA118 and PA118-IA2 show the same printed recto (118) in different captures. PA118-IA3 supplies the verso beginning *tionis adscribere*; PA118-IA1 instead begins *actualis absolu…* and includes Question VI. Determine its correct physical position by catchwords and neighbouring scans. Do not translate both duplicate rectos or silently discard the differently placed verso.
+- PA117–PA119 sequence resolved by enlarged scan comparison: PA118-IA1 duplicates PA117-IA1, and PA118-IA2 duplicates PA118. Translate PA117 → PA117-IA1 → PA118 → PA118-IA3 → PA119. Catchwords actualis / tionis / Quod confirm joins. Audit: `audit/source-sequence-PA117-119.json`. No text omitted; repeated captures translated once.
 - PA261-IA1 and PA262-IA1 visibly repeat the A-index page, although byte hashes differ. Determine proper index sequence using catchwords; a simple checksum duplicate test is insufficient.
 - PA257 is printed **357**, an apparent foliation error. PA257-IA1 concludes Lord’s Supper Question IX and has ΤΕΛΟΣ. PA258 and PA258-IA1 are blank apart from show-through. PA259 begins the original index of loci/questions. PA261 contains its conclusion and begins the subject/word index. PT1 continues the P-index; PT6 is blank apart from show-through.
 - The title promises **two indexes**. Both must be translated and retained, not replaced by the English generated TOC.
@@ -507,3 +507,9 @@ Added20 complete extracts20 marginal notes and5 verse lines. Completed XII QIII1
 ### Bulk-push verification — T123–T133
 
 Pushed accumulated translation commits 8b03cf5, f71eb6a and936074c together. Remote master verified as936074c524a42e932d6d3b5785193ed6c3ef3aaa, matching local translation HEAD. Earlier local-only statements are historical. This verification note is local for the next bulk push.
+
+### T134–T139 — 2026-12-10
+
+Added28 extracts26 margins;completed XII QV13/12 and QVI16/15;QVII first5/5. Enlarged scans/OCR PA116-IA1–PA119-IA1 compared. Duplicate PA118-IA1=PA117-IA1 mapped;PA118-IA3 correct continuation ofPA118;duplicate recto PA118-IA2 not translated twice. Citations P205–209 distinguish verified locations from historical attribution;source filiiirae and justice/injustice reversal retained with explicit notes;City extra negative and Cyril difficult readings disclosed. Resume PA120 middle CallingII9 Firmum fundamentum Dei stat. Coverage248/554 source identifiers preceding resume (44.8% of identifier sequence);306 remaining identifiers. Includes two now-identified duplicate captures;not word-weighted or physical-page completion. T134–T139 local;latest verified translation push936074c. Basil gap remains open;no finishedPDF/DOCX.
+
+T140: PA120 first two extracts and margins translated after interruption;QVII5/5. Resume middle of PA120 at Firmum fundamentum Dei stat. Exact independent subdivisions and first heading numeral flagged for follow-up. T134–T140 local;latest verified push936074c.

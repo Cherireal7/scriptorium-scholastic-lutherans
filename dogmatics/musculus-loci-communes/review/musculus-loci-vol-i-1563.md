@@ -8718,7 +8718,228 @@ When thou seest the unjust man growing rich, but the just man in need, do not fe
 
 We have further shown that in God there is no deliberation about the future, but all things in him are perfect together. He does not first will before he acts, nor does he act without counsel; he does not deliberate in order to prepare something, nor does his preparation stand in need of counsel. Therefore with him that which is begotten is always begotten, and did not begin in time, but always exists begotten with the Father, and never fails.[^xii-q5-epiphanius69]
 
-<!-- RESUME: PA116-IA1 bottom, LocusXII QuestionV Chrysostom On Genesis Homily3, Quid enim miserius; continues PA117. QIII19/19 and QIIII15/15 complete;QV first4 extracts4 margins. Basil gap PA70-IA1/PA71 unresolved. -->
+### Chrysostom, On Genesis, Homily 3
+
+*[Marginal note: That nothing exists or takes place without God's providence is shown by comparisons.]*
+
+For what is more wretched and foolish than those who dare to assert that things come to pass of themselves, and deprive the whole creation of divine providence? In what
+
+<!-- source: BNBBAAAAcAAJ, PA117 -->
+
+way, I pray thee tell me, would it accord with reason that such great elements and such an ordered array should be governed without anyone to direct and preserve all things? A ship certainly will never be able to cross the waves of the sea without a helmsman; a soldier accomplishes nothing excellent without the leadership of his commander; and a house is not built unless there is someone to build it. But will this immense world and the ordered array of those elements be able to move by chance and at random, with no one existing who can govern all things and knows how through his wisdom to hold them together and preserve them?[^xii-q5-chrys-gen3]
+
+### Chrysostom, On the Fall of Man
+
+*[Marginal note: God, foreknowing all future things, began to do nothing which he had not previously disposed.]*
+
+God, eternal without beginning, perpetual without end, foreknowing all future things, did not from the beginning start to do anything which he had not disposed beforehand. Rather, every creature was so in his disposition that those things which have been made have no beginning in God. For what was afterwards done in operation was always in God's dispensation.[^xii-q5-chrys-fall]
+
+### Jerome, On Ezekiel
+
+*[Marginal note: All things are governed by God's providence.]*
+
+All things are governed by God's providence, and what is thought to be punishment is medicine.[^xii-q5-jerome-ezekiel]
+
+### Jerome, On Jeremiah, Chapter 29
+
+Knowledge of future things belongs to God alone.[^xii-q5-jerome29]
+
+### Ambrose, On the Calling of the Gentiles, Book 2, Chapter [unspecified]
+
+*[Marginal note: In God nothing is accidental, but he comprehends all things in an eternal and stable gaze.]*
+
+To whatever outcomes of human affairs our examination turns, it will find no ages, no affairs, no beginnings or departures of generations free from God's eternal and unsearchable judgments. All the conflicts among changing things, and all the causes of dissimilar outcomes, which we cannot investigate and distinguish, are at once known and distinguished in that eternal knowledge. And nothing there is disordered, even concerning the qualities of actions not yet existing. For in God there is no accidental movement or new will or temporal counsel, nor does his thought vary with the inequality of changeable things. Rather, he comprehends all times and temporal things together in an eternal and stable gaze; and he who has already made the things which are to come has already rendered all things to all.[^xii-q5-calling2]
+
+### Ambrose
+
+*[Marginal note: Even future things are present to God.]*
+
+He knows those things which are not as those which are; and for this reason all things are said to be in him, or with him, or in his presence.[^xii-q5-ambrose]
+
+### Augustine, On Faith, to Peter, Chapter 33
+
+*[Marginal note: To God present, past, and future things are most fully known.]*
+
+Hold most firmly, and in no way doubt, that to the unchangeable God not only past and present things, but also all future things, are unchangeably most fully known. To him it is said: “O God, who art the knower of hidden things, who knowest all things before they come to pass.”[^xii-q5-peter33]
+
+### The Same, Chapter 34
+
+*[Marginal note: God is the most certain knower of all things.]*
+
+Hold most firmly, and in no way doubt, that the Trinity, the unchangeable God, the most certain knower of all things and works, both his own and those of men, knows before all ages to whom he would bestow grace through faith, without which no one can, from the beginning of the world unto the end, be absolved from the guilt of sin, both original and
+
+<!-- source: BNBBAAAAcAAJ, PA117-IA1; duplicate capture PA118-IA1 -->
+
+actual. For whom God foreknew, he also predestined to be made conformable to the image of the Son of God.[^xii-q5-peter34]
+
+### Augustine
+
+*[Marginal note: With God there is no time.]*
+
+With God nothing has passed away, nothing is future. All future things are with him, and things already past are not taken away from him.[^xii-q5-augustine-time]
+
+## Question VI. Does God remain just, so that there is no iniquity with him in electing and rejecting, in condemning and saving?
+
+### Answer
+
+### Tertullian, On the Resurrection of the Flesh
+
+*[Marginal note: God is just in helping and punishing in nature now corrupted.]*
+
+For if man had not sinned, he would have known God only as supremely good, from the property of his nature. But now he also experiences him as just, from the necessity of the case; yet in this very thing he is the supremely good and just God. For in helping the good and punishing the evil, displaying justice, he delivers both judgments for the good: on the one hand vindicating it, on the other rewarding it.[^xii-q6-tertullian]
+
+### Epiphanius, Book 1, Heresy 38
+
+*[Marginal note: Whether Scripture, in predicting the sins of certain persons, makes God unjust in punishing them.]*
+
+For we do not act because Scripture has said it; rather, because we were going to act, Scripture foretold it, because of God's foreknowledge, and so that God, who is good but brings wrath upon sinners, should not be suspected of being subject to passions. For God's wrath against individual sinners does not proceed from passion, since the Godhead is free from passion. Yet he brings wrath against man, not seized by the passion of indignation nor overcome by anger.[^xii-q6-epiphanius38]
+
+### Augustine, On the Articles Falsely Imputed to Him, Response 3
+
+*[Marginal note: How God condemns some and saves others, yet so that there is no iniquity with him.]*
+
+Therefore, setting aside this distinction which divine knowledge keeps within the secret of his justice, we must most sincerely believe and confess that God wills all men to be saved. Indeed, the Apostle, whose saying this is, carefully commands what is most devoutly observed in all churches: that supplication be made to God for all men. Of these, that many perish is the desert of those who perish; that many are saved is the gift of him who saves. For that the guilty should be condemned is God's blameless justice; but that the guilty should be justified is God's ineffable grace.[^xii-q6-articles3]
+
+### Augustine, Questions on the Old and New Testament, Question 36
+
+*[Marginal note: There is no injustice in God's will.]*
+
+There is therefore no injustice in God's will. For it is in his power whether he wishes to help, so that if he gives help, he is merciful; if he does not wish to, he is just. For in such matters he is not a debtor so as to be held under obligation.[^xii-q6-questions36]
+
+
+<!-- source: BNBBAAAAcAAJ, PA118; duplicate capture PA118-IA2 -->
+
+### Augustine, On the Good of Perseverance, Chapter 8
+
+*[Marginal note: Why God's grace is not given according to merits, and why it is not given to all.]*
+
+“But why,” he says, “is God's grace not given according to men's merits?” I answer: Because God is merciful. “Why, then,” he says, “not to all?” Here also I answer: Because God is a just judge. And thereby grace is both freely given by him, and by his just judgment upon others it is shown what grace confers upon those to whom it is given. Let us therefore not be ungrateful that, according to the good pleasure of his will, unto the praise of the glory of his grace, the merciful God delivers so many from a perdition so deserved that, if he delivered no one from it, he would not be unjust. For from one man all have been adjudged children of wrath unto condemnation, not by injustice, but by justice. Let him therefore who is delivered love grace; let him who is not delivered acknowledge the debt. If goodness is understood in the remission of the debt, and equity in its exaction, nowhere is iniquity found with God.[^xii-q6-perseverance8]
+
+### Augustine, On the Merits of Sins, Book 1, Chapter 2
+
+*[Marginal note: The cause of predestination may be hidden, but cannot be unjust.]*
+
+From this wrath, under which all are under sin, nothing delivers except the grace of God through Jesus Christ our Lord. Why this grace comes to that man and does not come to that man may have a hidden cause; it cannot have an unjust one.[^xii-q6-merits12]
+
+### Augustine, Enchiridion, Chapter 58
+
+*[Marginal note: God is able to change men's evil wills.]*
+
+Who, moreover, would be so impiously foolish as to say that God cannot turn men's evil wills to good—whichever he wills, whenever he wills, wherever he wills? But when he does it, he does it through mercy; when he does not, he does not do it through judgment.[^xii-q6-enchiridion58]
+
+### Augustine, On Free Choice, Book 3, Chapter 3
+
+*[Marginal note: God knows future things, but does not do evil in the ungodly.]*
+
+Hence, then, understand with what justice God punishes sins, because he does not do those things which he knows will happen. For if he ought not to repay punishment to sinners because he foresees that they will sin, neither ought he to repay rewards to those who do rightly, because he equally foresees that they will do rightly.[^xii-q6-freechoice33]
+
+### Augustine, On Predestination and Grace, Chapter 5
+
+Before he made us, he foreknew us, and in that very foreknowledge he chose us when he had not made us.[^xii-q6-predestination5]
+
+### The Same, Chapter 14
+
+*[Marginal note: Let the enlightened rejoice in their gratuitous calling; let the hardened groan and confess God's justice.]*
+
+Rejoice, therefore, O thou who art enlightened, whosoever thou art, and acknowledge the grace which thou didst not deserve. Groan, whosoever thou art that art hardened, and confess justice. Say, whosoever thou art that rejoicest that thou hast been washed from original contagion by the laver of grace: “The Lord is merciful and compassionate, patient and of great mercy. God hath not dealt with us after our sins, nor rewarded us according to our iniquities.” Say, whosoever thou art that art condemned: “Thou art just, O Lord, in all things which thou hast done to us, and all thy judgments are true”; and do not ascribe the fault of thine own hardening to God's injustice,
+
+<!-- source: BNBBAAAAcAAJ, PA118-IA3 -->
+
+because all the ways of the Lord are mercy and truth, so that neither those who have obtained mercy from God may, by the judgment of truth, glory at all in their own merits, nor those who are hardened and condemned may believe that they can have an excuse for their guilt from the fact that they have obtained no mercy whereby they might be converted.[^xii-q6-predestination14]
+
+### Fulgentius, To Monimus, Book 1
+
+*[Marginal note: Man, made good by God, cannot be said to have been predestined by God to evil.]*
+
+In all his works, therefore, either just truth is maintained or gracious mercy is bestowed. But since we cannot deny that man was made good by the good God, if we say that he was predestined by God to some evil work, we ascribe to the merciful and just God—far be it!—a work in which he can be found neither merciful nor just. For if, when man was being made by God, he was good in God's present work but evil in his predestination, he would without doubt become evil by the work of God, by whom he was being made predestined to sin. Here that absurdity will immediately follow: that God, of whom the prophet says, “Who hath made the things which are to come,” had in himself—far be it!—the origin of iniquity, if he himself had predestined the man made by him to be a sinner. For his predestination is the preparation of his work. And just as it befits the good God to be the cause of every good work, so it is unfitting that he should be accounted the cause of any evil work.[^xii-q6-monimus-good]
+
+### The Same
+
+*[Marginal note: The cause of no sin is to be ascribed to divine equity.]*
+
+Far be this from us and from all Christians, that anyone should dare to ascribe the cause of any sin to divine equity, since the cause of anyone's malice or impiety can be nowhere except in him who is evil and ungodly. Therefore, that men become good from evil, and just from ungodly, God's mercy is to be praised. But if divine predestination is asserted as the cause whereby men become evil from good, or unrighteous from just, then justice will have to be blamed—far be it! Indeed, justice will not even be called just if it is said not to have found the guilty man who must be punished, but to have made him. Yet there would be greater justice if God repaid punishment to the fallen man whom he is said to have predestined to ruin while he was standing.[^xii-q6-monimus-cause]
+
+
+### Augustine, The City of God, Book 5, Chapter 9
+
+*[Marginal note: Cicero's opinion is rejected, who said that free choice is taken away by God's foreknowledge.]*
+
+But however the philosophers' most tortuous contests and disputations stand, as we confess the supreme and true God, so we confess his will, supreme power, and foreknowledge. Nor do we fear that we do not do involuntarily what we do voluntarily, because he whose foreknowledge cannot be deceived foreknew that we would do it. This is what Cicero feared, so that he attacked foreknowledge; and the Stoics feared it, so that they would not say that all things happen by necessity, although they maintained that all things happen by fate. What, then, did Cicero fear in foreknowledge of future things, so that he strove to overthrow it by a detestable disputation? Namely, that if all future things are foreknown, they will come in the order in which they are foreknown to come. And if they come in this order, the order of things is certain to God who foreknows. And if the order of things is certain, the order of causes is certain; for nothing can take place unless some efficient cause has preceded it. But if the order of causes whereby everything that happens takes place is certain, then, he says, all things that happen happen by fate.
+
+<!-- source: BNBBAAAAcAAJ, PA119 -->
+
+But if this is so, nothing is in our power, and there is no choice of the will. If we grant this, he says, all human life is overturned: laws are given in vain; rebukes, praises, censures, and exhortations are employed in vain; nor have rewards for the good and punishments for the evil been established with any justice. Therefore, lest these unworthy, absurd, and destructive consequences follow for human affairs, he refuses to allow foreknowledge of future things, since he judges that both cannot exist, but that if one is established, the other is taken away: if we choose foreknowledge of future things, choice of the will is taken away; if we choose choice of the will, foreknowledge of future things is taken away. He himself, therefore, as a great and learned man, and one who consults most fully and skilfully for human life, chooses free choice from these two. To establish it, he denied foreknowledge of future things; and thus, while he wishes to make men free, he makes them sacrilegious.
+
+But the religious mind chooses both, confesses both, and confirms both by the faith of piety.
+
+Against those sacrilegious and impious ventures we say both that God knows all things before they come to pass, and that we do voluntarily whatever we perceive and know to be done by us only when we will it.
+
+See more, and excellent things, in the same place.[^xii-q6-city59]
+
+### Cyril, Against Julian, Book 2
+
+*[Marginal note: God takes care even of the smallest things.]*
+
+But God certainly exercises providence over earthly things, even those which, according to Plato's play, have been entrusted to others. For that he is provident, and that his care and mildness extend even to the smallest things, God himself, who knows his own Spirit, will teach. “Are not two sparrows,” he says, “sold for a farthing? And one of them shall not fall to the ground without your Father which is in heaven.”[^xii-q6-cyril2]
+
+### The Same
+
+*[Marginal note: The opinion of Alexander, Plato, Zeno, and the Stoics concerning providence.]*
+
+Alexander, Aristotle's disciple, writes thus in his book on providence: To say that God is unwilling to exercise providence over the things here is altogether alien to God. For it would be characteristic of someone envious, and of a nature in every way unworthy, to be unable to make better things. But because both of these are alien to God, thou wilt find neither both nor either one in him. It remains, therefore, that God both can and wills to exercise providence over the things here. But if he wills and can, it is manifest that he provides. For it accords with reason that nothing at all takes place without divine counsel and will.
+
+Some say that Plato also holds this opinion. But Zeno of Citium and the other Stoics plainly commend this doctrine. They too have testified that the supreme God, who is God by nature and the only God of all things, exercises providence over the things around us.[^xii-q6-cyril-alexander]
+
+
+### Cyril, Against Julian, Book 3
+
+*[Marginal note: Alexander's and Aristotle's assertion concerning providence.]*
+
+Hence Alexander, speaking truly, says in his book on providence that nothing in the world has been made without providence, but that all things are full of God, and that he extends to all things and passes through all things that exist. Hence also all things which happen take place according to his will; and the luminous things indeed bear witness to this. For the order of the things which exist by
+
+<!-- source: BNBBAAAAcAAJ, PA119-IA1 -->
+
+nature, always remaining alike, is a great argument that such things do not come to pass by chance.
+
+Moreover, in another place also: Aristotle says that the preservation and generation of the things here, and their perpetual duration according to their species, do not take place without divine providence.[^xii-q6-cyril3]
+
+## Question VII. What is the cause of election and reprobation? And can the elect perish, and conversely? Etc.
+
+### Answer
+
+### Cyril, On John, Book 8, Chapter 21
+
+*[Marginal note: How the forms and peculiar expressions of Scripture concerning hardening and blinding are to be understood.]*
+
+But perhaps thou wilt ask: Why, then, did the Evangelist not say here that, because the Jews were not going to believe, the prophet declared it, but rather seems to imply the reverse meaning: that because the prophet had foretold that the Jews would not believe, they themselves were not going to believe? The answer is ready: Because Scripture has certain peculiar expressions and fixed forms of speech, to whose laws and prescribed rules we must yield. Indeed, Scripture's language must be received, but its right understanding must be sought. Now God blinds and hardens, not by producing those things in men's hearts, but by forsaking and not helping. For because we first forsake him, he too forsakes us, our sins demanding it, according to that saying of Hosea: “And thou hast forgotten the law of thy God; I also will forget thy children.” From his forsaking, by withdrawing the splendour of his grace and the fervour of affection, there remains in us blindness and hardness, of which we ourselves alone are the chief authors. It is just as if someone voluntarily turns away from the sun and enters thick darkness: this lack of light in his eyes is to be ascribed not to the sun's absence, but solely to his own fault. But those things which take place by God's permission are often expressed by Scripture as though he produced them, as in Exodus: “I will harden Pharaoh's heart.” And Paul to the Romans: “For this cause God gave them up unto passions of dishonour.” And in very many other places the same usage will occur.[^xii-q7-cyril821]
+
+### Chrysostom, Homily on the Conversion of Paul
+
+*[Marginal note: God compels no one.]*
+
+God does not compel the unwilling, but draws the willing; and therefore he says: “No man will come to me, except my Father draw him.” But he who draws draws one who is willing, lying on the ground and stretching out his hand. And that thou mayest learn that he compels no one: if he himself wills, but we do not will, those things which are otherwise effectual avail nothing for our salvation. Not because his will is weak, but because he wills to compel no one.[^xii-q7-chrys-paul]
+
+### The Same
+
+*[Marginal note: Since God wills all to be saved, why are not all saved?]*
+
+He indeed wills all to be saved, but not everyone's will obeys his will, nor is anyone compelled by him. Hence he also speaks thus to Jerusalem: “How often would I have gathered thee,” etc., “and ye would not.”[^xii-q7-chrys-all]
+
+<!-- source: BNBBAAAAcAAJ, PA120 -->
+
+### Ambrose, On the Calling of the Gentiles, Book 2, Chapter 8
+
+*[Marginal note: In all ages God has willed all men to be saved.]*
+
+Whether, therefore, we contemplate the latest ages, or the first, or those between, it is reasonably and piously believed that God wills all men to be saved, and has always willed it. And this is shown from no other source than those benefits and that providence of God which he bestows upon all generations commonly and without distinction. More in the same place.[^xii-q7-calling28]
+
+### Ambrose, On the Calling of the Gentiles, Book [unspecified], Chapter 5
+
+*[Marginal note: In God's predestination the counsel is hidden, but the gift is not concealed; loving-kindness displays the work, power conceals the cause.]*
+
+Look also at the whole multitude of infants, in whom, apart from that offence in which the human race is born unto condemnation, neither past merits nor future ones can be reckoned. For all those of whom we are now speaking, before any use of understanding, before free choice of the will, pass on—some, regenerated, to eternal blessedness; others, not reborn, to perpetual misery. If thou confessest original guilt, the whole number is under guilt. If thou askest about moral innocence, the entire multitude is without fault. Human justice does not find wherein they differ, but God's ineffable grace has that which it may choose. The counsel is hidden, but the gift is not concealed; loving-kindness displays the work, power conceals the cause.[^xii-q7-calling5]
+
+<!-- RESUME: PA120 middle, LocusXII QuestionVII Ambrose Calling Gentiles Book2 Chapter9, Firmum fundamentum Dei stat. QVII first5 extracts5 margins. QV13/12 and QVI16/15 complete;Basil gap unresolved. -->
 
 
 
@@ -10633,3 +10854,63 @@ We have further shown that in God there is no deliberation about the future, but
 [^xii-q5-basil49]: The enlarged source gives Psalm 49, Sermon 13. The final sentence begins *Quandoquidem igitur* (“Since, therefore”) but ends without its main clause before the next author's heading; the dash marks the unfinished construction rather than supplying a conclusion. The objections about wealth are presented as the reasoning which the passage warns against. Exact independent homily collation remains open.
 
 [^xii-q5-epiphanius69]: The source gives Book 2, Heresy 69. *Genitura* is rendered “that which is begotten,” preserving the eternal-generation argument and its distinction from deliberation before action. The initial *ad quod* is syntactically awkward; “further” conveys its apparent connective function without inventing a referent. Exact section and Latin intermediary remain uncollated.
+
+[^xii-q5-chrys-gen3]: The ship, soldier, and house comparisons are all retained. The heading reads Homily 3; the exact independent homily subdivision remains uncollated. The opening on PA116-IA1 joins PA117 at *Quo pacto* without a textual gap. *Ornatus* is rendered “ordered array,” preserving the argument from the world's arrangement.
+
+[^xii-q5-chrys-fall]: The historical title and Chrysostom attribution are retained; exact independent identification remains unresolved. “Have no beginning in God” concerns their place in divine disposition in this extract, contrasted with their later production; it is not silently recast as the creatures having no created beginning.
+
+[^xii-q5-jerome-ezekiel]: Musculus supplies no chapter or book number for this sentence. Both providence and the contrast between punishment and medicine are retained. Exact independent location in the Ezekiel commentary remains open.
+
+[^xii-q5-jerome29]: Located in Jerome's commentary on Jeremiah, V.65, on Jeremiah 29:10–14: https://fgh.perseids.org/read/latinLit/stoa0162/stoa024/opp-lat1/5.65.1-5.65.5 . The enlarged heading reads 29, not the raw OCR's 33. This short extract has no separate marginal note in the source.
+
+[^xii-q5-calling2]: Located in *On the Calling of All Nations* II.54–55, printed p.194 in the Teske–Weber edition: https://austriaca.at/0xc1aa5572_0x003e8c1d.pdf . The modern edition presents the work under Prosper; Musculus's Ambrose attribution is historical. His heading prints “Chapter” without a numeral. The final claim about all future things already made is retained without a new explanation inserted into the quotation.
+
+[^xii-q5-ambrose]: No work or chapter is supplied in the source. The short extract's three expressions—“in him,” “with him,” and “in his presence”—are all retained. Exact independent identification remains open.
+
+[^xii-q5-peter33]: Located in Fulgentius, *On Faith to Peter* 33.74 (Rule 30), historically transmitted under Augustine: https://la.wikisource.org/wiki/De_fide_(Fulgentius_Ruspensis) . The citation is Daniel 13:42 (Susanna), not a verse in the twelve-chapter Hebrew Daniel. The historical Augustine heading is retained.
+
+[^xii-q5-peter34]: Located in the same work, 34.75 (Rule 31). Musculus prints *potest* (“can”) against *potuit* (“could”) in the independent Latin, and concludes with “the Son of God” rather than “his Son.” These readings and the abridged Romans 8:29 are retained. PA117-IA1 and PA118-IA1 are duplicate captures of this same verso; the passage is translated once.
+
+[^xii-q5-augustine-time]: The source supplies Augustine's name without a work or section. The apparent contrast between “nothing is future” and “all future things are with him” is retained. Exact independent location remains unresolved.
+
+[^xii-q6-tertullian]: Located in Tertullian, *On the Resurrection of the Flesh*, chapter 14: https://www.tertullian.org/latin/de_resurrectione_carnis.htm . The print has *Deum & iustum* where an independent text has *dum et iustum*, and ends *istud … istud* against *istud … illud*. The two judgments are translated with reference to the good, as the Latin *bono praestat* indicates; they have not been replaced by an explanatory paraphrase about two classes of people.
+
+[^xii-q6-epiphanius38]: The enlarged heading reads Heresy 38, against raw OCR 39. The historical citation is retained; the precise independent subsection remains uncollated. In the final clause the print's accusative participles *correptum* and *superatum* sit awkwardly after *hominem*, although the preceding argument concerns God's freedom from passion. The English takes the continuing subject to be God; the grammatical difficulty is disclosed rather than treated as settled by OCR.
+
+[^xii-q6-articles3]: Located in Prosper, *Responses to the Vincentian Objections*, response 2, against Musculus's printed response 3 and historical Augustine attribution: https://www.documentacatholicaomnia.eu/02m/0390-0463%2C_Prosperus_Aquitanus%2C_Pro_Augustino_Responsiones_Ad_Capitula_Objectionum_Vincentianarum%2C_MLT.pdf . The references are 1 Timothy 2:1 and 2:4. The opening excludes the hidden distinction from the present discussion; it does not remove the distinction from divine knowledge. The print's *iustificaretur* is retained in the subordinate construction.
+
+[^xii-q6-questions36]: The source gives the historical Augustine attribution and Question 36. The collection *Questions on the Old and New Testament* is transmitted among pseudo-Augustinian works and associated with Ambrosiaster; this short passage's exact independent location has not been collated here. The contrast between mercy, justice, and obligation is preserved.
+
+[^xii-q6-perseverance8]: Located in Augustine, *On the Gift of Perseverance* 8.16: https://www.augustinus.it/latino/dono_perseveranza/dono_perseveranza_libro.htm . The source's historical title is retained. Musculus prints *non iniustitia iudicati sunt filii irae, sed iustitia*: the words *filii irae* (“children of wrath”) replace the independent *ire* (“to go”), making his sentence awkward. The translation retains “children of wrath” and the contrast between injustice and justice. “From one man” supplies the understood referent of *ex uno*. Ephesians 1:5–6 is abridged in the extract.
+
+[^xii-q6-merits12]: Located in Augustine, *On the Merits and Remission of Sins* I.21.29, against the printed Chapter 2: https://www.augustinus.it/latino/castigo_perdono/castigo_perdono_1_libro.htm . Musculus omits the intervening Ephesians 2:3 quotation and the closing Romans 9:14 question. Both surviving sentences and the marginal claim are retained.
+
+[^xii-q6-enchiridion58]: Located in Augustine, *Enchiridion* 25.98, against the source's Chapter 58: https://www.augustinus.it/latino/enchiridion/enchiridion_libro.htm . The threefold “whichever/whenever/wherever” is retained. The final clause means that the withholding is through judgment; it does not deny judgment as the ground of withholding. Musculus ends before the ensuing Romans 9:18 quotation.
+
+[^xii-q6-freechoice33]: Located in Augustine, *On Free Choice* III.4.11, against the source's Chapter 3: https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm . The reward comparison and the distinction between knowing and doing are retained. This repeats material related to the preceding question and is not omitted on that account.
+
+[^xii-q6-predestination5]: Located in the anonymous/pseudo-Augustinian *On Predestination and Grace* 5.5: https://la.wikisource.org/wiki/De_praedestinatione_et_gratia . The historical Augustine heading is retained. This extract has no marginal note. The print has *non fecisset* against the independent *nondum fecisset*; it is translated without adding “yet.”
+
+[^xii-q6-predestination14]: Located in the same work, 14.16. Psalm 145:8, Psalm 103:10, Daniel 3:27, and Psalm 25:10 are adapted or excerpted, with the source's words and boundaries retained. Daniel 3:27 here belongs to the expanded Greek/Latin Daniel; it is not the KJV's canonical verse 27. Musculus omits the longer Daniel continuation present in the independent text. The split *indura- / tionis* confirms the join from PA118 to PA118-IA3; PA118-IA1 repeats the preceding physical verso and is not this continuation.
+
+[^xii-q6-monimus-good]: Located in Fulgentius, *To Monimus* I.21: https://la.wikisource.org/wiki/Libri_ad_Monimum . The quotation “Who hath made the things which are to come” is the Septuagint/Latin wording associated with Isaiah 45:11; it differs from the KJV's form of that verse. The distinction between present creation and supposed predestination to evil is retained throughout.
+
+[^xii-q6-monimus-cause]: Located in *To Monimus* I.22 at the preceding link. The enlarged scan reads *Maior vero erat iustitia* (“Yet there would be greater justice”), while the independent Latin reads *Major vero erit injustitia* (“But there will be greater injustice”). The printed reading reverses the independent argument's final predicate and is retained with this explicit warning. It has not been silently corrected to “injustice.”
+
+[^xii-q6-city59]: Located in Augustine, *City of God* V.9.2–3: https://www.augustinus.it/latino/cdd/cdd_05_libro.htm . Musculus's *ne non voluntate non faciamus* contains an extra negative against *ne ideo non voluntate faciamus* in the independent text. The resulting awkward double negative is retained in English; the independent sense is “lest we therefore do involuntarily what we do voluntarily.” Musculus abridges between the religious mind's affirmation and the concluding “we say.” “See more …” is his concluding referral and is retained as such.
+
+[^xii-q6-cyril2]: Located in Cyril, *Against Julian* II.38: https://www.sermonindex.net/books/writings-cyril-of-alexandria/4/ . The source reads *qui suum spiritum novit Deus* (“God … who knows his own Spirit”), while the independent translation refers to one who knows God as his Father. This consequential divergence is retained and disclosed; exact comparison of the intermediary Latin with the Greek remains open. Matthew 10:29 has the source's added “which is in heaven.”
+
+[^xii-q6-cyril-alexander]: Located in *Against Julian* II.38–39 at the preceding link. Musculus's Latin has *meliora non facere posse* (“to be unable to make better things”), whereas the independent translation gives refusal to do good when able. The source's difficult wording is retained. “Aristotle's disciple” is the source's description of Alexander; no claim of direct personal instruction is added. Zeno's place-name is rendered Citium.
+
+[^xii-q6-cyril3]: The source gives *Against Julian*, Book 3; exact independent subsection and Latin intermediary remain uncollated. The scan reads *lucentia*, rendered “the luminous things,” rather than silently emended to *luculenter*. The second quotation, about Aristotle, is introduced within the same extract and has not been split into a newly attributed source block.
+
+[^xii-q7-cyril821]: The enlarged heading reads Chapter 21. The historical Cyril attribution and numbering are retained; the exact intermediary text remains unresolved. The cited passages are Hosea 4:6, Exodus 4:21/7:3, and Romans 1:26, with the source's abridgment, pronouns, and vocabulary preserved. The sun comparison, the distinction between permission and production, and the claim about prior human desertion are all translated without theological harmonization.
+
+[^xii-q7-chrys-paul]: The source supplies no homily number after its title. Exact independent identification remains open. The John 6:44 wording differs from the canonical text: *veniet* (“will come”), *pater meus* (“my Father”), and no “which hath sent me.” These forms are retained, as are the image of the willing person stretching out his hand and the distinction between weakness and unwillingness to compel.
+
+[^xii-q7-chrys-all]: The source repeats the attribution with *Ibidem* and retains its own *etc.* within Matthew 23:37/Luke 13:34. The first clause echoes 1 Timothy 2:4. “Thee” followed by “ye” preserves the source's singular *te* and plural *noluistis*. Exact independent homily identification remains open.
+
+[^xii-q7-calling28]: The historical Ambrose attribution and chapter numbering are retained; the work is presented under Prosper in the modern edition used elsewhere in this volume. Exact independent subsection and the slightly indistinct printed chapter numeral require follow-up. The marginal assertion, all three periods of history, and the compiler's “More in the same place” are preserved.
+
+[^xii-q7-calling5]: The source prints “Book” without a numeral. The distinction between inherited guilt and innocence of personal conduct, and the different outcomes asserted for infants, are translated as stated. The final antithesis repeats the marginal note and is retained in both places. Exact independent subdivision remains uncollated.

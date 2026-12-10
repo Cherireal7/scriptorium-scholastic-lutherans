@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md) for authoritative progress. Preliminary matter and Loci I–XI translated. XII outline7 and Scripture16 entries complete; QI1/1,QII11/10,QIII19/19,QIIII15/15 complete;QV first4/4. Resume PA116-IA1 bottom ChrysostomGenesis3 Quid enim miserius;continuesPA117. Coverage239 earlier images plus part240/554 (about43.3% source sequence);314 later images plus current remainder, not word-weighted completion. T123–T133 pushed in bulk; verified remote936074c524a42e932d6d3b5785193ed6c3ef3aaa. All marginalia and source comparisons retained; unresolved references disclosed. Basil gap and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below are superseded where conflicting.
+See [HANDOFF.md](HANDOFF.md). Preliminary matter and Loci I–XI translated. XII QI–QVI complete;QVII first5/5. Resume PA120 middle CallingII9 Firmum fundamentum Dei stat. Source sequence248/554 identifiers (44.8%);306 remain. Two duplicate captures in this count are now mapped;not a physical-page or word-weighted completion measure. T134–T139 local for next bulk push;latest verified936074c. All marginalia retained;uncertain references and defective source readings disclosed. Basil gap and final edition checks remain open. Leave Andreae/Selnecker untouched. Historical notes below superseded where conflicting.
 
 # Andreas Musculus — Loci communes theologici
 
@@ -44,3 +44,5 @@ Acquire and verify remaining source images and Volume II title/colophon; map the
 ## Subsequent volume
 
 Melanchthon non-Loci systematics, after Musculus: https://archive.org/details/corpusreformato03melagoog . Editor identifies Examination of Ordinands, Catechesis, Exposition and Explanation of the Nicene Creed, and doctrinal treatises. Verify the volume title, contents, and CR column ranges against the scan before translating. No Melanchthon translation started.
+
+T140: PA120 first two extracts and margins translated after interruption;QVII5/5. Resume middle of PA120 at Firmum fundamentum Dei stat. Exact independent subdivisions and first heading numeral flagged for follow-up. T134–T140 local;latest verified push936074c.

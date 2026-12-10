@@ -1,7 +1,7 @@
 {
-  "master_sha256": "333499616b87f224ce446f336a1363451143f224308d5e6456d17ec6dca8e6d8",
-  "word_count_including_notes_and_anchors": 192766,
-  "footnote_definitions": 973,
+  "master_sha256": "2da664b2c6bd55982ca10fe2609178a28b2b98ece439d4286cc7a90da1723338",
+  "word_count_including_notes_and_anchors": 198101,
+  "footnote_definitions": 1003,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA116-IA1 bottom, LocusXII QuestionV Chrysostom On Genesis Homily3, Quid enim miserius; continues PA117. QIII19/19 and QIIII15/15 complete;QV first4 extracts4 margins. Basil gap PA70-IA1/PA71 unresolved."
+    "PA120 middle, LocusXII QuestionVII Ambrose Calling Gentiles Book2 Chapter9, Firmum fundamentum Dei stat. QVII first5 extracts5 margins. QV13/12 and QVI16/15 complete;Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
