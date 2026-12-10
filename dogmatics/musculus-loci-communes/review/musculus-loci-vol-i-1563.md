@@ -7901,7 +7901,126 @@ Man has abundant ability of his own for sinning; but he is not sufficient for do
 
 If anyone contends that God awaits our will in order that we may be cleansed from sin, but does not confess that even our willing to be cleansed is brought about in us through the working of the Holy Spirit, he resists the Holy Spirit, who says through Solomon: “The will is prepared by the Lord.”[^xi-q3-orange]
 
-<!-- RESUME: PA106-IA1 top, LocusXI QuestionIII Augustine On the Perfection of Righteousness, Per arbitrii libertatem factum. QIII first37 extracts37 margins translated. Basil gap PA70-IA1/PA71 unresolved. -->
+
+<!-- source: BNBBAAAAcAAJ, PA106-IA1 -->
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: Through free choice man became a sinner.]*
+
+Through freedom of choice it came about that man was with sin; but the penal corruption that followed has now made necessity out of freedom. Hence faith cries to God: “Bring me out of my necessities.” Placed under these, we either cannot understand what we will, or do not will what we have understood, nor have strength to fulfill it, etc.[^xi-q3-perfection-first]
+
+### Augustine, The City of God, Book 13
+
+*[Marginal note: Man’s will comes first toward evil, but God’s toward good.]*
+
+Toward evil, man’s will comes first; but toward good, the Creator’s—whether to make that will which did not exist, or to restore that which had fallen.[^xi-q3-city13]
+
+### Augustine, On John, Tractate 7
+
+*[Marginal note: We did not seek Christ first; Christ first sought us.]*
+
+For did we first seek Christ, and did he not seek us? Did we come as sick people to the physician, and not the physician to the sick? Had not that sheep perished, and did not the shepherd, leaving the ninety-nine, seek it and find it, and joyfully carry it back on his shoulders? Had not that coin perished, and did not the woman light a lamp and search throughout her house until she found it? And when she had found it, she said to her neighbours, “Rejoice with me; for I have found the piece which I had lost.” Thus we too had perished like sheep, and had perished like the coin. And so the shepherd found the sheep, but he sought the sheep. The woman found the coin, but she sought the coin.[^xi-q3-john7]
+
+### Augustine, Sermon on the Words of the Apostle
+
+*[Marginal note: Those who attribute anything to free choice are ungrateful to grace.]*
+
+There are men ungrateful to grace, attributing much to needy and wounded nature. It is true that man received great powers of free choice when he was created; but by sinning he lost them. He fell into death, became infirm, and was left half-alive among robbers.[^xi-q3-sermon-wounded]
+
+### Augustine, Psalm 98
+
+*[Marginal note: Man is capable of wounding himself, but not of healing himself; he can fall, but not rise.]*
+
+What ought man to do? Only turn himself to God, so that God himself may form equity in him, which he himself cannot form, but can deform. Man is capable of wounding himself; is he capable of healing himself? He becomes sick when he wills, but does not rise when he wills. If he wills, let him live intemperately, whether in cold or in heat: he becomes sick on whatever day he wills. But when, through living intemperately, he has begun to be sick, let him rise when he wills! He rested when he willed; let him rise, if he can, when he wills. To lie sick, he needed his own intemperance; but to rise, he needs the physician’s medicine. Thus, for man to sin, he himself suffices for sinning; but for him to be justified, he does not suffice for himself unless he is justified by him who alone is righteous.[^xi-q3-psalm98]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: After the will was corrupted, the hard necessity of having sin followed the sinner.]*
+
+For soundness itself is true freedom, which would not have perished if the will had remained good. But because the will sinned, the hard necessity of having sin followed the sinner, until all infirmity is healed and such freedom is received that, just as the will to live blessedly must remain in it, so there may also be a voluntary and happy necessity of living well and never sinning.[^xi-q3-perfection-last]
+
+<!-- source: BNBBAAAAcAAJ, PA107 -->
+
+### Bernard, On Grace and Free Choice
+
+*[Marginal note: In creation, healing, and salvation, nothing comes from us.]*
+
+What hast thou that thou didst not receive? Thou art created, healed, saved. Which of these comes to thee from thyself, O man? Which of these is not impossible for free choice? Thou couldst neither create thyself when thou wast not, nor justify thyself as a sinner, nor raise thyself from the dead—to pass over the other good things which are either necessary for those being healed or laid up for those being saved. See more in the same place.[^xi-q3-bernard-created]
+
+### Maxentius, In the Book of Faith
+
+*[Marginal note: Choice is free in matters subject to the senses and reason.]*
+
+But we believe that natural free choice avails for nothing other than discerning and desiring carnal or worldly things, which perhaps may appear glorious among men, but not before God. Yet, as to those things which pertain to eternal life, it can neither think, nor will, nor desire, nor accomplish them, except through the inward infusion and working of the Holy Spirit.[^xi-q3-maxentius]
+
+### Augustine, The City of God, Book 5, Chapter 9
+
+*[Marginal note: Every good will comes from the Spirit of God.]*
+
+Therefore the Spirit of life, who gives life to all things and is the Creator of every body and every created spirit, is God himself, the uncreated Spirit of life. In his will is supreme power, which helps the good wills of created spirits, judges the evil, orders them all, and grants power to some but does not grant it to others. For just as he is the Creator of all natures, so he is the giver of all powers, not of wills. For evil wills do not come from him, because they are contrary to nature, which comes from him. Bodies, therefore, are more subject to wills: some to ours—that is, those of all mortal living creatures, and those of men more than those of beasts—and some to the wills of angels. But all are most of all subject to God’s will, to which all wills are also subject, because they have no power except what he grants.[^xi-q3-city5]
+
+## Question IIII. If free choice exists only in evil things, whence comes the good will for good and godly action in the regenerate?
+
+### Answer
+
+### Origen, On Numbers, Homily 20
+
+*[Marginal note: We are not only invited by God, but also drawn and compelled to salvation.]*
+
+But if thou wishest to know still more concerning this mystery, I shall show thee from the Scriptures that the Lord, the Father himself, does not neglect the dispensation of our salvation. Rather, he himself not only calls us to salvation, but also draws us to it. For thus the Lord says in the Gospel: “No man cometh unto me, except him whom my heavenly Father hath drawn.” And the householder who sends his servants to invite friends to his son’s wedding, after those first invited had excused themselves, says to the servants: “Go out into the highways and lanes, and whomsoever ye find, compel them to come in.” Thus we are not only invited by God, but also drawn and compelled to salvation.[^xi-q4-origen20]
+
+<!-- source: BNBBAAAAcAAJ, PA107-IA1 -->
+
+### Augustine, The City of God, Book 11, Chapter 16
+
+*[Marginal note: God is the Creator of good wills, the disposer of evil wills.]*
+
+Just as God is the most excellent Creator of good natures, so he is the most righteous disposer of evil wills, so that, while they use good natures badly, he himself makes good use even of evil wills.[^xi-q4-city11]
+
+### Augustine, The City of God, Book 5, Chapter 10
+
+*[Marginal note: The will has only as much power as God has willed it to have.]*
+
+Therefore our wills also have as much power as God willed and foreknew that they would have. And thus whatever power they have, they have most certainly; and what they themselves are going to do, they will assuredly do, because he whose foreknowledge cannot be deceived foreknew that they would have power and act. See more in the same place.[^xi-q4-city510]
+
+### Augustine, On John, Homily 49
+
+*[Marginal note: Sin belongs to man; righteousness belongs to God.]*
+
+Let no one flatter himself: of his own he is Satan. Let man take sin, which is his own; let him leave righteousness to God.[^xi-q4-john49]
+
+### Cyprian, Book 2, Epistle 2
+
+*[Marginal note: Everything we are able to do belongs to God.]*
+
+I do not proclaim this to my own praise; that would be empty boasting—although whatever is ascribed not to man’s virtue but proclaimed as God’s gift can be not boastful, but grateful: that no longer to sin has begun to belong to faith, whereas the sin committed before belonged to human error. It is God’s, I say, it is God’s—everything we are able to do. From him we live; from him we have strength; from him we draw and receive vigour, and, while still placed here, we recognize beforehand indications of things to come.[^xi-q4-cyprian22]
+
+### Jerome, Against the Pelagians, Book 1
+
+*[Marginal note: The saints are righteous when they confess themselves sinners.]*
+
+Then we are righteous, when we confess ourselves sinners; and our righteousness consists not in our own merit, but in God’s mercy.[^xi-q4-jerome-righteous]
+
+### The Same, Book 2
+
+*[Marginal note: Man’s perfection comes from grace.]*
+
+Man’s perfection proceeds not from nature, but from grace.[^xi-q4-jerome-perfection]
+
+### Jerome, On Christ’s Words, “Those Whom Thou Gavest Me,” etc.
+
+*[Marginal note: Choice has no power in saving.]*
+
+He did not say, “I gave them the power of free choice, so that they themselves might save themselves by their own labour,” but, “I kept them; I preserved them.”[^xi-q4-jerome-kept]
+
+### Jerome, Epistle to Ctesiphon
+
+*[Marginal note: Our willing and doing are nothing; it is God who works in us to will and to do.]*
+
+Let us know that we are nothing unless he himself preserves in us what he has given, as the Apostle says: “It is not of him that willeth, nor of him that runneth, but of God that sheweth mercy.” To will and to run are mine; but this very thing that is mine will not be mine without God’s continual help. For the same Apostle says: “It is God which worketh in us both to will and to do.” And the Saviour in the Gospel: “My Father worketh hitherto, and I work.” He is always the bestower, always the giver. What he has given once does not suffice for me unless he gives continually. I ask that I may receive; and when I have received, I ask again. I am greedy to receive God’s benefits: neither does he fail in giving, nor am I satisfied in receiving. The more I drink, the more I thirst.[^xi-q4-ctesiphon]
+
+<!-- RESUME: PA107-IA1 bottom, LocusXI QuestionIIII Ambrose Epistle54, Quis enim sine auxilio gratiae; continues PA108. QIII complete46 extracts46 margins; QIIII first9 extracts9 margins. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -9529,9 +9648,9 @@ If anyone contends that God awaits our will in order that we may be cleansed fro
 
 [^xi-q3-ctesiphon-perfection]: Jerome’s letter to Ctesiphon is Letter 133 in the standard numbering. The scriptural quotation is Luke 17:10, abbreviated in the source. The question about the servant unable to fulfill all things is part of Jerome’s argument, not an additional biblical quotation.
 
-[^xi-q3-ctesiphon-fountain]: Printed as another extract from the letter to Ctesiphon (Letter 133); the exact passage has not been independently located. The rhetorical opponent’s speech, beginning “Depart from me,” is explicitly preserved as speech Jerome criticizes, not as his own instruction. The source’s stronger marginal wording is retained separately. Its opening recalls Isaiah 65:5, but the following speech is not a continuous biblical quotation.
+[^xi-q3-ctesiphon-fountain]: Located in Jerome, Letter 133.6, in the image of the rivulet and its source. The rhetorical opponent’s speech, beginning “Depart from me,” is explicitly preserved as speech Jerome criticizes, not as his own instruction. The source’s stronger marginal wording is retained separately. Its opening recalls Isaiah 65:5, but the following speech is not a continuous biblical quotation.
 
-[^xi-q3-ctesiphon-rule]: Printed under the same Letter 133 heading; exact passage collation remains open. Psalm 24:15 Vulgate / KJV 25:15; Jeremiah 10:23; Psalm 36:23 Vulgate / KJV 37:23. The source places both final sayings after “Jeremiah”; the second is a Psalm reference, and the conflation is disclosed rather than silently rewritten.
+[^xi-q3-ctesiphon-rule]: Located in Jerome, Letter 133.7. Psalm 24:15 Vulgate / KJV 25:15; Jeremiah 10:23; Psalm 36:23 Vulgate / KJV 37:23. The source places both final sayings after “Jeremiah”; the second also has parallels in Psalm 37:23 and Proverbs 16:9. The independent Letter 133 edition references Proverbs 16:9. The combined attribution is disclosed rather than silently rewritten.
 
 [^xi-q3-jerome-rule]: The argument is located in Jerome’s *Dialogue Against the Pelagians*, Book I. Its chain cites Psalm 37:23, Jeremiah 10:23, John 3:27, and 1 Corinthians 4:7. The deliberate sequence “not one, nor a few, nor many, but all” and the repetition of earlier prooftexts are fully retained. Precise section numbering in the historical intermediary remains open.
 
@@ -9580,3 +9699,39 @@ If anyone contends that God awaits our will in order that we may be cleansed fro
 [^xi-q3-innocence121]: The work historically printed as Augustine's *On True Innocence* transmits Prosper's collection of Augustinian sentences. This saying is also located in a printed collection of Prosper's works; the precise relation of Musculus's Chapter 121 to other editions' numbering remains to be collated. The printed attribution is preserved.
 
 [^xi-q3-orange]: Second Council of Orange, canon 4. The independent Latin includes *infusionem et operationem* and a concluding Philippians 2:13 quotation; Musculus prints only *operationem* and stops after the Solomon quotation. Neither omitted wording nor the absent conclusion is supplied. The maxim belongs to the Septuagint form of Proverbs 8:35 and does not occur in that form in KJV Proverbs 8:35. The margin says “be saved,” while the body says “be cleansed”; both readings are retained.
+
+[^xi-q3-perfection-first]: Located in Augustine, *On the Perfection of Righteousness* 4, response to the ninth argument. Musculus prints *nolumus* (“we do not will”), whereas the independent Latin has *volumus* (“we will”). This consequential negative is retained and disclosed, not silently emended. The quotation invokes Psalm 24:17 Vulgate / KJV 25:17, whose “distresses” is here represented by “necessities” to preserve the link to the argument's repeated *necessitas*. The printed “etc.” remains.
+
+[^xi-q3-city13]: Located in *The City of God* XIII.15; the printed Book 13 is correct. Musculus condenses Augustine's discussion of the soul's desertion of God and replaces the original pronouns with “man's will.” The original context's feminine pronouns refer to the soul; the shortened extract leaves the antecedent less explicit. No omitted surrounding argument is supplied.
+
+[^xi-q3-john7]: Located in Augustine's *Tractates on John* 7, in the discussion of seeking and being sought. The lost sheep and coin invoke Luke 15:4–9; the quoted invitation matches KJV Luke 15:9. The repeated searching and finding at the close are present in the source and are retained.
+
+[^xi-q3-sermon-wounded]: The source gives no sermon number. The closing comparison invokes Luke 10:30; *in latronibus*, “among robbers,” is preserved rather than silently replaced by a modern biblical quotation. Exact sermon identification remains open.
+
+[^xi-q3-psalm98]: Located in Augustine's *Exposition of Psalm 98* 7 (Psalm 99 in KJV numbering). The print reads *Quievit quando voluit*, “He rested when he willed”; the independent Latin has *qui iacuit quando voluit*, “he who lay down when he willed.” The printed reading is retained and the anomaly disclosed. The deliberate *formare/deformare* contrast and the repeated examples of becoming sick and recovering remain unabridged.
+
+[^xi-q3-perfection-last]: Also located in *On the Perfection of Righteousness* 4, response to the ninth argument. Musculus prints it as a separate extract, which is retained. The distinction between the will to live blessedly and the necessity of living well is explicit; the latter is described as voluntary and happy, not as unwilling compulsion.
+
+[^xi-q3-bernard-created]: Located in Bernard, *On Grace and Free Choice* XIV.48. The opening is 1 Corinthians 4:7. The threefold sequence—creation, healing, salvation—and the closing reference to more in the same place are preserved. Material following Musculus's excerpt is not imported.
+
+[^xi-q3-maxentius]: The passage is attested in the profession of faith of John Maxentius and his companions addressed to the papal legates, in the collection of documents concerning the Pelagian controversy. Musculus's shorter historical title is preserved. Exact collation of his intermediary remains open. The marginal reference to sense and reason is broader than the body's explicit reference to carnal and worldly things; the two are not harmonized.
+
+[^xi-q3-city5]: Located in *The City of God* V.9.4. The print has *vitae spiritus non creatus*, “uncreated Spirit of life,” against the independent Latin's *spiritus utique non creatus*, “certainly uncreated spirit.” The printed repetition is retained. The denial that God gives evil wills is followed by the distinction between wills and their permitted powers; none of these qualifications is abridged. This completes Question III: forty-six extracts and forty-six marginal notes.
+
+[^xi-q4-origen20]: The source cites Homily 20 on Numbers. Its wording combines John 6:44 with features of Matthew 22:2–10 and Luke 14:16–23: the son's wedding belongs to Matthew, while the excuses and compulsion recall Luke. The combined form, “heavenly Father,” and “lanes” are retained instead of replacing the passage with one continuous KJV quotation. The exact Origen subsection and Latin intermediary remain uncollated.
+
+[^xi-q4-city11]: Located in *The City of God* XI.17, against the printed Chapter 16. The body speaks of God creating good *natures*, whereas Musculus's marginal note speaks of good *wills*. This distinction is preserved. *Ordinator* is rendered “disposer,” meaning one who orders their place and effects, not one who creates their evil.
+
+[^xi-q4-city510]: Located at the close of *The City of God* V.9 in the independent Latin, against the printed Chapter 10. The distinction between willing, foreknowing, and having power is retained, as is Musculus's direction to read more in the same place.
+
+[^xi-q4-john49]: Located in *Tractates on John* 49.8, within Augustine's contrast between Peter's confession and his rebuke as Satan. Musculus abbreviates and adapts the closing speech. *Tollat* is rendered “take,” assigning sin to man, not as an assertion that he can remove his own sin. The source's severe wording is not softened or expanded with absent sentences.
+
+[^xi-q4-cyprian22]: Located in Cyprian, *To Donatus* 4, published as Epistle 1 in the consulted English collection. Musculus's Book 2, Epistle 2 heading is retained. The independent English calls the boasting “hateful,” while the print has *otiosa*, “empty”; precise collation of the historical Latin intermediary remains open. The distinction between human error and faith's new life, and the repeated attribution to God, are preserved.
+
+[^xi-q4-jerome-righteous]: Located in Jerome, *Against the Pelagians*, Book I, in the discussion following 1 John 1:9. The confession of sin and contrast of merit with mercy are retained as a complete short extract. Precise intermediary collation remains open.
+
+[^xi-q4-jerome-perfection]: The source gives this as a separate extract from Book II, not as a continuation of the preceding Book I sentence. Exact subsection remains uncollated.
+
+[^xi-q4-jerome-kept]: The heading invokes John 17:12. The first sentence is a formulation the author denies Christ said, not a scriptural quotation; its counterfactual status is preserved. The source supplies no book or chapter for this Jerome reference; exact location remains open.
+
+[^xi-q4-ctesiphon]: Located in Jerome, Letter 133, in the discussion of continued dependence upon divine aid. Romans 9:16, Philippians 2:13, and John 5:17 were compared with the local KJV. Musculus's “in us” differs from KJV Philippians' “in you,” and the quotation omits “of his good pleasure”; these source boundaries and wording are retained. The repeated asking, receiving, drinking, and thirsting are all preserved.
