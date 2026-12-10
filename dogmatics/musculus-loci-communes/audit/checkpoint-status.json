@@ -1,18 +1,18 @@
 {
-  "master_sha256": "f48759de7f8ed4cf8726341b34f34ad8d73c5c663bd14200f2eb1e6ec74a5758",
-  "word_count_including_notes_and_anchors": 149224,
-  "footnote_definitions": 699,
+  "master_sha256": "fd969a311b0ef9759cb095aebc747994bc1ce96a0ea46b6f5add9f6e3dae1e0d",
+  "word_count_including_notes_and_anchors": 152372,
+  "footnote_definitions": 717,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
-  "body_verse_lines": 101,
+  "body_verse_lines": 106,
   "listed_source_images": 554,
   "missing_source_images": [],
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA92 top, LocusIX QuestionIII Bernard continuation. QIII first4 extracts4 margins complete through PA91-IA1. QuestionII complete16/16 plus Luther supplement5 argument/reply pairs1 margin. Basil gap PA70-IA1/PA71 unresolved."
+    "PA93-IA1 lower, LocusIX QuestionVI third Tertullian extract, IBIDEM / Videamus nunc, continues PA94. QVI first5 extracts5 margins complete. QIII5/5 QIIII7/7 QV3/3 complete. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

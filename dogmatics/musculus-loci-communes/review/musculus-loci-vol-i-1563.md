@@ -6733,7 +6733,146 @@ By certain affections and a certain friendship the soul is joined to the body. A
 
 Flesh is transmitted from flesh by generation, but spirit is by no means propagated from spirit. We hold it certain that flesh derived from flesh through the law of concupiscence is, as soon as it is given life, pressed down by the bond of original guilt; and by its affections the soul that gives life to the flesh is weighed down. Under this bond of sin infants who die without the remedy of baptism are submerged. For they have original sin, contracted certainly not through the soul but through the flesh, and poured back into the soul. For the soul is so united to the flesh that with the flesh it is one person. By God’s authorship flesh and soul become one individual, one man. Hence, while the property of each nature is preserved, what belongs to the soul is ascribed to the flesh, and what belongs to the flesh to the soul, on account of the unity of the person, not on account of the diversity of nature. What therefore belongs properly to each in that union becomes common to both: proper according to nature, common according to person. Thus the soul becomes subject to original guilt, which the flesh contracts and pours back into the soul; with that soul it is united in person, although distinct in nature.[^ix-q3-spirit41]
 
-<!-- RESUME: PA92 top, LocusIX QuestionIII Bernard continuation. QIII first4 extracts4 margins complete through PA91-IA1. QuestionII complete16/16 plus Luther supplement5 argument/reply pairs1 margin. Basil gap PA70-IA1/PA71 unresolved. -->
+
+<!-- source: BNBBAAAAcAAJ, PA92 -->
+
+### Bernard, Sermon on the Song of Songs
+
+*[Marginal note: How the soul is both enslaved and free.]*
+
+Thus, in a certain strange and evil manner, under this necessity that is in some sense voluntary and evilly free, the soul is held both enslaved and free: enslaved because of necessity, free because of the will. And what is more strange and more miserable, it is guilty precisely insofar as it is free, and enslaved precisely insofar as it is guilty; and therefore enslaved precisely insofar as it is free. O wretched man that I am! Who will deliver me from the oppression of this shameful servitude?[^ix-q3-bernard81]
+
+## Question IIII. Whence does the soul derive vices and defilement?
+
+### Answer
+
+### Jerome, Against Jovinian, Book 2
+
+*[Marginal note: The entrance of vices into the soul through the five senses.]*
+
+Through the five senses, as through so many windows, vices have an entrance into the soul. The capital city—that is, the citadel of the mind—cannot be taken before a hostile army has found a way through its gates. The soul is weighed down by the disturbances of men and is captured by sight, hearing, smell, taste, and touch.[^ix-q4-jerome]
+
+### Ambrose, On Noah, Chapter 5
+
+*[Marginal note: The soul is defiled by the flesh.]*
+
+Thus the flesh was the cause of the soul’s also being corrupted. It is, as it were, an origin and a certain seat of pleasure, from which, as from a fountain, rivers of desires and evil passions burst forth and overflow far and wide. In these the soul is submerged like a vessel whose helmsman has been thrown out, when the mind itself, overcome as though by tempests and storms, abandons its station.[^ix-q4-noah]
+
+### Ambrose, On Isaac, Chapter 2
+
+*[Marginal note: Whence the soul derives vices.]*
+
+The soul, according to its own nature, is very good. But often through its irrational part it becomes subject to corruption, so that it inclines toward the pleasures of the body and toward impenitence, while it does not keep due measure in things or is deceived by opinion. Inclining toward matter, it is glued to the body; thus its visible [element] is impeded, and it is filled with wickedness. While it attends to that wickedness, it fills itself with vices, and intemperance becomes a failure of goodness.[^ix-q4-isaac]
+
+### Augustine, On the Origin of the Soul, Book 1, Chapter 4
+
+*[Marginal note: The soul’s defilement in the body, and its liberation.]*
+
+I am certain that the soul fell into sin through no fault of God, through no necessity belonging to God or itself, but by its own will; and that it cannot be delivered from the body of this death either by the power of its own will, as though that were sufficient for this, or by the death of the body itself, but by the grace of God through Jesus Christ our Lord. Nor is there any soul at all in the human race for whose deliverance the Mediator between God and men, the man Christ Jesus, is not necessary. But whatever soul departs from the body, at whatever age of the body, without the grace of the Mediator and his sacrament will both enter into punishment and, at the last judgment, receive its body again for punishment. If, however, after the human generation that took place from Adam, it is regenerated in Christ and belongs
+
+<!-- source: BNBBAAAAcAAJ, PA92-IA1 -->
+
+to his fellowship, it will both have rest after the death of the body and receive its body again for glory.[^ix-q4-origin]
+
+### Bernard, Sermon 48 on the Song of Songs
+
+*[Marginal note: The soul in the flesh dwells among thorns.]*
+
+As long as the soul is in the flesh, it certainly dwells among thorns; and it must suffer the disquiet of temptations and the pricks of tribulations.[^ix-q4-bernard48]
+
+### Augustine, The City of God, Book 14, Chapter 3
+
+*[Marginal note: Whether sin derives its origin from the soul or from the flesh.]*
+
+But if anyone says that the flesh is the cause of all vices in evil conduct, because the soul, affected by the flesh, lives in this way, he has certainly not carefully considered the whole nature of man. For the corruptible body does indeed weigh down the soul; nevertheless, those who suppose that all the soul’s evils have come from the body are in error. For although Virgil appears to explain the Platonic view in lucid words, saying:
+
+| Fiery is their vigor, and heavenly the origin
+| Of those seeds, so far as harmful bodies do not retard them,
+| Nor earthly joints and dying limbs blunt them;
+
+and, wishing all those four latest disturbances of the soul—desire, fear, joy, and justice—to be understood as arising from the body, as though they were the origins of all sins and vices, he adds and says:[^ix-q4-passions]
+
+| Hence they fear and desire, grieve and rejoice, nor look up
+| To the upper air, shut within darkness and a sightless prison.
+
+Nevertheless, our faith holds otherwise. For the corruption of the body, which weighs down the soul, is not the cause of the first sin but its punishment. Nor did corruptible flesh make the soul sinful; rather, the sinful soul made the flesh corruptible. Although from this corruption of the flesh there arise certain incitements to vices, and vicious desires themselves, nevertheless not all the vices of an unrighteous life must be attributed to the flesh, lest we clear the devil of all these things, since he has no flesh. More in the same place.[^ix-q4-virgil]
+
+### The Same, Book 14, Chapter 15
+
+*[Marginal note: The pains of the flesh belong to the soul in the flesh and arise from the flesh.]*
+
+Furthermore, the pains that are called pains of the flesh belong to the soul in the flesh and arise from the flesh. For what does the flesh by itself, without the soul, either suffer or desire? But when the flesh is said to desire or to suffer pain, it is either the man himself, as we have discussed, or something of the soul that an affection of the flesh affects: either a harsh affection, so as to produce pain, or a gentle one, so as to produce pleasure. But pain of the flesh is simply an injury to the soul arising from the flesh, and a certain dissent from the flesh’s suffering. More in the same place.[^ix-q4-pain]
+
+## Question V. Is the soul whole in each individual part of the body?
+
+### Answer
+
+### Hilary, On Psalm 118
+
+<!-- source: BNBBAAAAcAAJ, PA92-IA1 lower -->
+
+*[Marginal note: The soul is whole in all healthy members, but not likewise in putrid and corrupted ones.]*
+
+The soul, diffused through all the members, is absent from none of the individual parts. Even if it has a certain private royal seat within the whole body, nevertheless it is poured into the marrow, the fingers, and the limbs.
+
+<!-- source: BNBBAAAAcAAJ, PA93 -->
+
+Now, if some members of the body have become corrupted and amputation is necessary, since those same members, dead through disease, will no longer perform their function, that which is putrid and decaying in the flesh is cut away without loss to the soul. For the soul of our body itself is mingled with healthy and sound members; and when those same members have become putrid and must be cut away, it does not follow them.[^ix-q5-hilary]
+
+### Augustine, On the Origin of the Soul, Chapter 3
+
+*[Marginal note: How the soul is diffused throughout the whole body.]*
+
+The soul extends throughout the whole body that it animates, not by local diffusion, but by a certain vital tension. For it is present, whole and at once, throughout all the body’s particles: neither smaller in the smaller ones nor greater in the greater ones, but more intensely in one place and more faintly in another; and it is whole in all and whole in each.[^ix-q5-origin]
+
+### Augustine, On the Spirit and the Soul, Chapter 35
+
+*[Marginal note: The soul is whole in every part of the body.]*
+
+The soul is not greater in the greater members of its body, nor smaller in the smaller ones, but is whole in the smallest and whole in the greatest. It is so infused into the body that it is divided into parts throughout the parts of the members; for wherever a part of the body is struck, the whole soul suffers pain.[^ix-q5-divided] From this it is understood that the soul, in its own manner, is in the body as God is in his world. Just as God neither grows when creatures grow nor diminishes when they diminish, so the soul neither diminishes when the members are diminished nor increases when they are enlarged.[^ix-q5-spirit]
+
+
+## Question VI. What are the soul’s operations in the flesh?
+
+### Answer
+
+### Irenaeus, Book 2, Chapter 61
+
+<!-- source: BNBBAAAAcAAJ, PA93 middle -->
+
+*[Marginal note: What kind of union there is between soul and body.]*
+
+The body is not stronger than the soul, for it is breathed into, given life, increased, and furnished with joints by the soul; rather, the soul possesses and rules the body. It is hindered in its swiftness only to the extent that the body shares in its movement, but it does not lose its knowledge. For the body is like an instrument, while the soul occupies the position of a craftsman. Just as a craftsman quickly devises a work within himself but carries it out more slowly in the instrument because of the immobility of the material upon which he works, and the swiftness of his mind, mingled with the instrument’s slowness, produces a moderated operation, so also the soul, sharing with its own body, is hindered a little, its swiftness being mingled with the body’s slowness. Yet it does not lose its powers altogether, but, as though sharing in the body’s life, it does not itself cease to live.[^ix-q6-irenaeus]
+
+### Cyprian, In the Prologue on the Lord’s Nativity
+
+*[Marginal note: Vices and sins belong to the soul, not to the flesh.]*
+
+The very expression that I use, “affections of the flesh,” I use improperly, because these vices belong properly to the soul, which feels, moves, and lives, and to which sin is imputed. For to it have been given choice, judgment, knowledge, and power, through which it can reject evil and choose
+
+<!-- source: BNBBAAAAcAAJ, PA93-IA1 -->
+
+good. The soul uses the body as a smith uses a hammer or an anvil, upon which it fashions idols of every shameful thing and fabricates all manner of likenesses of every kind of pleasure. The flesh does not dictate sin, nor invent wickedness, nor form thoughts, nor arrange what is to be done. Rather, it is the workshop of the spirit, which in it and through it performs and completes whatever it has desired. That the flesh itself is without sensation is recognized when the spirit departs: after its departure there remains a mass of putrefaction and a heap of mire, fit for no use.[^ix-q6-cyprian]
+
+### Augustine, The City of God, Book 21, Chapter 3
+
+*[Marginal note: The soul, not the body, suffers pain.]*
+
+But if we consider carefully, the pain called bodily pain belongs more to the soul. For suffering pain belongs to the soul, not to the body, even when its cause of suffering arises from the body, since it suffers in the place where the body is injured. Therefore, just as we speak of bodies as feeling and bodies as living, although the body’s sensation and life come from the soul, so also we speak of bodies as suffering pain, although bodily pain cannot exist except from the soul. Thus the soul suffers with the body in that part of it where something happens to cause pain. It also suffers alone, although it is in the body, when for some cause it is invisibly sorrowful while itself in an unharmed body. It suffers even when not situated in the body, for that rich man certainly suffered in the underworld.[^ix-q6-city21]
+
+### Tertullian, Book on the Resurrection of the Flesh
+
+*[Marginal note: The soul’s operations take place through the flesh.]*
+
+For what use of nature, what fruit of the world, what savor of the elements does the soul enjoy except through the flesh? Why should it not, since through the flesh it is supported by every instrument of the senses—sight, hearing, taste, smell, and touch—and through it is sprinkled with divine power, accomplishing everything by speech, even if speech has first been uttered silently? For speech also comes from an organ of the flesh. Arts come through the flesh; studies and abilities through the flesh; works, business, and duties through the flesh. Indeed, the soul’s entire living belongs to the flesh, so that for the soul not to live is nothing other than to turn away from the flesh. Thus dying itself also belongs to the flesh, to which living belongs.[^ix-q6-tertullian7]
+
+### The Same
+
+*[Marginal note: The flesh is the soul’s minister and handmaid.]*
+
+Furthermore, if all things are subject to the soul through the flesh, they must also be subject to the flesh through which you use them. Thus the flesh, while reckoned the soul’s minister and handmaid, is found to be its partner and coheir: if of temporal things, why not also of eternal things? And these considerations, drawn as it were from the common form of the human condition, may have procured support for the flesh.[^ix-q6-tertullian-end7]
+
+<!-- RESUME: PA93-IA1 lower, LocusIX QuestionVI third Tertullian extract, IBIDEM / Videamus nunc, continues PA94. QVI first5 extracts5 margins complete. QIII5/5 QIIII7/7 QV3/3 complete. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -8148,3 +8287,24 @@ Flesh is transmitted from flesh by generation, but spirit is by no means propaga
 [^ix-q3-basil]: The source’s final sentence directs the reader to more material in the cited sermon; it is retained as part of the printed excerpt. The precise Latin edition behind Musculus’s wording has not been established.
 [^ix-q3-spirit14]: *On the Spirit and the Soul* is a medieval pseudo-Augustinian work, not an authenticated work of Augustine; see the attribution note in Question I. “No one has hated his own flesh” recalls Ephesians 5:29. The source’s statement that the soul itself makes no use of the sensory objects is retained without explanatory rewriting.
 [^ix-q3-spirit41]: The attribution to Augustine is retained as printed but is not authenticated; see the preceding note. This excerpt rejects propagation of spirit and explains original sin through its union with flesh, in contrast to the inclination expressed in the preceding Luther supplement. Both positions are translated as the anthology presents them. Exact external collation of these historical chapter divisions remains open.
+
+[^ix-q3-bernard81]: Located in Bernard, *Sermons on the Song of Songs* 81; Musculus gives no sermon number here. The closing question adapts Romans 7:24 but replaces its reference to the body of death with the oppression of shameful servitude. The adaptation is retained rather than replaced with the biblical wording.
+[^ix-q4-jerome]: The passage is located in Jerome, *Against Jovinian* II.8. Musculus’s *invenerit* (“has found [a way]”) and *hominum perturbationibus* (“by the disturbances of men”) are retained. The independent Latin text instead has the enemy army rushing in (*irruerit*) and reads *Horum perturbationibus anima* (“by the disturbances of these [senses], the soul”). The source’s shortened and altered wording has not been silently restored.
+[^ix-q4-noah]: The antecedent of *quae* is taken as the flesh, the source of pleasure in the succeeding image. The exact historical chapter correspondence and Latin intermediary for this extract remain unverified.
+[^ix-q4-isaac]: The enlarged scan reads *impoenitentiam* (“impenitence”) and the awkward *sic visibile eius impeditur*, literally “thus its visible [element] is impeded.” The bracketed noun makes the defective construction readable without claiming a resolved text. These readings require comparison with an independent Latin witness; neither “intemperance” in the first clause nor “vision” in the second has been silently substituted. The printed chapter number is 2.
+[^ix-q4-origin]: The passage is independently located in Augustine, Letter 166, *On the Origin of the Human Soul*, 2.5; it is not a passage from Book 1, chapter 4 of the four-book *On the Soul and Its Origin*. Musculus’s historical heading is retained. Romans 7:24–25 and 1 Timothy 2:5 underlie its wording. The source prints *in poenam futuram*, rendered “will … enter into punishment”; the independent Latin letter likewise prints *futuram*. No restriction on “whatever age” has been added.
+[^ix-q4-bernard48]: The source gives Sermon 48. The precise passage and its correspondence to other sermon numberings have not been independently collated in this tranche.
+[^ix-q4-passions]: Musculus prints *nouissimas* (“latest”) and *iustitiam* (“justice”). Augustine’s independent Latin text, *City of God* 14.3, reads *notissimas* (“best-known”) and *tristitiam* (“sorrow”). These apparent source errors are deliberately retained in the translation and disclosed here; “justice” is not the fourth passion in Augustine’s usual list. The following verse itself retains grieving.
+[^ix-q4-virgil]: The verses are Virgil, *Aeneid* 6.730–734, as quoted in Augustine, *City of God* 14.3. Both verse blocks and all five printed verse lines are retained. The translation follows the excerpt’s Latin rather than a modern verse translation. “The corruptible body weighs down the soul” recalls Wisdom 9:15.
+[^ix-q4-pain]: Independently located in *City of God* 14.15. The independent Latin text confirms *offensio* (“injury” or “offense”) and *dissensio* (“dissent”) in the same concluding sentence. The source’s distinction between affection, pain, pleasure, and dissent is retained. “More in the same place” is Musculus’s printed direction, not an omission made by the translator.
+
+[^ix-q5-hilary]: The comparison is located in Hilary’s exposition of Psalm 118, section on the nineteenth Hebrew letter, §§8–9; the printed Psalm number follows the Latin numbering (Psalm 119 in the KJV). The enlarged scans confirm the amputation passage and its conclusion that the soul does not follow the severed members. Exact line-by-line comparison with an independent Latin witness remains open.
+[^ix-q5-origin]: Independently located in Augustine, Letter 166, 2.4, in the discussion immediately preceding the extract used in Question IIII. Musculus’s chapter number 3 is retained. *Vitali intentione* denotes the soul’s life-giving activity or tension, as distinguished here from spatial extension; it is not an assertion that the soul occupies a measurable volume.
+[^ix-q5-divided]: The scan prints the affirmative *ut per membrorum partes partibus sit divisa*, without *non*: “that it is divided into parts throughout the parts of the members.” This conflicts with the preceding and following assertions of the soul’s wholeness. The translation retains and flags the printed wording rather than silently inserting a negation; independent collation of this sentence remains necessary.
+[^ix-q5-spirit]: This is the medieval pseudo-Augustinian *On the Spirit and the Soul*, not an authenticated work of Augustine. The heading and its historical chapter number are retained. The analogy with God’s presence and the repeated greater/smaller contrasts are fully preserved.
+
+[^ix-q6-irenaeus]: The passage corresponds to Irenaeus, *Against Heresies* II.33.4 in modern chapter numbering; Musculus’s chapter 61 is retained. His concluding *quasi vitam participans corporis* is rendered literally as sharing in the body’s life, although the argument presents the soul as the body’s life-giving ruler. This unusual construction is not silently reversed.
+[^ix-q6-cyprian]: The printed attribution and heading are retained. Sermons on the principal works of Christ transmitted under Cyprian’s name include medieval material associated with Arnold of Bonneval; the exact identification of this prologue and its textual witness remain unestablished here. This extract should not be treated as authenticated Cyprian without further collation.
+[^ix-q6-city21]: The passage is located in Augustine, *City of God* 21.3. The closing reference is to the rich man in Luke 16:23–24; the source’s *apud inferos* is rendered “in the underworld.” The repeated distinction between the soul’s suffering with the body, in the body, and apart from the body is preserved.
+[^ix-q6-tertullian7]: This extract and the next belong to Tertullian, *On the Resurrection of the Flesh* 7. “Sprinkled with divine power” renders Musculus’s *divina potestate respersa*. The speech clause, including silent prior speech, is retained rather than paraphrased away; the precise Latin intermediary remains unestablished.
+[^ix-q6-tertullian-end7]: Musculus presents this as a separate extract with its own marginal note; it has not been merged with the preceding passage. The next separately headed extract begins the discussion corresponding to chapter 8.
