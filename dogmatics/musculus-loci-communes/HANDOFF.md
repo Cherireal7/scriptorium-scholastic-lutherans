@@ -1,6 +1,6 @@
 # Andreas Musculus — 1563 Loci communes theologici, Volume I
 
-## Current checkpoint — 2026-12-09
+## Current checkpoint — 2026-12-10
 
 **INCOMPLETE translation. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
 
@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **a6dce43**, 2026-12-09; remote master verified. Covers through T69. T70–T73 are subsequent local continuations awaiting the next bulk push.
+- Latest verified translation bulk push: **a6dce43**, 2026-12-09; remote master verified. Covers through T69. T70–T74 are subsequent local continuations awaiting the next bulk push.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and complete QuestionII13 extracts13 margins and complete QuestionIII15 extracts15 margins and QuestionIIII5 extracts5 margins and QuestionV3 extracts3 margins translated. LocusVII heading and all5 outline items, complete30-entry Scripture catena, and complete QuestionI12 extracts12 margins and QuestionII4 extracts4 margins and QuestionIII8 extracts8 margins translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
-- **Exact next untranslated point: PA77 lower, LocusVII QuestionIIII heading Suntne omnia ad utilitatem hominis and Chrysostom On Genesis Homily9 beginning Tu autem charissime et inde misericordiam Dei ineffabilem considera, continuing PA77-IA1.** QuestionIII complete8 extracts8 margins. Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–V through PA67-IA1; LocusVI heading and all5 outline items plus54-entry Scripture catena, complete QuestionI8 extracts8 margins and complete QuestionII13 extracts13 margins and complete QuestionIII15 extracts15 margins and QuestionIIII5 extracts5 margins and QuestionV3 extracts3 margins translated. LocusVII heading and all5 outline items, complete30-entry Scripture catena, and complete QuestionI12 extracts12 margins and QuestionII4 extracts4 margins and QuestionIII8 extracts8 margins and QuestionIIII8 extracts8 margins translated. Repeated excerpts, both language layers of the oracles, verse, marginalia and reference-only pointers retained.
+- **Exact next untranslated point: PA78 lower, LocusVII QuestionV heading Quantanam veneratione et sedulitate and Chrysostom On Genesis Homily8 beginning Ne mireris dilecte homo enim inter visibilia omnia, continuing PA78-IA1.** QuestionIIII complete8 extracts8 margins. Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -385,3 +385,7 @@ Completed QuestionI final5 extracts/margins (total12/12) and all4 QuestionII ext
 ## T73 — 2026-12-09
 
 Completed QuestionIII with8 extracts and8 marginal notes, including all repeated Chrysostom arguments and qualifications concerning sun/farmer cooperation. Compared PA76–PA77 enlarged scans with OCR. Wonders1.1 sixth/seventh-day discrepancy disclosed while retaining printed seventh; Augustine John2.10 independently compared. Chrysostom exact external collation remains open. Resume QuestionIIII heading and Chrysostom Genesis9 on PA77 lower. Coverage:160 earlier identifiers plus part of image161 out of554, about28.9% of source sequence;393 later identifiers plus remainder of PA77. Not word-weighted completion. T70–T73 remain local for bulk push.
+
+## T74 — 2026-12-10
+
+Completed QuestionIIII:8 extracts and8 marginal notes. PA77–PA78 scans/OCR compared, including Ambrose’s entire extended animal/plant argument across the page boundary. Ambrose Book3 parallels located and Augustine FreeChoice3.13.38 identified; Enchiridion10–11 comparison records printed bonum ordinatum against bene ordinatum. All historical natural-history claims preserved; exact Chrysostom collation remains open. Resume QuestionV heading and Chrysostom Genesis8 on PA78 lower. Coverage:162 earlier identifiers plus part of image163 out of554, about29.2% of source sequence;391 later identifiers plus remainder of PA78. Not word-weighted completion. T70–T74 remain local pending bulk push.

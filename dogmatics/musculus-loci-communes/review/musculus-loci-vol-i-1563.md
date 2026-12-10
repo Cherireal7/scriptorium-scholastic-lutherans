@@ -5671,7 +5671,75 @@ On the seventh day he completes the natures of creation, which even now he does 
 
 God, pervading the world, fashions it; present everywhere, he fashions it and does not withdraw anywhere. He does not, as it were, handle from outside the mass which he fashions. By the presence of his majesty he does what he does; by his presence he governs what he has made.[^vii-q3-john]
 
-<!-- RESUME: PA77 lower, LocusVII QuestionIIII heading Suntne omnia ad utilitatem hominis and Chrysostom On Genesis Homily9 beginning Tu autem charissime et inde misericordiam Dei ineffabilem considera remain untranslated and continue PA77-IA1. QuestionIII complete8 extracts8 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
+## Question IIII. Were All Things Created for Man’s Benefit and to Display God’s Magnificence, Even Those Which Seem Evil, Harmful, and Useless?
+
+**Answer.**
+
+### Chrysostom, On Genesis, Homily 9
+
+*Margin: It is elegantly shown how God did not take away every honour and all dominion from fallen man.*
+
+But you, most beloved, consider from this also God’s ineffable mercy: how Adam overturned the entire commandment and transgressed the whole law, yet merciful God, overcoming our offences by his goodness, did not take away every
+
+<!-- Source: PA77-IA1 -->
+
+honour or cast him down from all dominion, but withdrew from our power only those animals which do not contribute much to the usefulness of this life. Those which greatly serve our life and are useful and necessary he left in their service and subjection. Thus he left us herds of oxen so that we might draw the plough, sow, and furrow the earth. He also left many kinds of draught animals to help us transport everything useful. He left flocks of sheep so that we might have what would suffice to clothe us. He left other kinds of living creatures from which many advantages are supplied to us.
+
+For when punishing man for his disobedience he said, “In the sweat of thy face shalt thou eat thy bread.” So that this sweat and labour of ours should not be intolerable, he lightened the trouble of sweat and the burden of labour by the multitude of beasts which labour together with us and bear our hardships.[^vii-q4-chrysostom9]
+
+### In the Same Place, Homily 7
+
+*Margin: All things were made by God for our benefit and to display God’s magnificence.*
+
+For all these things were made not merely for our benefit, but also on account of his immeasurable magnificence. For he made some things for our benefit, others for his magnificence, so that the Maker’s power might be proclaimed the more.
+
+### In the Same Place
+
+*Margin: All things were founded for men’s benefit and to manifest magnificence.*
+
+Behold, what I said is true: that he brought forth not all things for our benefit, but also for his magnificence, so that, seeing the abundance and multitude of creatures, we might be astonished at the Maker’s power and know that by a certain wisdom and ineffable mercy all things were brought forth for man who was yet to be.[^vii-q4-chrysostom7]
+
+### Ambrose, Hexaemeron, Book 3, Chapter 9
+
+*Margin: All things were founded by God for usefulness, and nothing was created without a use.*
+
+Each of the things generated from the earth has a certain particular purpose; each contributes its proper share to completing the fulness of the whole creation. Some things, therefore, spring up for food, others for another use. Nothing is idle; the earth brings forth nothing in vain. What you think useless to yourself is useful to others; indeed, it is often useful to you yourself for another purpose. What does not serve for food supplies medicine; and often the very things harmful to you furnish harmless nourishment for birds or wild beasts.
+
+### In the Same Place
+
+*Margin: Even animals know harmful things and recognize what will benefit them.*
+
+Have sheep and goats indeed learned to avoid what is harmful to themselves, and by smell alone, through a certain mystery of nature, although they lack reason, do they nevertheless recognize a way to escape danger or preserve health, and distinguish alike harmful and beneficial things? So much so that, when they have felt missiles armed with poison, they are often said to seek familiar herbs and apply through these a remedy to the wound? Food, therefore, is medicine to them, so that you may see arrows spring back out of the wound and fly away, and poisons cease to spread.
+
+Indeed, poison is food for deer; a serpent flees a deer but kills a lion; a dragon binds an elephant, whose fall is the victor’s death. Therefore the struggle is most intense on both sides: the one tries to bind a foot in such a position that the conquered animal’s fall cannot harm it; the other strives not to be caught at the extremity of a hind foot or in a narrow path, where it cannot turn itself around and
+
+<!-- Source: PA78 -->
+
+crush the dragon with a heavy tread, or have the help of a following elephant.
+
+Therefore, if irrational animals know by what herbs they may heal themselves or by what aids they may bring themselves help, does man, in whom rational perception is inborn, not know? Or is he so estranged from the truth that he utterly fails to discover what things are suited to each use? Or is he so ungrateful for nature’s good gifts that, because drinking bull’s blood is deadly to man, he therefore thinks this laborious animal ought not to have been born, or ought to have been generated without blood? Its strength, useful for cultivating fields or fit for hauling wagons, and its fitness for nourishment sustain farmers with varied service. To them God, if they recognize their own good gifts, gave all things, saying, “Let the earth bring forth grass, yielding seed after its kind.”
+
+For he included not only spontaneous nourishment, which is found in plants and roots and the other fruits of trees, but also that which is procured by industry and acquired by the cultivation of rural labour. How fitting it is, moreover, that he did not command the earth immediately to pour forth seed and fruits, but determined that first it should sprout, then the fields should grow green, and afterwards the seed should mature according to the distinctive character of its own kind, so that the fields’ charm should never be absent: first they should flourish with pleasing beauty, and afterwards supply the usefulness of fruits.[^vii-q4-ambrose]
+
+### Augustine, On Free Choice, Book 3, Chapter 13
+
+*Margin: Every creature was founded good.*
+
+Every nature, insofar as it is nature, is good; for every defect, precisely insofar as it is a defect, is contrary to nature.[^vii-q4-freechoice]
+
+### Augustine, in the Enchiridion
+
+*Margin: Why God permits evils to exist in his works.*
+
+Almighty God, who possesses supreme power over things, being supremely good, would in no way permit anything evil to exist in his works unless he were so almighty and good that he could do good even out of evil.
+
+### In the Same Place
+
+*Margin: Creatures individually and collectively are very good.*
+
+By the supremely, equally, and unchangeably good Trinity all things were created, neither supremely nor equally nor unchangeably good, yet nevertheless good even individually; but all together are very good, because from them all consists the admirable beauty of the universe. Within it, even that which is called evil, ordered as good and set in its own place, commends good things more eminently, so that they please more and are more praiseworthy when compared with evils.[^vii-q4-enchiridion]
+
+<!-- RESUME: PA78 lower, LocusVII QuestionV heading Quantanam veneratione et sedulitate and Chrysostom On Genesis Homily8 beginning Ne mireris dilecte homo enim inter visibilia omnia remain untranslated and continue PA78-IA1. QuestionIIII complete8 extracts8 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -6841,3 +6909,12 @@ God, pervading the world, fashions it; present everywhere, he fashions it and do
 [^vii-q3-wonders]: The scan explicitly reads *In die septimo … perficit*, “On the seventh day he completes,” in the opening sentence. The independent text reads *In die enim sexto … perfecit*, “For on the sixth day he completed”; the following sentence in both places concerns rest on the seventh day. Musculus’s printed reading is retained and the discrepancy disclosed. Compare *De mirabilibus sacrae Scripturae* 1.1, https://la.wikisource.org/wiki/De_mirabilibus_sacrae_Scripturae . The concluding phrase is read as *abditis naturae sinibus*, “nature’s hidden recesses,” consistent with the parallel’s *ab abditis naturae sinibus*. The historical Augustine attribution remains as printed; see the earlier note concerning this pseudo-Augustinian work.
 
 [^vii-q3-john]: Located and compared at Augustine, *Tractates on John* 2.10, https://www.augustinus.it/latino/commento_vsg/omelia_002_testo.htm . “Chapter 1” in the source heading corresponds to the Gospel chapter under discussion; the sentence comments on John 1:10. *Mundo infusus* is rendered “pervading the world,” retaining the contrast with a craftsman who works from outside his material. Question III is complete with eight extracts and eight marginal notes; this does not certify independent collation of every Chrysostom reference.
+[^vii-q4-chrysostom9]: The repeated *omnem* at the page boundary is a catchword followed by the body word, not a repeated word in the sentence. Genesis 3:19 is quoted with *pane tuo*, “thy bread,” where the KJV has “bread.” The source’s explanation of domestic animals’ continued subjection after the Fall is retained in full. Exact independent collation of the historical Homily 9 reference remains open.
+
+[^vii-q4-chrysostom7]: Two distinct extracts and two marginal notes are retained, although the second repeats and develops the first. The source explicitly combines the distinction between usefulness and magnificence with its concluding statement that all things were brought forth for future man. No harmonizing clause has been supplied. The Latin’s *essent producta* after *sciamus* is rendered according to its evident indirect assertion.
+
+[^vii-q4-ambrose]: The two extracts were located in Ambrose’s *Hexaemeron*, Book 3; see https://la.wikisource.org/wiki/Hexaemeron/III and https://www.documentacatholicaomnia.eu/03d/0339-0397%2C_Ambrosius%2C_Hexameron_Libri_Sex%2C_LT.pdf . The printed heading gives Chapter 9. Historical claims concerning animals, poisons, healing herbs, and the dragon/elephant struggle are retained as part of the quoted argument, not modern zoological assertions. *Draco* is translated “dragon,” preserving the historical designation rather than specifying a modern species. Genesis 1:11 is quoted with “after its kind.” The page boundary PA77-IA1/PA78 is continuous. Exact collation of the full long extract and its historical chapter division remains open.
+
+[^vii-q4-freechoice]: The scan reads Book 3, Chapter 13, rather than the corrupted raw OCR. *Vitium* is rendered “defect,” retaining its general application to nature rather than restricting it to moral wrongdoing. The final sentence is located at *On Free Choice* 3.13.38, https://www.augustinus.it/latino/libero_arbitrio/libero_arbitrio_3_libro.htm . The initial assertion about nature’s goodness is retained as printed; its exact joining with the following sentence remains open to collation.
+
+[^vii-q4-enchiridion]: These passages correspond to Augustine’s *Enchiridion* 11 and 10 respectively, in reversed excerpt order. The scan prints *bonum ordinatum*, rendered “ordered as good,” where the familiar independent text reads *bene ordinatum*, “well ordered”; the apparent corruption is disclosed rather than silently repaired. The marginal note says creatures are individually and collectively “very good,” while the body distinguishes individually “good” from collectively “very good”; both are retained. Question IIII contains eight extracts and eight marginal notes, all preserved.

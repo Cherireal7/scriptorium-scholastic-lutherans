@@ -1,7 +1,7 @@
 {
-  "master_sha256": "7aaa783c6a5a6a733250339e51bc72559fa8eaeed1b17ac5e7d049cfe6be6316",
-  "word_count_including_notes_and_anchors": 126088,
-  "footnote_definitions": 569,
+  "master_sha256": "ca72c6437b61ee01523c04fab2db7877068c38b94b6abe3512bb678b6f939bfb",
+  "word_count_including_notes_and_anchors": 127589,
+  "footnote_definitions": 574,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA77 lower, LocusVII QuestionIIII heading Suntne omnia ad utilitatem hominis and Chrysostom On Genesis Homily9 beginning Tu autem charissime et inde misericordiam Dei ineffabilem considera remain untranslated and continue PA77-IA1. QuestionIII complete8 extracts8 margins. Basil gap PA70-IA1/PA71 remains unresolved."
+    "PA78 lower, LocusVII QuestionV heading Quantanam veneratione et sedulitate and Chrysostom On Genesis Homily8 beginning Ne mireris dilecte homo enim inter visibilia omnia remain untranslated and continue PA78-IA1. QuestionIIII complete8 extracts8 margins. Basil gap PA70-IA1/PA71 remains unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
