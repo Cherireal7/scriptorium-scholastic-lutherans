@@ -8239,7 +8239,70 @@ Hence we know that it is of God both that we will to do good and that we are abl
 
 Therefore every work which is done by us in God, God works in us. For of him, and through him, and in him are all things. From him therefore come both a good will and good working. The Teacher of the Gentiles affirms this in these words: “For it is God which worketh in you both to will and to accomplish according to good will.”[^xi-q4-fulgentius-every]
 
-<!-- RESUME: PA110-IA1, LocusXI QuestionV heading Liberum arbitrium sauciatum a quo et quomodo sanatur; first extract Augustine Spirit and Letter30. QIIII complete42 extracts42 margins. Basil gap PA70-IA1/PA71 unresolved. -->
+
+## Question V. By whom and how is wounded free choice healed?
+
+### Answer
+
+### Augustine, On the Spirit and the Letter, Chapter 30
+
+*[Marginal note: Free choice is not made void through grace, but established.]*
+
+Do we therefore make void free choice through grace? God forbid! Rather, we establish free choice. For just as the law is not made void through faith, so free choice is not made void through grace, but established; for neither is the law fulfilled except by free choice. But through the law comes the knowledge of sin; through faith, the obtaining of grace against sin; through grace, the healing of the soul from the vice of sin; through the soul’s health, freedom of choice; through free choice, love of righteousness; through love of righteousness, the working of the law.[^xi-q5-spirit30]
+
+### Augustine, Against the Pelagians, Book 3
+
+*[Marginal note: Wounded free choice is healed by Christ’s wound.]*
+
+By Christ’s wound our wounded free choice is healed and formed. He turns those who are turned away from him toward himself by his freely given grace; and, so that they may also please God by good works, he works in them both willing and ability. Through mercy preceding and following, he brings their course in this life to completion for the sake of the true life to come.[^xi-q5-hypo-wound]
+
+### The Same
+
+*[Marginal note: How free choice lies wounded is explained.]*
+
+But what does it mean that, leaving him half dead, they departed? He was rightly called half dead, for he had vital movement, that is, wounded free choice, which alone did not suffice for him to return to the eternal life which he had lost; and therefore he is called half dead. Thus the human race lay wounded in the world. But tell me, why did it lie there, if it could rise or be healed by itself, needing no one’s help? But it lay wounded because its own powers did not suffice for it to rise so as to seek a physician, that is, God, to heal it.[^xi-q5-hypo-halfdead]
+
+### The Same
+
+*[Marginal note: Free choice is healed by grace throughout the whole life.]*
+
+Therefore from the day of his advent, when he came to heal the wounded man who lay there, until the day of his return, when he will judge the world, the Lord commands the innkeeper to care for the wounded man entrusted to him,
+
+<!-- source: BNBBAAAAcAAJ, PA111 -->
+
+signifying that from the day when it is given to man by God, through the movement of his mercy, not through merit—which is not found in the wounded man—to be healed, until the day of his being taken up, he cannot attain perfection unless he remains under the care of grace.[^xi-q5-hypo-innkeeper]
+
+### The Same
+
+*[Marginal note: How free choice has been corrupted is demonstrated in the wandering sheep.]*
+
+What else is shown in that sheep lost out of a hundred sheep, except that free choice, having lost the good of ability through the first man’s fault, has strayed from the fellowship of the righteous and cannot return to their fold by itself, unless Christ the good Shepherd, by his unowed grace and his own will, has brought back from the wilderness the one wandering through free choice in the devil’s works, laid upon his shoulders?[^xi-q5-hypo-sheep]
+
+### The Same, Epistle 39
+
+*[Marginal note: Man, deceived and falling through the former good of liberty, is raised up by Christ alone.]*
+
+Observe at last that liberty so deceived the first man that, while he used its reins too indulgently, he fell through presumption into transgression. Nor could he be rescued from it unless, through the provision of regeneration, the advent of Christ the Lord had restored to him the state of his former liberty.[^xi-q5-letter39]
+
+### Bernard, On Grace and Free Choice
+
+*[Marginal note: The threefold liberty of the godly.]*
+
+A threefold liberty has been set before us: from sin, from misery, and from necessity. Nature bestowed upon us at creation the one placed last; to the first we are restored by grace; the middle one is reserved for us in our homeland. Therefore let the first be called the liberty of nature, the second that of grace, and the third that of life or glory. See more in the same place.[^xi-q5-bernard-liberties]
+
+### The Same
+
+*[Marginal note: The threefold operation in the godly belongs not to free choice, but to grace.]*
+
+Those who understand rightly confess a threefold operation, not indeed of free choice, but of divine grace in it or concerning it: first, creation; second, reformation; third, consummation. For first we were created by Christ unto liberty of will; second, we are reformed through Christ into the spirit of liberty, thereafter to be consummated with Christ in the state of eternity.[^xi-q5-bernard-operations]
+
+### The Same
+
+*[Marginal note: Consummation takes place in us, creation without us, reformation with us.]*
+
+Since therefore consummation is to take place concerning us, or also in us, but not by us, whereas creation took place even without us, reformation alone, which in a certain manner takes place with us because of our voluntary consent, will be reckoned to us as merit.[^xi-q5-bernard-consent]
+
+<!-- RESUME: PA111-IA1 top, LocusXII On Predestination: seven-item outline, then Scripture catena. LocusXI complete: QI2/2 QII4/5 QIII46/46 QIIII42/42 QV9/9. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -10021,3 +10084,22 @@ Therefore every work which is done by us in God, God works in us. For of him, an
 [^xi-q4-fulgentius-david]: Located in *To Monimus* I.9. The source repeats at greater length the assertion quoted separately on PA110. Psalm 36:23 and 67:29 in Latin numbering correspond to KJV Psalms 37:23 and 68:28. The print’s “in us” and the wording about willing his way are retained, rather than replaced by the KJV’s wording.
 
 [^xi-q4-fulgentius-every]: Located in *To Monimus* I.10. Romans 11:36 is given with “in him” rather than KJV “to him”; Philippians 2:13 is adapted in the source. Both differences and the repeated attribution of good willing and working to God are preserved. This concludes Question IIII.
+
+
+[^xi-q5-spirit30]: Located in Augustine, *On the Spirit and the Letter* 30.52; compare https://sophiascriptura.com/fathers/augustine-spiritu-litera/49/ . The entire chain of law, faith, grace, healing, freedom, righteousness, and fulfillment is retained. Musculus ends the extract before Augustine’s further elaboration; that material has not been added.
+
+[^xi-q5-hypo-wound]: The heading refers to the pseudo-Augustinian *Hypomnesticon*, Book III. Located in Book III.3 at https://la.wikisource.org/wiki/Hypomnesticon . The print has *informatur* (“formed”) against the independent *reformatur* (“re-formed”); the printed reading is retained. Christ’s wound, freely given grace, willing and ability, and preceding and following mercy are all retained.
+
+[^xi-q5-hypo-halfdead]: Located in *Hypomnesticon* III, in its exposition of Luke 10:30, https://la.wikisource.org/wiki/Hypomnesticon . The print’s grammatical irregularity at the close (*vires … non sufficiebat*, against the independent plural *sufficiebant*) does not change the meaning. The argument concerns the insufficiency of wounded choice, not its nonexistence.
+
+[^xi-q5-hypo-innkeeper]: Located in the same good-Samaritan exposition. *Assumptionis eius* is retained as “his being taken up,” without adding an explicit identification of death or resurrection not supplied by this extract. The innkeeper belongs to Luke 10:35; the interpretation of continuous grace is the quoted author’s exposition.
+
+[^xi-q5-hypo-sheep]: Located in *Hypomnesticon* III.14. The lost sheep recalls Luke 15:4–5. Musculus omits several explanatory glosses present in the independent text, including the identification of the fold with paradise. The entire printed extract is retained without importing those glosses. “Unowed” renders *indebita*, distinguishing gratuitous grace from a debt.
+
+[^xi-q5-letter39]: The passage is found in Innocent I’s letter to the Council of Milevis, included as Letter 182 in Augustine’s correspondence: https://romanletters.org/letters/augustine_hippo/182/?view=original . Musculus’s historical Epistle 39 heading is retained. The quotation also circulated in the doctrinal collection commonly called the *Indiculus*. Its address to perverse teaching is omitted in this source; the shorter opening is translated as printed. Precise intermediary collation remains open.
+
+[^xi-q5-bernard-liberties]: Located in Bernard, *On Grace and Free Choice*, in the discussion of threefold liberty: https://mercaba.org/DOCTORES/BERNARDO/liber_de_gratia_et_libero_arbitr.htm . The initial ordering (sin, misery, necessity) changes to the order of reception (nature, grace, glory); both orders are retained. “Homeland” renders *patria*, the heavenly country. Musculus’s closing reference to further material is retained.
+
+[^xi-q5-bernard-operations]: Located near the close of the same work. Musculus prints *a Christo* (“by Christ”) where the independent text has *in Christo* (“in Christ”); the source reading is retained. The separate prepositions by, through, and with Christ are therefore intentional, not normalized to a single expression.
+
+[^xi-q5-bernard-consent]: Located in the same work immediately following the threefold-operation discussion, with intervening material omitted by Musculus. Creation without us, consummation in us, and reformation with our consent are separately retained. This concludes Question V and Locus XI.
