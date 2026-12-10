@@ -1,7 +1,7 @@
 {
-  "master_sha256": "109e2084ebba3dd86e1f13fde870be52adc17466317823fafa0a1b72364cd470",
-  "word_count_including_notes_and_anchors": 169656,
-  "footnote_definitions": 820,
+  "master_sha256": "19560df3f3b5273b59e1538c6876be3240d1ff896f2be2aff933ae10d539ebaa",
+  "word_count_including_notes_and_anchors": 174484,
+  "footnote_definitions": 857,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA104 QuestionIII heading and Origen On Romans Book7, Si enim ipse quem vult eligit. LocusXI Scripture47 entries1pointer complete; QI2/2; QII4extracts5margins complete. Basil gap PA70-IA1/PA71 unresolved."
+    "PA106-IA1 top, LocusXI QuestionIII Augustine On the Perfection of Righteousness, Per arbitrii libertatem factum. QIII first37 extracts37 margins translated. Basil gap PA70-IA1/PA71 unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

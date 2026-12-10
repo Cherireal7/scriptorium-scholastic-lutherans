@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **5b03690**, 2026-12-10; four accumulated translation commits covering T97–T108 pushed together and remote master verified as 5b03690a797a8b044f704cee9ac7707cc41d4a84. Translation reaches LocusXI QuestionII end, PA104 upper.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–X. LocusX: outline6, Scripture35 entries7 pointers; QI4/4, QII3/3, QIII9/9, QIIII15/15, QV21/21, QVI1/1; total53 extracts53 margins. LocusXI outline5 and complete47-entry Scripture catena (one reference-only pointer; John3 and finalRomans7 each two quotation blocks); QI2 extracts2 margins and QII4 extracts5 margins complete. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA104, QuestionIII heading and Origen On Romans Book7, Si enim ipse quem vult eligit.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–X. LocusX: outline6, Scripture35 entries7 pointers; QI4/4, QII3/3, QIII9/9, QIIII15/15, QV21/21, QVI1/1; total53 extracts53 margins. LocusXI outline5 and complete47-entry Scripture catena (one reference-only pointer; John3 and finalRomans7 each two quotation blocks); QI2 extracts2 margins and QII4 extracts5 margins complete. QIII first37 extracts37 margins translated through PA106 end (T109–T113, local). Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA106-IA1 top, QuestionIII Augustine On the Perfection of Righteousness, Per arbitrii libertatem factum.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -473,3 +473,7 @@ Completed XI Scripture catena47 labels1pointer;QI2/2;QII4 extracts5 margins. PA1
 ### Bulk-push verification — T97–T108
 
 Four accumulated translation commits pushed through5b03690. Remote master SHA matched local HEAD5b03690a797a8b044f704cee9ac7707cc41d4a84. Earlier statements that T97–T108 were local are historical. This verification note is saved locally for the next bulk batch.
+
+### T109–T113 — 2026-12-10
+
+Translated QIII first37 extracts37 marginal notes, PA104–PA106. Enlarged scans compared with defective OCR; PA106-IA1 viewed to establish exact next point only. Origen opening is an objection rather than unqualified conclusion. JeromeJeremiah16/17 mismatch disclosed; two Ctesiphon passages not independently located. AugustineGrace12.24/16.32;Rebuke1.2;TwoLettersI3.6–7/II5.9 located. Printed damnatione versus dominatione preserved. Printed BernardNature23 located in Augustine23.25. John55 maps53.10;added etSacramenta retained. HypomnesticonIII attribution and iusto/juste/vitiato/vitiata variants disclosed. Enchiridion29 maps30;OrangeIIcanon4 located with source omissions retained. Historical sermon numbering and some exact intermediary readings remain open. Resume PA106-IA1 Per arbitrii libertatem factum. Coverage219 of554 source identifiers before resume, about39.5%;335 identifiers remain, plus earlier unresolved Basil gap. This is source-sequence coverage, not word-weighted or final-edition completion. T109–T113 local for next bulk push; latest verified translation push remains5b03690.

@@ -7665,7 +7665,243 @@ For the will is in them all; indeed, they are all nothing else than acts of will
 
 <!-- source: BNBBAAAAcAAJ, PA104 -->
 
-<!-- RESUME: PA104 QuestionIII heading and Origen On Romans Book7, Si enim ipse quem vult eligit. LocusXI Scripture47 entries1pointer complete; QI2/2; QII4extracts5margins complete. Basil gap PA70-IA1/PA71 unresolved. -->
+
+## Question III. Does man have free choice to act well and badly, or only badly?
+
+### Answer
+
+### Origen, On Romans, Book 7
+
+*[Marginal note: The will of choice is not free in good things.]*
+
+For if he himself chooses whom he wills and rejects whom he wills, who shall resist his will? Through all these things this objection undoubtedly endeavors to establish that there is no freedom of choice in man, nor does each person have power over himself, to be saved or to perish.[^xi-q3-origen-objection]
+
+### The Same
+
+*[Marginal note: God knows, foreknows, disposes, and governs men’s wills.]*
+
+It is certain that God not only knows each person’s purpose and will, but also foreknows them. Knowing and foreknowing, as a good and just administrator he uses each person’s character and purpose to accomplish those works which each person’s mind and will chooses.[^xi-q3-origen-foreknowledge]
+
+### Chrysostom, Sermon 1 for the Lord’s Advent
+
+*[Marginal note: Before sin we had free choice to do good; now we by no means have it.]*
+
+Before sin we had free choice to do good, but not afterward. For after sin we cannot by our own strength escape from the devil’s hand. But as a ship, when its rudder is broken, is carried wherever the storm wills, so we are led by the devil from sin to sin, and thus far we shall be permitted to do nothing except what the devil himself wills. And unless God releases us by the mighty hand of his mercy, we shall remain until death in the bonds of our sins.[^xi-q3-chrysostom-advent]
+
+### Jerome, Against the Pelagians, Book 1
+
+*[Marginal note: The saints’ true wisdom is to know themselves imperfect.]*
+
+This is man’s true wisdom: to know himself imperfect. And, so to speak, the perfection of all the righteous in the flesh is imperfect.[^xi-q3-jerome-perfection]
+
+### The Same
+
+*[Marginal note: Free choice has no power.]*
+
+We are preserved not by the power of free choice, but by God’s clemency. The commandments are impossible for nature, possible for grace.[^xi-q3-jerome-commandments]
+
+### The Same
+
+*[Marginal note: To do good is not within our choice.]*
+
+We always pray in vain if it is within our choice to do what we will.[^xi-q3-jerome-prayer]
+
+### Jerome, On Jeremiah, Chapter 9
+
+*[Marginal note: We must trust in the Lord, not in our will.]*
+
+We must trust not in our own will, but in the Lord. Where, then, are those who say that man can be governed by his own choice, and that the power of free choice has been so given that God’s mercy and justice are taken away?[^xi-q3-jeremiah9]
+
+<!-- source: BNBBAAAAcAAJ, PA104-IA1 -->
+
+### The Same, Chapter 10
+
+*[Marginal note: Man is not governed by his own choice.]*
+
+Let the new preachers blush who say that each person is governed by his own choice, when here also the prophet says: “It is not man’s,” etc. And David, Psalm 36: “A man’s steps are directed by the Lord.”[^xi-q3-jeremiah10]
+
+### The Same, Chapter 16
+
+*[Marginal note: Cursed is he who thinks that what he does belongs to his own power.]*
+
+Cursed is he who makes flesh his arm, his strength, and thinks that whatever he has done belongs not to the Lord’s clemency but to his own power. For the heart of him who does this departs from the Lord, since he asserts that he can do what he cannot.[^xi-q3-jeremiah16]
+
+### The Same, Chapter 18
+
+*[Marginal note: Free choice has no power without grace.]*
+
+Where, then, without God’s grace, is the power of free choice and the judgment of one’s own will, when it is a great offense against God to follow one’s own thoughts and do the will of an evil heart?[^xi-q3-jeremiah18]
+
+### Jerome, Letter to Ctesiphon
+
+*[Marginal note: The saints’ perfection is to know themselves imperfect and unprofitable when they have done all things.]*
+
+This is men’s only perfection: if they know themselves to be imperfect. “And ye,” he says, “when ye have done all things, say: We are unprofitable servants; we have done what we ought to do.” If he who has done all things is unprofitable, what must be said of him who has not been able to fulfill them?[^xi-q3-ctesiphon-perfection]
+
+### The Same
+
+*[Marginal note: Those who say that choice is free destroy free choice.]*
+
+But as for their boasting everywhere that free choice is destroyed by us, let them hear, on the contrary, that those destroy freedom of choice who misuse it against the gift of its giver. Who destroys choice: he who always gives thanks to God, and refers whatever flows in his own little stream to the fountain? Or he who says: “Depart from me, for I am clean; I have no need of thee. For thou hast once given me freedom of choice, that I may do what I will. Why dost thou thrust thyself in again, so that I can do nothing unless thou completest thy gifts in me?”[^xi-q3-ctesiphon-fountain]
+
+### The Same
+
+*[Marginal note: No one is governed by his own choice.]*
+
+Do you think that an injury is done to you and freedom of choice destroyed if you always have recourse to God as author, if you depend upon his will and say: “Mine eyes are ever toward the Lord, for he shall pluck my feet out of the snare”? Whence do you also dare to proclaim with a rash tongue that each person is governed by his own choice? If he is governed by his own choice, where is God’s help? If he has no need of Christ as ruler, how does Jeremiah write: “Man’s way is not his own,” and: “A man’s steps are directed by the Lord”?[^xi-q3-ctesiphon-rule]
+
+### Jerome, Against the Pelagians, Book 1
+
+*[Marginal note: He who asserts that men are governed by their own choice destroys God’s help.]*
+
+But what Christian can hear what you set down in another place, that all are governed by their own will? For if not one, nor a few, nor many, but all are governed by their own will, where will God’s help be? And how do you explain this: “A man’s steps are directed by the Lord”? And: “Man’s way is not his own”? And: “No one can receive anything unless it has been given him from above”? And in another place: “For what hast thou that thou didst not receive? If thou didst receive it, why dost thou glory, as if thou hadst not received it?”[^xi-q3-jerome-rule]
+
+### Augustine, On Grace and Free Choice, Chapter 12
+
+*[Marginal note: Those who trust in their own strength are not sons of God.]*
+
+Therefore all those who, with the aid of the law alone added, without the aid of grace, trust in their own strength and are led by their own spirit, are not sons of God.[^xi-q3-grace12]
+
+<!-- source: BNBBAAAAcAAJ, PA105 -->
+
+### The Same, Chapter 16
+
+*[Marginal note: God commands impossible things so that we may know what we ought to ask of him.]*
+
+The Pelagians think that they know something great when they say: “God does not command what he knew could not be done by man.” Who does not know this? But he commands some things which we cannot do precisely so that we may know what we ought to ask of him. For this is the faith which obtains by prayer what the law commands.[^xi-q3-grace16]
+
+### Augustine, On Rebuke and Grace, Chapter 1
+
+*[Marginal note: Free choice exists in evil things, but not likewise in good things.]*
+
+We must therefore confess that we have free choice both to do evil and to do good. But in doing evil each person is free from righteousness and a servant of sin. In good, however, no one can be free unless he has been liberated by him who said: “If the Son shall make you free, then shall ye be free indeed.” Nor is this in such a way that, when someone has been freed from the condemnation of sin, he no longer needs his liberator’s help. Rather, hearing from him, “Without me ye can do nothing,” he should himself say to him: “Be thou my helper; forsake me not.”[^xi-q3-rebuke1]
+
+### Augustine, In the Prologue to On Free Choice
+
+*[Marginal note: The will is a servant of sin.]*
+
+Therefore, unless the will itself is liberated by God’s grace from the servitude by which it has become the servant of sin, and is helped to overcome vices, mortals cannot live rightly and godly.[^xi-q3-prologue-will]
+
+### The Same
+
+*[Marginal note: Man fell of his own accord.]*
+
+But since man cannot rise of his own accord as he fell of his own accord, let us hold with firm faith the right hand of God stretched down to us from above, that is, our Lord Jesus Christ.[^xi-q3-prologue-hand]
+
+### Augustine, On the Spirit and the Letter, Chapter 3
+
+*[Marginal note: Free choice avails only for sinning.]*
+
+For free choice avails anyone for nothing but sinning, if the way of truth is hidden.[^xi-q3-spirit3]
+
+### Augustine, Against Two Letters of the Pelagians, Book 1, Chapter 3
+
+*[Marginal note: No power for good comes from free choice.]*
+
+For he is drawn to Christ to whom it is given to believe in Christ. Power to become sons of God is therefore given to those who believe in him, when this very thing is given: that they believe in him. Unless it is given by God, this power cannot come at all from free choice. For that choice will not be free for good which the Liberator has not liberated. But he has choice free for evil in whom a deceiver, hidden or manifest, has planted delight in wickedness, or who has persuaded himself of it.[^xi-q3-twoletters3]
+
+### The Same
+
+*[Marginal note: The will is not free except in evil things.]*
+
+But this will, which is free in evil things because it delights in evil things, is therefore not free in good things. Nor can man will anything good unless he is helped by him who cannot will evil, that is, by the grace of God through Jesus Christ our Lord.[^xi-q3-twoletters-will]
+
+### The Same
+
+*[Marginal note: No one has a righteous will before grace.]*
+
+No one, therefore, can have a righteous will unless, without any preceding merits, he has received true—that is, freely given—grace from above.[^xi-q3-twoletters-grace]
+
+
+### Augustine, Against the Pelagian Letters, Book 2, Chapter 5
+
+*[Marginal note: Free choice avails for sinning, not for living well.]*
+
+We do not say that free choice perished from human nature through Adam’s sin. Rather, it avails for sinning in men subject to the devil; but it does not avail for living well and godly unless man’s will itself has been liberated by God’s grace and aided toward every good in action, speech, and thought.[^xi-q3-twoletters25]
+
+<!-- source: BNBBAAAAcAAJ, PA105-IA1 -->
+
+### Augustine, Soliloquies, Chapter 25
+
+*[Marginal note: He demonstrates from his own experience the vanity of confidence in human powers.]*
+
+Once I hoped in my own strength, which nevertheless was no strength. And when I thus wished to run, where I believed that I stood more firmly, there I fell more grievously. I went farther backward, not forward, and what I believed I would attain was removed farther from me. Thus, testing my powers in many things, I now recognize, because thou hast enlightened me, that the more I believed I could do by myself, the less I was always able to do. For I used to say, “I shall do this; I shall accomplish that”; yet I did neither this nor that. The will was present; the ability was not. The ability was present; the will was not, because I trusted in my own powers.[^xi-q3-soliloquies25]
+
+### Bernard, On Nature and Grace, Chapter 23
+
+*[Marginal note: Free choice in falling, not in rising.]*
+
+For him to go into sin, free choice, by which he corrupted himself, was sufficient. But to return to righteousness he needs a physician, because he is not sound; he needs a giver of life, because he is dead.[^xi-q3-bernard-nature23]
+
+### Augustine, On John, Tractate 55
+
+*[Marginal note: The defenders of free choice cannot believe in Christ.]*
+
+Behold, I too say that those who think so proudly that they suppose so much should be attributed to the powers of their own will that they deny divine help is necessary for them to live well cannot believe in Christ. For the syllables of Christ’s name and the sacraments of Christ avail nothing where the faith of Christ is resisted. But the faith of Christ and the sacraments consist in believing in him who justifies the ungodly; believing in the Mediator, without whose mediation we are not reconciled to God; believing in the Saviour who came to seek and to save that which was lost; believing in him who said, “Without me ye can do nothing.” He, therefore, who, ignorant of God’s righteousness, by which the ungodly is justified, wishes to establish his own, by which the proud man is convicted, cannot believe in him.[^xi-q3-john55]
+
+### Augustine, Against the Pelagians, Book 3
+
+*[Marginal note: Man, having fallen by himself, is raised by God alone.]*
+
+Therefore man could bring about his fall by himself, because he willed it. But it was not the case that, just as he fell by himself, so immediately after his fall he had strength to rise by himself—that is, by his own will—unless he had been raised by the Lord’s most merciful hand, when it pleased his loving-kindness.[^xi-q3-pelagians3-fall]
+
+### The Same
+
+*[Marginal note: How free choice lost the ability to do good.]*
+
+Therefore, through willing evil, he justly lost the ability to do good, who through the ability to do good could have overcome the willing of evil. God now left him, for his just offence, captive to a depraved will, so that this should be his punishment: not to do what he wills, though, if he had been obedient to God, he could always have been sufficient for every good that he wished. Thus he did not have the willing of evil from the good condition of his nature, as though from an inborn evil, as Manichaeus believes; rather, he conceived it from an evil desire that supervened.[^xi-q3-pelagians3-ability]
+
+### The Same
+
+*[Marginal note: The whole man, with all his choice and powers, is corrupted.]*
+
+Therefore, when we discuss free choice, we discuss not a part of man but the whole. For when the first man sinned, he offended not in some part but in the whole nature in which he was created. Thus, when free choice was corrupted, the whole man was corrupted through it, so that without the help of grace he can neither begin what pleases God nor suffice to accomplish it. But medicine—that is, Christ’s grace—comes first, so that he may be healed, and the will may be restored and prepared in that same corrupted man. This will, always needing help, may, through the illuminating grace of the Saviour, both know God and live according to his will.[^xi-q3-pelagians3-whole]
+
+<!-- source: BNBBAAAAcAAJ, PA106 -->
+
+### The Same
+
+*[Marginal note: How free choice is said to exist and not to exist.]*
+
+There is, therefore, free choice; whoever denies that it exists is not Catholic. And whoever says that it exists in such a way that without God it can neither begin nor accomplish a good work—that is, what pertains to his holy purpose—is Catholic.[^xi-q3-pelagians3-catholic]
+
+### Augustine, Sermon 6 on the Words of the Apostle
+
+*[Marginal note: Since Adam did not stand when sound, let no one glory in his own powers.]*
+
+Let needy and corrupted nature, therefore, not stretch itself up, not boast, not claim strength as its own. O Adam, when thou wast sound thou didst not stand; how hast thou risen by thine own powers?[^xi-q3-sermon6]
+
+### The Same, Sermon 10
+
+*[Marginal note: Creation and re-creation are God’s work; from him we have every good, but evil comes from us.]*
+
+For if he made us men, but we ourselves made ourselves saved, we have done something better than he; for a saved man is better. If, therefore, God made thee a man, and thou hast made thyself a good man, what thou hast done is better. Do not exalt thyself above God. Submit thyself; worship God; prostrate thyself; confess to him who made thee. For no one re-creates except he who creates; no one restores except he who made. Confess that thou hast from God everything good that thou hast; from thyself, whatever is evil.[^xi-q3-sermon10]
+
+### The Same, Sermon 11
+
+*[Marginal note: We experienced in our first parents what free choice can do for evil: though good, they could not preserve themselves.]*
+
+O evil free choice without God! We have experienced what it can do without God. Therefore we have been made miserable, because we have experienced what it can do without God. Behold, man was made good, and through free choice man was made evil. When will an evil man make a good man? Forsaking God through free choice, he could not preserve himself good; and, being evil, will he make himself good? When he was good, he did not preserve himself good; and when he is evil, he says, “I make myself good.” What dost thou do as an evil man, thou who didst perish as a good man?[^xi-q3-sermon11]
+
+### Augustine, Enchiridion, Chapter 29
+
+*[Marginal note: Free choice was lost through the fall.]*
+
+For what good can a lost man do, except insofar as he has been liberated from perdition? Can he do it by the free choice of his will? Far be even this from us! For man, using free choice badly, lost both himself and it. Just as one who kills himself certainly kills himself while living, but does not live by killing himself, nor can raise himself again when he has killed himself, so, when sin was committed by free choice, free choice was lost when sin conquered.[^xi-q3-enchiridion29]
+
+### Augustine, On True Innocence, Chapter 121
+
+*[Marginal note: One’s own ability avails for sinning, but not for doing good.]*
+
+Man has abundant ability of his own for sinning; but he is not sufficient for doing good unless he is justified by him who alone is righteous.[^xi-q3-innocence121]
+
+### The Council of Orange
+
+*[Marginal note: He who denies that the will to be saved comes from the Holy Spirit resists the Holy Spirit.]*
+
+If anyone contends that God awaits our will in order that we may be cleansed from sin, but does not confess that even our willing to be cleansed is brought about in us through the working of the Holy Spirit, he resists the Holy Spirit, who says through Solomon: “The will is prepared by the Lord.”[^xi-q3-orange]
+
+<!-- RESUME: PA106-IA1 top, LocusXI QuestionIII Augustine On the Perfection of Righteousness, Per arbitrii libertatem factum. QIII first37 extracts37 margins translated. Basil gap PA70-IA1/PA71 unresolved. -->
 
 
 
@@ -9270,3 +9506,77 @@ For the will is in them all; indeed, they are all nothing else than acts of will
 [^xi-q2-merits18]: Located in Augustine, *On the Merits and Forgiveness of Sins* II.18.31. The printed heading reads 18, not the raw OCR’s 19. The excerpt stops before the following question about receiving God’s gifts.
 
 [^xi-q2-city14]: Located in Augustine, *The City of God* XIV.6. The opening pronouns refer to the affections enumerated in the passage; The scan prints the awkward genitive *voluntatis*, while the independent Latin has plural *voluntates*, “wills”; “acts of will” represents the intended construction, with the printed anomaly disclosed. Desire, joy, fear, and sorrow are all retained, together with the distinction between an unwanted future event and one already suffered. The extract crosses PA103-IA1/PA104 without a textual gap. Question II has four extracts and five marginal notes.
+
+[^xi-q3-origen-objection]: The source itself calls the denial of freedom an *objection* (*contradictio*), not Origen’s unqualified conclusion. That distinction is essential and is retained despite the compiler’s marginal label. The opening invokes Romans 9:18–19. The passage is identifiable with the discussion in Origen’s Romans commentary VII.14; precise collation of the Latin intermediary remains open.
+
+[^xi-q3-origen-foreknowledge]: The second Origen extract is preserved separately and is not rewritten to harmonize it with the first marginal note. It expressly distinguishes foreknowledge and the use of each person’s purpose. Exact subsection and Latin-witness collation remain open.
+
+[^xi-q3-chrysostom-advent]: Musculus prints *Serm. 1. Domi. Adven.* under Chrysostom. The historical sermon’s precise identity and authenticity are unresolved; the strong denial of postlapsarian power is not on that account altered. The rudderless-ship comparison and conditional liberation by mercy are retained in full.
+
+[^xi-q3-jerome-perfection]: Located in Jerome’s *Dialogue Against the Pelagians*, Book I. The paradox of “imperfect perfection” is retained; it is not reduced to a general statement that people are sinful. Exact subdivision in Musculus’s intermediary remains open.
+
+[^xi-q3-jerome-commandments]: The source joins the statement about divine clemency to the compact nature/grace antithesis. Both sentences and the separate marginal claim are retained. Precise independent collation of this combined excerpt remains open.
+
+[^xi-q3-jerome-prayer]: A separate short extract under *Ibidem*, retained without expansion or merger. The printed marginal note supplies “good,” while the body says “what we will”; that difference is preserved.
+
+[^xi-q3-jeremiah9]: The heading and its chapter number are preserved. The passage concerns dependence upon the Lord and recalls Jeremiah 9:23–24; exact commentary subdivision remains to be independently collated. Neither the concluding “mercy” nor “justice” is omitted.
+
+[^xi-q3-jeremiah10]: Jeremiah 10:23 and Psalm 36:23 Vulgate / KJV 37:23. The incomplete first quotation and printed “etc.” are retained. The old Psalm numbering is preserved in the body and mapped here.
+
+[^xi-q3-jeremiah16]: Musculus prints Chapter 16, but the quoted curse and departure of the heart correspond to Jeremiah 17:5. The source number is retained and the mismatch disclosed. The explanatory repetition “arm, his strength” is preserved.
+
+[^xi-q3-jeremiah18]: The argument refers to Jeremiah 18:12, concerning following one’s own devices and evil heart. Exact independent commentary collation remains open; the printed heading is not expanded with an invented verse number.
+
+[^xi-q3-ctesiphon-perfection]: Jerome’s letter to Ctesiphon is Letter 133 in the standard numbering. The scriptural quotation is Luke 17:10, abbreviated in the source. The question about the servant unable to fulfill all things is part of Jerome’s argument, not an additional biblical quotation.
+
+[^xi-q3-ctesiphon-fountain]: Printed as another extract from the letter to Ctesiphon (Letter 133); the exact passage has not been independently located. The rhetorical opponent’s speech, beginning “Depart from me,” is explicitly preserved as speech Jerome criticizes, not as his own instruction. The source’s stronger marginal wording is retained separately. Its opening recalls Isaiah 65:5, but the following speech is not a continuous biblical quotation.
+
+[^xi-q3-ctesiphon-rule]: Printed under the same Letter 133 heading; exact passage collation remains open. Psalm 24:15 Vulgate / KJV 25:15; Jeremiah 10:23; Psalm 36:23 Vulgate / KJV 37:23. The source places both final sayings after “Jeremiah”; the second is a Psalm reference, and the conflation is disclosed rather than silently rewritten.
+
+[^xi-q3-jerome-rule]: The argument is located in Jerome’s *Dialogue Against the Pelagians*, Book I. Its chain cites Psalm 37:23, Jeremiah 10:23, John 3:27, and 1 Corinthians 4:7. The deliberate sequence “not one, nor a few, nor many, but all” and the repetition of earlier prooftexts are fully retained. Precise section numbering in the historical intermediary remains open.
+
+[^xi-q3-grace12]: Located in *On Grace and Free Choice* 12.24 (Chapter 24 in the consulted English edition). The statement contrasts being led by one’s own spirit with Romans 8:14. The brief extract crosses PA104-IA1/PA105, and its marginal note appears on PA105.
+
+[^xi-q3-grace16]: Printed Chapter 16 retained. The antithesis “Who does not know this? But…” is not smoothed away. The argument distinguishes what can be done with divine aid from what man cannot do unaided; the compiler’s marginal wording is separately preserved. Located in *On Grace and Free Choice* 16.32 in the independent Latin.
+
+[^xi-q3-rebuke1]: John 8:36; John 15:5; Psalm 26:9 Vulgate / KJV 27:9. The opening confession of free choice for good as well as evil, followed by the qualification about liberation and continuing help, is retained in full despite the shorter marginal label. Located in *On Rebuke and Grace* 1.2 (Chapter 2 in the consulted English edition). The print reads *peccati damnatione*, “condemnation of sin,” against *peccati dominatione*, “dominion of sin,” in the independent Latin. The printed reading is retained.
+
+[^xi-q3-prologue-will]: The source heads this as a prologue to *On Free Choice*. The passage belongs to Augustine’s retrospective discussion of that work in the *Retractations*, Book I, rather than being evidence that the early work was originally written against the later Pelagians. The historical placement and heading are retained; precise subdivision remains open.
+
+[^xi-q3-prologue-hand]: The source gives this as a separate *Ibidem* extract. Its exact location in the historical prefatory material remains to be established. The asymmetry between falling voluntarily and rising with help is preserved, together with the identification of God’s right hand as Christ.
+
+[^xi-q3-spirit3]: The final condition, “if the way of truth is hidden,” belongs to the printed body and is not removed in favor of the unqualified marginal summary. The printed Chapter 3 is retained pending precise independent subsection collation.
+
+[^xi-q3-twoletters3]: The argument combines John 6:44 and John 1:12 with the gift of believing. The two alternatives concerning delight in evil—an external deceiver and self-persuasion—are both retained. Located in Book I, section III, paragraph 6 (Chapter 6 in the consulted English edition).
+
+[^xi-q3-twoletters-will]: Located in Book I.3.7 (Chapter 7 in the consulted English edition). A separate repeated-author extract, retaining the explanation “because it delights in evil things” and the full Christological close. No claim that the source’s marginal wording exhausts the body’s qualifications is intended.
+
+[^xi-q3-twoletters-grace]: Located in Book I.3.7. *Verum, hoc est, gratuitam … gratiam* is grammatically irregular in the print; “true—that is, freely given—grace” retains the evident sense without inventing an additional object. The exclusion of preceding merits is explicit and preserved.
+
+[^xi-q3-twoletters25]: Located in Augustine, *Against Two Letters of the Pelagians* II.5.9 (Chapter 9 in the consulted English edition). The explicit denial that free choice itself has perished is retained beside the marginal qualification about its powers. The passage crosses PA105/PA105-IA1.
+
+[^xi-q3-soliloquies25]: Located in *Soliloquia animae ad Deum* 25, transmitted among pseudo-Augustinian devotional works; this is not the early philosophical dialogue *Soliloquies*. The heading is retained. Both converse cases—will without ability, and ability without will—are present in the print and are translated separately. The independent Latin's *longius elongavit* differs slightly from the print's *magis elongatum est*; the latter governs the translation.
+
+[^xi-q3-bernard-nature23]: Although printed under Bernard, the passage is located in Augustine, *On Nature and Grace* 23.25 (Chapter 25 in the consulted English edition). The attribution discrepancy is disclosed without changing Musculus's heading. The scan reads *iret*, “go into,” with the usual long form of the letter i; no conclusion about a distinct Bernard work should be drawn from this heading.
+
+[^xi-q3-john55]: Located in Augustine's *Tractates on John* 53.10, against the printed Tractate 55. The independent Latin reads *Fides autem Christi est*, whereas Musculus has *Fides autem Christi et Sacramenta, est*. The added “and the sacraments” is preserved despite its awkward grammar. “By which the proud man is convicted” follows *qua convincatur superbus*, confirmed in the Latin; the English comparison edition paraphrases this differently. Romans 4:5, Luke 19:10, John 15:5, and Romans 10:3 are invoked.
+
+[^xi-q3-pelagians3-fall]: Located in Book III of the pseudo-Augustinian *Hypomnesticon*, also historically transmitted as a work against the Pelagians. The historical attribution is retained without authenticating Augustine's authorship. The independent Latin has *a lapsu*, while the print has *lapsu*; “after his fall” represents the sequence without adding an argument.
+
+[^xi-q3-pelagians3-ability]: Located in *Hypomnesticon* III.4. The print reads *quem iusto Deus iam delicto captivum*, an anomalous construction which literally yields “for his just offence.” The independent Latin reads *quem juste Deus iam delicto captivum*: God justly leaves the man already captive through his offence. The consequential *iusto/juste* anomaly is disclosed rather than silently corrected. The source's argument rejects an evil inherent in the original created nature; *accidenti* here means supervening, not accidental in the modern sense of unintended.
+
+[^xi-q3-pelagians3-whole]: Located in Book III of the *Hypomnesticon*. Musculus omits an intervening discussion of body, soul, and spirit; it is not imported into his extract. The printed *in eodem vitiato* makes the corrupted man the setting of the restored will, whereas the independent Latin has *in eodem vitiata*, describing the will as corrupted. The source reading governs the translation. The passage crosses PA105-IA1/PA106.
+
+[^xi-q3-pelagians3-catholic]: Located in *Hypomnesticon* III.18. Both the assertion of free choice and the denial of its unaided capacity for a good work are retained. The compiler's marginal question is not substituted for the explicit qualification in the body.
+
+[^xi-q3-sermon6]: The historical heading is retained. Exact correspondence of this sermon number to the modern sermon collection remains unestablished. The question is addressed to Adam in the source; it is not changed into a generalized paraphrase.
+
+[^xi-q3-sermon10]: The argument distinguishes creation from saving restoration. The source's repetitions and the conditional comparison—if man saved himself, he would have done something better than his Creator—are preserved. Exact historical sermon-number collation remains open.
+
+[^xi-q3-sermon11]: The repeated experiment of free choice without God and the closing questions are preserved in full. This passage is reported under modern Sermon 26.3; direct independent Latin collation remains open, and the printed Sermon 11 heading is retained.
+
+[^xi-q3-enchiridion29]: The passage corresponds to *Enchiridion* 30 in standard chapter numbering, against the printed 29. The comparison with self-killing belongs to Augustine's argument about the inability to restore oneself and is retained without abbreviation. Exact wording of the historical intermediary remains open.
+
+[^xi-q3-innocence121]: The work historically printed as Augustine's *On True Innocence* transmits Prosper's collection of Augustinian sentences. This saying is also located in a printed collection of Prosper's works; the precise relation of Musculus's Chapter 121 to other editions' numbering remains to be collated. The printed attribution is preserved.
+
+[^xi-q3-orange]: Second Council of Orange, canon 4. The independent Latin includes *infusionem et operationem* and a concluding Philippians 2:13 quotation; Musculus prints only *operationem* and stops after the Solomon quotation. Neither omitted wording nor the absent conclusion is supplied. The maxim belongs to the Septuagint form of Proverbs 8:35 and does not occur in that form in KJV Proverbs 8:35. The margin says “be saved,” while the body says “be cleansed”; both readings are retained.
