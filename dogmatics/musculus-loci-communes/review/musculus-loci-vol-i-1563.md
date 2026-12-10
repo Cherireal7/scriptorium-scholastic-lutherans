@@ -6153,7 +6153,243 @@ For angels also were at times as men, eating and drinking and offering their fee
 
 It is established that angels bore flesh that was not their own, being by nature of spiritual substance, and, even if of some body, yet of its own kind; but they were capable of being transformed for a time into human flesh, so that they could be seen and meet with men. Therefore, since it has not been related whence they took flesh, it remains for our understanding not to doubt that this belongs to angelic power: to take for itself a body out of no matter. “How much more,” you say, “out of some matter!” That is certain. But nothing is established about this, because Scripture does not set it forth. Moreover, those who can make themselves what they are not by nature—why should they not also be able to make substance out of nothing? If they become what they are not, why should they not become so out of what is not? But what is not, when it comes to be, is out of nothing. Therefore it is neither asked nor shown what afterwards became of their bodies. What was out of nothing became nothing. Those who were able to turn themselves into flesh can turn nothing itself into flesh. It is a greater thing to change nature than to make matter. But if it had been necessary for angels to take flesh from matter, it is surely more credible that it was from earthly matter than from any kind of heavenly substances, since it was of such an earthly quality that it fed on earthly food.[^viii-q2-flesh-matter]
 
-<!-- RESUME: PA84 top, LocusVIII QuestionIII remains untranslated. QuestionI complete27 extracts27 margins; QuestionII complete4 extracts4 margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
+<!-- Source: PA84 -->
+
+## Question III. What Are the Offices of Angels toward Men?
+
+**Answer.**
+
+### Origen, On Numbers, Homily 11
+
+*Margin: Each person's angel will be present at the judgment, bringing forth the one over whom he presided.*
+
+Therefore each of the angels will be present at the judgment at the consummation of the age, bringing with him those over whom he presided, whom he helped, whom he instructed, for whom he always saw the face of the Father who is in heaven. And I think that there will also be an inquiry there, not indeed whether the angel failed in the cultivation of men, but whether human sloth responded altogether unworthily to angelic cultivation.[^viii-q3-numbers]
+
+### Origen, On Leviticus, Homily 9
+
+*Margin: Angels attend the godly and offer what is ours to God.*
+
+Nor are the ministries of angels absent from offices of this kind. For the angels of God ascend and descend to the Son of man; they search and take diligent care to discover what they may find in each of us to offer to God. They look upon and search the mind of each of us, to see whether it has anything of this kind, whether it thinks anything so holy that it deserves to be offered to God. They observe and consider whether any of us is pricked in heart by the things spoken in the church, and turns his mind to repentance.[^viii-q3-leviticus]
+
+### Origen, On Luke, Homily 14
+
+*Margin: Angels, like bishops, exercise care for the churches.*
+
+If it is fitting for one following the sense of the Scriptures to speak boldly, there are two bishops for each church, one visible, the other invisible: the former accessible to the sight of the flesh, the latter to perception. And just as a man, if he has carried out well the stewardship entrusted to him, is praised by the Lord, but if badly, is subject to blame and fault, so also is an angel. For it is written in John's Apocalypse: “But thou hast there a few names which have defiled this or that.” And again: “Thou hast there those who teach the doctrine of the Nicolaitans.” And then: “Thou hast those committing this or that sin”; and the angels to whom the church was entrusted are accused. But if the angels are concerned about how churches are governed, what need is there to speak of men, how great a fear they have, so that by labouring together with the labouring angels they may attain salvation? I think that both an angel and a man can be found together as good bishops of a church, and in a certain way as participants in one work. Since this is so, let us ask almighty God that angels and men, the bishops of churches, may be a help to us; and let us know that both are judged by the Lord on our account. But if they have been judged, and fault and sin have been found not in their lack of care but in our negligence, we shall be reproved and punished. For while they do everything and strive for our salvation, we shall nevertheless be free from sins.[^viii-q3-luke]
+
+### Origen, On Genesis, Homily 9
+
+*Margin: Angels, as guardians and stewards charged with the care of the souls of the godly, rejoice in a sinner's conversion.*
+
+Angels in heaven rejoice over one sinner doing repentance, and glory in the progress of men. For they hold, as it were, the stewardship of our souls; to them, while we are still little children, we are entrusted as to guardians and stewards, until the time appointed by the Father.[^viii-q3-genesis]
+
+<!-- Source: PA84-IA1 -->
+
+### Hilary, On Matthew, Chapter 18
+
+*Margin: Angels offer the prayers of the godly to God.*
+
+That angels preside is established by absolute authority. Therefore angels daily offer to God the prayers of those saved through Christ. Thus it is dangerous to despise one whose desires and petitions are conveyed to the eternal and invisible God by the zealous service and ministry of angels.[^viii-q3-hilary-matthew]
+
+### Hilary, Psalm 135
+
+*Margin: Angels are given to believers as the aid of a superior power against Satan's wickedness.*
+
+For there are angels of the little ones, daily seeing God. These spirits, therefore, have been sent for the salvation of the human race. For our weakness would not withstand so many and so great wickednesses of heavenly spirits unless angels had been given for our protection. For this there was need of the aid of a superior nature.[^viii-q3-hilary-psalm]
+
+### Cyprian, In the Prologue to the Sermons
+
+*Margin: Believers experience the ministry of angels.*
+
+Therefore the angelic spirits who are around him, although they are of an invisible nature, nevertheless make themselves manifest to hearing and sight in their missions; and we very often experience them as ministers of our salvation, whose offices and names are contained in the Holy Scriptures.[^viii-q3-cyprian]
+
+### Basil, Psalm 33, Homily 9
+
+*Margin: The guardianship of angels is the strength and power of the godly.*
+
+Consider how great the nature of angels is, for one angel is likened to an entire army and to a formed rank of many men. Therefore, because of the greatness of the one guarding you, the Lord grants you an entire army; and because of the angel's strength he fortifies you on every side, as with a wall, by his protection.[^viii-q3-basil33]
+
+### Basil, Psalm 48, Homily 13
+
+*Margin: An angel is joined to each believer.*
+
+To each believer an angel is joined, worthy to see the Father who is in heaven.[^viii-q3-basil48]
+
+### Augustine, Soliloquies, Chapter 17
+
+*Margin: The diligent ministry of angels toward believers.*
+
+And therefore with great care and watchful zeal they attend us at all hours and in all places, helping and providing for our needs, and anxiously passing to and fro between us and thee, O Lord, carrying our groans and sighs to thee, so that they may obtain for us the ready favour of thy kindness, and bring back to us the desired kindness of thy grace. For they walk with us in all our ways, enter and go out with us, help those who labour, protect those who rest, encourage those who fight, crown those who conquer, rejoice with those who rejoice, and suffer with those who suffer. Great is their care for us; great is the affection of their love toward us.[^viii-q3-soliloquies]
+
+### Augustine, On the Knowledge of True Life, Chapter 6
+
+*Margin: The stars are moved by the ministry of angels.*
+
+It is established that the sun, moon, and stars are moved through angelic ministries; likewise that winds, rains, hail, lightning, thunder, storms, and breezes are governed by them at God's command.[^viii-q3-true-life]
+
+### Augustine, Sermon 46 to the Brethren
+
+*Margin: The most excellent offices of angels toward us.*
+
+For the angels themselves always stand before God. They are members of God's household, citizens of heaven, princes of Paradise, masters of knowledge, teachers of wisdom, enlighteners of souls, their guardians, zealous keepers of bodies,
+
+<!-- Source: PA85 -->
+
+and defenders of the good. They are guardians of provinces, guarding with all diligence our dignities, spiritual as well as bodily. They obtain victory for us against the demon; through them we are led to the disposition of contrition, repentance, and prayer; through them our deeds or thoughts are joyfully carried to heaven. They are our brothers, who love us greatly, instruct us everywhere, protect us in all things, awaiting our arrival in heaven, and desire that the seats of Paradise be filled by us. These are the most holy spirits who attend us as guardians while we sleep.[^viii-q3-brethren]
+
+### Bernard, Sermon on Angels
+
+*Margin: Angels offer prayers to God.*
+
+We believe that the holy angels attend prayers and offer to God the vows and prayers of men, if they have seen pure hands lifted up without deceit.[^viii-q3-bernard-prayers]
+
+### Bernard, Psalm “He That Dwelleth,” etc., Sermon 11
+
+*Margin: Angels have a command to guard us, not in all ways, but in our ways.*
+
+For neither did he give the angels a command to guard us in all ways, but in all our ways.[^viii-q3-bernard-ways]
+
+### Bernard, Sermon for the Feast of Saint Michael
+
+*Margin: Angels offer to God what is ours; Christ offers what is his for us.*
+
+They offer to God our sweat, not their own; our tears, not theirs; and they bring back to us his gifts, not their own. Not so that minister who is more exalted than all, yet lowlier than all, who offered himself as a sacrifice of praise, who, offering his soul to the Father, ministers his flesh to us even to this day. For the sake, therefore, of so great a minister, it is no wonder if the holy angels deign to minister to us—indeed, do so willingly; for they love us because Christ has loved us.[^viii-q3-bernard-michael]
+
+### Cyril, Against Julian, Book 4
+
+*Margin: The offices and benefits of angels toward us.*
+
+Angels drive harmful beasts away from us, and deliver those captured from their cruelty; and they teach that doing everything praiseworthy is free and unhindered, while they glorify the supreme God together with us. For it is written: “Bless the Lord, all ye his angels. Bless the Lord, all ye his hosts, ye ministers of his, that do his pleasure.” They teach that honours and worship ought to be offered not to themselves, but rather to the supreme God alone.[^viii-q3-cyril]
+
+### Justin, Question 30 to the Orthodox
+
+*Margin: All angels perform a useful office.*
+
+All angels, both those who rule and those who obey, perform an office useful to the heavens and to the things that must be done for man's sake. But those to whom this task has been assigned in turn, to accompany men and be their guardians, are always increased, never diminished. For they accompany either both—I mean soul and body—or the soul after its departure from the body, until the time of the world's restoration. But before they are appointed to accompany and guard men, they obey their own princes in performing other offices for man's sake.[^viii-q3-justin]
+
+### Athenagoras, Embassy for the Christians
+
+*Margin: For what purpose angels were created by God.*
+
+For God created angels for this purpose, that they should provide for the things ordered by him. For although he himself by his universal and common
+
+<!-- Source: PA85-IA1 -->
+
+providence provides for all things, he nevertheless laid upon the angels the particular care of the individual things entrusted to each.[^viii-q3-athenagoras]
+
+## Question IIII. Are Angels Assigned as Guardians to Individual Godly Persons?
+
+**Answer.**
+
+### Origen, On Matthew, Homily 6
+
+*Margin: When angels are given to believers and the godly: Origen's opinion is to be read cautiously.*
+
+Those who hold that an angel is given to men as a helper from the time when, through the washing of regeneration, they have become newborn infants in Christ, will say that it is not credible that a holy angel should preside over the foolish and unbelieving, the erring, those serving vain and unclean desires, those living in malice and envy, hateful and hating one another, fornicators and adulterers, thieves, drunkards, and the rapacious, so that he should be defiled amid such deeds of the man to whom he has been given as guardian. But a man, during the time of his unbelief and of his sins arising from unbelief, is under Satan's angels, evil spirits, and unclean demons. When, however, he has received faith, then Christ, who is the Redeemer, who redeems him from evil lords at the price of his own blood, will hand him over, believing in God, to a holy angel.[^viii-q4-matthew]
+
+### Origen, On Luke, Homily 14
+
+*Margin: Good and evil angels preside over their own provinces.*
+
+For it is not lawful to believe that evil angels preside over their own provinces, and that good angels do not have the same provinces entrusted to them. But what he says concerning individual provinces, I think ought also to be believed generally concerning all men. Two angels attend each person, one of righteousness, the other of iniquity. If there are good thoughts in our heart and righteousness has sprung up in the soul, there is no doubt that the angel of the Lord is speaking to us. But if evil things have been turning in our heart, the devil's angel is speaking to us. Since, therefore, there are two angels for each individual man, so I think that in individual provinces there are differing angels, good and evil.[^viii-q4-luke]
+
+### Origen, On Numbers, Homily 20
+
+*Margin: Angels attend even the least in the church.*
+
+A good angel, an angel of the Lord, attends each of us, even the least who are in the church of God, to direct, admonish, and govern, and daily to see the face of the Father who is in heaven for the correction of our deeds and the obtaining of mercies, as the Lord indicates in the Gospels. And again, according to what John writes in the Apocalypse, an angel presides over each church in general, who is either praised for the people's good deeds or even blamed for their transgressions. In this also I am moved by wonder at an astonishing mystery: that God has such care for us that he even allows his angels to be blamed and reproved on our account. For just as, when a boy is handed over to a tutor, if he happens to appear instructed in studies less worthy and not in accordance with his father's nobility, the blame is immediately referred to the tutor.[^viii-q4-numbers]
+
+<!-- Source: PA86 -->
+
+### Jerome, On Matthew, Book 3
+
+*Margin: Every soul has an angel assigned from birth.*
+
+Great is the dignity of souls, that each has from the beginning of its birth an angel appointed for its protection.[^viii-q4-jerome]
+
+### Bernard, Sermon on Angels
+
+*Margin: The guardianship of angels.*
+
+Thou art kind, O Lord, who art not content with our frail walls, but dost set angelic guardianship over the very guardians of men.[^viii-q4-bernard-walls]
+
+### Bernard, Sermon 12 on the Psalm “He That Dwelleth,” etc.
+
+*Margin: Angels are our tutors.*
+
+And lest anything in heaven be free from the work of caring for us, thou sendest those blessed spirits into ministry for our sake, appointest them to guard us, and commandest them to become our tutors.[^viii-q4-bernard-tutors]
+
+### The Same Work
+
+*Margin: Angels attend the godly as protectors.*
+
+They are present, therefore, and present to thee, not only with thee, but also for thee. They are present to protect; they are present to benefit. What wilt thou render unto the Lord for all that he hath rendered unto thee?[^viii-q4-bernard-protectors]
+
+### The Same Work
+
+*Margin: Those surrounded by angelic guardianship fear nothing.*
+
+Moreover, even if we are so little, and so great a way remains for us—and not merely so great, but also so dangerous—what nevertheless do we fear beneath such guardians? Those who guard us in all our ways can neither be overcome nor led astray, much less lead astray. They are faithful, they are prudent, they are powerful: why do we tremble? Only let us follow them, cleave to them, and abide in the protection of the God of heaven.[^viii-q4-bernard-confidence]
+
+## Question V. What Kind of Life Ought to Be Lived in View of the Guardianship and Presence of Angels?
+
+**Answer.**
+
+### Basil, Psalm 33, Homily 9
+
+*Margin: Sins drive away the angels attending us, as smoke drives away bees.*
+
+An angel attends everyone who believes in the Lord, unless we ourselves have driven him away by wicked works. For just as smoke puts bees to flight, and a foul smell drives away doves, so sin, tearful and foul-smelling, drives away the angel who guards our life.[^viii-q5-basil]
+
+### Bernard, Sermon on Angels
+
+*Margin: What reverence is to be shown to angels.*
+
+In every lodging, in every corner, show reverence to thy angel, and do not dare in his presence what thou wouldst not dare with me looking on. They are therefore present to thee, not only present with thee, but also for thee: they are present to protect; they are present to benefit.[^viii-q5-bernard-reverence]
+
+### Bernard, Sermon 1 on Michael
+
+*Margin: What kind of life is to be lived because of the angels' presence.*
+
+Since these things are so, consider, dearly beloved, how much care we also need, that we may show ourselves worthy of their company, and conduct ourselves in the sight of angels in such a way that we do not offend their holy gaze. For woe to us if at any time, provoked by our sins and negligences, they judge us unworthy of their presence and visitation.[^viii-q5-michael]
+
+<!-- Source: PA86-IA1 -->
+
+### The Same Work
+
+*Margin: We must take care not to offend angels.*
+
+But if we have so necessary a fellowship in angelic condescension, we must avoid offending them, and must especially exercise ourselves in those things in which we know they take delight, etc.[^viii-q5-michael-fellowship]
+
+### Bernard, Psalm “He That Dwelleth,” etc., Sermon 11
+
+*Margin: What gratitude is fitting for the guardianship of angels.*
+
+They are present, therefore, and present to thee, not only with thee, but also for thee; they are present to protect, they are present to benefit. Let us therefore be devout, let us be grateful to such great guardians, let us love them in return, let us honour them as much as we can and as much as we ought. Yet let all our love and honour be rendered to him from whom both they and we have everything whereby we can honour or love, whereby we deserve to be loved or honoured.[^viii-q5-gratitude]
+
+### The Same Work, Sermon 12
+
+*Margin: Angels are not to be offended.*
+
+Walk cautiously, as one attended by angels, as they have been commanded, in all thy ways. In every lodging, in every corner, have reverence for thy angel. Do not dare in his presence what thou wouldst not dare with me looking on. Or dost thou doubt that he whom thou dost not see is present? What if thou wert to hear him? What if thou wert to touch him? What if thou wert to smell him? Consider that the presence of things is not established by sight alone.[^viii-q5-presence]
+
+## Question VI. In What Things Do Angels Differ from Men?
+
+**Answer.**
+
+### Augustine, On the Knowledge of True Life, Chapter 6
+
+*Margin: How the knowledge of angels differs from human knowledge.*
+
+Therefore it is established that angels truly exist, and clearly know all things hidden from us. But this is the difference between their knowledge and ours: they foreknow all the causes of things before they occur, whereas we scarcely, and with great labour, investigate them after the things have actual existence.[^viii-q6-knowledge]
+
+### Gregory, Morals, Book 2
+
+*Margin: In what respect the nature of angels differs from ours.*
+
+In this the angelic nature is distinguished from the condition of our nature: we are both circumscribed by place and confined by the ignorance of blindness. But the spirits of angels are indeed circumscribed by place; nevertheless their knowledge is incomparably enlarged far beyond ours. They are distinguished by knowing things inwardly and outwardly, because they contemplate the very fountain of knowledge. For what do they not know of the things that ought to be known, who know him who knows all things?[^viii-q6-gregory]
+
+<!-- RESUME: PA87 top, next locus DE ANIMA heading and following matter remain untranslated. LocusVIII complete: outline6;Scripture35 entries including3 pointers;QI27/27;QII4/4;QIII18/18;QIIII8/8;QV6/6;QVI2/2 extracts/margins. Basil gap PA70-IA1/PA71 remains unresolved. -->
 
 
 
@@ -7418,3 +7654,71 @@ It is established that angels bore flesh that was not their own, being by nature
 [^viii-q2-resurrection]: The argument distinguishes continued substance from changed activities or condition; *solemnia* is therefore rendered “customary activities.” The Gospel's “as angels” recalls Matthew 22:30 and Mark 12:25. Musculus supplies no chapter number for *On the Resurrection of the Flesh*; exact independent location and Latin collation remain open. All the negative clauses are retained.
 
 [^viii-q2-flesh-matter]: Located in *On the Flesh of Christ*, Chapter 6, https://www.newadvent.org/fathers/0315.htm . The entire argument, including the dialogue with the objector, the angels' spiritual substance and body of its own kind, and their alleged power to assume flesh from nothing, is retained without harmonizing it with later doctrinal distinctions. The compressed *ex nulla substantiam facere* is rendered “make substance out of nothing,” understanding the omitted *materia* from the preceding argument. The narrowing lines at the foot of PA83-IA1 are prose, not a separate poem. This completes Question II's four extracts and four marginal notes.
+
+[^viii-q3-numbers]: Matthew 18:10 underlies the reference to the Father's face. The heading reads Homily 11. *Cultura* is retained as “cultivation,” preserving the comparison between angelic tending and human response. Exact independent collation of the historical homily numbering remains open.
+
+[^viii-q3-leviticus]: John 1:51 underlies the ascent and descent to the Son of man. The extract's claim that angels search human minds is retained without introducing a qualification absent from Musculus. Exact independent collation remains open.
+
+[^viii-q3-luke]: The scan gives Homily 14. A Latin parallel indexed in Jerome's translation of the homilies reproduces the difficult final *nos nihilominus a peccatis vacabimus*, https://www.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Translatio_Homiliarum_XXXIX_Origenis_In_Evangelium_Lucae%2C_MLT.pdf . “We shall nevertheless be free from sins” preserves the apparent literal sense; the sentence sits awkwardly after the warning of punishment, and a textual or interpretative difficulty remains unresolved. No negative has been invented. The first Apocalypse allusion also differs from Revelation 3:4, where the few names have **not** defiled their garments; Musculus's affirmative wording and indefinite “this or that” are retained. The Nicolaitan passage recalls Revelation 2:15. Historical homily numbering and full Latin collation remain open.
+
+[^viii-q3-genesis]: Luke 15:10 and Galatians 4:2 underlie the rejoicing and guardianship language. The image supplies the final phrase about the time appointed by the Father, badly truncated in the raw OCR. The scan reads Homily 9. Exact independent collation remains open.
+
+[^viii-q3-hilary-matthew]: The scan reads Chapter 18. The passage is located in the Latin commentary at https://www.clerus.org/bibliaclerusonline/pt/guz.htm , in the discussion of Matthew 18. The independent opening includes *Fidelium orationibus*, specifying the prayers of the faithful; Musculus begins simply *Praeesse Angelos*. That absent phrase has not been inserted into the translation. *Ambitioso* is rendered “zealous” in its description of angelic service.
+
+[^viii-q3-hilary-psalm]: The scan reads Psalm 135. Matthew 18:10, Hebrews 1:14, and Ephesians 6:12 underlie the argument. “Wickednesses of heavenly spirits” preserves the source's expression without making the protecting angels themselves wicked. Exact independent Psalm location remains open.
+
+[^viii-q3-cyprian]: The heading is abbreviated *In prologo super sermo.*; “In the Prologue to the Sermons” is a provisional expansion. Neither the precise work nor the historical Cyprian attribution has been independently established. The initial “him” lacks an explicit antecedent within this excerpt and is retained without adding one.
+
+[^viii-q3-basil33]: Psalm 33:8 in Latin numbering (34:7 in English) supplies the encampment image. The heading is read as Homily 9. The translation preserves the single angel/whole army comparison and its two explanations. Exact historical homily-number collation remains open.
+
+[^viii-q3-basil48]: The heading reads Psalm 48, Homily 13. The short extract is retained in full as a distinct unit; Matthew 18:10 underlies its closing phrase. Exact independent collation remains open.
+
+[^viii-q3-soliloquies]: The scan reads Chapter 17, not the raw OCR's 7. The devotional work transmitted under Augustine as *Soliloquies* must not be assumed to be his authentic early dialogue of that name; exact identification and attribution of this excerpt remain open. The repeated movements and parallel clauses are all retained.
+
+[^viii-q3-true-life]: The historical Augustine heading is retained with the same attribution reservation as earlier passages from this work, which is also catalogued under Honorius Augustodunensis. The assertion about celestial motion and weather is part of the historical text, not a modern scientific explanation. The printed list is translated term by term without adding categories.
+
+[^viii-q3-brethren]: The heading reads Sermon 46 *Ad fratres*. Exact identification and authorship remain open; the heading alone does not authenticate this as a sermon of Augustine. The physical continuation PA84-IA1/PA85 completes *zelatores*; the catchword does not create a repeated word. “Dignities” retains *dignitates*, and all successive *ipsi sunt* claims are represented.
+
+[^viii-q3-bernard-prayers]: The source says *sine deceptione*, “without deceit”; this has not been replaced by the different formulation in 1 Timothy 2:8. The historical heading supplies no sermon number. Exact independent collation remains open.
+
+[^viii-q3-bernard-ways]: Psalm 90:11 in Latin numbering (91:11 in English). The contrast depends on retaining “our” in the second clause. The scan reads Sermon 11; exact independent sermon collation remains open.
+
+[^viii-q3-bernard-michael]: “Ministers his flesh to us even to this day” retains the explicit *usque hodie* rather than generalizing the statement to past ministry. The source contrasts what angels offer and return with Christ's own offering; none of its paired terms has been omitted. Exact sermon subdivision and independent collation remain open.
+
+[^viii-q3-cyril]: Psalm 103:20–21 in English numbering (102 in Latin) supplies the two quoted clauses. The source omits the latter part of verse 20; it is not supplied. *Liberum fieri facere, et non impeditum* is rendered as the freedom to do what is praiseworthy, without introducing a separate theory of free will. Exact independent collation of *Against Julian* 4 remains open.
+
+[^viii-q3-justin]: The historical heading “Justin, Question 30 to the Orthodox” is retained, without certifying the attribution. *Mutuo* is provisionally rendered “in turn”; the assertion that guardians increase and never diminish is preserved. “Restoration” renders *recreatio* of the world. Exact work attribution, question numbering, and independent text collation remain open.
+
+[^viii-q3-athenagoras]: The passage parallels *A Plea for the Christians* 24, https://www.newadvent.org/fathers/0205.htm . God's universal providence is distinguished from the individual responsibilities assigned to angels. The continuation onto PA85-IA1 is continuous; *providentia* is not duplicated from the catchword. This completes Question III: eighteen extracts and eighteen marginal notes.
+
+[^viii-q4-matthew]: A parallel is found in Origen's *Commentary on Matthew* 13.27–28, https://www.newadvent.org/fathers/101613.htm . Musculus's historical Homily 6 heading and his explicit marginal caution are retained. The catalogue recalls Titus 3:3–5, with additional sins in the Latin extract. The scan reads *malignis Dominis*, “evil lords,” near the end, not a second occurrence of “demons.” No additional category from a different version of Origen has been inserted into the printed list.
+
+[^viii-q4-luke]: The printed Homily 14 reference is retained; the parallel is commonly associated with the homily on the shepherds and angelic care numbered 12 in other divisions. The historical numbering and exact Latin intermediary remain open. The personal and provincial applications are both retained, including the distinction between the angel of righteousness and the angel of iniquity; they are not reduced to a generic assertion of protection.
+
+[^viii-q4-numbers]: Matthew 18:10 and the angel-addresses of Revelation 2–3 underlie the passage. The analogy explicitly allows blame and reproof of the angelic overseer; it has not been softened or omitted. The extract ends with blame referred to the tutor, and its incomplete-sounding comparison is retained at that boundary. Exact independent collation of Homily 20 remains open.
+
+[^viii-q4-jerome]: The heading gives Book 3; the passage concerns Matthew 18:10. “From the beginning of its birth” retains the timing asserted by *ab ortu nativitatis*, even though the earlier Origen extract reports a different opinion. Exact independent Latin collation remains open.
+
+[^viii-q4-bernard-walls]: The scan's difficult construction *nostra fragilitate murorum* is rendered provisionally “our frail walls.” *Ipsis hominum custodibus* means the very guardians of men, over whom angelic guardianship is placed. The exact construction and independent sermon location remain unresolved; the translation does not substitute an invented object of protection.
+
+[^viii-q4-bernard-tutors]: The scan reads Sermon 12 on *Qui habitat*, Psalm 90 in Latin numbering (91 in English). “Tutors” renders *paedagogos*, retaining the analogy with the preceding Origen passage. Exact independent sermon collation remains open.
+
+[^viii-q4-bernard-protectors]: The closing question adapts Psalm 115:12 in Latin numbering (116:12 in English), changing its first person to second person. The source's repeated *adsunt* clauses are all retained. The following extract is separately headed “The Same Work” and retains its own marginal note.
+
+[^viii-q4-bernard-confidence]: The distinctions *superari*, *seduci*, and *seducere* are retained as being overcome, being led astray, and leading astray. Psalm 91's guardianship language underlies the passage. Exact independent collation remains open. This completes Question IIII's eight extracts and eight marginal notes; Question V begins on the same source page.
+
+[^viii-q5-basil]: The source explicitly says *lachrimosum et graveolens peccatum*, rendered “sin, tearful and foul-smelling.” The unusual adjective is retained rather than silently omitted or replaced. The smoke/bees and odour/doves comparisons and their application to angelic guardianship are all present. Exact independent collation of Psalm 33, Homily 9 remains open.
+
+[^viii-q5-bernard-reverence]: This separately headed extract repeats material already translated in Question IIII. The repetition and its distinct marginal note are retained in full. The shift from singular address to plural angels follows the source.
+
+[^viii-q5-michael]: The heading explicitly gives Sermon 1 on Michael. *Frequentia* means the angels' company or attendance here, not a numerical frequency. Exact independent sermon collation remains open.
+
+[^viii-q5-michael-fellowship]: The separate “The Same Work” heading, margin, and final “etc.” are printed on PA86-IA1. No omitted continuation has been invented for the source's abbreviation. *Dignatio* is rendered “condescension,” in the sense of graciously deigning to associate with human beings.
+
+[^viii-q5-gratitude]: The heading gives Sermon 11. The opening repeats the preceding protection language; the concluding reservation that all love and honour be returned to God is retained, together with both the capacity to honour and the worthiness to be honoured. Exact independent sermon collation remains open.
+
+[^viii-q5-presence]: The heading gives Sermon 12. The source explicitly includes hearing, touching, and smelling as alternatives to sight; all three questions are retained. Psalm 91:11 underlies “in all thy ways.” Question V contains six extracts and six marginal notes.
+
+[^viii-q6-knowledge]: The historical Augustine attribution remains subject to the reservation already noted for *On the Knowledge of True Life*, also catalogued under Honorius Augustodunensis. The printed universal claim about foreknowledge of causes is translated without silently qualifying it. Exact independent Chapter 6 collation remains open.
+
+[^viii-q6-gregory]: A magnified crop confirms the heading as Book 2. The closing maxim is independently located in the Latin *Moralia* tradition: https://www.documentacatholicaomnia.eu/01p/0590-0604%2C_SS_Gregorius_I_Magnus%2C_Moralia_Pars_01%2C_LT.pdf . The scan reads *interius et exterius sciendo distincti sunt*, “they are distinguished by knowing things inwardly and outwardly”; an independently indexed quotation has *diffusi* rather than *distincti*. The printed reading is retained, with the exact historical Latin collation unresolved. The narrowing lines at the end are prose. Question VI's two extracts and two marginal notes complete Locus VIII; the catchword announces *De anima* on the next page.

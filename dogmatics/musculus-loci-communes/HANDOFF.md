@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **c86a7bb**, 2026-12-10; five accumulated commits covering T70–T74 pushed together and remote master verified. Translation reaches the end of LocusVII QuestionIIII.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VII through PA79-IA1; LocusVIII heading and all6 outline items plus complete35-entry Scripture catena and QuestionI complete27 extracts27 margins and QuestionII complete4 extracts4 margins translated. LocusVII totals: Scripture30 entries including3 pointers; QI12/12 extracts/margins; QII4/4; QIII8/8; QIIII8/8; QV13/13. Repetitions, marginalia, verse and source-reference anomalies retained.
-- **Exact next untranslated point: PA84 top, LocusVIII QuestionIII.** QuestionI complete27 extracts27 margins and QuestionII complete4 extracts4 margins translated. Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter PP1–PP8 and complete Loci I–VIII through PA86-IA1. LocusVIII: outline6; Scripture35 labelled entries including3 pointers; QuestionI27/27; QII4/4; QIII18/18; QIIII8/8; QV6/6; QVI2/2 extracts/margins. Repetitions, marginalia, verse and source-reference anomalies retained.
+- **Exact next untranslated point: PA87 top, next locus De anima heading and following matter.** Earlier Basil discontinuity remains unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -409,3 +409,11 @@ Completed LocusVIII QuestionI with eleven further extracts and eleven marginal n
 ### T80 — 2026-12-10
 
 Completed QuestionII, four Tertullian extracts and four margins, PA83 lower–PA83-IA1 end, against enlarged scans/OCR. Flesh of Christ3 and6 located independently. Consequential substantiae reading retained against the independent English parallel; Resurrection exact chapter collation open. Resume PA84 top QuestionIII.
+
+### T81–T82 — 2026-12-10
+
+Completed LocusVIII QuestionIII (18 extracts/18 margins), PA84–PA85-IA1 top, and QuestionIIII (8/8), PA85-IA1–PA86. Enlarged scans compared against raw OCR. Hilary Matthew18 and Athenagoras Plea24 located; Origen Matthew13.27–28 parallel consulted. Origen Luke final vacabimus and affirmative Revelation allusion, historical homily numbering, Cyprian title, pseudo-Augustinian attributions and Bernard wall construction disclosed. No invented repair. Resume PA86 lower QuestionV.
+
+### T83 — 2026-12-10
+
+Completed LocusVIII QuestionsV–VI, PA86 lower–PA86-IA1 end: six/six and two/two extracts/margins. Repeated Bernard passages fully retained. Enlarged scans/OCR compared; heading crop confirms Gregory Book2. Basil lachrymosum and Gregory distincti retained and flagged. This completes the Angels locus, with 65 extracts and 65 marginal notes across its six questions. Resume PA87 De anima.
