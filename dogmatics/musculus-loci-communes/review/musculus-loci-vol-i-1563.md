@@ -13371,7 +13371,579 @@ For truth cannot be understood otherwise than by exposing as false those things 
 
 # XVII. On the Church
 
-<!-- RESUME: PA173-IA1 top, LocusXVII On the Church outline next. XVI QVI complete40/35;QVII complete2/2. QIIII count audit and earlier Basil gap unresolved. -->
+## Outline of the Locus
+
+I. What the Church is. Whence it arises. That there is one Church dispersed throughout the whole world, and that it diligently guards the doctrine handed down by the apostles.
+
+II. Where the Church is to be sought.
+
+III. That the Church is built upon an immovable foundation which will never collapse: Peter's confession.
+
+IIII. How the Church spreads, even under the greatest persecution and suppression.
+
+V. That in the Church the good and the wicked are always together, to be separated only at the end of the world.
+
+VI. That the Church is never barren or without true members dwelling unanimously in one house.
+
+VII. Who ought to be cast out of the Church. Who separate themselves and depart.
+
+VIII. What the use of ecclesiastical goods ought to be. Whether they may be transferred to profane uses.[^xvii-outline]
+
+## Scriptural Testimonies: The Church
+
+**Genesis 4.** Then men began to call upon the name of the Lord.[^xvii-gen4]
+
+**Genesis 25.** And the sons struggled together in her womb, and Rebecca said: “If it is so, why is this happening to me?” She went, therefore, to inquire of the Lord. But the Lord said to her: “Two nations are in your womb, and two peoples will be divided from your bowels; the one will be stronger than the other, and the elder will serve the younger.”[^xvii-gen25]
+
+**Genesis 29.** “Truly the Lord is in this place, and I did not know it.” And he was afraid and said: “How dreadful is this place! This is nothing other than the house of God and the gate of heaven.”[^xvii-gen29]
+
+**1 Kings 19.** See the chapter concerning Elijah and the seven thousand preserved.[^xvii-kings19]
+
+**Isaiah 1.** Unless the Lord of hosts had left us a very small remnant, we would have been like Sodom and like Gomorrah.[^xvii-isa1]
+
+**Isaiah 5.** See the chapter.[^xvii-isa5]
+
+**Isaiah 10.** For though your people Israel should be like the sand of the sea, a remnant in it will be saved.[^xvii-isa10]
+
+**Isaiah 46.** Hear me, house of Jacob, and all the remnant of the house of Israel, who are borne by me from the womb and carried by me from birth. Even to old age I am the same, and even to gray hairs I will carry you. I have made, and I will bear; I will carry and deliver, etc.[^xvii-isa46]
+
+**Isaiah 49.** But Zion said: “The Lord has forsaken me, and my Lord has forgotten me.” Does a woman forget her infant, so as not to have mercy on the son of her womb? But even if she should forget, yet I will not forget you. Behold, I have engraved you upon both these hands, etc.[^xvii-isa49a]
+
+**In the same place.** Thus says the Lord God: “Behold, I will lift up my hand to the nations, and raise my standard to the peoples, and they will bring you sons in their bosom, and your daughters will be carried on their shoulders. And kings will be your foster-fathers and their queens your nurses; with face lowered to the earth they will bow down to you and lick the dust of your feet,” etc.[^xvii-isa49b]
+
+**Isaiah 55.** See the whole chapter concerning the consolation, sustenance, happiness, and tranquillity of the Church, etc.[^xvii-isa55]
+
+**Isaiah 60.** See the whole chapter.[^xvii-isa60]
+
+**Psalm 12.** See the whole psalm concerning the little flock of the pious and the multitude of the impious.[^xvii-ps12]
+
+**Psalm 63.** O God, you are my God; at the earliest dawn I seek you. My soul thirsts for you, my flesh longs for you, in this parched and thirsty land which lacks water.
+
+Thus may I behold you in your sanctuary, that I may see your power and your glory.
+
+For your goodness is more desirable than life itself, etc. More follows.[^xvii-ps63]
+
+**Psalm 65.** Blessed is the man whom you choose, whom you bring near to yourself; he will dwell in your courts. We shall be satisfied with the good things of your house and of your holy temple.[^xvii-ps65]
+
+**Psalm 74.** See the whole psalm, the prayer of the Church under persecution.[^xvii-ps74]
+
+**Psalm 79.** See the whole psalm, a prayer under persecution of the Church.[^xvii-ps79]
+
+**Psalm 80.** See the whole psalm, a prayer under persecution of the Church.[^xvii-ps80]
+
+**Psalm 83.** See the whole psalm, a prayer against the enemies of the Church.[^xvii-ps83]
+
+**Psalm 84.** How lovely are your dwelling places, O Lord of hosts!
+
+My soul burns and even wastes away for the courts of the Lord. My heart and my flesh cry out to the living God.
+
+Even the sparrow has found itself a home, and the swallow a nest where she may lay her young: your altars, O Lord of hosts, my King and my God.
+
+Blessed are those who dwell in your house; they will praise you continually.
+
+Happy are those whose strength is placed in you, in whose hearts are the paths.[^xvii-ps84a]
+
+**In the same place.** For one day in your courts is better than a thousand elsewhere; I prefer to sit at the threshold of God's house than to dwell in the tents of the impious.[^xvii-ps84b]
+
+**Psalm 85.** See the whole psalm, a prayer for the Church.[^xvii-ps85]
+
+**Psalm 87.** See the whole psalm, a praise of the Church.[^xvii-ps87]
+
+**Matthew 8.** See the account of the little boat.[^xvii-matt8]
+
+**Matthew 16.** You are Peter, and upon this rock I will build my Church, and the gates of hell will not prevail against it, etc.[^xvii-matt16]
+
+**John 10.** See Christ's discourse concerning the shepherd and the sheep.[^xvii-john10]
+
+**Ephesians 1.** And he subjected all things beneath his feet, and gave him as head over all things to the Church itself, which is his body, the fullness of him who fills all things in all.[^xvii-eph1]
+
+**Ephesians 4.** See the chapter.[^xvii-eph4]
+
+**Ephesians 5.** Christ loved the Church and gave himself up for her, that he might sanctify her, having cleansed her by the washing of water through the Word, that he might present her to himself as a glorious Church, having no spot or wrinkle or anything of this kind, but that she might be holy and blameless.[^xvii-eph5a]
+
+**In the same place.** For we are members of his body, of his flesh and of his bones.[^xvii-eph5b]
+
+**Colossians 1.** And he is the head of the body, the Church, etc.[^xvii-col1]
+
+**1 Timothy 3.** Which is the Church of the living God, the pillar and foundation of the truth.[^xvii-tim3]
+
+**2 Timothy 2.** Nevertheless, God's firm foundation stands, having this seal: “The Lord knows those who are his,” etc.[^xvii-tim2]
+
+## Question I. What Is the Church? Whence Does It Arise? Has the One Church Dispersed throughout the Whole World Preserved the Doctrine Handed Down by the Apostles?
+
+### Answer
+
+### Tertullian, On Prescription against Heretics
+
+*[Marginal note: The churches propagated among the nations are offspring of the apostles' churches.]*
+
+As long as he lived on earth, he himself proclaimed his teaching, whether openly to the people or separately to his disciples. From these he had chosen twelve principal men to be at his side, appointed as teachers for the nations. Therefore, when one of them had fallen away, as he returned to the Father after the resurrection he commanded the remaining eleven to go and teach the nations, baptizing them into the Father and into the Son and the Holy Spirit. Immediately, therefore, the apostles—whose title signifies those sent—having taken Matthias by lot as the twelfth in Judas's place, on the authority of the prophecy in David's psalm, obtained the promised power of the Holy Spirit for mighty works and speech. First they bore witness throughout Judea to faith in Jesus Christ and established churches. Then, having gone forth into the world, they proclaimed the same doctrine of the same faith to the nations, and accordingly founded churches in every city. From these the other churches thereafter borrowed, and daily borrow, the shoot of faith and the seeds of doctrine, so that they might become churches. And through this they themselves also will be reckoned apostolic, as offspring of apostolic churches.[^xvii-q1-prescription-first]
+
+### In the Same Place
+
+*[Marginal note: Which churches are truly apostolic.]*
+
+Every family must be reckoned according to its origin. Thus, although there are so many and such great churches, they are that one first Church from the apostles, from which all derive. Thus all are first and all apostolic, since all demonstrate one unity: the sharing of peace, the name of brotherhood, and the mutual pledge of hospitality—rights governed by no other principle than the one transmission of the same sacred mystery. From this, therefore, we frame our prescription.[^xvii-q1-prescription-unity]
+
+If the Lord Jesus Christ sent the apostles to preach, no other preachers are to be received than those whom Christ appointed, because no one else knows the Father except the Son and him to whom the Son has revealed him. Nor does the Son appear to have revealed him to any others than the apostles, whom he sent to preach precisely what he had revealed to them.
+
+But what they preached—that is, what Christ revealed to them—I shall here prescribe ought to be proved in no other way than through those same churches which the apostles themselves founded, preaching to them themselves, both by the living voice, as they say, and afterwards by letters. If these things are so, it follows that every doctrine which agrees with those apostolic churches, the mother churches and sources of the faith, is to be reckoned true, since they undoubtedly hold what the Church received from the apostles, the apostles from Christ, and Christ from God. But all remaining doctrine is to be judged beforehand as false which savors of anything contrary to the truth of the churches, the apostles, Christ, and God.
+
+### In the Same Place
+
+*[Marginal note: Communion must be maintained with the apostolic churches, and those who say that the apostles did not know everything must not be tolerated.]*
+
+We are in communion with the apostolic churches because our doctrine is in no way different: this is the testimony of truth. But since the proof is so ready that, if it is brought forward at once, nothing remains to be reconsidered, let us meanwhile, as though it had not been brought forward by us, give room to the opposing party, if they think they can raise anything to weaken this prescription. They commonly say that the apostles did not know everything, driven by the same madness by which they turn around and say that the apostles indeed knew everything but did not hand everything down to everyone. In either case they expose Christ to reproach, as having sent apostles either insufficiently instructed or insufficiently straightforward. For who of sound mind can believe that those men were ignorant of anything whom the Lord appointed as teachers, keeping them inseparable from him in companionship, discipleship, and daily life, to whom he explained every obscure matter separately, saying that it was given to them to know mysteries which the people were not permitted to understand?[^xvii-q1-prescription-knowledge]
+
+### Tertullian, Against Marcion, Book 4
+
+*[Marginal note: What was handed down by the apostles has always been held sacred in all the churches.]*
+
+In sum, if it is established that what is earlier is truer, that what is from the beginning is earlier, and that what is from the apostles is from the beginning, it will certainly be established likewise that what has been held sacred among the churches of the apostles was handed down by the apostles.[^xvii-q1-marcion4]
+
+### Tertullian, On Repentance
+
+*[Marginal note: The Church is in one and another.]*
+
+The body cannot act joyfully at the affliction of one member: the whole must grieve with it and work together for its remedy. In one and another is the Church, and the Church is Christ. Therefore, when you stretch yourself out at the knees of the brethren, you touch Christ, you entreat Christ. Likewise, when they shed tears for you, Christ suffers, Christ beseeches the Father. What the Son asks is always easily obtained.[^xvii-q1-repentance]
+
+### Irenaeus, Against Valentinus, Book 1, Chapter 3
+
+*[Marginal note: The Church is the guardian of the faith.]*
+
+The Church, scattered throughout the whole world, diligently guards the faith received from the apostles, as though inhabiting one house; and she believes in the same way, as though having one soul and one heart; and she proclaims, teaches, and hands down these things in harmony, as though possessing one mouth. For although the languages in the world are dissimilar, nevertheless the force of the tradition is one and the same.[^xvii-q1-irenaeus-guard]
+
+### In the Same Place
+
+*[Marginal note: The churches everywhere on earth have one faith.]*
+
+Neither do the churches founded in Germany believe or hand down otherwise, nor those among the Celts, nor those in the East, nor those in Egypt, nor those in Libya, nor those established in the middle of the world. But just as the sun, God's creature, is one and the same throughout the whole world, so also the light—the proclamation of truth—shines everywhere and enlightens all men.[^xvii-q1-irenaeus-world]
+
+### In the Same Place, Book 3, Chapter 4
+
+*[Marginal note: The Church is the repository of the apostles' doctrine.]*
+
+The apostles most fully brought together into the Church all things belonging to the truth, as a rich man into a repository, where everyone who wishes may take from her the drink of life. For she is the entrance to life. But all the rest are thieves and robbers, and therefore one ought to avoid them, but to love with great diligence the things belonging to the Church and to lay hold of the tradition of truth.[^xvii-q1-irenaeus-repository]
+
+### Cyprian, Letters, Book 1, Letter 8
+
+*[Marginal note: The Church is one.]*
+
+God is one, and Christ is one, and the Church is one, and there is one chair founded upon the rock by the Lord's voice. Another altar cannot be established, nor a new priesthood made, besides the one altar and the one priesthood. Whoever gathers elsewhere scatters. Whatever is instituted by human fury so that the divine arrangement is violated is adultery, is impiety, is sacrilege.[^xvii-q1-cyprian8]
+
+### Cyprian, Treatise 3, On the Simplicity of Prelates
+
+*[Marginal note: The one Church is spread throughout the whole world.]*
+
+The Church is one, and by the increase of her fruitfulness she extends more widely into a multitude. Thus the sun has many rays but one light, and the tree many branches but one strength founded upon a tenacious root. And when very many streams flow from one fountain, although their number seems spread abroad through the largeness of the overflowing abundance, unity is nevertheless preserved in the source. Tear a ray of the sun from its body: the unity of light admits no division. Break a branch from the tree: it will not be able to put forth fruit. Cut a stream off from the fountain: cut off, it will dry up. So also the Lord's Church, suffused with light, stretches her rays throughout the whole world; yet it is one light which is diffused everywhere, and the unity of the body is not divided. In the abundance of her richness she extends her branches over the whole earth; she spreads more widely her generously flowing streams. Yet there is one body, one source, and one mother, abundant in the successive fruits of her fertility. By her childbirth we are born, by her milk we are nourished, by her spirit we are given life.[^xvii-q1-cyprian-unity]
+
+### Cyprian, Letters, Book 1, Letter 3
+
+*[Marginal note: Peter answers in the Church's voice, and only those who remain in God's house are the Church.]*
+
+Yet Peter, upon whom the Church had been built by that same Lord, speaking alone for all and answering with the Church's voice, says: “Lord, to whom shall we go? You have the words of eternal life, and we have believed and known that you are the Son of the living God.” He thus signifies and shows that those who have withdrawn from Christ perish by their own fault, but that the Church, which believes in Christ and holds fast what she has once known, never departs from him, and that those who remain in God's house are the Church.[^xvii-q1-cyprian3]
+
+### Epiphanius, Against Heresies, Book 1, Tome 2
+
+*[Marginal note: The Church is the guardian of apostolic doctrine.]*
+
+For the Church, although dispersed throughout the whole world even to the ends of the earth, has received from the apostles and their disciples the faith which is in one almighty God, who made heaven and earth and the seas and all things that are in them; and in one Christ Jesus, the Son of God, incarnate for our salvation; and in the Holy Spirit, who through the prophets proclaimed the mysteries of the dispensation, and the advent, the birth from a virgin, the passion, the resurrection from the dead, and the assumption in the flesh into heaven of the beloved Christ Jesus our Lord, and his coming from heaven in the glory of the Father to restore all things and to raise up all the flesh of the whole human race.[^xvii-q1-epiphanius]
+
+### In the Same Place
+
+*[Marginal note: Just as one sun shines everywhere in the world, so the one Church shines everywhere on earth through the proclamation of truth.]*
+
+Neither do the churches founded among the Germans believe or hand down otherwise, nor those in Spain, nor among the Celts, nor in the East, nor in Egypt, nor in Libya, nor those established in the middle of the world. But just as the sun, God's creature, is one and the same throughout the whole world, so also the proclamation of truth shines everywhere and illumines all men who wish to come to knowledge of the truth. And neither will one of the Church's leaders who is very powerful in speaking say anything different from these things—for no one is above the teacher—nor will one weak in speaking diminish this tradition. Since the faith is one and the same, neither does he who can say much about it say more than he ought, nor does he who says little diminish it.[^xvii-q1-epiphanius-again]
+
+### In the Same Place, Book 2, Tome 1, Heresy 59
+
+*[Marginal note: The Church is the royal road, but the ways of men go astray.]*
+
+For God's holy Church is the royal road and the way of truth. But each of these, having left the royal road and turned either to the right or to the left, when thereafter it has given itself too much to error, is pulled apart; and in each sect the shamelessness of error no longer has any measure. Come, therefore, servants of God, you children of God's holy Church, who know the sure rule and walk in the way of truth: do not be drawn back by voices and by the words of anyone's fabricated promise. For their ways are erroneous, and the path of their corrupted understanding slopes away. They boast of great things and are ignorant of small ones; they promise liberty, while they themselves are slaves of sin. They glory in great things, and have made themselves altogether without a share in small ones.[^xvii-q1-epiphanius59]
+
+### Chrysostom, On Ephesians 4, Sermon 10
+
+*[Marginal note: The Church is a house built from souls of differing honor.]*
+
+For the Church is nothing other than a house built from our souls. But the house itself is not of equal honor in all its parts: rather, of the stones from which it has been completed, some are splendid and illustrious, while others are of lesser glory and more obscure.[^xvii-q1-chrysostom10]
+
+### Ambrose, On Luke, Book 3, Chapter 2
+
+*[Marginal note: The Church is the mother of the living.]*
+
+Therefore the Church is the mother of the living, whom God built upon Christ Jesus himself, the chief cornerstone, in whom the whole structure, joined together, grows into God's temple.[^xvii-q1-ambrose3]
+
+### Ambrose, On Luke, Book 2, Chapter 12
+
+*[Marginal note: The Church consists of two things.]*
+
+The Church therefore consists of two things: that you either do not know how to sin or cease to sin. For repentance abolishes the offense; wisdom guards against it.[^xvii-q1-ambrose2]
+
+### Augustine, On John, Tractate 6, on Chapter 1
+
+*[Marginal note: Adam sleeps, and Eve is made; Christ dies, and the Church arises.]*
+
+Adam sleeps so that Eve may be made; Christ dies so that the Church may be made. Eve is made from the side of the sleeping Adam; when Christ is dead, his side is pierced with a spear so that the sacraments may flow forth by which the Church is formed.[^xvii-q1-john6]
+
+### Augustine, Questions 65, Question 45
+
+*[Marginal note: The Church flows from Christ's side, as Eve was taken from Adam's side.]*
+
+For just as a rib is taken from the sleeping Adam so that a wife may be made, so also blood is poured from the side of the dying Christ so that the Church may be built. For by sharing in Christ's body and blood, the Church is made Christ's wife.[^xvii-q1-questions45]
+
+## Question II. Where Is the Church to Be Sought?
+
+### Answer
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 40
+
+*[Marginal note: Where the Church is, there is the Spirit.]*
+
+Where the Church is, there also is the Spirit; and where God's Spirit is, there are the Church and all grace. But the Spirit is truth.[^xvii-q2-irenaeus40]
+
+### Cyprian, Letters, Book 1
+
+*[Marginal note: Who are the true Church.]*
+
+Yet Peter, upon whom the Church had been built by the same Lord, speaking alone for all and answering with the Church's voice, says: “Lord, to whom shall we go? You have the words of eternal life.” He thus signifies and shows that those who have withdrawn from Christ perish by their own fault, but that the Church, which believes in Christ and holds fast what she has once known, never departs from him, and that those who remain in God's house are the Church.[^xvii-q2-cyprian]
+
+### Ambrose, On Isaac, Book 1, Chapter 5
+
+*[Marginal note: Where the Church is.]*
+
+For where is the Church, except where the priestly rod and grace flourish?[^xvii-q2-isaac5]
+
+### Augustine, Against the Letter of Petilian, Chapter 2
+
+*[Marginal note: Where the Church is to be sought.]*
+
+The question between us and the Donatists is: Where is the Church? What, then, shall we do? Shall we seek her in our own words, or in the words of her head, our Lord Jesus Christ? Rather, we ought to seek her in his words, who is truth and knows his own body most perfectly. For the Lord knows those who are his.[^xvii-q2-petilian2]
+
+### In the Same Place, Chapter 3
+
+*[Marginal note: The Church is to be sought in God's Word.]*
+
+But, as I had begun to say, let us not hear: “I say this; you say this”; rather, let us hear: “Thus says the Lord.” There certainly are books of the Lord to whose authority we both assent, which we both believe, and which we both serve. There let us seek the Church; there let us examine our case.[^xvii-q2-petilian3]
+
+### In the Same Place
+
+*[Marginal note: The Church is to be sought in God's Word.]*
+
+Therefore let those things be removed from our midst which we recite against one another, not from the divine canonical books, but from elsewhere.[^xvii-q2-remove]
+
+### In the Same Place
+
+*[Marginal note: The Church is to be shown from divine oracles.]*
+
+I do not wish to demonstrate the holy Church by human proofs, but by divine oracles.[^xvii-q2-oracles]
+
+### In the Same Place, Chapter 4
+
+*[Marginal note: Who truly are in the Church.]*
+
+The whole Christ is head and body: the head is God's only-begotten Son, and his body is the Church; bridegroom and bride, two in one flesh. Whoever disagrees with the holy Scriptures concerning the head himself, even if they are found in all the places in which the Church has been designated, are not in the Church. And conversely, whoever agrees with the holy Scriptures concerning the head himself and does not share in the Church's unity is not in the Church, because concerning Christ's body, which is the Church, they disagree with Christ's own testimony. More in the same place.[^xvii-q2-headbody]
+
+### In the Same Place, Chapter 10
+
+*[Marginal note: The Church is to be sought in God's Word.]*
+
+I have the most manifest voice of my shepherd commending the Church to me and setting her forth without any ambiguity. I shall blame myself if I choose to be seduced by men's words and to wander away from his flock, which is the Church herself, especially since he has warned me, saying: “Those who are my sheep hear my voice and follow me.” Behold, his voice is clear, open, and heard. For how will one who does not follow him dare to call himself his sheep? Let no one say to me: “What did Donatus say? Or what did Parmenian say? Or Pontius? Or any one of them?” For neither must we assent to Catholic bishops if they perhaps err anywhere so as to hold anything contrary to the canonical Scriptures.[^xvii-q2-chapter10]
+
+### In the Same Place, Chapter 11
+
+*[Marginal note: The Church is to be sought in God's Word.]*
+
+But if you declaim or recite anything else, after the voice of our shepherd has been most openly declared to us through the mouths of the prophets, through his own mouth, and through the mouths of the evangelists, we do not admit your voices, we do not believe them, we do not receive them. “Those who are my sheep,” says the heavenly shepherd, “hear my voice and follow me.” His voice concerning the Church is not obscure. Whoever does not wish to wander from his flock, let him hear him, let him follow him.[^xvii-q2-chapter11]
+
+### Augustine, Against the Epistle of Manichaeus, Chapter 5
+
+*[Marginal note: The authority of the Church.]*
+
+But I would not believe the Gospel unless the authority of the Catholic Church moved me.[^xvii-q2-manichaeus5]
+
+### In the Same Place
+
+But far be it from me not to believe the Gospel.
+
+For the understanding of these sayings, however, see there the subject under discussion concerning the false apostleship of Manichaeus.[^xvii-q2-manichaeus-again]
+
+### In the Same Place, Chapter 4
+
+*[Marginal note: What things ought to hold us in the Church's bosom.]*
+
+For in the Catholic Church—to pass over the purest wisdom, to knowledge of which few spiritual men attain in this life, so as to know it indeed in the smallest part, because they are men, but nevertheless without doubt; for the rest of the multitude is made most secure not by keenness of understanding but by simplicity of believing—to pass over, then, this wisdom, which you do not believe to be in the Catholic Church, there are many other things which most justly hold me in her bosom.
+
+The agreement of peoples and nations holds me. Authority holds me, begun by miracles, nourished by hope, increased by love, strengthened by antiquity. The succession of priests holds me, from the very seat of the apostle Peter, to whom the Lord after his resurrection entrusted his sheep to be fed, down to the present episcopate. Finally, the very name Catholic holds me, which, not without reason, amid so many heresies this Church alone has so retained that, although all heretics wish to be called Catholics, when any stranger asks where people assemble at the Catholic church, none of the heretics dares to point out his own basilica or house. These so many and so great, most precious bonds of the Christian name rightly hold the believing man in the Catholic Church, even if, because of the slowness of our understanding or the desert of our life, truth does not yet show itself most openly.[^xvii-q2-manichaeus4]
+
+### Bernard, On the Lord's Ascension, Sermon 6
+
+*[Marginal note: One who separates himself from the company of the apostles is not in the Church.]*
+
+You are mistaken, holy Thomas; you are mistaken if you hope to see the Lord while separated from the company of the apostles. Truth does not love corners; separate lodgings do not please him. He stands in the midst: that is, he delights in common discipline, common life, and common pursuits.[^xvii-q2-bernard6]
+
+## Question III. Is the Church Built upon an Immovable Foundation That Will Never Collapse: Peter's Confession?
+
+### Answer
+
+### Origen, On Matthew, Homily 1
+
+*[Marginal note: The Church is not built upon Peter alone.]*
+
+But if you think that the whole Church is built by God upon that one Peter, what do you say of James and John, the sons of thunder, or of each of the apostles? Therefore, although it was truly said to Peter, “You are Peter, and upon this rock I will build my Church, and the gates of hell will not prevail against it,” nevertheless it appears to have been said to all the apostles and to every perfect believer, since all are Peter and rocks, and in all the Church of Christ is built. And against none of those who are such do the gates of hell prevail.[^xvii-q3-origen1]
+
+### Hilary, On the Trinity, Book 2
+
+*[Marginal note: What the immovable foundation of the Church is.]*
+
+This, therefore, is the one immovable foundation; this is the one blessed rock of faith, confessed by Peter's mouth: “You are the Son of the living God.” It sustains in itself as many arguments of truth as the accusations of perverse questioning and unbelief shall raise. In the remaining things there is now the dispensation of the Father's will.[^xvii-q3-hilary2]
+
+### Hilary, On Psalm 126
+
+*[Marginal note: The Church must be placed not upon earth or loose sand, but upon the prophets and apostles.]*
+
+This house, therefore, must be built by God. For, erected by human works, it does not endure; established by the teachings of the world, it does not stand; nor will it be guarded by the empty labor of our solicitude. It must be erected otherwise and guarded otherwise: it must not be begun upon earth, nor upon loose and slipping sand, but its foundation must be laid upon the prophets and apostles. It must be increased with living stones, with the cornerstone holding them together, and built up through the growth of their mutual joining into a perfect man and into the measure of Christ's body. It must also be adorned with the beauty and splendor of spiritual gifts. Built thus by God—that is, by his teachings—it will not fall.[^xvii-q3-psalm126]
+
+### Hilary, On the Trinity, Book 6
+
+*[Marginal note: The Church is built upon the rock of Peter's confession.]*
+
+Upon this rock of confession, therefore, is the building of the Church; but the perception of flesh and blood does not reveal the understanding of this confession. This is the mystery of divine revelation: not merely to name Christ the Son of God, but to believe it.[^xvii-q3-hilary6]
+
+### In the Same Place
+
+*[Marginal note: Peter's faith is the foundation of the Church.]*
+
+This faith is the foundation of the Church; through this faith the gates of hell are powerless against her. This faith has the keys of the heavenly kingdom. Whatever this faith has loosed or bound on earth is also bound and loosed in heaven.[^xvii-q3-hilary-faith]
+
+### In the Same Place
+
+*[Marginal note: What the foundation of the Church is.]*
+
+This is the Father's revelation, this is the foundation of the Church, this is the assurance of eternity. From this she has the key of the kingdom of heaven; from this her earthly judgments are heavenly.[^xvii-q3-hilary-revelation]
+
+### Chrysostom, Sermon on Pentecost
+
+*[Marginal note: The Church is built upon Peter's faith and confession, not upon Peter.]*
+
+“Upon this rock,” he said, not “upon Peter.” For he built his Church not upon a man, but upon Peter's faith. And what was that faith? “You are Christ, the Son of the living God.” He called the Church a rock, receiving the waves and not wavering. For the Church has received so many temptations, yet is not overcome. What does “upon the rock” mean? It means upon the confession, upon the words of piety.[^xvii-q3-pentecost]
+
+### Chrysostom, On Matthew, Chapter 16, Homily 55
+
+*[Marginal note: The Church is founded upon Peter's faith and confession.]*
+
+“And I say to you: You are Peter, and upon this rock I will build my Church”—that is, upon the faith and confession. Here he openly foretold that there would be a great multitude of those who were and are going to believe; he causes Peter to apprehend higher things and appoints him shepherd of the Church that is to be.[^xvii-q3-matthew55]
+
+### Cyril, On the Trinity, Book 4
+
+*[Marginal note: The Church is built upon Peter's confession.]*
+
+“And I say to you that you are Peter, and upon this rock I will build my Church, and the gates of hell will not prevail against her.” By the play upon the name, I think, he called the rock nothing other than the disciple's unshaken and most steadfast faith, upon which the Church of Christ would be so founded and established that she would not fall, but would be impregnable to the gates of hell, remaining forever.[^xvii-q3-cyril4]
+
+### Augustine, The City of God, Book 18, Chapter 54
+
+*[Marginal note: The Church is built not upon Peter, but upon Peter's words concerning Christ.]*
+
+Therefore we who are and are called Christians believe not in Peter, but in him in whom Peter believed, being built up by Peter's words concerning Christ. Christ, Peter's teacher in the doctrine which leads to eternal life, is himself our teacher.[^xvii-q3-city18]
+
+### Augustine, On John, Tractate 124
+
+The Church does this, blessed in hope in this sorrowful life. Of this Church the apostle Peter, because of the primacy of his apostleship, bore the person in a figurative universality. For insofar as concerned him personally, by nature he was one man, by grace one Christian, by more abundant grace one and the same first apostle. But when it was said, “To you I will give the keys of the kingdom of heaven.”[^xvii-q3-john124]
+
+### Ambrose, On the Mystery of the Lord's Incarnation, Chapter 5
+
+*[Marginal note: Peter's faith is the Church's foundation against all heresies.]*
+
+Faith, therefore, is the foundation of the Church. For it was said not of Peter's flesh, but of his faith, that the gates of death would not prevail against it; rather, the confession conquered hell. And this confession excludes not merely one heresy. For since the Church, like a good ship, is often beaten by many waves, the Church's foundation ought to prevail against all heresies. The day would fail me sooner than the names of heretics and diverse sects. Yet against them all this faith is universal: that Christ is God's Son, everlasting from the Father and born of a virgin.[^xvii-q3-incarnation5]
+
+### Ambrose, On the Epistle to the Ephesians, Chapter 2
+
+*[Marginal note: The Church's foundation is faith in the New and Old Testament.]*
+
+“Built upon the foundation of the apostles and prophets”—that is, placed upon the New and Old Testament. For what the apostles preached, the prophets had said would come to pass. Although in Corinthians he says, “God has placed in the Church first apostles, secondly prophets,” these are other prophets. For in that place he discusses the ordering of the Church, but here the foundation of the Church. For the prophets made the arrangements, while the apostles laid the foundations. Hence the Lord says to Peter: “Upon this rock I will build my Church”—that is, in this confession of the Catholic faith I establish believers unto life. For David also made the arrangements for God's house and marked out the place where it should be built; but Solomon laid its foundation.[^xvii-q3-ephesians2]
+
+### Ambrose, Letters, Book 7, Letter 44
+
+*[Marginal note: The Church always remains immovable.]*
+
+The sea is indeed great and spacious, but do not fear, because he himself founded her upon the seas and prepared her upon the rivers. Therefore, not without reason, amid so many straits of the world the Lord's Church, as built upon the apostolic faith, remains immovable and perseveres with an unshaken foundation against the assaults of the raging sea. She is washed by the waves, not shaken; and although the elements of this world often resound in it with a great crash, she nevertheless has a most secure harbor of salvation in which to receive those who are struggling.[^xvii-q3-ambrose44]
+
+### Augustine, Reconsiderations, Book 1, Chapter 21
+
+*[Marginal note: The Church is built upon the rock, not upon Peter.]*
+
+“You are Peter, and upon this rock I will build my Church.” This was to be understood of him whom Peter confessed, saying, “You are the Son of the living God,” as though Peter, named from this rock, represented the person of the Church which is built upon this rock. For it was not said to him, “You are the rock,” but “You are Peter,” and he received the keys of the kingdom of heaven. But the rock was Christ, whom Simon confessed; for, as the whole Church confesses, he was called Peter.[^xvii-q3-reconsiderations21]
+
+### Cyril, On the Trinity, Book 4
+
+*[Marginal note: The Church is founded upon the rock, Peter's faith.]*
+
+By the play upon the name, I think, he called the rock nothing other than the disciple's unshaken and most steadfast faith, upon which the Church of Christ would be so founded and confirmed that she would not fall, but would be impregnable to the gates of hell, remaining forever.[^xvii-q3-cyril-repeat1]
+
+### Cyril, On the Simplicity of Prelates, Treatise 3
+
+*[Marginal note: Whether the keys of the Church were given to Peter alone.]*
+
+The Lord speaks to Peter: “I say to you,” he says, “that you are Peter, and upon this rock I will build my Church, and the gates of hell will not overcome her. To you I will give the keys of the kingdom of heaven; and what you bind on earth will also be bound in heaven, and whatever you loose on earth will also be loosed in heaven.” And to the same man after his resurrection he says: “Feed my sheep.”
+
+And although after his resurrection he grants equal power to all the apostles and says, “As the Father sent me, so I send you. Receive the Holy Spirit. If you forgive anyone's sins, they are forgiven him; if you retain anyone's, they will be retained,” nevertheless, so that he might manifest unity, he arranged by his authority the origin of that same unity to begin from one. Certainly the other apostles were what Peter was, endowed with an equal fellowship of both honor and power; but the beginning proceeds from unity, so that the Church may be shown to be one.[^xvii-q3-cyril-prelates]
+
+### Bernard, Sermon 23 on the Song of Songs
+
+*[Marginal note: The Church is fortified with help from heaven and earth.]*
+
+It goes well with you, O mother Church; it goes well with you in the place of your pilgrimage. Help comes to you from heaven and from earth. Those who guard you neither slumber nor sleep. Your guardians are the holy angels; your watchmen are the spirits and souls of the righteous.[^xvii-q3-bernard23]
+
+### Bede, On 1 Corinthians, Chapter 1
+
+*[Marginal note: The Church is built upon Peter's confession, not upon Peter.]*
+
+“I say to you: You are Peter,” etc. For Christ is the rock; Peter is the Christian people. For “rock” is the primary name: therefore Peter is named from the rock, not the rock from Peter, just as Christ is not named from Christian, but Christian from Christ. “You are Peter,” therefore, he says, “and upon this rock,” which you recognized, saying, “You are Christ, the Son of the living God,” “I will build my Church”—that is, upon myself, the Son of God, I will build my Church. Upon myself I will build you, not myself upon you.[^xvii-q3-bede1]
+
+### Cyril, On the Trinity, Book 4
+
+*[Marginal note: The Church is built upon Peter's confession.]*
+
+“You are Peter,” etc. By the play upon the name, I think, he called the rock nothing other than the disciple's unshaken and most steadfast faith, upon which the Church of Christ would be so founded and established that she would not fall, but would be impregnable to the gates of hell, remaining forever.[^xvii-q3-cyril-repeat2]
+
+## Question IIII. How Does the Church Spread, Even under the Greatest Persecution and Suppression?
+
+### Answer
+
+### Tertullian, In the Book against the Jews
+
+*[Marginal note: The propagation of the Church among all nations, and Christ's name now reigns everywhere on earth.]*
+
+Thus says the Lord God to my Christ, the Lord, whose right hand I have held, so that the nations may hearken to him: “I will break the strength of kings; I will open gates before him, and cities will not be shut to him.” We see this very thing fulfilled. For whose right hand does God the Father hold, except that of Christ his Son, whom all nations have hearkened to—that is, in whom all nations have believed—whose heralds, the apostles, are shown in David's psalms? “Their sound,” he says, “has gone out into all the earth, and their words to the ends of the earth.”
+
+For in whom else have all nations believed, except Christ, who has already come? For in whom have the other nations believed: Parthians, Medes, Elamites, those inhabiting Mesopotamia, Armenia, Phrygia, Cappadocia, and those dwelling in Pontus and Asia, Pamphylia, those staying in Egypt and inhabiting the region of Africa which is beyond Cyrene, Romans and residents, and also Jews in Jerusalem and the remaining nations? Already there are the diverse peoples of the Gaetulians and the many territories of the Moors, all the regions of Spain and the diverse nations of Gaul, and places of the Britons inaccessible to the Romans but subject to Christ, and those of the Sarmatians, Dacians, Germans, and Scythians, and of many hidden nations, provinces, and many islands unknown to us, which we are less able to enumerate. In all these places the name of Christ, who has already come, reigns in power, before whom the gates of all cities are open and none are closed, before whom iron bars have been broken and bronze gates opened.[^xvii-q4-tertullian-nations]
+
+### In the Same Place, on Christ's Eternal Kingdom
+
+*[Marginal note: Christ's kingdom surpasses the empires of all the most powerful kings in extent and propagation.]*
+
+For if Solomon reigned, it was only within the bounds of Judea: the limits of his kingdom are marked from Beersheba to Dan. If Darius reigned over the Babylonians and Parthians, he had no power further beyond the limits of his kingdom; he did not have power among all nations. If Pharaoh reigned over the Egyptians, or whoever succeeded him by inheritance of the kingdom, he obtained dominion over his kingdom only there. If Nebuchadnezzar with his petty kings ruled from India to Ethiopia, he had the limits of his kingdom. If Alexander the Macedonian ruled, he never held all Asia and the remaining regions after he had conquered them. If the Germans rule, they are still not permitted to pass beyond their boundaries. The lands of Britain are enclosed within the Ocean's circuit. The nations of the Moors and the barbarous peoples of the Gaetulians are hemmed in by the Romans, so that they do not pass beyond the limits of their regions.
+
+What shall I say of the Romans, who diminish their empire by the garrisons of their legions, and cannot extend the forces of their kingdom beyond those nations? But Christ's kingdom and name extend everywhere: everywhere he is believed in, everywhere adored, and everywhere bestowed equally upon all. With him a king has no greater favor, nor does any overbearing barbarian have greater joy; nor are the merits of anyone's dignities or birth distinguished. He is equal toward all, King to all, Judge to all, God and Lord to all.[^xvii-q4-tertullian-kingdom]
+
+### Hilary, On the Trinity, Book 7
+
+*[Marginal note: The Church grows and is strengthened in persecution.]*
+
+Great is the power of truth: although it cannot be understood through itself, it shines forth through those very things which oppose it, so that, remaining immovable in its nature, it daily obtains and acquires assurance of its nature. For this is peculiar to the Church: that she conquers when she is injured, understands when she is challenged, and prevails when she is forsaken.[^xvii-q4-hilary7]
+
+### Jerome, In the Life of Malchus
+
+*[Marginal note: The Church grew under persecution.]*
+
+From the Savior's advent to our own age—that is, from the apostles to the dregs of our time—the Church of Christ was born and grew up, increased through persecutions, and was crowned by martyrdoms. And after she came to Christian princes, she became greater indeed in power and riches, but less in virtues.[^xvii-q4-malchus]
+
+### Jerome, To Theophilus
+
+*[Marginal note: The Church was founded by suffering insults rather than inflicting them.]*
+
+By shedding blood and by suffering insults rather than inflicting them, Christ's Church was founded; through persecutions she grew; by martyrdoms she was crowned.[^xvii-q4-theophilus]
+
+### Augustine, On True Innocence, Question 158
+
+*[Marginal note: How the Church is exercised by persecutions.]*
+
+Let the Church's enemies be accounted in error in whatever way, or be corrupted by malice. If they receive power to afflict her bodily, they exercise her patience. If they oppose her only by thinking wrongly, they exercise her wisdom. And, so that even enemies may be loved, they exercise her benevolence, because God works all things together for good for those who love him.[^xvii-q4-innocence158]
+
+### Augustine, On the Christian Struggle, Chapter 12
+
+*[Marginal note: The Church was strengthened by enduring, not by resisting.]*
+
+But the Catholic Church, spread far and wide throughout the whole world, breaking their assaults in former times, was strengthened more and more, not by resisting, but by enduring.[^xvii-q4-struggle12]
+
+### Augustine, The City of God, Book 18, Chapter 52
+
+*[Marginal note: Whether the Church will suffer more than ten persecutions before Antichrist.]*
+
+Therefore I do not think that this either should rashly be asserted or believed, as some have thought or think: that the Church will suffer no more persecutions, until the time of Antichrist, than those she has already suffered—that is, ten—and that the eleventh and last will be that of Antichrist. For they count the first under Nero; the second under Domitian; the third under Trajan; the fourth under Antoninus; the fifth under Severus; the sixth under Maximinus; the seventh under Decius; the eighth under Valerian; the ninth under Aurelian; the tenth under Diocletian and Maximian. For because the plagues of the Egyptians were ten before God's people began to depart from there, they think these must be referred to this interpretation, so that Antichrist's last persecution may seem like an eleventh plague, in which the Egyptians, while pursuing the Hebrews as enemies, perished in the Red Sea, while God's people crossed on dry ground. More in the same place.[^xvii-q4-city52]
+
+## Question V. Whether good and evil people have always been together in the Church, to be separated only at the end of the world
+
+### Answer
+
+### Origen, On Ezekiel, Homily 2
+
+*[Marginal note: Good and evil people in the Church.]*
+
+Just as each threshing floor is enclosed and is full of grain and chaff, and neither is it all grain nor, again, all chaff, so in the churches on earth one person is grain, another chaff.[^xvii-q5-ezekiel2]
+
+### Origen, On Joshua, Homily 21
+
+*[Marginal note: It is impossible to purge the Church completely, in which good and evil people are always together.]*
+
+Therefore, just as in the Gospel the tares are allowed to grow together with the wheat, in the same way here also in Jerusalem—that is, in the Church—there are some of these Jebusites who lead an ignoble and degenerate life, who are perverse in faith, deeds, and their entire manner of life. For it is not possible to purge the Church completely while she is on earth, so that no ungodly person and no sinner appears to remain in her, but all in her are holy and blessed, and in them no stain of sin at all is found. But just as it is said of the tares, “Lest perhaps, in rooting up the tares, you root up the wheat together with them,” so this can also be said concerning those in whom sins are either doubtful or hidden.[^xvii-q5-joshua21]
+
+### Cyprian, Letters, Book 3, Chapter 3
+
+*[Marginal note: We must not withdraw from the Church because of the tares, but take care that we ourselves are grain.]*
+
+For although tares are seen to be in the Church, neither our faith nor our charity ought nevertheless to be hindered, so that, because we see tares in the Church, we ourselves withdraw from the Church. We need only labor that we may be grain, so that, when the grain begins to be stored in the Lord's barns, we may receive fruit according to our work and labor. The apostle says in his epistle: “But in a great house there are not only vessels of gold and silver, but also of wood and clay, and some indeed are honorable, but some dishonorable.” Let us take pains, and labor as much as we can, that we may be a vessel of gold and silver. But to break the earthen vessels has been granted to the Lord alone, to whom the iron rod also has been given.[^xvii-q5-cyprian3]
+
+### Epiphanius, Against Heresies, Book 2, Tome 1, Heresy 61
+
+*[Marginal note: The Church is compared to a ship.]*
+
+Now the holy Church of God is like a ship. A ship does not consist of one kind of wood, but of different kinds. And indeed it has its rim of one kind of wood, but not in one form. Its anchors, however, are of another material. Its masts likewise and decks, and the parts of the stern, the sides and passages, likewise those of the sails, down to the tillers and rudders and all the other things, have their construction from different kinds of wood. But each heresy consists, as it were, of one kind of wood and does not display the form of the Church.[^xvii-q5-epiphanius61]
+
+### Jerome, Against the Luciferians
+
+*[Marginal note: Noah's ark was a type of the Church.]*
+
+Noah's ark was a type of the Church, as the apostle Peter says: “In Noah's ark a few—that is, eight souls—were saved through water; baptism also, of a corresponding form, now saves us.” Just as in that ark there were kinds of all animals, so in this Church there are people of all nations and ways of life. As there were a leopard and kids, a wolf and lambs, so here both righteous people and sinners—that is, vessels of gold and silver—are accommodated together with those of wood and clay.[^xvii-q5-luciferians]
+
+### Augustine, Sermon 21 On the Seasons
+
+*[Marginal note: The Church has chaff and grain.]*
+
+Brothers, we have often said, we shall often say, and, however long we have said it, we ought to say that the Church of this time has both chaff and grain. Let no one seek to expel all the chaff except at the time of winnowing. Let no one abandon the threshing floor before the time, lest perhaps, because he is unwilling to bear with sinners, he be found outside the threshing floor and be gathered by the birds before he enters the barn.[^xvii-q5-sermon21]
+
+### In the Same Place
+
+*[Marginal note: In the Church the evil can now become good, and the good evil. Therefore let no one exalt himself; let no one despair.]*
+
+Whoever is still evil should not think that no one is good. Whoever is good should not think that he alone is so. Meanwhile let it be said thus: those who are good should bear with the evil; those who are evil should imitate the good. Let neither the good be lifted up into pride nor the evil be broken by dangerous despair. For now those who are good can offend God, and those who are evil, if they amend themselves promptly, can obtain God's mercy. But when we have departed from this life, neither will a good person ever be able to become evil, nor one who is evil come to goodness.[^xvii-q5-sermon21b]
+
+### Augustine, On John, Tractate 11
+
+*[Marginal note: The people of the Church are from Jacob, not from Esau.]*
+
+God does not make his people from Esau, but he makes them from Jacob. One seed, different persons conceived; one womb, different persons born.[^xvii-q5-john11a]
+
+### In the Same Place
+
+*[Marginal note: In the Church two peoples are always struggling.]*
+
+They struggled in their mother's womb, and it was said to Rebecca, while they struggled there: “Two peoples are in your womb.” Two men, two peoples, a good people and an evil people, yet they struggled in one womb. How many evil people are in the Church! And one womb carries them until they are distinguished at the end.[^xvii-q5-john11b]
+
+### In the Same Place
+
+*[Marginal note: In the Church two discordant peoples are always together in this life.]*
+
+Will they always be together? At the end they come forth into the light; the birth is disclosed which here is represented in a sacrament, and then it will appear: “Jacob I loved; Esau I hated.”[^xvii-q5-john11c]
+
+### Augustine, On Psalm 119
+
+*[Marginal note: The evil can be with us on the threshing floor, but not in the barn.]*
+
+Unity must not be abandoned; God's Church must not be cut apart. God will judge afterward concerning the evil and the good. If now the evil cannot be separated from the good, they must be borne with for a time. The evil can be with us on the threshing floor; they cannot be in the barn. And perhaps those who appear evil today will be good tomorrow. And those who are proud of their goodness today will be found evil tomorrow.[^xvii-q5-psalm119]
+
+### Augustine, On John, Chapter 6, On Chapter 1
+
+*[Marginal note: Good and evil people are in the Church, but as grain and chaff.]*
+
+We confess that there are both good and evil people in the Catholic Church, but as grain and chaff. Otherwise one baptized by grain is chaff, and one baptized by chaff is grain. Otherwise, if someone is baptized by grain, it is valid, and one baptized by chaff is not valid. It is false that “This is he who baptizes.” But if it is true that “This is he who baptizes,” then what is given by him is valid.[^xvii-q5-john6]
+
+### Ignatius the Martyr, Epistle 3
+
+*[Marginal note: Two contrary kinds of people in the Church.]*
+
+To me there seem to be two kinds of people in the Church, like coins bearing contrary marks; for they are found stamped with as many different marks. For the coin is formed either genuine or counterfeit, with serious piety or a feigned one. And of the former God is indeed the author and engraver, but of the latter the devil is the inventor and maker. Thus it comes about that one who has only the name of piety, being alien to its nature, is very like a corrupt, false, debased, and fabricated coin.[^xvii-q5-ignatius3]
+
+<!-- RESUME: PA181-IA1 top, LocusXVII QuestionVI next. QII complete14/13;QIII complete20/19;QIIII complete8/8;QV complete13/13. XVI QIIII count audit and earlier Basil gap unresolved. -->
 
 
 
@@ -16369,3 +16941,203 @@ For truth cannot be understood otherwise than by exposing as false those things 
 [^xvi-q7-origen19]: PA173. Raw OCR is severely deficient; the enlarged scan governs. The printed intrinsecus is rendered “within”; no substitution of “outside” is made. The Church's faith being tested and refined through opposition is preserved in both sentences. Historical Homily 19 retained; exact independent Latin collation remains open.
 
 [^xvi-q7-hilary5]: PA173. Historical Book 5 retained; exact independent paragraph identification remains open. This is the second and final extract of Question VII, which has two marginal notes. The printed DE ECCLESIA following it opens the next locus and is retained as its English heading.
+
+[^xvii-outline]: PA173-IA1. All eight numbered entries and their subordinate clauses are retained. The source's IIII is preserved. The preceding PA173 title and this full numbered title belong to the same locus, represented by one English chapter heading.
+
+[^xvii-gen4]: PA173-IA1. Genesis 4:26. The printed abbreviated clause is translated without adding the rest of the verse.
+
+[^xvii-gen25]: PA173-IA1. Genesis 25:22–23. The mother is named Rebecca in the printed quotation. Both her question and the complete printed oracle are retained.
+
+[^xvii-gen29]: PA173-IA1. Printed Genesis 29 retained; the quotation is Genesis 28:16–17. This is a source-reference discrepancy, not a change in the biblical wording.
+
+[^xvii-kings19]: PA173-IA1. Reference-only entry, concerning Elijah and the seven thousand in 1 Kings 19, especially verse 18. No omitted biblical text is supplied as though quoted by Musculus.
+
+[^xvii-isa1]: PA173-IA1. Isaiah 1:9. The source's repetition of reliquias is rendered once as “a very small remnant,” retaining the substantive and its qualification.
+
+[^xvii-isa5]: PA173-IA1. Reference-only chapter pointer retained. Its precise intended extent within the chapter is not specified by Musculus. Bottom Esaie10 is a catchword for the next page.
+
+[^xvii-isa10]: PA174. Isaiah 10:22. The source's “will be saved” is retained rather than replaced with another version's “will return”; compare the form cited in Romans 9:27.
+
+[^xvii-isa46]: PA174. Isaiah 46:3–4. The two stages of being carried and the four concluding first-person verbs are preserved. Printed etc. retained.
+
+[^xvii-isa49a]: PA174. Isaiah 49:14–16. The source's explicit “both these hands” is retained.
+
+[^xvii-isa49b]: PA174. Isaiah 49:22–23. Separate Ibidem entry retained, including foster-fathers, nurses, prostration, and dust imagery.
+
+[^xvii-isa55]: PA174. Chapter pointer with Musculus's four descriptive terms, all retained. Printed etc. retained.
+
+[^xvii-isa60]: PA174. Reference-only pointer to the whole chapter.
+
+[^xvii-ps12]: PA174. Hebrew-numbered Psalm 12 (Vulgate 11). The description is Musculus's, not an additional quotation from the psalm.
+
+[^xvii-ps63]: PA174. Hebrew-numbered Psalm 63:1–3 (Vulgate Psalm 62). Both etc. and the explicit Plura continuation pointer are retained. Translation follows the printed Latin rather than importing the full psalm.
+
+[^xvii-ps65]: PA174. Hebrew-numbered Psalm 65:4 (Vulgate Psalm 64). The change from the selected individual's dwelling to “we shall be satisfied” is retained.
+
+[^xvii-ps74]: PA174. Hebrew-numbered Psalm 74 (Vulgate 73), reference-only entry.
+
+[^xvii-ps79]: PA174. Hebrew-numbered Psalm 79 (Vulgate 78), reference-only entry. The repeated description is intentionally retained.
+
+[^xvii-ps80]: PA174. Hebrew-numbered Psalm 80 (Vulgate 79), reference-only entry. The repeated description is intentionally retained.
+
+[^xvii-ps83]: PA174. Hebrew-numbered Psalm 83 (Vulgate 82), reference-only entry.
+
+[^xvii-ps84a]: PA174. Hebrew-numbered Psalm 84:1–5 (Vulgate Psalm 83). The concluding semitae is printed without an expressed destination; “the paths” preserves that form without inserting “to Zion.”
+
+[^xvii-ps84b]: PA174. Psalm 84:10. Separate Ibidem entry retained; the source's sitting at the threshold is not replaced by another rendering of the verse.
+
+[^xvii-ps85]: PA174. Hebrew-numbered Psalm 85 (Vulgate 84), reference-only entry.
+
+[^xvii-ps87]: PA174. Hebrew-numbered Psalm 87 (Vulgate 86), reference-only entry.
+
+[^xvii-matt8]: PA174. Reference-only pointer to Matthew 8, evidently the boat and storm account at verses 23–27; no additional biblical words are inserted.
+
+[^xvii-matt16]: PA174. Matthew 16:18. Printed etc. retained.
+
+[^xvii-john10]: PA174. Reference-only pointer to Christ's shepherd-and-sheep discourse in John 10; its boundaries are not specified more narrowly in the source.
+
+[^xvii-eph1]: PA174. Ephesians 1:22–23. Both “head over all things” and “fills all things in all” are retained.
+
+[^xvii-eph4]: PA174. Reference-only chapter pointer retained.
+
+[^xvii-eph5a]: PA174. Ephesians 5:25–27. All cleansing, presentation, and spotless-Church clauses are preserved.
+
+[^xvii-eph5b]: PA174. Ephesians 5:30 in the textual form containing “of his flesh and of his bones.” This source wording is preserved without silently conforming it to editions that omit the phrase.
+
+[^xvii-col1]: PA174. Colossians 1:18. Printed etc. retained.
+
+[^xvii-tim3]: PA174. 1 Timothy 3:15; the heading's chapter numeral is small but the quotation identifies the verse. Stabilimentum is rendered “foundation.”
+
+[^xvii-tim2]: PA174. 2 Timothy 2:19. Printed etc. retained. Bottom Quaestio is a catchword for the first question.
+
+[^xvii-q1-prescription-first]: PA174-IA1. Parallel in Tertullian, Prescription against Heretics 20 (https://www.newadvent.org/fathers/0311.htm). Matthew 28:19 and Acts 1:20–26; 2:1–4 underlie the narrative. The printed conciderunt is rendered “founded,” provisionally following the contextual condiderunt sense rather than “cut down”; the defective consecution/pro-missa construction is likewise rendered by its evident sense of receiving the promised Spirit. Exact independent Latin collation of these forms remains open. Every stage from Christ's teaching to the derivative churches is retained.
+
+[^xvii-q1-prescription-unity]: PA174-IA1. The passage continues Prescription 20–21. “Prescription” is the legal exclusion or preliminary objection underlying Tertullian's argument, not a medical prescription. Sacramenti is rendered “sacred mystery” without imposing a later list of sacraments. The compressed syntax around “so many churches” and “sharing of peace” is joined in English without dropping any listed mark. Matthew 11:27 underlies the Father/Son sentence. All three paragraphs are retained.
+
+[^xvii-q1-prescription-knowledge]: PA175. Parallel in Prescription 21–22 at the preceding URL. The comparison's parenthetical suspension of the proof is retained as a complete sentence. The two opposed charges—ignorance and withholding knowledge—remain distinct. The conclusion alludes to the disciples receiving knowledge of the mysteries, as in Mark 4:11. Exact Latin variant collation remains open.
+
+[^xvii-q1-marcion4]: PA175. Historical Book 4 retained. All links in the earlier/beginning/apostles argument are preserved. Exact chapter collation remains open.
+
+[^xvii-q1-repentance]: PA175. The Latin parallel is De Paenitentia 10.5–6 (https://www.tertullian.org/latin/de_paenitentia.htm). Musculus prints cum semper te lachrymas agunt; comparison reads cum super te lacrimas agunt. “When they shed tears for you” provisionally corrects that corrupt semper to the attested super sense. The final semper is genuine and is retained as “always.” The body/member imagery recalls 1 Corinthians 12:26.
+
+[^xvii-q1-irenaeus-guard]: PA175. Printed Book 1, Chapter 3 retained; the parallel is Against Heresies 1.10.2 (https://www.newadvent.org/fathers/0103110.htm). House, soul, heart, and mouth remain four separate images.
+
+[^xvii-q1-irenaeus-world]: PA175. Same parallel, Against Heresies 1.10.2. Musculus's list omits Spain, which occurs in the comparison, and ends without the comparison's qualification concerning willingness to know the truth. Those omitted words have not been imported into Musculus's extract. The printed celtis is rendered “among the Celts.”
+
+[^xvii-q1-irenaeus-repository]: PA175–PA175-IA1. The Omnes au- / tem page join is completed, including the thieves-and-robbers warning and the final instruction to love the Church's things and grasp the tradition. Historical Book 3, Chapter 4 retained. Exact Latin collation remains open.
+
+[^xvii-q1-cyprian8]: PA175-IA1. Printed Book 1, Letter 8 retained. The chair/rock/altar/priesthood terms are not harmonized with Musculus's outline on Peter's confession. Matthew 12:30 underlies “gathers/scatters.” Modern letter mapping and full Latin collation remain open.
+
+[^xvii-q1-cyprian-unity]: PA175-IA1. Historical Treatise 3, On the Simplicity of Prelates retained; the passage belongs to the tradition of Cyprian's On the Unity of the Church. Sun, tree, fountain, and mother comparisons, including all the severing examples, are retained. The compressed solar sentence is punctuated by sense. Exact Latin version collation remains open.
+
+[^xvii-q1-cyprian3]: PA175-IA1. Printed Book 1, Letter 3 retained. John 6:68–69 is quoted in the form “Son of the living God”; the source is not conformed to a different modern textual form. The explicit super quem about Peter is translated without doctrinal harmonization. Modern letter mapping remains open.
+
+[^xvii-q1-epiphanius]: PA175-IA1. Historical Epiphanius heading retained. This text closely parallels the rule of faith in Irenaeus, Against Heresies 1.10.1 (https://www.newadvent.org/fathers/0103110.htm); whether Musculus cites its transmission in Epiphanius or has misattributed it requires further verification. No silent reassignment has been made. All articles printed here are retained. The bottom Ibidem is a catchword, not an extra extract.
+
+[^xvii-q1-epiphanius-again]: PA176. Historical Epiphanius attribution continued. Parallel in Irenaeus, Against Heresies 1.10.2 (https://www.newadvent.org/fathers/0103110.htm). Unlike the earlier Irenaeus extract, this version includes Spain, the qualification about wishing to know the truth, and the differing eloquence of teachers; all are retained. Printed perfectis is rendered provisionally “leaders,” following the contextual sense of praefectis; the exact Latin variant needs collation. The running header erroneously reads On Holy Scripture; it does not introduce a new locus.
+
+[^xvii-q1-epiphanius59]: PA176. Heading read as Book 2, Tome 1, Heresy 59. The opening unaquaeque harum has an implicit feminine antecedent, rendered “each of these” without inventing a named sect. The right/left, sloping path, great/small, and liberty/slavery contrasts are retained. The last recalls 2 Peter 2:19. Exact historical section and Latin wording remain open.
+
+[^xvii-q1-chrysostom10]: PA176. Printed Ephesians 4, Sermon 10 retained. The house and unequal stones are both preserved. Exact independent sermon collation remains open.
+
+[^xvii-q1-ambrose3]: PA176. Printed Book 3, Chapter 2 retained. “Mother of the living” recalls Genesis 3:20; the cornerstone and growing temple recall Ephesians 2:20–21. Exact commentary numbering remains open.
+
+[^xvii-q1-ambrose2]: PA176. Printed Book 2, Chapter 12 retained. The source says “two things” and addresses the reader in the second person; the translation does not recast this as two ecclesial classes. Exact independent location remains open.
+
+[^xvii-q1-john6]: PA176. Printed Tractate 6, on Chapter 1 retained. Genesis 2:21–22 and John 19:34 underlie the two parallel pairs. Exact independent tractate section remains open.
+
+[^xvii-q1-questions45]: PA176. The abbreviated heading is printed Q.65.Q.45; its expansion as a collection designation is provisional. The attribution and collection identification have not been independently resolved. No silent substitution of another question collection is made. This closes Question I with nineteen extracts and nineteen marginal notes.
+
+[^xvii-q2-irenaeus40]: PA176-IA1. Printed Book 3, Chapter 40 retained; exact modern chapter mapping remains open. All three clauses are retained, including the final assertion about the Spirit as truth.
+
+[^xvii-q2-cyprian]: PA176-IA1. This repeats the preceding question's Cyprian passage in a shorter form, omitting the second sentence of Peter's confession. It is translated again exactly within its printed scope; no duplicate removal or restoration from the earlier extract is made. John 6:68 is the explicit quotation.
+
+[^xvii-q2-isaac5]: PA176-IA1. Enlarged heading reads Chapter 5, not the raw OCR's 9. The priestly rod likely recalls Numbers 17; the exact commentary location and force of the allusion remain open.
+
+[^xvii-q2-petilian2]: PA176-IA1. The printed heading places these extracts under Against the Letter of Petilian; their relation to Augustine's Letter to Catholics on the Sect of the Donatists, commonly called On the Unity of the Church, requires bibliographical reconciliation. Historical heading retained. The repeated potius in the source is rendered once; 2 Timothy 2:19 concludes the passage.
+
+[^xvii-q2-petilian3]: PA176-IA1. Historical Chapter 3 retained. The quoted human assertions and divine formula remain distinct; the shared recognition of the books is fully retained. Exact independent source collation remains open.
+
+[^xvii-q2-remove]: PA176-IA1. Separate Ibidem heading and repeated marginal note retained. No additional restriction or exception has been introduced into the sentence.
+
+[^xvii-q2-oracles]: PA176-IA1. Separate short extract retained. Documentis is rendered “proofs,” not narrowly as modern documents. Exact independent location remains open.
+
+[^xvii-q2-headbody]: PA176-IA1. Historical Chapter 4 retained. Genesis 2:24 and Ephesians 5:31–32 underlie the bridegroom/bride image. Both excluded groups and their stated reasons are retained, as is Musculus's Plura ibidem continuation pointer. The bottom Ibi- is a catchword.
+
+[^xvii-q2-chapter10]: PA177. Continues the historical Augustine/Petilian heading. John 10:27 is quoted. All named opponents and the qualification concerning Catholic bishops are retained. Exact work-title reconciliation remains open. Running header incorrectly repeats On Holy Scripture.
+
+[^xvii-q2-chapter11]: PA177. The three channels of the shepherd's voice and the three refusals of competing voices are preserved. John 10:27 repeated as printed. Exact independent paragraph collation remains open.
+
+[^xvii-q2-manichaeus5]: PA177. Located in Against the Fundamental Epistle of Manichaeus 5.6 (https://www.newadvent.org/fathers/1405.htm). The first-person conditional is retained without doctrinal paraphrase. The following separate extract and Musculus's contextual instruction must be read with this sentence.
+
+[^xvii-q2-manichaeus-again]: PA177. The short quotation occurs later in the same chapter 5.6. The following instruction to examine the false apostleship of Manichaeus is Musculus's contextual direction, retained in the body rather than silently absorbed into Augustine's words.
+
+[^xvii-q2-manichaeus4]: PA177. Parallel located in chapter 4.5 at the preceding URL. The printed final phrase appears as nostrae intelligentiae traditam, a defective reading; “slowness of our understanding” provisionally follows the attested tarditatem sense. Vitae meritum is rendered “desert of our life.” The full sequence—wisdom, believing multitude, nations, authority, succession, and Catholic name—is retained without abridgment. Exact Latin edition collation of the defective word remains open.
+
+[^xvii-q2-bernard6]: PA177-IA1. John 20:24–29 is the narrative background. The reference to Truth is personal, hence “him.” All three communal activities are retained. Historical Sermon 6 retained; exact independent collation remains open. Question II closes with fourteen extracts and thirteen marginal notes.
+
+[^xvii-q3-origen1]: PA177-IA1. Printed Homily 1 retained. Matthew 16:18 and Mark 3:17 underlie the quotation and “sons of thunder.” The unusual singular Petrus applied to all is preserved as “all are Peter and rocks.” Exact historical homily mapping remains open.
+
+[^xvii-q3-hilary2]: PA177-IA1. Printed Book 2 retained. Matthew 16:16 underlies the confession. The compressed comparison between arguments of truth and accusations is translated without dropping its second half. The final sentence concerning the Father's will is retained; exact independent paragraph collation remains open.
+
+[^xvii-q3-psalm126]: PA177-IA1. Traditional Psalm 126 corresponds to modern English Psalm 127, particularly its first verse. The passage also draws on Ephesians 2:20–22; 4:13 and 1 Peter 2:5. All construction, guarding, foundation, growth, and adornment clauses are retained. Exact independent tract collation remains open.
+
+[^xvii-q3-hilary6]: PA177-IA1. Historical Book 6 retained. Matthew 16:17 underlies the flesh-and-blood contrast. The difference between naming and believing is explicit in the source and retained.
+
+[^xvii-q3-hilary-faith]: PA177-IA1–PA178. The page join infirmae / adversus eam is completed. The margin is printed on PA178. Matthew 16:18–19 underlies all three assertions. The source reverses the order of loose/bind and bound/loosed across the two clauses; that order is preserved.
+
+[^xvii-q3-hilary-revelation]: PA178. Separate Ibidem heading and marginal note retained. The earthly/heavenly judgments contrast is preserved. Exact independent Latin collation remains open.
+
+[^xvii-q3-pentecost]: PA178. Historical Chrysostom attribution retained without certifying the sermon corpus. All questions and replies are translated, including the additional application of “rock” to the Church. Matthew 16:16–18 is the explicit basis. Exact source and attribution remain open.
+
+[^xvii-q3-matthew55]: PA178. Enlarged heading reads Chapter 16, Homily 55. The printed combined past/present expression qui credituri & erant & sunt is rendered as the source's “were and are going to believe,” not silently simplified. Peter's appointment as shepherd is retained with the confession argument. Exact independent Latin form remains open.
+
+[^xvii-q3-cyril4]: PA178. The small Book numeral is read provisionally as 4; exact work and chapter mapping remain open. The name-play, faith, stability, and permanence clauses are all retained.
+
+[^xvii-q3-city18]: PA178. Heading reads Book 18, Chapter 54; the raw OCR misreads the book as 13. The text distinguishes belief in Peter from belief in Christ and retains Peter's instrumental teaching role. Exact independent chapter collation remains open.
+
+[^xvii-q3-john124]: PA178. Enlarged heading reads Tractate 124. The source stops after the quoted keys clause, leaving Sed quando without its expected completion; the translation intentionally preserves that incomplete sentence and does not import the continuation. “Figurative universality” renders figurata generalitate provisionally. No marginal note accompanies this extract. Exact Latin collation remains open.
+
+[^xvii-q3-incarnation5]: PA178–PA178-IA1. Foundation sentence completed across the page join. All anti-heretical and christological clauses retained. Historical Chapter 5 and attribution retained; exact independent section remains open.
+
+[^xvii-q3-ephesians2]: PA178-IA1. Historical Ambrose heading retained; the Pauline commentary tradition transmitted under his name is associated with Ambrosiaster, so personal authorship is not certified. Ephesians 2:20, 1 Corinthians 12:28, Matthew 16:18, and the David/Solomon temple preparation underlie the argument. Both different uses of “prophets” are preserved.
+
+[^xvii-q3-ambrose44]: PA178-IA1. Historical numbering retained. Psalm 23:2 (24:2 in modern English numbering) underlies the foundation upon seas/rivers. The source shifts the psalm's reference to the Church; no harmonization is made. Harbor and storm imagery preserved in full.
+
+[^xvii-q3-reconsiderations21]: PA178-IA1. The parallel occurs in Reconsiderations 1.21.1 (https://www.augustinus.it/latino/ritrattazioni/ritrattazioni_1_libro.htm). Musculus's excerpt omits Augustine's surrounding discussion of his earlier interpretation and the reader's choice between interpretations; that surrounding material has not been inserted into the quotation. The final Simon/confession syntax is compressed in the source and rendered provisionally. Matthew 16:16–19 and 1 Corinthians 10:4 underlie the passage.
+
+[^xvii-q3-cyril-repeat1]: PA178-IA1. This is a fresh printed repetition of the Cyril passage and is retained in full, including its own margin. Book 4 is clear here. Exact work identification and Latin collation remain open.
+
+[^xvii-q3-cyril-prelates]: PA178-IA1–PA179. Printed CYRIL. retained; the passage belongs to Cyprian's On the Unity of the Church, section 4, with wording and textual-tradition differences requiring fuller collation (https://www.newadvent.org/fathers/050701.htm). This is an apparent source-attribution error, not an OCR reading. Matthew 16:18–19, John 21:17, and John 20:21–23 are quoted. The page join pa- / rem is completed. Both the origin from one and the other apostles' equal honor and power are preserved.
+
+[^xvii-q3-bernard23]: PA179. Heading reads Sermon 23; exact independent collation remains open. Psalm 120:4 (121:4 in modern English numbering) underlies the no-slumber language, here applied to the Church's guardians. The distinction between angelic guardians and righteous watchmen is retained.
+
+[^xvii-q3-bede1]: PA179. Printed Bede, 1 Corinthians, Chapter 1 retained; authorship and collection provenance remain open. The Latin petra/Petrus derivation is represented by “rock” and “Peter” and explained by the sentence itself. The closing “upon myself ... not myself upon you” is retained without alteration.
+
+[^xvii-q3-cyril-repeat2]: PA179. A third separate printing of the Cyril argument in this question, now with the opening “You are Peter, etc.” It is intentionally not deduplicated. Question III closes with twenty extracts and nineteen marginal notes.
+
+[^xvii-q4-tertullian-nations]: PA179–PA179-IA1. Full cross-page list retained, including the difficult geographical phrases; no modern geographical corrections have been imposed. Isaiah 45:1 is quoted christologically in the source rather than with Cyrus's name; Psalm 18:5 (19:4 in modern English numbering), as cited in Romans 10:18, and the peoples of Acts 2:9–11 inform the passage. The claim about nations is translated as the historical author's claim, not independently certified demographic history. Exact Latin collation remains open.
+
+[^xvii-q4-tertullian-kingdom]: PA179-IA1. All rulers, peoples, geographical limits, and final universal claims are retained. The scan reads minuunt (“diminish”) where a form meaning “fortify” might be expected; the printed sense is retained and flagged rather than silently emended. The source's unusual barbarian/joy clause is rendered provisionally; exact Latin variant comparison remains open. The India–Ethiopia range and attribution to Nebuchadnezzar are preserved as printed, not corrected to a different ruler.
+
+[^xvii-q4-hilary7]: PA179-IA1. The source prints cum per se intelligi non possit; its negative is retained. The phrase firmitatem naturae suae ... attentatur, acquirit is syntactically difficult and is rendered provisionally as obtaining and acquiring assurance. The three injury/challenge/abandonment antitheses are all retained. Exact independent Latin comparison remains open.
+
+[^xvii-q4-malchus]: PA179-IA1. Historical Life of Malchus attribution retained. The contrast between persecution and the period of Christian rulers, including the sharp phrase “dregs of our time,” is not softened. Exact independent opening-paragraph collation remains open. Bottom Hieron. is a catchword.
+
+[^xvii-q4-theophilus]: PA180. Heading and margin read against the enlarged scan. Jerome's letter to Theophilus is cited without a letter number; exact independent collation remains open.
+[^xvii-q4-innocence158]: PA180. Historical attribution and collection title retained; this heading does not establish the passage as an independent work by Augustine. The opening printed syntax is compressed. Romans 8:28 supplies the concluding biblical language. Exact collection collation remains open.
+[^xvii-q4-struggle12]: PA180. Chapter numeral read as 12 in the enlarged scan, rather than the raw OCR's uncertain characters. The excerpt begins with “But” and leaves the antecedent of “their” outside its selection; it is not supplied here.
+[^xvii-q4-city52]: PA180. Parallel located in Augustine, City of God 18.52 (https://www.newadvent.org/fathers/120118.htm). The source's opening caution and its full ten-emperor sequence are retained. The English parallel's opening negative is awkward; the Latin source governs. The small printed book numeral resembles 18, though the raw OCR misreads it. “More in the same place” is Musculus's direction, retained in the body.
+[^xvii-q5-ezekiel2]: PA180. The threshing-floor comparison and marginal label are retained. Exact independent homily collation remains open.
+[^xvii-q5-joshua21]: PA180–PA180-IA1. Cross-page sentence completed. The source prints nulla ... non deprehendatur, an apparent intrusive negative in the clause describing the supposed sinless Church; the translation follows the clause's evident sense, “no stain ... is found,” provisionally omitting non. This is an explicit contextual correction, not a claim of independent textual verification. Matthew 13:29 is quoted. The concluding doubtful or hidden sins are retained.
+[^xvii-q5-cyprian3]: PA180-IA1. The source heading prints Chapter 3 within Letters Book 3; historical numbering is retained. Biblical language: 2 Timothy 2:20 and Psalm 2:9. Exact modern letter concordance remains open; the comparison pages consulted did not establish it.
+[^xvii-q5-epiphanius61]: PA180-IA1. Enlarged scan supports Heresy 61. The nautical catalogue is syntactically compressed; corona is provisionally “rim,” and the printed construction concerning sails, tillers, and rudders is retained without claiming technical precision. Independent Greek/Latin collation remains open.
+[^xvii-q5-luciferians]: PA180-IA1. 1 Peter 3:20–21 is quoted in the source's compressed wording. commodantur is rendered “are accommodated”; the pairing of animals and kinds of vessels is preserved. Exact chapter in Against the Luciferians remains open.
+[^xvii-q5-sermon21]: PA180-IA1. Historical Sermon 21 On the Seasons attribution retained; not certified as modern authentic Augustinian numbering. The source's “however long we have said it” and birds gathering grain outside the floor are retained.
+[^xvii-q5-sermon21b]: PA180-IA1–PA181. Page join completed at “dangerous despair.” The claim concerning the state after death is translated as printed. Independent sermon attribution and numbering remain open.
+[^xvii-q5-john11a]: PA181. The enlarged scan recovers text mostly absent from the raw OCR. Tractate 11 is the source heading. Jacob and Esau are contrasted without adding an explanation to the excerpt.
+[^xvii-q5-john11b]: PA181. Genesis 25:23 is quoted. Source singular luctabatur at the opening has been rendered with the two children as plural subjects in English; the repetition of peoples and one womb is retained.
+[^xvii-q5-john11c]: PA181. Malachi 1:2–3/Romans 9:13. The source's sacramental figure and final disclosure are retained; exact independent tractate collation remains open.
+[^xvii-q5-psalm119]: PA181. Psalm numbering retained as printed (119; Hebrew 120). The passage distinguishes present endurance from final judgment. Exact section remains open.
+[^xvii-q5-john6]: PA181. The source heading reads In Ioan. Cap. 6. De cap. 1, reproduced rather than silently regularized to a tractate reference. The two Alioquin clauses are awkward and apparently defective in their relation to the argument; the translation retains them and flags the problem. “This is he who baptizes” recalls John 1:33. A better witness is needed before correcting this passage's logic.
+[^xvii-q5-ignatius3]: PA181. Historical Epistle 3 retained; precise recension and modern concordance remain unverified. The printed coin metaphor is compressed, with vera/adulterina and seria pietate/ementita combined; the translation supplies “coin” to make the grammatical comparison readable without treating the title as an authentication of this form of the text.

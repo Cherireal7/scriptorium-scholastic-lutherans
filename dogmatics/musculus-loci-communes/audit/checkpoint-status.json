@@ -1,7 +1,7 @@
 {
-  "master_sha256": "134715a16fd432fef5efadb2a68186830f5453ae986863378dd1338c1688d251",
-  "word_count_including_notes_and_anchors": 286760,
-  "footnote_definitions": 1631,
+  "master_sha256": "04b24188740d25ad7580e43e30a79521b6857242d71abaa005f63fe7714eadc8",
+  "word_count_including_notes_and_anchors": 299548,
+  "footnote_definitions": 1739,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA173-IA1 top, LocusXVII On the Church outline next. XVI QVI complete40/35;QVII complete2/2. QIIII count audit and earlier Basil gap unresolved."
+    "PA181-IA1 top, LocusXVII QuestionVI next. QII complete14/13;QIII complete20/19;QIIII complete8/8;QV complete13/13. XVI QIIII count audit and earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **3dd0587**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **e553b1e**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVI text through its end; QVI complete40/35, QVII complete2/2. XVII title translated. QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA173-IA1 top, XVII On the Church, outline.**
+- Latest translation: XVII outline and Scripture collection complete; QI19/19; QII14/13; QIII20/19; QIIII8/8; QV13/13 complete. XVI QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA181-IA1 top, XVII Question VI.**
 
 ## Source acquisition and limitations
 
@@ -700,3 +700,11 @@ Sixteen extracts and thirteen marginal notes added through PA172, completing the
 ## T217 — 2026-12-11
 
 Nine extracts and seven marginal notes added throughPA173. XVI QVI complete40/35;QVII complete2/2;XVII title translated. Enlarged scans and rawOCR compared. AugustineGenesis1.20.40 Latin checked;Pseudo-Augustine collection attribution disclosed. Coverage355/554 fully traversed source identifiers (64.1%;199remaining). ResumePA173-IA1 Church outline. XVI text endpoint reached, but QIIII count audit remains open; no claim of finished locus audit. Earlier PDF unchanged.
+
+## T218–T220 — 2026-12-11
+
+XVII eight-point outline, all33 Scripture labels (14 reference-only), and27 extracts/27 margins translated throughPA176-IA1. QI complete19/19;QII8/8. Enlarged scans and rawOCR compared. Repeated Cyprian/Irenaeus passages retained with their different wording. Source errors and attribution limits disclosed. Coverage362/554 fully traversed source identifiers (65.3%;192remaining). ResumePA177. Earlier PDF snapshot unchanged.
+
+## T221–T223 — 2026-12-11
+
+Forty-seven extracts and forty-five marginal notes added throughPA181. XVII QII14/13;QIII20/19;QIIII8/8;QV13/13 complete. Enlarged scans and rawOCR compared;page joins completed. Augustine Manichaeus context and City18.52 checked;Cyril/Cyprian attribution discrepancy disclosed. Truncated quotation and problematic negative/baptism syntax explicitly flagged. Coverage371/554 fully traversed identifiers (67.0%;183remaining). ResumePA181-IA1 QVI. Earlier695page PDF snapshot unchanged. XVI QIIII count audit and Basil gap remain open.
