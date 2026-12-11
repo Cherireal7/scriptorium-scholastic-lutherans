@@ -1,7 +1,7 @@
 {
-  "master_sha256": "7a591d8c7b43f515d5f2853db7d2a73ab2ae45be2b1a0cdfba90a282a1ea70f4",
-  "word_count_including_notes_and_anchors": 266571,
-  "footnote_definitions": 1456,
+  "master_sha256": "f30b37cafc1cd55d63422dc5b54fdf509d32e1c2950d91ad6b3537eecd1e0537",
+  "word_count_including_notes_and_anchors": 269498,
+  "footnote_definitions": 1492,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA161-IA1 top, LocusXVI Scripture collection Deuteronomy13 next. LocusXV complete;XVI outline7 and first4 Scripture labels (1 reference-only). Earlier Basil gap unresolved."
+    "PA163 top, LocusXVI QuestionI next. XVI Scripture complete43 labels/12 reference-only;QI first8 extracts8 margins. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

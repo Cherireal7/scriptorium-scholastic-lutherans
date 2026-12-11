@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **a21f780**, 2026-12-11; remote master verified as a21f7805d9fa9e527d8e76e97cb97c202d5433d5.
+- Latest verified translation bulk push: **6c48cb4**, 2026-12-11; git push confirmed remote master advanced from a21f780 to6c48cb4.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XV translated; XVI outline7 and first4 Scripture labels (one reference-only pointer) translated.
-- **Exact next untranslated point: PA161-IA1 top, LocusXVI Scripture collection, Deuteronomy13.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XV translated; XVI outline7, Scripture collection43labels/12pointers complete;QI first8extracts8margins.
+- **Exact next untranslated point: PA163 top, LocusXVI QuestionI.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -652,3 +652,11 @@ Eleven extracts and twelve marginal notes added. QXII complete17/18;QXIII first1
 ## T201 — 2026-12-11
 
 Eight extracts and eight margins complete XV QXIII9/9 and LocusXV. XVI outline seven entries and Scripture first four labels (one reference-only) translated. Enlarged scans and raw OCR compared forPA160-IA1 andPA161;PA161 OCR is severely corrupt, so the scan governs. Fulgentius parallel and canon-law formula located;Chrysostom extra Dei explicitly flagged. Coverage331/554 identifiers throughPA161 (59.7%;223remaining). ResumePA161-IA1. Earlier695page preview unchanged.
+
+## T202 — 2026-12-11
+
+Twenty-nine Scripture labels added, including eleven reference-only pointers;XVI total33labels/12pointers. Enlarged PA161-IA1 compared with severely deficient OCR. Biblical verse mappings recorded;unspecified warning-pointer scope disclosed. Coverage331/554 full identifiers plus mostPA161-IA1 (59.7%;223not fully translated). ResumeRomans1 atbottomPA161-IA1. Earlier695page preview unchanged.
+
+## T203 — 2026-12-11
+
+Ten Scripture entries complete collection43labels/12pointers;QI first8extracts8margins translated throughPA162-IA1. Timothy erroneous1label retained and corrected in note;Irenaeus inceram and Hilary negative construction explicitly flagged. Coverage334/554 identifiers (60.3%;220remaining). ResumePA163top. Earlier695page preview unchanged.

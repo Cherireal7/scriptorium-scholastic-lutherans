@@ -12301,7 +12301,153 @@ Holy Scripture becomes clearer and shines forth more through the attacks of here
 
 **Deuteronomy 12.** Whatever I command you, observe it, that you may do it. You shall add nothing to it and take nothing away.[^xvi-scripture-deut12]
 
-<!-- RESUME: PA161-IA1 top, LocusXVI Scripture collection Deuteronomy13 next. LocusXV complete;XVI outline7 and first4 Scripture labels (1 reference-only). Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA161-IA1 -->
+
+**Deuteronomy 13.** See the chapter.
+
+**Deuteronomy 28.** See the chapter. Do not turn aside from all the words, etc. The Lord will strike you with madness and blindness, etc.[^xvi-scripture-deut28]
+
+**Deuteronomy 29.** See the chapter.
+
+**1 Samuel 15.** And Samuel said: “The Lord does not take as much pleasure in burnt offerings and sacrifices as when the Lord's voice is heard. Behold, to obey is better than sacrifices, and to listen than the fat of rams. For stubbornness is the sin of sorcery, and obstinacy of mind is the sin of idolatry.”[^xvi-scripture-sam15]
+
+**1 Kings 13.** See the chapter, concerning the prophet killed by a lion.
+
+**Isaiah 55.** Just as rain or snow descends from heaven and does not return there, but waters the earth and makes it bring forth and sprout, so that it gives seed to the sower and bread to the eater, so will my word be, which goes out of my mouth. It will not return to me empty, but will do whatever I wish, and will prosper in those things for which I sent it, etc.[^xvi-scripture-isa55]
+
+**Jeremiah 7.** For I spoke nothing with your fathers, nor commanded them at the time when I brought them out of the land of Egypt, concerning burnt offering and sacrifice. But I commanded them this word, saying: “Hear my voice, and I will be your God, and you will be my people,” etc.[^xvi-scripture-jer7]
+
+**Jeremiah 23.** Let the prophet with whom there is a dream tell the dream; and let him with whom my word is speak my word faithfully. What has chaff to do with wheat? says the Lord. Is not my word like fire, says the Lord, and like a hammer shattering a rock?[^xvi-scripture-jer23]
+
+**Psalm 1.** See the whole psalm.
+
+**Psalm 12.** The Lord's utterances are pure utterances, like refined silver in an earthen furnace, purified seven times.[^xvi-scripture-ps12]
+
+**Psalm 19.** See the whole psalm.
+
+**Psalm 119.** See the whole psalm.
+
+**Proverbs 1.** See the end of the chapter, concerning contempt of the Word.
+
+**Proverbs 30.** Every saying of God is purified; he is a shield to those who lean upon him. Do not add to his words, lest he reprove you and you be found a liar.[^xvi-scripture-prov30]
+
+**Matthew 11.** But to what shall I liken this generation? It is like children. See the remainder in the same place.[^xvi-scripture-matt11]
+
+**Matthew 23.** Jerusalem, Jerusalem, who kill the prophets and stone those who have been sent to you! How often I wished to gather your children, as a hen gathers her chicks under her wings, and you were unwilling. Behold, your house is left to you desolate, etc.[^xvi-scripture-matt23]
+
+**Luke 13.** See Christ's warning against contempt of the Word.
+
+**In the Same Place.** See Christ's lament over Jerusalem.
+
+**Luke 14.** See the parable of the great supper, against those who despise the Word.
+
+**Luke 16.** Abraham said to him: “They have Moses and the prophets; let them hear them.”[^xvi-scripture-luke16]
+
+**Luke 19.** See the warning against those who despise the Word, at the end of the chapter.
+
+**Luke 24.** Was not our heart burning within us while he spoke to us on the way and opened the Scriptures to us?[^xvi-scripture-luke24]
+
+**John 5.** Truly, truly, I say to you: he who hears my word and believes him who sent me has eternal life and will not come into condemnation, but has passed from death into life.[^xvi-scripture-john5a]
+
+**John 5.** Search the Scriptures, because you think that in them you have eternal life, and they are those which testify concerning me.[^xvi-scripture-john5b]
+
+**In the Same Place.** For if you had believed Moses, you would certainly have believed me, for he wrote concerning me.[^xvi-scripture-john5c]
+
+**John 8.** He who is of God hears God's words; therefore you do not hear, because you are not of God.[^xvi-scripture-john8a]
+
+**In the Same Place.** Truly, truly, I say to you: if anyone keeps my word, he will never see death.[^xvi-scripture-john8b]
+
+**John 12.** If anyone hears my words and does not believe, I do not judge him. For I did not come to judge the world, but to save the world. He who rejects me and does not receive my words has one who judges him. The word which I have spoken will judge him on the last day, etc.[^xvi-scripture-john12]
+
+**Acts 17.** They received the word with all readiness of mind, daily examining the Scriptures to see whether these things were so.[^xvi-scripture-acts17]
+
+**Romans 1.** For I am not ashamed of the gospel of Christ, for it is God's power for salvation to
+
+<!-- source: BNBBAAAAcAAJ, PA162 -->
+
+everyone who believes, to the Jew first and also to the Greek. For through it God's righteousness is revealed, from faith to faith, as it is written: “But the righteous man will live by faith.” For God's wrath is openly revealed from heaven against all ungodliness, etc. More in the same place.[^xvi-scripture-rom1]
+
+**Romans 10.** How, then, will they call upon him in whom they have not believed? And how will they believe him of whom they have not heard?[^xvi-scripture-rom10a]
+
+**In the Same Place.** For Isaiah says: “Lord, who has believed our words?” Therefore faith comes from hearing, and hearing through God's Word. But I say: Have they not heard? Indeed, their sound has gone out into all the earth, and their words to the ends of the world.[^xvi-scripture-rom10b]
+
+**Romans 15.** For whatever things were written beforehand were written beforehand for our instruction, so that through patience and the consolation of the Scriptures we might have hope.[^xvi-scripture-rom15]
+
+**1 Corinthians 1.** For the word of the cross is foolishness to those who perish; but to us who obtain salvation it is God's power.[^xvi-scripture-cor1]
+
+**1 Timothy 3.** All Scripture is divinely inspired and useful for teaching, for reproof, for correction, for instruction which is in righteousness, so that the man of God may be complete, equipped for every good work.[^xvi-scripture-tim3]
+
+**Hebrews 4.** For God's Word is living and effective, and more penetrating than any sword cutting on both sides, and reaching as far as the division of soul and spirit together, of joints and marrow, and discerning the thoughts and intentions of the heart.[^xvi-scripture-heb4]
+
+**James 1.** But be doers of the word, and not hearers only, deceiving yourselves. For if anyone hears the word and does not express it in deeds, he is like a man looking at his natural face in a mirror: for he looked at himself and went away, and immediately forgot what he was like.[^xvi-scripture-james1]
+
+**1 Peter 1.** Born again, not of mortal seed, but of immortal, through the word of the living God, which remains forever. Because all flesh is grass, and all man's glory is like the flower of grass. The grass has withered, and the flower has fallen. But the Lord's Word remains forever. And this is the word which has been brought to you through the gospel.[^xvi-scripture-peter1]
+
+**2 Peter 1.** Knowing this first, that no prophecy of Scripture is of private interpretation. For prophecy was not formerly brought by man's will, but holy men of God spoke, moved by the Holy Spirit.[^xvi-scripture-peter2]
+
+## Question I. Is It Permissible to Depart from God's Word? Is Anything to Be Added to or Taken Away from the Word? Is It Permissible to Discuss Divine Matters by Any Utterance Other Than the Divine?
+
+### Answer
+
+### Tertullian, In the Book on the Prescription against Heretics
+
+*[Marginal note: It is not permissible to establish anything outside the Word.]*
+
+We are permitted to indulge nothing from our own judgment, nor even to choose what someone has introduced from his own judgment. We have the Lord's apostles as our authorities, who themselves chose nothing from their own judgment to introduce, but faithfully delivered to the nations the teaching received from Christ. Therefore, even if an angel from heaven should preach a different gospel, he would be pronounced accursed by us.[^xvi-q1-tertullian]
+
+### Irenaeus, Book 2, Chapter 59
+
+*[Marginal note: To rely upon the sacred Scriptures is to build upon a solid rock, and conversely.]*
+
+To rely upon the divine Scriptures, which are certain and undoubted truth, is to build one's house upon a firm and strong rock. But to forsake this and rely upon any other doctrines is to build ruin upon sand poured out into wax, whence its overthrow is easy.[^xvi-q1-irenaeus]
+
+<!-- source: BNBBAAAAcAAJ, PA162-IA1 -->
+
+### Origen, On Ezekiel, Homily 3
+
+*[Marginal note: Let us imitate no one except Christ and Holy Scripture.]*
+
+Let us imitate no one; and if we wish to imitate anyone, Christ Jesus has been set before us for imitation. The acts of the apostles have been described, and we learn the deeds of the prophets from the sacred volumes. That is a firm model; that is a solid example set before us. Let him who desires to follow it proceed securely.[^xvi-q1-origen3]
+
+### Hilary, On the Trinity, Book 1
+
+*[Marginal note: One must speak of God only from his Word.]*
+
+Therefore, when the discourse concerns the things of God, let us concede to God the knowledge of himself, and serve his sayings with pious reverence. For he is a fitting witness to himself, who is not known through himself [so the printed wording].[^xvi-q1-hilary1]
+
+### In the Same Place, Book 4
+
+*[Marginal note: Divine teachings must be used for the knowledge of divine things.]*
+
+But no one ought to doubt that divine teachings must be used for the knowledge of divine things. For human weakness will neither attain knowledge of heavenly things through itself, nor will the perception of bodily things assume for itself an understanding of invisible things. For neither that which is created and fleshly in us, nor that which has been given by God for the use of our life, will by its own judgment know the nature of the Creator and his work.
+
+Our abilities do not rise to heavenly knowledge, nor will our infirmity conceive incomprehensible power by any perception. God himself must be believed concerning himself, and obedience must be given to those things which he bestows upon our knowledge concerning himself.
+
+For either he must be denied in the manner of the heathen, if his testimonies are rejected; or, if he is believed to be God, nothing can be understood concerning God otherwise than as he himself has testified concerning himself.
+
+Therefore let men's private opinions cease, and let human judgments not extend beyond the divine ordinance.
+
+Against irreligious and impious teachings concerning God, therefore, let us follow those very authorities of the divine sayings; and we shall treat each of them with him concerning whom the inquiry is made as its author.[^xvi-q1-hilary4]
+
+### In the Same Place, Book 7
+
+*[Marginal note: One must speak of God only by God's speech.]*
+
+No other speech concerning God's matters has been left to human utterances besides God's speech. All other things are confined, closed, obstructed, and obscure. If anyone wishes to demonstrate this in words other than those in which it has been spoken by God, either he himself does not understand, or he leaves it unintelligible to his readers.[^xvi-q1-hilary7]
+
+### In the Same Place, Book 5
+
+*[Marginal note: How one must speak of God.]*
+
+Therefore one must speak of God in no other way than as he himself has spoken concerning himself for our understanding.[^xvi-q1-hilary5]
+
+### Cyprian
+
+*[Marginal note: In every question one must have recourse to God's Word.]*
+
+But for religious and simple minds there is a short way both to lay aside error and to find and draw forth the truth. For if we return to the head and origin of the divine tradition, human error ceases; and when the meaning of the heavenly sacraments has been understood, whatever lay hidden and obscure beneath the darkness and cloud of gloom is opened by the light of truth.[^xvi-q1-cyprian]
+
+<!-- RESUME: PA163 top, LocusXVI QuestionI next. XVI Scripture complete43 labels/12 reference-only;QI first8 extracts8 margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -14949,3 +15095,75 @@ Holy Scripture becomes clearer and shines forth more through the attacks of here
 [^xvi-scripture-num16]: PA161. Reference-only pointer in the original, retained without inventing a quotation.
 
 [^xvi-scripture-deut12]: PA161. Deuteronomy 12:32 in common English numbering, 13:1 in some traditions. The source labels the passage Deuteronomy 12. The prohibition of addition and subtraction is fully retained.
+
+[^xvi-scripture-deut28]: PA161-IA1. Deuteronomy 28:14 and 28. The original combines a chapter pointer with two abbreviated quotations, both retained. It is not counted as a reference-only entry. The separate Deuteronomy 13 and 29 entries contain only chapter pointers.
+
+[^xvi-scripture-sam15]: PA161-IA1. 1 Samuel 15:22–23. Translation follows Musculus's Latin, including contumacia and obstinatio animi, rather than substituting another Bible version. The subsequent reference-only entry labels the lion narrative 1 Kings 13, corresponding to 1 Kings 13:23–26 in English numbering.
+
+[^xvi-scripture-isa55]: PA161-IA1. Isaiah 55:10–11. All stages of the rain-and-seed analogy are retained. Printed etc. marks the excerpt's end.
+
+[^xvi-scripture-jer7]: PA161-IA1. Jeremiah 7:22–23. The negative statement about sacrifices is retained as printed, without an explanatory qualification inserted into the quotation.
+
+[^xvi-scripture-jer23]: PA161-IA1. Jeremiah 23:28–29. Ex fide is rendered “faithfully.” Both fire and hammer comparisons are retained.
+
+[^xvi-scripture-ps12]: PA161-IA1. Psalm 12:6 in common English numbering. The printed label is 12 (the corresponding Latin/Vulgate psalm is 11); labels are not automatically converted throughout this collection. The surrounding Psalm 1, 19, and 119 entries are reference-only pointers, all retained.
+
+[^xvi-scripture-prov30]: PA161-IA1. Proverbs 30:5–6. The preceding Proverbs 1 entry is a reference-only pointer to the end of that chapter; no unprinted quotation has been supplied.
+
+[^xvi-scripture-matt11]: PA161-IA1. Matthew 11:16. The instruction to see the remainder is printed in the original and retained rather than expanded into the rest of the parable.
+
+[^xvi-scripture-matt23]: PA161-IA1. Matthew 23:37–38. The separate subsequent Luke 13 pointers remain separate: one to Christ's warning and one to his lament over Jerusalem (13:34–35). The exact intended scope of the first warning pointer is not specified by the source. Luke 14 points to the great supper (14:16–24).
+
+[^xvi-scripture-luke16]: PA161-IA1. Luke 16:29. The next entry's Luke 19 end-of-chapter warning is a reference-only pointer; its precise intended verse range is not supplied in the source and is not invented here.
+
+[^xvi-scripture-luke24]: PA161-IA1. Luke 24:32. The singular “our heart” follows the Latin cor nostrum.
+
+[^xvi-scripture-john5a]: PA161-IA1. John 5:24. The distinct repeated John 5 labels are retained as separate original entries.
+
+[^xvi-scripture-john5b]: PA161-IA1. John 5:39. Scrutamini is rendered as the traditional imperative “Search”; the Latin form also permits an indicative reading. This translation does not silently replace the witness's traditional formulation with a modern interpretive alternative.
+
+[^xvi-scripture-john5c]: PA161-IA1. John 5:46. The source's “same place” is retained as its own entry.
+
+[^xvi-scripture-john8a]: PA161-IA1. John 8:47.
+
+[^xvi-scripture-john8b]: PA161-IA1. John 8:51. The repeated same-place label is retained.
+
+[^xvi-scripture-john12]: PA161-IA1. John 12:47–48. The source reads non crediderit, “does not believe”; this is retained rather than silently replaced by “does not keep” from another textual tradition.
+
+[^xvi-scripture-acts17]: PA161-IA1. Acts 17:11. The original printed excerpt begins with Qui, “who”; the English makes it a standalone sentence without adding content. The next Romans 1 entry begins at the bottom of this image and continues on PA162; it is reserved for the next tranche, not omitted.
+
+[^xvi-scripture-rom1]: PA161-IA1–PA162. Romans 1:16–18. The cross-page join and printed “More in the same place” are retained; no unquoted remainder is supplied.
+
+[^xvi-scripture-rom10a]: PA162. Romans 10:14. This is a separate entry from the following same-place excerpt.
+
+[^xvi-scripture-rom10b]: PA162. Romans 10:16–18, incorporating Isaiah 53:1 and Psalm 19:4. Musculus prints verbum Dei, “God's Word,” retained rather than replaced by “word of Christ” from another textual tradition.
+
+[^xvi-scripture-rom15]: PA162. Romans 15:4. Both occurrences of “written beforehand” follow praescripta in the source.
+
+[^xvi-scripture-cor1]: PA162. 1 Corinthians 1:18.
+
+[^xvi-scripture-tim3]: PA162. The source labels the quotation 1. Timo. 3, but the text is 2 Timothy 3:16–17. The erroneous printed label is retained with this correction. All four uses of Scripture and the concluding purpose are preserved.
+
+[^xvi-scripture-heb4]: PA162. Hebrews 4:12. The two-edged sword and the complete list of divisions and discernments are retained.
+
+[^xvi-scripture-james1]: PA162. James 1:22–24. The source paraphrases the contrast as expressing the word in deeds; this wording and the full mirror comparison are retained.
+
+[^xvi-scripture-peter1]: PA162. 1 Peter 1:23–25, incorporating Isaiah 40:6–8. The source's mortal/immortal wording is retained. The Latin participle manentis is grammatically capable of modifying God or the word; the English follows the continued emphasis on the abiding word without asserting a textual correction.
+
+[^xvi-scripture-peter2]: PA162. 2 Peter 1:20–21. This closes the original Scripture collection: 43 labels in total, including 12 reference-only entries. The private-interpretation wording follows the witness.
+
+[^xvi-q1-tertullian]: PA162. Historical title retained. Compare Galatians 1:8. The complete extract has been translated from the enlarged scan; exact independent section collation remains open. No apostolic-context sentences have been omitted.
+
+[^xvi-q1-irenaeus]: PA162. The enlarged heading reads Book 2, Chapter 59. The print appears to read in ceram effusae arenae, an unusual construction here rendered literally “upon sand poured out into wax”; its precise reading or possible typographical corruption remains unresolved. It must not be silently replaced with a conjectural smooth version of the building analogy. Compare Matthew 7:24–27; the exact independent Irenaeus location has not been established.
+
+[^xvi-q1-origen3]: PA162-IA1. Historical Homily 3 on Ezekiel retained. All three elements—Christ, apostles, and prophets—are preserved. Exact independent collation remains open.
+
+[^xvi-q1-hilary1]: PA162-IA1. The source prints qui per se cognitus non est, an awkward negative formulation contradicting the apparent direction of the argument. The negative is retained literally and flagged; no missing word or corrected reading is supplied. Exact comparison remains necessary before final publication.
+
+[^xvi-q1-hilary4]: PA162-IA1. All five printed paragraphs are retained in their order. The source reads creatum in nobis and creatorem's nature and opus; neither phrase has been replaced from another edition. Exact independent section and variant collation remain open.
+
+[^xvi-q1-hilary7]: PA162-IA1. Printed alius praeterquam Dei sermo lacks an explicit repeated subject noun; “speech” makes the construction intelligible. The sequence arcta, conclusa, impedita, obscura is retained in full. Exact independent collation remains open.
+
+[^xvi-q1-hilary5]: PA162-IA1. Complete short extract and marginal note retained; exact independent section identification remains open.
+
+[^xvi-q1-cyprian]: PA162-IA1. Only the author's name is printed. Divine tradition and heavenly sacraments are rendered as such, without silently replacing the body's wording with the marginal reference to God's Word. Exact letter or treatise identification remains open.

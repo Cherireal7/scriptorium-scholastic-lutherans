@@ -74,3 +74,7 @@ T199:11extracts11margins;QXI24/24complete;QXII7/7. ResumePA159bottom AmbroseCant
 T200:11extracts12margins;QXII17/18complete;QXIII1/1. ResumePA160bottom ChrysostomRepentance3. SeeP270.
 
 T201: LocusXV complete;XVI outline7 and Scripture4labels/1pointer. ResumePA161-IA1. SeeP271.
+
+T202: XVI Scripture33labels/12reference-only pointers. ResumeRomans1 PA161-IA1bottom. SeeP272.
+
+T203: XVI Scripture43/12complete;QI8/8. ResumePA163. SeeP273;Irenaeus and Hilary readings need independent collation.
