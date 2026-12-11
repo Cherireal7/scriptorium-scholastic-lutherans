@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md). T150–T151 added15 complete extracts15 marginal notes: XIII QIIII6/6 and QV5/5 complete;QVI first4/4. Enlarged PA125-IA1–PA126-IA1 scans and raw OCR compared. TertullianI1,HypomnesticonV3.6,MarriageI17.19–19.21 and Sermon294.16.16 located;printed book/chapter differences and defective generation sentence disclosed. Some exact Bernard/Questions citations and two QVI heading numerals remain open. Resume PA126-IA1 bottom final Ibidem Iamne discernis, continuing PA127. Coverage261 earlier identifiers plus part262/554 (about47.2% source sequence);292 later identifiers plus current remainder. Not word-weighted or physical-page completion. T150–T151 local for next bulk push;last verified remotea1b062f. Earlier Basil gap unresolved;no finishedPDF/DOCX.
+See [HANDOFF.md](HANDOFF.md). T152–T153 added14 full extracts14 marginal notes, completing XIII QVI6/6 and QVII12/12. Enlarged PA127–PA128 scans compared with raw OCR, including the PA126-IA1 opening continuation. Gregory defective syntax and medicitate are explicitly unresolved; no conjectural reconstruction supplied. Citation P221–222 locates JulianII3.5/7,PredGrace13.15,IrenaeusIII23.1,HypomnesticonIV1,Fulgentius26.67,Sermon294.15–16 and BernardHolyWeek. Resume PA128-IA1 top QuestionVIII. Coverage265/554 source identifiers (47.8%);289 remain, plus earlier Basil gap. Not word-weighted or physical-page completion. No finishedPDF/DOCX. T150–T153 prepared for bulk push.
 
 # Andreas Musculus — Loci communes theologici
 

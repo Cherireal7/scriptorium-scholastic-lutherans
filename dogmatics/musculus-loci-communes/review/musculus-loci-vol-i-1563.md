@@ -9467,7 +9467,107 @@ For this law of sin, which is in the members of the body of this death, has both
 
 But if thou hadst been willing to consider attentively and without obstinacy, thou wouldst assuredly find, even in the very force of habit, how concupiscence is remitted as to guilt and remains in act. For it is not that nothing is being done in a man when he is disquieted by the goads of his concupiscences, even those to which he does not consent.[^xiii-q6-julian-habit]
 
-<!-- RESUME: PA126-IA1 bottom, LocusXIII QuestionVI next Ibidem Iamne discernis continuing PA127. QV complete5 extracts5 margins; QVI first4 extracts4 margins translated; earlier Basil gap unresolved. -->
+### In the Same Work
+
+*[Marginal note: In baptism there is remission of all sins, and a civil war of inward vices remains.]*
+
+Dost thou now distinguish? Dost thou now perceive? Dost thou now look back and see that in baptism
+
+<!-- source: BNBBAAAAcAAJ, PA127 -->
+
+there is remission of all sins, and that with the baptized there remains, as it were, a civil war of inward vices? Although, as we advance toward better things, they diminish more, yet while we live here they do not cease to exist. When the godly soul departs hence, they will perish; in the body that rises again, they will not return.[^xiii-q6-julian-war]
+
+### Augustine, On Predestination and Grace, Chapter 13
+
+*[Marginal note: In baptism guilt is remitted, but the condition of grace is not dissolved.]*
+
+In truth, through this gift of regeneration guilt has been remitted; the condition of grace has not been dissolved, blotting out the bond of old offences, but not yet separating from carnal passion the man still living in the flesh, so that every man in time to come may implore divine aid each day.[^xiii-q6-predgrace]
+
+## Question VII. How Are the Things Lost Through Adam Restored Through Christ, and the Evils Inflicted Through the Same Taken Away Through Christ? Etc.
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 33
+
+*[Marginal note: Christ loosed man, who had been bound by Satan.]*
+
+Adam became the first vessel of the devil's possession, whom he also held under his power, that is, wickedly bringing transgression upon him, and under the pretext of immortality working death in him. For, promising that they would be as gods, which is altogether impossible for him, he wrought death in them. Hence he who had led man captive was himself justly taken captive by God. But man, who had been led captive, was loosed from the bonds of condemnation.[^xiii-q7-irenaeus]
+
+### Cyprian, Sermon on the Washing of Feet
+
+*[Marginal note: What the remedy for general condemnation is.]*
+
+For nature, corrupted in its origins, had deserved to be cast away and exterminated. But because the will was not at fault, God provided a remedy for the general condemnation and tempered the sentence of his justice, removing the hereditary burden from the offspring and mercifully purging away the leaven of the primal corruption by washing and medicinal anointing.[^xiii-q7-cyprian]
+
+### Chrysostom, On Genesis, Chapter 9, Homily 29
+
+*[Marginal note: Christ took away the evils inflicted by the first parent, even unto their very names.]*
+
+For the first parent also, on account of his transgression, brought upon us the penalty of death and a life to be spent in labours and sorrows, and this bondage. But the Lord Christ, coming thereafter, took away all these things, even unto their names only, if we will. For death is no longer death, but has only the name of death; indeed, even the name itself has been taken away. For we no longer call it death itself, but slumber and sleep.[^xiii-q7-chrysostom-genesis]
+
+### Chrysostom, Sermon on the Prohibition of the Tree
+
+*[Marginal note: By believing we receive what we lost by despising.]*
+
+But God, most merciful, delivers Adam, who had been deceived and ensnared by the devil's frauds, so that through Christ, by believing, he might receive what through the devil, by despising, he had lost; and by the same ways by which death had come into the world, life might come to the world. For the tree through Adam
+
+<!-- source: BNBBAAAAcAAJ, PA127-IA1 -->
+
+wrought death; the tree through Christ wrought life. And him whom the devil cast down by persuading, the Lord saved by delivering. But all these things were done at different times.[^xiii-q7-tree]
+
+### In the Same Work
+
+*[Marginal note: Through Christ are restored the things lost through Adam.]*
+
+Through Adam and Christ, through Eve and Mary, through the serpent and the angel. Death through Adam, life through Christ. The serpent seduced Eve; Mary consented to Gabriel. But Eve's seduction brought death; Mary's consent brought forth a Saviour from the world. Through Mary is restored what had perished through Eve. Through Christ is redeemed what had been taken captive through Adam. Through Gabriel is promised what had been despaired of through the devil. Finally, through Christ sin is abolished, which had previously been contracted through Adam.[^xiii-q7-eve-mary]
+
+### Augustine, Against the Pelagians, Book 4
+
+*[Marginal note: In Christ God gave an antidote against the serpent's pestilential breath.]*
+
+Just as now poison is inflicted upon a sinner by a serpent's pestilential breath, and through it he is compelled to die, and, when examined by a Marsian, that is, a charmer, he is called one who has been breathed upon, because, he says, a serpent has breathed upon him; and immediately he prepares an antidote for his recovery, by which he may overcome the poison: so then, in Adam when he sinned, after he had incautiously yielded himself to the serpent, that is, to the devil persuading him, rather than to God warning him beforehand not to do it, and the angry God had turned himself away from him, poisonous and deadly lust was inflicted by that deceitful breath. Thereafter it oppressed him with such dominion that, even when he was unwilling to sin, just as poison draws a man unto death, it incited him against his will to sin, that is, to will evil. Hence he became and was called a sinner; hence corrupted and vicious; hence he deserved deprivation of life. Against this poisonous evil, lest it prevail, through God's mercy looking upon him, grace was given through Jesus Christ as a remedy, that is, an antidote, lest every man utterly perish.[^xiii-q7-antidote]
+
+### Augustine, On the Merits of Sins, Book 1, Chapter 13
+
+*[Marginal note: From Adam we derived original sin only; from Christ we obtain remission of original and actual sin.]*
+
+And thus from Adam, in whom we all sinned, we derived not all our sins, but original sin only. But from Christ, in whom we are all justified, we obtain remission not only of that original sin, but also of the other sins which we ourselves have added.[^xiii-q7-merits13]
+
+### In the Same Work, Chapter 15
+
+*[Marginal note: When the flesh generates, original sin only is contracted. When the Spirit regenerates, remission of both kinds of sin is made.]*
+
+But when he had said, “So also may grace reign through righteousness unto eternal life,” he added, “Through Jesus Christ our Lord.” For when the flesh generates, that only is contracted which is original sin. But when the Spirit regenerates, remission is made not only of original sin, but also of voluntary sins.[^xiii-q7-merits15]
+
+### Augustine, On Faith to Peter
+
+*[Marginal note: Every man is born in sin, and is delivered only by Christ.]*
+
+Hold most firmly, and doubt not at all, that every man who is conceived through the intercourse of man and woman is born with original sin, subject to ungodliness and subject to death, and therefore is born by nature a child of wrath. From this wrath no one is delivered except through faith in the Mediator of God and men, the man Jesus Christ.[^xiii-q7-faith-peter]
+
+<!-- source: BNBBAAAAcAAJ, PA128 -->
+
+### Augustine, Sermon 14 on the Words of the Apostle
+
+*[Marginal note: Everyone generated is condemned; no one is delivered unless regenerated.]*
+
+Because in Adam generation was condemned, in Christ regeneration is sought. Therefore let no one deceive us: Scripture is evident, authority most firmly established, faith most catholic. Everyone generated is condemned; no one is delivered unless regenerated.[^xiii-q7-sermon14]
+
+### Gregory Nazianzen, Oration
+
+*[Marginal note: The evils inflicted through Adam are taken away through Christ.]*
+
+If, therefore, we had remained what we were and had kept the commandment, we should indeed have become what we are not, approaching the tree of life after the tree of knowledge. And what should we have become? Immortal, namely, and drawing near unto God. But after death entered into the world through the evil one's envy, and he deceitfully beguiled man, then also on account of these faults God suffers, being made man, and [the following construction is defective] the flesh medicated, that it may be laid aside, whereby we might be enriched by his [uncertain word]. Hence death, and burial, and resurrection; hence a new creation.[^xiii-q7-gregory]
+
+### Bernard, Sermon for Wednesday in the Week of Pentecost
+
+*[Marginal note: Christ transferred to himself the labour and sorrow left to us as an inheritance by Adam.]*
+
+Now that old Adam, who fled from the face of God, had left us two things as an inheritance, namely, labour and sorrow: labour in action, sorrow in suffering. He had not heard this in Paradise, which he had received to dress and to keep: to dress it delightfully, to keep it faithfully, both for himself and for his posterity. Christ the Lord considered labour and sorrow, that he might deliver them into his hands—rather, himself into their hands—fastened in the mire of the deep. These waters entered even unto his soul. “Behold,” he says to the Father, “my humiliation and my labour, for I am poor, and in labours from my youth.” He laboured in enduring; his hands served in labours.
+
+Concerning sorrow, see what he said: “O all ye that pass by the way, attend and see whether there is any sorrow like unto my sorrow.” Truly he himself bore our sicknesses, and he himself carried our infirmities: a man of sorrows, poor and sorrowful, tempted in all things without sin. In life he had action full of suffering; in death he endured active suffering, while working salvation in the midst of the earth.
+
+Therefore, as long as I shall be, I shall remember those labours which he endured in preaching, the weariness of his journeys, the temptations in fasting, the vigils in praying, the tears in compassion. I shall also remember his pains: the insults, the spitting, the blows, the mockeries, the reproaches, the nails, and things like these, which passed abundantly through him and over him.[^xiii-q7-bernard]
+
+<!-- RESUME: PA128-IA1 top, LocusXIII QuestionVIII. QVII complete12 extracts12 margins; earlier Basil gap unresolved. -->
 
 
 
@@ -11591,6 +11691,34 @@ But if thou hadst been willing to consider attentively and without obstinacy, th
 
 [^xiii-q6-letters3]: The marginal note says that baptism washes away all sins but does not take them away; the body more precisely says that it does not take away infirmity. The distinction between the actual marginal wording and the body is preserved. The final clause echoes Galatians 6:1. Exact independent collation remains open.
 
-[^xiii-q6-julian-law]: The small printed book numeral is provisionally read as 2; the raw OCR gives 5. The wording was read from the enlarged image, but the heading numeral and independent subdivision still require confirmation. Romans 7:23–24 underlies “law of sin” and “body of this death.” Remission of guilt is distinguished from continuing desires.
+[^xiii-q6-julian-law]: The small printed book numeral is read as 2; the raw OCR gives 5. The passage is independently located in Book II of Against Julian. The wording was read from the enlarged image, but the independent subdivision is II.3.5. Romans 7:23–24 underlies “law of sin” and “body of this death.” Remission of guilt is distinguished from continuing desires.
 
 [^xiii-q6-julian-habit]: The contrast *in reatu / in actu* is preserved as “as to guilt / in act,” followed by the author's explanation that unconsented desires still disturb a person. Exact independent subdivision remains open.
+
+[^xiii-q6-julian-war]: Located in Augustine, *Against Julian* II.3.7, https://www.augustinus.it/latino/contro_giuliano/contro_giuliano_2_libro.htm . Musculus prints *respicis*, “look back,” where the independent text has *resipiscis*, “come to thy senses.” The compiler omits the intervening explanation of vices and continues with their diminution; no omitted words have been added to his extract.
+
+[^xiii-q6-predgrace]: The work is transmitted anonymously among pseudo-Augustinian writings; the heading is historical, not an authentication of authorship. The printed *conditio gratiae* is translated “condition of grace”; its exact relation to the following participles is awkward in the source and has not been silently rewritten. The debt-bond image recalls Colossians 2:14. Independently located in *On Predestination and Grace* 13.15, https://la.wikisource.org/wiki/De_praedestinatione_et_gratia . The comparison text also has the awkward condition-of-grace construction. Question VI is complete: six extracts and six marginal notes.
+
+[^xiii-q7-irenaeus]: The passage corresponds to Irenaeus, *Against Heresies* III.23.1, https://www.newadvent.org/fathers/0103323.htm . Musculus prints Chapter 33 and calls the work *Against Valentinus*. His wording *recaptivatus* is rendered “taken captive,” maintaining the reversal of the captor's condition. The gods promise recalls Genesis 3:5.
+
+[^xiii-q7-cyprian]: The attribution to Cyprian and the claim that the will was not at fault are the source's; neither is silently corrected. Exact independent identification and collation of this historically attributed sermon remain open. Both washing and medicinal anointing are retained.
+
+[^xiii-q7-chrysostom-genesis]: The enlarged scan reads Genesis Chapter 9, Homily 29, against the OCR's badly damaged heading. The qualification “if we will,” the successive claims about death's name, and both sleep terms are retained. Exact independent passage collation remains open.
+
+[^xiii-q7-tree]: The extract continues across PA127–PA127-IA1, with *operatum* printed as a catchword and once in the body; it is translated once. The opposing actions of Adam/Christ and the devil/Lord are preserved. Exact independent sermon location remains open.
+
+[^xiii-q7-eve-mary]: The scan reads *peperit à seculo salvatorem*, literally “brought forth a Saviour from the world,” rather than the expected “for the world.” This difficult printed preposition is retained and flagged. The opening fragment and all repeated contrasts are retained. Independent collation remains open.
+
+[^xiii-q7-antidote]: The passage is transmitted in the anonymous *Hypomnesticon*, historically attributed here to Augustine: https://la.wikisource.org/wiki/Hypomnesticon . The print reads *in peccatore*, “upon a sinner,” in the opening serpent illustration. The explanation of the Marsian as a charmer is in the source itself. The poison analogy and involuntary/voluntary language are retained; the independent passage is in Book IV, Chapter 1.
+
+[^xiii-q7-merits13]: This repeats the extract already retained in Question III; it is not removed as a duplicate. Compare Augustine, *On the Merits and Forgiveness of Sins* I.13.16. The original/actual distinction in the margin is retained alongside the body's wording “other sins.”
+
+[^xiii-q7-merits15]: The opening adapts Romans 5:21, retaining its clause order and the separately introduced Christological close. The source's heading and complete generation/regeneration contrast are preserved. Exact independent subdivision remains to be checked.
+
+[^xiii-q7-faith-peter]: This work is Fulgentius's *On Faith to Peter*, transmitted historically under Augustine: https://la.wikisource.org/wiki/De_fide_(Fulgentius_Ruspensis) . Ephesians 2:3 and 1 Timothy 2:5 underlie the child-of-wrath and Mediator language. The historical heading is retained; the passage is located at 26.67 (Rule 23).
+
+[^xiii-q7-sermon14]: Located in Augustine, Sermon 294.15–16, https://www.augustinus.it/latino/discorsi/discorso_413_testo.htm . Musculus joins the concluding generation/regeneration statement of the preceding discussion to the opening of section 16. The repeated material is retained; the historical Sermon 14 numbering is not silently changed.
+
+[^xiii-q7-gregory]: The enlarged scan and crop show *tum quoque propter vitia haec patitur Deus, factus homo, medicataque caro, ut deponatur, quo nos illius medicitate ditescere possemus*. The middle construction is defective; the final *medicitate* is not securely interpretable and is marked as uncertain rather than translated conjecturally. The apparent poverty/enrichment parallel needs independent Greek/Latin collation. No confident reconstructed text is asserted. The title gives no oration number.
+
+[^xiii-q7-bernard]: The heading again prints Pentecost. The passage is independently attested in Bernard’s sermon for Wednesday in Holy Week: https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Tempore._In_Feria_IV_Hebdomadae_Sanctae%2C_MLT.pdf . Exact section numbering remains open. The source's *consideravit*, “considered,” is retained, as are its successive reversal of hands and interwoven biblical clauses. The allusions include Genesis 2:15; Psalms 69:1–2, 25:18, 88:15, 69:29, and 74:12; Lamentations 1:12; Isaiah 53:3–4; and Hebrews 4:15. The Latin wording is not silently replaced by KJV where the forms differ. The paired active/passive expressions describe action attended by suffering and suffering that accomplishes salvation. Question VII is complete: twelve extracts and twelve marginal notes.

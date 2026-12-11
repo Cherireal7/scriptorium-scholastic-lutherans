@@ -1,7 +1,7 @@
 {
-  "master_sha256": "b2d9dad3139946bd2d28f397fd048036a3a2c950c4b5a7626fa931df60977e36",
-  "word_count_including_notes_and_anchors": 209443,
-  "footnote_definitions": 1079,
+  "master_sha256": "434ea9b0c4d3403ed8f69a6e45c31180c427f30f38dc37da9233631bbfa11217",
+  "word_count_including_notes_and_anchors": 211798,
+  "footnote_definitions": 1093,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA126-IA1 bottom, LocusXIII QuestionVI next Ibidem Iamne discernis continuing PA127. QV complete5 extracts5 margins; QVI first4 extracts4 margins translated; earlier Basil gap unresolved."
+    "PA128-IA1 top, LocusXIII QuestionVIII. QVII complete12 extracts12 margins; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
