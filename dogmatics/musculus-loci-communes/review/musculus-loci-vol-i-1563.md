@@ -13049,7 +13049,145 @@ Therefore it is fitting that we partake of writings according to the whole compa
 
 I know that I regard the apostles in one way, the remaining writers in another: that the former always speak truth, while the latter, as human beings, err in certain things.[^xvi-q5-theophilus]
 
-<!-- RESUME: PA169 top, LocusXVI QuestionV Augustine next. QIIII complete42/44;QV first4extracts4margins. Earlier Basil gap unresolved. -->
+### Augustine, On the Good of Perseverance, Book 2, Chapter 20
+
+*[Marginal note: Augustine acknowledges his own imperfection in Holy Scripture.]*
+
+For this is why I am now making books in which I have undertaken to reconsider my little works: to show that I myself have not followed myself in everything. Rather, I judge that, by God's mercy, I wrote while making progress, but did not begin from perfection. Indeed, I speak more arrogantly than truthfully if even now I say that at this age I have already attained perfection in writing without any error. Yet it matters how much one errs and in what things, and how readily each person corrects himself, or with what obstinacy he attempts to defend his error. For a man is of good hope if the last day of this life finds him making such progress that the things which he lacked while progressing may be added to him, and he may be judged as one to be perfected rather than punished.[^xvi-q5-perseverance20]
+
+### Augustine, On the Morals of the Church, Book 1, Chapter 1
+
+*[Marginal note: The exposition of the Scriptures is to be sought from those who profess themselves to be their teachers.]*
+
+For who of even moderate soundness of mind would not readily understand that the exposition of the Scriptures is to be sought from those who profess themselves to be their teachers, and that it can happen? Indeed, it always happens that many things appear loftier to the unlearned in proportion as they had seemed more contemptible and worthy of rejection; and, once opened, they are received the more sweetly, the more difficult they were to open when closed.[^xvi-q5-morals1-defect] This commonly happens in the holy books of the Old Testament, provided that the person offended by them seeks a pious teacher of them rather than an impious reviler, and is first imbued with the eagerness of one who seeks rather than the rashness of one who censures. Nor, if in his desire to learn these things he happens upon certain bishops, presbyters, or other such leaders and ministers of the Catholic Church, who either take care not to disclose the mysteries indiscriminately, or, content with simple faith, have not cared to learn higher things, should he despair of there being knowledge of the truth in that place where neither all who are asked can teach nor all who ask are worthy to learn.
+
+### Augustine, Letter 48
+
+*[Marginal note: The difference between canonical writings and those of interpreters.]*
+
+Therefore, brother, do not seek to gather accusations against so many, so clear, so indubitable divine testimonies from the writings of bishops, whether ours, or Hilary's, or those of the unity itself before the party of Donatus separated, such as Cyprian and Agrippinus. First, because this class of writings must be distinguished from the authority of the canon. For they are not read as though testimony were brought forward from them in such a way that one were not permitted to think otherwise, if somewhere they perhaps understood otherwise than the truth requires. For we are among those who do not disdain to receive as spoken to ourselves also the apostle's words: “And if in anything you think otherwise, God will reveal this also to you.”[^xvi-q5-letter48]
+
+### Augustine, Letter 86
+
+*[Marginal note: Where the institutions of the forefathers have force.]*
+
+In those matters concerning which divine Scripture has established nothing certain, the custom of God's people or the institutions of the forefathers are to be held as law.[^xvi-q5-letter86]
+
+### Augustine, To Vincent
+
+*[Marginal note: The Fathers are to be read with the possibility of error in mind.]*
+
+I cannot and ought not deny that, just as in the forefathers themselves, so in the little works there are many things which can be censured with just judgment and without any rashness.[^xvi-q5-vincent]
+
+### In the Same Place
+
+For this is why I made the book of Reconsiderations: that readers may learn that not even my own writings pleased me in every respect.[^xvi-q5-vincent-again]
+
+### Augustine, Letter 111
+
+*[Marginal note: How the writings of the Fathers are to be read.]*
+
+Nor ought we to regard the discussions of any persons whatsoever, even Catholic and esteemed men, as canonical Scriptures, so that we would not be permitted, while preserving the honor owed to those men and their writings, to disapprove and reject anything in which we perhaps find that they have thought otherwise than the truth holds, as understood with divine assistance either by others or by ourselves.[^xvi-q5-letter111]
+
+### In the Same Place, Letter 112
+
+*[Marginal note: The unequal authority of Scripture and the Fathers.]*
+
+If anything is confirmed by the clear authority of the divine Scriptures—those, namely, which are called canonical in the Church—it must be believed without any doubt. But as for other witnesses or testimonies by which you are persuaded that something ought to be believed, you may believe or not believe.[^xvi-q5-letter112]
+
+### Augustine, On the Trinity, Book 3, Preface
+
+*[Marginal note: How teachers and interpreters of Scripture are to be read.]*
+
+Certainly, since in all my writings I desire not only a devout reader but also a frank corrector, I desire this much more in these, where, because of the very greatness of the question, I wish there could be as many discoverers as there are objectors.
+
+Yet, just as I do not wish my reader to be devoted to me, so I do not wish my corrector to be devoted to himself. Let the former not love me more than the Catholic faith. Let the latter not love himself more than Catholic truth. Just as I say to the former: Do not submit to my writings as though to canonical Scriptures; but in those Scriptures, when you have found even what you did not believe, believe without hesitation; whereas in these writings of mine, do not firmly hold what you did not have as certain unless you have understood it as certain.[^xvi-q5-trinity3]
+
+So I say to the latter: Do not correct my writings from your own opinion or contentiousness, but from the reading of divine Scripture or from unshakable reasoning.
+
+### Jerome, Letter to Mirecius
+
+*[Marginal note: How the writings of the ancients are to be read.]*
+
+My purpose is to read the ancients, to test each thing, to retain what is good, and not to depart from the faith of the Catholic Church.[^xvi-q5-mirecius]
+
+### Augustine, Against Cresconius, Book 2, Chapter 31
+
+I am not bound by the authority of this letter, because I do not regard Cyprian's writings as canonical, but consider them by the canonical writings; and what in them agrees with the authority of the divine Scriptures I receive with praise of him, but what does not agree I reject with his leave.[^xvi-q5-cresconius]
+
+## Question VI. What Are the Distinctive Character and Authority of Holy Scripture? What Are Its Force, Efficacy, and Power?
+
+### Answer
+
+### Tertullian, Apology against the Gentiles, Chapter 45
+
+*[Marginal note: Even poets and sophists have drunk from the fountain of the prophets.]*
+
+Which of the poets, which of the sophists, has not drunk altogether from the fountain of the prophets? From there, therefore, the philosophers watered the thirst of their own intellect, so that they compare us with them on account of things which they possess from our writings.[^xvi-q6-tertullian45]
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 11
+
+*[Marginal note: The fourfold Gospel is of one Spirit.]*
+
+For since there are four regions of the world in which we are, and four principal winds, and the Church has likewise exercised dominion over the whole earth, while the pillar and foundation of the Church is the Gospel and the Spirit of life, it follows that she has four pillars, breathing incorruptibility on every side and giving life to men. From these things it is manifest that the Word, who is the maker of all things, who sits above the cherubim and contains all things, when manifested to men, gave us the fourfold Gospel, which is held together in one Spirit, etc.[^xvi-q6-irenaeus11]
+
+### Origen, On Jeremiah, Homily 1
+
+*[Marginal note: The operations of the Word of God.]*
+
+The words of God first do what is necessary: they uproot, destroy, and ruin; and after these things they build and plant.[^xvi-q6-jeremiah1]
+
+### Origen, On Various Subjects, Homily 2
+
+*[Marginal note: Divine Scripture is Christ's tomb.]*
+
+Divine Scripture is Christ's tomb, in which the mysteries of his divinity and humanity are fortified by the density of the letter, as by a kind of rock.[^xvi-q6-tomb]
+
+### Hilary, On the Trinity, Book 3
+
+*[Marginal note: Scripture knows no flattery, nor does dissimulation underlie it.]*
+
+Therefore divine things contain no flattery, nor is there in God any dissimulation for pleasing and deceiving.[^xvi-q6-hilary3]
+
+### In the Same Place
+
+*[Marginal note: Human wisdom judges God's wisdom to be foolishness, and conversely.]*
+
+Therefore all unbelief is foolishness, because, employing the wisdom of its imperfect understanding, while it measures everything by the judgment of its own weakness, it thinks that what it does not understand cannot be accomplished. For the cause of unbelief arises from a judgment of weakness, when someone does not think that a thing has been done because he decides that it cannot be done. And therefore the apostle, knowing that the imperfect knowledge of human nature regards only what it understands as belonging to the domain of truth, says that he preaches not in a discourse of wisdom, lest the assertion of his preaching be empty. And lest he be regarded as a preacher of foolishness, he adds that the Word of the cross is foolishness to those who perish, because unbelievers believed that only what they understood was wisdom; and, since they understood nothing beyond the nature of their own weakness, they thought that which alone is God's perfect wisdom to be foolishness, because in this very judgment of their feeble wisdom they were foolish.
+
+Therefore whatever is foolishness to those who perish is God's power to those who are saved, because they measure nothing by the weakness of their natural understanding, but weigh the efficacy of divine power according to the infinite might of heaven. And therefore God rejects the wisdom of the wise and the understanding of the understanding, because salvation is bestowed on believers through what is reckoned human foolishness: while unbelievers decide that the things beyond their understanding are foolish, believers, conceding all things to God's power and might, entrust to him the mysteries of their salvation.[^xvi-q6-hilary-unbelief]
+
+### Hilary, On Psalm 135
+
+*[Marginal note: How many useful and beneficial things Holy Scripture contains for us.]*
+
+But all the things which are in the prophetic books contain the greatest advancement of human salvation and instruction, and all were written for our sake: now to bring us instruction in an innocent life; now to impart knowledge of God; now to grant us knowledge of our origin and nature; now to furnish understanding of things to come, not by hope alone but by reason; now to set forth the causes of this universe and of its origin, and, by various kinds of instruction, to stretch the human understanding, incapable of comprehending such great things, toward grasping knowledge of them.[^xvi-q6-hilary135]
+
+### Cyprian, Letters, Book 1, Letter 4
+
+*[Marginal note: The authority of Scripture.]*
+
+Our obedience must serve the divine precepts; nor can human indulgence show partiality in matters of this kind, or grant anything to anyone, where the divine ordinance intervenes and lays down the law.[^xvi-q6-cyprian1-4]
+
+### Chrysostom, On Galatians, Chapter 1
+
+*[Marginal note: How great is the authority of Holy Scripture.]*
+
+Christ himself introduces Abraham speaking these things in the parable, declaring his will that more credence should be given to the Scriptures than if the dead were to return to life. Paul, moreover, places the Scriptures even above angels descending from heaven, and this most fittingly. For angels, however great, are nevertheless servants and ministers. But all the Scriptures have come to us not from servants, but from God, the Lord of all.[^xvi-q6-galatians1]
+
+### Chrysostom, On Genesis, Chapter 2, Homily 10
+
+*[Marginal note: Nothing in Scripture is placed rashly or without a cause.]*
+
+You see how nothing in the divine writings is placed rashly or without a cause: even a word which might seem accidental contains a great treasure hidden within itself.[^xvi-q6-genesis10]
+
+### In the Same Place
+
+*[Marginal note: That the soul needs daily refreshment with spiritual food is shown by a comparison.]*
+
+For just as the body needs perceptible food, so also the soul needs daily refreshment with spiritual foods, so that, strengthened, it may withstand the assaults of the flesh and the continual war by which we are pressed. There is danger that the soul may be reduced to slavery if we choose to be even a little idle. Therefore the prophet David pronounced blessed the man who meditates on the law of the Lord day and night. And blessed Moses, the teacher of the Jewish people, says: “When you have eaten and drunk and have been satisfied, remember the Lord your God.”[^xvi-q6-genesis10-again]
+
+<!-- RESUME: PA170-IA1 lower, LocusXVI QuestionVI Chrysostom Genesis chapter9 homily29 next. QV complete15/13;QVI first11/11. QIIII count audit and earlier Basil gap unresolved. -->
 
 
 
@@ -15941,3 +16079,47 @@ I know that I regard the apostles in one way, the remaining writers in another: 
 [^xvi-q5-basil-young]: PA168-IA1. The bee comparison belongs to the address traditionally known as To the Young on How They Might Benefit from Greek Literature. Musculus's heading and marginal application to teachers' writings are retained; the body is not rewritten to make that application explicit. Exact independent Latin version collation remains open.
 
 [^xvi-q5-theophilus]: PA168-IA1. Historical addressee retained. The sentence expressly distinguishes the apostles from other writers; neither clause has been abridged. Exact letter numbering and independent collation remain open. The bottom August. is a catchword anticipating the next heading, not a separate extract on this page.
+
+[^xvi-q5-perseverance20]: PA169. The printed title is On the Good of Perseverance, Book 2, Chapter 20. A parallel is located in Augustine's On the Gift of Perseverance, in the passage concerning the Reconsiderations and progress in writing (https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=3304). The historical heading is retained; a full independent Latin collation remains open.
+
+[^xvi-q5-morals1-defect]: PA169. The scan prints the abrupt fierique posse? followed by Imo id semper accidere, and the compressed multa indoctis videantur elatius. The translation retains this awkward construction rather than silently inserting missing clauses. A fuller parallel in On the Morals of the Catholic Church, Book 1, Chapter 1 describes things seeming absurd to the unlearned and then deserving greater praise when explained by teachers (https://updatedworks.com/augustine-of-hippo/de-moribus-ecclesiae-catholicae-et-manichaeorum/). This suggests an omission or compression in Musculus's text; its precise Latin extent remains unresolved. The subsequent discussion of clergy and learners is retained in full.
+
+[^xvi-q5-letter48]: PA169. The biblical quotation is Philippians 3:15. The printed letter number 48 is retained; its correspondence with modern letter numbering has not been verified. “The unity” denotes the ecclesial communion before the Donatist separation; no extra historical claim has been inserted into the quotation.
+
+[^xvi-q5-letter86]: PA169. The printed number is 86. The sentence is located in Augustine's letter to Casulanus, numbered 36 in modern collections, in a discussion of fasting customs; compare the translation collected at https://wesleyscholar.com/wp-content/uploads/2019/04/Augustine-Letters-1-99.pdf. This identification does not constitute a full Latin collation.
+
+[^xvi-q5-vincent]: PA169. The printed sicut in ipsis maioribus, ita multa esse in opusculis is syntactically compressed; the translation does not silently add a possessive to opusculis or supply an omitted clause. Historical addressee retained. The exact independent reading and letter identification remain open.
+
+[^xvi-q5-vincent-again]: PA169. The source places this sentence under a separate “In the Same Place” heading without a marginal note. “Reconsiderations” translates retractationum; the assertion is retained as printed without certifying its location in the preceding letter. The bottom August. is a catchword.
+
+[^xvi-q5-letter111]: PA169-IA1. Enlarged scan reads 111; the raw OCR loses the number and much of the right-hand text. All qualifications concerning the writers' Catholic standing, the honor owed them, and divine assistance are retained. Modern letter numbering and exact independent Latin collation remain open.
+
+[^xvi-q5-letter112]: PA169-IA1. The heading is “In the Same Place, Letter 112”; both parts are retained despite the change of number. The margin explicitly contrasts the unequal authority of Scripture and the Fathers. Modern letter identification remains open.
+
+[^xvi-q5-trinity3]: PA169-IA1. The scan prints nisi certum non intellexeris, whose additional non conflicts with the preceding instruction and reverses the intended test. The translation provisionally follows the independently attested sense “unless you have understood it as certain” in On the Trinity, Book 3, Preface (https://patristics.kdn.dev/works/augustine-trinity-doctrinal/). This is a disclosed correction of the printed double negative, not an OCR correction; full Latin edition collation remains open. The contrast of canonical Scripture with Augustine's own writings and both reader/corrector instructions are preserved.
+
+[^xvi-q5-mirecius]: PA169-IA1. Printed addressee Mirecium retained as Mirecius; its identification and the exact letter location remain unresolved. The four actions in the sentence are all retained.
+
+[^xvi-q5-cresconius]: PA169-IA1. Enlarged heading reads Book 2, Chapter 31. Cyprian's writings are distinguished from canonical writings in the text itself. Independent chapter collation remains open. This is the fifteenth extract of Question V; the question has thirteen marginal notes.
+
+[^xvi-q6-tertullian45]: PA169-IA1. The printed heading reads Chapter 45; the parallel occurs in Apology 47 in the comparison edition (https://www.newadvent.org/fathers/0301.htm). The source's philosophers and its nos comparent illis construction are retained. The bottom Irenaeus is a catchword, anticipating the following page's heading.
+
+[^xvi-q6-irenaeus11]: PA170. Historical title Against Valentinus retained. The fourfold Gospel passage is in Against Heresies 3.11.8; compare the Latin Book 3 at https://bibleox.com/la/la/w/LATIN-Adversus_haereses%2C_LIBER_III. The scan's dominata (“exercised dominion”) is preserved rather than silently replaced by a different verb for the Church's diffusion. Spiritus in the four principal directions is rendered “winds,” distinguished from the subsequent Spirit of life. Musculus's terminal etc. is retained; it is not an editorial abridgment of his extract.
+
+[^xvi-q6-jeremiah1]: PA170. The sequence recalls Jeremiah 1:10. The historical Homily 1 heading is retained; the three destructive and two constructive verbs printed in this extract are all translated. Exact independent Latin collation remains open.
+
+[^xvi-q6-tomb]: PA170. Monumentum is rendered “tomb” in keeping with the rock enclosing Christ's mysteries; the image is preserved rather than reduced to “memorial.” Historical collection title and Homily 2 number retained. Attribution and exact independent location remain open.
+
+[^xvi-q6-hilary3]: PA170. Enlarged heading reads Book 3. The Latin opening is independently located in On the Trinity 3.7 (https://www.sophiascriptura.com/fathers/hilary-trinitate/2-31/). The body speaks of divine things and God, while Musculus's margin applies it to Scripture; this difference has not been harmonized.
+
+[^xvi-q6-hilary-unbelief]: PA170. The biblical argument draws on 1 Corinthians 1:17–19. A Latin parallel beginning Omnis itaque infidelitas is located in the Migne printing of Hilary, PL 10 (https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_010_%28AD_1845%29_Universite_Catholique_Lille%2C_MLT.pdf). The final clause is compressed in Musculus (omnia largiendo sibi salutis suae Sacramenta permittunt); the translation takes “conceding all things” with God's power and “mysteries of their salvation” with entrusting. The exact final-clause variant remains open to full Latin collation. Both paragraphs and the repeated contrasts are retained.
+
+[^xvi-q6-hilary135]: PA170–PA170-IA1. The sentence joins maximum hu- / manae across the page boundary. All five nunc clauses are retained, as is the margin on the second page. Printed Psalm number 135 retained; exact independent tract identification remains open.
+
+[^xvi-q6-cyprian1-4]: PA170-IA1. The heading repeats EPIST. before the numeral 4; this redundant bibliographical abbreviation has been expanded once. The printed Book 1, Letter 4 numbering is retained. Exact modern letter mapping remains open.
+
+[^xvi-q6-galatians1]: PA170-IA1. The allusions are to Abraham's answer in Luke 16:29–31 and Paul's warning in Galatians 1:8. The comparative claims and the servant/Lord distinction are retained. Exact independent commentary paragraph collation remains open.
+
+[^xvi-q6-genesis10]: PA170-IA1. Enlarged scan reads Chapter 2, Homily 10, correcting the unreliable OCR's chapter and homily numbers. No independent homily numbering comparison has yet been completed.
+
+[^xvi-q6-genesis10-again]: PA170-IA1. Psalm 1:2 underlies the David sentence. The Moses sentence combines the eating-and-satisfaction warning and remembrance language of Deuteronomy 8:10–18 (compare 6:11–12); its additional “drunk” is retained rather than replacing the source with a modern Bible quotation. The bodily food, warfare, slavery, and daily nourishment comparisons are all retained.

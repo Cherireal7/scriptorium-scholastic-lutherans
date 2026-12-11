@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **6c48cb4**, 2026-12-11; git push confirmed remote master advanced from a21f780 to6c48cb4.
+- Latest verified protected-branch push: **1479de8**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVI throughQIIII translated;QV first4extracts4margins.
-- **Exact next untranslated point: PA169 top, XVI QuestionV, Augustine.**
+- Latest translation: XVI QV complete, 15 extracts/13 marginal notes; QVI first 11 extracts/11 marginal notes. QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA170-IA1 lower, XVI Question VI, Chrysostom on Genesis Chapter 9, Homily 29.**
 
 ## Source acquisition and limitations
 
@@ -684,3 +684,7 @@ Shared checkout was reset toe4c3fff parent05d3c04; recovered commit e4c3fff in b
 ## T211–T212 protected continuation
 
 Thirteen extracts/fifteen margins added throughPA168-IA1. ResumePA169. Coverage346/554(62.5%;208remaining). Actual currentQIIII heading/margin count42/44, one less than inherited ledger expectation43/45: discrepancy requires source-unit audit;do not certify completeness from inherited counts. Text throughPA168-IA1 translated and checked against scans/OCR. Earlier695page preview unchanged.
+
+## T213–T214 protected continuation — 2026-12-11
+
+Twenty-two extracts and twenty marginal notes added. QV complete15/13;QVI first11/11. Enlarged scans and rawOCR compared from PA169 through mostPA170-IA1. Augustine double negative in Trinity3 corrected provisionally with explicit note and comparison; compressed Morals/Vincent readings disclosed. Hilary cross-page sentence completed. Coverage349/554 fully traversed source-image identifiers (63.0%;205 not fully translated), plus mostPA170-IA1. This is not physical-page or word-weighted completion. Earlier695page preview remains throughPA153-IA1. Resume marker governs; QIIII count discrepancy and Basil gap remain open.
