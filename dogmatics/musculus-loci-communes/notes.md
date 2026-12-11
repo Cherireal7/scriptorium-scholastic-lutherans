@@ -1,6 +1,6 @@
-# Current state — 2026-12-10
+# Current state — 2026-12-11
 
-See [HANDOFF.md](HANDOFF.md). T159 added8 full extracts8 marginal notes, completing XIV QI16/16 and beginning QII7/7. Enlarged PA132-IA1 scan compared with raw OCR; upper text absent from OCR restored directly from scan. Augustine John3 and Ambrose letter parallel located; exact remaining historical citations disclosed. Resume PA133 top next Ibidem in QII. Coverage274/554 source identifiers (49.5%);280 remain plus earlier Basil gap. This is source-sequence coverage, not physical-page or final-edition completion. No finished PDF/DOCX. T158–T159 local for next bulk push.
+See [HANDOFF.md](HANDOFF.md). T160–T164 added39 full extracts39 marginal notes. XIV QII complete13/13;QIII complete14/14;QIIII complete6/6;QV first13/13. Enlarged PA133–PA135-IA1 and PA136 opening compared with raw OCR;Jerome heredes confirmed by crop against comparison hebetes. Ambrose repeated sentence, Irenaeus incomplete clause, Epiphanius super coelum and other source defects preserved and flagged. Located Bernard30.5,Irenaeus3.18.7/4.2.7,Maximus millstone homily,Spirit13.22/4.6,Grace10.22,Perfection5.11,Epiphanius8.6 and JeromeGalatians2:21;other exact historical locations disclosed as open. Resume PA136 upper at Ambrose On Galatians2. Coverage280 full source identifiers plus opening of281/554 (about50.5% fully covered identifiers);274 identifiers still contain untranslated material, including current PA136. Not physical-page, word-weighted, or finished-edition completion. Earlier Basil gap and other audits remain. No finished PDF/DOCX.
 
 # Andreas Musculus — Loci communes theologici
 

@@ -1,7 +1,7 @@
 {
-  "master_sha256": "9bfcb4c063a2a22b7795aec3746a23a5a29f18c93c0ff572d6b317f3d7144e74",
-  "word_count_including_notes_and_anchors": 220052,
-  "footnote_definitions": 1149,
+  "master_sha256": "9cd8cf9ade10eaa9e90beb8caf399f0b48249f10267467c17d7820b63f9046d4",
+  "word_count_including_notes_and_anchors": 225255,
+  "footnote_definitions": 1188,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA133 top, LocusXIV QuestionII next Ibidem. QI complete16 extracts16 margins;QII first7 extracts7 margins translated; earlier Basil gap unresolved."
+    "PA136 upper, LocusXIV QuestionV Ambrose On Galatians Chapter2 next extract. QV first13 extracts13 margins translated; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

@@ -1,6 +1,6 @@
 # Andreas Musculus — 1563 Loci communes theologici, Volume I
 
-## Current checkpoint — 2026-12-10
+## Current checkpoint — 2026-12-11
 
 **INCOMPLETE translation. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
 
@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **82aa1ab**, 2026-12-11; T154–T157 pushed together. Remote master verified as82aa1ab646b9adf635df37e0781d34d6b9c97e41.
+- Latest verified translation bulk push: **b9219f3**, 2026-12-11; T158–T159 pushed together. Remote master verified asb9219f3829864e872b7687f4a94e2061c3c07aa7.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIII translated. XIV Law outline7 and Scripture76 labels5 reference-only pointers complete;QI complete16 extracts16 margins;QII first7 extracts7 margins translated.
-- **Exact next untranslated point: PA133 top, LocusXIV QuestionII, next Ibidem extract.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIII translated. XIV outline7 and Scripture76 labels5 pointers complete;QI16/16,QII13/13,QIII14/14,QIIII6/6 complete;QV first13 extracts13 margins translated.
+- **Exact next untranslated point: PA136 upper, LocusXIV QuestionV, Ambrose On Galatians Chapter2.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -566,3 +566,9 @@ T158 added13 complete extracts13 marginal notes;XIV QI now15/15. PA131-IA1 andPA
 ### T159 — 2026-12-11
 
 T159 added8 full extracts8 marginal notes, completing XIV QI16/16 and beginning QII7/7. Enlarged PA132-IA1 scan compared with raw OCR; upper text absent from OCR restored directly from scan. Augustine John3 and Ambrose letter parallel located; exact remaining historical citations disclosed. Resume PA133 top next Ibidem in QII. Coverage274/554 source identifiers (49.5%);280 remain plus earlier Basil gap. This is source-sequence coverage, not physical-page or final-edition completion. No finished PDF/DOCX. T158–T159 local for next bulk push.
+
+### T160–T164 — 2026-12-11
+
+T160–T164 added39 full extracts39 marginal notes. XIV QII complete13/13;QIII complete14/14;QIIII complete6/6;QV first13/13. Enlarged PA133–PA135-IA1 and PA136 opening compared with raw OCR;Jerome heredes confirmed by crop against comparison hebetes. Ambrose repeated sentence, Irenaeus incomplete clause, Epiphanius super coelum and other source defects preserved and flagged. Located Bernard30.5,Irenaeus3.18.7/4.2.7,Maximus millstone homily,Spirit13.22/4.6,Grace10.22,Perfection5.11,Epiphanius8.6 and JeromeGalatians2:21;other exact historical locations disclosed as open. Resume PA136 upper at Ambrose On Galatians2. Coverage280 full source identifiers plus opening of281/554 (about50.5% fully covered identifiers);274 identifiers still contain untranslated material, including current PA136. Not physical-page, word-weighted, or finished-edition completion. Earlier Basil gap and other audits remain. No finished PDF/DOCX.
+
+Prepared as one accumulated translation batch for commit and push.

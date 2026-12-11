@@ -10025,7 +10025,273 @@ He gave the law who also gave grace; but he sent the law through a servant, whil
 
 The law therefore makes all men placed under the law guilty, and it is over their heads for this purpose: to show sins, not to take them away. The law therefore commands; the Giver of the law has mercy.[^xiv-q2-john3b]
 
-<!-- RESUME: PA133 top, LocusXIV QuestionII next Ibidem. QI complete16 extracts16 margins;QII first7 extracts7 margins translated; earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA133 -->
+
+### In the same place
+
+*[Marginal note: The law was given through a servant; pardon through the Ruler.]*
+
+Through a servant the law was given; it made men guilty. Through the Ruler pardon was given; it delivered the guilty.[^xiv-q2-john3c]
+
+### Augustine, On the Spirit and the Letter, Chapter 3
+
+*[Marginal note: The law commands by threatening; faith obtains by believing.]*
+
+What the law of works commands by threatening, the law of faith obtains by believing.[^xiv-q2-spirit]
+
+### Cyril, On John, Book 8
+
+*[Marginal note: The distinction between Law and Gospel.]*
+
+All are condemned under the law because of sin. But the Son came not to punish or condemn the world, but to save the world; nor to exact an account of sins, but to grant forgiveness of sins to all. He who justifies is better than he who condemns; he who grants, better than he who exacts. He who condemned sin in the flesh is better than the law, which could not do this.[^xiv-q2-cyril8]
+
+### In the same work, Book 1, Chapter 21
+
+*[Marginal note: The law shows us to be rightly subject to punishment; the Saviour has delivered us.]*
+
+First, therefore, the law, because it condemned the world—for through it God shut up all things under sin, as Paul says—showed us to be rightly subject to punishment; but the Saviour delivered us. For he came not to judge the world, but to save it. Then, although the law also [gave] grace, recalling men from the worship of idols to the knowledge of the true God and teaching them to distinguish good from evil, nevertheless it did this not perfectly, but in the manner of a tutor and unprofitably. But the truth and grace of the Only-begotten bestow good things upon us, not in figures or shadows, but openly and clearly, and by his teaching lead us to the perfect knowledge of faith.
+
+Moreover, the law gave the spirit of bondage unto fear; but Christ, the spirit of adoption unto liberty. The law introduced circumcision of the flesh, which is nothing, as Paul says; the Lord, circumcision of the spirit and heart through faith. The law baptizes the defiled with water; the Saviour, with the Holy Spirit and fire. The law led into the tabernacle, which was a figure of the true things. The Saviour has brought us into heaven itself and into the true tabernacle, which not man but the Lord established.[^xiv-q2-cyril1]
+
+### In the same work, Book 2, Chapter 27
+
+*[Marginal note: The distinction between Law and Gospel.]*
+
+For the letter kills; the spirit gives life. And the law indeed brings no perfection of good things; but the teaching of the Gospel brings the fullest blessing.[^xiv-q2-cyril2]
+
+### Bernard, Sermon 30 on the Song of Songs
+
+*[Marginal note: The distinction between law and grace.]*
+
+But the law is not as grace is: they present themselves to every conscience with a different countenance—the sweetness of the latter and the austerity of the former. Who indeed would regard equally one who condemns and one who consoles, one who demands and one who forgives, one who chastises and one who embraces? Surely shadow and light, wrath and peace, judgment and mercy, figure and truth, rod and inheritance, bridle and kiss are not received with equal desire. Finally, Moses' hands were heavy, as Aaron and Hur bear witness. The yoke of the law is heavy, as the Apostles bear witness, who cry out that it is unbearable both to themselves and to their fathers. A heavy yoke and a paltry reward, for earth is in the promise.[^xiv-q2-bernard]
+
+<!-- source: BNBBAAAAcAAJ, PA133-IA1 -->
+
+## Question III. What is the office of the law?
+
+### Answer
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 20
+
+*[Marginal note: The nature of the law's office.]*
+
+But the law came, which was given through Moses, and, testifying concerning sin that it is a sinner, took away its kingdom, choosing it as a robber and not a king, and showed it to be a murderer. But it burdened man, who had sin in himself, showing him to be guilty of death. For since the law was spiritual, it only manifested sin, but did not destroy it; sin ruled, but over man [the printed clause is incomplete]. For it was necessary that he who would begin to kill sin and redeem man guilty of death should become the very thing that he was, that is, man, who had indeed been drawn into servitude by sin, but was held by death, so that sin might be killed by man, and man might come forth from death.[^xiv-q3-irenaeus]
+
+### Chrysostom, On Galatians, Chapter 2
+
+*[Marginal note: In the law we are all dead.]*
+
+For the law commands all things written in it to be done, and punishes him who does not do them. Therefore we are all dead to it, because no one has fulfilled it.[^xiv-q3-gal]
+
+### Chrysostom, On Genesis, Chapter 3, Homily 17
+
+*[Marginal note: God implanted conscience in men as a perpetual accuser.]*
+
+And for this reason the merciful God, in the beginning, when he formed man, implanted conscience in him as a perpetual accuser, which could never be deceived or tolerate imposture. Even though someone, after committing sin and perpetrating another unlawful deed, should escape the notice of all men, he will nevertheless be unable to escape the notice of that accuser. For, having it within, we carry it about wherever we are. It disturbs us, tears us, scourges us, and never rests; but at home, in the marketplace, in the temples, at table, both sleeping and rising, it attacks a man, exacts an account of his offences, and sets before his eyes both the gravity of his sins and the punishment that will follow.[^xiv-q3-conscience]
+
+### Ambrose, Sermon 29
+
+*[Marginal note: In its office the law is compared to a millstone.]*
+
+But the law without the Gospel did what can be done with one stone: it could crush, but not benefit, as the blessed Apostle says: “The law works wrath,” but does not bestow grace. Therefore, while the law stood, the Gospel was given, which, being placed above the Old Testament, adorns both, and is carried round with such swiftness of operation that by the revolution of its course it traverses everything; that is, it visits the regions below, penetrates heaven, and illuminates earthly things.[^xiv-q3-millstone]
+
+### Ambrose, On Jacob, Chapter 4
+
+*[Marginal note: God has bestowed all good things upon us through Law and Gospel.]*
+
+But what is there that the Lord has not bestowed upon you? He gave the law; he adds grace. The law declared sin, but in a slippery condition it could not wholly restrain it. For I came to know sin which I did not know; I came to know concupiscence. What formerly through ignorance
+
+<!-- source: BNBBAAAAcAAJ, PA134 -->
+
+seemed dead in me revived; but I died from the wound of sin. The knowledge of guilt, which seemed likely to benefit me, revived; but I died from the wound of sin. The knowledge of guilt, which seemed likely to benefit me, harmed me in this: that I knew what I could not avoid. For it disclosed sin, and through the good of its declaration it aggravated the odium of sin itself. Thus sin became greater for me, because it was increased by the declaration of the commandment. For guilt increases when it is disclosed and not avoided.[^xiv-q3-jacob]
+
+### Augustine, On Grace and Free Will
+
+*[Marginal note: Through the law comes knowledge of sin, not its destruction.]*
+
+For through the law comes knowledge of sin. He said “knowledge,” not “destruction.” But when a man comes to know sin, if grace does not help him to avoid what he knows, without doubt the law works wrath.[^xiv-q3-grace]
+
+### Augustine, On the Spirit and the Letter, Chapter 4
+
+*[Marginal note: The law is the letter that kills.]*
+
+For that teaching by which we receive the commandment to live continently and rightly is the letter that kills, unless the life-giving spirit is present.[^xiv-q3-spirit4]
+
+### In the same place
+
+*[Marginal note: By prohibiting, the law causes greater desire.]*
+
+For in some manner I know not how, the very thing that is desired becomes more pleasant while it is forbidden. And this is how sin deceives through the commandment and kills through it, since transgression is also added, which does not exist where there is no law.[^xiv-q3-spirit4b]
+
+### In the same place
+
+*[Marginal note: How and why the letter of the law kills.]*
+
+For the letter of the law, which teaches that one must not sin, kills if the life-giving spirit is lacking. For it caused sin to be known rather than avoided, and therefore to be increased rather than diminished, because transgression of the law is also added to evil concupiscence.[^xiv-q3-spirit4c]
+
+### Augustine, Book of Eighty-three Questions, Question 66
+
+*[Marginal note: The law increases the desire to sin.]*
+
+Therefore, where the grace of the Deliverer is absent, the prohibition of sins increases the desire to sin. This is indeed useful for this purpose: that the soul may perceive that it is not sufficient of itself to draw itself out of the servitude of sin, and thus, with all pride abated and extinguished, may be subjected to its Deliverer.[^xiv-q3-questions66]
+
+### Augustine, Against Pelagius, Book 3
+
+*[Marginal note: Through the law comes knowledge of sin, not its abolition.]*
+
+Through the law comes knowledge of sin, not its abolition. For the law commands so that a man may know himself to be a sinner, which he did not know before; it does not take away sin.[^xiv-q3-pelagius3]
+
+### Augustine, Letter 89, the Book Resolving Hilary's Questions
+
+*[Marginal note: The law causes the offence to abound.]*
+
+The law without grace causes the offence to abound, and the letter without the spirit kills. It commands for this reason: that, having attempted to do what is commanded and having been wearied under the law in our infirmity, we may learn to ask for the help of grace, and, if we have been able to do any good work, may not be ungrateful to him who helps.[^xiv-q3-hilary]
+
+### Augustine, On Psalm 77
+
+*[Marginal note: The law is a testimony of condemnation, a threatening letter.]*
+
+Otherwise this law is a testimony by which the guilty man is condemned, not absolved. For it is a threatening letter which convicts transgressors, not the helping spirit which delivers and justifies sinners.[^xiv-q3-ps77]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: By terrifying and commanding, the law leads to Christ in the office of a tutor.]*
+
+For this law commands for this purpose: that when a man has failed to fulfil these things, he may not exalt himself, swollen with pride, but, wearied, may flee to grace; and thus the law, by terrifying him, may lead him to love Christ, fulfilling the office of a tutor.[^xiv-q3-perfection]
+
+<!-- source: BNBBAAAAcAAJ, PA134-IA1 -->
+
+## Question IIII. Is the law opposed to faith and contrary to Christ, or rather a tutor leading to Christ? Etc.
+
+### Answer
+
+### Irenaeus, Against Valentinus, Book 4, Chapter 5
+
+*[Marginal note: The law does not forbid believing in Christ, but exhorts men to believe.]*
+
+Therefore let them not ascribe the unbelief of certain men to the law. For it does not forbid believing in the Son of God, but exhorts men, saying that men are saved from the ancient wound of the serpent in no other way than by believing in him who, in the likeness of sinful flesh, is lifted up from the earth on the tree of martyrdom, draws all things to himself, and gives life to the dead.[^xiv-q4-irenaeus]
+
+### Epiphanius, Against Heresies, Book 1, Tome 1, Heresy 8
+
+*[Marginal note: Christ's coming in the flesh is not the dissolution of the law, but its fulfilment. For figures were in the law, but truth in the Gospel.]*
+
+But all these sacred books taught Judaism and the observances of the law until the coming of our Lord Jesus Christ. And the Jews would indeed have advanced rightly in the teaching of the law if they had received Christ, preached and announced to them by the tutor, namely the law, so that, having received his Deity, they might also have learned that his coming in the flesh was not the dissolution of the law, but the fulfilment of the law. For figures were in the law, but truth in the Gospel. For on that side there was circumcision of the flesh, which served for a time until the great circumcision, that is, baptism, which circumcises us from sins and seals us into the name of God.[^xiv-q4-epiphanius]
+
+### Chrysostom, On Philippians, Chapter 3
+
+*[Marginal note: When the law becomes a loss.]*
+
+Therefore the law is not a loss, but to fall away from Christ by adhering to the law is. Thus, when it leads us away from Christ, then it is a loss; but if it directs us to Christ, it is not so.[^xiv-q4-phil]
+
+### Chrysostom, On Galatians, Chapter 4
+
+*[Marginal note: The law is not opposed to faith.]*
+
+Therefore the law was our tutor leading to Christ, that we might be justified by faith; therefore it is not opposed. For a tutor is not opposed to the teacher, but helps him, keeping the young man from every vice and with all diligence making him fit to receive what the teacher imparts. But when he has acquired the habit, the tutor departs.[^xiv-q4-gal]
+
+### In the same place
+
+*[Marginal note: When the law is opposed to faith, and when it is not.]*
+
+Therefore, if the law is a tutor, and we were kept shut up under it, it is not opposed to grace, but helps it. But if, after grace has come, it persists in binding, then [it is] opposed. For if it were to shut up with itself those who ought to go forth, it would then destroy our salvation.[^xiv-q4-galb]
+
+### Augustine, On John, Tractate 3
+
+*[Marginal note: The distinct offices of Law and Gospel.]*
+
+The law threatened; it did not help. It commanded; it did not heal. It showed the sickness; it did not remove it, but prepared for that physician who was to come with grace and truth. It is as though a physician should first send his servant to someone whom he wishes to heal, so that he may find him bound. He was not healthy, and did not wish to be healed; and, lest he should be healed, he boasted that he was healthy. The law was sent; it bound him. He found himself guilty; now he cried out because of his bonds. The Lord came; he heals with somewhat bitter and sharp medicines. Etc.[^xiv-q4-john]
+
+<!-- source: BNBBAAAAcAAJ, PA135 -->
+
+## Question V. Is there righteousness before God in the law?
+
+### Answer
+
+### Tertullian, Against the Jews
+
+*[Marginal note: Not Moses, but Joshua leads into the land of promise.]*
+
+When Auses the son of Nave was appointed as Moses' successor, he was indeed transferred from his former name and began to be called Jesus. “Certainly,” you say. We say first that this was a figure of what was to come. For Jesus Christ was to lead the second people—which is ourselves, the nations who formerly dwelt in the world's wilderness—into the land of promise, flowing with honey and milk, that is, into the possession of eternal life, than which nothing is sweeter. And this was to come about not through Moses, that is, not through the discipline of the law, but through Jesus, that is, through the grace of the new law, when we had been circumcised with an edge of stone, that is, with Christ's precepts—for Christ has been proclaimed as a rock in many ways and figures. Therefore that man, who was being prepared as an image of this mystery, was also inaugurated in the figure of the Lord's name, so that he should be called Jesus.[^xiv-q5-tertullian]
+
+### Origen, On Romans, Book 3
+
+*[Marginal note: He who believes in Christ confirms the law; he who does not believe destroys the law.]*
+
+The Saviour says in the Gospels: “For Moses wrote of me.” Etc. Therefore he who does not believe in Christ, of whom Moses wrote in the law, destroys the law. But he who believes in Christ, of whom Moses wrote, confirms the law through faith, because he believes in Christ.[^xiv-q5-rom3]
+
+### In the same work, Book 4
+
+*[Marginal note: No work merits remission as a debt.]*
+
+But when I consider the weight of the expression, that he says payment is made to the worker according to debt, I can scarcely persuade myself that there can be any work which demands recompense from God as a debt, since even this very thing, that we are able either to think or to speak, we do by his gift and bounty.[^xiv-q5-rom4]
+
+### Origen, On Exodus, Homily 12
+
+*[Marginal note: Why Moses' face is said to have been glorified, and his hand, put into his bosom, to have become leprous.]*
+
+Consider also the nature of this: that in the law Moses' face is indeed reported as glorified, although it is covered with a veil, but his hand, put into his bosom, is recorded as having become leprous, like snow. In this the form of the whole law seems to me to be most fully portrayed. For in his face the word of the law is signified; in his hand, works. Therefore, because no one was to be justified by the works of the law, nor could the law bring anyone to perfection, Moses' hand becomes leprous and is hidden in his bosom, as though it would have no perfect work.[^xiv-q5-exodus]
+
+### Origen, On Numbers, Homily 22
+
+*[Marginal note: Moses cannot deliver from sin, since he himself also incurs the charge of transgression.]*
+
+But thanks be to the Lord Jesus Christ, who has delivered us from the body of this death, so that where sin abounded, grace might abound still more. For how could Moses have delivered anyone from sins, when it is said even to him: “Because you transgressed my word in the wilderness of Sin, and did not sanctify me at the water before the children of Israel”? So that it may be manifest to all that he alone ought to be sought who alone did no sin, neither was guile found in his mouth.[^xiv-q5-numbers]
+
+<!-- source: BNBBAAAAcAAJ, PA135-IA1 -->
+
+### Epiphanius, Against Heresies, Book 1, Tome 1, Heresy 8
+
+*[Marginal note: Salvation is not in the law, in which ordinances of righteousness are written bodily; they are truly fulfilled in Christ.]*
+
+Whatever soul shall not hear that Prophet shall be cut off from its tribe, and from Israel, and “above heaven” [the printed expression is defective], since the Lord was to establish perfectly and unto salvation those things which were mystically handed down through the law. And he who does not hear or receive him has no salvation, even if he has performed the law, since the law cannot perfect a man, because ordinances of righteousness are written bodily in it and are truly fulfilled in our Lord Jesus Christ.[^xiv-q5-epiphanius]
+
+### Hilary, On Psalm 52
+
+*[Marginal note: The law in Zion is not saving; Christ is saving even in his very name.]*
+
+For Jesus, as we have often said, is saving in his very name. But the law from Zion was not saving: it gave life indeed by work, but did not justify by faith.[^xiv-q5-hilary]
+
+### Chrysostom, On Romans, Chapter 4
+
+*[Marginal note: The inheritance is not from the law, but from faith.]*
+
+If, therefore, the law works wrath and makes men guilty of transgression, it is manifest that it also makes them liable to a curse. Now those who are guilty of the punishment of the curse and of transgression are certainly not worthy to receive the inheritance, but rather to pay the penalty and be cast out. What then? Faith came, drawn by grace, for this purpose: that the divine promise might take effect. For where grace is, there also is pardon; and where pardon is, there will be no punishment. But when punishment has been removed and righteousness granted through faith, there is nothing to prevent us from becoming heirs of that promise which is of faith.[^xiv-q5-romans4]
+
+### Chrysostom, On Galatians, Chapter 3
+
+*[Marginal note: The law does not justify.]*
+
+What is more grievous than this sin? What is more effective than these words for striking a man with shame? For if Christ died, it is clear that the law cannot justify us. But if the law justifies, Christ's death is superfluous.[^xiv-q5-chrys-gal3]
+
+### In the same work, Chapter 5
+
+*[Marginal note: Faith suffices for salvation without legal observances.]*
+
+We have no need of those legal observances. For faith suffices to give us the spirit, and through him righteousness, and moreover many great good things.[^xiv-q5-chrys-gal5]
+
+### Jerome, On Galatians, Chapter 2
+
+*[Marginal note: Salvation is not in the works of the law, but in faith in Christ.]*
+
+Knowing that we could not be saved by the work of the law, but by faith in Christ, we believed in Christ, so that the faith which we had in Christ might bestow what the law had not given us.[^xiv-q5-jerome2]
+
+### In the same place
+
+*[Marginal note: Those who wish to be saved in the law believe in Christ in vain.]*
+
+Having once departed from the law, I died to the law, that I might live in Christ and, affixed to his cross and born anew as a new man, might subsist by faith rather than by the flesh, and with Christ go forth from the world. What I have once undertaken, I hold fast. Christ did not die for me in vain; in him I believed in vain if I thought that, without faith in him, I could be saved in the old law.[^xiv-q5-jerome2b]
+
+### In the same work, Book 1, Chapter 3
+
+*[Marginal note: Righteousness is not through the law, because Christ did not die in vain.]*
+
+If righteousness is through the law, then Christ died in vain. Or let them at least teach how Christ did not die in vain, if works justify. But although they are heirs [the printed reading is doubtful], they will not dare to say that Christ died
+
+<!-- source: BNBBAAAAcAAJ, PA136 -->
+
+without cause. Therefore, to the part of the syllogism which is set forth here, namely, “For if righteousness is through the law, then Christ died in vain,” we must add that which follows consequentially and cannot be denied: “But Christ did not die in vain”; and conclude: “Therefore righteousness is not through the law.”[^xiv-q5-jerome-syllogism]
+
+<!-- RESUME: PA136 upper, LocusXIV QuestionV Ambrose On Galatians Chapter2 next extract. QV first13 extracts13 margins translated; earlier Basil gap unresolved. -->
 
 
 
@@ -12285,3 +12551,47 @@ The law therefore makes all men placed under the law guilty, and it is over thei
 [^xiv-q2-pelagius]: PA132-IA1. Printed Against Pelagius4.5 retained. The precise work and passage have not been independently established; no more specific modern citation is asserted.
 [^xiv-q2-john3a]: PA132-IA1. Located in Augustine's Tractate3 on John in the [University of Fribourg Latin text](https://www.unifr.ch/tmf/fr/assets/public/files/courses/comonjohn/augustine-john-ch-01-tracts-01-07.pdf). The margin says Gospel while the body says grace; both readings are retained.
 [^xiv-q2-john3b]: PA132-IA1. Located in the same Tractate3. Musculus omits intervening discussion after the preceding extract and stops before in eo quod iubet lex. The two distinct extracts and both marginal notes are preserved.
+
+[^xiv-q2-john3c]: PA133. The same Tractate3 on John, section17, contains this antithesis; see the [Latin text](https://www.unifr.ch/tmf/fr/assets/public/files/courses/comonjohn/augustine-john-ch-01-tracts-01-07.pdf). Imperator is rendered “Ruler” consistently with the preceding discussion.
+[^xiv-q2-spirit]: PA133. The printed chapter is3; the sentence is located at [On the Spirit and the Letter13.22](https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm). The distinction between imperat and impetrat is preserved in both body and margin.
+[^xiv-q2-cyril8]: PA133. The heading reads Book8. John3:17 and Romans8:3 underlie the argument; this is the author's exposition, not a continuous biblical quotation. Exact independent subdivision remains uncollated.
+[^xiv-q2-cyril1]: PA133. Printed quamvis etiam lex gratiam dare has an infinitive where the construction requires a finite verb; “[gave]” marks the grammatical supply. The printed inutiliter is retained as “unprofitably.” The biblical comparisons include Galatians3:22, John3:17, Romans8:15, 1 Corinthians7:19, Matthew3:11, and Hebrews8:2; the source's combined wording and sequence are preserved rather than replaced by complete biblical verses. Exact historical chapter mapping remains open.
+[^xiv-q2-cyril2]: PA133. Heading Book2, Chapter27 retained. The opening alludes to 2 Corinthians3:6. Exact independent location remains uncollated.
+[^xiv-q2-bernard]: PA133. Located in [Sermons on the Song of Songs30.5](https://ora-et-labora.net/sanbernardosermonicanticolat.html), PL183,935D–936A. Musculus prints quae where the comparison text begins a new sentence with Quam; the translation preserves the assertion without inserting an exclamation. Exodus17:12 and Acts15:10 are the two biblical allusions. The extract ends at the promise of earth; Bernard's subsequent contrast with the Church is not included in this extract.
+
+[^xiv-q3-irenaeus]: PA133-IA1. Printed Book3, Chapter20 retained; the passage is located in [Against Heresies3.18.7](https://www.earlychristianwritings.com/text/irenaeus-book3.html). The scan reads deligens (“choosing”), where the comparison renders “showing.” More seriously, the print has dominabatur peccatum, sed homini, whereas the comparison says that sin did not rule over the spirit, but over man. The incomplete printed clause is translated and flagged, not silently supplied from the comparison. The pronouns referring to sin and death remain as printed.
+[^xiv-q3-gal]: PA133-IA1. Chapter2 is legible in the enlarged scan; raw OCR misreads it. Exact independent commentary collation remains open. The wording “dead to it” follows illi mortui, while the margin says “in the law.”
+[^xiv-q3-conscience]: PA133-IA1. All six settings or conditions in the concluding enumeration are retained. The printed reference is Genesis3, Homily17; exact independent collation remains open.
+[^xiv-q3-millstone]: PA133-IA1. Printed Ambrose, Sermon29 retained. The passage is found among [Maximus of Turin's homilies](https://la.wikisource.org/wiki/Homiliae_%28Maximus%29/1); the historical attribution is therefore not silently endorsed. Romans4:15 supplies “the law works wrath”; the following contrast about grace belongs to the exposition. Printed seculi sui in the mill's revolution is difficult; “its course” is provisional, and the exact intended reading remains unresolved.
+[^xiv-q3-jacob]: PA133-IA1–PA134. The scan repeats the clause about dying from sin's wound and inserts revixit after Cognitio culpae, quae mihi profutura videbatur. Both occurrences are retained. The [Latin comparison in On Jacob, Book1](https://www.sermonindex.net/fathers/downloads/ambrose-of-milan-de-iacob-latin-greek.pdf) has the argument once and includes material omitted by Musculus after concupiscentiam. Musculus also prints supra without the comparison's modum; “greater” renders the incomplete comparative force without supplying the absent word in the Latin. The repetition is a source feature, not an accidental duplicate in this translation.
+[^xiv-q3-grace]: PA134. The print has consumatio, rendered “destruction” in this contrast with cognitio; the comparison at [On Grace and Free Will10.22](https://www.augustinus.it/latino/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm) reads consumptio. Romans3:20 and4:15 underlie the passage. The source form is disclosed rather than silently normalized.
+[^xiv-q3-spirit4]: PA134. Located at [On the Spirit and the Letter4.6](https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm). The excerpt is the opening sentence only; the following discussion in Augustine is not present here.
+[^xiv-q3-spirit4b]: PA134. The separate Ibidem extract and margin are retained. Romans7:11 and4:15 underlie the wording. Exact subdivision within the cited work remains uncollated.
+[^xiv-q3-spirit4c]: PA134. Separate extract and margin retained. The wording makes the increase of sin, not merely its recognition, part of the argument. Exact independent subdivision remains open.
+[^xiv-q3-questions66]: PA134. Enlarged heading crop examined. The passage is located in the [Eighty-three Questions, Question66](https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_De_Diversis_Quaestionibus_LXXXIII_Liber_Unus%2C_MLT.pdf); the precise subsection has not been established in this pass.
+[^xiv-q3-pelagius3]: PA134. Printed abbreviated title and Book3 retained. The exact anti-Pelagian work and subdivision remain unverified; no modern work-title identification is asserted.
+[^xiv-q3-hilary]: PA134. The source heading reads Letter89 and identifies the book answering Hilary's questions. Exact correspondence with modern letter numbering remains uncollated; this is not an independently verified Letter89 citation.
+[^xiv-q3-ps77]: PA134. Psalm77 is the source's historical numbering. The exact section of the exposition remains uncollated.
+[^xiv-q3-perfection]: PA134. Located at [On the Perfection of Human Righteousness5.11](https://www.augustinus.it/latino/perfezione_giustizia/perfezione_giustizia_libro.htm). Musculus reads terrendo (“by terrifying”), where that transcription has terendo; the printed reading is preserved. The marginal praecipiendo (“by commanding”) is likewise retained.
+
+[^xiv-q4-irenaeus]: PA134-IA1. The printed historical reference Book4, Chapter5 is retained. The passage is located in [Against Heresies, Book4](https://www.earlychristianwritings.com/text/irenaeus-book4.html), at4.2.7, in the discussion of the law's exhortation to believe in the Son. The tree of martyrdom and the combination of Numbers21, John3:14, John12:32, and Romans8:3 belong to the source's argument; they have not been reduced to one biblical quotation.
+[^xiv-q4-epiphanius]: PA134-IA1. Located at Panarion8.6.5–7 in the [comparison translation](https://traianbadarau.ro/wp-content/uploads/2018/05/panarion-cf80ceb1cebdceaccf81ceb9cebfcebd-ceb5e1bcb4cf84cebfcf85cebd-cebaceb9ceb2cf8ecf84ceb9cebfcebd-cutia-cu-leacuri-sfc3a2ntul-epifanie-al-salami.pdf). This is a location check; Musculus's particular Latin intermediary has not been collated. The extract stops at baptism's seal and does not include the following Sabbath comparison.
+[^xiv-q4-phil]: PA134-IA1. The historical chapter reference is retained. The discussion concerns the “loss” language of Philippians3; exact homily subdivision remains uncollated.
+[^xiv-q4-gal]: PA134-IA1. The printed heading says Chapter4, but both extracts are located in Chrysostom's [commentary on Galatians3:24–26](https://catholiclibrary.org/library/view?chunk.id=00000007&docId=%2FSynchronized-EN%2FChrysostom.000338.TheCommentaryAndHomiliesOfStJohnChrysostomOnGalat.CommentaryonGalatians.html). “Tutor” and “teacher” preserve the distinction between paedagogus and praeceptor.
+[^xiv-q4-galb]: PA134-IA1. Same commentary, after Galatians3:25–26. The print reads tunc ex adversaria, apparently defective for est adversaria; “[it is]” marks the required grammatical supply. The source stops before Chrysostom's subsequent candle-and-sun analogy.
+[^xiv-q4-john]: PA134-IA1. Located at [Tractate3 on John, section14](https://www.unifr.ch/tmf/fr/assets/public/files/courses/comonjohn/augustine-john-ch-01-tracts-01-07.pdf). The source's explicit etc. is preserved; the omitted continuation concerning patience, continence, and persecution has not been imported.
+
+[^xiv-q5-tertullian]: PA135. Located in [Against the Jews](https://www.tertullian.org/latin/adversus_iudaeos.htm), in the discussion of Auses' change of name. Auses and Nave are the source's forms for Hoshea and Nun. “Jesus” is deliberately retained for Joshua in the body because the entire argument turns on the shared name; the margin uses Joshua. The scan reads circumcisis nobis, not the defective circumcisionis in one later transcription. Musculus's “new law” is retained rather than substituted with “Gospel.”
+[^xiv-q5-rom3]: PA135. John5:46 is quoted only in part, followed by the source's explicit etc. The wording adds the name Moses to the quoted clause; the source's wording and boundary are retained. Exact independent subdivision of Origen's Book3 remains uncollated.
+[^xiv-q5-rom4]: PA135. The argument refers to Romans4:4. The margin says remission while the body says recompense from God; this distinction is retained. Exact independent subdivision remains uncollated.
+[^xiv-q5-exodus]: PA135. Located in Homily12 in the [Latin edition of Origen's Exodus homilies](https://www.e-rara.ch/download/pdf/2840389.pdf). Exact subsection remains unestablished. Exodus34:29–35 and4:6 supply the two images; the application to works and justification is the author's exposition, not part of either biblical quotation.
+[^xiv-q5-numbers]: PA135. Romans7:24–25 and5:20 are combined into a thanksgiving, not quoted as consecutive verses. The rebuke of Moses corresponds to Numbers27:14; the source calls the wilderness Syn and explicitly says “did not sanctify me,” unlike the KJV's construction. The final clause uses 1 Peter2:22 and retains the author's added “alone.” Compared with the local KJV; the exact historical Homily22 location remains uncollated.
+
+[^xiv-q5-epiphanius]: PA135-IA1. Continuation of Panarion8.6; the [comparison translation](https://traianbadarau.ro/wp-content/uploads/2018/05/panarion-cf80ceb1cebdceaccf81ceb9cebfcebd-ceb5e1bcb4cf84cebfcf85cebd-cebaceb9ceb2cf8ecf84ceb9cebfcebd-cutia-cu-leacuri-sfc3a2ntul-epifanie-al-salami.pdf) reads “from under the heavens,” while Musculus visibly prints super coelum (“above heaven”). This is flagged rather than silently repaired. The quotation combines prophetic exclusion language with the exposition; compare Deuteronomy18:19 and Acts3:23. Iustificationes is rendered “ordinances of righteousness,” retaining its legal sense rather than implying that these rites already effect the justification subsequently denied to the law.
+[^xiv-q5-hilary]: PA135-IA1. The passage is located in [Hilary's exposition of Psalm52](https://www.clerus.org/bibliaclerusonline/IT/f4d.htm). The apparent tension between “not saving” and “giving life by work” is present in the Latin and is retained. Psalm numbering follows the source.
+[^xiv-q5-romans4]: PA135-IA1. Romans4:15–16 supplies the argument. The scan reads per gratiam illecta, “drawn by grace”; this wording is retained. Exact independent homily subdivision remains open.
+[^xiv-q5-chrys-gal3]: PA135-IA1. The source says Chapter3, but this passage belongs to the discussion of Galatians2:21, located in the [comparison text](https://www.documentacatholicaomnia.eu/03d/0345-0407%2C_Iohannes_Chrysostomus%2C_Homilies_on_Galatians%2C_EN.pdf). The printed heading is retained and the location difference disclosed.
+[^xiv-q5-chrys-gal5]: PA135-IA1. The source's Chapter5 heading is retained. Exact independent subdivision remains uncollated; no claim is made that the source's chapter corresponds directly to modern biblical numbering.
+[^xiv-q5-jerome2]: PA135-IA1. Historical reference retained; the passage expounds Galatians2:16. Exact independent Latin collation remains pending.
+[^xiv-q5-jerome2b]: PA135-IA1. The first-person argument expounds Galatians2:19–21. Its repeated “in vain” and conditional conclusion are retained. Exact independent Latin collation remains pending.
+[^xiv-q5-jerome-syllogism]: PA135-IA1–PA136. An enlarged crop confirms heredes (“heirs”). The [Latin comparison](https://www.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Commentariorum_In_Epistolam_Beati_Pauli_Ad_Galatas_Libri_Tres%2C_MLT.pdf) reads hebetes (“dull-witted”); the translation retains and flags Musculus's reading. The heading prints Book1, Chapter3, although the syllogism expounds Galatians2:21. All three logical stages—conditional premise, added premise, and conclusion—are retained. The passage is independently located under Galatians2:21; the corrupt source word is not silently emended.
