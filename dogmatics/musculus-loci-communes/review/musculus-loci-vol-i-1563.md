@@ -13187,7 +13187,135 @@ You see how nothing in the divine writings is placed rashly or without a cause: 
 
 For just as the body needs perceptible food, so also the soul needs daily refreshment with spiritual foods, so that, strengthened, it may withstand the assaults of the flesh and the continual war by which we are pressed. There is danger that the soul may be reduced to slavery if we choose to be even a little idle. Therefore the prophet David pronounced blessed the man who meditates on the law of the Lord day and night. And blessed Moses, the teacher of the Jewish people, says: “When you have eaten and drunk and have been satisfied, remember the Lord your God.”[^xvi-q6-genesis10-again]
 
-<!-- RESUME: PA170-IA1 lower, LocusXVI QuestionVI Chrysostom Genesis chapter9 homily29 next. QV complete15/13;QVI first11/11. QIIII count audit and earlier Basil gap unresolved. -->
+### In the Same Place, Chapter 9, Homily 29
+
+*[Marginal note: In any calamity one may take an antidote from Scripture.]*
+
+You have seen how, whatever calamity presses upon human nature, one may receive a suitable antidote from the Scriptures, so that every care of this life is driven away and we are not weighed down by anything that happens. Therefore I beseech you to come here frequently and listen diligently to the reading of divine Scripture. And not only when you come here, but also at home, take the divine Bible into your hands and with great eagerness receive the benefit placed within it.
+
+For much profit arises from this. First, the tongue is reformed by reading. Then the soul takes wings and is lifted up, and is illumined by the radiance of the Sun of righteousness; and throughout that time it is freed from the enticements of unclean thoughts, enjoying much quiet and tranquillity. Moreover, what perceptible food does for the body in increasing its strength, reading provides for the soul. For it is spiritual nourishment, and makes the soul strong, more steadfast, and more philosophical, not allowing it to be captured by absurd thoughts, but making it light and winged and carrying it, as the saying goes, into heaven itself.[^xvi-q6-genesis29]
+
+### In the Same Place, Chapter 15, Homily 36
+
+*[Marginal note: Scripture declares very many things in few words, just as, conversely, human wisdom expresses few things in many words.]*
+
+For such is the manner of Scripture that often a very great abundance of meanings is found even in a few words. For the teachings are divine, not human, and for this reason one may see that the whole of this teaching differs from human teaching. And how is this? I shall say: there, in human wisdom, all effort has been applied to arranging words elegantly; here, however, it is altogether otherwise. The Scriptures take no account of the beauty or arrangement of words, for the things said possess a shining grace and beauty of their own.[^xvi-q6-genesis36]
+
+### In the Same Place, Chapter 21, Homily 47
+
+*[Marginal note: Scripture contains many riches in brevity of expression.]*
+
+For divine utterances are of such a kind that they contain many riches, not in a multitude of words, but in brevity of expression.[^xvi-q6-genesis47]
+
+### Ambrose, On Psalm 118, Sermon 14
+
+*[Marginal note: The Word and light of life must never be neglected.]*
+
+Therefore let us never neglect the Word of the Lord, from which comes to us the origin of all virtues and a certain advancement in all works. If the members of our body cannot function rightly without light—for the feet falter without light and the hands go astray—how much more must the steps of our soul and the movements of our mind be directed by the light of the Word.[^xvi-q6-ambrose118]
+
+### Ambrose, Letters, Book 8, Letter 63
+
+*[Marginal note: Whether the authors of Holy Scripture wrote according to the arts.]*
+
+Many deny that our writers wrote according to art, and we do not dispute it. For they wrote not according to art, but according to grace, which is above all art. For they wrote what the Spirit gave them to speak. Nevertheless, those who wrote about art discovered art in their writings and composed treatises and instructions on art.[^xvi-q6-ambrose63]
+
+### In the Same Place, Book 7, Letter 44
+
+*[Marginal note: Scripture is beautifully compared to the sea.]*
+
+Divine Scripture is a sea, containing within itself profound meanings, the depth of prophetic riddles, into which sea very many rivers have entered. There are therefore sweet and clear streams, and there are snow-white springs which well up into eternal life; there are also good words, like honeycombs, and gracious sayings which water the minds of hearers with a kind of spiritual drink and soothe them with the sweetness of moral precepts. Thus the streams of the divine Scriptures are diverse. You have something to drink first, something second, and something last. Gather Christ's water, that water which praises the Lord. Gather water from many places, which the prophetic clouds pour forth.[^xvi-q6-ambrose44]
+
+### Augustine, On the Merits of Sins, Book 1, Chapter 22
+
+*[Marginal note: One must yield to the authority of Scripture.]*
+
+Let us therefore yield and assent to the authority of Holy Scripture, which knows neither how to be deceived nor how to deceive.[^xvi-q6-merits22]
+
+### Augustine, Enchiridion, Chapter 4
+
+*[Marginal note: What things are to be defended by reason and what by the Word.]*
+
+Those things are to be defended by reason which have either begun from the bodily senses or been discovered by the understanding of the mind. But those things which we have neither experienced through bodily sense nor been able, or are able, to grasp with the mind must be believed without any doubt on the testimony of those by whom that Scripture was composed which has already deserved to be called divine.[^xvi-q6-enchiridion4]
+
+### Augustine, On Rebuke and Grace, Chapter 1
+
+*[Marginal note: One must not depart from divine authority.]*
+
+We must not depart from divine authority if we wish to arrive where we are striving to go.[^xvi-q6-rebuke1]
+
+### Augustine, On the Usefulness of Believing, Chapter 5
+
+*[Marginal note: The abundance of Holy Scripture.]*
+
+Whatever is in those Scriptures, believe me, is lofty and divine. Truth is certainly present in them, and instruction most suited to refreshing and restoring souls, and so plainly adapted that no one can [fail to] draw from them what is sufficient for himself, provided only that he approaches to draw devoutly and piously, as true religion requires.[^xvi-q6-usefulness5]
+
+### Augustine, On True Innocence, Chapter 67
+
+*[Marginal note: The depths of mysteries in Scripture are good.]*
+
+The depths of mysteries in the holy Scriptures are good: they are covered for this reason, that they may not be held cheap; they are sought for this reason, that they may exercise us; and they are opened for this reason, that they may feed us.[^xvi-q6-innocence67]
+
+### Augustine, Letter 3
+
+*[Marginal note: What the depth of Holy Scripture is like.]*
+
+For so great is the depth of Christian writings that I would make progress in them daily if I tried to learn them alone from earliest childhood to decrepit old age, with the greatest leisure, the utmost diligence, and a better intellect. This is not because the things necessary for salvation are reached in them with such great difficulty; but when anyone has held fast there to the faith without which one does not live piously and rightly, so many things, obscured by so many manifold veils of mysteries, remain to be understood by those making progress, and so great a depth of wisdom lies hidden not only in the words in which these things have been said, but also in the things which are to be understood, that even the most aged, the keenest, and those burning most ardently with the desire to learn experience what the same Scripture says in a certain place: “When a man has finished, then he begins.”[^xvi-q6-letter3]
+
+### Augustine, On Genesis Literally Interpreted, Book 2, Chapter 1
+
+*[Marginal note: How great is the authority of Holy Scripture.]*
+
+The authority of Scripture is greater than the whole capacity of human intellect can comprehend. Certainly we ought to confess the inviolable authority of the sacred writings.[^xvi-q6-genesis-literal2]
+
+### Augustine, In the Prologue to the Psalms
+
+*[Marginal note: The book of Psalms is to be preferred to all the others.]*
+
+The things which the prophets hand down are one kind, those which the histories hand down another, and those of the law another also; the admonition of Proverbs is likewise another. But the book of Psalms contains whatever is useful from them all. It foretells things to come, recalls the deeds of the ancients, gives a law to the living, and establishes the manner of things to be done; and, to speak briefly, it is a certain common treasury of good instruction, supplying what is fitting and necessary to each. For it knows how to heal the old wounds of souls, and also knows how to apply a most speedy remedy to recent ones.[^xvi-q6-psalms-prologue]
+
+### Gerson
+
+More credence is to be given to an author's statement fortified by canonical authority than to a declaration of the pope.[^xvi-q6-gerson-pope]
+
+### The Same Author
+
+More credence is to be given to one excellently learned in the sacred writings and bringing forward Catholic authority than to a general council.[^xvi-q6-gerson-council]
+
+### Augustine, On True Innocence, Chapter 8
+
+*[Marginal note: How salutary is apostolic teaching.]*
+
+Apostolic teaching is so salutary and life-giving that, according to the capacity of those who use it, it leaves no one without a share in itself: for whether little or great, weak or strong, they have in it that by which they may be nourished and by which they may be satisfied.[^xvi-q6-innocence8]
+
+### Gregory, In the Pastoral Rule, Chapter 44
+
+*[Marginal note: Holy Scripture is a lamp for us in this life.]*
+
+The Scripture of prophetic discourse has become for us a lamp in the darkness of the present life, and a light for the journey. Hence the psalmist says: “Your Word, O Lord, is a lamp to my feet and a light to my paths.”[^xvi-q6-gregory44]
+
+### Tertullian, In the Apology, Chapter 17
+
+*[Marginal note: Why Scripture was given by God.]*
+
+So that we might approach more fully and more impressively both himself and his arrangements and wills, God added the instrument of written literature, if anyone wishes to inquire concerning God, and, having inquired, to find him, and, having found him, to believe in him, and, having believed, to serve him.[^xvi-q6-tertullian17]
+
+### Irenaeus, Against the Heresies of Valentinus
+
+*[Marginal note: The Scriptures are perfect, but we are imperfect.]*
+
+The Scriptures are indeed perfect, since they were spoken by the Word of God and his Spirit. But inasmuch as we are younger and most recent in relation to the Word of God and his Spirit, on that account we also lack knowledge of his mysteries. Nor is it surprising if we experience this in spiritual and heavenly things, and in those things which have to be revealed, since even among the things which lie before our feet—I mean the things in this creation, which we handle and see and which are with us—many escape our knowledge, and we commit these very things to God.[^xvi-q6-irenaeus-perfect]
+
+### The Same Author, in the Same Work
+
+*[Marginal note: How Scripture may appear harmonious to us.]*
+
+If, therefore, we commit certain questions to God, we shall both preserve our faith and find all Scripture given to us by God harmonious with us. The parables will agree with the things plainly spoken, and the things plainly spoken will explain the parables; and through the many voices of the sayings, one harmonious melody will be perceived within us, praising in hymns the God who made all things.[^xvi-q6-irenaeus-melody]
+
+### Cyril, On the Gospel of John, Book 2, Chapter 101
+
+Nothing so small is found in the sacred Scriptures that it does not bring us great benefit. For all things were written by holy men for our instruction.[^xvi-q6-cyril101]
+
+<!-- RESUME: PA172-IA1 top, LocusXVI QuestionVI Cyril continuation next. QVI first33/30. QIIII count audit and earlier Basil gap unresolved. -->
 
 
 
@@ -16123,3 +16251,47 @@ For just as the body needs perceptible food, so also the soul needs daily refres
 [^xvi-q6-genesis10]: PA170-IA1. Enlarged scan reads Chapter 2, Homily 10, correcting the unreliable OCR's chapter and homily numbers. No independent homily numbering comparison has yet been completed.
 
 [^xvi-q6-genesis10-again]: PA170-IA1. Psalm 1:2 underlies the David sentence. The Moses sentence combines the eating-and-satisfaction warning and remembrance language of Deuteronomy 8:10–18 (compare 6:11–12); its additional “drunk” is retained rather than replacing the source with a modern Bible quotation. The bodily food, warfare, slavery, and daily nourishment comparisons are all retained.
+
+[^xvi-q6-genesis29]: PA170-IA1–PA171. Both paragraphs, including the page join at Inde enim, are retained. The enlarged heading reads Chapter 9, Homily 29. “Sun of righteousness” recalls Malachi 4:2 (3:20 in another numbering). Philosophicam is retained as “more philosophical,” referring here to the soul's disciplined disposition rather than silently replacing the term with a modern paraphrase. Exact independent homily collation remains open.
+
+[^xvi-q6-genesis36]: PA171. Enlarged scan reads Chapter 15, Homily 36. The difference between verbal artifice and the subject matter's own beauty is retained. Exact independent homily collation remains open.
+
+[^xvi-q6-genesis47]: PA171. Enlarged scan reads Chapter 21, Homily 47. This short extract and its separate marginal note are retained without merging them into the preceding extract. Exact independent homily collation remains open.
+
+[^xvi-q6-ambrose118]: PA171. The Psalm numeral is read as 118, the traditional numbering corresponding to Psalm 119 in most modern English Bibles. Sermon 14 is retained. The feet/hands comparison and the distinction between soul and mind are fully translated. Exact independent paragraph collation remains open.
+
+[^xvi-q6-ambrose63]: PA171. The heading is read as Book 8, Letter 63; the small printed numerals merit further comparison. The repeated EPIST. abbreviation is expanded once. The incipit Negant plerique nostros secundum artem scripsisse is independently attested in the British Library's catalogue of Harley MS 3083, where it is numbered Letter 55 (https://searcharchives.bl.uk/catalog/040-002048914), and appears in the Ambrose letters collection at https://catholiclibrary.org/library/view?chunk.id=00000011&docId=%2FSynchronized-EN%2FAmbrose.Letters.en.html. These different numbering systems have not been fully reconciled. The wording about what the Spirit gives to speak recalls Acts 2:4.
+
+[^xvi-q6-ambrose44]: PA171. Historical Book 7, Letter 44 retained. The sea passage is independently located in the Latin letters collection at https://ancienttexts.org/library/latinlibrary/ambrosepistvaria.html. The springs recall John 4:14 and the honeycomb comparison Proverbs 16:24. Nivei is retained as “snow-white,” not silently changed to another reading. The different drinks and both imperatives to gather water are retained; exact letter-number reconciliation remains open. The bottom August. is a catchword.
+
+[^xvi-q6-merits22]: PA171-IA1. Enlarged heading reads Book 1, Chapter 22. The two verbs distinguish being deceived from deceiving. Historical abbreviated title retained; exact independent chapter collation remains open.
+
+[^xvi-q6-enchiridion4]: PA171-IA1. The Latin passage is independently present in Enchiridion 1.4 at https://www.augustinus.it/latino/enchiridion/enchiridion_libro.htm. The distinctions between sensory experience, mental apprehension, and the witnesses who composed Scripture are all preserved.
+
+[^xvi-q6-rebuke1]: PA171-IA1. The small heading numeral is read provisionally as 1. Exact chapter identification remains open; no wider context has been invented for the sentence.
+
+[^xvi-q6-usefulness5]: PA171-IA1. The scan prints ut nemo inde haurire possit, which literally says that no one can draw what suffices; this conflicts with the surrounding praise of Scripture's suitability. The bracketed “fail to” supplies the missing negative provisionally. The parallel at section 13 of On the Profit of Believing explicitly affirms that each may draw what is sufficient (https://www.newadvent.org/fathers/1306.htm). Printed Chapter 5 retained. This is a disclosed correction of the source, not a silent OCR repair; independent Latin edition collation remains open.
+
+[^xvi-q6-innocence67]: PA171-IA1. Historical Augustine attribution and Chapter 67 retained. The three purposes—preventing contempt, exercising, and feeding—are separately preserved. Exact attribution within the True Innocence compilation and its source passage remain open.
+
+[^xvi-q6-letter3]: PA171-IA1. Printed Letter 3 retained. The full Latin parallel is in Augustine, Letter 137, section 1.3, to Volusianus (https://www.augustinus.it/latino/lettere/lettera_138_testo.htm); the site's filename is 138, but its displayed letter number is 137. The final quotation is Sirach 18:7 in Vulgate numbering (18:6 in some modern editions). The distinction between necessary saving teaching and further depths is retained without abridgment.
+
+[^xvi-q6-genesis-literal2]: PA171-IA1. The heading appears to print DE BENE. AD LITE., an apparent error for DE GENE. AD LITE.; the English title expands the intended Genesis reference while disclosing the printed form here. Book 2, Chapter 1 is retained. The two sentences have not been merged or treated as independently collated quotations.
+
+[^xvi-q6-psalms-prologue]: PA171-IA1–PA172. The page join bonae do- / ctrinae is completed. Historical attribution to Augustine is retained; the prologue's authorship and transmission require independent verification. Every contrasted scriptural genre and both old and recent wounds are retained. The source's attribution is not certified by reproducing its heading.
+
+[^xvi-q6-gerson-pope]: PA172. No work, chapter, or margin is supplied by Musculus. The source's grammatically irregular authoritate Canonico is rendered by its apparent sense, “canonical authority.” Exact Gerson source and context remain unresolved; this extract does not establish an unrestricted claim beyond its expressed qualification.
+
+[^xvi-q6-gerson-council]: PA172. Separate Idem heading retained, with no marginal note. The qualifications concerning excellence in sacred learning and the adducing of Catholic authority are both retained. Exact Gerson source and context remain unresolved.
+
+[^xvi-q6-innocence8]: PA172. Historical Augustine attribution and Chapter 8 retained. Both contrasts and the distinction between nourishment and satisfaction are preserved. Compilation attribution and exact independent source remain open.
+
+[^xvi-q6-gregory44]: PA172. Enlarged heading reads Chapter 44. Psalm 118:105 in traditional numbering (119:105 in most modern English Bibles) is quoted. The historical chapter number has not yet been reconciled with the modern part/chapter divisions of the Pastoral Rule.
+
+[^xvi-q6-tertullian17]: PA172. Historical Chapter 17 retained. The parenthetical Deus supplied in Musculus's Latin is placed as the grammatical subject in English. All four stages—inquiry, finding, believing, and serving—are preserved. Exact independent chapter numbering and wording remain open.
+
+[^xvi-q6-irenaeus-perfect]: PA172. The passage is located in Against Heresies 2.28.2 (https://www.newadvent.org/fathers/0103228.htm). The translation follows Musculus's iuniores and novissimi rather than silently substituting the comparison version's “inferior.” Things handled, seen, and present with us remain three distinct descriptions. Full independent Latin collation remains open.
+
+[^xvi-q6-irenaeus-melody]: PA172. The continuation corresponds to Against Heresies 2.28.3 at the same comparison URL. Musculus prints the awkward in nobis sentiet; “will be perceived within us” provisionally renders the contextual sense, rather than inventing a subject for the active verb. The parallel confirms the harmony image; the precise Latin variant remains unresolved. Both directions of the parable/plain-statement relationship are preserved.
+
+[^xvi-q6-cyril101]: PA172. Enlarged heading reads Book 2, Chapter 101. No marginal note accompanies this extract. The allusion is to Romans 15:4. Exact historical chapter identification remains open. The bottom Idem is a catchword anticipating the following page.

@@ -1,7 +1,7 @@
 {
-  "master_sha256": "c573d62c256450276b75574bbee8c96ed413443274be874e3eaec63adb098f85",
-  "word_count_including_notes_and_anchors": 282836,
-  "footnote_definitions": 1600,
+  "master_sha256": "7a2f5e28f5d42c48f353af629edf336b5035a48c7589e0e50de7e46924bfede9",
+  "word_count_including_notes_and_anchors": 285659,
+  "footnote_definitions": 1622,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA170-IA1 lower, LocusXVI QuestionVI Chrysostom Genesis chapter9 homily29 next. QV complete15/13;QVI first11/11. QIIII count audit and earlier Basil gap unresolved."
+    "PA172-IA1 top, LocusXVI QuestionVI Cyril continuation next. QVI first33/30. QIIII count audit and earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
