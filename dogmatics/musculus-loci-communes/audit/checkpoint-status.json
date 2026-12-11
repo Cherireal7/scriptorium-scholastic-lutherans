@@ -1,7 +1,7 @@
 {
-  "master_sha256": "2aa4698249fede121f99bb0124eb442aa395bb4148d6d3f1efb61d29e665bbe2",
-  "word_count_including_notes_and_anchors": 334671,
-  "footnote_definitions": 2006,
+  "master_sha256": "122582f5972acb76aaf32966891ac89d04bb32c3dcbda14854fabe7fcd831136",
+  "word_count_including_notes_and_anchors": 337751,
+  "footnote_definitions": 2032,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA205 bottom, Origen In Matthew Homily 1 heading and full extract next; continues PA205-IA1. XIX outline and five Scripture entries translated."
+    "PA208, Locus XX On Baptism heading next. XIX all four questions translated; global audits remain open."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

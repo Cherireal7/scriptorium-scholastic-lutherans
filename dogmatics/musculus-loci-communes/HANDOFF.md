@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **753f83c**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **5bf788d**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9;QXV17 headings/16 margins;QXVI10/10;QXVII5/4;QXVIII4/2;QXIX6/6;QXX1/0 complete. All twenty XVIII questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA205 bottom, Origen In Matthew Homily 1 heading; extract continues PA205-IA1.**
+- **Exact next untranslated point: PA208, Locus XX On Baptism heading.**
 
 ## Source acquisition and limitations
 
@@ -756,3 +756,11 @@ PA203-IA1–PA204-IA1: Questions XVIII–XX complete, 11 extracts and 8 marginal
 ## T242a — opening of XIX
 
 PA205 outline (four numbered topics), five Scripture quotations, and full Question I heading translated against enlarged scan and raw OCR. Origen heading, marginal note and extract are not yet translated; resume there and complete across PA205-IA1. Coverage remains 418 complete identifiers plus most PA205.
+
+## T242b — XIX Questions I–III
+
+Translated PA205 Origen through PA206-IA1 On the Holy Spirit. QI ten extract headings/eight margins (Carthage includes a separate compiler report); QII four/four complete; QIII first four/four. Enlarged scans checked against raw OCR. Origen XII.11, Cyprian Unity4, Augustine NT Sermon26 and canonical Chrysostom transmission identified; attribution and historical-number uncertainties disclosed. Coverage 421/554 complete source identifiers (76.0%), plus most PA206-IA1; 133 not fully translated. Global audits remain open.
+
+## T243 — XIX completed
+
+All four questions of XIX translated: QI10/8, QII4/4, QIII9/8, QIIII3/3 (extract headings/margins). QI Carthage also retains compiler report. Eight additional extracts complete PA206-IA1–PA207-IA1. Ambrose Repentance I.2.7–8 checked; Urban compressed sentence explicitly flagged. Coverage 424/554 identifiers (76.5%), 130 remaining. PA207-IA1 scan and raw OCR comparison completed; restored the explicit threefold denial in the final Augustine excerpt. Earlier global audits remain open. Resume PA208.

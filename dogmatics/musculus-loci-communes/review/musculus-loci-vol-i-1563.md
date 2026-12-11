@@ -15613,7 +15613,175 @@ Is primacy to be accorded to the Roman pontiff by divine right?
 
 ### Answer
 
-<!-- RESUME: PA205 bottom, Origen In Matthew Homily 1 heading and full extract next; continues PA205-IA1. XIX outline and five Scripture entries translated. -->
+### Origen, On Matthew, Homily 1
+
+*[Marginal note: Whether the Church is built upon Peter.]*
+
+But if you suppose that the whole Church is built by God upon that one Peter, what do you say of James and John, the sons of thunder, or of each of the apostles? It was indeed truly said to Peter: “You are Peter, and upon this rock I will build my Church, and the gates of hell shall not prevail against it”; nevertheless, it seems to have been said to all the apostles and to all who are perfect believers. For they are all Peter and rocks, and in all of them the Church of Christ is built; and against none of those who are such do the gates of hell prevail.[^xix-q1-origen1]
+
+### In the Same Place
+
+*[Marginal note: The keys were not given to Peter alone.]*
+
+Do you think that the keys of the kingdom of heaven are given by Christ to Peter alone, and that none of the other blessed ones will receive them? But if what is said, “I will give you the keys of the kingdom of heaven,” is common to all, how do not all the things related above to Peter appear to be common to all? For in John, Jesus, giving the Holy Spirit to his disciples by breathing upon them, says thus: “Receive the Holy Spirit. If you forgive anyone's sins, they shall be forgiven him; but whose sins you retain, they shall be retained”—as though they had all been constituted such as Peter also was. For all who are imitators of Christ are likewise called rocks, just as Christ is; and from all such persons spiritual men drink a spiritual draught.[^xix-q1-origen2]
+
+### Cyprian, Treatise 3, On the Simplicity of Prelates
+
+*[Marginal note: Whether the keys were given to Peter alone, or to all the apostles together.]*
+
+Although after his resurrection he grants equal power to all the apostles and says, “As the Father sent me, so I send you. Receive the Holy Spirit. If you forgive anyone's sins, they shall be forgiven him; if you retain anyone's sins, they shall be retained,” nevertheless, to manifest unity, he arranged by his authority that the origin of that same unity should begin from one. Certainly the other apostles were what Peter was, endowed with an equal fellowship both of honor and of power; but the beginning proceeds from unity, that the Church may be shown to be one.[^xix-q1-cyprian]
+
+### Hilary, On Matthew, Chapter 16
+
+*[Marginal note: The dignity of Peter's confession.]*
+
+Peter's confession plainly obtained a worthy reward, because he had seen the Son of God in man. He was pronounced blessed for having directed his eyes beyond what is human and having seen, contemplating not what was of flesh and blood, but beholding the Son of God by the heavenly Father's revelation; and he was judged worthy to be the first to recognize what was of God in Christ. O happy foundation of the Church in the bestowal of a new name, and rock worthy of its building, which would dissolve the laws of the underworld, the gates of Tartarus, and all the barriers of death![^xix-q1-hilarym]
+
+### Hilary, On the Trinity, Book 6
+
+*[Marginal note: Peter's confession or faith is the foundation of the Church.]*
+
+This is the Father's revelation; this is the Church's foundation; this is the assurance of eternity. From this it has the key of the kingdom of heaven; from this its earthly judgments are heavenly.[^xix-q1-hilaryt]
+
+### Ambrose, On the Mystery of the Lord's Incarnation, Chapter 5
+
+*[Marginal note: Faith is the foundation of the Church.]*
+
+Faith, therefore, is the foundation of the Church. For it was said not of Peter's flesh, but of faith, that the gates of death shall not prevail against it; rather, confession conquers hell.[^xix-q1-ambrose]
+
+### Augustine, Sermon 13 on the Words of the Lord
+
+*[Marginal note: Peter derives from the rock, not the rock from Peter.]*
+
+“You are Peter.” For previously he was called Simon; but this name, that he should be called Peter, was imposed by the Lord, and this so that he might signify the Church in a figure. Thus Christ is the rock, and Peter the Christian people. For “rock” is the primary name; therefore Peter derives from the rock, not the rock from Peter, since Christ is not named from the Christian, but the Christian from Christ. “You are therefore Peter,” he says, “and upon this rock,” which you have recognized, saying, “You are Christ, the Son of the living God,” “I will build my Church.” Upon myself I will build you, not myself upon you.[^xix-q1-augustine]
+
+### Chrysostom
+
+*[Marginal note: Primacy on earth is not to be desired.]*
+
+Whoever desires primacy on earth will find confusion in heaven. Nor will he who has concerned himself with primacy be numbered among Christ's servants. Let none of them hasten to appear greater than others, but rather to seem lower than all. For it is not he who is greater in honor among men who is more righteous; rather, he who is more righteous is greater.[^xix-q1-chrysostom]
+
+### Third Council of Carthage
+
+Let the bishop of the first see not be called prince of priests, or highest priest, or anything of this kind, but only bishop of the first see.
+
+In the Sixth Council of Carthage: the Roman bishops sought primacy, but did not obtain it. See there.[^xix-q1-carthage]
+
+### Council of Milevis
+
+Let presbyters, deacons, or the remaining ministers appeal only to African councils or to the primates of their provinces. But whoever thinks that an appeal should be made overseas is to be received into communion by no one within Africa.[^xix-q1-milevis]
+
+## Question II. Is the foundation of the Church immovable, to remain forever against the gates of hell?
+
+### Answer
+
+### Origen, On Matthew, Homily 1
+
+*[Marginal note: The gates of hell do not prevail against the Church built upon the rock.]*
+
+“You are Peter, and upon this rock I will build my Church, and the gates of hell shall not prevail against it.” Against what? Will they not prevail against the rock upon which Christ builds the Church, or will they not prevail against the Church which he builds upon the rock? He does not state this expressly; nevertheless it is clear that the gates of hell will prevail neither against that rock upon which the Church is built nor against the Church which is built upon a rock of this kind.[^xix-q2-origen]
+
+### Hilary, On the Trinity, Book 2
+
+*[Marginal note: Peter's confession is the foundation of the Church.]*
+
+This, therefore, is the one immovable foundation; this is the one blessed rock of faith, confessed by Peter's mouth: “You are the Son of the living God.”[^xix-q2-hilary]
+
+### In the Same Place, Book 6
+
+*[Marginal note: Peter's faith is the foundation of the Church.]*
+
+Upon this rock of confession, therefore, is the building of the Church. This faith is the foundation of the Church; through this faith the gates of hell are powerless against it. This faith has the keys of the heavenly kingdom. Whatever this faith has loosed or bound on earth is also bound and loosed in heaven. This faith is the gift of the Father's revelation.[^xix-q2-hilary6]
+
+### Ambrose, Sermon 39
+
+*[Marginal note: What Peter's key is.]*
+
+But let us inquire more carefully what this key is. I would say that Peter's key is Peter's faith, through which he opened the heavens, penetrated the underworld securely, and trod the seas without fear. For so great is the power of apostolic faith that all the elements lie open to it: that is, the angelic doors are not closed to it, the gates of Tartarus do not prevail against it, and the flowing waters do not give way beneath it.[^xix-q2-ambrose39]
+
+## Question III. What power of binding and loosing was given to the apostles, and of what kind is it?
+
+### Answer
+
+### Ambrose, Sermon 30
+
+*[Marginal note: The Creed was put together by the twelve apostles.]*
+
+But let us see how this very key, which we call faith, is fashioned, and how solid it is. I think it was forged by the work of twelve craftsmen. For the holy faith was conceived in the Creed of the twelve apostles, who, coming together as skilled craftsmen, forged the key by their deliberation. For I would call the Creed itself a kind of key, through which the devil's darkness is unlocked so that Christ's light may come; the sins shut within the conscience are opened, so that manifest works of righteousness may shine forth.[^xix-q3-ambrose30]
+
+### The Same Author
+
+*[Marginal note: How ministers forgive sins.]*
+
+The Word of God forgives sins; the priest is the judge. The priest indeed performs his office, but exercises the rights of no power.[^xix-q3-ambroseword]
+
+### Ambrose, On the Faith, Book 3, Chapter 6
+
+*[Marginal note: How the keys were given to ministers.]*
+
+“I will give you the keys of the kingdom of heaven.” And see the difference: the servant opens, the Lord grants; the latter through himself, the former through Christ. The servant receives the keys; the Lord ordains the powers. The right of one who gives is one thing; the service of one who administers is another.[^xix-q3-ambrosefaith]
+
+### Ambrose, On the Holy Spirit, Book 3, Chapter 19
+
+*[Marginal note: How ministers forgive sins.]*
+
+Now let us see whether the Spirit forgives sins. But this cannot be doubted, since the Lord himself said: “Receive the Holy Spirit. Whose sins you forgive, they are forgiven.” Behold, sins are forgiven through the Holy Spirit. But in the forgiveness of sins men perform their ministry; they do not exercise the right of any power. For they forgive sins not in their own name, but in the name of the Father and of the Son and of the Holy Spirit. They ask; the Godhead grants. For the service is human, but the munificence belongs to the power above.[^xix-q3-ambrosespirit]
+
+### Ambrose, On Repentance, Book 1, Chapter 2
+
+*[Marginal note: The Lord granted both the right of absolving and of binding on equal terms.]*
+
+For the Lord willed that there should be an equal right both of loosing and of binding, since he permitted both on equal terms. Therefore whoever does not have the right of loosing does not have that of binding either. For just as, according to the Lord's saying, whoever has the right of binding also has that of loosing, so these men's assertion strangles itself: because they deny themselves the right of loosing, they ought also to deny that of binding. How, then, can one be lawful and the other unlawful? If it has been granted to some that both are lawful, or that both are unlawful, it is certain that both are lawful for the Church, and neither for heresy. For this right has been granted to priests alone.
+
+Rightly, therefore, does the Church claim it, since she has true priests; heresy cannot claim it, since it does not have God's priests. But by not claiming it, it pronounces concerning itself that, since it has no priests, it ought not to claim the priestly right for itself. Thus in shameless obstinacy we discern a prudent confession. Consider also this: whoever receives the Holy Spirit receives the power both of loosing sins and of binding them.
+
+For thus it is written: “Receive the Holy Spirit. Whose sins you forgive, they are forgiven; and whose sins you retain, they shall be retained.” Therefore whoever cannot loose sin does not have the Holy Spirit. The priest's office is a gift of the Holy Spirit. But the right of the Holy Spirit consists in loosing and binding offenses.[^xix-q3-repentance]
+
+### Augustine, Questions on the Gospels, Book 2, Chapter 6
+
+*[Marginal note: Every sin is remissible to the penitent.]*
+
+No sin is excepted which is not forgiven to one who repents and begs pardon through the Church, whose person Peter represents.[^xix-q3-augquestions]
+
+### Augustine, On the Christian Combat, Chapter 31
+
+*[Marginal note: The Church forgives all sins.]*
+
+Nor let us listen to those who deny that God's Church can forgive all sins. And so, wretched men, while they do not understand the rock in Peter and refuse to believe that the keys of the kingdom of heaven have been given to the Church, they themselves have lost them from their hands.[^xix-q3-augcombat]
+
+### Augustine, On Faith and Works, Chapter 20
+
+*[Marginal note: Sins are forgiven not so that it may be lawful to sin, but so that having sinned may not harm us.]*
+
+We receive forgiveness of sins not so that it may be lawful to sin, but so that having sinned may not harm us: that there may be remission of deeds done, not permission to do them.[^xix-q3-augworks]
+
+### Decree of Pope Urban
+
+That elevated seats are found erected and prepared in the bishops' churches teaches in material form that the throne signifies oversight and the power of judging, loosing, and binding given to them by the Lord. Hence the Savior says in the Gospel: “Whatever you bind,” etc. We have set these things forth, dearly beloved, so that you may understand the power of your bishops, venerate the Lord in them, and love them as your own souls, etc.[^xix-q3-urban]
+
+## Question IIII. Ought the Church to be more inclined to loose than to bind?
+
+### Answer
+
+### Ambrose, On Duties, Book 2, Chapter 27
+
+*[Marginal note: How the power of binding is exercised.]*
+
+Even a part of the body that has rotted is amputated with sorrow, and is treated for a long time to see whether it can be healed by medicines. If it cannot, then it is cut off by a good physician. So the disposition of a good bishop is to desire to heal the sick, remove spreading ulcers, cauterize some, not cut them off; and finally, to cut off with sorrow what cannot be healed.[^xix-q4-ambrose]
+
+### Augustine, On the Christian Combat, Chapter 30
+
+*[Marginal note: Tender mercy ought to flourish in the Church.]*
+
+Nowhere ought tender mercy to flourish so much as in the catholic Church, so that, as a true mother, she neither proudly insults her children when they sin nor grudgingly forgives them when corrected.[^xix-q4-augcombat]
+
+### In the Same Place
+
+*[Marginal note: The Church ought willingly to forgive those who have been corrected.]*
+
+Therefore the catholic Church ought willingly to forgive her children who have been corrected and strengthened in piety, since we see that pardon was granted to Peter himself, who represents her person: both when he faltered upon the sea, and when in a carnal manner he called the Lord back from his Passion, and when he cut off the servant's ear with a sword, and when he denied the Lord himself three times, and when afterward he fell into superstitious dissimulation.[^xix-q4-augpeter]
+
+<!-- RESUME: PA208, Locus XX On Baptism heading next. XIX all four questions translated; global audits remain open. -->
 
 
 
@@ -19106,3 +19274,55 @@ Is primacy to be accorded to the Roman pontiff by divine right?
 [^xviii-q20-ancyra]: PA204-IA1. Independently compared with Council of Ancyra, canon 10, https://www.newadvent.org/fathers/3802.htm . Although the question uses priests, the quoted canon specifically concerns deacons, and both qualifications concerning marriage are retained. The following DE POTESTATE is the catchword for the next locus.
 
 [^xix-scripture]: PA205. Matthew 9:6; 12:31–32; 16:18–19; 18:18; John 20:22–23. Chapter labels and the source’s extent of quotation are retained. In Matthew 16 the source addresses a singular recipient; in Matthew 18 the verbs are plural. English “you” does not distinguish these forms. The third subquestion concerning Roman primacy appears in the question heading but not in the opening outline.
+
+[^xix-q1-origen1]: PA205–PA205-IA1. The printed Homily 1 corresponds to material in Commentary on Matthew XII.11: https://www.newadvent.org/fathers/101612.htm . The Latin excerpt expressly names both James and John; this is retained rather than conformed to the independent English version.
+
+[^xix-q1-origen2]: PA205-IA1. Commentary on Matthew XII.11; John 20:22–23 and 1 Corinthians 10:4. The source’s spiritual-rock application and all repetitions are retained.
+
+[^xix-q1-cyprian]: PA205-IA1. Compare On the Unity of the Church 4, https://www.newadvent.org/fathers/050701.htm . The historical title and treatise number are retained. The transmission of this passage includes variant forms; no sentences absent from Musculus’s excerpt have been inserted.
+
+[^xix-q1-hilarym]: PA205-IA1. Printed chapter 16 retained. Matthew 16:16–19. Exact modern subdivision remains to be collated.
+
+[^xix-q1-hilaryt]: PA205-IA1. Printed Book 6, not the OCR’s Book 5. The brief extract ends here.
+
+[^xix-q1-ambrose]: PA205-IA1. Source chapter 5 retained; death, rather than hell, is printed in the first clause. Exact modern subdivision remains open.
+
+[^xix-q1-augustine]: PA206. Parallel located in Augustine, New Testament Sermon 26, https://www.newadvent.org/fathers/160326.htm . Historical Sermon 13 label retained. The Latin wordplay is Petrus/petra.
+
+[^xix-q1-chrysostom]: PA206. The source gives no work or number. The passage is also transmitted in Gratian, Distinction 40, Multi sacerdotes; independent canonical Latin located in https://www.e-rara.ch/download/pdf/17703262.pdf . This confirms transmission, not Chrysostom’s authorship; precise attribution remains open.
+
+[^xix-q1-carthage]: PA206. The second paragraph is Musculus’s report and cross-reference concerning a sixth Carthaginian council, not additional words of the preceding canon. Historical council numbering retained; precise canonical concordance remains open.
+
+[^xix-q1-milevis]: PA206. The African and overseas jurisdictions are retained exactly in scope. Historical attribution retained; exact canon number not independently established here.
+
+[^xix-q2-origen]: PA206. Compare Origen, Commentary on Matthew XII.11, https://www.newadvent.org/fathers/101612.htm . The question turns on the antecedent of the pronoun in Matthew 16:18.
+
+[^xix-q2-hilary]: PA206. Printed Book 2 retained. The quotation omits Christ and begins You are the Son; its actual extent is preserved.
+
+[^xix-q2-hilary6]: PA206-IA1. The historical Book 6 label and repeated foundation/key claims are retained.
+
+[^xix-q2-ambrose39]: PA206-IA1. Printed Sermon 39 retained. The traditional Ambrosian sermon attribution has not been independently authenticated; Matthew 14:29 underlies the water image.
+
+[^xix-q3-ambrose30]: PA206-IA1. Printed Sermon 30 differs from the preceding Sermon 39, despite the closely connected key metaphor. Both labels are retained pending independent collation. The account of the twelve apostles composing the Creed is the source’s historical claim.
+
+[^xix-q3-ambroseword]: PA206-IA1. The source has only The same author. Its distinction between priestly office and power is translated without expansion.
+
+[^xix-q3-ambrosefaith]: PA206-IA1. The Latin iste/ille contrast is rendered explicitly according to the immediately preceding Lord/servant order. Historical chapter reference retained.
+
+[^xix-q3-ambrosespirit]: PA206-IA1. John 20:22–23. Printed Book 3, chapter 19 retained; the ministerial/divine contrast is preserved.
+
+[^xix-q3-repentance]: PA206-IA1–PA207. Compared with Ambrose, On Repentance I.2.7–8, https://www.newadvent.org/fathers/34061.htm . The argument concerns the Novatians. The source’s prudentem is retained as prudent, rather than silently conformed to the independent translation’s shamefaced. All three paragraphs and the page join are retained.
+
+[^xix-q3-augquestions]: PA207. Printed Questions on the Gospels II.6 retained; exact work/chapter concordance has not been independently established. The conditional scope is repentance and petition for pardon.
+
+[^xix-q3-augcombat]: PA207. Historical chapter 31 retained. The wordplay on Peter and rock is preserved.
+
+[^xix-q3-augworks]: PA207. Historical chapter 20 retained. The parallel between remissio and permissio is rendered remission/permission.
+
+[^xix-q3-urban]: PA207. The syntax of the opening Latin sentence is compressed: material chairs signify spiritual oversight and judicial authority. The rendering makes that relationship explicit. Papal attribution and precise decretal location remain unverified; the printed etc. abbreviations are preserved.
+
+[^xix-q4-ambrose]: PA207-IA1. Historical Duties II.27 retained. The medical analogy is translated in full, including the preference for treatment and sorrow at amputation.
+
+[^xix-q4-augcombat]: PA207-IA1. Historical chapter 30 retained. Viscera misericordiae is rendered tender mercy in both text and margin.
+
+[^xix-q4-augpeter]: PA207-IA1. Matthew 14:30–31;16:22–23;26:69–75;John18:10;Galatians2:11–14. The final event is Peter’s later dissimulation, not another denial. DE BAPTIS at the foot is the catchword for the following locus.
