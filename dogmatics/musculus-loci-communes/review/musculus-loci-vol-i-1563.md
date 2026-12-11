@@ -9971,7 +9971,61 @@ At first the law ought not to have been given formed in letters, because it is i
 
 The law therefore had to be given, both that the things which were known might have authority and that those which had begun to lie hidden might be manifested. For we find that before Moses sins not only were not hidden, but were even punished. Hence many are also found to have been righteous, who, knowing God as an avenger, feared to sin. When this also had begun to be neglected, natural law had to be revealed, that all might know by clear reason that the Lord would call human deeds to account.[^xiv-q1-questions4]
 
-<!-- RESUME: PA132-IA1 top, LocusXIV QuestionI Cyril next extract. QI first15 extracts15 margins translated; earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA132-IA1 -->
+
+### Cyril, Against Julian, Book 3
+
+*[Marginal note: Law presides everywhere.]*
+
+Neither will a horse run well without a bridle and the other things which compel it to remain on its course. Nor will ships reach their destination if the man who knows how to steer is absent. Nor will a state be governed by the best laws unless judges preside. Nor are tutors useful to boys whose parents are dead. Therefore law presides everywhere.[^xiv-q1-cyril]
+
+## Question II. What is the distinction between Law and Gospel?
+
+### Answer
+
+### Chrysostom, On 2 Corinthians 3
+
+*[Marginal note: The distinction between Law and Gospel.]*
+
+Under the law, he who has sin is punished; but here he who has sins approaches, is baptized, and becomes righteous. Having become righteous, he lives, delivered from the death of sin. If the law apprehends a murderer, it removes him from among the living; if grace receives a murderer, it enlightens him and gives him life.[^xiv-q2-chrysostom]
+
+### Jerome, On Ecclesiastes, Chapter 3
+
+*[Marginal note: The distinction between Law and Gospel.]*
+
+For the law, stern, unkind, and unsparing, kills the sinner; the grace of the Gospel has mercy and calls him to repentance.[^xiv-q2-jerome]
+
+### Ambrose, Book 9, Letter 22
+
+*[Marginal note: The distinction between Law and Gospel.]*
+
+Therefore the law has the severity of the sword, as a tutor has a rod, that it may deter the weakness of an imperfect people at least by the announcement of punishment. But the Gospel has pardon, by which sins are forgiven. Rightly, therefore, Paul says that the letter kills, but the spirit gives life.[^xiv-q2-ambrose-letter]
+
+### Ambrose, On 2 Corinthians, Chapter 3
+
+*[Marginal note: The distinction in the promulgation of Law and Gospel.]*
+
+For letters were given to Moses for this purpose: that he might put to death those who despised the law, according to the law of nature. But the spirit, that is, the law of faith, which is not written but is contained in the mind, gives life to those guilty of death, provided they turn themselves, so that, having been justified, they may henceforth not sin. Therefore the law had rightly been given, that there might be fear of sinning. But because the human race is frail, God's mercy was given in the preaching of the Apostle, so that, their sins having been forgiven, they might escape death by believing in Christ.[^xiv-q2-ambrose-cor]
+
+### Augustine, Against Pelagius, Book 4, Chapter 5
+
+*[Marginal note: Christ bears Law and Gospel on his tongue.]*
+
+Christ therefore bears Law and Gospel on his tongue: the law with which he terrifies; mercy with which he gives aid. The law through a servant, mercy through himself.[^xiv-q2-pelagius]
+
+### Augustine, On John, Tractate 3
+
+*[Marginal note: The law was given through a servant; with the Gospel the Lord himself descended.]*
+
+He gave the law who also gave grace; but he sent the law through a servant, while with grace he himself descended.[^xiv-q2-john3a]
+
+### In the same place
+
+*[Marginal note: The law commands; the Giver of the law has mercy.]*
+
+The law therefore makes all men placed under the law guilty, and it is over their heads for this purpose: to show sins, not to take them away. The law therefore commands; the Giver of the law has mercy.[^xiv-q2-john3b]
+
+<!-- RESUME: PA133 top, LocusXIV QuestionII next Ibidem. QI complete16 extracts16 margins;QII first7 extracts7 margins translated; earlier Basil gap unresolved. -->
 
 
 
@@ -12222,3 +12276,12 @@ The law therefore had to be given, both that the things which were known might h
 [^xiv-q1-simplicianus]: The heading reads Book 1, Question 1. The source begins with an objection: calling the law the begetter of sin would still censure it. The answer distinguishes introducing, rooting out, and showing sin; the objection is not presented as the author's unqualified conclusion. Exact independent subsection remains open.
 
 [^xiv-q1-questions4]: This work's historical attribution to Augustine is retained; the *Questions on the Old and New Testament* tradition is associated with Ambrosiaster. The source's *ex traduce*, “from the stock,” and *in Iudaeis*, “among the Jews,” are retained. The account of natural law and the full second paragraph on pre-Mosaic punishment are included. Exact independent Question 4 collation remains open.
+
+[^xiv-q1-cyril]: PA132-IA1. The enlarged scan reads Book3. The final tutor analogy expressly refers to boys whose parents have died; its unexpected wording is retained. Exact independent location remains uncollated.
+[^xiv-q2-chrysostom]: PA132-IA1. Historical heading retained; exact homily subdivision remains unverified. The contrasts between punishment, baptism, justification, and life are all retained.
+[^xiv-q2-jerome]: PA132-IA1. The heading reads Ecclesiastes3; exact independent passage remains uncollated. “Unkind” renders the printed inbenigna without softening the contrast.
+[^xiv-q2-ambrose-letter]: PA132-IA1. The printed heading reads Book9, Letter22. The Latin passage is located in the [second class of Ambrose's letters](https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_Epistolae_Secunda_Classis%2C_MLT.pdf); the correspondence of its historical numbering remains unresolved. The conclusion cites 2 Corinthians3:6.
+[^xiv-q2-ambrose-cor]: PA132-IA1. Historical Ambrose attribution retained; this Pauline commentary belongs to the Ambrosiaster tradition. Exact independent collation remains pending. Printed secundum ius naturae and the qualification convertentes tamen se are retained.
+[^xiv-q2-pelagius]: PA132-IA1. Printed Against Pelagius4.5 retained. The precise work and passage have not been independently established; no more specific modern citation is asserted.
+[^xiv-q2-john3a]: PA132-IA1. Located in Augustine's Tractate3 on John in the [University of Fribourg Latin text](https://www.unifr.ch/tmf/fr/assets/public/files/courses/comonjohn/augustine-john-ch-01-tracts-01-07.pdf). The margin says Gospel while the body says grace; both readings are retained.
+[^xiv-q2-john3b]: PA132-IA1. Located in the same Tractate3. Musculus omits intervening discussion after the preceding extract and stops before in eo quod iubet lex. The two distinct extracts and both marginal notes are preserved.

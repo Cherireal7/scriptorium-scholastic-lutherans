@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **82aa1ab**, 2026-12-11; T154–T157 pushed together. Remote master verified as82aa1ab646b9adf635df37e0781d34d6b9c97e41.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIII translated. XIV Law outline7 and Scripture76 labels5 reference-only pointers complete;QI first15 extracts15 margins translated.
-- **Exact next untranslated point: PA132-IA1 top, LocusXIV QuestionI, Cyril extract.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIII translated. XIV Law outline7 and Scripture76 labels5 reference-only pointers complete;QI complete16 extracts16 margins;QII first7 extracts7 margins translated.
+- **Exact next untranslated point: PA133 top, LocusXIV QuestionII, next Ibidem extract.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -562,3 +562,7 @@ Pushed accumulated translation commits5f0d8ae and82aa1ab together. Remote master
 ### T158 — 2026-12-11
 
 T158 added13 complete extracts13 marginal notes;XIV QI now15/15. PA131-IA1 andPA132 enlarged scans/OCR compared. CitationP228 records located Sermon155,Spirit19.34,AmbroseIrenaeus6 and GraceChristII;source damnatione versus dominatione retained;law-aid Letter157.2.6 reference identified but direct collation pending. Other exact historical subdivisions disclosed as open. Resume PA132-IA1 top Cyril. Coverage273/554 source identifiers (49.3%);281 remain plus earlier Basil gap. Not word-weighted or physical-page completion. T158 local for next bulk push;latest verified remote82aa1ab. No finishedPDF/DOCX.
+
+### T159 — 2026-12-11
+
+T159 added8 full extracts8 marginal notes, completing XIV QI16/16 and beginning QII7/7. Enlarged PA132-IA1 scan compared with raw OCR; upper text absent from OCR restored directly from scan. Augustine John3 and Ambrose letter parallel located; exact remaining historical citations disclosed. Resume PA133 top next Ibidem in QII. Coverage274/554 source identifiers (49.5%);280 remain plus earlier Basil gap. This is source-sequence coverage, not physical-page or final-edition completion. No finished PDF/DOCX. T158–T159 local for next bulk push.

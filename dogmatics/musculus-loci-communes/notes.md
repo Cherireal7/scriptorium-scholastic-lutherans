@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md). T158 added13 complete extracts13 marginal notes;XIV QI now15/15. PA131-IA1 andPA132 enlarged scans/OCR compared. CitationP228 records located Sermon155,Spirit19.34,AmbroseIrenaeus6 and GraceChristII;source damnatione versus dominatione retained;law-aid Letter157.2.6 reference identified but direct collation pending. Other exact historical subdivisions disclosed as open. Resume PA132-IA1 top Cyril. Coverage273/554 source identifiers (49.3%);281 remain plus earlier Basil gap. Not word-weighted or physical-page completion. T158 local for next bulk push;latest verified remote82aa1ab. No finishedPDF/DOCX.
+See [HANDOFF.md](HANDOFF.md). T159 added8 full extracts8 marginal notes, completing XIV QI16/16 and beginning QII7/7. Enlarged PA132-IA1 scan compared with raw OCR; upper text absent from OCR restored directly from scan. Augustine John3 and Ambrose letter parallel located; exact remaining historical citations disclosed. Resume PA133 top next Ibidem in QII. Coverage274/554 source identifiers (49.5%);280 remain plus earlier Basil gap. This is source-sequence coverage, not physical-page or final-edition completion. No finished PDF/DOCX. T158–T159 local for next bulk push.
 
 # Andreas Musculus — Loci communes theologici
 

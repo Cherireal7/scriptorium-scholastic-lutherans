@@ -1,7 +1,7 @@
 {
-  "master_sha256": "7cb6a865b8c3080189b3ff38eb1b7302b43d0306eaad0e91c0da67e04cdd92ad",
-  "word_count_including_notes_and_anchors": 219286,
-  "footnote_definitions": 1141,
+  "master_sha256": "9bfcb4c063a2a22b7795aec3746a23a5a29f18c93c0ff572d6b317f3d7144e74",
+  "word_count_including_notes_and_anchors": 220052,
+  "footnote_definitions": 1149,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA132-IA1 top, LocusXIV QuestionI Cyril next extract. QI first15 extracts15 margins translated; earlier Basil gap unresolved."
+    "PA133 top, LocusXIV QuestionII next Ibidem. QI complete16 extracts16 margins;QII first7 extracts7 margins translated; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

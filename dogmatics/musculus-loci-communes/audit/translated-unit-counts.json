@@ -974,6 +974,13 @@
       "actual_entries": 76,
       "expected_reference_only_entries": 5,
       "actual_reference_only_entries": 5
+    },
+    {
+      "unit": "LocusXIV-QI",
+      "expected_extracts": 16,
+      "actual_extracts": 16,
+      "expected_marginal_notes": 16,
+      "actual_marginal_notes": 16
     }
   ]
 }
