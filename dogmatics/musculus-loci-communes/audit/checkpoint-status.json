@@ -1,7 +1,7 @@
 {
-  "master_sha256": "3e5251595c2d0dc61352c6b61203bda03da4c7ee96430b5a5fb1eda7aeb28db4",
-  "word_count_including_notes_and_anchors": 251857,
-  "footnote_definitions": 1351,
+  "master_sha256": "736856897e841bfbe6ae1e104e1aa512e2eb08edf6e9f0933810d2c7a9955503",
+  "word_count_including_notes_and_anchors": 254483,
+  "footnote_definitions": 1367,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA152-IA1 top, LocusXV QuestionVII next Augustine extract. QVII first5 extracts5 margins. Earlier Basil gap unresolved."
+    "PA154 top, LocusXV QuestionVIII next Ibidem extract. QVIII first13 extracts13 margins. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

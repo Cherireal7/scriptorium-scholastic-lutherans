@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **045e885**, 2026-12-11; T183–T186 pushed together. Remote master verified as045e885714301f3d5502c31a537035dca757642e.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIV translated. XV outline13 andScripture79 labels20 pointers complete;QI16/17,QII16/16,QIII22/22,QIIII34/33,QV7/7,QVI9/9 complete;QVII first5 extracts5 margins translated.
-- **Exact next untranslated point: PA152-IA1 top, LocusXV QuestionVII, next Augustine extract.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIV translated. XV outline13 andScripture79 labels20 pointers complete;QI16/17,QII16/16,QIII22/22,QIIII34/33,QV7/7,QVI9/9,QVII8/8 complete;QVIII first13 extracts13 margins translated.
+- **Exact next untranslated point: PA154 top, LocusXV QuestionVIII, next Ibidem extract.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -612,3 +612,9 @@ Coverage307/554 fully traversed Google identifiers throughPA149 plus most ofPA14
 28 extracts and27 marginal notes added. XV QIIII complete34 extracts33 margins (Creed1.6 has no margin);QV complete7/7;QVI complete9/9;QVII first5/5. Enlarged PA150 throughPA152 and rawOCR compared, preserving the start onPA149-IA1 and all joins. FulgentiusLetter7 parallels located;truefalse5.14 has printed nunquam against unquam, reversing the statement, and is flagged. Fulgentius legal analogy prints three years against thirty and prodesse against praejudicare;both retained and disclosed. Historical Ambrose exhortation has an AugustinianSermon393 parallel, not a certified Ambrose attribution.
 
 Coverage313/554 fully traversed Google identifiers throughPA152 (56.5% source-sequence coverage;241 identifiers remaining). This is not physical-page or word-weighted completion. No finalPDF/DOCX. NextPA152-IA1 QVII.
+
+## T190–T191 bulk — 2026-12-11
+
+16 extracts and16 marginal notes added. QVII complete8/8;QVIII first13/13. Enlarged PA152-IA1 throughPA153-IA1 and rawOCR compared. Sermon393 comparison clarifies printed laborare against liberare;body flags the source reading. Celestine passage andProsper parallel located. Basil sentence breaks off before predicate;no completion invented. Psalm102.16 comparison helps with uncertain sicero/sincero;reading remains explicitly flagged.
+
+Coverage316/554 fully traversed Google identifiers throughPA153-IA1 (57.0% source-sequence coverage;238 remaining). These are source-image identifiers, not finalEnglishPDFpages or a physical completeness certification. ResumePA154.

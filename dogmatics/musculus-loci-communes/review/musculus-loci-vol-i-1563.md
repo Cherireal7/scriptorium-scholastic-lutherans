@@ -11547,7 +11547,119 @@ If you wish to do that repentance only when you can no longer sin, your sins hav
 
 If conversion occurs for someone even at the end, his forgiveness is not to be despaired of. But because so righteous a conversion scarcely occurs, or is rare, there is reason to fear concerning one who repents late.[^xv-q7-soliloquies17]
 
-<!-- RESUME: PA152-IA1 top, LocusXV QuestionVII next Augustine extract. QVII first5 extracts5 margins. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA152-IA1 -->
+
+### Augustine, Homily 40
+
+*[Marginal note: What is to be hoped concerning those who repent late.]*
+
+But if someone, placed in the utmost extremity of his illness, has wished to receive penance, and has received it, and is immediately reconciled, and departs from here, I confess to you: we do not deny him what he asks, but we do not presume that he then departs well. I do not presume; I do not mislead you; I do not presume. A believer who lives well departs from here in safety. One baptized at that hour departs from here in safety. One who does penance and is reconciled while he is healthy, and afterward lives well, departs from here in safety. Whether one who does penance at the last and is reconciled departs from here in safety, I am not certain. Where I am certain, I speak and give assurance; where I am not certain, I can grant penance, but I cannot grant assurance.[^xv-q7-homily40]
+
+### In the Same Place
+
+*[Marginal note: Repentance must not be deferred.]*
+
+Do you wish to labour under doubt [so the print reads]? Do you wish to escape what is uncertain? Do penance while you are healthy. For if you do penance while you are healthy, and the last day finds you, hasten to be reconciled. If you act thus, you are safe, because you did penance at a time when you could also have sinned. See more in the same place.[^xv-q7-homily40-again]
+
+### In Book 2 of the Councils, Pope Celestine
+
+*[Marginal note: Penance must not be denied at the time of death.]*
+
+We have learned that penance is denied to the dying, and that the desires of those who at the time of their death wish their soul to be helped by this remedy are not granted. We shudder, I confess, that anyone should be found of such impiety as to despair of God's lovingkindness, as though he could not assist one who comes to him at any time, and redeem a man endangered beneath the burden of sins, from which he desires to be freed and delivered. What else, then, is this but to add death to the dying man, and by one's cruelty to kill his soul so that it cannot be absolved? For God is most ready to help, and, inviting the sinner to repentance, promises thus, saying: “On whatever day he turns, his sins shall not be imputed to him.” And again: “I do not desire the death of the sinner, but that he turn and live.” Therefore whoever denies penance at the time of death takes salvation away from a man; and he has despaired of God's clemency who does not believe that God can suffice to help the dying, even in a moment. The thief hanging upon the cross at Christ's right hand would have lost his reward if the repentance of one hour had not helped him. While suffering punishment he repented, and through the promise of a single utterance, God making the promise, he obtained a dwelling in Paradise, etc.[^xv-q7-celestine]
+
+## Question VIII. Must We Repent Even of the Smallest Offences? Is It Dangerous to Defer Repentance from Day to Day?
+
+### Answer
+
+### Origen, Psalm 37, Homily 1
+
+*[Marginal note: If a bodily wound is treated, much more must the sick soul be helped by repentance.]*
+
+If some blemish or wound arises in your body, or it swells from some blow, you are anxious and inquire what treatment ought to be applied, how the body may be restored to its former health. When your soul is sick and oppressed by the infirmities of sins, you are unconcerned; you despise Gehenna,
+
+<!-- source: BNBBAAAAcAAJ, PA153 -->
+
+and you disdain and mock the punishments of eternal fire. You make light of God's judgment, and despise the Church that admonishes you.[^xv-q8-origen37]
+
+### Origen, On Numbers, Homily 10
+
+*[Marginal note: The distinction between the penitent and the impenitent.]*
+
+For unless someone has a holy purpose and pursues holiness, when he has sinned he does not know how to repent of his sin; he does not know how to seek a remedy for his offence. Those who are not holy die in their sins. Those who are holy repent of their sins, feel their wounds, recognize their falls, seek a priest, ask for healing, and seek purification through the high priest.[^xv-q8-numbers10]
+
+### Basil, Sermon on Holy Baptism
+
+*[Marginal note: Repentance must not be deferred.]*
+
+Take heed lest at some time you repent of evil counsels when repentance has no usefulness. Let the example of the virgins restrain you. Those women, having no oil in their vessels, only then felt their lack of necessary things, when they ought to have entered with the bridegroom. Therefore do you also take heed lest, putting off year after year, month after month, and day after day, and not receiving God as the nourishment of light, you fall at last upon a day which you do not expect, when for you henceforth the continuation of life [the printed sentence breaks off], etc. See more in the same place.[^xv-q8-baptism]
+
+### Chrysostom, On Matthew, Chapter 4, Homily 14
+
+*[Marginal note: The first good is not to sin; the second good is to mourn sin.]*
+
+Therefore the first good is to sin in no way at all. But the second after it is to perceive the sin you have committed and to mourn it. If, however, we do not even possess that, how shall we pray to God and ask forgiveness of sins about which we care nothing at all?[^xv-q8-matthew14]
+
+### Jerome, Rebuke of the Fallen Susanna
+
+*[Marginal note: How salutary it is to confess sins immediately is shown by a comparison.]*
+
+I think the crime is lighter when a man freely confesses his sin than when, concealing his evils, he is exposed unwillingly and made known against his will. Why are you silent, O soul? Why do you seethe with thoughts? Why do you not break forth into speech and lay bare the burning of your mind, so that you may receive some consolation? This will plainly be like a remedy for your sickness, if with open mouth you discharge the crime conceived within you. For even an ulcer, when it has swollen, although filled with pus, affords relief to the suffering as it gives off its vapour.[^xv-q8-susanna]
+
+### Ambrose, On the Song of Songs, Sermon 55
+
+*[Marginal note: The one counsel to follow in resisting the remnants of sin: watch sins, and cut off their heads immediately when they appear.]*
+
+Virtue, then, holds the middle of the vices, and therefore needs careful pruning, and not pruning only, but also cutting around it. Otherwise there is reason to fear lest, through vices slipping in on every side—or rather gnawing—virtue, while you are unaware, gradually languish, or, if they overwhelm it, be choked. In so great a danger there is one counsel: watch diligently, and as soon as the heads of the sprouting things appear, cut them down with ready severity. Virtue cannot grow together with vices. Therefore, that it may flourish, they must not be allowed to grow. Remove what is superfluous, and wholesome things spring up; whatever you take away from desire, you add to usefulness. Let us give attention to pruning. Let desire be pruned, that virtue may be strengthened. For us, brothers, it is always the time for pruning, just as there is always need of it.[^xv-q8-song55]
+
+### Augustine, Psalm 102
+
+Sins do not please me, but through longsuffering I seek right deeds. If I punished sinners, I would not find confessors. Therefore
+
+<!-- source: BNBBAAAAcAAJ, PA153-IA1 -->
+
+God, by sparing you in his longsuffering, leads you to repentance.
+
+*[Marginal note: Repentance must not be put off until tomorrow, because no one knows which tomorrow is the last.]*
+
+But you say every day: “Today is ending, and I shall be so tomorrow also [reading uncertain], for tomorrow will not be the last”; and on the third day—and suddenly his wrath comes. Brothers, do not delay to turn to the Lord. For there are those who prepare for conversion and defer it, and in them there arises the raven's cry: “Tomorrow, tomorrow.” The raven sent out from the ark did not return. God does not seek delay in the raven's cry, but confession in the dove's groaning. The dove, when sent out, returned. How long, “Tomorrow, tomorrow”? Watch for the last tomorrow, because you do not know which tomorrow is the last. Let it suffice that you have lived as a sinner until today.[^xv-q8-psalm102]
+
+### Augustine, On John, Tractate 33
+
+*[Marginal note: God grants time for correction, but we love delay more; yet he who promised pardon did not promise a long life.]*
+
+The Lord is gentle, the Lord is longsuffering, the Lord is merciful; but the Lord is also just, and the Lord is truthful. He grants you time for correction, but you love delay more than amendment. You were evil yesterday; be good today. You have spent today also in wickedness: at least change tomorrow. You are always waiting, and promise yourself very much from God's mercy, as though he who promised you pardon through repentance had also promised you a longer life. How do you know what tomorrow may bring forth? You rightly say in your heart: “When I have corrected myself, God forgives me all my sins.” We cannot deny that God has promised pardon to those who have corrected themselves and turned. For in the prophet in whom you read to me that he has promised pardon to the corrected person, you do not read to me that God has promised you a long life.[^xv-q8-john33]
+
+### Augustine, On the Epistle of John, Tractate 1
+
+*[Marginal note: Light sins must not be despised, because many light things make one great thing.]*
+
+For a man, as long as he bears flesh, cannot be without sins, even if they are light. But do not despise those which we call light. If you despise them when you weigh them, tremble when you count them. Many light things make one great thing.[^xv-q8-johnepistle1]
+
+### Augustine, On True Innocence, Question 71
+
+*[Marginal note: The remedies of conversion must not be neglected, lest the time for correction be lost.]*
+
+The remedies of conversion to God must not be deferred by any hesitation, lest the time for correction perish through delay. For he who promised pardon to the penitent did not pledge tomorrow to the person who puts it off.[^xv-q8-innocence71]
+
+### Augustine, Homily 42
+
+*[Marginal note: Even the smallest sins must not be despised.]*
+
+Let sins be forgiven; let past sins be forgiven; let future sins cease. But life cannot be lived here without them, even if they are small or light. Yet let not those light or small sins themselves be despised. Rivers are filled from tiny drops. Let not even lesser things be despised: water seeps through narrow little cracks; the ship is filled with bilge-water, and if the bilge-water is despised, the ship will be submerged.[^xv-q8-homily42]
+
+### Augustine, Sermon 71 to the Brothers
+
+*[Marginal note: Repentance must not be deferred.]*
+
+It is a slack and paralysed way of thinking to think of tomorrow's conversion and neglect today's. Why do you, sinner, put off turning, and not fear that sudden death may steal away the day of conversion?[^xv-q8-brothers71]
+
+### In the Same Place
+
+*[Marginal note: Repentance must not be deferred.]*
+
+God promises you forgiveness when you turn from sins; he has not promised you the assurance of living long. Therefore let each one turn more quickly to the Lord, and let the ungodly forsake his way. If the last day enters suddenly, delay perishes, and condemnation remains.[^xv-q8-brothers71-again]
+
+<!-- RESUME: PA154 top, LocusXV QuestionVIII next Ibidem extract. QVIII first13 extracts13 margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -14039,3 +14151,21 @@ If conversion occurs for someone even at the end, his forgiveness is not to be d
 [^xv-q7-exhortation-assurance]: PA152. Same historical attribution and sermon parallel as the preceding note. The bishop's uncertainty concerns the particular dying person's outcome, and the text explicitly declines both an assertion of condemnation and one of deliverance. Every repeated disclaimer and the concluding exhortation to act while healthy are retained.
 [^xv-q7-exhortation-sins]: PA152. A distinct Ibidem extract; its complete antithesis is retained. Historical attribution and comparison limitations are as above.
 [^xv-q7-soliloquies17]: PA152. Historical Augustine title and Chapter17 retained without authenticating the transmitted Soliloquies as Augustine's genuine early dialogue. Both hope of forgiveness and the warning about the rarity of such conversion are preserved. Exact independent recension and subsection remain open.
+
+[^xv-q7-homily40]: PA152-IA1. Historical Homily40 retained. This repeats and expands material presented under Ambrose onPA152; both separate extracts are preserved. A parallel occurs in the Augustinian Sermon393 tradition, already cited above. The baptism-at-the-hour distinction and all repeated assurances and disclaimers are retained. Exact historical collection numbering remains open.
+[^xv-q7-homily40-again]: PA152-IA1. The enlarged scan reads Vis te dubio laborare, “Do you wish to labour under doubt?” The [Sermon393 §1 comparison](https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Sermones%2C+50%2C++393%2C+++1&inframe=1&lang=1&not_first_frame=&nummer=&s=155965&sectio=1&string=&tabelle=Augustinus&target=) has de dubio liberare, “to free yourself from doubt.” The printed reversal is flagged rather than silently repaired. The concluding direction to consult more belongs to Musculus.
+[^xv-q7-celestine]: PA152-IA1. Historical Book2 of the Councils heading retained. The passage beginning Agnovimus poenitentiam morientibus is independently attested in the [Denzinger Latin collection](https://librinostri.catholica.cz/download/Denzinger1913-r.pdf). Musculus's precise council-collection edition remains unidentified. Ezekiel18/33 and Luke23:39–43 underlie the argument; the source's right-hand placement of the thief is retained rather than claimed as an express detail of Luke. The full pastoral argument and its repeated appeals to divine mercy are preserved.
+[^xv-q8-origen37]: PA152-IA1–PA153. Historical Psalm37 (English38) and Homily1 retained. The sentence continues across the page boundary; every contrast between bodily care and spiritual neglect is retained. Exact independent Latin recension remains open.
+[^xv-q8-numbers10]: PA153. Historical Homily10 retained. The text distinguishes sacerdotem, “a priest,” from pontificem, “the high priest”; both are preserved rather than collapsed into one phrase. Exact independent subsection remains open.
+[^xv-q8-baptism]: PA153. Matthew25:1–13 underlies the virgins example. The print ends its final sentence with quando te de caetero vivendi processus, followed by etc.; the missing predicate has not been invented. The unusual Deum luminis alimentum is rendered literally, “God as the nourishment of light.” The compiler's instruction to consult more is retained. Exact Latin intermediary remains open.
+[^xv-q8-matthew14]: PA153. Historical Matthew Chapter4 and Homily14 retained. The distinction between refraining from sin and perceiving and mourning a committed sin is translated in full. Exact independent numbering remains open.
+[^xv-q8-susanna]: PA153. Historical Jerome attribution and Susanna title retained without certifying authorship. The complete bodily analogy, including the ulcer and discharge, is preserved. Exact independent recension and attribution remain open.
+[^xv-q8-song55]: PA153. The historical heading attributes this to Ambrose and prints Sermon55; attribution and exact parallel require verification, especially given the Bernard material elsewhere under Ambrose headings. Musculus's utilitati, “to usefulness,” is retained. All stages of the pruning analogy are preserved; no repeated exhortations are omitted.
+
+[^xv-q8-psalm102]: PA153–PA153-IA1. Historical Psalm102 (English103). The parallel is Exposition102 §16, available in the [Latin critical edition](https://austriaca.at/0xc1aa5572_0x003e8e32.pdf). The scan's letters at the clause after hodiernus dies appear as sincero or compressed sic ero; the comparison reads sic ero. The provisional translation is explicitly marked uncertain. Cras means “tomorrow” and imitates the raven's cry; this verbal play underlies the repeated wording. The account of raven and dove follows the author's use of Genesis8, and the warning recalls Sirach5:7. The first-person divine speech begins onPA153 and is not omitted.
+[^xv-q8-john33]: PA153-IA1. Historical Tractate33 retained; the passage is in the same tractate's discussion of delay and presumption as earlier excerpts. The full sequence of yesterday, today, and tomorrow, and the distinction between promised pardon and an unpromised length of life, are retained. Exact subsection collation remains open.
+[^xv-q8-johnepistle1]: PA153-IA1. Historical Tractate1 retained. The comparison of weighing and counting is preserved. Exact independent subsection remains open.
+[^xv-q8-innocence71]: PA153-IA1. Historical title and Question71 retained. The saying is located in [Prosper's Sentences drawn from Augustine](https://la.wikisource.org/wiki/Sententiae_delibatae_ex_operibus_S._Augustini); the exact numbering correspondence and underlying Augustinian passage remain to be recorded. The heading is not silently modernized.
+[^xv-q8-homily42]: PA153-IA1. The scan reads Homily42. The repeated calls to pardon past sins and cease future sins, and both the drops/river and cracks/ship analogies, are retained. Exact historical homily numbering remains open.
+[^xv-q8-brothers71]: PA153-IA1. The scan reads Sermon71, against incomplete OCR. Historical attribution retained; the Sermons to the Brothers require attribution scrutiny and are not authenticated solely by this heading. The physical metaphor paralytica is retained. Exact independent location remains open.
+[^xv-q8-brothers71-again]: PA153-IA1. A separate Ibidem extract. Isaiah55:7 underlies “let the ungodly forsake his way”; the final contrast between delay and condemnation is translated in full. Attribution caveat as in the preceding note.
