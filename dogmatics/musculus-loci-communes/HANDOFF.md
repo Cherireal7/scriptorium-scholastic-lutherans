@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified protected-branch push: **3dd0587**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVI QV complete, 15 extracts/13 marginal notes; QVI first 33 extracts/30 marginal notes. QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA172-IA1 top, XVI Question VI, Cyril continuation.**
+- Latest translation: XVI text through its end; QVI complete40/35, QVII complete2/2. XVII title translated. QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA173-IA1 top, XVII On the Church, outline.**
 
 ## Source acquisition and limitations
 
@@ -696,3 +696,7 @@ Six extracts and six marginal notes translated from PA170-IA1 lower through PA17
 ## T216 — 2026-12-11
 
 Sixteen extracts and thirteen marginal notes added through PA172, completing the Psalms prologue page join. QVI33/30. Enlarged scans and rawOCR compared. Augustine missing negative provisionally restored in brackets and documented; Letter3 mapped to137.1.3; Irenaeus2.28 parallels located. Gerson exact sources, Psalms prologue attribution, and individual numeral/wording uncertainties remain disclosed. Coverage353/554 fully traversed identifiers (63.7%;201remaining). Resume PA172-IA1. Earlier PDF snapshot unchanged.
+
+## T217 — 2026-12-11
+
+Nine extracts and seven marginal notes added throughPA173. XVI QVI complete40/35;QVII complete2/2;XVII title translated. Enlarged scans and rawOCR compared. AugustineGenesis1.20.40 Latin checked;Pseudo-Augustine collection attribution disclosed. Coverage355/554 fully traversed source identifiers (64.1%;199remaining). ResumePA173-IA1 Church outline. XVI text endpoint reached, but QIIII count audit remains open; no claim of finished locus audit. Earlier PDF unchanged.

@@ -13315,7 +13315,63 @@ If, therefore, we commit certain questions to God, we shall both preserve our fa
 
 Nothing so small is found in the sacred Scriptures that it does not bring us great benefit. For all things were written by holy men for our instruction.[^xvi-q6-cyril101]
 
-<!-- RESUME: PA172-IA1 top, LocusXVI QuestionVI Cyril continuation next. QVI first33/30. QIIII count audit and earlier Basil gap unresolved. -->
+### The Same Author, On the Same Gospel, Book 7, Chapter 12
+
+Scripture cannot be convicted of falsehood.[^xvi-q6-cyril7]
+
+### Augustine, Against Maximinus, Book 1
+
+*[Marginal note: Scripture is the teacher; we are the pupils.]*
+
+We ought to receive with full reverence everything brought forward by the holy Scriptures. For divine Scripture does not come under our instruction, to receive correction from us. And would that we might be found worthy to be approved as pupils of the Scriptures![^xvi-q6-maximinus1]
+
+### The Same Author, On Genesis Literally Interpreted, Book 1, Chapter 20
+
+Where anyone cannot understand something, let him give honor to God's Scripture and fear to himself.[^xvi-q6-genesis20]
+
+### In the Same Place
+
+*[Marginal note: Knowledge of Scripture is to be preferred to all philosophy.]*
+
+Certain brethren err more dangerously: when they hear the impious discussing subtly and copiously the numerical relations of heavenly bodies or any questions concerning the elements of this world, they become vain; and, with a sigh preferring those men to themselves and thinking them great, they return with distaste to the books of most salutary piety. They scarcely touch with patience those books from which they ought to drink with delight, recoiling from the roughness of the grain crop and longing for the flowers of thorns. For they do not take leisure to see how sweet the Lord is, nor do they hunger on the Sabbath. And therefore, though they have received permission from the Lord of the Sabbath, they are too lazy to pluck ears of grain, to turn them over in their hands for as long as necessary, and to clean them after rubbing them, until they reach the food.[^xvi-q6-genesis20-again]
+
+### The Same Author, On Christian Doctrine, Book 1, Chapter 37
+
+*[Marginal note: The certainty of Scripture.]*
+
+We walk by faith, not by sight. But faith will falter if the authority of the divine Scriptures wavers.[^xvi-q6-doctrine37]
+
+### The Same Author, To the Brethren in the Wilderness, Sermon 56
+
+*[Marginal note: The Scriptures are letters sent to us from heaven by God.]*
+
+Attend diligently to this, dearest brethren: the divine Scriptures have been sent to us as letters from our homeland. For our homeland is Paradise; our parents are the patriarchs and prophets, the apostles and martyrs; its citizens are the angels; and our King is Christ. For when Adam sinned, then in him we were cast, as it were, into the exile of this world. But because our King is gracious and merciful beyond what can be thought or said, he deigned to send us the divine Scriptures as letters of invitation through the patriarchs and prophets, by which he might invite us to the eternal homeland.[^xvi-q6-wilderness56]
+
+### The Same Author, On Baptism against the Donatists, Book 2, Chapter 3
+
+*[Marginal note: Scripture is above all councils.]*
+
+Who does not know that holy canonical Scripture, of both the Old and the New Testament, is contained within its own definite limits, and is so preferred to all subsequent writings of bishops that there can be no doubt or dispute at all concerning it, whether whatever is established to be written in it is true or right? But the writings of bishops which have been or are being written after the confirmation of the canon may be censured both by the perhaps wiser discourse of anyone more experienced in the matter, and by the weightier authority of other bishops and the prudence of the learned, and by councils, if in them there has perhaps been any departure from the truth.[^xvi-q6-baptism2-3]
+
+## Question VII. Does Holy Scripture Become Clearer and Shine Forth More through the Attacks of Heretics?
+
+### Answer
+
+### Origen, On Numbers, Homily 19
+
+*[Marginal note: Scripture becomes clearer through the attacks of heretics.]*
+
+For if the Church's teaching were simple and were not surrounded within by any assertions of heretical doctrines, our faith could not appear so clear and so thoroughly tested. But for this reason the assault of those who contradict besieges Catholic teaching: so that our faith may not grow sluggish through idleness, but may be refined by exercises.[^xvi-q7-origen19]
+
+### Hilary, On the Trinity, Book 5
+
+*[Marginal note: True things are known from false things.]*
+
+For truth cannot be understood otherwise than by exposing as false those things which have been brought forward against the truth.[^xvi-q7-hilary5]
+
+# XVII. On the Church
+
+<!-- RESUME: PA173-IA1 top, LocusXVII On the Church outline next. XVI QVI complete40/35;QVII complete2/2. QIIII count audit and earlier Basil gap unresolved. -->
 
 
 
@@ -16295,3 +16351,21 @@ Nothing so small is found in the sacred Scriptures that it does not bring us gre
 [^xvi-q6-irenaeus-melody]: PA172. The continuation corresponds to Against Heresies 2.28.3 at the same comparison URL. Musculus prints the awkward in nobis sentiet; “will be perceived within us” provisionally renders the contextual sense, rather than inventing a subject for the active verb. The parallel confirms the harmony image; the precise Latin variant remains unresolved. Both directions of the parable/plain-statement relationship are preserved.
 
 [^xvi-q6-cyril101]: PA172. Enlarged heading reads Book 2, Chapter 101. No marginal note accompanies this extract. The allusion is to Romans 15:4. Exact historical chapter identification remains open. The bottom Idem is a catchword anticipating the following page.
+
+[^xvi-q6-cyril7]: PA172-IA1. The same author is Cyril, continuing from PA172. Enlarged heading reads Book 7, Chapter 12. John 10:35 is the likely scriptural background; the exact historical chapter mapping remains open.
+
+[^xvi-q6-maximinus1]: PA172-IA1. Historical heading retained. The teacher/pupil metaphor and the concluding wish are preserved. Exact independent location within the Maximinus material remains open.
+
+[^xvi-q6-genesis20]: PA172-IA1. The scan reads Chapter 20, not the raw OCR's 30. The sentence is independently located in On Genesis Literally Interpreted 1.20.40 (https://www.augustinus.it/latino/genesi_lettera/genesi_lettera_01_libro.htm). The honor/fear antithesis is retained.
+
+[^xvi-q6-genesis20-again]: PA172-IA1. The Latin parallel is in the same section, 1.20.40, at the preceding URL. Musculus omits autem, infirmi, and istos present in that comparison; these have not been silently reinserted. Psalm 33:9 (34:8 in most modern English Bibles) and the Sabbath grain-plucking accounts, especially Luke 6:1–5, underlie the passage. The complete crop/thorns/grain-preparation comparison is preserved.
+
+[^xvi-q6-doctrine37]: PA172-IA1. The opening is 2 Corinthians 5:7. Historical Book 1, Chapter 37 retained; exact independent paragraph collation remains open.
+
+[^xvi-q6-wilderness56]: PA172-IA1. The heading attributes the sermon to Augustine. The collection Sermones ad fratres in eremo is catalogued as Pseudo-Augustine, for example by the University of St Andrews (https://collections.st-andrews.ac.uk/album-book-portfolio/pseudo-augustine-sermones-ad-heremitas/731905). Musculus's historical attribution is retained without certifying Augustinian authorship. The full homeland, family, citizenship, exile, and invitation imagery is preserved. Exact Sermon 56 collation remains open.
+
+[^xvi-q6-baptism2-3]: PA172-IA1. Enlarged heading reads Book 2, Chapter 3. The margin states Scripture's superiority to all councils; the body of this extract distinguishes canonical writings from later episcopal writings and lists three means of correcting the latter. These have not been conflated or supplemented with text beyond Musculus's extract. A comparison edition of Book 2 was consulted (https://www.newadvent.org/fathers/14082.htm), but exact passage collation remains open. This closes Question VI with forty extracts and thirty-five marginal notes.
+
+[^xvi-q7-origen19]: PA173. Raw OCR is severely deficient; the enlarged scan governs. The printed intrinsecus is rendered “within”; no substitution of “outside” is made. The Church's faith being tested and refined through opposition is preserved in both sentences. Historical Homily 19 retained; exact independent Latin collation remains open.
+
+[^xvi-q7-hilary5]: PA173. Historical Book 5 retained; exact independent paragraph identification remains open. This is the second and final extract of Question VII, which has two marginal notes. The printed DE ECCLESIA following it opens the next locus and is retained as its English heading.
