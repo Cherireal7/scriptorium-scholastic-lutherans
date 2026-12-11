@@ -11189,7 +11189,163 @@ For I think that even Judas could, through God's so great compassion, have avoid
 
 Confession of sin is good if healing also follows. For what does it profit to uncover a wound and not apply medicine?[^xv-q4-invocation101]
 
-<!-- RESUME: PA146-IA1 bottom, LocusXV QuestionIIII AugustinePsalm94 next extract; continuesPA147. QIIII first10 extracts10 margins translated. Earlier Basil gap unresolved. -->
+### Augustine, Psalm 94
+
+*[Marginal note: Confession of sins belongs to God's praise, because the greater the magnitude of the sins confessed, the greater is the praise of him who forgives.]*
+
+“Let us come before his face with confession.” What does “Let us come before his face with confession” mean? He is going to come. Let us come before
+
+<!-- source: BNBBAAAAcAAJ, PA147 -->
+
+his face with confession first, before he comes. Let us condemn by confessing what we have done, so that he may find something to crown, not something to condemn. But does this not also belong to God's praise, when you confess your sins? Indeed, it belongs especially to God's praise when you confess your sins. For the more the sick man's recovery is despaired of, the more the physician is praised. Therefore confess your sins, the more you despaired of yourself because of your iniquities. For the greater the magnitude of the sins confessed, the greater will be the praise of him who forgives.[^xv-q4-psalm94]
+
+### Augustine, Psalm 129
+
+*[Marginal note: The only hope of the penitent is that with the Lord there is propitiation.]*
+
+Therefore, if a chaste heart cannot be found which presumes upon its own righteousness, let the heart of all presume upon God's mercy, and say to God: “If you observe iniquities, O Lord, Lord, who shall endure?” But what hope is there? “For with you there is propitiation.” And what is this propitiation except a sacrifice? And what sacrifice is it except that which was offered for us? Innocent blood poured out has blotted out all the sins of the guilty. So great a price given has redeemed all the captives from the hand of the enemy who held them captive. Therefore with you there is propitiation. For if there were no propitiation with you, if you wished only to be a judge and did not wish to be merciful, you would observe all our iniquities and seek them out. Who would endure? Who would stand before you and say, “I am innocent”? Who would stand in your judgment? Therefore there is one hope: that with you there is propitiation.[^xv-q4-psalm129]
+
+### Augustine, On John, Tractate 33
+
+*[Marginal note: The godly must greatly fear lest they be killed either by hope or by despair.]*
+
+The mind fluctuates between hope and despair. You must fear lest hope kill you, and, when you hope greatly in mercy, you fall into judgment. Again, you must fear lest despair kill you, and, when you think that the grave things you have committed are now forgiven you [so the print reads], you do not practise repentance and fall under the judgment of Wisdom, which says: “And I shall smile at your destruction.”
+
+What, then, does the Lord do for those endangered by either disease? To those endangered by hope he says this: “Do not delay turning to the Lord, nor defer it from day to day. For his wrath will come suddenly, and in the time of vengeance he will destroy you.” To those endangered by despair, what does he say? “On whatever day the unrighteous man turns, I shall forget all his iniquities.” Therefore, because of those who are endangered by despair and are deceived by delays, he has made the day of death uncertain. You do not know when the last day will come.[^xv-q4-john33]
+
+### Augustine, Questions on the Old and New Testaments, Question 102
+
+*[Marginal note: Pardon must not be denied to the penitent even in the greatest sins.]*
+
+But Novatian says: “It is established that greater crimes in particular are not forgiven, namely idolatry and fornication after the washing. For this reason,” he says, “all sins are forgiven together in baptism, so that thereafter, if they commit anything grave, they may in no way obtain pardon. For after receiving the Holy Spirit, that which is against the Holy Spirit ought not to be committed.” Who would deny that one ought never to sin, if it were possible? But God, knowing the frailty of the human race,
+
+<!-- source: BNBBAAAAcAAJ, PA147-IA1 -->
+
+has always attended them with saving remedies, so that after sins they might have the means to restore themselves. But if the Spirit given forbids repentance to be granted to those who sin, there is no provision in the New Testament, and it will appear that better provision was made for those of old, to whom this medicine was by no means denied. And how is grace greater in the new than in the old?[^xv-q4-questions102]
+
+### Augustine, To Laurentius, Chapter 65
+
+*[Marginal note: Those practising repentance must not despair of God's mercy even in the greatest offences.]*
+
+But neither concerning the remission in the holy Church of those very crimes, however great, must God's mercy be despaired of by those practising repentance according to the measure of each one's sin. In the practice of repentance, however, where such a crime has been committed that the one who committed it is even separated from Christ's body, the measure of time is not so much to be considered as that of sorrow. For God does not despise a contrite and humbled heart.[^xv-q4-laurentius65]
+
+### Cyril, On John, Book 5, Chapter 17
+
+*[Marginal note: It is beautifully explained that repentance must be denied to no one, even in the greatest sins.]*
+
+But some have endeavoured to condemn relapse into sins so severely and rigidly that they deny repentance, or the granting of pardon, to those who fall into vices after the saving washing of sins in the font of baptism. Likewise, if someone, after undertaking repentance, again commits the same sins, they refuse to grant him anew the benefit of absolution and remission of sins. For, they say, this easy granting of pardon, readily offered whenever anyone has offended, would be a kind of incentive and occasion for sinning more boldly and freely. Indeed, the ease of pardon incites the mind, which by its own nature inclines toward evils, to sin more confidently, since after a crime has been committed there is a prepared and open way to pardon which washes away the guilt.
+
+But these men seem to begrudge men the fountain of divine mercy, which most generously communicates to us the abundant streams of its grace, and to wish to enclose the immeasurable within fixed limits and constrain it within boundaries, so that it should blot out only the first sins, but either be insufficient for blotting out others or not be applied to them. Nor do they sufficiently perceive this: if a medicine has been established for the human body so efficacious and salutary that whenever anyone falls into disease he is immediately healed by taking it, and someone voluntarily incurs disease, led by the hope of recovering health through the medicine, which makes him take less care to guard himself against disease, the cause of this frequent relapse into disease is not the medicine, since it was appointed solely for expelling disease, but the negligence and perversity of the man who abuses what is good for evil, contrary to that thing's purpose and nature.
+
+But if someone were to contend that this medicine ought by no means to be applied to one who is ill a second time, but rather ought to be removed, lest it seem to give men an opportunity to live more freely, who would say that this man was of sound mind, or endure him calmly? Who, again, would have rightly provided for human health in this manner? In no other way has repentance been ordained by God as a preparation for the blotting out of crimes. But if someone has made its frequent reception an occasion for sinning more freely, he does this solely through his own
+
+<!-- source: BNBBAAAAcAAJ, PA148 -->
+
+wickedness, taking an occasion for evil from good, and not from the nature or institution of repentance itself. For it was instituted to abolish sins committed, not to perpetrate future ones.[^xv-q4-cyril17]
+
+### In the Same Place
+
+*[Marginal note: It is confirmed by examples and sayings of Scripture that repentance is closed off in no sins, but pardon is granted to all, even as often as they ask.]*
+
+Indeed, the present passage now requires that it be shown by both the words and examples of Scripture that remission is granted to men through God's compassion whenever it is sought. The children of Israel had sinned in the worship of the molten calf. Moses prayed to the Lord and obtained pardon for this transgression. For the people burned with desire for flesh and murmured against the Lord, who was again appeased when Moses entreated him. Astonished by the spies' report, the same people complained of his rule, because he would lead them into that land where they would fall by the enemy's sword. Again Moses rendered the Lord placable by his prayer. I pass over the stirring up of the people of Israel in Korah's sedition, and the murmuring at the waters of contradiction, and the sending of fiery serpents among the people because of their habitual and daily murmurings against God. In all these offences the Lord, moved by Moses' prayers, granted remission to the people, not once or twice.
+
+But if someone turns through the books of Judges, how often will he find that the people belonging peculiarly to the Lord abandoned the Lord's way and turned aside to the worship of idols? But when they cried out in tribulation, God in mercy sent now these, now other deliverers to rescue them from the oppressive hand and yoke of their enemies.
+
+Afterwards David had gravely offended the Lord by adultery and the killing of innocent Uriah, and as a suppliant obtained pardon for that crime. Then, in numbering the people contained within the bounds of his kingdom, he voluntarily confessed that he had sinned greatly, and obtained pardon for this sin also. Do you therefore see that repeated remission of sin was granted to David himself?
+
+Why should I mention that Manasseh, king of Judah, after shedding the blood of prophets and the foul worship of idols, when he was shut up in captivity, cried to the Lord, and, having obtained pardon and recovered his kingdom, changed his life for the better? Who, then, would rightly take away repentance, which we know brings such fruit to man that it reconciles him with God and restores him to favour?
+
+Therefore David cries in the Psalms: “Will not he who sleeps proceed to rise again?” And he attests that those who have fallen from virtue and are oppressed by the heavy sleep of sin can rise again. For the Lord raises the fallen and is propitious to all our iniquities and heals all our infirmities.
+
+For through Isaiah he calls us: “I,” he says, “am he who blots out your iniquities; and declare your iniquities, that you may be justified.” It would certainly be laborious to adduce all the testimonies of the prophets by which God calls us to repentance and promises pardon to those returning to him—not only once, nor a second time, but as often as we are willing to turn to implore
+
+<!-- source: BNBBAAAAcAAJ, PA148-IA1 -->
+
+his mercy. For at whatever hour the sinner groans, the Lord will not remember any of his sins, as Ezekiel says. For he does not desire the sinner's death, but rather that he should turn and live.
+
+Finally, as it is in the wise man, the righteous man falls seven times in a day and rises again; but he does not rise from his fall except through repentance. Who, then, would not see that repentance can be repeated more often, and after a fall must be denied to no one who turns from error?
+
+But come, let the same be shown from the authority of the New Testament. When blessed Peter asked how often he should forgive a brother who sinned, whether up to seven times, the Lord answered: “I do not say to you seven times, but up to seventy times seven.” Behold the abyss of divine compassion and the fountain of mercy flowing without measure, whose channels those men strive to stop up who are unwilling that the flow of this water should be directed to us.
+
+And the divine apostle says to the Galatians: “Little children, whom I again travail to bring forth until Christ is formed in you.” Therefore the Galatians had already received the rule of faith from Paul, but had again relapsed into unbelief. A second time Paul recalls them to the uprightness of truth and to repentance.
+
+Moreover, John is commanded to write to the Church of Ephesus: “I have a few things against you, because you have abandoned your first love. Therefore remember whence you have fallen, and practise repentance, and do your first works.” Behold, after their fall the Lord exhorts to repentance those who had strayed from the right path.
+
+Furthermore, the prodigal son, after dissipating his substance, is received to his father's kiss and receives the first robe. The sheep wandering from the flock was carried back to the fold on the shoulders of the loving shepherd. The tenth drachma was sought with much labour that it might be found, and, when found, brought joy to the whole neighbourhood.
+
+In addition, the publican, when he confesses himself a sinner, returns to his house justified. He who, descending from Jerusalem to Jericho, had fallen among robbers, stripped and wounded, is kindly tended by the Samaritan and, his wound bound up, is brought back into the house of the Church.
+
+Finally, this woman guilty of adultery is delivered from condemnation and carefully admonished to sin no more, so that she may be an example to us that the saving medicine of repentance must never be withdrawn from anyone.[^xv-q4-cyril17-again]
+
+### In the Same Work, Chapter 26
+
+*[Marginal note: Since those who laid cruel hands upon Christ obtained pardon, let no one despair of pardon.]*
+
+But if those who laid cruel hands upon Christ were to have room for pardon and repentance, who, oppressed by crimes however great, would despair of God's mercy? Or who would fearfully refuse to return to him in order to receive remission of sins?[^xv-q4-cyril26]
+
+### Bernard, Sermon on the Feast of Mary Magdalene
+
+*[Marginal note: Great mercy washes away great misery.]*
+
+“Your sins,” he says, “are forgiven you; and go in peace.” Truly, great mercy washes away and wipes out great misery, and does so speedily, because the tears of the sinful woman and the mercy of the Saviour are joined without any interval. Her sins are forgiven, and she is dismissed in peace, so that she may both be concerned about the past and secure concerning the future.
+
+<!-- source: BNBBAAAAcAAJ, PA149 -->
+
+Those feet are mercy and judgment. To kiss either without the other is either rash security or a despair that must be shunned.[^xv-q4-magdalene]
+
+### Bernard, On the Feast of All Saints, Sermon 1
+
+*[Marginal note: In our great unrighteousness, let us have recourse to the Lord's mercy.]*
+
+For “blessed are they which do hunger and thirst after righteousness: for they shall be filled.” But what can all our righteousness be before God? Will it not, according to the prophet, be reckoned as a menstruous cloth? And if it is strictly judged, will not all our righteousness be found unrighteous and deficient? What, then, will become of our sins, when even righteousness itself will be unable to answer for itself? Therefore, crying earnestly with the prophet, “Enter not into judgment with thy servant, O Lord,” let us in all humility have recourse to mercy, which alone can save our souls.[^xv-q4-allsaints1]
+
+### In the Same Place
+
+*[Marginal note: What remedy is set forth against the threefold defilement with which we are polluted.]*
+
+And I indeed perceive that I am polluted by a threefold defilement: the desire of the flesh, the desire of temporal glory, and the consciousness of past offences. For there are certain movements of both these desires in the soul which I can extinguish neither by reason nor by my own strength, as long as I am in this evil world and am held bound in this body of death. Nevertheless, against these defilements I set the remedy of reason [so the print reads]; and therefore, as the eyes of servants are upon the hands of their masters, so are our eyes upon the Lord our God, until he has mercy upon us. He alone is clean, and can make clean one conceived from unclean seed. So also against the consciousness of sin the remedy of confession has been instituted, and all things are preserved in confession.[^xv-q4-allsaints-again]
+
+### Bernard, Sermon on the Feast of Saint Martin
+
+*[Marginal note: As long as we are placed upon earth and can look up to heaven, we must by no means despair.]*
+
+Indeed, we must take heart and by no means despair, so long as, still placed for the present upon earth, we can both look up to heaven and receive good gifts and perfect gifts from above, from the Father of lights, from the Father of spirits, from the Father of mercies. For this reason also he made man upright, even in his very body, and gave man an upturned face, whereas the other living creatures look downward upon the earth: so that, raising his countenance toward the stars, he might at once sigh with longing, where he beholds so blessed and everlasting a dwelling.[^xv-q4-martin]
+
+### Bernard, On the Interior House, Chapter 34
+
+*[Marginal note: Christ's obedience removed from all sinners the ground for despair.]*
+
+Certainly I might have despaired because of the excessive sins and vices, faults and countless negligences which I have committed and daily commit without ceasing, in heart, mouth, deed, and in all the ways in which human frailty can sin, unless your Word, O God, had become flesh and dwelt among us. But now I dare not despair, because he, subject to you unto death, even the death of the cross, took away the handwriting of our sins and, fastening it to the cross, crucified sin and death.[^xv-q4-house34]
+
+### Bernard, Sentences
+
+*[Marginal note: Prayer and true repentance are hindered in two ways.]*
+
+The sinner's prayer is hindered in two ways: either by no light or by too much light. He is illuminated by no light who neither sees nor confesses his sins. Conversely, he is overwhelmed by too much light who sees them as so great that he despairs of pardon.
+
+<!-- source: BNBBAAAAcAAJ, PA149-IA1 -->
+
+Neither of these prays. What, then? The light must be moderated, so that the sinner may see and confess his sins, and pray concerning them, that they may be forgiven.[^xv-q4-sentences]
+
+### Fulgentius, On Repentance, Letter 7
+
+*[Marginal note: Let us suppose that nothing is beyond forgiveness for us, since the Lord is merciful toward all our iniquities.]*
+
+Bless the Lord, O my soul, and all that is within me, his holy name. Bless the Lord, O my soul, and forget not all his benefits. He is merciful toward all your iniquities; he heals all your infirmities; he will redeem your life from destruction; he satisfies your desire with good things; he crowns you with compassion and mercy. Your youth shall be renewed like the eagle's. What, I ask, should we suppose cannot be forgiven us, since the Lord is merciful toward all our iniquities? Or what in us do we think cannot be healed, since the Lord heals all our infirmities? Or how does any want remain for one who has been healed and justified, whose desire is satisfied with good things? Or on what grounds is one not believed to obtain the benefit of full forgiveness, when even a crown in compassion and mercy is bestowed upon him? Let no one, therefore, despair of the physician and remain in infirmity; let no one diminish God's mercy and waste away in iniquities.[^xv-q4-fulgentius7]
+
+### In the Same Place
+
+*[Marginal note: Impenitence and the depth of evils kill; but God washes away all the sins of the penitent.]*
+
+The sinner, when he has come into the depth of evils, despises. And truly the depth of evils kills, if despair of pardon condemns anyone beforehand through a detestable hardening of the heart. For who does not see how impious and how sacrilegious it is if a man, turned through repentance from past evils to good things, is believed unable to receive forgiveness of any sin? For what is accomplished by these words except that the hand of the almighty physician is repelled, in its effecting of human salvation, by the vice of despair? For the physician himself says: “They that be whole need not a physician, but they that are sick.” If our physician is skilled, he can heal all infirmities. If our God is merciful, he can forgive all sins. Goodness is not perfect if all wickedness is not overcome by it; nor is medicine perfect if any disease is found incurable by it. But it stands written in the sacred Scriptures: “Wickedness does not overcome wisdom.”[^xv-q4-fulgentius-depth]
+
+### In the Same Place
+
+*[Marginal note: All sins, of whatever kind, are forgiven the person who turns. He alone does not allow himself to be forgiven who closes the door of pardon by despairing.]*
+
+But perhaps it is said that those sinners can be saved who, after their sins, are granted cleansing by the washing of baptism; but that afterward the sins which a baptized person is seen to commit remain unforgivable. Was not John the apostle speaking to baptized people when he said to them: “My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous; and he is the propitiation for our sins”? Therefore, whatever the sin may be, it can indeed be forgiven by God to the person who turns. But he does not allow himself to be forgiven who, by despairing, has closed against himself the door of pardon.[^xv-q4-fulgentius-baptism]
+
+<!-- RESUME: PA149-IA1 bottom, LocusXV QuestionIIII Fulgentius Ibidem Caeterum veritas non mentitur; continuesPA150. QIIII first27 extracts27 margins translated. Earlier Basil gap unresolved. -->
 
 
 
@@ -13629,3 +13785,24 @@ Confession of sin is good if healing also follows. For what does it profit to un
 [^xv-q4-jerome33]: PA146-IA1. Historical Ezekiel33 heading retained. Both halves of the claim are preserved: hope for the penitent and the warning against confidence in one's own righteousness. Exact independent subsection remains open.
 [^xv-q4-ambrose5]: PA146-IA1. Historical Book1 Chapter5 retained. The counterfactual concerning Judas and the contrast between approaching the Jews and approaching Christ are translated as the author's statement. Exact independent subsection remains open.
 [^xv-q4-invocation101]: PA146-IA1. The print gives De vera invocat., Chapter101. This saying occurs in [Prosper's Sentences](https://www.thelatinlibrary.com/prosperus.sententiae.html); the historical title and attribution are retained. Exact sentence-number correspondence and underlying Augustinian location remain to be collated.
+
+[^xv-q4-psalm94]: PA146-IA1–PA147. Historical Psalm94 (English95) retained. The extract begins with Psalm94:2 and continues across the page boundary. The repeated relation of confession to praise and the physician analogy are retained; exact independent subsection remains open.
+[^xv-q4-psalm129]: PA147. Located in [Augustine's exposition of Psalm129](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_187_testo.htm), corresponding to English Psalm130. Propitiation, sacrifice, innocent blood, ransom, and judgment are all retained as separate steps of the argument. Exact subsection numbering remains to be recorded.
+[^xv-q4-john33]: PA147. Compared with [Tractate33.8](https://www.augustinus.it/latino/commento_vsg/omelia_033_testo.htm). Musculus omits non before ignosci: its printed clause says the sins are forgiven, whereas the comparison says they are not forgiven, which fits the warning about despair. The body flags the printed reading instead of silently reversing it. Musculus also has the defective in iudicum sapientiam where the comparison reads in iudicem Sapientiam, and compresses the conclusion: the comparison distinguishes the harbour of pardon for the despairing from the uncertain day of death for those presuming on hope. The omitted distinction is disclosed here, not inserted into the extract. Scriptural allusions: Proverbs1:26, Sirach5:7, and Ezekiel18:21–22.
+[^xv-q4-questions102]: PA147–PA147-IA1. Historical Augustine attribution retained; this work belongs to the Ambrosiaster tradition. The opening prohibition is presented as Novatian's position, followed by the author's rebuttal. Both sides, the reference to the Holy Spirit, and the concluding comparison of the two Testaments are retained. Exact independent paragraph remains uncollated.
+
+[^xv-q4-laurentius65]: PA147-IA1. Historical Chapter65 of the work to Laurentius retained, corresponding to the Enchiridion. The text distinguishes the measure of sorrow from elapsed time and refers to separation from Christ's body; neither clause is omitted. Psalm50:19 (English51:17) supplies the conclusion. Exact independent text collation remains open.
+[^xv-q4-cyril17]: PA147-IA1–PA148. Historical Book5 Chapter17 retained. The entire objection, medical analogy, counterargument, and conclusion are translated. The excerpt's Latin intermediary and its relation to the transmission of Cyril's John commentary still require verification; the heading alone is not proof of authorship. No attribution correction has been invented.
+[^xv-q4-cyril17-again]: PA148–PA148-IA1. A separate Ibidem extract, preserved in full. All examples are retained: calf, flesh, spies, Korah, waters, serpents, Judges, David's two offences, Manasseh, the prophetic sayings, Peter, Galatians, Ephesus, prodigal, sheep, coin, publican, Samaritan, adulteress. The saying attributed to David beginning “Will not he who sleeps” is not securely identified and is not silently substituted from a familiar psalm. Other identifiable allusions include Psalms144:14/102:3 (English145/103), Isaiah43:25–26, Ezekiel18:21–23, Proverbs24:16, Matthew18:21–22, Galatians4:19, Revelation2:4–5, Luke15/18:13–14/10:30–35, and John8:11. Source additions such as “a few things” in the Ephesus quotation and “house of the Church” in the Samaritan interpretation are retained. Exact Latin-edition and historical citation collation remain open.
+[^xv-q4-cyril26]: PA148-IA1. The enlarged scan reads Chapter26, against defective OCR. Historical heading retained. The question about pardon for those who laid hands on Christ is translated as the author's argument. The authorship/transmission caution from the preceding extracts applies; exact independent location remains open.
+
+[^xv-q4-magdalene]: PA148-IA1–PA149. Luke7:48,50 underlies the extract. The printed contrast between concern about the past and security about the future is retained, as is the continuation identifying the two feet with mercy and judgment. Exact independent sermon location remains open.
+[^xv-q4-allsaints1]: PA149. Historical Sermon1 retained. Matthew5:6, Isaiah64:6, and Psalm142:2 (English143:2) underlie the quotations. The literal image of the menstruous cloth is retained from Musculus's Latin. Exact independent subsection remains open.
+[^xv-q4-allsaints-again]: PA149. The enlarged scan reads rationis, “of reason,” though the preceding sentence says reason cannot extinguish the desires and the following sentence looks to God. A possible loss of the initial o of orationis, “of prayer,” requires independent collation; the body therefore flags, rather than silently repairs, this reading. The final servantur, “are preserved,” is also retained. Psalm122:2 (English123:2), Job14:4 in its Latin form, and Romans7:24 underlie the language. Exact independent text remains uncollated.
+[^xv-q4-martin]: PA149. James1:17, Hebrews12:9, and 2Corinthians1:3 underlie the three divine titles. The upright posture and upturned face also recall Ovid, Metamorphoses1.84–86; the passage is retained as part of the extract, not reduced to its scriptural allusions. Exact sermon subsection remains open.
+[^xv-q4-house34]: PA149. Enlarged scan confirms Chapter34, against faulty OCR. The historical Bernard attribution is retained without certifying the authorship of this transmitted work. John1:14, Philippians2:8, and Colossians2:14 underlie the passage; Musculus's “handwriting of our sins” and the crucifixion of both sin and death are retained. Exact independent chapter and attribution verification remain open.
+[^xv-q4-sentences]: PA149–PA149-IA1. Both extremes, absence of light and excess of light, and the complete remedy across the page boundary are retained. The print supplies no sentence number; exact independent collection location remains open.
+
+[^xv-q4-fulgentius7]: PA149-IA1. Historical Letter7 retained. Psalm102:1–5 (English103:1–5) supplies the opening. Musculus places the satisfaction of desire before the crowning and has future “will redeem”; the source's sequence and forms are preserved rather than silently normalized to the KJV. Exact independent letter subdivision remains open.
+[^xv-q4-fulgentius-depth]: PA149-IA1. Proverbs18:3 in the Latin tradition, Matthew9:12, and Wisdom7:30 underlie the quotations. The first quotation's bare “despises” is retained without supplying an object absent from this excerpt. The full argument about the physician's power and the harmful effect of despair is preserved. Exact independent subsection remains open.
+[^xv-q4-fulgentius-baptism]: PA149-IA1. The objection about sins after baptism is distinguished from Fulgentius's answer. 1John2:1–2 is quoted through “our sins”; its subsequent clause about the whole world is not present and has not been imported. Exact independent letter subsection remains open.

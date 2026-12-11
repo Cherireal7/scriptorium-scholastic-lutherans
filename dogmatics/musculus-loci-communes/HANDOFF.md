@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **fab71d7**, 2026-12-11; T165–T170 pushed together (38 extracts and38 margins).
+- Latest verified translation bulk push: **a7331b8**, 2026-12-11; T171–T182 pushed together. Remote master verified asa7331b863135030fa6960ca756d1e51df2aaa1f7.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIV translated. XV outline13 andScripture79 labels20 pointers complete;QI16/17,QII16/16,QIII22/22 complete;QIIII first10 extracts10 margins translated.
-- **Exact next untranslated point: PA146-IA1 bottom, LocusXV QuestionIIII, Augustine Psalm94; continuesPA147.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIV translated. XV outline13 andScripture79 labels20 pointers complete;QI16/17,QII16/16,QIII22/22 complete;QIIII first27 extracts27 margins translated.
+- **Exact next untranslated point: PA149-IA1 bottom, LocusXV QuestionIIII, Fulgentius Ibidem beginning Caeterum veritas non mentitur; continuesPA150.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -600,3 +600,9 @@ Coverage298/554 full Google identifiers throughPA144-IA1, plus openingPA145 (53.
 23 extracts and23 marginal notes added. XV QIII complete22/22;QIIII first10/10. Enlarged PA145 throughPA146-IA1 compared against OCR. Page joins preserved;Gregory crop confirmsincrepatio (rebuke), correcting an initial visual misreading before commit. Prosper parallels located for both historicalTrueInvocation references;OrigenLeviticus9 Latin parallel located;BernardSong17 located. Other exact subdivisions remain explicitly open.
 
 Coverage301/554 fully traversed Google identifiers throughPA146 plus most ofPA146-IA1 (54.3% source-sequence coverage;253 identifiers not fully translated). This is not physical-page or word-weighted completion. No finalPDF/DOCX. NextPA146-IA1 AugustinePsalm94.
+
+## T183–T186 bulk — 2026-12-11
+
+17 extracts and17 marginal notes added, including the long Cyril medical argument and full scriptural examples. XV QIIII now27/27. Enlarged scans and rawOCR compared through most ofPA149-IA1. AugustineJohn33.8 exposes a missing negative and compressed conclusion in Musculus; both are disclosed without silently substituting the comparison text. Bernard rationis is retained and flagged as a possible error for orationis. Historical Cyril attribution remains subject to Latin transmission verification; an external search identifies the Clichtove supplement tradition as a lead, not yet an established identification of these particular excerpts.
+
+Coverage307/554 fully traversed Google identifiers throughPA149 plus most ofPA149-IA1 (55.4% source-sequence coverage;247 identifiers not fully translated). This is not physical-page or word-weighted completion. No finalPDF/DOCX. Resume atFulgentius Caeterum veritas onPA149-IA1 bottom.

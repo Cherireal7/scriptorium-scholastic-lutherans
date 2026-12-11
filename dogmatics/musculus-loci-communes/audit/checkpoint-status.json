@@ -1,7 +1,7 @@
 {
-  "master_sha256": "53d8621e781225e63f49f99998e9167dc2884ab2e2eece15e13259593d0e1cf1",
-  "word_count_including_notes_and_anchors": 243127,
-  "footnote_definitions": 1306,
+  "master_sha256": "d4ef88ffd928bb3e367a85a4ba88a55f627a43e5bce891405b3b651ec4b16a5a",
+  "word_count_including_notes_and_anchors": 247666,
+  "footnote_definitions": 1323,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA146-IA1 bottom, LocusXV QuestionIIII AugustinePsalm94 next extract; continuesPA147. QIIII first10 extracts10 margins translated. Earlier Basil gap unresolved."
+    "PA149-IA1 bottom, LocusXV QuestionIIII Fulgentius Ibidem Caeterum veritas non mentitur; continuesPA150. QIIII first27 extracts27 margins translated. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
