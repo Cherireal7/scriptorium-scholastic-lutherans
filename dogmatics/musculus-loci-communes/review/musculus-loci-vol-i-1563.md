@@ -9567,7 +9567,201 @@ Concerning sorrow, see what he said: “O all ye that pass by the way, attend an
 
 Therefore, as long as I shall be, I shall remember those labours which he endured in preaching, the weariness of his journeys, the temptations in fasting, the vigils in praying, the tears in compassion. I shall also remember his pains: the insults, the spitting, the blows, the mockeries, the reproaches, the nails, and things like these, which passed abundantly through him and over him.[^xiii-q7-bernard]
 
-<!-- RESUME: PA128-IA1 top, LocusXIII QuestionVIII. QVII complete12 extracts12 margins; earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA128-IA1 -->
+
+## Question VIII. Of What Kind and How Great Are the Concupiscence and Struggle of the Flesh Against the Spirit Which Remain in the Saints After Baptism?
+
+### Answer
+
+### Cyprian, Sermon on Circumcision
+
+*[Marginal note: With what assaults concupiscence attacks the saints.]*
+
+For the tinder of this evil, lying hidden within in dark recesses, as soon as it sees the soul occupied elsewhere and less solicitous to keep watch over itself, breaks out in violent irruptions; and, hiding poisons beneath blandishments, it attacks with unexpected assaults.[^xiii-q8-cyprian-circumcision]
+
+### Cyprian, Sermon on Fasting and Temptation
+
+*[Marginal note: All the saints from the beginning have complained that much was lacking in them.]*
+
+Even before Christ there were distinguished men, prophets and priests; but, conceived and born in sins, they were free neither from original nor from personal offence. In all there was found either ignorance or insufficiency, in which, going astray, they sinned and needed God's mercy. Through it, being taught and restored, they gave thanks to God and confessed that much was lacking in them unto the fulness of righteousness; and, hoping in God, they presumed to attribute no firmness to themselves.[^xiii-q8-cyprian-fasting]
+
+### Ambrose, On Romans, Chapter 7
+
+*[Marginal note: How sin dwells in the flesh.]*
+
+“For I know that in me, that is, in my flesh, dwelleth no good thing.” He does not say, as it seems to some, that the flesh is evil, but that what dwells in the flesh is not good, but is sin. How does sin dwell in the flesh, since it is not a substance, but a transgression of good? Because the first man's body was corrupted through sin, so that it could be dissolved, the corruption of sin itself remains in the body through the condition of the offence, retaining the force of the divine sentence given to Adam. This is the sign of the devil's law, at whose instigation Adam sinned. Therefore, because the cause of the deed remains, sin is said to dwell in the flesh, to which the devil approaches as unto his own law, and remains as sin in sin, because the flesh is now of sin, that he may deceive man by evil suggestions, lest man do what the law commands.[^xiii-q8-ambrose]
+
+### Augustine, On the Merits of Sins, Book 2, Chapter 4
+
+*[Marginal note: Concupiscence is born with infants; in them it is freed from guilt through baptism and left for the contest.]*
+
+Concupiscence, therefore, remaining as the law of sin in the members of the body of this death, is born with infants. In baptized infants it is freed from guilt and left for the contest; it pursues with no condemnation those who die before the contest. It binds unbaptized infants as guilty and, as children of wrath, draws them unto condemnation, even if they die as infants.[^xiii-q8-merits4]
+
+### In the Same Work
+
+*[Marginal note: Evil remains in us, not by nature, but by vice.]*
+
+For evil remains in our flesh, not by the nature in which man was divinely created, but by the vice through which he fell by his will.[^xiii-q8-evil]
+
+### In the Same Work, Chapter 7
+
+*[Marginal note: In baptism renewal begins, but infirmity is not consumed.]*
+
+For not from the hour in which each man is baptized is all his old infirmity consumed; rather, renewal begins with the remission of all sins.[^xiii-q8-renewal]
+
+<!-- source: BNBBAAAAcAAJ, PA129; running title De lege anticipates the following locus -->
+
+### Augustine, On Marriage and Concupiscence, Book 1, Chapter 25
+
+*[Marginal note: How concupiscence remains in the baptized.]*
+
+But if it is asked how this concupiscence of the flesh remains in the regenerate man, in whom remission of all sins has been made, seeing that through it is sown, and with it is carnally begotten, the offspring even of a baptized parent, why is this same thing sin in the offspring? To these things the answer is given: the concupiscence of the flesh is remitted in baptism, not so that it does not exist, but so that it is not imputed as sin.[^xiii-q8-marriage25]
+
+### Augustine, On the Baptism of Infants
+
+*[Marginal note: How the concupiscence which remains is to be suppressed.]*
+
+There is in us concupiscence, which must not be permitted to reign. There are also its desires, which are actual concupiscences, which are the devil's weapons, which come from the infirmity of nature. But that infirmity is a tyrant which stirs up evil desires. If, therefore, thou wouldst be the conqueror of the tyrant and find the enemy unarmed, obey not evil concupiscence.[^xiii-q8-tyrant]
+
+### Augustine, On the Words of the Apostle
+
+*[Marginal note: The concupiscence with which we are born cannot be ended, but can be diminished.]*
+
+There is always conflict in the body of this death, because the concupiscence itself with which we were born cannot be ended as long as we live. It can be diminished daily; it cannot be ended.[^xiii-q8-conflict]
+
+### Augustine, Against the Pelagians, Book 5
+
+*[Marginal note: We draw original sin like a plough as long as we are in this body, and are cut through by the ploughshare of its desire.]*
+
+Bound to this yoke, that is, original sin, we, greater and lesser, sprung from it in vice, draw it like a plough as long as we are in the body of death. By the ploughshare of its desire our earth is cut through, that is, corrupted; on account of which I think it was said in the Book of Wisdom: “But the body which is corrupted weighs down the soul.” From the labour and burden of this life, or the corruption of the plough, no one is loosed by his own will and power so as to rest, except by him who judges justly and shows mercy without debt, who says: “Come unto me, all ye that labour and are laden, and I will refresh you.”[^xiii-q8-yoke]
+
+### In the Same Work
+
+*[Marginal note: Freedom of choice caused man to be with sin; but the penal corruption which followed made necessity out of freedom.]*
+
+Through freedom of choice it came to pass that man was with sin. But the penal corruption which followed made necessity out of freedom. Hence faith cries unto God: “Bring me out of my necessities.” Placed under these, either we cannot understand what we will, or we will what we have understood and have not strength to fulfil it. For freedom itself also is promised to believers by the Deliverer. “If the Son,” he says, “shall make you free, then ye shall be free indeed.”[^xiii-q8-necessity]
+
+### In the Same Work
+
+*[Marginal note: The will having been corrupted, the hard necessity of having sin followed the sinner.]*
+
+For soundness itself is true freedom, which would not have perished if the will had remained good. But because the will sinned, the hard necessity of having sin followed the sinner, until the whole infirmity is healed and such great freedom is received that, just as the will to live blessedly must remain, so also there may be a voluntary and happy necessity of living well and never sinning.[^xiii-q8-freedom]
+
+<!-- source: BNBBAAAAcAAJ, PA129-IA1 -->
+
+# XIIII. On the Law
+
+## Outline of Questions
+
+**I.** Why the law was enacted; when and to whom it was given.
+
+**II.** What the distinction between the Law and the Gospel is.
+
+**III.** What the office of the law is.
+
+**IIII.** Whether the law is opposed to faith and contrary to Christ, or rather a schoolmaster unto Christ.
+
+**V.** Whether there is righteousness before God in the law.
+
+**VI.** How those subject to the curse of the law are delivered, and by whom.
+
+**VII.** That the law is good and given by the good God, even on this very account: that it reveals and aggravates sin and slays transgressors.
+
+## Scripture Testimonies: The Law, the Righteousness of the Law, and the Distinction Between the Law and the Gospel
+
+**Genesis 2.** And the Lord God commanded man, saying: Of every tree of the gardens, etc.
+
+**Genesis 3.** And they heard the voice of the Lord God walking in the gardens, etc.
+
+**In the Same Chapter.** Adam and his wife hid themselves from the face of the Lord, etc.
+
+**In the Same Chapter.** I heard thy voice in the gardens, etc.
+
+**In the Same Chapter.** He placed on the eastern side of the gardens cherubim and a flashing blade of a sword, etc.[^xiv-scripture-gardens]
+
+**Genesis 4.** If thou doest well, shalt thou not receive? And if thou doest not well, sin lieth at the doors.
+
+**In the Same Chapter.** And the Lord said unto Cain: Where is Abel thy brother?
+
+**In the Same Chapter.** What hast thou done? The voice of thy brother's blood crieth unto me from the ground.
+
+**In the Same Chapter.** My iniquity is greater than that I should deserve pardon.[^xiv-scripture-cain]
+
+**Exodus 15.** If thou wilt hear the voice of the Lord thy God and do that which is right before him, and, obeying his commandments and keeping all his precepts, I will not bring upon thee any of the sickness which I laid upon Egypt.[^xiv-scripture-exodus15]
+
+**Exodus 19.** If therefore ye will hear my voice and keep my covenant, ye shall be unto me a peculiar possession out of all peoples. For all the earth is mine, and ye shall be unto me a priestly kingdom and a holy nation.
+
+**Exodus 20.** The Lord spake all these words: I am the Lord thy God, which brought thee out of the land of Egypt, out of the house of bondage. Thou shalt not have strange gods, etc.
+
+**Exodus 34.** But Moses knew not that the skin of his face shot forth rays from his converse with God.[^xiv-scripture-exodus34]
+
+**Leviticus 26.** If ye walk in my precepts and keep my commandments and do them, I will give you rain in its seasons, and the earth shall bring forth its produce, and the trees shall be filled with fruits.
+
+**Deuteronomy 11.** Therefore lay up these my words in your heart and in your soul, and bind them as a sign upon your hand.[^xiv-scripture-deut11]
+
+<!-- source: BNBBAAAAcAAJ, PA130 -->
+
+**In the Same Chapter.** If therefore ye obey my commandments which I command you this day, to love the Lord your God and serve him with all your heart and with all your soul, I will give unto your land the early and the latter rain.
+
+**Deuteronomy 26.** Cursed is he who continueth not in the words of this law, nor fulfilleth them in deed.
+
+**Deuteronomy 19.** Say not in thine heart, when the Lord thy God hath destroyed them before thee: For my righteousness the Lord hath brought me in, that I should possess this land; whereas for their iniquities these nations have been destroyed.
+
+For thou dost not enter to possess their lands because of thy righteousness and the uprightness of thy heart; but because they have dealt wickedly they have been destroyed at thy coming, and that the Lord might fulfil his word which he promised under oath unto thy fathers, Abraham, Isaac, and Jacob.[^xiv-scripture-deut-errors]
+
+**1 Kings 19.** Go forth, and stand upon the mount before the Lord; and behold, the Lord shall pass by, and a great and mighty wind, cleaving the mountains and breaking the rocks before the Lord. But the Lord is not in the wind. After that wind, a shaking; but the Lord is not in the shaking. After the shaking, fire; neither is the Lord in the fire. But after the fire, a quiet whisper, etc.[^xiv-scripture-kings19]
+
+**Isaiah 59.** Their works are unprofitable works, and the work of iniquity is in their hands.
+
+**Isaiah 64.** All our righteousnesses are as the cloth of a menstruous woman.
+
+**Hosea 13.** Thy destruction, O Israel; only in me is thy help.[^xiv-scripture-prophets]
+
+**4 Esdras 8.** For in truth there is none of those begotten who hath not acted ungodly, and none of those who confess who hath not offended. In this shall thy righteousness and thy goodness be declared, O Lord, when thou hast had mercy upon those who have no substance of good works.[^xiv-scripture-esdras8]
+
+**Job 9.** Truly I know that it is so, and that man is not justified in comparison with God. If he will contend with him, he cannot answer him one of a thousand.
+
+**In the Same Chapter.** Even if I have anything righteous, I will not answer, but will make supplication to my Judge.
+
+**In the Same Chapter.** If I will justify myself, mine own mouth shall condemn me. If I show myself innocent, he shall prove me perverse.
+
+**In the Same Chapter.** I feared all my works, knowing that thou wouldst not spare the offender.
+
+**In the Same Chapter.** If I be washed as with waters of snow, and my hands shine never so clean, yet shalt thou plunge me in filth, and mine own garments shall abhor me.[^xiv-scripture-job9]
+
+**Job 13.** Nevertheless I will argue my ways in his sight, and he shall be my Saviour. For no hypocrite shall come before him.
+
+**Job 15.** What is man, that he should be spotless, and that one born of a woman should appear righteous? Behold, among his saints none is unchangeable, and the heavens are not clean in his sight; how much more abominable and unprofitable is man, who drinketh iniquity like water?[^xiv-scripture-job13-15]
+
+**Ezekiel 20.** I gave them precepts that were not good, and judgments wherein they shall not live.
+
+**Psalm 6.** See the Psalm.
+
+**Psalm 13.** They are corrupt and become abominable in their pursuits; there is none that doeth good, there is not even one.
+
+The Lord looked down from heaven upon the children of men, to see whether there were any that understood or sought God.
+
+They are all gone aside; together they are become unprofitable. There is none that doeth good, there is not even one.[^xiv-scripture-ps13]
+
+**Psalm 31.** Blessed are they whose iniquities are forgiven, and whose sins are covered.
+
+Blessed is the man unto whom the Lord hath not imputed sin.
+
+I made my offence known unto thee, and mine unrighteousness have I not hidden.
+
+I said: I will confess against myself mine unrighteousness unto the Lord; and thou hast forgiven the ungodliness of my sin.
+
+For this shall every saint pray unto thee in a seasonable time.[^xiv-scripture-ps31]
+
+**Psalm 32.** See the Psalm.
+
+**Psalm 33.** See the Psalm.
+
+**Psalm 50.** Behold, I was conceived in iniquities, and in sins did my mother conceive me.
+
+**Psalm 142.** Enter not into judgment with thy servant, for in thy sight shall no living man be justified.[^xiv-scripture-ps50-142]
+
+<!-- RESUME: PA130-IA1 top, LocusXIV Scripture catena Psalm129. Outline7 complete; first38 labelled Scripture entries (3 reference-only pointers) translated; earlier Basil gap unresolved. -->
 
 
 
@@ -11722,3 +11916,55 @@ Therefore, as long as I shall be, I shall remember those labours which he endure
 [^xiii-q7-gregory]: The enlarged scan and crop show *tum quoque propter vitia haec patitur Deus, factus homo, medicataque caro, ut deponatur, quo nos illius medicitate ditescere possemus*. The middle construction is defective; the final *medicitate* is not securely interpretable and is marked as uncertain rather than translated conjecturally. The apparent poverty/enrichment parallel needs independent Greek/Latin collation. No confident reconstructed text is asserted. The title gives no oration number.
 
 [^xiii-q7-bernard]: The heading again prints Pentecost. The passage is independently attested in Bernard’s sermon for Wednesday in Holy Week: https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Tempore._In_Feria_IV_Hebdomadae_Sanctae%2C_MLT.pdf . Exact section numbering remains open. The source's *consideravit*, “considered,” is retained, as are its successive reversal of hands and interwoven biblical clauses. The allusions include Genesis 2:15; Psalms 69:1–2, 25:18, 88:15, 69:29, and 74:12; Lamentations 1:12; Isaiah 53:3–4; and Hebrews 4:15. The Latin wording is not silently replaced by KJV where the forms differ. The paired active/passive expressions describe action attended by suffering and suffering that accomplishes salvation. Question VII is complete: twelve extracts and twelve marginal notes.
+
+[^xiii-q8-cyprian-circumcision]: *Fomes* is rendered “tinder,” preserving the image of hidden fuel breaking out. The source's historical Cyprian attribution and sermon title are retained; exact independent attribution and passage collation remain open.
+
+[^xiii-q8-cyprian-fasting]: Both original and personal offences and both ignorance and insufficiency are retained. The concluding *soliditatem* means firmness or stability; it has not been expanded into a doctrine absent from the excerpt. Exact independent collation of this historically attributed Cyprian sermon remains open.
+
+[^xiii-q8-ambrose]: Located in Ambrosiaster's commentary on Romans 7:18, historically attributed to Ambrose: https://la.wikisource.org/wiki/Commentaria_in_Epistolam_ad_Romanos_(Ambrosiaster) . The opening is Romans 7:18. The source's distinctions between substance, transgression, bodily corruption, and the devil's suggestions are retained. The sequence *ut possit dissolui ipsa peccati corruptio* needs punctuation to distinguish the body's dissolution from the continuing corruption; the English supplies that syntactic division rather than asserting that the corruption is dissolved.
+
+[^xiii-q8-merits4]: Located in Augustine, *On the Merits and Forgiveness of Sins* II.4.4, https://www.augustinus.it/latino/castigo_perdono/castigo_perdono_2_libro.htm . The distinct claims about baptized infants, those dying before the contest, and unbaptized infants are all retained. The marginal note is likewise complete.
+
+[^xiii-q8-evil]: Located in *On the Merits and Forgiveness of Sins* II.4.4. Musculus ends the extract at the voluntary fall; the longer continuation of the independent text has not been inserted.
+
+[^xiii-q8-renewal]: Located in *On the Merits and Forgiveness of Sins*, II.7.9, in the renewal discussion. The historical Chapter 7 agrees. The compiler's stopping point after remission of all sins is preserved.
+
+[^xiii-q8-marriage25]: Located in *On Marriage and Concupiscence* I.25.28, https://www.augustinus.it/latino/nozze_concupiscenza/nozze_concupiscenza_1_libro.htm . Musculus omits the intervening clause asking how concupiscence can exist in a baptized parent without being sin; the resulting joined question is retained without supplying the omitted words. The heading on PA129 says “On the Law,” although Original Sin continues to the foot of the page.
+
+[^xiii-q8-tyrant]: The attribution and title are historical. The “actual concupiscences” clause and the repeated relative clauses are in Musculus's text and are retained. Exact independent location and whether the extract joins different Augustinian passages remain open.
+
+[^xiii-q8-conflict]: The sentence is independently transmitted under this title in Peter Lombard, *Sentences* II, distinction 30, chapter 9: https://reader.lombardpress.org/text/lombardsententia/pl-l2d30c9 . This establishes an intermediary parallel, not the exact Augustinian sermon number, which remains unresolved. Both assertions that concupiscence cannot be ended are retained.
+
+[^xiii-q8-yoke]: The historical Augustine heading refers to material transmitted in the anonymous *Hypomnesticon*. The quotations are Wisdom 9:15 and Matthew 11:28. The source's “refresh” and the distinction between just judgment and mercy not owed are preserved. Located in *Hypomnesticon* V.3.5, https://la.wikisource.org/wiki/Hypomnesticon . Musculus prints *vitio ex ipso orti* against *vitium ex ipso ortu*, and *vitae*, “life,” against *jugi*, “yoke.” Both printed readings are retained. The independent text also has *aratri corruptione*, “corruption of the plough.”
+
+[^xiii-q8-necessity]: This repeats material already translated in Locus XI and is preserved again in full. Psalm 25:17 (Latin numbering 24:17) and John 8:36 underlie the two quotations. The print has *cum peccato*, “with sin”; this is not silently converted to “without sin.” The passage is independently located in Augustine, *On the Perfection of Human Righteousness* 4.9, https://www.augustinus.it/latino/perfezione_giustizia/perfezione_giustizia_libro.htm ; the printed Ibidem continues the preceding Against the Pelagians heading and is not a precise independent title.
+
+[^xiii-q8-freedom]: This completes the source's contrast between penal necessity after the fall and a voluntary, happy necessity in perfected freedom. Located in Augustine, *On the Perfection of Human Righteousness* 4.9, following the preceding extract with an intervening omission by Musculus. The historical *Against the Pelagians* heading is retained. Question VIII is complete: twelve extracts and twelve marginal notes. Locus XIII has eight outline questions, twenty-five Scripture labels (three reference-only pointers), and seventy-six extracts with seventy-five marginal notes.
+
+[^xiv-scripture-gardens]: These five separate labelled entries refer to Genesis 2:16 and 3:8, 8, 10, 24. Musculus prints plural *hortorum/hortis*, “gardens,” rather than KJV's singular “garden”; the plural and all five explicit “etc.” stopping points are retained. The final entry describes a flashing blade rather than supplying the KJV continuation about turning every way.
+
+[^xiv-scripture-cain]: Genesis 4:7, 9, 10, 13. In verse 7 the source's *feres* leaves the object of receiving unstated; KJV has “shalt thou not be accepted?” In verse 13 the source explicitly speaks of iniquity and deserving pardon, against KJV's “punishment … greater than I can bear.” These consequential differences are retained.
+
+[^xiv-scripture-exodus15]: Exodus 15:26. The printed participles *obediens … custodiensque* make the conditional construction awkward; their sense is retained without dropping either obedience or the keeping of all precepts. The source omits the verse's final healing declaration, which has not been supplied.
+
+[^xiv-scripture-exodus34]: Exodus 19:5–6, 20:1–3, and 34:29. “Peculiar possession,” “priestly kingdom,” and “strange gods” follow the printed Latin. The last entry expressly describes rays from the skin of Moses's face; it has not been rendered as horns. The abbreviated beginning of the Decalogue is not expanded.
+
+[^xiv-scripture-deut11]: Leviticus 26:3–4 and Deuteronomy 11:18. The source's trees “filled with fruits” is retained alongside the earth's produce. Deuteronomy stops at the hand, omitting the subsequent frontlets clause; the next source page continues with a separately labelled entry from the same chapter.
+
+[^xiv-scripture-deut-errors]: The opening continues Deuteronomy 11:13–14. The next two labels are printed 26 and 19, but the passages correspond respectively to Deuteronomy 27:26 and 9:4–5. The historical labels are retained. In the latter Musculus speaks of nations already destroyed and of their destruction at Israel's coming; these verbal forms are preserved rather than replaced by KJV's future expulsion language.
+
+[^xiv-scripture-kings19]: 1 Kings 19:11–12. Musculus ends with an explicit “etc.” after the quiet whisper; no subsequent episode is supplied. His future “shall pass by” and repeated negations are retained. “Shaking” renders *commotio*, which corresponds here to the earthquake in KJV.
+
+[^xiv-scripture-prophets]: Isaiah 59:6, 64:6, and Hosea 13:9. The source's menstrual-cloth image is explicit. Hosea is a compressed nominal phrase, “Thy destruction, O Israel,” followed by “only in me is thy help”; the KJV's supplied reflexive “thou hast destroyed thyself” is not inserted.
+
+[^xiv-scripture-esdras8]: 4 Esdras 8:35–36 corresponds to 2 Esdras 8:35–36 in English Apocrypha numbering. The Latin's *confitentibus*, “those who confess,” and *substantiam bonorum operum*, “substance of good works,” are retained. The source's “goodness” is not silently changed to “glory.” Exact independent Latin witness collation remains open.
+
+[^xiv-scripture-job9]: Job 9:2–3, 15, 20, 28, 30–31, in five separate labelled extracts. The printed Latin often differs from KJV: “anything righteous,” “all my works,” and “spare the offender” are retained. The snow-water and clothing passage repeats earlier material without being suppressed.
+
+[^xiv-scripture-job13-15]: Job 13:15–16 and 15:14–16. The first begins with the second clause of 13:15, not its preceding statement about being slain; it is not expanded. The second says that none among the saints is unchangeable, whereas KJV speaks of God's putting no trust in his saints. Musculus's wording is retained.
+
+[^xiv-scripture-ps13]: Ezekiel 20:25 and Psalm 13:1–3 (KJV Psalm 14). The Psalm's *in studiis suis* is rendered “in their pursuits”; *inutiles*, “unprofitable,” is retained rather than KJV's “filthy.” The Psalm 6 reference is a direction to read the Psalm, not an instruction for the translator to insert its full text.
+
+[^xiv-scripture-ps31]: Psalm 31:1–2, 5–6 in Latin numbering, corresponding to KJV Psalm 32. All five source paragraphs are retained under one label. The first uses the plural “they,” and “ungodliness of my sin” follows the printed Latin; the source does not quote the whole Psalm.
+
+[^xiv-scripture-ps50-142]: The two reference-only entries designate Psalms 32 and 33 (KJV 33 and 34). Psalm 50:5 (KJV 51:5) twice uses conception and plural iniquities/sins; it is not normalized to KJV “shapen.” Psalm 142:2 corresponds to KJV 143:2. The bottom catchword Psalm 129 belongs to the following page and has not been counted as another quotation here.

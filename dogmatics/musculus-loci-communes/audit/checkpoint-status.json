@@ -1,7 +1,7 @@
 {
-  "master_sha256": "434ea9b0c4d3403ed8f69a6e45c31180c427f30f38dc37da9233631bbfa11217",
-  "word_count_including_notes_and_anchors": 211798,
-  "footnote_definitions": 1093,
+  "master_sha256": "2ebee9aca7200ee072f09910c35ecf16c0cc051dc7891dc34ed4447d259604d4",
+  "word_count_including_notes_and_anchors": 215482,
+  "footnote_definitions": 1119,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA128-IA1 top, LocusXIII QuestionVIII. QVII complete12 extracts12 margins; earlier Basil gap unresolved."
+    "PA130-IA1 top, LocusXIV Scripture catena Psalm129. Outline7 complete; first38 labelled Scripture entries (3 reference-only pointers) translated; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

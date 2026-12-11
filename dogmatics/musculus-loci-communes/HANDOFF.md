@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **6be9da9**, 2026-12-11; accumulated T150–T153 pushed together. Remote master verified as 6be9da94df78f70b1fbf93b8a4e59f46be66d5dd.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XII translated; XIII outline and Scripture catena, Questions I–VII complete. QVI6/6,QVII12/12;T152–T153 add14 extracts14 margins.
-- **Exact next untranslated point: PA128-IA1 top, LocusXIII QuestionVIII.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIII translated; XIII76 extracts75 margins. XIV Law outline7 and first38 Scripture labels (3 reference-only pointers) translated through PA130.
+- **Exact next untranslated point: PA130-IA1 top, LocusXIV Scripture catena, Psalm129.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -542,3 +542,11 @@ T152–T153 added14 full extracts14 marginal notes, completing XIII QVI6/6 and Q
 ### Bulk-push verification — T150–T153
 
 Pushed 5ce095b and6be9da9 together;remote master verified as6be9da94df78f70b1fbf93b8a4e59f46be66d5dd. Earlier local-only descriptions are historical. This verification note remains local for the next bulk batch.
+
+### T154–T155 — 2026-12-11
+
+T154–T155 completed XIII OriginalSin: QVIII12 extracts12 margins;whole locus76 extracts75 margins, outline8, Scripture25 labels3 reference-only pointers. Began XIV Law: outline7 and first15 Scripture labels, through Deuteronomy11:18. Enlarged PA128-IA1–PA129-IA1 scans/OCR compared. CitationsP223–224 locate AmbrosiasterRomans7:18,MeritsII4.4/7.9,MarriageI25.28,HypomnesticonV3.5 and Perfection4.9;remaining Cyprian and shortsermon locations disclosed. KJV compared;source variants and stopping points retained. Resume PA130 top Scripture Ibidem (Deuteronomy11). Coverage268/554 source identifiers (48.4%);286 remain, plus earlier Basil gap. Not word-weighted or physical-page completion. T154–T155 local for next bulk push;latest verified remote6be9da9. No finishedPDF/DOCX.
+
+### T156 — 2026-12-11
+
+T156 continued23 Scripture labels including3 reference-only pointers, through PA130 end. XIV now38 Scripture labels and7 outline questions. Enlarged scan/OCR compared;KJV compared;incorrect Deuteronomy labels preserved with corrected locations in notes. Resume PA130-IA1 top Psalm129. Coverage269/554 source identifiers (48.6%);285 remain plus earlier Basil gap. T154–T156 local for next bulk push;latest verified remote6be9da9. No final-edition completion claim.
