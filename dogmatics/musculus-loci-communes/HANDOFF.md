@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **6c48cb4**, 2026-12-11; git push confirmed remote master advanced from a21f780 to6c48cb4.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XV translated; XVI outline7, Scripture collection43labels/12pointers complete;QI first8extracts8margins.
-- **Exact next untranslated point: PA163 top, LocusXVI QuestionI.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XV translated; XVI outline7, Scripture43labels/12pointers complete;QI first16extracts16margins.
+- **Exact next untranslated point: PA163-IA1 top, LocusXVI QuestionI, Cyril.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -660,3 +660,7 @@ Twenty-nine Scripture labels added, including eleven reference-only pointers;XVI
 ## T203 — 2026-12-11
 
 Ten Scripture entries complete collection43labels/12pointers;QI first8extracts8margins translated throughPA162-IA1. Timothy erroneous1label retained and corrected in note;Irenaeus inceram and Hilary negative construction explicitly flagged. Coverage334/554 identifiers (60.3%;220remaining). ResumePA163top. Earlier695page preview unchanged.
+
+## T204 — 2026-12-11
+
+Cyprian cross-page continuation completed, plus eight extracts and eight margins;QI16/16. EnlargedPA163 and rawOCR compared. PriorT203 Cyprian extract was incomplete at page boundary;this tranche completes it. ToPompey parallel located;printed crescentibus flagged;Titus1 attributed toChrysostom in comparison while printedCyprian retained. Coverage335/554 identifiers (60.5%;219remaining). ResumePA163-IA1. Earlier695page preview unchanged.

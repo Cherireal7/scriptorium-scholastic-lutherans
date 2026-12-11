@@ -12447,7 +12447,59 @@ Therefore one must speak of God in no other way than as he himself has spoken co
 
 But for religious and simple minds there is a short way both to lay aside error and to find and draw forth the truth. For if we return to the head and origin of the divine tradition, human error ceases; and when the meaning of the heavenly sacraments has been understood, whatever lay hidden and obscure beneath the darkness and cloud of gloom is opened by the light of truth.[^xvi-q1-cyprian]
 
-<!-- RESUME: PA163 top, LocusXVI QuestionI next. XVI Scripture complete43 labels/12 reference-only;QI first8 extracts8 margins. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA163 -->
+
+If a water channel which previously flowed abundantly and freely suddenly fails, do we not go to the fountain, so that the reason for the failure may be known there? Has it dried up at the source while the springs are increasing [so the printed wording], or, flowing from there intact and full, has it stopped in the middle of its course? This is what God's priests ought also to do now, keeping the divine precepts: if truth has tottered and wavered in any matter, let us return to the Lord's origin and to the evangelical and apostolic tradition; and let the principle of our action arise from the same place from which its order and origin arose.[^xvi-q1-cyprian-cont]
+
+### Cyprian, Letters, Book 1, Letter 8
+
+*[Marginal note: One must not depart from God's Word.]*
+
+Let no one, brethren, cause you to stray from the Lord's way. Let no one snatch you Christians away from Christ's gospel. Let no one take the Church's children out of the Church. Let those who wish to perish perish by themselves alone.[^xvi-q1-cyprian8]
+
+### In the Same Place
+
+*[Marginal note: The divine ordinance must not be violated.]*
+
+Whatever is instituted by human frenzy so that the divine ordinance is violated is adulterous, impious, and sacrilegious.[^xvi-q1-cyprian8-again]
+
+### Cyprian, Homily 1 on Titus
+
+*[Marginal note: Nothing must be added to the Word, in which all things necessary for salvation have been written.]*
+
+The gospel contains all things present and future; it has enclosed honour and piety, together with faith, in the entire proclamation of the word. For just as a herald proclaims in a theatre before everyone present, so we also preach publicly, on this principle: that we add nothing, but only those things which we have heard. For this is the excellence of a herald: truthfully to recount all things entrusted to him, not to add anything, or change it, or take it away.[^xvi-q1-titus1]
+
+### Chrysostom, On Colossians, Chapter 2, Sermon 7
+
+*[Marginal note: One must cling to the head, not to the members.]*
+
+Why, having abandoned the head, do you cling to the members? If you have fallen away from the head, you have perished—from whom is the whole body. Whoever a person may be, he cannot live unless he has life from the head, united to him.[^xvi-q1-colossians7]
+
+### Chrysostom, On Galatians, Chapter 1
+
+*[Marginal note: By overturning the smallest part of Scripture, one corrupts the whole.]*
+
+For just as, in the royal coinage, one who cuts away even a little of the stamped image makes the whole coin counterfeit, so anyone who overturns even the smallest part of the sacred faith is wholly corrupted, always proceeding from this beginning to worse things.[^xvi-q1-galatians1]
+
+### Chrysostom, In the Unfinished Work, Chapter 7
+
+*[Marginal note: Nothing must be added to God's Word or taken away from it.]*
+
+Every teacher is a servant of the law, because he can neither add anything beyond the law from his own opinion nor subtract anything according to his own understanding, but preaches only what is contained in the law. For the human mind cannot disparage what divine wisdom dictates. Thus Solomon says: “Do not add to God's words, nor take away from them.”[^xvi-q1-unfinished7]
+
+### Ambrose, Letters, Book 5, Letter 31
+
+*[Marginal note: The mysteries of heaven must be learned from God, not from man.]*
+
+Let God himself, who created it, teach me the mystery of heaven, not man, who has not known himself. Whom should I believe concerning God more than God?[^xvi-q1-ambrose31]
+
+### Augustine, On Rebuke and Grace, Chapter 1
+
+*[Marginal note: One must not withdraw from divine authority.]*
+
+We ought not to withdraw from divine authority if we wish to reach the place toward which we are striving.[^xvi-q1-rebuke1]
+
+<!-- RESUME: PA163-IA1 top, LocusXVI QuestionI Cyril next. QI first16 extracts16 margins;Cyprian cross-page continuation complete. Earlier Basil gap unresolved. -->
 
 
 
@@ -15166,4 +15218,22 @@ But for religious and simple minds there is a short way both to lay aside error 
 
 [^xvi-q1-hilary5]: PA162-IA1. Complete short extract and marginal note retained; exact independent section identification remains open.
 
-[^xvi-q1-cyprian]: PA162-IA1. Only the author's name is printed. Divine tradition and heavenly sacraments are rendered as such, without silently replacing the body's wording with the marginal reference to God's Word. Exact letter or treatise identification remains open.
+[^xvi-q1-cyprian]: PA162-IA1. Only the author's name is printed. Divine tradition and heavenly sacraments are rendered as such, without silently replacing the body's wording with the marginal reference to God's Word. The continuation and independent letter identification are recorded in the following note on PA163.
+
+[^xvi-q1-cyprian-cont]: PA163 continues the Cyprian extract begun on PA162-IA1; no new heading or marginal note intervenes. The previous image's catchword aperitur repeats the first word of this page and is translated only once, in the preceding sentence. Parallel located in Cyprian's letter To Pompey against Stephen, numbered 73 in the ANF translation: https://biblehub.com/library/cyprian/the_epistles_of_cyprian/epistle_lxxiii_to_pompey_against.htm. Musculus appears to print crescentibus venis, “with the springs increasing,” whereas the comparison describes drying springs; the anomalous printed reading is retained and flagged. Musculus also abbreviates the comparison's fuller channel-repair analogy; no omitted comparison text has been inserted into this translation of Musculus.
+
+[^xvi-q1-cyprian8]: PA163. Enlarged heading Book 1, Letter 8 retained. Entire extract and margin preserved; correspondence with modern letter numbering remains open.
+
+[^xvi-q1-cyprian8-again]: PA163. The repeated same-place label and separate marginal note are retained. Exact independent location remains open.
+
+[^xvi-q1-titus1]: PA163. Musculus explicitly prints CYPRIAN. HOME. 1. AD TITVM. The herald analogy and surrounding argument correspond to Chrysostom, Homily 1 on Titus: https://www.newadvent.org/fathers/23081.htm. The apparent attribution error is disclosed rather than silently corrected in the heading. The opening Latin sentence, including honorem, pietatem, fidem and omni praedicatione verbi, is retained despite its awkward construction; a complete Latin variant collation remains open.
+
+[^xvi-q1-colossians7]: PA163. Colossians 2:19 underlies the head-and-body wording. The source's compressed phrase “from whom is the whole body” is retained, without importing the rest of the biblical verse. Historical sermon number retained; exact independent collation remains open.
+
+[^xvi-q1-galatians1]: PA163. The body speaks of sacred faith, while the margin speaks of Scripture; both are retained distinctly. The coin analogy is complete. Exact independent paragraph collation remains open.
+
+[^xvi-q1-unfinished7]: PA163. Historical Chrysostom attribution retained; the Opus imperfectum tradition is not certified as authentic Chrysostom. The quoted warning combines the addition prohibition associated with Proverbs 30:6 and a subtraction prohibition comparable to Deuteronomy 4:2 or 12:32. It is not a verbatim quotation of Proverbs 30:6 alone. The source ascribes it to Solomon; that attribution is retained and this discrepancy disclosed.
+
+[^xvi-q1-ambrose31]: PA163. Historical Book 5, Letter 31 retained. The complete short extract has been checked against the enlarged scan; modern letter numbering and independent textual collation remain open.
+
+[^xvi-q1-rebuke1]: PA163. Historical Chapter 1 retained. The bottom Cyril. is a catchword for the following author's heading, not an omitted extract on this page. Exact independent paragraph collation remains open.

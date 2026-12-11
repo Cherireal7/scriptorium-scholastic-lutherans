@@ -78,3 +78,5 @@ T201: LocusXV complete;XVI outline7 and Scripture4labels/1pointer. ResumePA161-I
 T202: XVI Scripture33labels/12reference-only pointers. ResumeRomans1 PA161-IA1bottom. SeeP272.
 
 T203: XVI Scripture43/12complete;QI8/8. ResumePA163. SeeP273;Irenaeus and Hilary readings need independent collation.
+
+T204: Cyprian continuation completed;QI16/16. ResumePA163-IA1 Cyril. SeeP274.
