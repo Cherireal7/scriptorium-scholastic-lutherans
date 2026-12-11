@@ -12113,7 +12113,195 @@ Others, when the hope of practising repentance is set before them, think that li
 
 Those who think that repentance should be practised repeatedly are rightly reproved, because they grow wanton in Christ. For if they truly practised repentance, they would not think that it should afterward be repeated. For just as there is one baptism, so there is one repentance—which, however, is practised publicly. For we ought to repent of daily sin; but this repentance concerns lighter offences, that one graver offences.[^xv-q12-ambrose-public]
 
-<!-- RESUME: PA159 bottom, LocusXV QuestionXII AmbroseOnCanticlesSermon3 next;continuesPA159-IA1. QXI complete24/24;QXII first7/7. Earlier Basil gap unresolved. -->
+### Ambrose, On the Song of Songs, Sermon 3
+
+*[Marginal note: Let those who truly repent beware lest they relapse into former sins.]*
+
+If Jesus says to me, “Your sins are forgiven you,” unless I cease sinning, what will it profit? I have taken off my tunic: if I put it on again, how much have I advanced? If I again defile my feet, which I had washed, will having washed them avail anything? Foul with every kind of vice, I have long lain in the mire of the dregs; but without doubt it will be worse for one who falls back than for one who
+
+<!-- source: BNBBAAAAcAAJ, PA159-IA1 -->
+
+lies there. Finally, I remember that he who saved me himself said to me: “Behold, you have been made well; go, sin no more, lest something worse happen to you.” But he who gave the will to repent must also add the strength to restrain oneself, lest I repeat things to be repented of and make my last state worse than the first. For woe to me, even though I repent, if he immediately withdraws his hand, without whom I can do nothing.[^xv-q12-canticles3]
+
+### Augustine, On John, Tractate 33
+
+*[Marginal note: Men are endangered in two ways, by hoping and by despairing, and how this happens.]*
+
+Therefore men are endangered by both, both by hoping and by despairing: by contrary things, by contrary affections. Who is deceived by hoping? He who says: “God is good; God is merciful. I shall do what pleases me, whatever I like. Let me loosen the reins of my desires; let me fulfil the desires of my soul.” Why this? Because God is merciful, God is good, God is gentle. These are endangered by hope. By despair, however, are endangered those who, when they have fallen into grave sins, think that they can no longer be forgiven when they repent, and, determining that they are undoubtedly destined for damnation, say within themselves: “We are now to be damned; why should we not do what we wish?”[^xv-q12-john33]
+
+### Augustine, Book of Soliloquies
+
+*[Marginal note: What repentance is vain.]*
+
+Vain is the repentance which subsequent guilt defiles. Lamentations profit nothing if sins are repeated; it avails nothing to ask pardon for evils and to repeat evils anew.[^xv-q12-soliloquies]
+
+### In the Same Place, Chapter 9
+
+*[Marginal note: Those who do not truly repent.]*
+
+There are many who repent of having sinned, but not entirely, reserving for themselves certain things in which they may delight.[^xv-q12-soliloquies9]
+
+### Augustine, Questions on the Testament, Chapter 126
+
+*[Marginal note: Knowledge profits the impenitent nothing.]*
+
+What does knowledge profit if the former manner of life remains? For by this a person is seen to have known God: if he changes his life and corrects his conduct.[^xv-q12-questions126]
+
+### In the Same Place
+
+*[Marginal note: The first care is to avoid sin; the second, to grieve over sin.]*
+
+Because someone professes himself to be a Christian, he ought to strive not to sin and to arm himself against vices. And because it is impossible always to conquer, if he has been righteous, he ought in turn to grieve that he is conquered, because he who grieves that he has been conquered restores himself. Therefore he who resists has grounds on which to excuse himself if he has been conquered. For he shows that he had the desire to conquer, but was altogether unable to prevail.[^xv-q12-questions126-again]
+
+### Gregory
+
+*[Marginal note: It is not enough to lament committed offences unless they are abandoned.]*
+
+He who laments what he has committed, yet does not abandon it, subjects himself to a heavier punishment.[^xv-q12-gregory]
+
+### Bernard, Sermon 1 on the Conversion of Paul
+
+*[Marginal note: One must beware lest anyone sin knowingly.]*
+
+“Who are you?” he says. For he was persecuting one whom he did not know, and therefore obtained mercy, because he did this ignorantly in unbelief. Learn from this, brethren, that God, the righteous judge, considers not only what is done, but also with what disposition it is done; and henceforth beware lest anyone think it a small matter to commit knowingly even very small offences.
+
+<!-- source: BNBBAAAAcAAJ, PA160 -->
+
+Let no one say in his heart: “These are light matters; I do not care to correct them. It is no great thing if I remain in these venial and very small sins.” For this, most beloved, is impenitence; this is blasphemy against the Holy Spirit, unforgivable blasphemy.[^xv-q12-paul1]
+
+### Bernard, On the Psalm “He Who Dwells,” etc., Sermon 1
+
+*[Marginal note: Some hope in vain for mercy in the Lord.]*
+
+There are others, however, who indeed hope in the Lord, but in vain, because they so flatter themselves concerning his mercy that they do not amend their sins. That hope of all such people is vain, and it puts them to shame, because love is lacking. Against these the prophet says: “Accursed is he who sins in hope.”[^xv-q12-bernard-psalm1]
+
+### Fulgentius, On Repentance, Letter 7
+
+*[Marginal note: One must not sin under the hope of pardon.]*
+
+*[Marginal note: One must cease from sins, and must not despair that what we have done can be forgiven us.]*
+
+The devil holds very many in sins under the single hope of pardon, and compels those whom he vainly persuades to rejoice in God's goodness not to fear God's justice. Such people say, according to the apostle's rebuke: “Let us do evil, that good may come,” whose condemnation is just. By these indications we clearly recognize that a person repents in vain if, while repentance is practised, pardon is despaired of, and that pardon is hoped for in vain without repentance for sins. And therefore no one ought to sin securely under the hope of remission, nor, considering the multitude of his sins, remain bound by the chain of despair. For Holy Scripture exhorts us now to cease sinning, lest we despair that what we have done is to be forgiven us. For it says: “Son, have you sinned? Do not add to it again, but also pray concerning past things, that they may be forgiven you.” Holy Scripture warns and shows both things: that we ought neither to remain in sin nor to doubt the remission of any iniquity.[^xv-q12-fulgentius7]
+
+## Question XIII. Can Anyone Truly Practise Repentance by His Own Strength, without God's Help and Prevenient Mercy, So That Sins Are Therefore Forgiven Not through the Work and Worthiness of Repentance, but through God's Grace and Mercy Alone?
+
+### Answer
+
+### Chrysostom, To the People of Antioch, Homily 50
+
+*[Marginal note: Repentance does not wash away sins, but God's mercy does.]*
+
+“I have spent my whole life in sins; and if I repent, shall I be saved?” Most certainly. How is this established? From the Lord's clemency. Do not trust in your repentance, for your repentance cannot blot out such great sins. If repentance stood alone, you would rightly fear; but since God's mercy is mingled with repentance, be confident, because it overcomes your wickedness. For God is exceedingly merciful, and so clement that he did not spare even his Son, in order to redeem ungrateful servants.[^xv-q13-antioch50]
+
+### Chrysostom, On Repentance, Homily 3
+
+“Is it possible,” he says, “for one who repents to be saved?” But you will say: “It is, most certainly.”
+
+<!-- source: BNBBAAAAcAAJ, PA160-IA1 -->
+
+*[Marginal note: Repentance does not wash away sins, but God's clemency joined to it does.]*
+
+“I have spent my entire life in sins; and if I repent, do you think I shall be saved?” Most certainly. “How shall I be assured of this?” By the Lord's surpassing excellence and loving-kindness, not now by confidence in yourself. For your repentance alone will not be able to wash away so much filth. If repentance alone remains, you will rightly fear; but because God's clemency and God's loving-kindness are joined to repentance [the print also has “of God” here], trust. For God's clemency and loving-kindness admit no measure, nor can his goodness be expressed in a word.[^xv-q13-chrysostom3]
+
+### Jerome, On Jeremiah, Chapter 31
+
+*[Marginal note: No one practises repentance unless first aided by God.]*
+
+See how great is God's help and how frail the human condition, so that we are altogether unable to accomplish even this very thing, that we practise repentance, unless the Lord has first turned us.[^xv-q13-jeremiah31]
+
+### Ambrose, On 2 Corinthians 12
+
+*[Marginal note: God alone forgives sins.]*
+
+But to forgive sins and to give the Holy Spirit belongs to God alone. If, therefore, God has given the effect of salvation, man has no glory in this matter.[^xv-q13-corinthians12]
+
+### In the Same Place
+
+*[Marginal note: God's Word forgives sins.]*
+
+God's Word forgives sins; the priest is a judge. The priest indeed performs his office, but exercises no right of power.[^xv-q13-word]
+
+### In the Same Place
+
+*[Marginal note: Christ alone forgives sins.]*
+
+He alone forgives sins who alone died for our sins.[^xv-q13-christ]
+
+### Augustine, On True and False Repentance, Chapter 2
+
+*[Marginal note: Faith is the foundation of repentance.]*
+
+If faith is the foundation of repentance, apart from which there is nothing good, repentance is to be sought, which is known to be founded on faith. For a good tree cannot bear bad fruits. Therefore repentance which does not proceed from faith is not useful.[^xv-q13-truefalse2]
+
+### Augustine, On Faith to Peter, Chapter 31
+
+*[Marginal note: No one can practise repentance without God's illumination.]*
+
+Hold most firmly and in no way doubt that no human being here can practise repentance unless God has illuminated him and turned him by his freely bestowed compassion.[^xv-q13-peter31]
+
+### Augustine, On Psalm 50
+
+*[Marginal note: Those who repent have the gift of the Holy Spirit.]*
+
+He who confesses and repents already has the gift of the Holy Spirit, because confession of sin and compunction cannot exist in a man from himself. For when anyone is angry with himself and displeased with himself, he is not without the gift of the Holy Spirit.[^xv-q13-psalm50]
+
+<!-- source: BNBBAAAAcAAJ, PA161 -->
+
+# XVI. On Holy Scripture
+
+## Outline of the Locus
+
+### I
+
+One must not depart from God's Word.
+
+Nothing must be added to God's Word.
+
+God and divine matters must be discussed only by divine utterance.
+
+### II
+
+The reason for God's works must not be demanded and sought out.
+
+Things not revealed in the Word must not be investigated with curiosity.
+
+It is better to be ignorant of certain things than to err by seeking them.
+
+### III
+
+All things necessary for salvation have been handed down in the apostolic writings.
+
+Therefore every new doctrine, and every doctrine dissenting from the apostolic writings, must be condemned.
+
+### IIII
+
+Who is the best reader and interpreter of Scripture, and where the understanding of Scripture must be sought.
+
+### V
+
+How interpreters of Scripture are to be read, and in what other writings differ from the sacred writings.
+
+### VI
+
+What the distinctive character and authority of Holy Scripture are.
+
+What its force, efficacy, and power are.
+
+### VII
+
+Holy Scripture becomes clearer and shines forth more through the attacks of heretics, etc.
+
+## The Word; Holy Scripture
+
+**Leviticus 10.** And the sons of Aaron, Nadab and Abihu, each taking his censer and putting fire in it, placed incense upon it, and brought before the Lord strange fire, concerning which the Lord had commanded them nothing. And fire went out from the face of the Lord and devoured them, and they died before the Lord.[^xvi-scripture-lev10]
+
+**Numbers 14.** And Moses said thus: “Why do you transgress the Lord's word? It will not turn out well. Do not go up, for the Lord is not in your midst,” etc. More there.[^xvi-scripture-num14]
+
+**Numbers 16.** See the chapter.[^xvi-scripture-num16]
+
+**Deuteronomy 12.** Whatever I command you, observe it, that you may do it. You shall add nothing to it and take nothing away.[^xvi-scripture-deut12]
+
+<!-- RESUME: PA161-IA1 top, LocusXVI Scripture collection Deuteronomy13 next. LocusXV complete;XVI outline7 and first4 Scripture labels (1 reference-only). Earlier Basil gap unresolved. -->
 
 
 
@@ -14715,3 +14903,49 @@ Those who think that repentance should be practised repeatedly are rightly repro
 [^xv-q12-ambrose-remedy]: PA159. Historical heading Book 1, Chapter 9 retained. The wound-and-medicine analogy and final warning about time are complete. Correspondence with an independent edition of Ambrose's On Repentance remains to be collated; the printed book/chapter designation is not certified.
 
 [^xv-q12-ambrose-public]: PA159. The source expressly limits “one repentance” to that practised publicly, then distinguishes daily repentance for lighter offences. That qualification and the distinction are retained in full. Independent location and textual collation remain open.
+
+[^xv-q12-canticles3]: PA159–PA159-IA1. The heading explicitly attributes the passage to Ambrose, On the Song of Songs, Sermon 3; that historical attribution is retained but is not independently verified. Song of Songs 5:3 supplies the tunic and feet; compare John 5:14, John 15:5, and Matthew 12:45. The introductory remission formula also occurs in the Gospels. The source's first-person transition and entire cross-page continuation are retained. No independent patristic location has yet been established.
+
+[^xv-q12-john33]: PA159-IA1. Parallel located in Augustine, Tractate on John 33, in https://www.ccel.org/ccel/s/schaff/npnf107/cache/npnf107.pdf. Unlike the defective earlier extract discussed above, this printed passage includes the negative non in non posse ignosci. Both contrary dangers and their complete quoted reasoning are retained. Translation follows Musculus's Latin, not the comparison translation.
+
+[^xv-q12-soliloquies]: PA159-IA1. Historical devotional Soliloquies attribution retained, without certifying authorship by Augustine or identification with his authentic early work. No chapter number is supplied for this extract; exact independent identification remains open.
+
+[^xv-q12-soliloquies9]: PA159-IA1. Printed Chapter 9 retained. Same historical attribution limitation as the preceding extract; exact independent identification remains open.
+
+[^xv-q12-questions126]: PA159-IA1. Enlarged heading Q. TEST. CAP. 126, not the OCR's 116. Historical Augustinian heading retained; the Questions on the Old and New Testaments tradition is associated with Ambrosiaster, and this heading does not certify Augustinian authorship. Exact independent paragraph collation remains open.
+
+[^xv-q12-questions126-again]: PA159-IA1. Printed si iustus fuit, “if he has been righteous,” is retained despite the awkward syntax; no conjectural alteration has been introduced. Entire argument retained, including the claim about grounds for excuse. Independent collation remains open.
+
+[^xv-q12-gregory]: PA159-IA1. The source supplies only the name Gregory. No work or section has been invented; exact identification remains open.
+
+[^xv-q12-paul1]: PA159-IA1–PA160. Acts 9:5 and 1 Timothy 1:13; compare Matthew 12:31–32 for the concluding description. Both paragraphs belong to the same extract across the page boundary. The final doctrinal assertion is retained in full. Exact independent sermon collation remains open.
+
+[^xv-q12-bernard-psalm1]: PA160. Historical Sermon 1 on Psalm 90/91 retained. “Accursed is he who sins in hope” is explicitly presented as a prophetic quotation in the source, but its exact biblical basis is unresolved; it must not be silently assigned a verse or treated as a verified biblical quotation.
+
+[^xv-q12-fulgentius7]: PA160. Romans 3:8 and Sirach 21:1. The source contains two distinct marginal notes; both are retained. Historical Letter 7 designation retained. The Fulgentius letter tradition was independently located earlier, but this extract's precise subsection and full Latin collation remain open. The source's ne desperemus is rendered “lest we despair,” retaining its connection with the exhortation to cease sinning.
+
+[^xv-q13-antioch50]: PA160. Enlarged heading Homily 50. Compare Romans 8:32. The distinction between repentance by itself and God's mercy accompanying it is explicit and fully retained. Exact correspondence to modern Chrysostom sermon numbering remains open.
+
+[^xv-q13-chrysostom3]: PA160–PA160-IA1. The initial exchange appears at the bottom of PA160 and is retained before the continued argument. The enlarged continuation prints quoniam poenitentiae Dei, clementia Deique pietas iuncta est. The extra Dei after poenitentiae produces an awkward construction: the translation makes the intended connection intelligible but explicitly records the extra printed words rather than silently suppressing them. The passage repeats the preceding extract in different wording; it has not been omitted as a duplicate. Independent Latin collation and exact modern sermon identification remain open.
+
+[^xv-q13-jeremiah31]: PA160-IA1. The heading reads HIEREM. CAP. 31, Jeremiah, not Hebrews. Compare Jeremiah 31:18–19. The complete short extract and margin have been checked against the enlarged scan; independent paragraph collation remains open.
+
+[^xv-q13-corinthians12]: PA160-IA1. The enlarged heading reads 2. CHORIN. 12. Historical Ambrose attribution retained; the Pauline commentary tradition transmitted under Ambrose includes Ambrosiaster. This heading is not certification of authorship or of the precise modern location. Exact independent collation remains open.
+
+[^xv-q13-word]: PA160-IA1. The source explicitly prints sacerdos est iudex, retained as “the priest is a judge.” The formula is independently present in the canon-law transmission: https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6029936_001/pages/ldpd_6029936_001_00000643.html. This corroborates the transmitted formula, not Musculus's inherited “same place” attribution to 2 Corinthians 12; the latter remains unresolved. No qualification has been added to the body's statement about power.
+
+[^xv-q13-christ]: PA160-IA1. The historical “same place” heading is retained; the exact source of this separate sentence remains unverified. The complete sentence and marginal note are preserved.
+
+[^xv-q13-truefalse2]: PA160-IA1. Historical Augustinian attribution retained; On True and False Repentance is not here certified as authentic Augustine. Compare Matthew 7:18. Printed utilis non est is rendered “is not useful.” Exact independent paragraph collation remains open.
+
+[^xv-q13-peter31]: PA160-IA1. This work, historically circulated under Augustine, is attributed to Fulgentius of Ruspe. A Latin parallel for the full sentence is found in the historical Augustinian collection marked Incertus: https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_De_Fide_Ad_Petrum_Sive_De_Regula_Verae_Fidei_%5BIncertus%5D%2C_MLT.pdf. Musculus's attribution and Chapter 31 are retained. The scan reads gratuita sua miseratione, not gratia sua.
+
+[^xv-q13-psalm50]: PA160-IA1. Latin Psalm 50, English Psalm 51. The full extract closes Locus XV. The bottom DE SACRA is the catchword anticipating the next locus, not an additional sentence. Exact independent paragraph collation remains open.
+
+[^xvi-scripture-lev10]: PA161. Leviticus 10:1–2. All actions in the printed extract are retained, including fire, incense, and the absence of a command. The translation follows this Latin witness rather than substituting a standard English Bible text.
+
+[^xvi-scripture-num14]: PA161. Numbers 14:41–42. The printed etc. and Plura, indicating more material there, are retained; the unquoted continuation is not silently inserted.
+
+[^xvi-scripture-num16]: PA161. Reference-only pointer in the original, retained without inventing a quotation.
+
+[^xvi-scripture-deut12]: PA161. Deuteronomy 12:32 in common English numbering, 13:1 in some traditions. The source labels the passage Deuteronomy 12. The prohibition of addition and subtraction is fully retained.

@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **a21f780**, 2026-12-11; remote master verified as a21f7805d9fa9e527d8e76e97cb97c202d5433d5.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XIV and XV QI–XI translated; XV QXII first7 extracts7 margins translated.
-- **Exact next untranslated point: PA159 bottom, LocusXV QuestionXII, Ambrose On Canticles Sermon3; continuesPA159-IA1.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XV translated; XVI outline7 and first4 Scripture labels (one reference-only pointer) translated.
+- **Exact next untranslated point: PA161-IA1 top, LocusXVI Scripture collection, Deuteronomy13.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -644,3 +644,11 @@ Nine extracts and nine marginal notes added; QXI20/20. Enlarged PA157-IA1/PA158 
 ## T199 — 2026-12-11
 
 Eleven extracts and eleven marginal notes added. QXI complete24/24;QXII first7/7. Enlarged PA158-IA1/PA159 and rawOCR compared. Bernard Latin parallel located;Basil dubitationem retained and flagged as potentially defective. Coverage326/554 fully traversed identifiers throughPA158-IA1 plus mostPA159 (58.8%;228not fully translated). ResumePA159bottom. Earlier695page preview unchanged.
+
+## T200 — 2026-12-11
+
+Eleven extracts and twelve marginal notes added. QXII complete17/18;QXIII first1/1. Enlarged PA159 bottom throughPA160 and rawOCR compared, preserving both page joins. AugustineJohn33 parallel located;Bernard alleged prophetic quotation explicitly unresolved. Coverage328/554 fully traversed identifiers throughPA159-IA1 plus mostPA160 (59.2%;226not fully translated). ResumePA160bottom. Earlier695page preview unchanged.
+
+## T201 — 2026-12-11
+
+Eight extracts and eight margins complete XV QXIII9/9 and LocusXV. XVI outline seven entries and Scripture first four labels (one reference-only) translated. Enlarged scans and raw OCR compared forPA160-IA1 andPA161;PA161 OCR is severely corrupt, so the scan governs. Fulgentius parallel and canon-law formula located;Chrysostom extra Dei explicitly flagged. Coverage331/554 identifiers throughPA161 (59.7%;223remaining). ResumePA161-IA1. Earlier695page preview unchanged.
