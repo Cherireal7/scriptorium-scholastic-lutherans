@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **b9219f3**, 2026-12-11; T158–T159 pushed together. Remote master verified asb9219f3829864e872b7687f4a94e2061c3c07aa7.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIII translated. XIV outline7 and Scripture76 labels5 pointers complete;QI16/16,QII13/13,QIII14/14,QIIII6/6 complete;QV first13 extracts13 margins translated.
-- **Exact next untranslated point: PA136 upper, LocusXIV QuestionV, Ambrose On Galatians Chapter2.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIV translated. XIV outline7, Scripture76 labels including5 pointers, QI16/16,QII13/13,QIII14/14,QIIII6/6,QV34/34,QVI10/10,QVII7/7 complete. XV outline first4 items translated.
+- **Exact next untranslated point: PA139-IA1 top, LocusXV outline continuation after itemIIII; catchword Sanctorum.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -572,3 +572,13 @@ T159 added8 full extracts8 marginal notes, completing XIV QI16/16 and beginning 
 T160–T164 added39 full extracts39 marginal notes. XIV QII complete13/13;QIII complete14/14;QIIII complete6/6;QV first13/13. Enlarged PA133–PA135-IA1 and PA136 opening compared with raw OCR;Jerome heredes confirmed by crop against comparison hebetes. Ambrose repeated sentence, Irenaeus incomplete clause, Epiphanius super coelum and other source defects preserved and flagged. Located Bernard30.5,Irenaeus3.18.7/4.2.7,Maximus millstone homily,Spirit13.22/4.6,Grace10.22,Perfection5.11,Epiphanius8.6 and JeromeGalatians2:21;other exact historical locations disclosed as open. Resume PA136 upper at Ambrose On Galatians2. Coverage280 full source identifiers plus opening of281/554 (about50.5% fully covered identifiers);274 identifiers still contain untranslated material, including current PA136. Not physical-page, word-weighted, or finished-edition completion. Earlier Basil gap and other audits remain. No finished PDF/DOCX.
 
 Prepared as one accumulated translation batch for commit and push.
+
+### Bulk-push verification — T160–T164
+
+Pushed the accumulated39-extract batch as e4e80d3. Remote master verified ase4e80d3c46ea4a0fc7ed0999302d81c1e1b4b340. Earlier local-only descriptions are historical. This verification note remains local for the next bulk batch.
+
+## T165–T170 bulk — 2026-12-11
+
+38 extracts and38 marginal notes added, completing LocusXIV; XV outline first4 items retained. Enlarged PA136–PA139 scans compared with OCR, including page joins. Important readings: secundum mortem; glorificatur versus margin iustificatur; Jacob falsely headed Augustine; Bernard de bonis amarissimis; Ambrose relegatur/notuisse versus parallel non relaxatur/nocuisse. Uncertain readings are disclosed in the master. Citation locations and remaining limits recorded in P235–P240.
+
+Coverage:287 of554 Google identifiers throughPA139 (51.8% source-sequence coverage);267 remain. This is not word-weighted completion or proof readiness. Earlier source-gap and preliminary second-comparison debt persist. No finalPDF/DOCX.

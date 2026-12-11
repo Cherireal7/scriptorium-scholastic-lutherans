@@ -1,7 +1,7 @@
 {
-  "master_sha256": "9cd8cf9ade10eaa9e90beb8caf399f0b48249f10267467c17d7820b63f9046d4",
-  "word_count_including_notes_and_anchors": 225255,
-  "footnote_definitions": 1188,
+  "master_sha256": "fa5b88c214b240d7f546c699275c7771afa6ea5ced9cd14bd7e46c699526e5bd",
+  "word_count_including_notes_and_anchors": 230936,
+  "footnote_definitions": 1226,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA136 upper, LocusXIV QuestionV Ambrose On Galatians Chapter2 next extract. QV first13 extracts13 margins translated; earlier Basil gap unresolved."
+    "PA139-IA1 top, LocusXV outline continuation after itemIIII; catchword Sanctorum. LocusXIV complete; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

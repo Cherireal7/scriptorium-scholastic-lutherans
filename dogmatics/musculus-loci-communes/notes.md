@@ -46,3 +46,5 @@ Acquire and verify remaining source images and Volume II title/colophon; map the
 Melanchthon non-Loci systematics, after Musculus: https://archive.org/details/corpusreformato03melagoog . Editor identifies Examination of Ordinands, Catechesis, Exposition and Explanation of the Nicene Creed, and doctrinal treatises. Verify the volume title, contents, and CR column ranges against the scan before translating. No Melanchthon translation started.
 
 T140: PA120 first two extracts and margins translated after interruption;QVII5/5. Resume middle of PA120 at Firmum fundamentum Dei stat. Exact independent subdivisions and first heading numeral flagged for follow-up. T134–T140 local;latest verified push936074c.
+
+T165–T170: LocusXIV complete;38 extracts38 margins added;XV outlineI–IIII translated. ResumePA139-IA1 top afterIIII. See HANDOFF andP235–P240; uncertain historical readings retained.

@@ -10291,7 +10291,283 @@ If righteousness is through the law, then Christ died in vain. Or let them at le
 
 without cause. Therefore, to the part of the syllogism which is set forth here, namely, “For if righteousness is through the law, then Christ died in vain,” we must add that which follows consequentially and cannot be denied: “But Christ did not die in vain”; and conclude: “Therefore righteousness is not through the law.”[^xiv-q5-jerome-syllogism]
 
-<!-- RESUME: PA136 upper, LocusXIV QuestionV Ambrose On Galatians Chapter2 next extract. QV first13 extracts13 margins translated; earlier Basil gap unresolved. -->
+### Ambrose, On Galatians, Chapter 2
+
+*[Marginal note: If righteousness is in the law, Christ died in vain.]*
+
+For if righteousness is through the law, then Christ died in vain. Nothing is so plain: if man could have been justified through the law, Christ ought not to have died. But because the law could not give forgiveness of sins, nor, triumphing over the [second] death, strip it of the captives whom it held on account of sin, therefore Christ died. For his death is the justification of sinners.[^xiv-q5-ambrose-gal2]
+
+### In the same work, Chapter 3
+
+*[Marginal note: If righteousness is in the law, the promise and Abraham's faith are excluded.]*
+
+If justification is through the law, the promise is excluded; and if the promise is excluded, without doubt Abraham's faith will be made void.[^xiv-q5-ambrose-gal3]
+
+### Ambrose, On Romans, Chapter 2
+
+*[Marginal note: He who believes in Christ keeps the law.]*
+
+For all salvation in the law is from Christ. Therefore he keeps the law who believes in Christ. But if he does not believe, he is a transgressor of the law, because he does not receive Christ, whom the law foretold would come for justification, which it could not itself give.[^xiv-q5-ambrose-rom2]
+
+### Ambrose, Book 9, Letter 71
+
+*[Marginal note: No one is justified by the deeds of the law.]*
+
+Therefore let no one glory in works, because no one is glorified by his own deeds; but he who is righteous has it as a gift, because after the washing he has been justified. It is faith, therefore, which delivers through the blood of Christ. For blessed is he whose sin is forgiven and to whom pardon is granted.[^xiv-q5-ambrose-letter71]
+
+### Ambrose, Book 5, Oration
+
+*[Marginal note: Faith, not the law, makes a man righteous.]*
+
+And let us, through the law of our Lord Jesus Christ, die to this law which establishes decrees of unbelief. Not the law, but faith in Christ gathered the Church. For the law is not of faith. But the righteous man lives by faith. Therefore faith, not the law, makes a man righteous, because righteousness is not through the law, but through faith in Christ. But he who rejects faith and prescribes the requirements of the law testifies that he himself is unrighteous, because the righteous man lives by faith.[^xiv-q5-ambrose-oration]
+
+### Ambrose, On Flight from the World, Chapter 7
+
+*[Marginal note: The law condemns the deed; it does not remove wickedness.]*
+
+The law condemns the deed; it does not remove wickedness.[^xiv-q5-ambrose-flight]
+
+### Ambrose, On Galatians, Chapter 3
+
+*[Marginal note: The righteousness of the law is before the world, not before God.]*
+
+It is true that no one is justified through the law—but before God. He is justified before the world, so that he may be secure in the present life. But if he wishes to be justified before God, so that it may profit him unto merit on the day of judgment, let him follow faith in God; otherwise, secure here, he will be guilty in the future.[^xiv-q5-ambrose-gal3b]
+
+### Ambrose, On Luke, Book 5, Chapter 5
+
+*[Marginal note: Righteousness is in the law, but not through the law.]*
+
+But no one is justified by the law; rather, he is redeemed by grace. Therefore righteousness is in the law, but righteousness is not through the law. And so, even if righteousness is in the law, nevertheless righteousness is not through the law. For if righteousness is through the law, then Christ died in vain. For Christ died that he might fulfil righteousness. But he did not die in vain;
+
+<!-- source: BNBBAAAAcAAJ, PA136-IA1 -->
+
+rather, Christ died for us, that the righteous might shine like the sun in the kingdom of their Father.[^xiv-q5-ambrose-luke5]
+
+### Augustine, On Jacob and the Blessed Life, Chapter 4
+
+*[Marginal note: One must flee from the law to grace.]*
+
+And therefore the Lord first gave the law, to which man's mind devoted itself in obedience, and began to serve it, that it might be subject. But the flesh was not subject, because the wisdom of the flesh is not subject to the law and its precepts, being entangled in things. Therefore we must labour that we may hold fast God's grace.[^xiv-q5-jacob-again]
+
+### Ambrose, On Galatians, Chapter 2
+
+*[Marginal note: The law does not justify together with faith, because faith draws man out of the law.]*
+
+But if, wishing to be justified through faith in Christ, we also serve the law, we profess that we are under sin, because faith draws man out of the law that he may be righteous. Therefore, if we give ourselves to the law, we are found to be sinners, because those who are under the law are under a curse.[^xiv-q5-ambrose-gal2b]
+
+### In the same work, Chapter 5
+
+*[Marginal note: He who, after faith, wishes to be justified in the law loses grace.]*
+
+The righteousness of the law consists in keeping the things that have been given. Therefore he who wishes to be justified in these after faith loses grace. For God's gift came for this purpose: that, the burdens of the law ceasing, it might justify believers before God.[^xiv-q5-ambrose-gal5]
+
+### Augustine, On Psalm 83
+
+*[Marginal note: The law is most aptly compared with the five porches of the pool in the Gospel.]*
+
+Therefore, brethren, did those five porches of Solomon heal the sick, where the pool was in their midst? “And the sick lay in five porches,” he says; we have read it in the Gospel. Those five porches are the law in the five books of Moses. The sick were brought out from their houses for this purpose: that they might lie in the porches. Therefore the law brought out the sick; it did not heal them. But by God's blessing the water was troubled, as though an angel were descending. When the water was seen to be troubled, the one who could descended and was healed.
+
+That water enclosed by five porches was the Jewish people shut up under the law. The Lord troubled this people by his presence, so that he might be killed. For unless the Lord by his descent troubled the Jewish people, he would never be crucified. Therefore the troubled water signified the Lord's passion, which took place when the Jewish nation was troubled. The sick man believes in this passion, as though descending into the troubled water, and is healed. He who was not healed by the law, that is, by the porches, is healed by grace through faith in the passion of our Lord Jesus Christ.[^xiv-q5-ps83]
+
+### Augustine, To Simplicianus, Book 1, Question 1
+
+*[Marginal note: What is the evil use of the law?]*
+
+He uses the law badly who does not subject himself to God in pious humility, so that through grace the law may be fulfilled.[^xiv-q5-simplicianus]
+
+### Augustine, Homily 27
+
+*[Marginal note: Not Moses, but Joshua leads into the land of promise.]*
+
+For it pleased God, for the sake of the mystery of a certain dispensation, that Moses should not lead the people into the land of promise. Another is chosen, Jesus Nave; and this man was not called by this name, but was called Auses. And when Moses entrusted to him the leading in of the people, he called him and changed his name to Jesus, so that not through Moses, but through Jesus, that is, not through the law, but through grace,
+
+<!-- source: BNBBAAAAcAAJ, PA137 -->
+
+the people of God might enter the land of promise. But just as that Jesus was not the true one, but the one prefigured, so also that land of promise was not the true one, but a figurative one. Etc.[^xiv-q5-homily27]
+
+### Augustine, Against Pelagius, Book 3, Chapter 4
+
+*[Marginal note: By condemning, the law sends to God who justifies.]*
+
+For the law, by the very fact that no one is justified in it, bears witness to God's righteousness. For it is manifest that no one is justified in the law before God, because the righteous man lives by faith. Thus, therefore, when the law does not justify the ungodly man convicted of transgression, it sends him to God who justifies, and thus bears witness to God's righteousness.[^xiv-q5-pelagius34]
+
+### In the same work, Book 4, Chapter 5
+
+*[Marginal note: The law commands; faith obtains.]*
+
+Therefore the law speaks truly: “He who does these things shall live in them.” But in order that he may do them and live in them, not the law which commands this, but faith which obtains this is necessary.[^xiv-q5-pelagius45]
+
+### In the same place
+
+*[Marginal note: By wearing down, the law leads to faith.]*
+
+Therefore we do not make the law void through faith, but establish the law, which leads to faith by wearing down. For the law works wrath for this reason: that God's mercy may bestow grace, through Jesus Christ our Lord, upon the man who has been terrified and turned to fulfil the righteousness of the law.[^xiv-q5-pelagius45b]
+
+### Augustine, On the Spirit and the Letter, Chapter 8
+
+*[Marginal note: Righteousness from the law is before men, but not before God.]*
+
+For no flesh shall be justified by the law before God. It can indeed be done before men, but not before God, who examines the heart itself and the innermost will.[^xiv-q5-spirit8]
+
+### In the same work, Chapter 9
+
+*[Marginal note: The law shows the disease, that we may flee to the physician.]*
+
+But God's righteousness is without the law: it is that which God bestows upon the believer through the spirit of grace, without the law's assistance, that is, without being aided by the law. For through the law he shows man his infirmity, that, fleeing through faith to his mercy, he may be healed.[^xiv-q5-spirit9]
+
+### In the same work, Chapter 26
+
+*[Marginal note: None are doers of the law unless justified.]*
+
+“The doers of the law shall be justified” must be understood in this way: that we may know that they are not doers of the law otherwise than by being justified, so that justification does not come upon those who are doers, but justification precedes the doers of the law.[^xiv-q5-spirit26]
+
+### Bernard, Sermon on the Feast of Magdalene
+
+*[Marginal note: The law knows no mercy.]*
+
+The law knows no mercy; it knows justice. A hard law, promulgated to hard and stony men, ready to strike, knowing not how to pity. A law excluding a place for repentance, denying pardon, knowing nothing of amendment. The law is harsh and sour wine, strained from the bitterest good things [the printed reading is doubtful], consecrated to truth, poured out to Israel, offered to the Saviour to drink.[^xiv-q5-bernard-magd]
+
+## Question VI. How, and by whom, are those subject to the curse of the law delivered?
+
+### Answer
+
+### Chrysostom, On Galatians, Chapter 2
+
+*[Marginal note: Christ alone saves all who are condemned under the law.]*
+
+“All have sinned and lack the glory of God,” that is: Christ delivered us when we were subject to the sentence of condemnation. For we were all dead, if not in experience, certainly by judgment; he delivered us as we awaited both blows. Therefore, when the law had accused and God had condemned, Christ intervened and, exposing himself to death, rescued us all from death.[^xiv-q6-chrysostom]
+
+<!-- source: BNBBAAAAcAAJ, PA137-IA1 -->
+
+### Epiphanius, Against Heresies, Book 1, Tome 2, Heresy 29
+
+*[Marginal note: Christ is the fulfiller of the law, not its destroyer.]*
+
+For since the law has been closed and the things in the law cannot be fulfilled, it will be manifest to all who possess a sound mind that Christ came as the fulfiller of the law, not to destroy the law, but to fulfil the law and take away the curse decreed against transgression of the law. For after Moses had commanded every commandment, he came to the end of the book and enclosed the whole under a curse, saying: “Cursed is everyone who does not continue in all the words written in this book, to do them.” Therefore he came, loosing what was bound by the bonds of the curse, and granting us, in place of the lesser things which could not be fulfilled, greater things which do not conflict with one another in the fulfilment of the work, as those former things did.[^xiv-q6-epiphanius]
+
+### Ambrose, On Galatians, Chapter 1
+
+*[Marginal note: Those whom the law holds guilty, Christ justifies.]*
+
+“Who gave himself for our sins.” Etc. He plainly shows that the law profits nothing when he says that Christ offered himself to suffer for us, that he might justify us whom the law held guilty; so that, rescued from the law through faith in Christ, we might no longer be sinners, but, justified by a second birth, be called sons of God. For when the human race was held in the devil's servitude, the Saviour offered himself to the willing devil, so that, outwitting him by the might of his power—for he wished to receive him whom he could not retain—he might take away from him those things which he held subject by an evil right.
+
+This the law certainly could not do. Although it was given to benefit us, nevertheless, as we sinned, it was turned so as to become an enemy, and began to kill, not to give life. But Christ, forgiving our offences, not only gave us life, but also joined us to himself, so that we might be called sons of God, made such through faith.[^xiv-q6-ambrose-gal1]
+
+### Ambrose, Preface to Galatians
+
+*[Marginal note: Who is not judged by the law?]*
+
+He who worships God and the Lord of the law is above the law; nor can he be judged by the law who agrees with the Lawgiver.[^xiv-q6-ambrose-preface]
+
+### Ambrose, On Galatians, Chapter 3
+
+*[Marginal note: Christ alone delivers from the curse of the law.]*
+
+Because no one could fulfil the law, all were guilty under the curse of the law, so that it might punish them. But Christ was born a man, offered by the Father for us, and redeemed us from the devil.[^xiv-q6-ambrose-gal3]
+
+### Ambrose, Book 9, Letter 71
+
+*[Marginal note: Christ forgives the sin recognized in the law and blots out the handwriting.]*
+
+Through the law sin is known, but guilt is not banished. The law seemed to have become known [the printed reading is doubtful], having made all men sinners; but the Lord Jesus came and forgave to all the sin which no one could avoid, and blotted out our handwriting by the shedding of his blood.[^xiv-q6-ambrose-letter71]
+
+### Ambrose, On Romans, Chapter 5
+
+*[Marginal note: In Christ there is greater joy from the gift than sorrow from the sin revealed in the law.]*
+
+“But where sin abounded, grace abounded still more.” It is manifest that when sin abounded, grace abounded still more, when God's gift came from the promise and corrected the sins of all, to show that the devil's envy had accomplished nothing. For when the law had been given for human benefit, the devil acted to overturn it by persuading men to unlawful things, so that what had been given to benefit them might have the contrary effect, when the commandments were despised; so that not benefit from the law and the commendation of God's grace, but judgment unto punishment might proceed. Then the righteous and merciful God, in order to empty the devil's glory which he had sought from man over whom he had triumphed, decreed that his Son should come to forgive all sins,
+
+<!-- source: BNBBAAAAcAAJ, PA138 -->
+
+so that joy from the gift of grace might be greater than sorrow from sin had been.[^xiv-q6-ambrose-rom5]
+
+### Ambrose, On Flight from the World, Chapter 3
+
+*[Marginal note: The use of the law is to make the whole world subject to God.]*
+
+But what does the law accomplish, except that the whole world should become subject to God? For it was enacted not only for the Hebrew, but also called the stranger, since it does not exclude the proselyte. But because the law could stop every mouth, yet could not convert the mind, therefore the last remedy of that last city was reserved, in which there might be a saving refuge, so that the death of the chief of priests might deliver us from all dread of death and strip us of fear.[^xiv-q6-flight3]
+
+### Ambrose, On Jacob, Chapter 4
+
+*[Marginal note: What is the remedy when the law aggravates sin?]*
+
+The commandment certainly belongs to the law. But the law is spiritual: I see its grace, praise its beauty, proclaim its form, and admire its precept. Yet because I am carnal, sold under sin, I am drawn unwillingly to guilt. For guilt rules over me as over a slave. Thus I hate the crime and do it; the mind hates, the flesh desires. Yet I am both: I who consent to the law with my mind, and with my flesh do what I do not wish. Therefore the commandment to which I consent is good, and the mind which chooses what is good is good—good for judging, but often weak for resisting. For the body's appetite fights against it and draws it captive to the allurements of error. In this peril there is one remedy: that God's grace should deliver him whom the law could not.[^xiv-q6-jacob4]
+
+### Augustine, Sermon 6 on the Words of the Apostle
+
+*[Marginal note: The law commands; it does not fulfil. Therefore the Son of God was sent in the flesh under the law.]*
+
+For the law commanded and did not fulfil, because the flesh, where grace was absent, resisted most invincibly; and the law was weakened through the flesh, because the law is spiritual, but I am carnal. How, then, could the law help me, commanding through the letter and not giving through grace? It was weakened through the flesh. What did God do, since this was impossible for the law, and it was weakened through the flesh? God sent his Son. Through what was the law weakened? And why was this impossible for the law? It was weakened through the flesh. What, then, did God do? Against flesh he sent flesh; for he killed the sin of the flesh and delivered the substance of the flesh. Therefore God sent his Son in the likeness of sinful flesh—in true flesh indeed, but not in sinful flesh. Etc.[^xiv-q6-sermon6]
+
+## Question VII. Is the law good, given by the good God, even on this very account, that it reveals and aggravates sin and kills transgressors? Etc.
+
+### Answer
+
+### Chrysostom, On 2 Corinthians 3
+
+*[Marginal note: How the law is said to be the ministry of death.]*
+
+The law does not cause death, but is the ministry of death. For it ministers unto death, but not death itself. For what begot death was sin; but the law imposed punishment and showed sin, it did not beget it. For it uncovered evil more clearly and punished it. But it did not impel to evil; and it was a minister, not that sin or death should come to be, but that he who had committed sin should pay the penalty.[^xiv-q7-chrysostom]
+
+<!-- source: BNBBAAAAcAAJ, PA138-IA1 -->
+
+### Ambrose, Book 9, Letter 71
+
+*[Marginal note: What most firm consolation should be seized upon under the curse of the law and the aggravation of sin.]*
+
+But lest someone should again be terrified and say that an increase of sin has come about through the law, and should think that the law has not only failed to benefit him but has even harmed him, he has something with which he may console his anxiety. For although sin abounded through the law, grace also abounded. Let us understand what this means. Sin abounded through the law, because through the law comes knowledge of sin; and it began to harm me to know that which, through weakness, I could not avoid. For foreknowledge is beneficial for taking precautions; but if I cannot take precautions, knowing has done harm. Thus, although the law was turned to the contrary effect, nevertheless through the very increase of sin it became useful to me, because I was humbled.[^xiv-q7-letter71]
+
+### Ambrose, On Luke, Chapter 7
+
+*[Marginal note: Why the law is necessary.]*
+
+The law is therefore necessary, for through the law I recognized sin. If there had been no law, sin would lie hidden. By recognizing sin, I seek pardon. For through the law I recognize the kinds of sins and the crime of transgression; I run to repentance, that I may obtain grace. Therefore the law is the author of good, since it sends us to grace.[^xiv-q7-luke7]
+
+### Ambrose, On Jacob and the Blessed Life, Book [number not supplied], Chapter 4
+
+*[Marginal note: The law, killing and aggravating sin, is not death to those who flee to Christ.]*
+
+Thus it comes about that although the sin which lay hidden—that is, my concupiscence, which I did not think to be sin—has wrought death for me when it is revealed, and sin itself has become exceedingly great (for it was sin even though it was not known), but through knowledge it was heaped up and took on, as it were, an increase of error, and the form of the commandment passed into the nature of an offence: nevertheless death does not come to me, for whom it is ready at hand to flee to Christ, through whom we are released from every danger of death.[^xiv-q7-jacob4]
+
+### In the Same Work, Chapter 6
+
+*[Marginal note: Why the law was promulgated, if it was not going to benefit us.]*
+
+What benefit, then, was there in the law's being promulgated, if it was not going to benefit us? We already had the law of nature: each man was a law to himself, having the work of the law written in his heart. We did not keep that law. Why was another added to it, by whose works flesh could not be justified? A bond was added, not a release; recognition of sins was added, not remission. We have all sinned, who could plead ignorance as an excuse. Every mouth has been stopped. Nevertheless it benefited me: I began to confess what I denied; I began to recognize my offence and not to cover my unrighteousness; I began to declare my unrighteousness against myself to the Lord, and you forgave the impieties of my heart. But this also benefits me, that we are not justified by the works of the law.
+
+Therefore I have nothing from which I can glory in my works; I have nothing of which to boast, and therefore I will glory in Christ. I will not glory because I am righteous, but I will glory because I am redeemed. I will glory, not because I am free from sin, but because sins have been forgiven. I will not glory because I have been of benefit, nor because anyone has benefited me, but because Christ is an advocate with the Father for me, but because Christ's blood has been poured out for me. My guilt has become for me the price of redemption, through which Christ has come to me. For my sake Christ tasted death.
+
+<!-- source: BNBBAAAAcAAJ, PA139 -->
+
+Guilt is more fruitful than innocence. Innocence had made me arrogant; guilt rendered me subject.
+
+But you say: “Because sin abounded through the law.” But where sin abounded, grace abounded. You have died to sin, O man; therefore the law no longer harms you. You rise again through grace; therefore the law has benefited you, because it has procured grace. You have also received a pledge of Christ's love, because he who died for you is your advocate and preserves the price of his blood. And he who reconciled a sinner to the Father much more commends the innocent and protects the subject, because he has made him harmless.[^xiv-q7-jacob6]
+
+### Augustine, Book 4 Against Pelagius
+
+*[Marginal note: The law is good, because it reveals sin.]*
+
+Therefore I do not blame God's law because, having become weak through my own fault, I cannot fulfil its commandment. Although it does not help by commanding, nevertheless by its holiness and righteousness it showed that concupiscence is evil, which I did not know. “For I did not know sin,” he says, “except through the law”; and it taught me that, when I fail in myself, I ought to implore divine help to overcome its unlawful appetites.[^xiv-q7-pelagius4]
+
+### Augustine, Letter 200
+
+*[Marginal note: What the usefulness of the law is.]*
+
+Thus the usefulness of the law is to convict man of his weakness and compel him to implore the medicine of grace which is in Christ. For everyone who calls upon the name of the Lord shall be saved.[^xiv-q7-letter200]
+
+# XV. On Repentance
+
+## Questions Treated in This Locus
+
+I. What repentance is; what it means to practise repentance.
+
+II. That God awaits the conversion of the ungodly with ineffable gentleness; grants an interval and time for repentance; and in various ways calls the wicked to repentance.
+
+III. That one must always repent of sins, and that continual repentance is most necessary even for the holiest.
+
+IIII. That God's grace toward the penitent is always greater than sin. In no sins, not even in the gravest offences, should one despair, but one should flee to God's grace. And pardon must be denied to no penitent.
+
+<!-- RESUME: PA139-IA1 top, LocusXV outline continuation after itemIIII; catchword Sanctorum. LocusXIV complete; earlier Basil gap unresolved. -->
 
 
 
@@ -12595,3 +12871,47 @@ without cause. Therefore, to the part of the syllogism which is set forth here, 
 [^xiv-q5-jerome2]: PA135-IA1. Historical reference retained; the passage expounds Galatians2:16. Exact independent Latin collation remains pending.
 [^xiv-q5-jerome2b]: PA135-IA1. The first-person argument expounds Galatians2:19–21. Its repeated “in vain” and conditional conclusion are retained. Exact independent Latin collation remains pending.
 [^xiv-q5-jerome-syllogism]: PA135-IA1–PA136. An enlarged crop confirms heredes (“heirs”). The [Latin comparison](https://www.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Commentariorum_In_Epistolam_Beati_Pauli_Ad_Galatas_Libri_Tres%2C_MLT.pdf) reads hebetes (“dull-witted”); the translation retains and flags Musculus's reading. The heading prints Book1, Chapter3, although the syllogism expounds Galatians2:21. All three logical stages—conditional premise, added premise, and conclusion—are retained. The passage is independently located under Galatians2:21; the corrupt source word is not silently emended.
+
+[^xiv-q5-ambrose-gal2]: PA136. Historical Ambrose attribution retained; the Pauline commentary is in the Ambrosiaster tradition. The crop confirms secundum mortem, grammatically defective; “[second]” discloses the intended adjective supplied from the [comparison at Galatians2:21](https://sophiascriptura.com/fathers/ambrosiaster-galatas/2-1/?hl=9), which has secundam mortem. Musculus has captivis and omits the comparison's clause explaining that Christ provided what the law could not. No omitted comparison text has been imported.
+[^xiv-q5-ambrose-gal3]: PA136. Historical reference retained; the sentence concerns the promise to Abraham and justification, with Romans4:14 also closely parallel. Exact independent subdivision remains uncollated.
+[^xiv-q5-ambrose-rom2]: PA136. Historical Ambrose attribution and Chapter2 retained. Exact independent subdivision remains uncollated; “from Christ” renders de Christo in the salvation statement.
+[^xiv-q5-ambrose-letter71]: PA136. The scan reads glorificatur in the body, whereas the margin has iustificatur; “glorified” and “justified” respectively preserve the distinction. The washing is the printed lavacrum. Psalm32:1/Romans4:7 underlies the conclusion, but its singular and paired forgiveness clauses are retained. Located subsequently in the second-class collection, Letter73.11; that text has justificatur and per lavacrum, against Musculus's glorificatur and post lavacrum. See also the later note on Letter71 in QuestionVI.
+[^xiv-q5-ambrose-oration]: PA136. The source's abbreviated heading is Book5, Oration. The passage is located among [Ambrose's first-class letters](https://la.wikisource.org/wiki/Epistolarum_classis_I_%28Ambrosius%29/3); the precise historical subdivision remains to be established. Galatians3:11–12 supplies the quoted contrasts. The source's polemical “decrees of unbelief” is retained.
+[^xiv-q5-ambrose-flight]: PA136. Source heading and one-sentence extract retained, including the repetition of the whole sentence in the margin. Exact independent chapter collation remains open.
+[^xiv-q5-ambrose-gal3b]: PA136. The initial qualification “but before God” is essential to the argument and retained. Meritum is rendered “merit,” not replaced by a modern theological paraphrase. Exact independent collation remains open.
+[^xiv-q5-ambrose-luke5]: PA136–PA136-IA1. Located in [Ambrose's exposition of Luke, Book5](https://la.wikisource.org/wiki/Expositio_Evangelii_secundum_Lucam_%28Ambrosius%29/5); precise subsection remains unestablished. All repetitions of “in the law” and “through the law” are retained. The conclusion alludes to Matthew13:43 and continues across the source page boundary.
+
+[^xiv-q5-jacob-again]: PA136-IA1. The heading explicitly says Augustine, but the passage is located in [Ambrose, On Jacob and the Blessed Life](https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Jocob_Et_Vita_Beata_Libri_Duo%2C_MLT.pdf). The historical attribution is retained with this correction. Musculus compresses the fuller account of the flesh's resistance to the commandments into the difficult praeceptis eius rebus implicita. “Being entangled in things” preserves rebus implicita; the fuller comparison's language about fleshly allurements has not been inserted.
+[^xiv-q5-ambrose-gal2b]: PA136-IA1. Historical attribution retained; the Pauline commentary belongs to the Ambrosiaster tradition. The text combines the justification argument of Galatians2 with the curse argument of Galatians3. Exact independent subdivision remains uncollated.
+[^xiv-q5-ambrose-gal5]: PA136-IA1. The printed Chapter5 heading and all qualifications are retained. Exact independent subdivision remains uncollated.
+[^xiv-q5-ps83]: PA136-IA1. Located at [Augustine, Exposition of Psalm83.10](https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+083%2C++10&inframe=1&lang=0&not_first_frame=&nummer=&s=118140&sectio=10&string=&tabelle=Augustinus&target=). “Solomon” occurs in both the source and the comparison, although the pool narrative is John5:2–9; it has not been silently changed to Bethesda. The account of the passion is Augustine's historical allegory and is retained as an attributed extract.
+[^xiv-q5-simplicianus]: PA136-IA1. The source's one-sentence extract and margin are both retained. Exact independent subdivision within Book1, Question1 remains uncollated.
+[^xiv-q5-homily27]: PA136-IA1–PA137. Historical Homily27 retained; located at [Sermon352, section4](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=4&links=&rumpfid=Augustinus%2C+Sermones%2C+40%2C++352&satz=&string=&tabelle=Augustinus). The source reads praefiguratus (“prefigured”), which is awkward for the earlier Joshua as a type; this wording is retained rather than silently changed to “prefiguring.” Jesus/Nave/Auses follow the source's forms; the margin uses Joshua. The explicit etc. is retained.
+
+[^xiv-q5-pelagius34]: PA137. Located in [Against Two Letters of the Pelagians, Book3](https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Contra_Duas_Epistolas_Pelagianorum%2C_MLT.pdf); the printed Chapter4 is retained pending exact subdivision collation. The argument uses Galatians3:11 and Romans3:21, retaining the source's exposition.
+[^xiv-q5-pelagius45]: PA137. Located in Book4 of the same work. The biblical wording follows Leviticus18:5/Galatians3:12. Imperat and impetrat are distinguished in body and margin; the latter is not the OCR's imperat.
+[^xiv-q5-pelagius45b]: PA137. The source's separate extract and marginal note are retained. The wording combines Romans3:31 and4:15 with the explanation of grace. Terendo is rendered “by wearing down”; the subsequent territo is “terrified.” Exact independent subdivision remains open.
+[^xiv-q5-spirit8]: PA137. Printed chapter reference retained. Romans3:20 underlies the opening; the further distinction between human and divine judgment is the author's exposition. Located at On the Spirit and the Letter8.14.
+[^xiv-q5-spirit9]: PA137. Located in [On the Spirit and the Letter](https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm), at9.15, in the discussion of righteousness without the law following Romans3:21. “Without being aided by the law” refers to God in the printed formulation; the translation retains it rather than substituting a different subject.
+[^xiv-q5-spirit26]: PA137. Located in the same work26.45, in the explanation of Romans2:13. Every stage of the priority argument is retained. The historical Chapter26 heading is retained.
+[^xiv-q5-bernard-magd]: PA137. Historical attribution and feast heading retained; independent authorship and exact sermon location remain unresolved. An enlarged crop reads duris et lapideis (“to hard and stony men”) and de bonis amarissimis; “bitterest good things” explicitly flags the latter rather than conjecturally replacing it with grapes. Veritati (“to truth”) is also retained. These readings require comparison with the underlying sermon before editorial emendation.
+[^xiv-q6-chrysostom]: PA137. The opening is Romans3:23, although the heading refers to Galatians2. The source's phrase utramque plagam (“both blows”) is retained rather than supplied with an interpretation in the body. Exact independent commentary subdivision remains uncollated.
+
+[^xiv-q6-epiphanius]: PA137-IA1. Located at Panarion29.8.1–4 in the [comparison translation](https://traianbadarau.ro/wp-content/uploads/2018/05/panarion-cf80ceb1cebdceaccf81ceb9cebfcebd-ceb5e1bcb4cf84cebfcf85cebd-cebaceb9ceb2cf8ecf84ceb9cebfcebd-cutia-cu-leacuri-sfc3a2ntul-epifanie-al-salami.pdf). Musculus begins after the historical explanation of the temple's destruction and abbreviates the comparison's intervening material. The whole printed excerpt is retained; the fuller original has not been imported. The curse follows Deuteronomy27:26 as cited in Galatians3:10.
+[^xiv-q6-ambrose-gal1]: PA137-IA1. Historical Ambrose attribution retained; this Pauline commentary belongs to the Ambrosiaster tradition. Galatians1:4 is quoted only in its opening clause, followed by etc. The ransom argument concerning the devil is preserved without doctrinal paraphrase; exact independent subdivision remains uncollated.
+[^xiv-q6-ambrose-preface]: PA137-IA1. The single-sentence extract and its marginal question are retained. Exact independent preface collation remains open.
+[^xiv-q6-ambrose-gal3]: PA137-IA1. The printed Chapter3 heading and redemption from the devil are retained. Exact independent commentary subdivision remains uncollated.
+[^xiv-q6-ambrose-letter71]: PA137-IA1. Located in [Ambrose's second-class letters](https://la.wikisource.org/wiki/Epistolarum_classis_II_%28Ambrosius%29), Letter73.10–11 in that numbering, where the comparison reads culpa non relaxatur and lex nocuisse. Musculus prints relegatur and apparently notuisse: “not banished” and the flagged “have become known” retain these readings. The forgiveness statement and the handwriting image, from Colossians2:14, are retained. The same letter11 also locates the earlier T165 extract, with comparison justificatur/per lavacrum against Musculus's glorificatur/post lavacrum.
+[^xiv-q6-ambrose-rom5]: PA137-IA1–PA138. Romans5:20 opens the extract. The argument's movement from the law's intended benefit, through the devil's perversion, to the Son's forgiveness and greater joy is retained in full. Correxit is rendered “corrected,” not silently changed to “forgave”; the latter appears separately at the end. Exact independent subdivision remains uncollated.
+
+[^xiv-q6-flight3]: PA138. Located in [On Flight from the World, section15](https://dgojwuv42209h.cloudfront.net/autores/sanctus-ambrosius-mediolanensis/de-fuga-saeculi.pdf). The final-city and chief-priest imagery belongs to the work's account of refuge and has not been omitted as obscure. Romans3:19 supplies the opening argument. The source's Chapter3 is retained.
+[^xiv-q6-jacob4]: PA138. The same work and chapter as the earlier Jacob extracts; the full sequence of mind, flesh, consent, resistance, and grace is preserved. Romans7:14–25 underlies the exposition. Exact independent subdivision remains uncollated.
+[^xiv-q6-sermon6]: PA138. Located at [Sermon155.7.7](https://www.augustinus.it/latino/discorsi/discorso_200_testo.htm). Musculus reads non dans per gratiam (“not giving through grace”), while the comparison has non dans gratiam (“not giving grace”). Every repeated question and answer is retained, as is the explicit etc. Romans7:14 and8:3 underlie the passage; “substance of the flesh” is not paraphrased away.
+[^xiv-q7-chrysostom]: PA138. Historical heading retained. The distinction between causing death and ministering judgment is carried through every sentence, including the source's difficult ministrat enim in mortem, non item ipsam mortem. The passage expounds 2 Corinthians3; exact homily subdivision remains uncollated.
+
+[^xiv-q7-letter71]: PA138-IA1. Historical numbering retained; this continues the letter cited above under Book9 Letter71. The contrast between knowledge aggravating guilt and humiliation serving grace is preserved. Romans5:20 and3:20 underlie the argument; exact paragraph collation remains open.
+[^xiv-q7-luke7]: PA138-IA1. The print labels the passage Chapter7, without supplying a book number. Its precise independent location remains uncollated; the concluding claim that the law is the author of good is retained.
+[^xiv-q7-jacob4]: PA138-IA1. The heading prints LIB. without a numeral. The grammatical shift from concupiscence to sin and the difficult statement that the form of the commandment passed into the nature of an offence are preserved. The reference is to Romans7:13; the exact independent subdivision remains open.
+[^xiv-q7-jacob6]: PA138-IA1–PA139. The boast in redemption and the striking comparison of guilt with innocence occur in [On Jacob and the Blessed Life, Book1](https://sophiascriptura.com/fathers/ambrose-iacob/1-1/?hl=5-6); historical Chapter6 is retained. The source's repeated sed quia and all its paradoxical language are translated, not softened. Its quotation of Psalm31:5 (English32:5) reads “impieties of my heart”; this is not silently replaced by the usual biblical wording. Romans2:14–15,3:19–20,5:20 and1John2:1 also underlie the argument.
+[^xiv-q7-pelagius4]: PA139. Historical title retained. Romans7:7 supplies the explicit quotation. The precise independent section of the anti-Pelagian work remains uncollated; no stronger verification is claimed.
+[^xiv-q7-letter200]: PA139. Historical Letter200 retained; its correspondence with modern letter numbering remains unresolved. The final sentence quotes Joel2:32/Romans10:13. This citation is not silently reassigned to Letter196 merely because that letter contains a similar account of the law's usefulness.
