@@ -13821,15 +13821,15 @@ For in whom else have all nations believed, except Christ, who has already come?
 
 *[Marginal note: Christ's kingdom surpasses the empires of all the most powerful kings in extent and propagation.]*
 
-For if Solomon reigned, it was only within the bounds of Judea: the limits of his kingdom are marked from Beersheba to Dan. If Darius reigned over the Babylonians and Parthians, he had no power further beyond the limits of his kingdom; he did not have power among all nations. If Pharaoh reigned over the Egyptians, or whoever succeeded him by inheritance of the kingdom, he obtained dominion over his kingdom only there. If Nebuchadnezzar with his petty kings ruled from India to Ethiopia, he had the limits of his kingdom. If Alexander the Macedonian ruled, he never held all Asia and the remaining regions after he had conquered them. If the Germans rule, they are still not permitted to pass beyond their boundaries. The lands of Britain are enclosed within the Ocean's circuit. The nations of the Moors and the barbarous peoples of the Gaetulians are hemmed in by the Romans, so that they do not pass beyond the limits of their regions.
+For if Solomon reigned, it was only within the bounds of Judea: the limits of his kingdom are marked from Beersheba to Dan. If Darius reigned over the Babylonians and Parthians, he had no power further beyond the limits of his kingdom; he did not have power among all nations. If Pharaoh reigned over the Egyptians, or whoever succeeded him by inheritance of the kingdom, he obtained dominion over his kingdom only there. If Nebuchadnezzar with his petty kings ruled from India to Ethiopia, he had the limits of his kingdom. If Alexander the Macedonian ruled, he held no more than all Asia and the remaining regions after he had conquered them. If the Germans rule, they are still not permitted to pass beyond their boundaries. The lands of Britain are enclosed within the Ocean's circuit. The nations of the Moors and the barbarous peoples of the Gaetulians are hemmed in by the Romans, so that they do not pass beyond the limits of their regions.
 
-What shall I say of the Romans, who diminish their empire by the garrisons of their legions, and cannot extend the forces of their kingdom beyond those nations? But Christ's kingdom and name extend everywhere: everywhere he is believed in, everywhere adored, and everywhere bestowed equally upon all. With him a king has no greater favor, nor does any overbearing barbarian have greater joy; nor are the merits of anyone's dignities or birth distinguished. He is equal toward all, King to all, Judge to all, God and Lord to all.[^xvii-q4-tertullian-kingdom]
+What shall I say of the Romans, who fortify their empire by the garrisons of their legions, and cannot extend the forces of their kingdom beyond those nations? But Christ's kingdom and name extend everywhere: everywhere he is believed in, everywhere adored, and everywhere bestowed equally upon all. With him a king has no greater favor, nor does any barbarian have lesser joy; nor are the merits of anyone's dignities or birth distinguished. He is equal toward all, King to all, Judge to all, God and Lord to all.[^xvii-q4-tertullian-kingdom]
 
 ### Hilary, On the Trinity, Book 7
 
 *[Marginal note: The Church grows and is strengthened in persecution.]*
 
-Great is the power of truth: although it cannot be understood through itself, it shines forth through those very things which oppose it, so that, remaining immovable in its nature, it daily obtains and acquires assurance of its nature. For this is peculiar to the Church: that she conquers when she is injured, understands when she is challenged, and prevails when she is forsaken.[^xvii-q4-hilary7]
+Great is the power of truth: although it cannot be understood through itself, it shines forth through those very things which oppose it, so that, remaining immovable in its nature, [as] it is assailed daily, it acquires firmness in its nature. For this is peculiar to the Church: that she conquers when she is injured, understands when she is challenged, and prevails when she is forsaken.[^xvii-q4-hilary7]
 
 ### Jerome, In the Life of Malchus
 
@@ -13943,7 +13943,905 @@ We confess that there are both good and evil people in the Catholic Church, but 
 
 To me there seem to be two kinds of people in the Church, like coins bearing contrary marks; for they are found stamped with as many different marks. For the coin is formed either genuine or counterfeit, with serious piety or a feigned one. And of the former God is indeed the author and engraver, but of the latter the devil is the inventor and maker. Thus it comes about that one who has only the name of piety, being alien to its nature, is very like a corrupt, false, debased, and fabricated coin.[^xvii-q5-ignatius3]
 
-<!-- RESUME: PA181-IA1 top, LocusXVII QuestionVI next. QII complete14/13;QIII complete20/19;QIIII complete8/8;QV complete13/13. XVI QIIII count audit and earlier Basil gap unresolved. -->
+## Question VI. Whether the Church is ever barren and without true members dwelling with one accord in one house
+
+### Answer
+
+### Cyprian, On the Simplicity of Prelates, Treatise 3
+
+*[Marginal note: Those in the Church dwell with one accord.]*
+
+In God's house, in Christ's Church, those of one mind dwell; the harmonious and simple persevere. Therefore the Holy Spirit also came in a dove, a simple and joyful creature, not bitter with gall, not savage with bites, not violent with the tearing of claws: loving human dwellings, knowing the fellowship of one home, rearing their young together when they breed, keeping close to one another when they go about in flight, spending their life in a common manner of living, acknowledging the harmony of peace by the kiss of the mouth, and fulfilling in all things the law of unanimity.[^xvii-q6-cyprian]
+
+### Augustine, On the Seasons, Sermon 21
+
+*[Marginal note: The Church is never barren or without members.]*
+
+This thought, brothers, tempted even Elijah, when he said: “They have killed your prophets, dug down your altars, and I alone remain, and they seek my life.” But what does the divine answer say to him? “I have reserved for myself seven thousand men who have not bent their knees before Baal.” Do not, he says, think that you are the only one. There are still seven thousand; why do you think that you are the only one?[^xvii-q6-elijah]
+
+### Augustine, On Psalm 128
+
+*[Marginal note: The Church will remain as long as there are saints; sometimes she is contained in one household.]*
+
+From the time that saints are called, the Church is on earth. At one time the Church was in Abel alone, and he was assailed by his evil and lost brother Cain. At one time the Church was in Enoch alone, and he was taken away from the wicked. At one time the Church was in Noah's household alone, and he endured all who perished in the flood, and the ark alone floated on the waves and escaped to dry land. At one time the Church was in Abraham alone, and we know how much he endured from the wicked. In his brother's son Lot alone, and in his household, was the Church in Sodom, and he endured the injustices and perversities of the Sodomites until God delivered him from their midst. The Church began to be also in the people Israel; she endured Pharaoh and the Egyptians. A number of saints began to be in the Church herself, that is, in the people Israel; Moses and the other saints endured the wicked Jews, the people Israel.[^xvii-q6-psalm128]
+
+## Question VII. Who ought to be cast out of the Church? Who are those who separate themselves and depart from the Church?
+
+### Answer
+
+### Origen, On Joshua, Homily 21
+
+*[Marginal note: Who are to be cast out of the Church.]*
+
+You see, therefore, that Scripture says that the sons of Judah could not cast the Jebusites out of Jerusalem. Now “Jebusite” is interpreted as “trampling.” Therefore, because we cannot cast out those who trample on us, let us at least cast out those whom we can—those who trample on us, at least those whom we can, whose sins are manifest. For where the sin is not evident, we cannot cast anyone out of the Church, lest perhaps in rooting up the tares we root up the wheat also together with them.[^xvii-q7-origen]
+
+### Cyprian, Letters, Book 1, Epistle 3
+
+*[Marginal note: Ministers must take care that no one perish from the Church through their fault.]*
+
+As far as we are concerned, brother, it accords with our conscience to take care that no one perish from the Church through our fault. But if anyone of his own accord and through his own offense has perished, and has been unwilling to do penance and return to the Church, we, who have taken thought for his health, will be blameless on the day of judgment; those alone will remain in punishments who have been unwilling to be healed by the wholesomeness of our counsel.[^xvii-q7-cyprian13]
+
+### In the Same Place
+
+*[Marginal note: How penitents and the obstinate are to be dealt with in the Church.]*
+
+I desire that all return to the Church; I desire that all our fellow soldiers be enclosed within Christ's camp and the dwellings of God the Father. I forgive everything; I overlook many things, in my zeal and desire to gather the brotherhood together. Even things committed against God I do not examine with the full judgment of religion. By forgiving offenses more than I ought, I almost offend myself. With ready and full love I embrace those returning with penitence, confessing their sin with humble and simple satisfaction. But if there are any who think that they can return to the Church not by prayers but by threats, or suppose that they can gain entry for themselves not by lamentations but by terrors, let them know for certain that the Lord's Church stands against such persons, and that Christ's unconquered and strong camp, fortified under the Lord's protection, does not yield to threats. A priest of God who holds to the Gospel and keeps Christ's precepts can be killed; he cannot be conquered.[^xvii-q7-cyprian13b]
+
+### Cyprian, On the Simplicity of Prelates, Treatise 3
+
+*[Marginal note: Love and gentleness are in the Church, not cruelty.]*
+
+This is the simplicity to be recognized in the Church, this the charity to be maintained: that the love of the brotherhood imitate doves, and that meekness and mildness equal those of lambs and sheep. What are the savagery of wolves, the madness of dogs, the deadly poison of serpents, and the bloody cruelty of beasts doing in a Christian breast? We ought to rejoice when such people are separated from the Church, lest they prey upon Christ's doves and sheep with their savage and poisonous contagion.[^xvii-q7-unity]
+
+### In the Same Place
+
+*[Marginal note: The good do not depart from the Church.]*
+
+Let no one suppose that good people can depart from the Church. The wind does not carry away wheat, nor does the storm overthrow a tree established with a solid root. Empty chaff is tossed by the tempest; weak trees are overturned by the onrush of a whirlwind.[^xvii-q7-unityb]
+
+### Augustine, On Psalm 92
+
+*[Marginal note: The wheat does not withdraw from the threshing floor, but from the chaff.]*
+
+And on the threshing floor itself, there is a wonderful thing about the wheat. It withdraws from the chaff when it is stripped, and does not withdraw from the threshing floor when it is threshed. But when will it be separated altogether? When the winnower comes. Therefore now the threshing floor is in the world; if you make progress, you must live among the wicked. You cannot withdraw from the wicked; withdraw from wickedness. “Let everyone who names the Lord's name withdraw from wickedness,” and in the world there will be one who will not be moved.[^xvii-q7-psalm92]
+
+## Question VIII. What use ought to be made of ecclesiastical goods? Whether they can be transferred to profane uses
+
+### Answer
+
+### Jerome, On Matthew, Chapter 28
+
+*[Marginal note: Abuse of the Church's goods.]*
+
+Therefore all who misuse the temple's contribution and those things which are bestowed for the Church's uses upon other things by which they fulfill their own will are like the scribes and priests who purchased a lie and the Savior's blood.[^xvii-q8-jerome28]
+
+### Ambrose, On Duties, Book 2, Chapter 28
+
+*[Marginal note: Why the Church has gold.]*
+
+He who sent the apostles without gold also gathered the churches without gold. The Church has gold, not to keep it, but to spend it and to provide help in necessities.[^xvii-q8-duties28a]
+
+### In the Same Place
+
+*[Marginal note: What gold and ornament are in the Church.]*
+
+For what would you say? “I feared lest ornament be lacking to God's temple.” He would answer: “The sacraments do not seek gold, nor are those things which are not bought with gold pleasing through gold. The ornament of the sacraments is the redemption of captives.”[^xvii-q8-duties28b]
+
+### In the Same Place
+
+*[Marginal note: The Church's treasures.]*
+
+Such gold the holy martyr Lawrence reserved for the Lord. When the Church's treasures were demanded from him, he promised that he would show them. The next day he brought the poor. Asked where the treasures were which he had promised, he pointed to the poor, saying: “These are the Church's treasures”—and truly treasures, in whom Christ is, in whom is faith in Christ.[^xvii-q8-duties28c]
+
+### Ambrose, Orations, Book 5
+
+*[Marginal note: The Church's goods can be handed over to no one, nor can anyone receive them.]*
+
+When it was proposed that we should now hand over the Church's vessels, I made this reply: that if anything of mine were demanded—an estate, a house, gold, or silver—I would gladly offer what belongs to my own right; that I could take nothing away from God's temple, nor hand over what I had received to guard, not to hand over. Moreover, I was taking thought also for the emperor's salvation, because it would be expedient neither for me to hand it over nor for him to receive it.[^xvii-q8-orations5]
+
+### In the Same Place
+
+*[Marginal note: A good emperor is within the Church, not above the Church.]*
+
+A good emperor is within the Church, not above the Church. For a good emperor seeks the Church's help; he does not reject it.[^xvii-q8-emperor]
+
+### Decree of Pope Urban
+
+Therefore those things which are the offerings of the faithful, the prices of sins, and the patrimony of the poor, and which have been handed over to the Lord for accomplishing the aforesaid work, ought not to be diverted to other uses than ecclesiastical ones and those of the aforesaid Christian brothers or of the needy. But if anyone—which God forbid—has acted otherwise, let him beware lest he receive the condemnation of Ananias and Sapphira. More in the same place.[^xvii-q8-urban]
+
+# XVIII. On the Ministry of the Word
+
+**I.** The dignity, authority, and excellence of the office of bishops and ministers of the Church.
+
+**II.** How the election of bishops and ministers ought to take place, and what sort of people should be elected.
+
+**III.** What the duties of bishops and ministers are.
+
+**IIII.** With what doctrine, conduct, and life ministers ought to be endowed, so that they may edify by doctrine and life together.
+
+**V.** What the dispositions of ministers toward their hearers ought to be in reproving and chastising. How they ought to correct.
+
+**VI.** How and to what extent bishops and ministers are to be obeyed.
+
+**VII.** Whether ministers of the Word may also read secular literature.
+
+**VIII.** That even evil ministers can teach and administer the sacraments.
+
+**IX.** That ministers of the Word ought freely to dispense what they have freely received, and flee avarice as a plague.
+
+**X.** Bishops and ministers ought to have the greatest care for the poor.
+
+**XI.** Judicial and civil affairs are forbidden to bishops and ministers, and only those of faith are permitted.
+
+**XII.** Whether ministers may possess earthly things.[^xviii-outline-first]
+
+**XIII.** That ministers of the Word are to be supported by their hearers.
+
+**XIIII.** Whether a bishop may pass from one church to another church.
+
+**XV.** What difference there is between a bishop, a king, a presbyter, a deacon, a layman, etc.
+
+**XVI.** The greatness of the episcopal office and burden, because of which ministers have great need of the Church's prayers.
+
+**XVII.** Whether bishops and ministers can abandon their churches because of persecution or for another reason.
+
+**XVIII.** What great wrath those incur who speak evil of ministers or persecute them.
+
+**XIX.** Domination is forbidden to ministers; service is enjoined.
+
+**XX.** Whether the marriage of priests is lawful.[^xviii-outline-rest]
+
+## The Ministry of the Word
+
+**Exodus 4.** “My Lord, I am not eloquent,” etc. “I will be present with your mouth and with his, and I will teach you what you ought to do.”[^xviii-sc-ex4]
+
+**Exodus 23.** “Let no one appear before me empty-handed.”
+
+“The first of the firstfruits of your land you shall bring into the house of the Lord your God.”[^xviii-sc-ex23]
+
+**Exodus 34.** “Every firstborn is mine,” etc.
+
+“Let no one appear before me empty-handed.”
+
+“The first of the firstfruits of your land you shall bring into the house of the Lord your God.”[^xviii-sc-ex34]
+
+**Numbers 18.** See the chapter on the support of ministers.
+
+**Numbers 35.** See the chapter.
+
+**Deuteronomy 12.** See the chapter.
+
+**Deuteronomy 14.** “Do not forsake the Levite who is within your gates, because he has neither a portion nor an inheritance with you.”[^xviii-sc-deut14]
+
+**Deuteronomy 16.** See the chapter.
+
+**Deuteronomy 19.** See the chapter.[^xviii-sc-deut19]
+
+**Isaiah 52.** “Oh, how beautiful upon the mountains are the feet of one proclaiming good tidings, preaching peace, preaching salvation,” etc.[^xviii-sc-is52]
+
+**Isaiah 58.** “Cry out from your throat; do not spare; lift up your voice like a trumpet, and announce to my people their transgression and to the house of Jacob their sins,” etc.[^xviii-sc-is58]
+
+**Jeremiah 1.** See the chapter on ministers of the Church.
+
+**Jeremiah 5.** “Behold, I will make my words in your mouth fire, and this people wood, and it will devour them.”[^xviii-sc-jer5a]
+
+**In the Same Place.** “Astonishing and horrible things have happened in the land: the prophets prophesy falsely, and the priests applaud them with their hands; yet these things please my people.”[^xviii-sc-jer5b]
+
+**Jeremiah 7.** “But I sent to you all my servants the prophets, rising daily and sending them; but they did not hear me nor incline their ear. Rather, they hardened their neck and became worse than their fathers. You also will speak all these words to them, but they will not listen to you; you will call to them, but they will not answer.”[^xviii-sc-jer7]
+
+**Jeremiah 10.** “For the shepherds have become foolish and have not sought the Lord; therefore they have done nothing wisely, and whatever was in their pastures has been scattered. Behold, the sound of a report is present, and a great commotion from the land of the north, to make the cities of Judah a wilderness and the dens of dragons.”[^xviii-sc-jer10]
+
+**Jeremiah 15.** “Woe to me, my mother, that you have borne me a man of strife and a man of contention to the whole earth. I have not lent at interest, nor have I been burdened by interest; yet everyone curses me.” More in the same place.[^xviii-sc-jer15a]
+
+**In the Same Place.** “For I will make you to this people a bronze and fortified wall; they will fight against you, but they will be able to do nothing against you, because I am with you to save you and deliver you, says the Lord. I will rescue you from the hand of the evil, and I will free you from the hand of tyrants.”[^xviii-sc-jer15b]
+
+**Jeremiah 18.** See the end of the chapter.
+
+**Jeremiah 20.** “Since therefore the Lord's word is turned into reproach for me and into abuse every day, I determined that I would make mention of him no longer, nor speak any more in his name. But the Lord's word became in my heart and in my bones like the burning of a confined fire, so that I struggled to endure it and could not.” More in the same place.[^xviii-sc-jer20]
+
+**Jeremiah 23.** See the chapter.[^xviii-sc-jer23]
+
+**Jeremiah 48.** “Cursed is he who does the Lord's work deceitfully.”[^xviii-sc-jer48]
+
+**Ezekiel 33.** See the whole chapter.
+
+See also chapter 34.
+
+**Ezekiel 44.** See the whole chapter.
+
+**Nahum 1.** “Behold upon the mountains the feet of a joyful messenger proclaiming peace.”[^xviii-sc-nahum1]
+
+**Haggai 1.** See the whole chapter.
+
+**Zechariah 2.** “He who touches you touches the pupil of my eye.”[^xviii-sc-zech2]
+
+**Malachi 2.** “For the priest's lips will preserve knowledge, and they will seek the law from his mouth, for he is the messenger of the Lord of hosts.”[^xviii-sc-mal2]
+
+**Malachi 3.** “Return to me, and I will return to you, says the Lord of hosts. But you say: In what matter shall we return? Does a man afflict God? Yet you afflict me. And you say: In what matter do we afflict you? In tithes and magnificent gifts. You are cursed with a curse, because you, the whole nation, afflict me. Bring all the tithes to the house where they are to be stored, so that there may be something to eat in my house. And test me in this, says the Lord of hosts: whether I will not open to you the windows of heaven and pour out upon you every kind of blessing. I will rebuke the devourer for you, lest he lay waste for you the fruit of the earth, and he will not render the vine in the field barren for you.”[^xviii-sc-mal3]
+
+**Psalm 105.** “Do not touch the men consecrated to me, and inflict no evil upon my prophets.”[^xviii-sc-ps105]
+
+**Proverbs 3.** “Glorify the Lord from your resources and from the firstfruits of all your produce. Thus your barns will be filled, and your presses will overflow with new wine.”[^xviii-sc-prov3]
+
+**Proverbs 29.** “When prophecy is lacking, the people are scattered; and he who observes the law is blessed.”[^xviii-sc-prov29]
+
+**Ecclesiasticus 7.** “Revere the Lord with your whole soul, and look up to his priests. Love the Creator with all your strength; do not forsake his ministers. See that you fear the Lord and honor the priest; do not deny him his portion, but, as you have been commanded, render it to him,” etc.[^xviii-sc-sir7]
+
+**Ecclesiasticus 35.** “Do not come empty-handed into the Lord's presence.”[^xviii-sc-sir35]
+
+**Matthew 2.** “Opening their treasures, they offered him gifts: gold, frankincense, and myrrh.”[^xviii-sc-matt2]
+
+**Matthew 5.** “You are the salt of the earth. But if the salt has become tasteless, with what will it be salted? It is no longer good for anything except to be cast outside and trampled by men.”
+
+“You are the light of the world; a town cannot be hidden.” More in the same place.[^xviii-sc-matt5]
+
+**Matthew 7.** “Do not give what is holy to dogs, nor cast your pearls before swine, lest they trample them with their feet and turn and tear you.”[^xviii-sc-matt7]
+
+**Matthew 8.** “Foxes have dens, and the birds of heaven nests, but the Son of Man has nowhere to lay his head.”[^xviii-sc-matt8]
+
+**Matthew 9.** “The harvest itself is indeed abundant, but the workers few. Therefore ask the Lord of the harvest to send workers into his harvest.”
+
+**Matthew 10.** See the whole chapter.
+
+**Matthew 12.** “Jesus was going through the grainfields on the Sabbath; his disciples were hungry and began to pluck ears and eat,” etc.
+
+**Matthew 20.** “You know that the rulers of the nations lord it over them,” etc. More in the same place.
+
+**Matthew 23.** “The scribes and Pharisees have sat in Moses' seat. Therefore whatever they command you to observe, observe and do; but do not do according to their deeds, for they say and do not do,” etc. More in the same place.
+
+**Matthew 28.** “All authority in heaven and on earth has been given to me. Therefore go and teach all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe everything whatsoever I have commanded you. And behold, I am with you all the days until the consummation of the age.”[^xviii-sc-matt9-28]
+
+**Luke 4.** “Amen, I say to you: No prophet is accepted in his own country.”
+
+**Luke 6.** “Woe to you when all men praise you; for in this way their fathers treated the false prophets.”
+
+**Luke 12.** See the beginning of the chapter.
+
+**In the Same Place.** “But when they bring you to synagogues and to magistrates and authorities, do not be anxious how or what you should answer, or what you should say; for the Holy Spirit will teach you in that very hour what you ought to say.”[^xviii-sc-luke4-12]
+
+**John 4.** “For Jesus himself testified that a prophet has no honor in his own country.”
+
+**John 7.** “The world cannot hate you, but it hates me because I testify concerning it that its works are evil.”
+
+**John 13.** “Amen, amen, I say to you: Whoever receives anyone whom I send receives me; and whoever receives me receives him who sent me.”
+
+**John 15.** “If the world hates you, know that it hated me before you. If you had been of the world…” More in the same place. Likewise chapter 16.
+
+**John 20.** “As the Father sent me, so I also send you.”
+
+“Receive the Holy Spirit. Whose sins you remit are remitted to them; whose you retain are retained.”[^xviii-sc-john4-20]
+
+**Acts 20.** “But none of these things moves me, nor is my life dear to myself, so that I may complete my course with joy and the ministry which I received from the Lord Jesus to testify to the Gospel of God's grace.”
+
+**In the Same Place.** “Therefore attend to yourselves and to the whole flock, in which the Holy Spirit has placed you as bishops, to govern God's Church, which he acquired with his own blood. For I know this: that after my departure fierce wolves will enter among you, not sparing the flock. And from among your own selves men will arise, speaking perverse things to draw disciples after them. Therefore watch, remembering that for three years, night and day, I did not cease admonishing each one with tears,” etc.
+
+**Acts 21.** “But I am prepared not only to be bound, but also to die at Jerusalem for the name of the Lord Jesus.”
+
+**Acts 23.** “I did not know, brothers, that he was the high priest. For it is written: You shall not speak evil of the ruler of your people.”[^xviii-sc-acts20-23]
+
+**Romans 10.** “But how will they hear without a preacher? And how will they preach unless they are sent? As it is written: How beautiful are the feet of those announcing peace, announcing good things,” etc.
+
+**Romans 15.** “For if they have shared their spiritual things with the Gentiles, these also ought to minister to them in material things.”[^xviii-sc-rom10-15]
+
+**1 Corinthians 3.** “Who then is Paul? And who is Apollos? Only ministers through whom you believed, and as the Lord gave to each. I planted; Apollos watered; but God gave the increase. Thus neither he who plants is anything, nor he who waters, but God who gives the increase. Now he who plants and he who waters are one; yet each will receive his own reward according to his own labor. For we are God's fellow workers; you are God's cultivated field, God's building,” etc.
+
+**In the Same Place.** “But let each one see how he builds upon it. For no one can lay another foundation besides that which has been laid, which is Jesus Christ. But if anyone builds upon this foundation gold, silver…” More in the same place.[^xviii-sc-cor3]
+
+**1 Corinthians 4.** “Let a man regard us in this way: as Christ's ministers and stewards of God's mysteries. Moreover, this is required in stewards: that one be found faithful.”
+
+**In the Same Place.** “Up to this time we both hunger and thirst, and are naked, and are struck with fists, and wander without fixed dwellings, and labor, working with our own hands. Being reviled, we bless; suffering persecution, we endure; being insulted, we entreat. We have become like the refuse of the world, everyone's cast-off waste, to this very day.”[^xviii-sc-cor4]
+
+**1 Corinthians 9.** See the whole chapter.
+
+**In the Same Place.** “For if I preach the Gospel, there is nothing for me to boast of, for necessity lies upon me. But woe to me if I do not preach the Gospel. For if I do this willingly, I have a reward; but if unwillingly, a stewardship has been entrusted to me.” More in the same place.
+
+**1 Corinthians 12.** “And God has appointed some in the Church: first apostles, then prophets, third teachers, then powers, then gifts of healings, helps, governments, kinds of tongues,” etc.
+
+**1 Corinthians 14.** See the whole chapter.[^xviii-sc-cor9-14]
+
+**2 Corinthians 2.** “For we are Christ's good fragrance to God in those who are saved and in those who perish: to the latter indeed an odor of death unto death, but to the former an odor of life unto life.”
+
+**2 Corinthians 3.** “Who also made us fit ministers of the new testament, not of the letter but of the Spirit.”
+
+**2 Corinthians 4.** “Therefore, since we have this ministry, as God has had mercy on us, we do not lose heart, but reject the concealments of dishonor, not walking in craftiness nor handling God's word deceitfully, but by manifestation of the truth commending ourselves to every conscience of men in God's sight. But if our Gospel is still veiled, it is veiled in those who perish, in whom the god of this age,” etc. More in the same place.
+
+**2 Corinthians 5.** “But all things are from God, who reconciled us to himself through Jesus Christ and gave us the ministry of reconciliation: namely, that God was in Christ, reconciling the world to himself, not imputing their sins, and has placed in us the word of reconciliation. Therefore we act as ambassadors in Christ's name,” etc.
+
+**2 Corinthians 5.** “Giving no offense anywhere, lest the ministry be blamed, but in all things commending ourselves as God's ministers, in much endurance, in afflictions, in necessities,” etc. More in the same place.[^xviii-sc-2cor2-6]
+
+**Galatians 1.** “But even if we, or an angel from heaven, preach to you a gospel other than that which we preached to you, let him be anathema. As we have said before, so now I say again: If anyone preaches to you a gospel other than that which you received, let him be anathema.”
+
+**In the Same Place.** “For do I now persuade men, or God? Or do I seek to please men? For if I still pleased men, I certainly would not be Christ's servant.”
+
+**Galatians 2.** “Only that we should remember the poor, which very thing I was also diligent to do.”
+
+**In the Same Place.** “But when Peter had come to Antioch, I opposed him openly, because he was blameworthy.”
+
+**Galatians 6.** “Let him who is instructed in the word share in all good things with him who instructs him.”[^xviii-sc-gal]
+
+**Ephesians 4.** “And he himself gave some as apostles, others as prophets, others as evangelists, others as pastors and teachers, for the restoration of the saints, for the work of administration, for the building up of Christ's body, until we all come to the unity of faith and of the knowledge of God's Son, to a perfect man.”[^xviii-sc-eph4]
+
+**Philippians 1.** “Some indeed preach Christ through envy and contention, but some also through goodwill. Some indeed proclaim Christ out of contention, not purely, supposing that they add affliction to my chains; but others out of charity, knowing that I am set for the defense of the Gospel. What then? Nevertheless in every way, whether through pretext or through truth, Christ is proclaimed,” etc.
+
+**Philippians 3.** “For many walk of whom I have often told you, but now tell you even weeping: enemies of Christ's cross, whose end is destruction, whose god is the belly, and whose glory is in their shame, who mind earthly things.”
+
+**Philippians 4.** “For I have learned to be content with the circumstances in which I am. I know both how to be humbled and how to abound; everywhere and in all things I have been instructed both to be full and to hunger, both to abound and to suffer want. I can do all things through Christ who strengthens me.”[^xviii-sc-phil]
+
+**Colossians 3.** “Let Christ's word dwell in you richly, with all wisdom. Teach and admonish one another with songs and praises and spiritual hymns.”[^xviii-sc-col3]
+
+**1 Thessalonians 2.** “Thus we speak, not as pleasing men, but God, who tests our hearts. For we have never used a word of flattery, as you know, nor a pretext for avarice—God is witness—nor sought glory from men.” More in the same place.
+
+**1 Thessalonians 5.** “But we ask you, brothers, to recognize those who labor among you and preside over you in the Lord and admonish you, that you hold them in the highest esteem through charity because of their work. Be at peace with them.”
+
+**2 Thessalonians 3.** See the whole chapter.[^xviii-sc-thess]
+
+**1 Timothy 3.** See the whole chapter.
+
+**1 Timothy 4.** “Let no one despise your youth, but be an example of the faithful in speech, in conduct, in love, in spirit, in faith, in purity. Until I come, attend to reading, exhortation, and teaching. Do not neglect the gift which is in you, which was given to you through prophecy, with the laying on of hands and the authority of the priesthood.”
+
+**1 Timothy 5.** See the whole chapter.[^xviii-sc-1tim]
+
+**2 Timothy 1.** “For this reason I remind you to stir up God's gift, which is in you through the laying on of my hands.”
+
+**1 Timothy 2.** “Therefore bear afflictions as a good soldier of Jesus Christ. No one who serves as a soldier entangles himself in the affairs of life, so that he may please him who chose him for military service. And if anyone competes, he is not crowned unless he has competed lawfully.”
+
+**2 Timothy 2.** “Strive to present yourself approved to God, a worker not to be ashamed, rightly dividing the word of truth. But pass over profane empty talk, for they will advance to greater ungodliness, and their word will have a spreading effect like the disease of cancer.”
+
+**2 Timothy 2.** “But reject foolish and unlearned questions, knowing that they produce quarrels. Moreover, the Lord's servant ought not to fight, but to be gentle toward everyone, ready to teach, bearing with the evil, instructing with meekness those who oppose, if perhaps God may grant them repentance to acknowledge the truth and they may recover their senses from the devil's snare, having been captured by him for his will.”
+
+**2 Timothy 4.** “Preach the word; press it in season and out of season; reprove, rebuke, exhort with all gentleness and teaching.”
+
+**In the Same Place.** “I have fought the good fight, I have completed the course, I have kept the faith. As for the rest, the crown of righteousness is laid up for me, which the Lord, who is the righteous judge, will render to me on that day; and not only to me, but also to all who love his coming.”[^xviii-sc-2tim]
+
+**Titus 1.** See the whole chapter.
+
+**Titus 2.** “In all things presenting yourself as a pattern of good works, in teaching integrity, gravity, sound and irreproachable speech, so that he who opposes may be put to shame, having nothing evil to say about you.”[^xviii-sc-titus]
+
+**Hebrews 13.** “Remember those who preside over you, who have spoken God's word to you; imitate their faith, considering what the outcome of their manner of life was.”
+
+**In the Same Place.** “Obey those who preside over you and yield, since they watch over your souls as those who will render an account, so that they may do this with joy and not groaning, for that is unprofitable for you.”[^xviii-sc-heb13]
+
+**1 Peter 4.** “If anyone speaks, let him speak as God's oracles. If anyone ministers, let him minister as from the strength which God supplies, so that in all things God may be glorified through Jesus Christ.”
+
+**1 Peter 5.** “Shepherd Christ's flock, so far as lies in you, taking care of it, not under compulsion but willingly; not shamefully seeking gain, but with a ready mind; nor exercising domination over the clergy, but so that you may be examples to the flock. And when that chief of shepherds appears, you will receive the unfading crown of glory.”[^xviii-sc-peter]
+
+**1 John 4.** See the chapter.
+
+**2 John 1.** “If anyone comes to you and does not bring this doctrine, do not receive him into the house, nor say ‘Greetings’ to him. For he who says ‘Greetings’ to him shares in his evil works.”
+
+**Exodus 5.** “Moses returned to the Lord and said: Lord, why have you acted so harshly toward this people? Why have you sent me? For from the time when I came to Pharaoh to speak in your name, he has afflicted this people, and you have not delivered your people,” etc.[^xviii-sc-end]
+
+## Question I. What are the dignity, authority, and excellence of the office of bishops and ministers of the Word?
+
+### Answer
+
+### Origen, On Romans, Book 8
+
+*[Marginal note: A preacher cannot subsist without Christ's power.]*
+
+We, Christ's heralds and preachers, cannot preach, nor would any power of proclaiming remain in us, unless he who sent us were himself present with us.[^xviii-q1-origen8]
+
+### Cyprian, Letters, Book 1, Epistle 11
+
+*[Marginal note: What the power and authority of priests are.]*
+
+But Solomon also, established in the Holy Spirit, testifies and teaches what priestly authority and power are, saying: “With your whole soul fear God, and sanctify his priests.” And again: “Honor God with your whole soul, and honor his priests.” Remembering these precepts, the blessed apostle Paul, according to what we read in the Acts of the Apostles, when it was said to him, “Do you assail God's priest by speaking evil?” answered and said: “I did not know, brothers, that he is the high priest. For it is written: You shall not speak evil of the ruler of the people.” Our Lord Jesus Christ himself also, our King and Judge and God, preserved honor for high priests and priests until the day of his passion, although they had preserved neither the fear of God nor the knowledge of Christ.[^xviii-q1-cyprian111]
+
+### In the Same Author, Book 4, Epistle 9
+
+*[Marginal note: The Church is in the bishop, and the bishop in the Church.]*
+
+And they are the Church: a people united to the priest and a flock adhering to its shepherd. Hence you ought to know that the bishop is in the Church and the Church in the bishop, and that if any are not with the bishop, they are not in the Church; and that those flatter themselves in vain who creep in without having peace with God's priests and think that they communicate secretly among certain persons, since the Church, which is Catholic and one, is not cut apart or divided, but is everywhere connected and joined by the bond of priests who adhere to one another.[^xviii-q1-cyprian49]
+
+### Ambrose, On Priestly Dignity, Chapter 2
+
+*[Marginal note: Episcopal honor cannot be compared even with the greatest splendor of kings.]*
+
+Therefore episcopal honor and sublimity can be matched by no comparisons. If you compare it with the splendor of kings and the diadem of princes, that will be far inferior, more so than if you compare the metal lead to the brightness of gold. For you see the necks of kings and princes bowed to the knees of priests, and, when they have kissed their right hands, they believe that they share in their prayers. What shall I now say concerning the common multitude? For not only has he deserved to be set over it by the Lord, but it is commanded by evangelical precepts that he also protect it with paternal authority.[^xviii-q1-dignity2]
+
+### In the Same Place, Chapter 3
+
+*[Marginal note: A bishop's life should correspond to his doctrine.]*
+
+Nothing in this age is found more excellent than priests, nothing more sublime than bishops, so that, when we display to the eyes the dignity of the episcopate of bishops, we may fittingly recognize what we are, and show by action rather than by name what we are by profession: that the name may agree with the action, and the action answer to the name. Let there not be an empty name and an enormous crime; let there not be lofty honor and a deformed life; let there not be a godly profession and an unlawful action; let there not be religious clothing and irreligious advancement; let there not be an exalted rank and a disgraceful transgression; let there not be a higher chair in the Church while the priest's conscience is found lower; let us not feign a dove's speech and have a dog's mind; let us not display a sheep's profession and have a wolf's ferocity.[^xviii-q1-dignity3]
+
+### In the Same Place
+
+*[Marginal note: Nothing is more miserable than a criminal bishop.]*
+
+Just as we have said that nothing is more excellent than a bishop, so nothing is more miserable if a bishop imperils his holy life, if a priest is held in a crime. And just as it is a lighter thing to fall on level ground, so it is more grievous for one who has fallen from a sublime dignity, because a fall from a height is dashed down with a heavier crash.[^xviii-q1-dignity3b]
+
+### In the Same Place
+
+*[Marginal note: Bishops' vices are dangerous.]*
+
+Episcopal honor is indeed illustrious before men, but if it suffers a downfall, the grief is great. For the higher the episcopal rank is above the others, the more grievous is its downfall if it slips through negligence. Great sublimity ought to have great caution. Great honor ought to be surrounded with greater solicitude.[^xviii-q1-dignity3c]
+
+### Ambrose, Letters, Book 5, Epistle 21
+
+*[Marginal note: The dignity of the priesthood is to be placed before life.]*
+
+Ambrose is not worth so much that for his own sake he should cast down the priesthood. One man's life is not worth as much as the dignity of all priests.[^xviii-q1-ambrose521]
+
+### Cyril, On John, Book 8, Chapter 13
+
+*[Marginal note: The dignity of ministers.]*
+
+Truly great is the dignity of Christ's minister, that he is to be honored by God the Father, since men consider it a great thing if they are honored by a prince or an earthly king with a fleeting honor that immediately vanishes. But far greater also are the kindness and humanity of God the Father, that he is willing to honor one who has honored Christ his Son, although that person is placed far beneath his majesty.[^xviii-q1-cyril813]
+
+### Bernard, On the Song of Songs, Sermon 12
+
+*[Marginal note: With what reverence bishops are to be received.]*
+
+Brothers, let us reverence bishops, but let us stand in awe of their labors. If we weigh their labors, we shall not covet their honors; nor shall we disparage them, but honor them. For you inhumanly criticize the works of those whose burdens you flee. A woman spinning at home rashly rebukes a man returning from battle.[^xviii-q1-bernard12]
+
+### Ignatius the Martyr, Epistle 3
+
+*[Marginal note: Bishops are to be obeyed.]*
+
+Hold your bishop in modesty and reverence, as Christ. For thus the holy apostles commanded you: He who obeys the bishop and presbyters is within the altar and is pure; but he who does anything without bishops and presbyters is outside the altar, defiled in conscience and worse than an unbeliever. For what is a bishop but one who, by the power of Christ God, whose rule he follows as a man, possesses a power higher than every dominion and every principality? And what is the presbytery but a holy council, the bishop's counselors and assessors?[^xviii-q1-ignatius3]
+
+### In the Same Place
+
+*[Marginal note: What is to be judged concerning the disobedient in the Church.]*
+
+Therefore one who is unwilling to obey these must be considered wholly alien from all piety and religion, as one who dares to despise Christ and diminish his institution.[^xviii-q1-ignatius3b]
+
+### In the Same Author, Epistle 7
+
+*[Marginal note: The dignity of the bishop in the Church, and of the king in the realm, is the greatest.]*
+
+For of all beings, I shall not say that none can be found superior to God, but none can even be found like him. In the Church, however, no one's dignity is greater than that of the bishop who has received from God the most holy office of spreading salvation throughout the whole world. But among those who are in any realm, there is no dignity greater than the king's, etc.[^xviii-q1-ignatius7]
+
+## Question II. How ought the election of bishops and ministers to take place, and what sort of people should be elected?
+
+### Answer
+
+### Origen, On Leviticus, Homily 6
+
+*[Marginal note: What things are to be required in the ordination of a priest.]*
+
+Therefore, although the Lord had commanded concerning the appointment of the high priest, and the Lord had chosen him, nevertheless the congregation also is summoned. For in ordaining a priest, the people's presence also is required, so that all may know and be certain that the one who is more excellent than all the people, more learned, holier, more eminent in every virtue, is the one chosen to the priesthood—and this with the people standing by, lest afterward any reconsideration or any scruple remain for anyone. This, moreover, is what the apostle also commands in the ordination of a priest, saying: “But he must also have a good testimony from those who are outside.”[^xviii-q2-origen6]
+
+### Ignatius the Martyr, Epistle 7
+
+*[Marginal note: The dignity of the priesthood.]*
+
+For the dignity of the priesthood occupies the highest place among all the good things found among men. If anyone madly despises it, he does not injure a man with dishonor, but God himself and Christ Jesus, who, by his privilege of primogeniture and the condition of his nature, which he has like the Father's, is alone and truly the high priest.[^xviii-q2-ignatius7]
+
+### Cyprian, Letters, Book 1, Epistle 4
+
+*[Marginal note: With what diligence priests are to be chosen.]*
+
+Therefore those whom it is established that God hears ought to be chosen for God's priesthood with full diligence and sincere examination. Nor should the people flatter themselves, as though they could be immune from the contagion of the offense while communicating with a sinful priest and commending their consent to their superior's unjust and unlawful episcopate.[^xviii-q2-cyprian14a]
+
+### In the Same Place
+
+*[Marginal note: A priest is to be chosen with the people present.]*
+
+Therefore the people, obeying the Lord's precepts and fearing God, ought to separate themselves from a sinful superior and not associate themselves with the sacrifices of a sacrilegious priest, since they themselves especially have the power either to choose worthy priests or to reject the unworthy. We see that this very thing also descends from divine authority: that a priest should be chosen in the people's presence, under the eyes of all, and approved as worthy and suitable by public judgment and testimony, just as in Numbers the Lord commanded Moses, saying: “Take Aaron your brother and Eleazar his son, and place them upon the mountain before the whole congregation, and strip Aaron of his robe and clothe Eleazar his son, and let Aaron be gathered and die there.”
+
+God commands that the priest be appointed before the whole congregation: that is, he instructs and shows that priestly ordinations ought to take place only with the knowledge of the people standing by, so that, with the people present, either the crimes of the evil may be exposed or the merits of the good proclaimed, and the ordination may be just and lawful which has been examined by the suffrage and judgment of all. This afterward is observed according to divine teachings in the Acts of the Apostles, when Peter speaks to the people concerning the ordination of a bishop in Judas's place: “Peter,” it says, “arose in the midst of the disciples; and the multitude was together.”[^xviii-q2-cyprian14b]
+
+### In the Same Place
+
+*[Marginal note: Ministers of the Word are to be chosen in the people's presence.]*
+
+And we observe that the apostles kept this not only in the ordinations of bishops and priests, but also of deacons. Concerning this very thing it is written in the Acts of the Apostles: “And those twelve,” it says, “called together the whole people of the disciples and said to them.” This indeed was done with the whole people summoned so diligently and cautiously for this reason: lest any unworthy person creep into the ministry of the altar or into the priestly position. For God himself manifests through the prophet Hosea that the unworthy are sometimes ordained, not according to God's will but according to human presumption, and that these things which do not come from lawful and just ordination displease God, saying: “They have appointed a king for themselves, and not through me.”[^xviii-q2-cyprian14c]
+
+### In the Same Author, Epistle 6
+
+*[Marginal note: One ordained by himself cannot be a bishop.]*
+
+Novatian is not in the Church, nor can he be reckoned a bishop, since, despising evangelical and apostolic tradition, succeeding no one, he has been ordained by himself. For one who has not been ordained in the Church can in no way have or hold the Church.[^xviii-q2-novatian]
+
+### Cyprian, Letters, Book 1
+
+*[Marginal note: The election of a priest rests with the people.]*
+
+The people have the power either to choose worthy priests or to reject the unworthy. We see that this very thing also descends from divine authority: that a priest should be chosen in the people's presence, under the eyes of all, and approved as worthy and suitable by public judgment and testimony. See more in the same place, and excellent things.[^xviii-q2-cyprian-repeat]
+
+### In the Same Place
+
+*[Marginal note: A bishop is to be chosen with the people present.]*
+
+From divine tradition and apostolic observance, that which is kept among us also and throughout almost all the provinces must diligently be observed and held: that, for ordinations duly to be celebrated, the nearest bishops of the same province should come together to the people for whom a superior is being ordained, and a bishop should be chosen with the people present, who know each person's life most fully and have observed each one's conduct from his manner of living.[^xviii-q2-cyprian-provincial]
+
+### Chrysostom, On Romans
+
+*[Marginal note: Ministers must neither take anything away from the Word nor add anything to it.]*
+
+“Because it is proclaimed.” He said well, “Because it is proclaimed,” showing that nothing ought to be added to what has been said and nothing taken away. For it is not the messenger's special task to do anything except convey what has been entrusted to him. Hence a priest also is called a messenger, because he announces not his own things, but those of the sender.[^xviii-q2-chrys-rom]
+
+### Jerome, To Oceanus
+
+*[Marginal note: What sort of bishop is to be chosen.]*
+
+As a future shepherd of the Church, such a man is chosen that, in comparison with him, the others may rightly be called a flock. Rhetoricians define an orator as a good man skilled in speaking. First an irreproachable life is sought, then an irreproachable tongue, so that he may deservedly be looked up to as learned. For he loses the authority to teach whose speech is destroyed by his deed.[^xviii-q2-oceanus]
+
+### Bernard, On the Feast of the Apostles Peter and Paul, Sermon 1
+
+*[Marginal note: Teachers should be appointed who are gentle, powerful, and wise.]*
+
+It was fitting that such shepherds and teachers be appointed for the human race as were gentle and powerful, and no less wise: gentle, so that they would receive me kindly and mercifully; powerful, so that they would protect me bravely; wise, so that they would lead me to life and along the way which leads to the city.[^xviii-q2-bernard1]
+
+### In the Same Place
+
+*[Marginal note: Why great sinners were called by God to the ministry.]*
+
+Therefore God gave me these men, who were both men and sinners, who in themselves and from themselves would learn how widely they ought to have mercy on others. For, guilty of great offenses, they will readily grant pardon to great offenses, and in the measure in which it has been measured to them, it will be measured back to us. The apostle Peter sinned a great sin, and perhaps there is none greater than it, and he obtained pardon as swiftly as he did easily.[^xviii-q2-bernard1b]
+
+## Question III. What are the duties of bishops and ministers?
+
+### Answer
+
+### Tertullian, On Repentance
+
+*[Marginal note: Whether much speaking is shameful in instruction in the Scriptures.]*
+
+No much speaking in edification is shameful, if it is ever shameful. Therefore, if the discussion concerns some good, the matter requires that the contrary of that good also be recounted. For you will illuminate more clearly what ought to be pursued if you have accordingly set forth what ought to be avoided.[^xviii-q3-tertullian]
+
+### Origen, On Leviticus, Chapter 9, Homily 7
+
+*[Marginal note: The two works of a high priest: to learn and to teach.]*
+
+These are the high priest's two works: either to learn from God by reading the divine Scriptures and frequently meditating, or to teach the people. But he should teach those things which he himself has learned from God, not from his own heart or from human sense, but what the Holy Spirit teaches. There is also another work. What does Moses do? He does not go to wars; he does not fight against enemies. But what does he do? He prays; and as long as he prays, his people conquer. If he relaxes and lets down his hands, his people are conquered and put to flight.[^xviii-q3-origenlev]
+
+### Origen, On Romans, Book 10
+
+*[Marginal note: What things are to be observed by the rulers of churches.]*
+
+These things are to be observed by the leaders and rulers of churches and kept with diligent attention: that they should neither be seen to speak anything of those things which Christ has not accomplished through them, nor disparage the labors and endeavors of others.[^xviii-q3-origenrom]
+
+### Hilary, On the Trinity, Book 8
+
+*[Marginal note: A twofold care is to be taken in refuting heretics.]*
+
+But in refuting their empty talk we have a twofold care: first, that we teach what is holy, perfect, and sound, lest our discourse, wandering through certain deviations and windings and emerging from devious and errant tunnels, seek the truth rather than display it; then, that we lay open to everyone's consciousness that those very things which they fit together by the subtleties of empty and deceptive opinions to produce a flattering appearance of truth are ridiculous and foolish. For it is not enough for us to have taught what is pious, unless these very things are understood to be such through the refutation of what is impious.[^xviii-q3-hilary8]
+
+### Cyprian, Letters, Book 1, Epistle 3
+
+*[Marginal note: Ministers must beware lest anyone perish from the Church through their fault.]*
+
+As far as we are concerned, brother, it accords with our conscience to take care that no one perish from the Church through our fault. But if anyone of his own accord and through his own offense has perished, and has been unwilling to do penance and return to the Church, we, who have taken thought for his health, will be blameless on the day of judgment; those alone will remain in punishments who have been unwilling to be healed by the wholesomeness of our counsel.[^xviii-q3-cyprian13a]
+
+### In the Same Place
+
+*[Marginal note: Ministers of the Word who please men offend God.]*
+
+It makes a difference whether one desires to win men's favor or God's. If men are pleased, the Lord is offended. But if we strive and labor for this, that we may, if possible, please God, we ought also to despise human insults and evil speaking.[^xviii-q3-cyprian13b]
+
+### Cyprian, To Pompeius
+
+*[Marginal note: It belongs to a bishop to teach and to learn.]*
+
+A bishop ought not only to teach, but also to learn. For he also teaches better who grows daily and advances by learning better things.[^xviii-q3-pompeius]
+
+### Chrysostom, On Romans
+
+*[Marginal note: The entrusted Word is to be received and faithfully distributed, not called into question.]*
+
+We have not been sent to contend with syllogisms, but to distribute what has been entrusted to us. For when anything is defined and published by the Lord, the things said ought not to be diverted by the hearers into questioning and curious doubt, but only received simply. For the apostles were sent for this: to speak the things they had received, not to add anything of their own.[^xviii-q3-chrys-rom]
+
+### Chrysostom, On the Faith of Hannah, Homily 5
+
+*[Marginal note: Preachers should sow seeds even when no one pays attention.]*
+
+Therefore the preacher ought, even if no one pays attention, to cast seeds and deposit money, so that afterward the Lord may demand an account not from him, but from the bankers.[^xviii-q3-hannah5]
+
+### Chrysostom, On Lazarus, from Luke Chapter 16, Sermon 1
+
+*[Marginal note: A preacher ought to perform his duty even if no one listens.]*
+
+But if even after our admonition they persist in the same vices, not even so shall we cease advising you of what is right. For springs of water continue to flow even if no one comes to draw water; and fountains send out their streams although no one draws; and rivers flow no less even if no one drinks. So also one who preaches ought, although no one listens, nevertheless to perform whatever lies in his power. Indeed, this law has been prescribed by the gracious God for us who have undertaken the administration of the sacred word: that we never grow weary of doing what lies in us, nor keep silence at any time, whether there is someone who listens or someone who passes by, neglecting what is said.[^xviii-q3-lazarus1]
+
+### Chrysostom, On John, Chapter 3, Homily 23
+
+*[Marginal note: Divine mysteries are not to be investigated curiously, but to be received with the greatest piety.]*
+
+But we, not ignorant of these things, shall beware of searching into the divine mysteries, nor suppose that they are accomplished by the necessity of human affairs, but shall understand everything with the greatest piety and give faith to the Scriptures. For a curious and excessive investigator of divine things makes no progress and finds nothing except the ultimate punishment.[^xviii-q3-john323]
+
+### Jerome, On the Life of Clerics
+
+*[Marginal note: What the duties of ministers are.]*
+
+It belongs to your duty to visit the sick, to know the households of matrons and their children, and to keep the secrets of noble men. It belongs to your duty to guard not only your eyes but also your tongue. Never discuss women's beauty, nor let one household learn through you what is done in another. Hippocrates binds his disciples by oath before he teaches them, and compels them to swear to his words; he exacts silence by an oath and prescribes speech, gait, dress, and manners. How much more ought we, to whom the care of souls has been entrusted, to love the households of all Christians as our own! Let them know us rather as consolers in their griefs than as guests at their feasts in prosperity. A cleric is easily despised who, when often invited, does not refuse to go to dinner. Never asking, let us seldom accept when requested. For it is more blessed to give than to receive. For somehow even the man who begs to be allowed to give, once you have accepted, judges you more cheaply; and, in a wonderful way, if you have refused him when he asks, he afterward reveres you more.[^xviii-q3-clerics]
+
+### Ambrose, Letters, Book 5, Epistle 21
+
+*[Marginal note: Ministers cannot alienate the Church's goods or hand them over to another.]*
+
+When it was proposed that we should now hand over the Church's vessels, I made this reply: that if anything of mine were demanded—an estate, a house, gold, or silver—I would gladly offer what belongs to my own right; that I could take nothing away from God's temple, nor hand over what I had received to guard, not to hand over. Moreover, I was taking thought also for the emperor's salvation, because it would be expedient neither for me to hand it over nor for him to receive it.[^xviii-q3-ambrose521]
+
+### In the Same Place
+
+*[Marginal note: What the ministers' treasury is, and what their defense is.]*
+
+If he asks for tribute, we do not refuse; the Church's lands pay tribute. If the emperor desires the lands, he has the power to claim them; none of us intervenes; the people's contribution can abound for the poor. Let them not stir up envy concerning the lands; let them take them, if that is their pleasure. I do not give them to the emperor, but I do not refuse them. They seek gold; I can say: “I do not seek silver and gold.” But they stir up envy because gold is expended, and I do not shudder at this envy. I have treasurers. My treasurers are Christ's poor; I know how to gather this treasure. Would that they would always lay this charge against me: that gold is expended on the poor! But if they object that I seek defense from them, I do not deny it; indeed, I court it. I have a defense, but in the prayers of the poor. Those blind and lame, weak and old people are stronger than sturdy warriors.[^xviii-q3-ambrose-treasury]
+
+### In the Same Author, Book 9, Epistle 70
+
+*[Marginal note: What ought especially to concern ministers.]*
+
+Hence our chief concern as priests is to cut away those vices which are seen to spread to very many people.[^xviii-q3-ambrose970]
+
+### Augustine, Dialogue on the Questions of Orosius, Question 65
+
+*[Marginal note: How ministers sent by God are to be recognized.]*
+
+**Orosius.** How can we know who is sent by God?
+
+**Augustine.** Recognize as sent by God not the man whom the praise—or rather the flattery—of a few men chooses, but the man whom both his life and excellent conduct, and also the action of apostolic priests, commend; or also one approved by the judgment of all the people, who does not desire to preside and does not give money to acquire the honor of the episcopate. For one of the fathers elegantly described the man who hastens to preside, saying: “Let him know that he is not a bishop who desires to preside, not to benefit.”[^xviii-q3-orosius65]
+
+### Augustine, On the Twelve Degrees
+
+*[Marginal note: A bishop must weigh the greatness of his burden.]*
+
+See the long sermon of Augustine on the office of ministers, On the Seasons 165.[^xviii-q3-degrees]
+
+### Bernard, On the Song of Songs, Sermon 59
+
+*[Marginal note: A rule to be observed in preaching.]*
+
+I gladly hear the voice of that teacher who arouses not applause for himself, but lamentation in me. You truly show yourself a turtledove if you teach with groaning. And if you wish to persuade, you must endeavor to do so by groaning rather than by declaiming. You will give your voice a voice of power if you know that you have first persuaded yourself of what you urge. The voice of deed is stronger than that of the mouth. Do as you speak, and you will more easily not only amend me, but also free yourself from no slight reproach.[^xviii-q3-bernard59]
+
+### Bernard, Sermon 78
+
+*[Marginal note: Diligence and care are to be applied in the ministry.]*
+
+Therefore attend to yourselves, all of you who have received the work of this ministry. Attend, I say, to yourselves and to the precious deposit entrusted to you. It is a city: keep watch for its protection and concord. It is a bride: strive for her adornment. They are sheep: attend to their pasture.[^xviii-q3-bernard78]
+
+### Bernard, On Consideration, Book 1
+
+*[Marginal note: A brief and pure account of the truth.]*
+
+Nothing makes the truth manifest so effortlessly as a brief and pure account.[^xviii-q3-consideration1]
+
+### Cyril, On John, Book 2, Chapter 47
+
+*[Marginal note: How the doctrine of faith is to be handed down.]*
+
+Let us who have received the authority to teach attend, I ask, to this: that it is better to hand down the faith simply to neophytes than expounded with a more profound account of matters. For Paul also says that he nourished some with milk, namely those who could not yet digest more solid foods. And wisely did Solomon advise that you should know the souls of your flock, to admonish that doctrine must be accommodated proportionately to each person's capacity.[^xviii-q3-cyril247]
+
+### In the Same Author, Book 3, Chapter 27
+
+*[Marginal note: Let us learn not to be deceived by sweetness of words.]*
+
+Hence let the prelates of the Church learn not to be deceived by sweetness of words and petty flatteries, which are commonly used by all who do not think rightly concerning the faith of Christ. For they ought not to repay them with silence concerning their ignorance, as though in reward for the praise with which they are treated by them. For they must be reproved, so that they themselves may turn to better things and others may be strengthened by their example.[^xviii-q3-cyril327]
+
+### In the Same Author, Book 5, Chapter 21
+
+*[Marginal note: The mysteries of Holy Scripture are not to be set before opponents of the Word.]*
+
+But it was said by the author of Ecclesiasticus: “Where there is no hearing, do not pour out speech.” And the Lord himself taught us in the Gospel: “Do not give what is holy to dogs, nor cast your pearls before swine, lest they trample them with their feet and the dogs turn and destroy you.” By this word indeed we are admonished that the deepest sacraments of divine truth and sublime mysteries are not to be set before opponents or despisers of the truth, lest they either mock them or reject them more fiercely.[^xviii-q3-cyril521]
+
+### Jerome, On Leviticus
+
+*[Marginal note: The two works of a high priest.]*
+
+These are the high priest's two works: to learn from God by reading the divine Scriptures and frequently meditating, or to teach the people. But he should teach those things which he himself has learned from God, not from his own heart or human sense, but what the Holy Spirit teaches. There is also another work which Moses did. He does not go to wars; he does not fight against enemies. But what does he do? He prays; and as long as he prays, his people conquer. If he relaxes and lets down his hands, his people are conquered and put to flight. Therefore let the Church's priest pray unceasingly, so that the people who are under him may conquer, etc.[^xviii-q3-jeromelev]
+
+### Augustine, The City of God, Book 19, Chapter 19
+
+*[Marginal note: Bishop is a name of burden, not of honor.]*
+
+“Bishop” is a name of burden, not of honor. For it is a Greek term derived from this: that the one placed over others oversees those over whom he is placed, namely by taking care of them. For *epi* means “over,” while *scopos* is “attention.” Therefore, if we wish, we can render the Greek *episcopus* in Latin as “to oversee,” so that he who has loved to preside, not to benefit, may understand that he is not a bishop.[^xviii-q3-city1919]
+
+### Chrysostom
+
+*[Marginal note: How priests are both many and few.]*
+
+Many priests and few priests: many in name and few in deed. Therefore see, brothers, how you sit upon the chair, because the chair does not make the priest, but the priest the chair; the place does not sanctify the man, but the man sanctifies the place. Not every priest is holy, but every holy man is a priest. He who has sat well upon the chair receives the chair's honor; he who has sat badly does injury to the chair. And therefore an evil priest acquires from his priesthood a crime, not a dignity. You sit in your own judgment. But if you have lived well and taught well, you instruct the people; if you have taught well and lived badly, you will be your own sole condemner.[^xviii-q3-chrys-chair]
+
+### Apostolic Canon
+
+Let councils of bishops be held twice a year, so that they may examine among themselves the doctrines of piety and remove ecclesiastical disputes as they arise.[^xviii-q3-apostolic]
+
+### Fourth Council of Carthage
+
+Let a bishop have inexpensive furnishings and a poor table, and seek the authority of his dignity through the merits of faith and life.[^xviii-q3-carthage4]
+
+### Sixth Council of Carthage
+
+No cleric may have a tavern or workshop; for if he is forbidden to enter such a tavern, how much more to serve others in it. But if anyone has done such a thing, let him either cease or be deposed.[^xviii-q3-carthage6]
+
+### Fourth Council of Carthage
+
+Let a cleric neither grow his hair long nor shave his beard.[^xviii-q3-carthage4-hair]
+
+## Question IIII. With what doctrine, conduct, and life ought ministers to be endowed, so that they may edify by doctrine and life together?
+
+### Answer
+
+### Origen, On Romans, Book 10
+
+*[Marginal note: What the life of ministers ought to be.]*
+
+Therefore, just as when high priests offered sacrifice they necessarily had to take care that there was no stain in the victim, no blameworthy defect, so that it might be acceptable and pleasing to God, so also one who sanctifies the Gospel and announces God's word ought in every way to take care that no stain arise in preaching, no defect in teaching, no fault in instruction; but, if I may say so, if it can be done, he should first sacrifice himself, first slay himself to vices and first mortify his own members to sin, so that not only by doctrine but also by the example of life he may make the salvation of his disciples—his offering—acceptable to God.[^xviii-q4-origen10]
+
+### Hilary, On the Trinity, Book 8
+
+*[Marginal note: Both are required in a priest, neither without the other: innocence of life and learning.]*
+
+For it does not immediately belong to a good and useful priest either merely to act innocently or merely to preach knowledgeably, since an innocent man benefits only himself unless he is learned, and a learned man lacks authority in teaching unless he is innocent.[^xviii-q4-hilary8a]
+
+### In the Same Place
+
+*[Marginal note: Why ministers who feign faith are said not to be subject to faith.]*
+
+For there are many who, feigning faith, are not subject to faith; they themselves establish faith for themselves rather than receive it, puffed up with a sense of human vanity, while they understand what they wish and are unwilling to understand what is true, although the truth of wisdom is sometimes to understand things you do not wish. But speech of folly follows this wisdom of the will, because what is foolishly understood must necessarily also be foolishly preached.[^xviii-q4-hilary8b]
+
+### Cyprian, Letters, Book 3, Epistle 21
+
+*[Marginal note: Let a bishop be a pattern for the flock.]*
+
+As destructive as the superior's downfall is for the fall of his followers, so useful and salutary, on the contrary, is it when a bishop presents himself to the brothers as a firmness of faith to be imitated.[^xviii-q4-cyprian321]
+
+### Chrysostom, On Genesis, Chapter 1
+
+*[Marginal note: Let ministers edify by life and doctrine together.]*
+
+For God does not wish a Christian to be content with himself alone, but to edify others, not through doctrine only, but through life and conduct. Nor does anything so lead us into the way of truth as care for our manner of living. For the things we say are not considered so much as the things we do. And so that you may know that this is so: although we philosophize endlessly in words and discourse about patience, if, when the occasion comes, we do not demonstrate it by works, our words will not profit so much as our works will harm. But if before and after our words we have displayed a pattern of works, we shall be regarded as worthy to admonish others concerning those things which we fulfill through works. For Christ also called such people blessed, saying: “Blessed is he who has done and taught.” See that he placed the deed first, and afterward the doctrine. Indeed, when the deed goes before, even if teaching does not follow, the works themselves suffice more than any voice to teach those who look to us. Therefore let us aim everywhere at this: to teach first by works and afterward by words, lest we too hear from blessed Paul: “You who teach another, do you not teach yourself?” And when we wish to admonish another to do honorably some necessary thing, let us first strive to do that same thing ourselves, so that we may have greater confidence in speaking and all our care may be for the salvation of souls.[^xviii-q4-chrysgen1]
+
+### Jerome, Against the Luciferians
+
+*[Marginal note: Why a bishop is appointed in the Church.]*
+
+Therefore a bishop is appointed in the Church to restrain the people from error. How great will the error among the people be when the teacher himself errs! How will he who is himself a sinner be able to remit sins? How will a sacrilegious man make anyone holy?[^xviii-q4-luciferians]
+
+### Jerome, Letter to Fabiola
+
+*[Marginal note: With what doctrine a bishop ought to be endowed.]*
+
+Such ought to be the knowledge and learning of God's high priest that even his steps and movements and all things about him are vocal. Let him conceive the truth in his mind and make it resound in all his bearing and adornment, so that whatever he does, whatever he says, may be instruction for the peoples.[^xviii-q4-fabiola]
+
+### Jerome, On Titus, Chapter 1
+
+*[Marginal note: Unless a bishop is without crime, he cannot reprove others.]*
+
+How can the ruler of the Church remove evil from her midst if he has fallen into a similar offense? Or with what freedom can he correct a sinner when he silently answers himself that he has committed the same things which he reproves?[^xviii-q4-titus1]
+
+### Jerome, To Nepotian
+
+*[Marginal note: What a bishop's life ought to be.]*
+
+A bishop's glory is to provide resources for the poor. The disgrace of all priests is to be zealous for their own riches.[^xviii-q4-nepotian1]
+
+### In the Same Place
+
+*[Marginal note: Let us learn what we are to teach.]*
+
+Read the divine Scriptures frequently; indeed, let sacred reading never be laid aside from your hands. Learn what you are to teach.[^xviii-q4-nepotian2]
+
+### In the Same Place
+
+*[Marginal note: Let works not put speech to shame.]*
+
+Let your works not put your speech to shame, lest, when you speak in the Church, anyone silently answer: “Why then do you yourself not do these things which you say?”[^xviii-q4-nepotian3]
+
+### In the Same Place
+
+*[Marginal note: How one should teach in the Church.]*
+
+When you teach in the Church, let not the people's clamor but their groaning be aroused; let the tears of your hearers be your praises. Let a presbyter's speech be seasoned with the reading of the Scriptures. I do not want you to be a declaimer and a contentious talker, chattering without reason, but skilled in the mysteries and most learned in the sacraments of your God.
+
+To roll out words and by rapidity of speech arouse admiration for oneself among an unskilled crowd belongs to unlearned men. Nothing is so easy as to deceive a lowly and unlearned assembly by fluency of tongue, which admires all the more whatever it does not understand.[^xviii-q4-nepotian4]
+
+### Ambrose, On Priestly Dignity, Chapter 4
+
+*[Marginal note: What a bishop's life should be.]*
+
+Let a bishop be so strong in wisdom that he may not only sufficiently teach the people entrusted to him, but also repel from the Catholic Church the objections of every heresy, lest through his own inexperience he fail to teach the inexperienced, and, overtaken by a fall of this kind, what is written happen to him: “A blind man giving guidance to a blind man: both fall into the pit.”[^xviii-q4-dignity4]
+
+### Ambrose, On Duties, Book 1, Chapter 50
+
+*[Marginal note: Let bishops' life agree with their doctrine.]*
+
+We observe how much is required in us: that the Lord's minister abstain from wine, that he be supported by a good testimony not only of the faithful but also from those who are outside. For it is fitting that public esteem and attestation be witnesses to our actions and works, lest the office be disparaged, so that one who sees a minister of the altar adorned with appropriate virtues may praise their author and reverence the Lord who has such servants. For the Lord is praised where his possession is pure and the discipline of his household innocent.[^xviii-q4-duties150]
+
+### Ambrose, Letters, Book 1, Epistle 6
+
+*[Marginal note: Priests' life should differ greatly from the people's life.]*
+
+Nothing common is sought in priests, nothing popular, nothing shared with the pursuits, practices, and manners of an unruly multitude. Priestly dignity claims for itself a sober gravity apart from disturbances, a serious life, and a singular weight. For how can he be revered by the people who has nothing separate from the people, nothing different from the multitude? For what should someone admire in you if he recognizes his own things in you, if he sees nothing in you that he finds beyond himself, if he encounters in you, whom he thinks he should revere, the things of which he is ashamed in himself? More in the same place.[^xviii-q4-ambrose16]
+
+### Ambrose, On Priestly Dignity, Book 1, Chapter 5
+
+*[Marginal note: When the head is diseased in the Church, all the members languish.]*
+
+For just as, when the head is corrupted by more violent diseases, the rest of the body must necessarily be fatally flooded by the overflow of the disease above, so also those who are seen to be the Church's head corrupt the brotherly body with a pestilential disease, so that nothing of the whole body's structure can escape unwounded which the deadly poison of negligent priests' viciousness has infected.[^xviii-q4-dignity15]
+
+### Augustine, On the Twelve Degrees
+
+*[Marginal note: Let ministers' life cooperate with their doctrine.]*
+
+Hearers disdain to do what the teaching says when they see that the preacher's works differ from the words of his preaching. For the preacher's authority never becomes effective unless he has fixed it in the hearer's heart by the disposition of his deed.[^xviii-q4-degrees1]
+
+### In the Same Place
+
+*[Marginal note: Let teachers be without crime.]*
+
+Therefore let teachers consider whether they may be subject to greater punishment if they more abundantly provide an occasion of destruction for very many.[^xviii-q4-degrees2]
+
+### Bernard, On the Song of Songs, Sermon 59
+
+*[Marginal note: A rule to be observed in preaching.]*
+
+I gladly hear the voice of that teacher who arouses not applause for himself, but lamentation in me. You truly show yourself a turtledove if you teach with groaning. And if you wish to persuade, you must endeavor to do so by groaning rather than by declaiming. You will give your voice a voice of power if you know that you have first persuaded yourself of what you urge; the voice of deed is stronger than that of the mouth. Do as you speak, and you will more easily not only amend me, but also free yourself from no slight reproach.[^xviii-q4-bernard59]
+
+### Bernard, Sermon 78
+
+All desire to be successors; few to be imitators. Oh, would that they were found as vigilant as they run eagerly to the chair![^xviii-q4-bernard78]
+
+### Bernard, On Consideration, Book 1
+
+*[Marginal note: A monstrous thing, when teachers' life differs from their doctrine.]*
+
+It is a monstrous thing: the highest rank and the lowest mind; the first seat and the lowest life; a grandiloquent tongue and idle hands; much speech and no fruit; a grave countenance and frivolous action; immense authority and wavering stability.[^xviii-q4-consideration1]
+
+### Cyril, On John, Book 5, Chapter 12
+
+*[Marginal note: Augustine's fearful words concerning the learned.]*
+
+Whom would these words of Augustine not rightly terrify? “The unlearned and simple seize heaven, but we learned men with our sciences sink down to hell,” namely when these puff us up and do not edify us.[^xviii-q4-cyril512a]
+
+### In the Same Place
+
+*[Marginal note: How ministers can escape the sad sentence of judgment.]*
+
+So that, with God as our helper, we may escape this sad sentence of judgment, let us strive more earnestly to apply our knowledge of the law to good work, and turn it, as far as our strength permits, to our own and others' benefit, so that we may instruct many in righteousness, both by word and by deed, and at last shine like stars through everlasting eternities, enrolled in the number of those of whom it is said: “Those who have been learned will shine like the splendor of the firmament.”[^xviii-q4-cyril512b]
+
+### Gregory Nazianzen, Apology
+
+*[Marginal note: One who teaches others must be endowed with manifold learning.]*
+
+Therefore to wish to instruct others before we ourselves have been sufficiently instructed, and to learn pottery on a large jar, as the proverb says—that is, to practice piety upon others' souls—seems to belong to those who are both senseless and rash: senseless, indeed, if they do not perceive their own inexperience; but rash if, perceiving it, they dare to undertake this task.
+
+The wise among the Hebrews say that formerly the Hebrews had a law, both useful and celebrated, that not every age should be admitted to every part of Scripture, because this is not expedient, nor can everything immediately be understood by everyone. Indeed, such things may even harm many when they appear more profound. But some writings were permitted to all from the beginning as common, whose outward forms, as it were their bodies, are not objectionable; others, however, were entrusted only to those who had passed their twenty-fifth year.[^xviii-q4-gregory-apology]
+
+### In the Same Place
+
+*[Marginal note: Ministers must flee ambition and vainglory.]*
+
+Therefore do not dishonor accustomed things; do not hunt after novelties in order to excel among very many. A small portion with security is better than a great one with anxiety. Let Solomon's counsel teach you: “Better is a poor man walking in his simplicity.” As also through this proverb it is wisely said: A man poor in speech and knowledge walks in simple words, and in them is saved, as it were, in weakness, far more than one foolish and crafty in his lips, who trusts in demonstration in his discourses and makes Christ's cross void. The thing is better than speech, because of the force that is in speech, where weakness of demonstration is a diminution of truth. Why do you seek to fly to heaven when you go on foot? Why do you too measure the water with your hands, heaven with your palms, and the whole earth with your fist? Vast are the elements, and measured only by their Maker.[^xviii-q4-gregory-apologyb]
+
+### Apostolic Canon
+
+Let a bishop, presbyter, or deacon who is devoted to gambling or drunkenness either desist or certainly be condemned.[^xviii-q4-canon-gambling]
+
+### In the Same Place
+
+Let a bishop, presbyter, or deacon who exacts interest from debtors either desist or certainly be condemned.[^xviii-q4-canon-interest]
+
+## Question V. What ought ministers' dispositions toward their hearers to be in reproving and chastising? How ought they to correct? Etc.
+
+### Answer
+
+### Cyprian, Letters, Book 1, Epistle 3
+
+*[Marginal note: The meekness and mildness of God's priests.]*
+
+I forgive everything; I overlook many things, in my zeal and desire to gather the brotherhood together. Even things committed against God I do not examine with the full judgment of religion. By forgiving offenses more than I ought, I almost offend myself. With ready and full love I embrace those returning with penitence, confessing their sin with humble and simple satisfaction.[^xviii-q5-cyprian13a]
+
+### In the Same Place
+
+*[Marginal note: Who ought not, and cannot, be received into the Church.]*
+
+For some are so hindered by their own offenses, or the brothers so obstinately and firmly resist, that they cannot be received at all without scandal and danger to very many. For certain rotten things must not be gathered in such a way that what is whole and sound is wounded; nor is that shepherd useful and prudent who so mingles diseased and infected sheep with the flock that he contaminates the entire flock with the affliction of the clinging evil. Do not attend to their number. For one who fears is better than a thousand impious sons.[^xviii-q5-cyprian13b]
+
+### Chrysostom, On Lazarus, from Luke Chapter 16, Sermon 1
+
+*[Marginal note: Ministers cannot judge which of their hearers will obey.]*
+
+For we are indeed ignorant of future things; hence we cannot judge concerning those who hear whether they will obey our sayings or otherwise.[^xviii-q5-lazarus1a]
+
+### In the Same Place
+
+*[Marginal note: That correction must not cease even if there is no hope of fruit is demonstrated by an example.]*
+
+Therefore, although he knew that Judas would not be recalled from betrayal, he nevertheless did not cease drawing him back from betrayal by constant counsels, admonitions, benefits, threats, and finally every kind of teaching, nor did he desist from restraining that man as with a bridle. But he did this to instruct us that, even if we foreknow that the brothers will not obey, we should nevertheless perform whatever lies in our power, as those for whom the reward of our admonition is prepared.[^xviii-q5-lazarus1b]
+
+<!-- RESUME: PA193 top, XVIII QV Ambrose next. QIII complete30 headings (29 extracts +1 pointer)/26 margins;QIIII complete27/24;QV4/4. XVI QIIII count audit and earlier Basil gap unresolved. -->
 
 
 
@@ -17118,9 +18016,9 @@ To me there seem to be two kinds of people in the Church, like coins bearing con
 
 [^xvii-q4-tertullian-nations]: PA179–PA179-IA1. Full cross-page list retained, including the difficult geographical phrases; no modern geographical corrections have been imposed. Isaiah 45:1 is quoted christologically in the source rather than with Cyrus's name; Psalm 18:5 (19:4 in modern English numbering), as cited in Romans 10:18, and the peoples of Acts 2:9–11 inform the passage. The claim about nations is translated as the historical author's claim, not independently certified demographic history. Exact Latin collation remains open.
 
-[^xvii-q4-tertullian-kingdom]: PA179-IA1. All rulers, peoples, geographical limits, and final universal claims are retained. The scan reads minuunt (“diminish”) where a form meaning “fortify” might be expected; the printed sense is retained and flagged rather than silently emended. The source's unusual barbarian/joy clause is rendered provisionally; exact Latin variant comparison remains open. The India–Ethiopia range and attribution to Nebuchadnezzar are preserved as printed, not corrected to a different ruler.
+[^xvii-q4-tertullian-kingdom]: PA179-IA1. Rechecked enlarged scan and Tertullian Against the Jews 7.7–9 Latin (https://www.tertullian.org/latin/adversus_iudaeos.htm). Three apparent source defects are now corrected explicitly in the translation: printed nunquam, “never,” against non amplius, “no more than”; minuunt, “diminish,” against muniunt, “fortify”; and imperiosi laetitia against inferior laetitia, “lesser joy.” These are comparison-based corrections, not silent replacement of Musculus’s witness. All rulers and geographical limits remain, including the source’s Nebuchadnezzar attribution and India–Ethiopia range. Other source differences remain as printed.
 
-[^xvii-q4-hilary7]: PA179-IA1. The source prints cum per se intelligi non possit; its negative is retained. The phrase firmitatem naturae suae ... attentatur, acquirit is syntactically difficult and is rendered provisionally as obtaining and acquiring assurance. The three injury/challenge/abandonment antitheses are all retained. Exact independent Latin comparison remains open.
+[^xvii-q4-hilary7]: PA179-IA1. Rechecked enlarged scan. The source prints per se intelligi non possit; the negative is retained, though Hilary On the Trinity 7.4 in the comparison edition has a positive claim (https://www.newadvent.org/fathers/330207.htm). The compressed firmitatem naturae suae quotidie attentatur, acquirit is rendered with an explicitly supplied [as] before “it is assailed”; attentatur must not be translated “obtains.” The independent Latin parallel has quotidie dum alienatur acquirit (PL10). The source variant remains disclosed rather than silently harmonized.
 
 [^xvii-q4-malchus]: PA179-IA1. Historical Life of Malchus attribution retained. The contrast between persecution and the period of Christian rulers, including the sharp phrase “dregs of our time,” is not softened. Exact independent opening-paragraph collation remains open. Bottom Hieron. is a catchword.
 
@@ -17141,3 +18039,165 @@ To me there seem to be two kinds of people in the Church, like coins bearing con
 [^xvii-q5-psalm119]: PA181. Psalm numbering retained as printed (119; Hebrew 120). The passage distinguishes present endurance from final judgment. Exact section remains open.
 [^xvii-q5-john6]: PA181. The source heading reads In Ioan. Cap. 6. De cap. 1, reproduced rather than silently regularized to a tractate reference. The two Alioquin clauses are awkward and apparently defective in their relation to the argument; the translation retains them and flags the problem. “This is he who baptizes” recalls John 1:33. A better witness is needed before correcting this passage's logic.
 [^xvii-q5-ignatius3]: PA181. Historical Epistle 3 retained; precise recension and modern concordance remain unverified. The printed coin metaphor is compressed, with vera/adulterina and seria pietate/ementita combined; the translation supplies “coin” to make the grammatical comparison readable without treating the title as an authentication of this form of the text.
+
+[^xvii-q6-cyprian]: PA181-IA1. The dove passage is retained in full, including the source's shifts between singular and plural and its catalogue of communal acts. Historical title and treatise numbering retained; compare Cyprian, On the Unity of the Church, section 9. Independent exact wording collation remains open.
+[^xvii-q6-elijah]: PA181-IA1. 1 Kings 19:10, 14, 18, as cited in Romans 11:3–4. The repeated question to Elijah is retained. Sermon 21 On the Seasons is historical numbering; attribution not independently certified.
+[^xvii-q6-psalm128]: PA181-IA1. Heading read as Psalm 128 (Hebrew 129); the detailed sequence Abel, Enoch, Noah, Abraham, Lot, Israel, Moses is preserved. The margin's compressed donec sancti erunt means “as long as there will be saints.” The final sentence's compressed syntax is made grammatical without omitting its saints/Israel distinction. Exact section remains open.
+[^xvii-q7-origen]: PA181-IA1–PA182. Joshua 15:63 and Matthew 13:29. The source repeats eiicere istos, qui nos conculcant, eos saltem quos possumus across the page join; this apparent printing duplication is deliberately preserved in English rather than silently deleted. “Trampling” is the source's etymological interpretation. Exact Latin homily collation remains open.
+[^xvii-q7-cyprian13]: PA182. Historical Book 1, Epistle 3 retained. The source's healing metaphor and judgment claim are translated without paraphrastic expansion. Modern letter concordance remains open.
+[^xvii-q7-cyprian13b]: PA182. Every contrast in the long second excerpt is retained, including the author's self-criticism about excessive remission and the distinction between being killed and being conquered. Exact modern reference remains open.
+[^xvii-q7-unity]: PA182. The source reads noscenda, “to be recognized,” rather than silently substituting another edition's wording. The full animal catalogue and its conclusion are retained. Compare Cyprian, On the Unity of the Church, section 9; exact independent word collation remains open.
+[^xvii-q7-unityb]: PA182. The grain/tree comparison is a distinct excerpt and retains its own margin. Compare Cyprian, On the Unity of the Church, section 9; historical title remains in the heading.
+[^xvii-q7-psalm92]: PA182. Psalm 92 is the printed numbering (Hebrew 93). 2 Timothy 2:19 is quoted. The final source clause et erit in orbem terrarum, qui non commovebitur is syntactically compressed and rendered provisionally; an independent Latin witness is needed to settle its construction. No missing sentence has been invented.
+
+[^xvii-q8-jerome28]: PA182-IA1. Matthew 28 is printed. The singular Omnis followed by plural verbs is rendered with English “all.” The source couples buying the lie with the Savior's blood; neither object has been dropped. Exact commentary section remains open.
+[^xvii-q8-duties28a]: PA182-IA1. Parallel located in Ambrose, On Duties 2.28.137 (https://www.newadvent.org/fathers/34012.htm). Source syntax and its brief extract boundary retained. Matthew 10:9 underlies “without gold.”
+[^xvii-q8-duties28b]: PA182-IA1. Parallel located in On Duties 2.28.138. The printed doceres is contextually rendered “would you say,” with reference to the answer demanded; exact Latin variant remains open. The source has placent, retained as “are pleasing,” rather than replacing it with the wording of another version.
+[^xvii-q8-duties28c]: PA182-IA1. Parallel located in On Duties 2.28.140. Lawrence's action and the explanatory final clause are both retained. This is citation identification, not independent verification of the historical event.
+[^xvii-q8-orations5]: PA182-IA1. Historical Orations Book 5 heading retained. The source specifies vessels and contrasts personal property with entrusted Church property. Exact modern work/section concordance remains open.
+[^xvii-q8-emperor]: PA182-IA1. Distinct second extract under the same historical heading. Exact independent collation remains open.
+[^xvii-q8-urban]: PA182-IA1. No marginal note accompanies this extract. Attribution to Pope Urban is the source's historical attribution and has not been authenticated. The scan appears to print praelia peccatorum, “battles of sins,” where context calls for pretia peccatorum, “prices of sins”; the latter is a provisional correction explicitly recorded here. Likewise quod adsit is apparently printed where the conventional deprecation quod absit is required; “which God forbid” records that contextual correction. Acts 5:1–11 supplies Ananias and Sapphira. “The aforesaid” refers to material outside Musculus's selected extract. Exact canonical/decretal source remains unresolved.
+[^xviii-outline-first]: PA183. First twelve outline items translated from the enlarged scan and checked against raw OCR. The outline continues on PA183-IA1; it is not complete here. Roman IIII retained.
+
+[^xviii-outline-rest]: PA183-IA1. Items XIII–XX complete the twenty-item outline. The distinctions among bishop, king, presbyter, deacon, and layman, and the final question on priestly marriage, are retained.
+[^xviii-sc-deut14]: PA183-IA1. Deuteronomy 14:27. Numbers 18, 35 and Deuteronomy 12 are reference-only entries in the source; their chapter texts are not omitted translation.
+[^xviii-sc-deut19]: PA183-IA1. Numeral read as 19 in the enlarged scan; retained as printed. A possible intended reference to the priestly material of Deuteronomy 18 has not been substituted. Deuteronomy 16 and 19 remain reference-only entries.
+[^xviii-sc-ex23]: PA183-IA1. Exodus 23:15, 19. Both separate clauses retained.
+[^xviii-sc-ex34]: PA183-IA1. Exodus 34:19–20, 26. The repeated empty-handed and firstfruits clauses are retained.
+[^xviii-sc-ex4]: PA183-IA1. Exodus 4:10, 15. The source joins two selections; the intervening matter is not printed and has not been supplied.
+[^xviii-sc-is52]: PA183-IA1. Isaiah 52:7. Source excerpt stops after salvation and etc.
+[^xviii-sc-is58]: PA183-IA1. Isaiah 58:1. “From your throat” renders the source ex gutture.
+[^xviii-sc-jer10]: PA184. Jeremiah 10:21–22. Source prudenter is rendered “wisely”; lustra Draconum is retained as “dens of dragons,” without replacing the source’s animal term.
+[^xviii-sc-jer15a]: PA184. Jeremiah 15:10. The distinction between lending at interest and being burdened by interest follows the source.
+[^xviii-sc-jer15b]: PA184. Jeremiah 15:20–21. Source Tyrannorum is retained as “tyrants.”
+[^xviii-sc-jer20]: PA184. Jeremiah 20:8–9. The excerpt’s compressed connection of reproach, silence, and confined fire is preserved. Jeremiah 18 is a reference-only pointer to the chapter’s end.
+[^xviii-sc-jer23]: PA184. The small chapter numeral is read as 23 against the enlarged scan, but remains a provisional numeral reading; no passage is quoted under this label.
+[^xviii-sc-jer48]: PA184. Jeremiah 48:10. Source dolo malo is translated “deceitfully,” not replaced with another Bible’s “negligently.”
+[^xviii-sc-jer5a]: PA183-IA1. Jeremiah 5:14. Jeremiah 1 immediately above is a reference-only direction.
+[^xviii-sc-jer5b]: PA184. Jeremiah 5:30–31. The source sacerdotes applaudunt illis manibus suis is translated as printed, rather than harmonized to a modern Bible’s rendering of priestly rule.
+[^xviii-sc-jer7]: PA184. Jeremiah 7:25–27. The two connected selections and the source’s daily rising metaphor are retained.
+[^xviii-sc-mal2]: PA184. Malachi 2:7. legatus is rendered “messenger,” preserving the ministry metaphor.
+[^xviii-sc-mal3]: PA184. Malachi 3:7–11. The source repeatedly uses affligere, rendered “afflict,” and magnificis donis, rendered “magnificent gifts”; these are not harmonized to modern “rob” and “offerings.” The source’s entire tithes, storehouse, testing, windows, devourer, and vine sequence is retained.
+[^xviii-sc-matt2]: PA184. Matthew 2:11. All three gifts retained.
+[^xviii-sc-matt5]: PA184. Matthew 5:13–14. The source stops the second excerpt at “a town cannot be hidden,” omitting the hill clause; it is not supplied.
+[^xviii-sc-matt7]: PA184. Matthew 7:6. Both animal images and the final threat retained.
+[^xviii-sc-matt8]: PA184. Matthew 8:20. End of PA184; the following Matthew 9 is the next page’s text, not a duplicated catchword.
+[^xviii-sc-nahum1]: PA184. Nahum 1:15 (2:1 in some Hebrew chapter divisions). Ezekiel 33, 34, and 44 are three distinct reference-only directions retained above.
+[^xviii-sc-prov29]: PA184. Proverbs 29:18. prophetia and dissipatur are rendered as printed.
+[^xviii-sc-prov3]: PA184. Proverbs 3:9–10. Both the injunction and its promised result retained.
+[^xviii-sc-ps105]: PA184. Psalm 105:15 in Hebrew numbering (104:15 in the Vulgate). Source numbering is retained; consecratos is rendered “consecrated.”
+[^xviii-sc-sir35]: PA184. Ecclesiasticus/Sirach 35, the injunction against appearing empty-handed (35:4 in some modern numbering; 35:6 in the Vulgate). Historical chapter label retained.
+[^xviii-sc-sir7]: PA184. Ecclesiasticus/Sirach 7:29–31 in common modern numbering; Vulgate verse divisions differ. The source’s priestly portion is retained without expanding its final etc.
+[^xviii-sc-zech2]: PA184. Zechariah 2:8 (2:12 in some chapter/verse divisions). The source prints mei, “my,” retained here; it is not silently changed to “his.” Haggai 1 is a reference-only entry.
+[^xviii-sc-1tim]: PA185-IA1. 1 Timothy 4:12–14; chapters 3 and 5 are reference-only. The source includes “in spirit” and renders the ordination clause cum impositione manuum, autoritate sacerdotij; both are retained, rather than replaced with a modern presbytery formulation.
+[^xviii-sc-2cor2-6]: PA185. 2 Corinthians 2:15–16; 3:6; 4:1–4; 5:18–20; 6:3–4. The final source label repeats 2 Corinthians 5, but the quotation is from chapter 6; the printed label is retained and corrected only here. The 4:4 excerpt is intentionally incomplete in the source.
+[^xviii-sc-2tim]: PA185-IA1. 2 Timothy 1:6; 2:3–5, 15–18, 23–26; 4:2, 7–8. The soldier passage is printed under 1 Timothy 2; that label is retained and the actual reference identified here. The source’s 4:2 lenitate is rendered “gentleness.” Cancer is the source’s disease term. Source promissory and conditional clauses are retained.
+[^xviii-sc-acts20-23]: PA184-IA1. Acts 20:24, 28–31; 21:13; 23:5, quoting Exodus 22:28. The source has Ecclesiam Dei and sanguine suo, retained as “God’s Church” and “his own blood.”
+[^xviii-sc-col3]: PA185-IA1. Colossians 3:16. The source reads cantionibus, laudibus, cantilenis spiritualibus; rendered songs, praises, spiritual hymns without importing a different Latin vocabulary.
+[^xviii-sc-cor3]: PA184-IA1–PA185. 1 Corinthians 3:5–11, followed by the beginning of verse 12. Page join completed at “can lay.” Gold and silver are the source’s last specified building materials; later materials are not silently supplied.
+[^xviii-sc-cor4]: PA185. 1 Corinthians 4:1–2, 11–13. All hardships and responses retained; excrementa and reiectamentum follow the source’s deliberately strong language.
+[^xviii-sc-cor9-14]: PA185. 1 Corinthians 9:16–17 and 12:28. Separate reference-only entries for chapters 9 and 14 retained. Powers, healings, helps, governments, and tongues are all included.
+[^xviii-sc-end]: PA185-IA1. 1 John 4 reference-only; 2 John 10–11; Exodus 5:22–23. The final Exodus citation is deliberately retained in its source position after the New Testament texts. The source’s question to God is translated without softening.
+[^xviii-sc-eph4]: PA185. Ephesians 4:11–13. Source instauratio is rendered “restoration”; administration and the perfect man remain as printed. The source stops before the remainder of verse 13.
+[^xviii-sc-gal]: PA185. Galatians 1:8–10; 2:10–11; 6:6. Both anathemas and the repeated formulation retained. Peter is the source name. The 1:10 “persuade” language follows suadeo rather than a modern paraphrase.
+[^xviii-sc-heb13]: PA185-IA1. Hebrews 13:7, 17. Both distinct selections retained with their separate labels.
+[^xviii-sc-john4-20]: PA184-IA1. John 4:44; 7:7; 13:20; 15:18–19; 20:21–23. John 16 is an additional reference-only pointer. The unfinished “If you had been of the world” is the source’s excerpt boundary, not a translation omission. The two John 20 paragraphs and both remission/retention clauses are retained.
+[^xviii-sc-luke4-12]: PA184-IA1. Luke 4:24; 6:26; 12:11–12. The separate pointer to the beginning of Luke 12 is retained in addition to the quoted passage.
+[^xviii-sc-matt9-28]: PA184-IA1. Verse mapping: Matthew 9:37–38; 12:1; 20:25; 23:2–3; 28:18–20. Matthew 10 is reference-only. All source excerpt boundaries and “More in the same place” directions retained. The 28:20 source form “all the days” is preserved.
+[^xviii-sc-peter]: PA185-IA1. 1 Peter 4:11; 5:2–4. The source says “Christ’s flock” and adversus cleros, rendered “over the clergy”; this historical rendering is not silently substituted with another reading or offered as a ruling on the Greek.
+[^xviii-sc-phil]: PA185. Philippians 1:15–18; 3:18–19; 4:11–13. The source’s order of the contentious and charitable preachers is retained. Christ is explicit in the source’s final strengthening clause.
+[^xviii-sc-rom10-15]: PA184-IA1. Romans 10:14–15 and 15:27. The latter’s source construction makes the Jewish benefactors the sharers of spiritual things with Gentiles; the English retains that relation without supplying names absent from the excerpt.
+[^xviii-sc-thess]: PA185-IA1. 1 Thessalonians 2:4–6 and 5:12–13. The source has “at peace with them,” retained rather than changed to “among yourselves.” 2 Thessalonians 3 is reference-only.
+[^xviii-sc-titus]: PA185-IA1. Titus 1 reference-only; Titus 2:7–8 quoted. The source’s “about you” is retained.
+
+[^xviii-q1-origen8]: PA186. The source's dependence on the sender's continuing presence is retained. Exact Book 8 section remains open.
+[^xviii-q1-cyprian111]: PA186. Source Book 1, Epistle 11 retained. The sayings attributed here to Solomon parallel Sirach 7:29–31; the attribution is not silently changed. Acts 23:4–5 and Exodus 22:28 are cited. The duplicated printed EPIST abbreviation is expanded only once in the heading.
+[^xviii-q1-cyprian49]: PA186. Parallel located in Cyprian to Florentius/Puppianus, ANF Epistle 68.8 (https://ccel.org/ccel/cyprian/epistles/anf05.iv.iv.lxviii.html); modern letter numbering can differ. The source Book 4, Epistle 9 remains. The relation between bishop, flock, and fellow priests is fully retained.
+[^xviii-q1-dignity2]: PA186. Historical Ambrose attribution retained in the heading; De dignitate sacerdotali is catalogued as Pseudo-Ambrose, for example Yale Beinecke MS811 (https://pre1600ms.beinecke.library.yale.edu/docs/MS811.pdf). The comparison's “that” is understood as royal splendor, consistent with the margin. A crop of the enlarged scan confirms a defective/unclear final phrase, ut eam quoque iubere tueatur patrio; “protect it with paternal authority” is a provisional contextual rendering, not a settled reading. Exact Latin collation is still needed. Nothing in this note authenticates the work as Ambrose's.
+[^xviii-q1-dignity3]: PA186–PA186-IA1. Page join completed. The source's entire antithetical catalogue is retained, including clothing/advancement, chair/conscience, dove/dog, and sheep/wolf. The opening syntax concerning displaying episcopal dignity is compressed. Pseudo-Ambrose attribution applies as in the preceding note.
+[^xviii-q1-dignity3b]: PA186-IA1. Distinct excerpt and margin retained. periclitetur is rendered as imperiling holy life; the source's crime/fall comparison remains. Exact independent wording collation open.
+[^xviii-q1-dignity3c]: PA186-IA1. Distinct excerpt and margin retained. All four sentences preserved. Pseudo-Ambrose attribution applies.
+[^xviii-q1-ambrose521]: PA186-IA1. Enlarged heading reads Book 5, Epistle 21; raw OCR's numeral is unreliable. Exact modern letter concordance remains open. Both comparative sentences retained.
+[^xviii-q1-cyril813]: PA186-IA1. Enlarged heading read as Book 8, Chapter 13, not the raw OCR's Chapter 9. John 12:26 supplies the underlying saying. Exact historical chapter concordance remains open.
+[^xviii-q1-bernard12]: PA186-IA1. Sermon 12 is printed. The source shifts between plural bishops and singular eius; English regularizes pronouns while preserving the full argument and final domestic/battle comparison. Exact section remains open.
+[^xviii-q1-ignatius3]: PA186-IA1–PA187. Page join completed. Parallel located in the longer recension of Ignatius to the Trallians 7; this expanded wording must not be represented as the undisputed text of the shorter recension. Source Epistle 3 retained. Its hierarchy claims and its Christ God wording are translated as given. Compare the longer-recension text reproduced in ANF (https://www.documentacatholicaomnia.eu/03d/0030-0100%2C_Ignatius_Antiochensis%2C_Lettera_ai_Cristiani_di_Tralle_%5BSchaff%5D%2C_EN.pdf).
+[^xviii-q1-ignatius3b]: PA187. Separate continuation excerpt retained. Same longer-recension caution applies; exact Latin version remains open.
+[^xviii-q1-ignatius7]: PA187. Historical Epistle 7 retained. The expanded comparison of divine, episcopal, and royal dignity requires recension-specific collation; it is not certified here as the undisputed short-recension text. Source etc. retained.
+
+[^xviii-q2-origen6]: PA187. 1 Timothy 3:7. Congregation renders Synagoga in the Levitical narrative; the people's presence, knowledge, and freedom from subsequent scruple are retained. Exact independent homily collation remains open.
+[^xviii-q2-ignatius7]: PA187. Historical Epistle 7 retained. The source's nature “like the Father's” and primogeniture language are preserved; recension and exact Latin version remain to be collated. Do not treat this expanded formulation as an authenticated short-recension quotation merely because Musculus attributes it to Ignatius.
+[^xviii-q2-cyprian14a]: PA187. Parallel located in Cyprian, ANF Epistle 67.2–3 (https://www.newadvent.org/fathers/050667.htm). Source Book 1, Epistle 4 retained. The people’s participation in the sinful priest's offense is translated without softening.
+[^xviii-q2-cyprian14b]: PA187–PA187-IA1. Page join completed. Parallel in Epistle 67.3–4; Numbers 20:25–26 and Acts 1:15 quoted. The source's abbreviated congregational quotation and its episcopal designation for Judas's replacement are retained. The robe clause is syntactically compressed but complete as printed.
+[^xviii-q2-cyprian14c]: PA187-IA1. Parallel in Epistle 67.4; Acts 6:2 and Hosea 8:4. The source's “a king” is retained. The entire warning against human presumption in ordination remains.
+[^xviii-q2-novatian]: PA187-IA1. Source Epistle 6 retained; exact modern concordance remains open. The statement is translated as Cyprian's polemical claim, not an independently verified account of the ordination event.
+[^xviii-q2-cyprian-repeat]: PA187-IA1. Deliberate separate repetition of the election passage, with its own heading and margin; not removed as duplication. The heading gives Book 1 but no letter numeral. Parallel Epistle 67.3–4. Musculus's direction to read more is retained.
+[^xviii-q2-cyprian-provincial]: PA187-IA1. Parallel Epistle 67.5. The source prints conseruatione where the familiar parallel has conuersatione; “manner of living” is an explicit contextual correction of the apparent typographical transposition. Provincial bishops and the people's knowledge are both retained.
+[^xviii-q2-chrys-rom]: PA187-IA1–PA188. Page join completed. The opening lemma is printed with a closing parenthesis, set as a quotation here. No chapter or homily number is supplied by Musculus; exact independent location remains open.
+[^xviii-q2-oceanus]: PA188. Parallel located in Jerome's letter To Oceanus, traditionally Letter 69, discussion of the bishop's qualifications; exact section remains open. The rhetorical definition and the life/speech contrast are retained.
+[^xviii-q2-bernard1]: PA188. Source Sermon 1 for Peter and Paul retained. The source prints ad vitam, “to life,” followed by per viam, “along the way”; these have not been collapsed. The final city language recalls Psalm 107:7 (Vulgate 106:7). Exact sermon section remains open.
+[^xviii-q2-bernard1b]: PA188. Distinct excerpt and margin retained. The source's emphatic assessment of Peter's sin, and both speed and ease of pardon, remain as printed. Exact sermon collation remains open.
+[^xviii-q3-tertullian]: PA188. Musculus heads this On Repentance, but the passage is located in Tertullian, On Patience, chapter 5 (https://www.newadvent.org/fathers/0325.htm). The historical heading is retained, with the correction disclosed here. No text has been moved out of its source position.
+[^xviii-q3-origenlev]: PA188. Source Chapter 9, Homily 7 retained. Exodus 17:11 underlies the Moses example. The “two works” margin and the body's additional third work, prayer, are both retained.
+[^xviii-q3-origenrom]: PA188. Romans 15:18 informs the first injunction; the separate prohibition on disparaging others' labors is retained. Exact Book 10 section remains open.
+
+[^xviii-q3-hilary8]: PA188-IA1. Book numeral read as 8 after comparison; raw OCR suggests 5. Parallel in Hilary, On the Trinity 8.1, Latin (https://www.clerus.org/bibliaclerusonline/it/f5j.htm). Musculus prints veritatem potius quaerat quam ostentationem, which under the preceding negative gives an incongruous contrast; the comparison has veritatem quaerat potius quam ostendat. “Seek the truth rather than display it” is an explicit correction from that parallel. The twofold structure, tunnel metaphor, and final need to refute impiety are all retained.
+[^xviii-q3-cyprian13a]: PA188-IA1. Repetition of the excerpt in XVII QVII retained as a separate source occurrence, with its differently worded margin. Source Book 1, Epistle 3 retained; exact modern concordance remains open.
+[^xviii-q3-cyprian13b]: PA188-IA1. Distinct second excerpt. The source's promereri construction is rendered “win ... favor”; the contrast and the final insults clause are retained.
+[^xviii-q3-pompeius]: PA188-IA1. Heading names Pompeius without a letter number. The scan reads discendo meliora, “by learning better things”; retained. Exact modern reference remains open.
+[^xviii-q3-chrys-rom]: PA188-IA1. No chapter or homily specified. The syllogism/distribution contrast and the prohibition on additions are retained. Exact source remains open.
+[^xviii-q3-hannah5]: PA188-IA1. Historical title and Homily 5 retained. Banking imagery recalls Matthew 25:27/Luke 19:23. The account demanded from bankers rather than the preacher is translated as printed; exact homily collation remains open.
+[^xviii-q3-lazarus1]: PA188-IA1–PA189. Page join completed. The three water comparisons and final alternatives are all retained. Enlarged heading reads Luke 16, Sermon 1; raw OCR misreads 15. Exact independent sermon section remains open.
+[^xviii-q3-john323]: PA189. Enlarged heading reads Chapter 3, Homily 23. The source's warning concerns curious investigation; no additional explanation or doctrinal restriction is inserted into the quotation. Exact independent collation remains open.
+[^xviii-q3-clerics]: PA189. Historical work title retained. The Hippocrates oath comparison, household confidentiality, hospitality caution, and final reversal of esteem are all retained. Acts 20:35 supplies the giving/receiving saying. Exact letter/section concordance remains open.
+[^xviii-q3-ambrose521]: PA189. Enlarged heading read as Book 5, Epistle 21; numeral remains subject to historical numbering collation. Repeated property passage retained in full, despite earlier appearance under Orations Book 5 in XVII QVIII. “Vessels” is what the source prints.
+[^xviii-q3-ambrose-treasury]: PA189. The source's fiscal distinctions and all final categories of the poor are preserved. aerarii is rendered “treasurers,” reflecting the personal referent “Christ's poor,” with the treasury metaphor retained. Exact independent letter collation remains open.
+
+[^xviii-q3-ambrose970]: PA189-IA1. Historical Book 9, Epistle 70 retained. This single-sentence excerpt and its own margin are complete. Exact modern letter concordance remains open.
+[^xviii-q3-orosius65]: PA189-IA1. Both dialogue roles preserved. The attribution is to the historical Questions of Orosius collection and must not be treated as authentication of an Augustinian work. The final preside/benefit contrast parallels City of God 19.19, also excerpted below. The printed relation between apostolic priests' action and commendation is compressed; the English retains it provisionally. Exact collection text remains open.
+[^xviii-q3-degrees]: PA189-IA1. This is a reference-only direction under the printed heading On the Twelve Degrees, not a missing translated extract. The body points to On the Seasons 165. The differing title and sermon reference are both retained; exact historical collection concordance remains open.
+[^xviii-q3-bernard59]: PA189-IA1. All contrasts retained: applause/lamentation, groaning/declaiming, deed/mouth, hearer/speaker. Sermon 59 is the source numbering; exact section remains open.
+[^xviii-q3-bernard78]: PA189-IA1. The three distinct city, bride, and sheep imperatives are retained. Source Sermon 78 does not repeat the work title. Exact modern concordance remains open.
+[^xviii-q3-consideration1]: PA189-IA1. The maxim concerns brevity and purity of presentation; it has not been used to abridge Musculus's surrounding collection. Exact Book 1 section remains open.
+[^xviii-q3-cyril247]: PA189-IA1. Source Book 2, Chapter 47 retained. 1 Corinthians 3:2 and Proverbs 27:23 inform the argument. “Souls” follows the source animas. Exact historical chapter concordance remains open.
+[^xviii-q3-cyril327]: PA189-IA1–PA190. Page join completed at “repay.” The pronouns concerning those flattered and those ignorant are clarified in English only as required by the sentence; both correction and its exemplary benefit remain. Exact independent collation remains open.
+[^xviii-q3-cyril521]: PA190. Printed heading gives Book 5 and 21 without repeating CAP; expanded as Chapter 21 provisionally. Sirach 32:6 in common modern numbering (Vulgate 32:6 variant divisions should be checked) and Matthew 7:6 are cited. The source explicitly adds “the dogs” in the turning clause; retained. No silent harmonization to the earlier Matthew excerpt.
+[^xviii-q3-jeromelev]: PA190. Printed Jerome heading retained, but the passage repeats the Origen On Leviticus extract earlier in this question, now with an added final exhortation. This is an attribution discrepancy requiring independent source collation, not a reason to remove the duplicate. Exodus 17:11 underlies the example.
+[^xviii-q3-city1919]: PA190. Source Book 19, Chapter 19 retained. The printed introductory burden/honor formula and the infinitive superintendere are translated as printed. The source's Greek etymology is reported, not silently modernized. Full independent Latin collation remains open.
+[^xviii-q3-chrys-chair]: PA190. No work or section specified in the heading; exact source and attribution remain open. The chair/place and priest/holy-man reversals are retained. Punctuation is regularized around the final conditional sentences; no clause is omitted.
+[^xviii-q3-apostolic]: PA190. No marginal note or canon number is printed. The twice-yearly rule is retained; exact canonical numbering and historical attribution remain open.
+[^xviii-q3-carthage4]: PA190. No marginal note or canon number is printed. The historical designation Fourth Council of Carthage is retained; exact canon and collection attribution remain open.
+
+[^xviii-q3-carthage6]: PA190-IA1. Historical heading Sixth Council of Carthage retained; no canon number or marginal note is printed. The tavern/workshop wording is translated directly. This rule resembles the tavern prohibition of other canonical collections, but the exact source attribution has not been verified.
+[^xviii-q3-carthage4-hair]: PA190-IA1. Source apparently reads canam, corrected contextually to comam, “hair,” rather than given an invented separate sense. No marginal note. Exact canonical text and attribution remain open.
+[^xviii-q4-origen10]: PA190-IA1. The sacrificial metaphor, including the minister's self-mortification and his disciples' salvation as offering, is retained throughout. Romans 15:16 informs the passage. Exact Book 10 section remains open.
+[^xviii-q4-hilary8a]: PA190-IA1. Book 8 is the heading; the two mutually necessary qualifications are retained. Exact section remains open.
+[^xviii-q4-hilary8b]: PA190-IA1. Separate repeated-author extract with its own margin. The distinctions among feigned, invented, and received faith, and the final foolish understanding/preaching relation, remain. Exact section remains open.
+[^xviii-q4-cyprian321]: PA190-IA1. Enlarged heading read as Book 3, Epistle 21. The source's comparative construction is retained. Exact modern letter concordance remains open.
+[^xviii-q4-chrysgen1]: PA190-IA1–PA191. Cross-page discussion of patience completed. The source's compressed Neque sic nos inducit in veritatis viam, ut in vivendi rationis cura is rendered contextually as the comparison concerning care for one's life, but its syntax remains defective and needs independent Latin collation. Matthew 5:19 is paraphrased by the source as “Blessed is he who has done and taught”; Romans 2:21 is quoted. Both the greater harm from bad works and the greater instruction from good works are retained.
+[^xviii-q4-luciferians]: PA191. All four sentences are preserved. The rhetorical questions concerning a sinful minister are retained in this excerpt's own context, without harmonizing them to later treatment of the validity of ministry. Exact section remains open.
+[^xviii-q4-fabiola]: PA191. Heading abbreviates the recipient FABI, expanded provisionally as Fabiola, consistent with Jerome's priestly-vestment letter; exact letter and section require collation. The printed toto eam habitu is understood as “in all his bearing.”
+[^xviii-q4-titus1]: PA191. Titus Chapter 1 is the source heading. The two questions are retained separately. Exact commentary location remains open.
+[^xviii-q4-nepotian1]: PA191. The source prints pauperum opibus providere; rendered as providing resources for the poor. The wealth/glory and private-riches/disgrace contrast is retained. Exact letter section remains open.
+[^xviii-q4-nepotian2]: PA191. Separate short excerpt and margin preserved; not merged into the preceding saying.
+[^xviii-q4-nepotian3]: PA191. Source speech/work contrast and the imagined silent reply are retained.
+[^xviii-q4-nepotian4]: PA191–PA191-IA1. Page join completed at “admiration.” Both paragraphs retained, including the criticism of facile fluency and the audience's admiration of what it does not understand. Exact Letter to Nepotian section remains open.
+
+[^xviii-q4-dignity4]: PA191-IA1. Historical Ambrose heading retained, with the Pseudo-Ambrose caution already recorded for this work. The first sentence's coordinated infinitive is supplied grammatically in English. Matthew 15:14/Luke 6:39 supplies the blind-guide saying. Exact independent chapter collation remains open.
+[^xviii-q4-duties150]: PA191-IA1. Book 1, Chapter 50 is the source reference; 1 Timothy 3:7 underlies the testimony clause. The source's abstention-from-wine language is retained without harmonization. Exact section remains open.
+[^xviii-q4-ambrose16]: PA191-IA1. Historical Book 1, Epistle 6 retained. The entire sequence of rhetorical questions and final “More in the same place” are retained. Exact modern concordance remains open.
+[^xviii-q4-dignity15]: PA191-IA1. Historical Book 1, Chapter 5 retained; Pseudo-Ambrose attribution caution applies. All stages of the head/body disease analogy remain.
+[^xviii-q4-degrees1]: PA191-IA1. Historical Augustine attribution to On the Twelve Degrees retained without authentication. The source’s affectu operis is provisionally rendered “disposition of his deed”; exact Latin parallel remains open.
+[^xviii-q4-degrees2]: PA191-IA1. Separate extract and margin retained. The warning's conditional structure is preserved.
+[^xviii-q4-bernard59]: PA191-IA1–PA192. Page join completed. Repetition of the earlier Bernard59 extract retained. This printing reads validior eris, quam oris vox, apparently corrupt; the translation follows the earlier occurrence's validior facti, quam oris vox, with this correction explicitly recorded. No claim of independent manuscript collation.
+[^xviii-q4-bernard78]: PA192. No marginal note accompanies this short extract. Source Sermon 78 retained. The successor/imitator and vigilance/eagerness contrasts are both preserved.
+[^xviii-q4-consideration1]: PA192. All six antithetical pairs retained. Historical Book 1 reference remains; exact independent section is open.
+[^xviii-q4-cyril512a]: PA192. Musculus places these words under Cyril, On John 5.12, yet the text expressly quotes Augustine. The question of an editorial or translator's addition, or an attribution error, remains unresolved; this is not certified as Cyril quoting Augustine. Compare the well-known Confessions 8.8.19 passage, but the source's “sink down to hell” and explanatory conclusion are retained as its own form.
+[^xviii-q4-cyril512b]: PA192. Distinct continuation under the same historical heading. Daniel 12:3 is quoted. The source's agnitione is contextually construed as the object “knowledge” to be applied; exact Latin syntax and attribution remain open.
+[^xviii-q4-gregory-apology]: PA192. Both paragraphs retained, including the large-jar pottery proverb and the source's twenty-fifth-year restriction. This is the historical author's reported custom, not an independently established account of Jewish practice. Exact Apology section remains open.
+[^xviii-q4-gregory-apologyb]: PA192–PA192-IA1. Page join completed. Proverbs 19:1, 1 Corinthians 1:17, and Isaiah 40:12 inform the passage. The printed tanquam fragilitate is retained provisionally as “as it were, in weakness”; a possible frugalitate reading requires another witness. The compressed sentence concerning the thing, speech, demonstration, and truth is translated without claiming a settled independent reading.
+[^xviii-q4-canon-gambling]: PA192-IA1. No marginal note or canon numeral printed. Source damnetur is translated “be condemned,” not silently replaced with “deposed.” Exact canonical concordance remains open.
+[^xviii-q4-canon-interest]: PA192-IA1. Separate canon retained without margin. Source interest/debtors and the alternative sanction are both preserved; exact canon numbering remains open.
+[^xviii-q5-cyprian13a]: PA192-IA1. Enlarged small numeral read provisionally as Epistle 3, consistent with the earlier longer occurrence. This shorter repeated extract is deliberately preserved. The source prints delictus for the expected delictis; translated contextually as “offenses.”
+[^xviii-q5-cyprian13b]: PA192-IA1. The exclusion warning and infected-flock analogy are preserved in full. The closing maxim parallels Sirach 16:3 (numbering varies); the object of “fears” is not supplied in the body because the source leaves it unstated. Exact modern letter concordance remains open.
+[^xviii-q5-lazarus1a]: PA192-IA1. Heading reads Luke 16, Sermon 1, against raw OCR's 15. The claim about the minister's ignorance is kept as a distinct short extract.
+[^xviii-q5-lazarus1b]: PA192-IA1. Judas's betrayal, the full list of interventions, and the reward clause retained. The opening “he” refers to Christ in the source's context; no name is supplied in the quotation itself. Exact independent sermon section remains open.

@@ -224,5 +224,15 @@ T220,PA176,PA176-IA1 end,XVII QI final7/7;QII first8/8,translated,Enlarged scans
 T221,PA177 top,PA178 lower,XVII QII final6/5;QIII first11/10,translated,Enlarged scans and rawOCR compared,Augustine Manichaeus context checked;truncated quotation disclosed,See marker
 T222,PA178 lower,PA179-IA1 end,XVII QIII final9/9;QIIII first4/4,translated,Enlarged scans and rawOCR compared;page joins complete,Cyprian attribution corrected in note;Hilary and Tertullian wording provisional,See marker
 T223,PA180 top,PA181 end,XVII QIIII final4/4;QV complete13/13,translated,Enlarged scans and rawOCR compared;page joins complete,City18.52 located;Origen negative and Augustine baptism syntax disclosed,See marker
-PENDING,PA181-IA1 top XVII QVI,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
+T224,PA181-IA1 top,PA182 end,XVII QVI3/3;QVII6/6 complete,translated,Enlarged scans and rawOCR compared;page join complete,Origen printing repetition retained;Augustine syntax flagged,See marker
+T225,PA182-IA1 top,PA183 end,XVII QVIII7/6 complete;XVIII outline1–12,translated,Enlarged scans and rawOCR compared,Ambrose2.28 parallels;Urban textual defects disclosed;Hilary corrected,See marker
+T226,PA183-IA1 top,PA184 end,XVIII outline13–20;Scripture first38labels,translated,Enlarged scans and rawOCR compared,Biblical mappings and source variants recorded,See marker
+T227,PA184-IA1 top,PA185-IA1 end,XVIII Scripture final65labels;total103labels/22pointers,translated,Enlarged scans and rawOCR compared;1Cor3 page join complete,Printed2Cor5 and1Tim2 label errors disclosed;Tertullian comparison corrections recorded,See marker
+T228,PA186 top,PA187 QII heading,XVIII QI complete13/13,translated,Enlarged scans and rawOCR compared;page joins complete,PseudoAmbrose and Ignatius long-recension cautions;Cyprian parallel located,See marker
+T229,PA187 QII heading,PA188 end,XVIII QII12/12 complete;QIII first3/3,translated,Enlarged scans and rawOCR compared;page joins complete,Cyprian67 parallels;Tertullian title error identified;other uncertainties disclosed,See marker
+T230,PA188-IA1,PA189 end,XVIII QIII next11/11;total14/14,translated,Enlarged scans and raw OCR compared,Hilary8.1 defective wording corrected with Latin comparison,See marker
+T231,PA189-IA1,PA190 end,XVIII QIII next14 headings/12 margins,translated,Enlarged scans and raw OCR compared,One reference-only heading;Jerome versus Origen attribution disclosed,See marker
+T232,PA190-IA1,PA191-IA1 Jerome join,QIII complete30 headings/26 margins;QIIII12/12,translated,Enlarged scans and raw OCR compared;joins completed,Corrupt hair reading and Chrysostom syntax disclosed,See marker
+T233,PA191-IA1 after Jerome,PA192-IA1 end,QIIII complete27/24;QV4/4,translated,Enlarged scans and raw OCR compared;joins completed,Bernard correction;Cyril attribution and Gregory reading unresolved,See marker
+PENDING,PA193 top XVIII QV Ambrose,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim

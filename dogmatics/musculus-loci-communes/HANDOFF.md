@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **e553b1e**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **e7f20b2**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVII outline and Scripture collection complete; QI19/19; QII14/13; QIII20/19; QIIII8/8; QV13/13 complete. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA181-IA1 top, XVII Question VI.**
+- Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV4/4. XVI QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA193 top, XVIII Question V, Ambrose next.**
 
 ## Source acquisition and limitations
 
@@ -708,3 +708,15 @@ XVII eight-point outline, all33 Scripture labels (14 reference-only), and27 extr
 ## T221–T223 — 2026-12-11
 
 Forty-seven extracts and forty-five marginal notes added throughPA181. XVII QII14/13;QIII20/19;QIIII8/8;QV13/13 complete. Enlarged scans and rawOCR compared;page joins completed. Augustine Manichaeus context and City18.52 checked;Cyril/Cyprian attribution discrepancy disclosed. Truncated quotation and problematic negative/baptism syntax explicitly flagged. Coverage371/554 fully traversed identifiers (67.0%;183remaining). ResumePA181-IA1 QVI. Earlier695page PDF snapshot unchanged. XVI QIIII count audit and Basil gap remain open.
+
+## T224–T227 — 2026-12-11
+
+XVII QVI3/3;QVII6/6;QVIII7/6 complete. All eight Church questions translated, with selective citation checks and disclosed uncertainties. XVIII outline20 and Scripture collection103 bold labels/22 reference-only pointers complete. Enlarged scans and rawOCR compared throughPA185-IA1;1Cor3 page join complete. AmbroseDuties2.28 parallels checked;Hilary rendering corrected;Tertullian three apparent printing defects corrected explicitly from Latin parallel. Coverage380/554 identifiers (68.6%;174remaining). ResumePA186 QuestionI. Earlier695page PDF remains unchanged;final book not complete.
+
+## T228–T229 — 2026-12-11
+
+Twenty-eight extracts and twenty-eight margins added. XVIII QI13/13;QII12/12 complete;QIII3/3. Enlarged scans and rawOCR compared, with cross-page completions. Cyprian letter parallels located;PseudoAmbrose and Ignatius recension cautions added;Tertullian source title corrected in note to On Patience5. PseudoAmbrose2 final clause remains provisional. Coverage385/554 identifiers (69.5%;169remaining). ResumePA188-IA1. Earlier PDF unchanged;prior audit gaps remain.
+
+## T230–T233 — 2026-12-11
+
+Through PA192-IA1 translated and compared with enlarged scans and raw OCR, retaining all repetitions and cross-page joins. QIII complete: 30 headings (29 extracts and one reference-only pointer), 26 marginal notes. QIIII complete27/24;QV4/4. Hilary8.1 Latin comparison supports disclosed correction; Bernard repeated passage supports another. Unresolved Cyril attribution and Gregory reading remain explicit. Coverage394/554 source identifiers (71.1%;160remaining), not physical-page or word-weighted completion. ResumePA193. Earlier PDF remains stale;XVI QIIII count audit and Basil gap remain unresolved.

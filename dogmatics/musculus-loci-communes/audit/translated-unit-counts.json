@@ -1191,6 +1191,56 @@
       "actual_extracts": 13,
       "expected_marginal_notes": 13,
       "actual_marginal_notes": 13
+    },
+    {
+      "unit": "LocusXVII-QVI",
+      "expected_extracts": 3,
+      "actual_extracts": 3,
+      "expected_marginal_notes": 3,
+      "actual_marginal_notes": 3
+    },
+    {
+      "unit": "LocusXVII-QVII",
+      "expected_extracts": 6,
+      "actual_extracts": 6,
+      "expected_marginal_notes": 6,
+      "actual_marginal_notes": 6
+    },
+    {
+      "unit": "LocusXVII-QVIII",
+      "expected_extracts": 7,
+      "actual_extracts": 7,
+      "expected_marginal_notes": 6,
+      "actual_marginal_notes": 6
+    },
+    {
+      "unit": "LocusXVIII-QI",
+      "expected_extracts": 13,
+      "actual_extracts": 13,
+      "expected_marginal_notes": 13,
+      "actual_marginal_notes": 13
+    },
+    {
+      "unit": "LocusXVIII-QII",
+      "expected_extracts": 12,
+      "actual_extracts": 12,
+      "expected_marginal_notes": 12,
+      "actual_marginal_notes": 12
+    },
+    {
+      "unit": "LocusXVIII-QIII",
+      "expected_extracts": 30,
+      "actual_extracts": 30,
+      "expected_marginal_notes": 26,
+      "actual_marginal_notes": 26,
+      "note": "30 headings comprise 29 extracts and one reference-only pointer."
+    },
+    {
+      "unit": "LocusXVIII-QIIII",
+      "expected_extracts": 27,
+      "actual_extracts": 27,
+      "expected_marginal_notes": 24,
+      "actual_marginal_notes": 24
     }
   ]
 }
