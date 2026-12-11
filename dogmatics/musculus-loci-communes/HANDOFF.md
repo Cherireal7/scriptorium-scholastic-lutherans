@@ -8,7 +8,7 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **6be9da9**, 2026-12-11; accumulated T150–T153 pushed together. Remote master verified as 6be9da94df78f70b1fbf93b8a4e59f46be66d5dd.
+- Latest verified translation bulk push: **82aa1ab**, 2026-12-11; T154–T157 pushed together. Remote master verified as82aa1ab646b9adf635df37e0781d34d6b9c97e41.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: preliminary matter and Loci I–XIII translated. XIV Law outline7 and Scripture76 labels5 reference-only pointers complete;QI first2 extracts2 margins translated.
 - **Exact next untranslated point: PA131-IA1 top, LocusXIV QuestionI, next Jerome extract.** Earlier Basil gap unresolved. Continue without approval prompts.
@@ -554,3 +554,7 @@ T156 continued23 Scripture labels including3 reference-only pointers, through PA
 ### T157 — 2026-12-11
 
 T157 completed XIV Scripture collection:76 labelled entries, including5 reference-only pointers. Added first2 QI extracts2 margins. PA130-IA1/PA131 enlarged scans and rawOCR compared;Matthew15 label crop examined. KJV comparison records Romans7:5 corrupt ad sanctificandum innati and Romans7:8 per peccatum;all mislabelled references and repetitions retained with notes. TertullianAgainstJews2 and JeromeGalatians3 located. Resume PA131-IA1 top nextJerome. Coverage271/554 source identifiers (48.9%);283 remain plus earlier Basil gap. Not word-weighted or physical-page completion. User requests push;T154–T157 prepared for bulk push. No finishedPDF/DOCX.
+
+### Bulk-push verification — T154–T157
+
+Pushed accumulated translation commits5f0d8ae and82aa1ab together. Remote master matched82aa1ab646b9adf635df37e0781d34d6b9c97e41. Earlier local-only statements are historical. Verification note is local for the next bulk batch.

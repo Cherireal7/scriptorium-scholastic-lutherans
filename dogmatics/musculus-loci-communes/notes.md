@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md). T157 completed XIV Scripture collection:76 labelled entries, including5 reference-only pointers. Added first2 QI extracts2 margins. PA130-IA1/PA131 enlarged scans and rawOCR compared;Matthew15 label crop examined. KJV comparison records Romans7:5 corrupt ad sanctificandum innati and Romans7:8 per peccatum;all mislabelled references and repetitions retained with notes. TertullianAgainstJews2 and JeromeGalatians3 located. Resume PA131-IA1 top nextJerome. Coverage271/554 source identifiers (48.9%);283 remain plus earlier Basil gap. Not word-weighted or physical-page completion. User requests push;T154–T157 prepared for bulk push. No finishedPDF/DOCX.
+See [HANDOFF.md](HANDOFF.md). T157 completed XIV Scripture collection:76 labelled entries, including5 reference-only pointers. Added first2 QI extracts2 margins. PA130-IA1/PA131 enlarged scans and rawOCR compared;Matthew15 label crop examined. KJV comparison records Romans7:5 corrupt ad sanctificandum innati and Romans7:8 per peccatum;all mislabelled references and repetitions retained with notes. TertullianAgainstJews2 and JeromeGalatians3 located. Resume PA131-IA1 top nextJerome. Coverage271/554 source identifiers (48.9%);283 remain plus earlier Basil gap. Not word-weighted or physical-page completion. T154–T157 bulk-pushed and remote verified through82aa1ab. No finishedPDF/DOCX.
 
 # Andreas Musculus — Loci communes theologici
 
