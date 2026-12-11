@@ -8,7 +8,7 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **a1b062f**, 2026-12-10; accumulated T134–T149 translation commits pushed together. Remote master verified as a1b062f0131ec13302d8a268bd88f2b1b3d2d4bf.
+- Latest verified translation bulk push: **6be9da9**, 2026-12-11; accumulated T150–T153 pushed together. Remote master verified as 6be9da94df78f70b1fbf93b8a4e59f46be66d5dd.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: preliminary matter and Loci I–XII translated; XIII outline and Scripture catena, Questions I–VII complete. QVI6/6,QVII12/12;T152–T153 add14 extracts14 margins.
 - **Exact next untranslated point: PA128-IA1 top, LocusXIII QuestionVIII.** Earlier Basil gap unresolved. Continue without approval prompts.
@@ -538,3 +538,7 @@ T150–T151 added15 complete extracts15 marginal notes: XIII QIIII6/6 and QV5/5 
 ### T152–T153 — 2026-12-11
 
 T152–T153 added14 full extracts14 marginal notes, completing XIII QVI6/6 and QVII12/12. Enlarged PA127–PA128 scans compared with raw OCR, including the PA126-IA1 opening continuation. Gregory defective syntax and medicitate are explicitly unresolved; no conjectural reconstruction supplied. Citation P221–222 locates JulianII3.5/7,PredGrace13.15,IrenaeusIII23.1,HypomnesticonIV1,Fulgentius26.67,Sermon294.15–16 and BernardHolyWeek. Resume PA128-IA1 top QuestionVIII. Coverage265/554 source identifiers (47.8%);289 remain, plus earlier Basil gap. Not word-weighted or physical-page completion. No finishedPDF/DOCX. T150–T153 prepared for bulk push.
+
+### Bulk-push verification — T150–T153
+
+Pushed 5ce095b and6be9da9 together;remote master verified as6be9da94df78f70b1fbf93b8a4e59f46be66d5dd. Earlier local-only descriptions are historical. This verification note remains local for the next bulk batch.
