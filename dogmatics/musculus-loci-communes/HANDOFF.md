@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **045e885**, 2026-12-11; T183–T186 pushed together. Remote master verified as045e885714301f3d5502c31a537035dca757642e.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XIV and XV QI–IX translated;XV QX first7 extracts8 margins translated.
-- **Exact next untranslated point: PA156-IA1 top, LocusXV QuestionX, Cyprian Ibidem next extract.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XIV and XV QI–X translated;XV QXI first11 extracts11 margins translated.
+- **Exact next untranslated point: PA157-IA1 bottom, LocusXV QuestionXI, Ambrose On Repentance Book1 Chapter2; continuesPA158.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -630,3 +630,9 @@ User-requested incomplete PDF and matching DOCX: review/Musculus-Loci-1563-Vol-I
 19 extracts and20 marginal notes added. QVIII complete20/19,QIX complete11/11,QX first7/8. EnlargedPA154 throughPA156 andrawOCR compared;all page joins retained. CyprianLapsed Latin parallel andTertullian4.1–3/8.3–9 located. Exactremaining citations and unusualEpiphanius readings disclosed innotes.
 
 Coverage321/554 fully traversed source-image identifiers throughPA156 (57.9%;233remaining). Not a physical-page completeness orword-weighted measure. ResumePA156-IA1. Requested695page preview remains the earlier snapshot throughPA153-IA1;it has not been silently presented as current orcomplete.
+
+## T196–T197 bulk — 2026-12-11
+
+21 extracts and21 marginal notes added. QX complete17/18;QXI first11/11. EnlargedPA156-IA1 throughPA157-IA1 andrawOCR compared. ProsperSentence72 located;the peccavi syllable argument retained explicitly inLatin. Medical analogies retained in full. A defectiveChrysostomThessalonians clause is flagged with a provisional bracketed aid;exactcomparison remains open.
+
+Coverage323/554 fully traversed identifiers throughPA157 plus mostPA157-IA1 (58.3%;231not fully translated). Not a physical-page orword-weighted completion measure. ResumePA157-IA1 bottom. Requested695page preview remains the earlier snapshot throughPA153-IA1.

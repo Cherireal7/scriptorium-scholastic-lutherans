@@ -11839,7 +11839,147 @@ The burnt offering of a contrite heart does not suffer rejection. Whenever I see
 
 Our Lord himself, bearing the person of the forsaken upon the cross, complained that he was forsaken. And lest even those placed at the very end should despair, hastening to help he is immediately present; and when the matter is in straits, he does not delay his benefit, but suddenly sets before that same thief a demonstration and example of swift pardon, saying: “Today shalt thou be with me in paradise.” Robbery had deserved condemnation and punishment, but a contrite heart changed punishment into martyrdom, and blood into baptism.[^xv-q10-supper-thief]
 
-<!-- RESUME: PA156-IA1 top, LocusXV QuestionX Cyprian Ibidem next extract. QX first7 extracts8 margins. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA156-IA1 -->
+
+### In the Same Place
+
+*[Marginal note: The fruit of repentance.]*
+
+Thus the thief confessing upon the cross not only obtained pardon, but, becoming Christ's intimate companion, was sent ahead into Paradise and made a sharer in the kingdom, becoming through confession a fellow in martyrdom. But no clemency could help that blasphemer who despaired of the Lord's power; nor could sharing the cross benefit him whose wickedness the washing of repentance did not cleanse.[^xv-q10-supper-confession]
+
+### Chrysostom
+
+*[Marginal note: God's lovingkindness never spurns the penitent.]*
+
+Such, believe me, such is God's lovingkindness toward men: he never spurns repentance if it is offered to him sincerely and simply. Even if someone reaches the utmost height of evils, yet wishes to return from there to the path of virtue, he willingly receives and embraces him.[^xv-q10-chrysostom]
+
+### Augustine, On True Invocation, Chapter 72
+
+*[Marginal note: Those who do these things repent.]*
+
+He is upright and calls upon God rightly who, in all the evils that he suffers, accuses himself, not God; and in the good things that he does, praises not himself but God. For just as God repels the person who defends his sins, so he receives the person who confesses them.[^xv-q10-invocation72]
+
+### Augustine, Homily 41
+
+*[Marginal note: The effect of repentance.]*
+
+David cries out, “I have sinned,” and immediately hears: “The Lord has taken away your sin.” So much do three syllables avail. There are three syllables in peccavi, “I have sinned”; but in these three syllables the flame of sacrifice before the Lord ascends into heaven.[^xv-q10-homily41]
+
+### Augustine, Psalm 85
+
+*[Marginal note: God regards the contrite hearts of the penitent.]*
+
+“For I am poor and needy.” Therefore he inclines his ear not to the rich man, but to the poor and needy—that is, to the humble and to the one who confesses, to the one who needs mercy, not to one who is satiated and exalts and boasts of himself as though he lacked nothing, saying: “I thank thee, that I am not as this publican.” For the rich Pharisee boasted of his merits; the poor publican confessed his sins.[^xv-q10-psalm85]
+
+### Augustine, On the Epistle of John, Tractate 4
+
+*[Marginal note: The beginning of righteousness is confession of sins. Not to defend sin is to begin righteousness.]*
+
+The beginning of our righteousness is confession of sins. Have you begun not to defend your sin? You have already begun righteousness. But it will be perfected in you when it will delight you to do nothing else, when death is swallowed up in victory, when no desire tickles you, when there is no struggle with flesh and blood, when there is a crown of victory and triumph over the enemy: then there will be perfect righteousness. Now we still fight; if we fight, we are in the arena. We strike and are struck, but it remains to be seen who conquers. He conquers who, even in striking, does not presume upon his own strength but upon his protector. The devil alone fights against us; let us be with God, and we conquer the devil. For if you fight alone against the devil, you will be conquered. The enemy is practised.[^xv-q10-johnepistle4]
+
+### Augustine, Questions on the Old and New Testament, Question 30
+
+*[Marginal note: A man is called righteous who, declaring his sin, implores God's mercy.]*
+
+All truth is righteousness; for he who confesses what he is is righteous, for he speaks the truth. But sinners who defend their offences cannot be justified. Hence a man is worthily called righteous who,
+
+<!-- source: BNBBAAAAcAAJ, PA157 -->
+
+declaring his sin, asks that it be forgiven him, imploring God's mercy. For he knows that it is said in the law: “Confess your sins, that you may be justified.” But what is it to confess at the beginning of one's speech, except to acknowledge voluntarily, not under compulsion? For who, even though fearing God, is without sin, since offences are committed even in thought, and we sometimes sin unwillingly?[^xv-q10-questions30]
+
+### Augustine, On True Innocence, Question 240
+
+*[Marginal note: How much confession of sin avails with God.]*
+
+The confession of a penitent avails very much with God's mercy: by it the sinner, through confessing, makes God propitious, whereas through denying he does not make him ignorant.[^xv-q10-innocence240]
+
+### Bernard, On the Interior House, Chapter 31
+
+*[Marginal note: Whatever God forgives the penitent is as though it had never been.]*
+
+Most loving Lord, whence can I be good, who amid good have been so evil? I was sinning, and you were overlooking it; for a long time I prolonged my iniquity, and you your lovingkindness, because you were contemplating repentance and pardon. Give mercy, therefore, to a wretched man, you who have so long spared a guilty man. For I believe that whatever you decree to forgive me will be as though it had never been.[^xv-q10-house31]
+
+### Fulgentius, On Repentance, Letter 7
+
+*[Marginal note: God punishes those who turn away; he saves those who turn to him.]*
+
+God does not punish sins in the sinner if the sinner's neck has not been hardened. Therefore it is good for us to flee to the mercy of him whose justice we cannot escape. For God's justice itself is such that it condemns those who turn away and saves those who turn to him. For this reason he says: “Turn to me, and I will save you.”[^xv-q10-fulgentius]
+
+## Question XI. What Evils and Dangers, and How Great, Follow Impenitence?
+
+### Answer
+
+### Origen, On Romans, Book 3
+
+*[Marginal note: One who does not repent destroys the law through his faith.]*
+
+I shall also fittingly add this: everyone who does good in Christ and keeps himself from every stain of sin confirms God's law by living rightly. But he who is driven headlong by the vices of sins and, without any restraint of repentance, is stained by continual crimes—even if he is helped to believe in Christ—does not establish the law through his faith, but destroys it.[^xv-q11-romans3]
+
+### Origen, On Isaiah, Homily 4
+
+*[Marginal note: What the hardened and impenitent are like.]*
+
+If someone is without feeling according to the inward man, although he is a sinner he is not pierced with remorse. But even though you apply divine words to the sinner as to outward members deadened by sin, when he does not repent he is neither sorrowful nor penitent, nor does he have confession that works righteousness, the righteousness that is according to God. But if someone wishes to be saved and hears the words of one reproving and correcting him, immediately he says: “O wretched man that I am.”[^xv-q11-isaiah4]
+
+### Origen, Psalm 37, Homily 1
+
+See, therefore, what divine Scripture teaches us: that we ought not to conceal sin within. For perhaps, just as those who have
+
+<!-- source: BNBBAAAAcAAJ, PA157-IA1 -->
+
+undigested food shut up within, or accumulations of humour or phlegm weighing heavily and painfully upon the stomach, are relieved if they vomit, so also those who have sinned, if they conceal and retain sin within themselves, are oppressed inwardly and almost suffocated by the phlegm or humour of sin. But if a man becomes his own accuser, while he accuses himself and confesses, he also vomits out the offence and discharges the whole cause of the sickness.[^xv-q11-origen37]
+
+*[Marginal note: How dangerous it is to hide sins is explained by an apt comparison.]*
+
+### Chrysostom, To the People of Antioch, Homily 40
+
+*[Marginal note: It is not grave to have come into the depth of evils, but, after coming there, to lie there.]*
+
+It is not having come into the depth of evils that is grave, most beloved, but lying there after you have come. It is not having fallen into the depths of evils that belongs to the ungodly, but despising the matter after he has fallen.[^xv-q11-antioch40]
+
+### Chrysostom, On 1 Thessalonians, Chapter 5, Homily 9
+
+*[Marginal note: Repentance deferred at length produces impenitence.]*
+
+If we persist in despising a kindled flame, we build a pyre against ourselves which we cannot extinguish. For so it also happens in wickedness. If we do not hinder it when it has begun, and do not cut it off, neither afterward shall we be able to grasp it up to its [limit: printed wording unclear], but it will exceed our strength.[^xv-q11-thessalonians9]
+
+### Chrysostom
+
+*[Marginal note: Not grieving makes God angrier than the sin does.]*
+
+Not grieving because you have sinned makes God more indignant and angry than another sin which you previously committed.[^xv-q11-chrysostom]
+
+### Chrysostom, On Romans, Chapter 1
+
+*[Marginal note: A heavier punishment follows the impenitent and those who abuse God's gentleness.]*
+
+But if you indeed acknowledge that you deserve punishment, yet treat the matter with contempt because of God's longsuffering, and confidently go on sinning because divine vengeance does not proceed immediately, you ought, if you were righteous, to be more distressed and tremble for that very reason. For the punishment of sin is delayed not because there will be none at all, but because it will be heavier if you have not been corrected.[^xv-q11-chrysostom-romans1]
+
+### Jerome, On Isaiah, Chapter 15
+
+*[Marginal note: What the beginning of salvation is.]*
+
+The beginning of salvation is to understand and weep for one's sins.[^xv-q11-isaiah15]
+
+### Jerome, To Rusticus
+
+*[Marginal note: Through repentance death and life, though opposites, are joined.]*
+
+Death and life are opposed to one another, and yet through repentance they are joined.[^xv-q11-rusticus]
+
+### In the Same Place
+
+*[Marginal note: God considers not past things, but present things.]*
+
+The righteousness of the righteous will not deliver him on whatever day he sins, and the iniquity of the unrighteous will not harm him on whatever day he turns. He judges each one as he finds him; he considers not past things but present things, provided, however, that old crimes are changed by a new conversion.[^xv-q11-rusticus-again]
+
+### In the Same Place
+
+*[Marginal note: How the righteous man, falling seven times in a day, remains righteous.]*
+
+The righteous man falls seven times and will rise again. If he falls, how is he righteous? If he is righteous, how does he fall? But he does not lose the name of righteous who always rises again through repentance. And not only seven times, but seventy times seven, sins are forgiven the offender if he turns to repentance. He to whom more is forgiven loves more, etc.[^xv-q11-rusticus-seven]
+
+<!-- RESUME: PA157-IA1 bottom, LocusXV QuestionXI AmbroseRepentanceBook1Chapter2 next;continuesPA158. QXI first11 extracts11 margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -14378,3 +14518,26 @@ Our Lord himself, bearing the person of the forsaken upon the cross, complained 
 [^xv-q10-luke27]: PA156. Historical Homily27 retained. Psalm31:5 (English32:5) and Isaiah44:22 underlie the quotations, in Latin forms differing from the KJV. The statement about disclosing sins to those able to heal them, and the source's final “darkness,” are retained. Exact independent subsection remains open.
 [^xv-q10-supper]: PA156. Historical Cyprian attribution retained with the pseudo-Cyprianic transmission caveat already recorded for this sermon. The play between the penitent's sighing and the Spirit's breathing is preserved. Psalm50:19 (English51:17) underlies the contrite-heart language. Exact independent recension remains open.
 [^xv-q10-supper-thief]: PA156. A separate extract from the same historical sermon. Matthew27:46/Mark15:34 and Luke23:43 underlie the argument. The concluding claims about martyrdom and baptism are translated as the source's own claims; no doctrinal substitute is supplied. Exact independent recension remains open.
+
+[^xv-q10-supper-confession]: PA156-IA1. A distinct continuation under the historical Cyprian Lord's Supper sermon heading. The contrast between the two thieves, including the language of fellowship in martyrdom and the washing of repentance, is retained. The earlier pseudo-Cyprianic attribution caveat applies; exact independent recension remains open.
+[^xv-q10-chrysostom]: PA156-IA1. The print gives only Chrysostom's name, without work or subdivision. No reference has been invented. The conditions of sincere repentance and the desire to return are both preserved. Exact independent location remains open.
+[^xv-q10-invocation72]: PA156-IA1. Located as [Prosper, Sentence72](https://www.intratext.com/IXT/LAT0610/_P20.HTM). Musculus's historical Augustine attribution and True Invocation title are retained. Both paired contrasts, self/God and defence/confession, are translated in full.
+[^xv-q10-homily41]: PA156-IA1. Historical Homily41 retained. 2Samuel12:13 supplies the exchange. The three-syllable argument concerns Latin peccavi, not the syllable count of the English translation; the Latin word is therefore retained with its English meaning. Exact independent homily correspondence remains open.
+[^xv-q10-psalm85]: PA156-IA1. Historical Psalm85 (English86) is retained; the quotation is Psalm85:1. Luke18:11–13 supplies the Pharisee/publican contrast. The source's spiritual description of rich and poor is preserved, not replaced with an assertion about their literal wealth. Exact independent subsection remains open.
+[^xv-q10-johnepistle4]: PA156-IA1. Historical Tractate4 retained. 1Corinthians15:54 underlies death swallowed up in victory. Every stage of the contrast between present conflict and perfected righteousness is retained, including the concluding warning about fighting alone. Exact independent text collation remains open.
+[^xv-q10-questions30]: PA156-IA1–PA157. Historical Augustine attribution retained for the Questions transmitted in the Ambrosiaster tradition. The confession/justification saying recalls Isaiah43:26 in its Latin form, though Musculus calls it a saying “in the law.” That designation and the final reference to involuntary sin are preserved. Exact independent paragraph remains open.
+[^xv-q10-innocence240]: PA157. Historical title and Question240 retained. The play between making God propitious and failing to make him ignorant is preserved. Independent sentence correspondence remains to be verified.
+[^xv-q10-house31]: PA157. Historical Bernard attribution and Chapter31 retained; the attribution caveat for Interior House remains applicable. The contrast between prolonged iniquity and prolonged lovingkindness is preserved, as is the concluding counterfactual about forgiven sins. Exact independent recension remains open.
+[^xv-q10-fulgentius]: PA157. Historical Letter7 retained. The complete contrast between mercy, justice, turning away and turning back is preserved. The final invitation recalls Isaiah45:22 in Latin form. Exact independent numbered paragraph remains open.
+
+[^xv-q11-romans3]: PA157. Historical Book3 retained. Romans3:31 underlies the establishment/destruction of the law. Musculus's unusual etiam si credere Christo iuvatur is rendered “even if he is helped to believe in Christ,” rather than silently altered into a claim about merely professed faith. Exact independent subsection remains open.
+[^xv-q11-isaiah4]: PA157. Historical Homily4 retained. The printed construction around the outward members and divine words is awkward; the translation preserves its comparison without supplying an absent theological argument. Romans7:24 underlies the closing exclamation. Exact independent subsection and Latin wording remain to be collated.
+[^xv-q11-origen37]: PA157–PA157-IA1. Historical Psalm37 (English38), Homily1 retained. The entire digestive analogy is preserved, including food, humour, phlegm, vomiting and relief. The marginal note occurs beside the continuation onPA157-IA1. Exact independent Latin recension remains open.
+[^xv-q11-antioch40]: PA157-IA1. Historical Homily40 retained. Both contrasts, coming/remaining and falling/despising, are retained. Exact independent collection numbering remains open.
+[^xv-q11-thessalonians9]: PA157-IA1. Historical Chapter5 Homily9 retained. The enlarged scan reads ad suam usque praehendere, apparently lacking the noun that would complete suam; the bracketed “limit” is only a provisional aid to the sense, not a recovered word. The whole fire analogy and the final statement about exceeding strength are preserved. Exact independent Latin comparison remains necessary.
+[^xv-q11-chrysostom]: PA157-IA1. Only the author's name is printed; no work or subdivision has been invented. The comparison between absence of sorrow and the earlier sin is retained. Exact independent location remains open.
+[^xv-q11-chrysostom-romans1]: PA157-IA1. Historical Chapter1 retained. The full argument about delayed punishment and abuse of longsuffering is preserved. Its relation to Romans2:4–5 makes the historical chapter label worth checking, but it is not silently corrected. Exact homily correspondence remains open.
+[^xv-q11-isaiah15]: PA157-IA1. Historical Isaiah15 heading retained. The short extract is complete as printed. Exact independent subsection remains open.
+[^xv-q11-rusticus]: PA157-IA1. Historical letter heading retained. Death and life are expressly said to be joined through repentance; no explanatory expansion is added. Exact independent letter subsection remains open.
+[^xv-q11-rusticus-again]: PA157-IA1. Ezekiel33:12 and18:21–24 underlie the contrast. Both the judgment according to the present condition and the qualification about new conversion are retained. Exact independent letter subsection remains open.
+[^xv-q11-rusticus-seven]: PA157-IA1. Proverbs24:16, Matthew18:22 and Luke7:47 underlie the passage. “In a day” occurs in Musculus's marginal note, not in the body quotation; this distinction is preserved. The complete question-and-answer and final etc. are retained. Exact independent letter subsection remains open.

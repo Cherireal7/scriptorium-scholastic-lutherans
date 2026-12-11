@@ -1,7 +1,7 @@
 {
-  "master_sha256": "fcc7802e801d2b2ec8f62d8c144e7e91a39483e7f571c6d8cefb4bdfb285b25b",
-  "word_count_including_notes_and_anchors": 258615,
-  "footnote_definitions": 1392,
+  "master_sha256": "9ef86a7f8b388ddefebeace0a16c13903ac5790d85edca99ef730271cc856115",
+  "word_count_including_notes_and_anchors": 261090,
+  "footnote_definitions": 1413,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA156-IA1 top, LocusXV QuestionX Cyprian Ibidem next extract. QX first7 extracts8 margins. Earlier Basil gap unresolved."
+    "PA157-IA1 bottom, LocusXV QuestionXI AmbroseRepentanceBook1Chapter2 next;continuesPA158. QXI first11 extracts11 margins. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
