@@ -1079,6 +1079,20 @@
       "actual_extracts": 8,
       "expected_marginal_notes": 8,
       "actual_marginal_notes": 8
+    },
+    {
+      "unit": "LocusXV-QVIII",
+      "expected_extracts": 20,
+      "actual_extracts": 20,
+      "expected_marginal_notes": 19,
+      "actual_marginal_notes": 19
+    },
+    {
+      "unit": "LocusXV-QIX",
+      "expected_extracts": 11,
+      "actual_extracts": 11,
+      "expected_marginal_notes": 11,
+      "actual_marginal_notes": 11
     }
   ]
 }

@@ -11695,7 +11695,151 @@ For sin disclosed is quickly healed. But crime is increased by silence. If a vic
 
 Let no one say in his heart: “These are light things; I do not care to correct them. It is no great matter if I remain in these venial and very small sins.” For this is impenitence; this is blasphemy against the Holy Spirit, unforgivable blasphemy.[^xv-q8-conversion1]
 
-<!-- RESUME: PA154 lower, LocusXV QuestionVIII BernardDeCuteEtCarneAnimae next extract;continuesPA154-IA1. QVIII first19 extracts18 margins. Earlier Basil gap unresolved. -->
+### Bernard, Sermon on the Skin and Flesh of the Soul
+
+*[Marginal note: We must repent even of the smallest sins.]*
+
+But now, if perhaps through our carelessness and negligence a useless thought has passed even into an affection of the heart, knowing that it is no longer a stain but a wound, let us with all haste have recourse to the help of the Spirit, who helps our infirmity, crying out those words from the psalm: “Lord, be merciful unto me: heal my soul; for I have sinned against thee.” For these temptations are human, and cannot be wholly guarded against as long as in this body of death we sojourn away from the Lord.
+
+<!-- source: BNBBAAAAcAAJ, PA154-IA1 -->
+
+Nevertheless, let no one make light of these things or disregard them, because, even if they are not deadly, they are certainly dangerous.[^xv-q8-skin]
+
+## Question IX. Is Pardon to Be Hoped for Only in This Life, or Also in the Other?
+
+### Answer
+
+### Cyprian, Sermon 5, On the Lapsed
+
+*[Marginal note: We must repent in this life.]*
+
+Let each confess his offence, I beseech you, brothers, while the one who has offended is still in the world, while his confession can be admitted, while satisfaction and remission made through the priest are acceptable with the Lord. Let us turn to the Lord with our whole mind, and, expressing repentance for our crime with true sorrows, entreat God's mercy.[^xv-q9-lapsed5]
+
+### Cyprian, To Novatian
+
+*[Marginal note: There is no repentance after this life.]*
+
+Let us cleanse our house with spiritual cleanness, so that all the secret recesses of our breast, irradiated by the true light of the Gospel, may say: “Against thee only have I sinned, and have done what is most wicked in thy sight.” For the death of sinners is evil, and among the dead there is no repentance.[^xv-q9-novatian]
+
+### Cyprian, Treatise 1 against Demetrian
+
+*[Marginal note: Repentance is in this life; in the other there is none.]*
+
+When one has departed from here, there is no longer any place for repentance, no effect of satisfaction. Here life is either lost or retained; here provision is made for eternal salvation through the worship of God and the fruit of faith. Let no one be held back either by sins or by years from coming to obtain salvation. For one still remaining in this world no repentance is too late; the approach to pardon lies open, and access is easy to those who seek and understand.[^xv-q9-demetrian]
+
+### Epiphanius, Against Heresies, Book 2, Tome 1, Heresy 59
+
+*[Marginal note: In this life repentance has a place, and pardon is obtained.]*
+
+Since the whole oracle indeed knew that, after the first repentance and after the first calling and healing, so to speak, many offences befall human nature, it says again: “Arise, come, you, my dove.” Again it calls her, and not once only. But the second calling is not equal to the first. For in the earlier calling it speaks thus: “Arise, come, my kinswoman, my fair one, my dove.” First, indeed, “Arise, come,” and it did not say, “And come, you.” Then it adds the word “you,” to show the second calling unchanged, after the earlier rising from offences, again extending a kindly and heavenly hand. “And come,” it says, “you, my dove, in the shelter of the rock, adjoining the wall”: in the shelter of the rock, in Christ's kindness, and in the Lord's mercy.
+
+This is the shelter of the rock, the shelter of hope and faith and truth; “adjoining the wall,” that is, before the gate is closed, before the king, stationed within the walls, admits no more after departure from here and death, when they are no longer adjoining the wall, but the gates are shut, and amendment is no longer permitted. For in the world to come after a man's death there is no provision of fasting, no summons to repentance, no display of almsgiving; indeed, neither are there criminal deeds, nor war, nor adultery, nor wantonness; indeed, neither righteousness nor repentance.[^xv-q9-epiphanius59]
+
+<!-- source: BNBBAAAAcAAJ, PA155 -->
+
+### In the Same Place
+
+*[Marginal note: By the example of the rich man it is shown that repentance after death is useless.]*
+
+Thus, as I have said, there is no provision either of piety or of repentance after death. For Lazarus did not come there to the rich man, nor the rich man to Lazarus. Nor does Abraham relinquish the spoils, so that the poor man may afterward become rich. Nor does the rich man receive what he asks, even though with great entreaties he beseeches merciful Abraham. For the storehouses have been sealed, and the time has been fulfilled, and the contest has been completed, and the arena has been emptied, and crowns have been given, and those who have contended rest, and those who did not arrive beforehand have departed, and those who did not contend are no longer present, and those who were defeated in the arena have been cast out, and all things have been openly brought to completion after departure from here. But while all are still in the contest, even after a fall there is a rising again; there is still hope, still healing, still confession—even if not most perfectly; nevertheless, the salvation of others has not been despaired of.[^xv-q9-epiphanius-again]
+
+### Chrysostom, On Genesis, Chapter 4, Homily 19
+
+*[Marginal note: Before punishment is inflicted, repentance has its time and ineffable power. Afterward despair reigns.]*
+
+Remember now, I pray, what I said a little while ago: that on that terrible day that judgment cannot be perverted, and each one of us will despair because of sins, seeing before his eyes those terrible torments and inescapable punishments, and obtaining no benefit from it, being deprived of time. For repentance, before punishment is inflicted, has its time and ineffable power. Therefore I beseech you, while this medicine is still efficacious and wonderful, let us receive its benefits and fruits; and while we are still in the present life, let us not reject the medicine of repentance, knowing clearly that then sorrow will profit us nothing, when the spectacle has been dismissed and the time of contests taken away.[^xv-q9-genesis19]
+
+### Chrysostom, On Matthew, Chapter 4, Homily 14
+
+*[Marginal note: The present time is the time for repentance, not the future.]*
+
+Let us therefore trust in his mercy and most diligently display the works of repentance before that day dawns which will no longer permit this to benefit us. For now the whole matter rests with us; but then assuredly the Judge alone will have power over you. Let us therefore come before his face with confession; let us weep and also lament.[^xv-q9-matthew14]
+
+### Chrysostom, On the Psalm “Have Mercy,” etc., Homily 1
+
+*[Marginal note: Sins must be confessed in this life, so that we may have rest in the other.]*
+
+Tell your sins, so that you may blot them out. If you are ashamed to tell someone that you have sinned, tell them daily within your soul. I do not say that you should confess to your fellow servant, so that he may reproach you. Tell God, who heals them. For if you do not tell them, does God not know them? Does he wish to learn them from you? When you were doing them, he was certainly present. You were not ashamed to sin, and are ashamed to confess. Tell them in this life, so that you may have rest in that life.[^xv-q9-miserere1]
+
+### Augustine, Psalm 32
+
+*[Marginal note: We must repent in the time of grace, before the day of judgment comes.]*
+
+Now is the time of mercy; afterward will be the time of judgment. How is this the time of mercy? Now he calls those who have turned away, forgives the sins of those who turn, is patient concerning the sins of those who turn, is patient with sinners until they turn. Whenever they turn, he forgets the past, promises future things, exhorts the sluggish, consoles the afflicted,
+
+<!-- source: BNBBAAAAcAAJ, PA155-IA1 -->
+
+teaches the diligent, helps those who struggle, abandons no one who labours and cries out to him, gives that from which sacrifice may be offered to him, and himself bestows that by which he may be appeased. Let not the great time of mercy pass by, brothers; let it not pass us by. Judgment will come; then too there will be repentance, but already fruitless.[^xv-q9-psalm32]
+
+### Bernard, On the First Sunday after the Octave of Epiphany, Sermon 2
+
+*[Marginal note: The present time is the time for washing and purification.]*
+
+Now, therefore, is the time for washing; now purification must be necessary, because no one is clean from defilement, not even an infant whose life upon earth is one day. Now the bride is washed, now she is purified, so that at those heavenly nuptials she may be presented to her bridegroom without any stain. Let us therefore seek the six waterpots in which this washing, the purification of the Jews—that is, of those who confess—may take place. For if we say that we have no sin, we deceive ourselves, and the truth is not in us: the truth which alone frees, alone saves, alone washes. But if we confess our sins, the true Jews will not lack waterpots of purification, because God is faithful to forgive us our sins and cleanse us from all iniquity.[^xv-q9-epiphany2]
+
+### Bernard, On the Annunciation of the Lord, Sermon 3
+
+*[Marginal note: We must ask God to show us our sins in this life.]*
+
+Let us therefore ask, brothers, that an answer be given us as to how many iniquities and sins we have; let us desire that our crimes and offences be shown to us. Let us search our ways and our pursuits, and weigh all our dangers with watchful attention. Let each say in his fear, “I shall go to the gates of the grave,” so that now we may breathe again only in God's mercy alone. This is a man's true confidence: failing in himself and leaning upon his Lord.[^xv-q9-annunciation3]
+
+## Question X. What Are the Force, Efficacy, and Power of True Repentance?
+
+### Answer
+
+### Tertullian, Book on Repentance
+
+*[Marginal note: Just as God appointed punishment through judgment for all offences, so he also promised pardon through repentance.]*
+
+Therefore, for all offences, whether committed in flesh or in spirit, in deed or in will, he who appointed punishment through judgment has also pledged pardon through repentance, saying to the people: “Repent, that I may save you.” And again: “I live,” says the Lord, “and I prefer repentance to death.” Therefore repentance is life, since it is preferred to death. You, a sinner like me—indeed, less than I, for I acknowledge my pre-eminence in offences—seize it, embrace it, as a shipwrecked man does the security of some plank. It will lift you up when submerged in the waves of sins and carry you onward into the harbour of divine clemency.[^xv-q10-tertullian]
+
+### In the Same Place
+
+*[Marginal note: Let penitent sinners be of good courage, at whose conversion the heavens rejoice.]*
+
+The heavens and the angels there rejoice at a man's repentance. You there, sinner, be of good courage: you see where there is rejoicing over what concerns you. What do those illustrations in the Lord's parables mean for us—that a woman has lost a drachma, seeks it, finds it, and invites her friends to rejoice? Is it not an example of a sinner restored? One little sheep of the
+
+<!-- source: BNBBAAAAcAAJ, PA156 -->
+
+shepherd also strays, but the whole flock was not dearer. That one is sought; that one is desired in place of all; and at last it is found and brought back upon the shepherd's own shoulders, for it had laboured much in straying.
+
+*[Marginal note: With how much joy they are received is explained by comparisons from Scripture.]*
+
+Nor shall I be silent about that most gentle father, who calls back the prodigal son and willingly receives him, penitent after his destitution, slaughters the very fat calf, and adorns his joy with a feast. Why not? For he had found the son whom he had lost; he felt him dearer whom he had gained. Whom are we to understand as that father? God, of course: no one is so much a father, no one so loving.
+
+He therefore will receive you, his son, even if you have squandered what you received from him, even if you have returned naked, because you have returned. He will rejoice more over your return than over another's sobriety—but if you repent from the heart, if you compare your hunger with the abundance of your father's hired servants, if you leave the swine, the unclean herd, if you seek your father again, even though offended, saying: “I have sinned, father, and I am no longer worthy to be called yours.” Confession lightens the offence as much as concealment increases it. For confession is the counsel of satisfaction, concealment that of stubbornness.[^xv-q10-tertullian-again]
+
+### Irenaeus, Against Valentinus, Book 3, Chapter 37
+
+*[Marginal note: From the fear of the Lord comes understanding; from understanding, repentance; from repentance, the bestowal of God's kindness.]*
+
+The fear of the Lord is the beginning of understanding; but understanding of transgression produces repentance. And God bestows his kindness upon those who repent.[^xv-q10-irenaeus37]
+
+### Origen, On Isaiah, Homily 4
+
+*[Marginal note: The fruit of repentance.]*
+
+Wretched man that I am, who shall deliver me from this body of death? It is therefore blessed for me to make myself wretched: if I humble myself and, repenting, weep over my sins, God will hear me and give me a deliverer.[^xv-q10-isaiah4]
+
+### Origen, On Luke, Homily 27
+
+*[Marginal note: By true repentance offences and sins are blotted out.]*
+
+Hence we too, if we have sinned, ought to say: “I made my sin known to you, and did not hide my iniquity. I said, I will declare my unrighteousness against myself, O Lord.” For if we do this and reveal our sins, not only to God but also to those who can heal our wounds and sins, our sins will be blotted out by him who says: “Behold, I will blot out your iniquities as a cloud, and your sins as darkness.”[^xv-q10-luke27]
+
+### Cyprian, Sermon on the Lord's Supper
+
+*[Marginal note: The burnt offering of a contrite heart does not suffer rejection.]*
+
+The burnt offering of a contrite heart does not suffer rejection. Whenever I see you sighing in the Lord's presence, I do not doubt that the Holy Spirit is breathing upon you; when I behold you weeping, I perceive him forgiving.[^xv-q10-supper]
+
+### In the Same Place
+
+*[Marginal note: By the thief's example it is shown that even late repentance is acceptable to God.]*
+
+Our Lord himself, bearing the person of the forsaken upon the cross, complained that he was forsaken. And lest even those placed at the very end should despair, hastening to help he is immediately present; and when the matter is in straits, he does not delay his benefit, but suddenly sets before that same thief a demonstration and example of swift pardon, saying: “Today shalt thou be with me in paradise.” Robbery had deserved condemnation and punishment, but a contrite heart changed punishment into martyrdom, and blood into baptism.[^xv-q10-supper-thief]
+
+<!-- RESUME: PA156-IA1 top, LocusXV QuestionX Cyprian Ibidem next extract. QX first7 extracts8 margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -14212,3 +14356,25 @@ Let no one say in his heart: “These are light things; I do not care to correct
 [^xv-q8-gregory-again]: PA154. A distinct Ibidem extract. Both self-examination and confession together with flight from sin are retained. Exact independent paragraph remains open.
 [^xv-q8-house37]: PA154. Historical Bernard attribution and Chapter37 retained without authenticating the transmitted Interior House from the heading alone. Both directions of the contrast, great becoming small and small becoming great, are preserved. Exact independent recension remains open.
 [^xv-q8-conversion1]: PA154. Historical Sermon1 retained. No separate marginal note accompanies this extract in the scan. Its claim identifies deliberately remaining in sin with impenitence and blasphemy; it is translated without softening or adding a doctrinal explanation not present in the excerpt. Exact independent subsection remains open.
+
+[^xv-q8-skin]: PA154–PA154-IA1. The historical sermon title is retained. The passage distinguishes a thought from its passing into an affection, a stain from a wound, and dangerous from deadly. Psalm40:5 (English41:4), Romans8:26, and 2Corinthians5:6 underlie the language. The complete final qualification across the page boundary is preserved. Exact independent sermon location remains open.
+[^xv-q9-lapsed5]: PA154-IA1. Historical Sermon5 retained. The passage is located in [Cyprian's Latin De lapsis](https://www.sermonindex.net/fathers/cyprian-of-carthage-de-lapsis-latin/). Musculus's singular sacerdotem, “the priest,” is retained against the comparison's plural sacerdotes. Satisfaction, remission, and the author's qualifying reference to the present life are all preserved. Exact numbered paragraph remains to be recorded.
+[^xv-q9-novatian]: PA154-IA1. Historical Cyprian heading retained without authenticating the transmitted Ad Novatianum from this heading alone. Psalm50:6 (English51:4) and Psalm33:22 (English34:21) underlie the quotations; Musculus's intensified nequissimum and its statement concerning repentance among the dead are retained. Exact independent recension and attribution remain open.
+[^xv-q9-demetrian]: PA154-IA1. Historical Treatise1 retained. The full contrast between this life and departure from it is preserved, together with the invitation regardless of sins or age. Exact independent numbered subsection remains open.
+[^xv-q9-epiphanius59]: PA154-IA1. Historical Book2 Tome1 Heresy59 retained. Song2:10,13–14 underlies the repeated call and the dove/rock/wall language, in a form that differs from the KJV. All stages of the argument about the pronoun “you” are retained. The print's immutatam is rendered “unchanged”; its unusual construction and exact Latin intermediary remain to be collated. The final list includes both criminal deeds and righteousness and repentance; no item has been omitted or softened. The subject totum oraculum, “the whole oracle,” is also preserved rather than silently replaced by a named speaker.
+
+[^xv-q9-epiphanius-again]: PA155. A separate extract under the same historical Heresy59 heading. Luke16:19–31 supplies the rich man and Lazarus example. The unusual sentence about Abraham not relinquishing spoils, the whole sequence of contest images, and the printed aliorum, “of others,” at the end are retained. Exact Latin intermediary and these readings remain uncollated; no silent substitution from a later translation has been made.
+[^xv-q9-genesis19]: PA155. Enlarged scan confirms historical Chapter4 Homily19. The print says depravari, “be perverted,” concerning judgment; this is retained, not silently recast as “be appealed.” All temporal conditions and the final contest metaphor are preserved. Exact independent subdivision remains open.
+[^xv-q9-matthew14]: PA155. Historical Chapter4 Homily14 retained. Psalm94:2 (English95:2) underlies the concluding call to come before God's face in confession. Musculus changes from “us” to “you” in the statement about the Judge; the change is preserved. Exact independent subsection remains open.
+[^xv-q9-miserere1]: PA155. Historical Homily1 on Miserere retained. The distinction between confession to a fellow servant and to God, and every question about God's prior knowledge, are preserved. Exact independent collection and attribution remain open.
+[^xv-q9-psalm32]: PA155–PA155-IA1. Historical Psalm32 (English33) retained. The source repeats the reference to sins and converted people before speaking of sinners awaiting conversion; the repetition is preserved. The entire list of merciful acts continues across the page boundary and is translated. Exact independent subsection remains open.
+[^xv-q9-epiphany2]: PA155-IA1. Historical Sunday and Sermon2 heading retained. John2:6 and1John1:8–9 underlie the waterpots and confession; the infant language follows the Latin Job tradition. The explanation of Jews as “those who confess” is the author's allegorical etymology and is retained. Exact independent subsection remains open.
+[^xv-q9-annunciation3]: PA155-IA1. Historical Sermon3 retained. Job13:23, Lamentations3:40, and Isaiah38:10 underlie the examination and gate imagery. The full transition from fear to reliance on mercy is retained. Exact independent subsection remains open.
+[^xv-q10-tertullian]: PA155-IA1. Historical book title retained. The sayings about repentance and life paraphrase the prophetic invitation, especially Ezekiel18/33; the source's form is preserved rather than substituted with an entire biblical verse. The author's self-depreciation and full shipwreck/plank/harbour analogy are retained. Located in [Tertullian, On Repentance4.1–3](https://www.tertullian.org/latin/de_paenitentia.htm); Musculus stops at the harbour image.
+
+[^xv-q10-tertullian-again]: PA155-IA1–PA156. Located in [Tertullian, On Repentance8.3–9](https://www.tertullian.org/latin/de_paenitentia.htm). The entire coin, sheep, and prodigal sequence and both separate marginal notes are retained. Musculus reads grex tota, an awkward agreement, where the comparison has grex una; its sense is rendered “the whole flock.” The print also separates the father's slaughtering of the calf into a finite verb, which is preserved. Luke15 underlies the examples. No material beyond Musculus's excerpt ending is imported.
+[^xv-q10-irenaeus37]: PA156. Historical Book3 Chapter37 and Against Valentinus heading retained. The progression from fear through understanding and repentance to divine kindness is translated without compression. Exact correspondence to later Irenaeus numbering remains open.
+[^xv-q10-isaiah4]: PA156. Historical Homily4 retained. Romans7:24 underlies the opening; the deliberate paradox of making oneself wretched in order to be blessed is preserved. Exact independent subsection remains open.
+[^xv-q10-luke27]: PA156. Historical Homily27 retained. Psalm31:5 (English32:5) and Isaiah44:22 underlie the quotations, in Latin forms differing from the KJV. The statement about disclosing sins to those able to heal them, and the source's final “darkness,” are retained. Exact independent subsection remains open.
+[^xv-q10-supper]: PA156. Historical Cyprian attribution retained with the pseudo-Cyprianic transmission caveat already recorded for this sermon. The play between the penitent's sighing and the Spirit's breathing is preserved. Psalm50:19 (English51:17) underlies the contrite-heart language. Exact independent recension remains open.
+[^xv-q10-supper-thief]: PA156. A separate extract from the same historical sermon. Matthew27:46/Mark15:34 and Luke23:43 underlie the argument. The concluding claims about martyrdom and baptism are translated as the source's own claims; no doctrinal substitute is supplied. Exact independent recension remains open.

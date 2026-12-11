@@ -62,3 +62,5 @@ T187–T189:28 extracts27 margins. XV QIIII34/33,QV7/7,QVI9/9 complete;QVII5/5. 
 T190–T191:16 extracts16 margins;QVII8/8 complete,QVIII13/13. ResumePA154top. SeeP260–P261.316/554 source-image identifiers traversed;238remaining.
 
 T192:6extracts5margins;resumePA154lower BernardDeCuteEtCarneAnimae. Requested695page WIPpreview is snapshot throughPA153-IA1, beforeT192.
+
+T193–T195:19extracts20margins;QVIII20/19,QIX11/11 complete,QX7/8. ResumePA156-IA1top. SeeP263–P265.321/554 identifiers traversed;233remaining.

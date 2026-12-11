@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **045e885**, 2026-12-11; T183–T186 pushed together. Remote master verified as045e885714301f3d5502c31a537035dca757642e.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XIV and XV QI–VII translated;XV QVIII first19 extracts18 margins translated.
-- **Exact next untranslated point: PA154 lower, LocusXV QuestionVIII, Bernard De cute et carne animae; continuesPA154-IA1.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XIV and XV QI–IX translated;XV QX first7 extracts8 margins translated.
+- **Exact next untranslated point: PA156-IA1 top, LocusXV QuestionX, Cyprian Ibidem next extract.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -624,3 +624,9 @@ Coverage316/554 fully traversed Google identifiers throughPA153-IA1 (57.0% sourc
 Six extracts and five marginal notes added onPA154;QVIII now19/18.316full source identifiers plus mostPA154 translated. ResumeBernardDeCuteEtCarneAnimae.
 
 User-requested incomplete PDF and matching DOCX: review/Musculus-Loci-1563-Vol-I-WORK-IN-PROGRESS.pdf and .docx. Snapshot throughPA153-IA1 (beforeT192),695PDFpages. Built bybuild-preview.py using adapted local formatter;Andreae files untouched. Embedded Palatino/IMFell fonts checked;expandedTOC,titleyear and finaltext checked;1381 footnote occurrences matchDOCXreferences (1367distinct masterdefinitions);title andbody rendered samples inspected. Preview is not a finished edition. Build manifest inreview/build/proof-manifest.json.
+
+## T193–T195 bulk — 2026-12-11
+
+19 extracts and20 marginal notes added. QVIII complete20/19,QIX complete11/11,QX first7/8. EnlargedPA154 throughPA156 andrawOCR compared;all page joins retained. CyprianLapsed Latin parallel andTertullian4.1–3/8.3–9 located. Exactremaining citations and unusualEpiphanius readings disclosed innotes.
+
+Coverage321/554 fully traversed source-image identifiers throughPA156 (57.9%;233remaining). Not a physical-page completeness orword-weighted measure. ResumePA156-IA1. Requested695page preview remains the earlier snapshot throughPA153-IA1;it has not been silently presented as current orcomplete.
