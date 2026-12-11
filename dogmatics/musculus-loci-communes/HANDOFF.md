@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **6be9da9**, 2026-12-11; accumulated T150–T153 pushed together. Remote master verified as 6be9da94df78f70b1fbf93b8a4e59f46be66d5dd.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIII translated; XIII76 extracts75 margins. XIV Law outline7 and first38 Scripture labels (3 reference-only pointers) translated through PA130.
-- **Exact next untranslated point: PA130-IA1 top, LocusXIV Scripture catena, Psalm129.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIII translated. XIV Law outline7 and Scripture76 labels5 reference-only pointers complete;QI first2 extracts2 margins translated.
+- **Exact next untranslated point: PA131-IA1 top, LocusXIV QuestionI, next Jerome extract.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -550,3 +550,7 @@ T154–T155 completed XIII OriginalSin: QVIII12 extracts12 margins;whole locus76
 ### T156 — 2026-12-11
 
 T156 continued23 Scripture labels including3 reference-only pointers, through PA130 end. XIV now38 Scripture labels and7 outline questions. Enlarged scan/OCR compared;KJV compared;incorrect Deuteronomy labels preserved with corrected locations in notes. Resume PA130-IA1 top Psalm129. Coverage269/554 source identifiers (48.6%);285 remain plus earlier Basil gap. T154–T156 local for next bulk push;latest verified remote6be9da9. No final-edition completion claim.
+
+### T157 — 2026-12-11
+
+T157 completed XIV Scripture collection:76 labelled entries, including5 reference-only pointers. Added first2 QI extracts2 margins. PA130-IA1/PA131 enlarged scans and rawOCR compared;Matthew15 label crop examined. KJV comparison records Romans7:5 corrupt ad sanctificandum innati and Romans7:8 per peccatum;all mislabelled references and repetitions retained with notes. TertullianAgainstJews2 and JeromeGalatians3 located. Resume PA131-IA1 top nextJerome. Coverage271/554 source identifiers (48.9%);283 remain plus earlier Basil gap. Not word-weighted or physical-page completion. User requests push;T154–T157 prepared for bulk push. No finishedPDF/DOCX.

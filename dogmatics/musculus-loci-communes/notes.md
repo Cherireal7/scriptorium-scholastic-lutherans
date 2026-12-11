@@ -1,6 +1,6 @@
 # Current state — 2026-12-10
 
-See [HANDOFF.md](HANDOFF.md). Original Sin complete:76 extracts75 margins. T156 continued23 Scripture labels including3 reference-only pointers, through PA130 end. XIV now38 Scripture labels and7 outline questions. Enlarged scan/OCR compared;KJV compared;incorrect Deuteronomy labels preserved with corrected locations in notes. Resume PA130-IA1 top Psalm129. Coverage269/554 source identifiers (48.6%);285 remain plus earlier Basil gap. T154–T156 local for next bulk push;latest verified remote6be9da9. No final-edition completion claim.
+See [HANDOFF.md](HANDOFF.md). T157 completed XIV Scripture collection:76 labelled entries, including5 reference-only pointers. Added first2 QI extracts2 margins. PA130-IA1/PA131 enlarged scans and rawOCR compared;Matthew15 label crop examined. KJV comparison records Romans7:5 corrupt ad sanctificandum innati and Romans7:8 per peccatum;all mislabelled references and repetitions retained with notes. TertullianAgainstJews2 and JeromeGalatians3 located. Resume PA131-IA1 top nextJerome. Coverage271/554 source identifiers (48.9%);283 remain plus earlier Basil gap. Not word-weighted or physical-page completion. User requests push;T154–T157 prepared for bulk push. No finishedPDF/DOCX.
 
 # Andreas Musculus — Loci communes theologici
 

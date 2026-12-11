@@ -967,6 +967,13 @@
       "unit": "LocusXIV-outline",
       "expected_entries": 7,
       "actual_entries": 7
+    },
+    {
+      "unit": "LocusXIV-scripture-complete",
+      "expected_entries": 76,
+      "actual_entries": 76,
+      "expected_reference_only_entries": 5,
+      "actual_reference_only_entries": 5
     }
   ]
 }

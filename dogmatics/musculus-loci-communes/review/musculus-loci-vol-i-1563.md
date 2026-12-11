@@ -9761,7 +9761,131 @@ For this shall every saint pray unto thee in a seasonable time.[^xiv-scripture-p
 
 **Psalm 142.** Enter not into judgment with thy servant, for in thy sight shall no living man be justified.[^xiv-scripture-ps50-142]
 
-<!-- RESUME: PA130-IA1 top, LocusXIV Scripture catena Psalm129. Outline7 complete; first38 labelled Scripture entries (3 reference-only pointers) translated; earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA130-IA1 -->
+
+**Psalm 129.** If thou shalt mark iniquities, O Lord, Lord, who shall stand?
+
+**Psalm 15.** Preserve me, O Lord, for I have trusted in thee. I said unto the Lord: Thou art my God, for thou hast no need of my good things.
+
+**Psalm 32.** A king is not saved by great strength, and a giant shall not be saved by the multitude of his might.
+
+A horse is deceitful for salvation, and by the abundance of its strength it shall not be saved.
+
+Behold, the eyes of the Lord are upon them that fear him, and upon them that hope in his mercy.[^xiv-scripture-ps129-32]
+
+**Matthew 5.** Think not that I am come to destroy the law or the prophets; indeed, I came not to destroy, but to fulfil. For verily I say unto you, until heaven and earth pass away, one jot or one tittle shall not pass from the law until all things be done.
+
+**Matthew 6.** Let not thy left hand know what thy right hand doeth.
+
+**Matthew 7.** Therefore all things whatsoever ye would that men should do unto you, do ye even so unto them; for this is the law and the prophets.
+
+**Matthew 11.** For all the prophets and the law itself prophesied until John.
+
+**Matthew 15.** But if thou wilt enter into life, keep the commandments.
+
+**Matthew 22.** Thou shalt love the Lord thy God with all thy heart, and with all thy soul, with all thy mind. This is the first and great commandment. And the second is like unto it: Thou shalt love thy neighbour even as thyself. On these two commandments hang all the law and the prophets.[^xiv-scripture-matthew]
+
+**Luke 10.** Master, by doing what shall I possess eternal life? But he said unto him: What is written in the law? How readest thou? He answering said: Love the Lord thy God with all thy heart, etc. And he said: Thou hast answered rightly; this do, and thou shalt live.
+
+**Luke 17.** So also ye, when ye have done all things which are commanded you, say: We are unprofitable servants; we have done what we ought to have done.
+
+**John 1.** For the law was given by Moses, and grace and truth arose through Jesus Christ.
+
+**John 4.** Go, call thy husband.
+
+**John 7.** Did not Moses give you the law, and yet none of you fulfilleth the law in deeds?
+
+**Acts 15.** Now therefore why tempt ye God, that a yoke should be put upon the necks of the disciples, which neither your fathers nor we were able to bear?[^xiv-scripture-luke-acts]
+
+**Romans 1, 2, and 3.** See the chapters.
+
+**Romans 2.** Whosoever have sinned in the law shall be judged by the law.
+
+**In the Same Chapter.** Behold, thou art called a Jew, and restest in the law, and gloriest in God, and knowest his will, and approvest excellent things, being instructed out of the law.
+
+Thyself to be a guide of the blind, a light of them that are in darkness, etc. Thou therefore who teachest another, teachest not thyself.
+
+**In the Same Chapter.** For not they who hear the law are righteous before God, but they who express the law in deeds shall be accounted righteous.
+
+**Romans 3.** Wherefore by the works of the law shall no flesh be justified in his sight.
+
+**In the Same Chapter.** For he that loveth his neighbour hath fulfilled the law.[^xiv-scripture-rom2-3]
+
+**Romans 4.** For if they who belong to the law are heirs, faith is made void, and the promise is made of no effect.
+
+For the law worketh wrath.
+
+**Romans 5.** For until the law sin was in the world. But sin is not imputed when there is no law.
+
+**In the Same Chapter.** Moreover, the law entered by the way, that the offence might abound.
+
+**Romans 6.** For when we were in the flesh, the passions of sins, which are through the law, were active in our members to sanctify the unborn.
+
+**Romans 7.** I knew not sin except through the law.
+
+For I had not known concupiscence, unless the law had said: Thou shalt not covet. But sin, taking occasion, through sin begat in me all concupiscence.
+
+For without the law sin was dead.
+
+But when the commandment came, sin revived.
+
+That sin through the commandment might become sinful beyond measure.[^xiv-scripture-rom4-7]
+
+<!-- source: BNBBAAAAcAAJ, PA131 -->
+
+**Romans 7.** For what I will, that I do not; but what I hate, that I do. For I know that in me, that is, in my flesh, dwelleth no good thing.
+
+**1 Corinthians 4.** I am conscious of nothing against myself, yet am I not hereby justified.
+
+**1 Corinthians 15.** But the power of sin is the law.
+
+**2 Corinthians 3.** Not that we are sufficient to think anything of ourselves, as of ourselves; but our sufficiency is of God.
+
+**Galatians 2.** Wherefore by the works of the law shall no flesh be justified.
+
+**Galatians 3.** For if righteousness is through the law, then Christ died in vain.
+
+**In the Same Chapter.** For as many as are of the works of the law are subject to the curse.
+
+But the law is not of faith; rather, the man who doeth these things shall live in them.
+
+For if the inheritance is of the law, it is no longer of promise.
+
+Wherefore then the law? It was added because of transgressors.
+
+For if a law had been given which could give life, righteousness would truly be of the law.
+
+The law was our schoolmaster unto Christ, that we might be justified by faith.
+
+So also we, when we were children, were under the elements of the world, subjected to bondage. But when the fulness of time came, God sent forth his Son, made of a woman, made subject to the law, that he might redeem those who were subject to the law.[^xiv-scripture-gal2-4]
+
+**Galatians 4.** See the chapter at the end.
+
+**Galatians 5.** For the law brought nothing to perfection.
+
+**1 Timothy 1.** Christ is become of no effect unto you, whosoever are justified through the law; ye are fallen from grace.
+
+**1 Timothy 1.** But we know that the law is good, if a man use it lawfully, knowing this, that the law is not laid down for a righteous man, but for the unrighteous and disobedient, the ungodly and sinners, the irreverent and profane, murderers of fathers and murderers of mothers, manslayers, fornicators, etc.
+
+**Hebrews 7.** For the law brought nothing to perfection, but there was an introduction unto a better hope, through which we draw near unto God.[^xiv-scripture-tim-hebrews]
+
+## Question I. Why Was the Law Enacted? When and to Whom Was It Given?
+
+### Answer
+
+### Tertullian, Against the Jews
+
+*[Marginal note: Whether the law of Moses was given to the Jewish people only.]*
+
+For why should God, the Creator of the universe, the Governor of the whole world, the Fashioner of man, the Begetter of all nations, be believed to have given the law through Moses to one people, and not be said to have bestowed it upon all nations? For unless he had given it to all, he would in no wise permit even proselytes from the nations to have access to it. But, as accords with God's goodness and his equity, since he is the Fashioner of the human race, he gave the same law to all nations, which he commanded to be observed at certain and appointed times, when he willed, and through whom he willed, and as he willed.[^xiv-q1-tertullian]
+
+### Jerome, On Galatians, Chapter 3
+
+*[Marginal note: Why the law was given.]*
+
+Thus also the law of Moses was set over the wanton people like a stricter schoolmaster, to guard them and prepare them for the faith to come. After it came, and we believe in Christ, we are no longer under a schoolmaster; tutor and guardian depart from us, and, entering upon the lawful age, they are called true sons of God, unto whom we are begotten, not by the abolished law, but by mother faith, which is in Christ Jesus.[^xiv-q1-jerome]
+
+<!-- RESUME: PA131-IA1 top, LocusXIV QuestionI next Jerome extract. Scripture catena complete76 labels (5 reference-only pointers); QI first2 extracts2 margins; earlier Basil gap unresolved. -->
 
 
 
@@ -11968,3 +12092,21 @@ For this shall every saint pray unto thee in a seasonable time.[^xiv-scripture-p
 [^xiv-scripture-ps31]: Psalm 31:1–2, 5–6 in Latin numbering, corresponding to KJV Psalm 32. All five source paragraphs are retained under one label. The first uses the plural “they,” and “ungodliness of my sin” follows the printed Latin; the source does not quote the whole Psalm.
 
 [^xiv-scripture-ps50-142]: The two reference-only entries designate Psalms 32 and 33 (KJV 33 and 34). Psalm 50:5 (KJV 51:5) twice uses conception and plural iniquities/sins; it is not normalized to KJV “shapen.” Psalm 142:2 corresponds to KJV 143:2. The bottom catchword Psalm 129 belongs to the following page and has not been counted as another quotation here.
+
+[^xiv-scripture-ps129-32]: Psalms 129:3, 15:1–2, and 32:16–18 in Latin numbering correspond to KJV Psalms 130, 16, and 33. “Thou hast no need of my good things” follows the printed Latin rather than substituting KJV's “my goodness extendeth not to thee.” The source says “giant,” and the horse itself “shall not be saved”; these are not silently converted to KJV's mighty man and horse delivering another.
+
+[^xiv-scripture-matthew]: Matthew 5:17–18; 6:3; 7:12; 11:13; 19:17; 22:37–40. The source label for “enter into life” is printed Matthew 15, confirmed in an enlarged crop; it belongs to 19:17. The other labels and the complete source stopping points are retained.
+
+[^xiv-scripture-luke-acts]: Luke 10:25–28 and 17:10; John 1:17, 4:16, 7:19; Acts 15:10. The source abbreviates the answer in Luke 10 with “etc.” and then resumes the response; no missing words are supplied. John 1 uses “and” rather than KJV's “but.” Acts prints “your fathers,” against KJV's “our fathers”; the source's pronoun is retained.
+
+[^xiv-scripture-rom2-3]: Romans 2:12, 17–19, 21, 13; 3:20; and 13:8. The last is printed *Ibidem* after Romans 3, although it belongs to Romans 13:8. In the longer Romans 2 excerpt the print omits the governing expression before *Teipsum ducem esse*, leaving a fragment; the English retains that fragment. Its concluding clause is declarative in the print. The entry directing the reader to Romans 1, 2, and 3 is one reference-only label covering three chapters.
+
+[^xiv-scripture-rom4-7]: Romans 4:14–15, 5:13, 20, 7:5, 7–9, 13. The 7:5 extract is printed under Romans 6 and ends *ad sanctificandum innati*, an apparently corrupt expression rendered “to sanctify the unborn.” It does not say the biblical “to bring forth fruit unto death”; the defective print is disclosed rather than silently corrected. The next extract prints *per peccatum*, “through sin,” where Romans 7:8 has “through the commandment.” Both consequential readings are retained. The bottom catchword incorrectly says Matthew 7, while the next page's actual heading is Romans 7; catchwords do not create additional extracts.
+
+[^xiv-scripture-gal2-4]: Romans 7:15, 18; 1 Corinthians 4:4, 15:56; 2 Corinthians 3:5; Galatians 2:16, 21; 3:10, 12, 18–19, 21, 24; 4:3–5. The Galatians 2:21 sentence is labelled Galatians 3. The subsequent *Ibidem* contains several distinct paragraphs and extends into Galatians 4 without a new label. Musculus writes “because of transgressors,” not the biblical “because of transgressions”; this difference is retained. None of the omitted clauses of these verses has been inserted.
+
+[^xiv-scripture-tim-hebrews]: The first statement under Galatians 5 is Hebrews 7:19; the next, labelled 1 Timothy 1, is Galatians 5:4. The following 1 Timothy label correctly introduces 1:8–10. Hebrews 7:19 is then quoted again more fully, and both occurrences are retained. The reference to the end of Galatians 4 is a separate reference-only entry. This completes the Law's Scripture collection: seventy-six labelled entries, of which five are reference-only pointers; paragraph counts are higher because several labels contain multiple excerpts.
+
+[^xiv-q1-tertullian]: Independently located in *Against the Jews* 2, Latin text at https://catholiclibrary.org/library/view?chunk.id=00000007&docId=%2FSynchronized-EN%2Fanf.000063.Tertullian.AnAnswertotheJews.html . The source's question and all three concluding qualifications of divine will are retained. *Sator* denotes the begetter or sower; it is not an additional assertion of physical generation.
+
+[^xiv-q1-jerome]: Independently located in Jerome's commentary on Galatians 3, in the exposition of the schoolmaster passage: https://www.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Commentariorum_In_Epistolam_Beati_Pauli_Ad_Galatas_Libri_Tres%2C_MLT.pdf . The print has *credimus* (“we believe”) and *nominantur* (“they are called”), whereas the comparison text has *credidimus* and *nominamur*. The resulting shift of grammatical person is retained and disclosed. Both tutor and guardian, the lawful age, and mother faith are preserved.
