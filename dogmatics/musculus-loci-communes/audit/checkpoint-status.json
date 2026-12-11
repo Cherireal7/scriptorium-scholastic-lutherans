@@ -1,12 +1,8 @@
 {
-  "master_sha256": "36f32bd2913be7f863696b95d0c9fc799f9817445b1e9aa7534cd72376593cdf",
-  "word_count_including_notes_and_anchors": 275619,
-  "footnote_definitions": 1540,
-  "duplicate_definitions": [
-    "xvi-q2-john21",
-    "xvi-q3-jews",
-    "xvi-q3-marcion4"
-  ],
+  "master_sha256": "24016e4413264ba3ca4168efdc7e0f4d3ad3454d66c2f03b006b87a408a9f070",
+  "word_count_including_notes_and_anchors": 273911,
+  "footnote_definitions": 1527,
+  "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,

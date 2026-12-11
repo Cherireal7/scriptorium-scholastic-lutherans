@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **6c48cb4**, 2026-12-11; git push confirmed remote master advanced from a21f780 to6c48cb4.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XV translated; XVI outline7, Scripture43labels/12pointers and QI19/19 complete;QII first10extracts9margins.
-- **Exact next untranslated point: PA164-IA1 top, LocusXVI QuestionII, Ambrose.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XV translated; XVI outline7, Scripture43labels/12pointers, QI19/19 and QII13/12 complete;QIII first10extracts10margins.
+- **Exact next untranslated point: PA165-IA1 top, LocusXVI QuestionIII, Chrysostom.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -672,3 +672,7 @@ Six extracts and five marginal notes added;XVI QI complete19/19;QII first3/2. En
 ## T206 — 2026-12-11
 
 Seven extracts and seven marginal notes added;XVI QII10/9. Enlarged scan and rawOCR compared, completing Tertullian page join. Tertullian Latin and Hilary1.19 parallels located;Origen thirdscripture wording preserved with explanation;other exactcitations disclosed as open. Coverage337/554 identifiers (60.8%;217remaining). ResumePA164-IA1. Earlier695page preview unchanged.
+
+## T207 reconciliation — 2026-12-11
+
+Existing T207 translation throughPA165 retained after validation detected an overlapping insertion;duplicate insertion and its duplicate notes removed. QII13/12 complete;QIII10/10. Source scans and OCR reviewed in this turn. Coverage339/554 identifiers (61.2%;215remaining). ResumePA165-IA1. Earlier695page preview unchanged.
