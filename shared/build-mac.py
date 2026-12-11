@@ -14,6 +14,7 @@ The volume directory holds a `build.json`:
       "toc_depth": 2,                                               # heading levels in the contents (1 or 2)
       "english_only": ["review/parts/01-*.md"],                     # optional: drop block quotes (originals) from these parts in the PDF
       "english_headings": true,
+      "roman_as_printed": true,                                     # optional: paragraphs numbered "VII. …" keep the printed numeral (no automatic list)
       "toc_groups": {"Translator's Note": "Front Matter"},          # optional: group labels printed in the contents before these entries
       "toc_no_children": ["Translator's Note"],                     # optional: list these sections without their sub-sections                                     # optional: print '*Latin* · English' headings as English only
       "short_heads": {"Long Section Title": "Short Running Head"}   # optional
@@ -129,6 +130,10 @@ def render(vol, cfg, toc_pages=None):
                 t = re.sub(r"\n{3,}", "\n\n", t)
             texts.append(t)
         md = "\n\n".join(texts) + "\n"
+    if cfg.get("roman_as_printed"):
+        # A paragraph that begins "VII. …" would become an automatic list: wide numerals are clipped at the
+        # margin and a list that skips a number (or prints IIII.) is renumbered. Print them as written instead.
+        md = re.sub(r"(?m)^([IVX]+)\. (?=\S)", r"\1\\. ", md)
     if cfg.get("english_headings"):
         md = english_headings(md)
     body = subprocess.run(
@@ -198,8 +203,19 @@ def find_pages(entries, pdf):
     txt = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True).stdout
     pages = txt.split("\f")
     norm = lambda s: re.sub(r"[^a-z0-9Ͱ-Ͽἀ-῿]", "", s.lower())
+    # Exact pages from the PDF's named destinations (one per heading id); the text search
+    # below is only a fallback, since a heading's words can also occur in running text.
+    dests = {}
+    for line in subprocess.run(["pdfinfo", "-dests", str(pdf)], capture_output=True, text=True).stdout.splitlines():
+        m = re.match(r'\s*(\d+)\s+\[.*\]\s+"(.+)"\s*$', line)
+        if m:
+            dests.setdefault(m.group(2), int(m.group(1)))
     found, start = {}, 0
-    for i, (lvl, title, _) in enumerate(entries):
+    for i, (lvl, title, hid) in enumerate(entries):
+        if hid in dests:
+            found[i] = dests[hid]
+            start = dests[hid] - 1
+            continue
         key = norm(title)[:34]
         if not key:
             continue

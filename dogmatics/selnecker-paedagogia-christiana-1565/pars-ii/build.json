@@ -1,0 +1,36 @@
+{
+  "stem": "Nikolaus-Selnecker-Paedagogia-Christiana-Pars-II-1577-English-Scholastic-Lutherans",
+  "title": "Nikolaus Selnecker, Paedagogia Christiana, Part Two (1577) — English",
+  "front": "review/front.html",
+  "parts": [
+    "review/front/*.md",
+    "review/parts/*.md"
+  ],
+  "master": "review/selnecker-paedagogia-pars-ii-1577.md",
+  "toc_depth": 2,
+  "short_heads": {
+    "Secunda Pars Capitum Doctrinae Christianae, complectens explicationem Symbolorum, Apostolici, Niceni, et Athanasiani · The Second Part of the Heads of Christian Doctrine, containing the Exposition of the Creeds, the Apostles’, the Nicene, and the Athanasian": "The Second Part: Of the Word, the Gospel and Faith",
+    "De tribus Symbolis, Apostolico, Niceno, et Athanasiano · Of the Three Creeds, the Apostles’, the Nicene, and the Athanasian": "Of the Three Creeds, and of the Knowledge of God",
+    "Sequitur nunc doctrina de Deo Patre · Now followeth the Doctrine of God the Father": "Of God the Father, and of Creation",
+    "De secundo articulo Symbolorum · Of the Second Article of the Creeds": "The Second Article: Of Jesus Christ",
+    "Passus sub Pontio Pilato, crucifixus, mortuus et sepultus · Suffered under Pontius Pilate, was crucified, dead, and buried": "Suffered under Pontius Pilate",
+    "Sedet ad dexteram Dei Patris omnipotentis · He Sitteth on the Right Hand of God the Father Almighty": "He Sitteth on the Right Hand of God",
+    "Inde venturus est iudicare vivos et mortuos · From thence he shall come to judge the quick and the dead": "He Shall Come to Judge the Quick and the Dead",
+    "Carnis resurrectionem et vitam aeternam · The Resurrection of the Flesh, and the Life Everlasting": "The Resurrection of the Flesh",
+    "Tertia Pars Christianorum Capitum, continens doctrinam de Oratione et Sacramentis Novi Testamenti, Baptismo et Coena Domini · The Third Part of the Christian Heads, containing the Doctrine of Prayer and of the Sacraments of the New Testament, Baptism and the Lord’s Supper": "The Third Part: Of Prayer",
+    "Elenchus locorum Sacrae Scripturae, qui in secunda parte huius Operis obiter explicati sunt · A List of the Places of Holy Scripture which are Expounded by the Way in the Second Part of this Work": "Index of Places of Scripture",
+    "Patrum sententiae in confirmationem certorum locorum doctrinae Ecclesiae, in posteriori Parte huius Operis allegatae · Sentences of the Fathers Alleged in the Latter Part of this Work in Confirmation of Certain Places of the Doctrine of the Church": "Sentences of the Fathers",
+    "Rerum et verborum memorabilium Index · An Index of Memorable Things and Words": "Index of Things and Words"
+  },
+  "english_headings": true,
+  "toc_groups": {
+    "Translator's Note": "Front Matter",
+    "The Second Part of the Heads of Christian Doctrine, containing the Exposition of the Creeds, the Apostles', the Nicene, and the Athanasian": "The Second Part: The Creeds",
+    "The Third Part of the Christian Heads, containing the Doctrine of Prayer and of the Sacraments of the New Testament, Baptism and the Lord's Supper": "The Third Part: Prayer and the Sacraments",
+    "A List of the Places of Holy Scripture which are Expounded by the Way in the Second Part of this Work": "Indexes and Notes"
+  },
+  "toc_no_children": [
+    "Translator's Note"
+  ],
+  "roman_as_printed": true
+}
