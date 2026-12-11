@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **6c48cb4**, 2026-12-11; git push confirmed remote master advanced from a21f780 to6c48cb4.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XV translated; XVI QIIII first34extracts34margins.
-- **Exact next untranslated point: PA167-IA1 lower, QuestionIIII, On the Usefulness of Believing Chapter11; continuesPA168.**
+- Latest translation: XVI throughQIIII translated;QV first4extracts4margins.
+- **Exact next untranslated point: PA169 top, XVI QuestionV, Augustine.**
 
 ## Source acquisition and limitations
 
@@ -680,3 +680,7 @@ Existing T207 translation throughPA165 retained after validation detected an ove
 ## Isolated continuation — 2026-12-11
 
 Shared checkout was reset toe4c3fff parent05d3c04; recovered commit e4c3fff in branch musculus-continuation at /Users/cheri/Documents/Github/scriptorium-musculus-continuation. Subsequent uncommitted work seen in earlier turns was no longer present; do not claim it recovered. T210 here adds six extracts/six margins to that committed baseline, QIIII34/34. Current resume marker governs. Coverage342/554 full identifiers throughPA167 plus mostPA167-IA1 (61.7%;212not fully translated). Shared Selnecker files untouched.
+
+## T211–T212 protected continuation
+
+Thirteen extracts/fifteen margins added throughPA168-IA1. ResumePA169. Coverage346/554(62.5%;208remaining). Actual currentQIIII heading/margin count42/44, one less than inherited ledger expectation43/45: discrepancy requires source-unit audit;do not certify completeness from inherited counts. Text throughPA168-IA1 translated and checked against scans/OCR. Earlier695page preview unchanged.

@@ -12939,7 +12939,117 @@ The second, although not so widespread, is nevertheless no less harmful: when wh
 
 The third is when something true is understood from another's writing, although the writer did not understand this.[^xvi-q4-usefulness4]
 
-<!-- RESUME: PA167-IA1 lower, LocusXVI QuestionIIII UsefulnessOfBelieving Chapter11 next;continuesPA168. QIIII first34extracts34margins. Earlier Basil gap unresolved. -->
+### In the Same Place, Chapter 11
+
+Two classes of people are praiseworthy in religion. One is those who have already found, whom it is necessary also to judge most blessed. The other is those who inquire most diligently and rightly.
+
+There are three other kinds of people, certainly to be disapproved and detested. One consists of those who suppose, that is, those who think that they know what they do not know.
+
+Another consists of those who indeed perceive that they do not know, but do not seek in such a way that they can find.
+
+<!-- source: BNBBAAAAcAAJ, PA168 -->
+
+The third consists of those who neither think that they know nor wish to seek.[^xvi-q4-usefulness11]
+
+### Augustine, On Predestination and Grace, Chapter 1
+
+*[Marginal note: Truth must always be presupposed in Holy Scripture.]*
+
+When, in the volumes of the sacred writings—whether foretelling something future by the prophetic Spirit, recounting past things with historical truth, or handing down admonitions for life with apostolic authority—the reader is disturbed or the hearer troubled by some statement sounding as though it differed, this must be held as known with certain and unshaken faith: the mysteries of one and the same Spirit, and of him apart from whom there is no truth, sound more openly in one place, a little more obscurely in another. And therefore, if anything has been left suspended in hidden meaning, or briefly indicated by the writer and explained less fully than the dullness of the human heart required, let him know that truth appears more clearly here, lies more deeply hidden there, and is nowhere absent.[^xvi-q4-predestination1]
+
+### Augustine, Sermon 14 on the Words of the Apostle
+
+*[Marginal note: One must acquiesce in God's Word.]*
+
+Where I do not find the depth within the depth, I ought to attend to human weakness, not condemn divine authority.[^xvi-q4-apostle14]
+
+### Augustine, In the Book on the Ladders of Paradise, Chapter 1
+
+*[Marginal note: Reading.]*
+
+Reading is diligent examination of the Scriptures with attention of mind.
+
+*[Marginal note: Meditation.]*
+
+Meditation is the studious activity of the mind, investigating the knowledge of hidden truth under the guidance of its own reason.
+
+*[Marginal note: Prayer.]*
+
+Prayer is the devout directing of the mind toward God, for the removal of evils and the obtaining of good things.
+
+*[Marginal note: What contemplation is.]*
+
+Contemplation is a certain elevation of the mind suspended toward God, tasting the joys of eternal sweetness.[^xvi-q4-ladders1]
+
+### In the Same Place, Chapter 2
+
+*[Marginal note: The use of reading, meditation, prayer, and contemplation.]*
+
+Reading seeks. Meditation finds. Prayer asks. Contemplation tastes. Reading places solid food, as it were, in the mouth. Meditation chews and breaks it. Prayer obtains its flavour. Contemplation is the sweetness itself, which delights and refreshes.[^xvi-q4-ladders2]
+
+### Augustine, On Christian Teaching
+
+*[Marginal note: A rule to be followed in reading the Scriptures.]*
+
+It is necessary to become gentle through piety and not to contradict divine Scripture, whether understood, if it strikes some of our vices, or not understood, as though we could know better and perceive better. Rather, we must think and believe that what is written there, even if hidden, is better and truer than what we can know through ourselves.[^xvi-q4-teaching]
+
+### Bernard, To the Brethren of Mont-Dieu
+
+*[Marginal note: How Scripture is to be read.]*
+
+For random and varied reading, encountered as though by chance, does not edify, but makes the mind unstable; and things lightly admitted lightly depart from memory. But one must dwell upon certain minds, and the soul must become accustomed to them. For the Scriptures desire to be read in the same spirit in which they were composed, and in that spirit they must also be understood. You will never enter into Paul's meaning until, through the practice of good intention, you have imbibed his spirit. You will never understand David until through experience itself you have put on the very affections of the Psalms.[^xvi-q4-montdieu]
+
+<!-- source: BNBBAAAAcAAJ, PA168-IA1 -->
+
+### Cyril, On John, Book 8, Chapter 2
+
+*[Marginal note: Three things must be understood in reading the Scriptures.]*
+
+Before all else, when we wish rightly to understand a passage of Scripture, three things must be carefully considered:
+
+The time when what is said was written.
+
+The person who speaks, or through whom, or concerning whom it is said.
+
+And the matter on account of which, or concerning which, it is written.
+
+For thus we shall be able to investigate the true meaning without error.[^xvi-q4-cyril8-2]
+
+### Augustine, Questions on the Testament, 66
+
+*[Marginal note: It is impossible for men of one Spirit to disagree.]*
+
+Therefore the Scriptures agree according to those things which have been revealed. For it is impossible for men of one Spirit to disagree.[^xvi-q4-testament66]
+
+## Question V. How Are Interpreters of Scripture to Be Read? And in What Do Other Writings Differ from the Sacred Writings?
+
+### Answer
+
+### Origen, On Matthew, Homily 25
+
+*[Marginal note: Every meaning outside Scripture is not holy.]*
+
+Therefore, as testimony for all the words which we bring forward in teaching, we ought to bring forward the meaning of Scripture, as confirming the meaning which we expound. For just as all gold, whatever is outside the temple, is not sanctified, so every meaning which is outside divine Scripture, although it may seem admirable to some, is not holy, because it is not contained within the meaning of Scripture, which customarily sanctifies only the meaning which it has within itself, just as the temple sanctifies its own gold.[^xvi-q5-origen25]
+
+### In the Same Place
+
+*[Marginal note: Scripture sanctifies the meaning and makes it venerable, not the meaning Scripture.]*
+
+Therefore, to confirm our teaching, we ought not to swear by our own interpretations and take as testimonies those things which each of us understands and judges to accord with truth, unless he has shown that they are holy from their being contained in the divine Scriptures, as in certain temples of God. Therefore all are foolish and blind who do not know that the temple, that is, the reading of the Scriptures, makes the meaning great and venerable, like consecrated gold.[^xvi-q5-origen25-again]
+
+### Basil, Address to the Young
+
+*[Marginal note: How the writings of teachers are to be read is declared by a comparison taken from bees.]*
+
+Therefore it is fitting that we partake of writings according to the whole comparison with bees. For they neither approach all flowers alike, nor attempt to carry off entire even those to which they fly; but, taking as much as is useful to them for the making of honey, they leave the rest alone. And we likewise, if we are wise, having obtained from them whatever is pure and akin to truth, shall pass over what remains.[^xvi-q5-basil-young]
+
+### Jerome, To Theophilus
+
+*[Marginal note: The apostles are to be read in one way, other good writers in another.]*
+
+I know that I regard the apostles in one way, the remaining writers in another: that the former always speak truth, while the latter, as human beings, err in certain things.[^xvi-q5-theophilus]
+
+<!-- RESUME: PA169 top, LocusXVI QuestionV Augustine next. QIIII complete42/44;QV first4extracts4margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -15805,3 +15915,29 @@ The third is when something true is understood from another's writing, although 
 [^xvi-q4-usefulness3]: PA167-IA1. Musculus prints Ethymologiam in both the list and its explanation. The definition concerns causes, ordinarily called aetiology in this Augustinian passage, rather than word derivation. The printed term is retained in the translation with this disclosure. All four modes and their separate definitions are preserved.
 
 [^xvi-q4-usefulness4]: PA167-IA1. All three errors are retained, including the distinction between misunderstanding an author's thought and accepting the author's false thought. The third category concerns a true interpretation not intended by the author. Exact independent variant collation remains open.
+
+[^xvi-q4-usefulness11]: PA167-IA1–PA168. The enlarged heading reads Chapter 11. The two praiseworthy classes and all three censured classes are retained. No separate marginal note accompanies this extract. Exact independent paragraph collation remains open.
+
+[^xvi-q4-predestination1]: PA168. Historical Augustinian attribution retained; De praedestinatione et gratia is not here certified as authentic Augustine. The entire distinction among prophecy, history, and apostolic admonition, and the explanation of apparent discrepancy, are preserved. Exact independent collation remains open.
+
+[^xvi-q4-apostle14]: PA168. Enlarged heading Sermon 14, not the OCR's 1. The repeated profundum is rendered literally; no explanatory phrase has been invented. Exact modern sermon identification remains open.
+
+[^xvi-q4-ladders1]: PA168. Historical Augustine heading retained. The fourfold reading/meditation/prayer/contemplation text belongs to the Scala tradition associated with Guigo II rather than being certified here as Augustine's work. All four definitions and their four separate marginal labels are retained. Exact Latin recension collation remains open.
+
+[^xvi-q4-ladders2]: PA168. The heading reads Chapter 2. The full food analogy is preserved. Same historical attribution limitation as the preceding extract.
+
+[^xvi-q4-teaching]: PA168. Historical title retained without an invented chapter number. The contrast between understood and uncomprehended Scripture and the qualification “even if hidden” are fully retained. Exact independent location remains open.
+
+[^xvi-q4-montdieu]: PA168. The Letter to the Brethren of Mont-Dieu, historically attributed to Bernard, is associated with William of Saint-Thierry. The printed Bernard heading is retained. The unusual quasi causa reperta is rendered by its contextual sense “encountered as though by chance”; the precise Latin reading remains to be independently collated. Both Paul and David examples are retained, and the bottom Cyril. is a catchword.
+
+[^xvi-q4-cyril8-2]: PA168-IA1. The enlarged heading appears to read Book 8, Chapter 2; the damaged numeral is provisional pending independent collation. All three interpretive considerations are retained as separate paragraphs. Historical Cyril attribution does not by itself resolve the Latin transmission or supplement question.
+
+[^xvi-q4-testament66]: PA168-IA1. The enlarged heading reads 66, rather than the OCR's 65. Historical Augustine attribution retained; the Questions on the Old and New Testaments tradition is associated with Ambrosiaster. Exact paragraph identification remains open. This closes Question IIII with 42 extracts and 44 marginal notes.
+
+[^xvi-q5-origen25]: PA168-IA1. The enlarged heading reads Homily 25, not the OCR's 55. Matthew 23:17 underlies the temple-and-gold analogy. The full comparison and qualification about apparently admirable interpretations are retained. Exact independent homily collation remains open.
+
+[^xvi-q5-origen25-again]: PA168-IA1. Printed nostros proprios intellectus iurare is retained as “swear by our own interpretations,” despite its unusual construction. The source's temple/reading/meaning distinctions and the separate margin are preserved. Exact independent Latin collation remains open.
+
+[^xvi-q5-basil-young]: PA168-IA1. The bee comparison belongs to the address traditionally known as To the Young on How They Might Benefit from Greek Literature. Musculus's heading and marginal application to teachers' writings are retained; the body is not rewritten to make that application explicit. Exact independent Latin version collation remains open.
+
+[^xvi-q5-theophilus]: PA168-IA1. Historical addressee retained. The sentence expressly distinguishes the apostles from other writers; neither clause has been abridged. Exact letter numbering and independent collation remain open. The bottom August. is a catchword anticipating the next heading, not a separate extract on this page.
