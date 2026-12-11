@@ -12587,7 +12587,183 @@ For this is, as it were, peculiar to faith: even if we have not known the manner
 
 In the divine Scriptures let us not readily censure anything which we cannot understand. For there are very many things which must not be measured by our own ability, but must be judged from the loftiness of the ordering and of the Word.[^xvi-q2-paradise2]
 
-<!-- RESUME: PA164-IA1 top, LocusXVI QuestionII Ambrose next. QII first10extracts9margins. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA164-IA1 -->
+
+### Ambrose, Hexaemeron, Book 1, Chapter 6
+
+*[Marginal note: Divine matters must not be disputed.]*
+
+Therefore let us leave to their own contentions those who refute one another with mutual disputations. But for us it is enough for salvation: not the controversy of disputations, but the truth of the precepts; not the cunning of argumentation, but the faith of the mind.[^xvi-q2-hexaemeron1-6]
+
+### Augustine, On John, Tractate 21
+
+*[Marginal note: It is better to be ignorant of something in Scripture than to err.]*
+
+For it is better not to know than to err; but to know is better than not to know. Therefore we ought to strive in all things that we may know. If we are able, thanks be to God; but if meanwhile we are not able to arrive and come to the truth, let us not go to falsehood. For we ought to consider who we are and what we are handling. We are men, bearing flesh, walking in this life; and even if already reborn of the seed of the Word, yet so renewed in Christ that we are not yet wholly stripped of Adam.[^xvi-q2-john21]
+
+### Justin, In the Book on the Trinity
+
+*[Marginal note: Faith alone dissolves questions and hesitations.]*
+
+But I, while I hesitate in seeking, then most of all marvelling at the Christian mysteries, am compelled to cry out that our matters are loftier than can be perceived by any mind, any reason, any created nature. But whenever doubt comes upon you also as you search out similar things, set against the questions the ready solution, namely faith, considering that, since God is present and acting, even if something of the things which have been said is not known, whether because of the excellence of the nature or because of the manner of the dispensation, no harm will thereby befall those who are ignorant. Let reverence therefore at last come over you, and with a calm mind suppress your thoughts, and let nothing other than faith alone dissolve your hesitations. Hold fast the divine utterances.[^xvi-q2-justin-trinity]
+
+## Question III. Are All Things Necessary for Salvation Handed Down in the Apostolic Writings, So That Therefore Every New Doctrine Differing from the Apostolic Letters Must Be Condemned?
+
+### Answer
+
+### Tertullian, Book Against the Jews
+
+*[Marginal note: Christ is the seal of all the prophets.]*
+
+Therefore Daniel also said that the vision and the prophet were to be sealed, because Christ is the seal of all the prophets, fulfilling all things which had formerly been announced concerning him. For after his coming and his passion there is now neither vision nor prophet.[^xvi-q3-jews]
+
+### Tertullian, Against Marcion, Book 4
+
+*[Marginal note: That is apostolic which was sacrosanct among the churches of the apostles.]*
+
+In sum, if it is established that that is truer which is earlier, that earlier which is from the beginning, that from the beginning which is from the apostles, it will likewise certainly be established that that was handed down by the apostles which has been sacrosanct among the churches of the apostles.[^xvi-q3-marcion4]
+
+### Tertullian, Book Against Heretics
+
+*[Marginal note: In Scripture we have no further need of inquiry after Christ.]*
+
+Our instruction is from the porch of Solomon, who himself had also taught that the Lord must be sought in simplicity of heart. Let those see to it who have preferred the Stoic, the Platonist, and the dialectician to Christians. We have no need of curiosity after Christ Jesus, nor of inquiry after the
+
+<!-- source: BNBBAAAAcAAJ, PA165 -->
+
+Gospel. When we believe, we desire to believe nothing further. For this we believe first: that there is nothing which we ought to believe further.[^xvi-q3-porch]
+
+### In the Same Place
+
+*[Marginal note: That is true which was handed down earlier; that is false which was introduced later.]*
+
+Therefore it is made manifest from the very order that that is the Lord's and true which was handed down earlier, but that is foreign and false which was introduced later. This judgment will stand against all later heresies, to which no constancy and conscience grants the right to defend the truth as their own. See more in the same place, folio 118.[^xvi-q3-order]
+
+### In the Same Place, Folio 110
+
+*[Marginal note: The surest testimony of truth is taken from the apostolic writings.]*
+
+Our matter is not later; rather, it is earlier than all. This will be the testimony of truth: where that which holds the first place is not condemned by the apostles, but rather defended. This will be the judgment of ownership. For what they condemn, they condemn as foreign; and what they have not condemned, they show to be their own, and therefore they defend it. See more in the same place.[^xvi-q3-folio110]
+
+### Tertullian, Book Against Heretics
+
+*[Marginal note: In the apostolic writings all things necessary for salvation are handed down.]*
+
+They are accustomed to say that the apostles did not know all things, driven by the same madness by which they turn round again and say that the apostles indeed knew all things, but did not hand down all things to all; in either case exposing Christ to reproach, as having sent apostles either insufficiently instructed or insufficiently simple. For who of sound mind can believe that they were ignorant of anything whom the Lord gave as teachers, keeping them inseparable in his company, in discipleship, in common life, to whom he explained privately whatever was obscure, saying that it was given to them to know the secrets which the people were not permitted to understand?[^xvi-q3-apostles-knew]
+
+### In the Same Place
+
+*[Marginal note: Every doctrine not agreeing with the apostolic writings must be prejudged as falsehood.]*
+
+It is established that every doctrine which agrees with those apostolic churches, the wombs and sources of the faith, must be reckoned to the truth, as holding without doubt what the churches received from the apostles, the apostles from Christ, Christ from God; but that every other doctrine must be prejudged as falsehood which savours of what is against the truth of the churches, and of the apostles, and of Christ, and of God.[^xvi-q3-wombs]
+
+### Origen, On Isaiah, Homily 7
+
+*[Marginal note: No word after the word of Moses, of the prophets, of Christ, and of the apostles.]*
+
+For there is no word after the word of Moses, after the word of the prophets, and much more after the word of Jesus Christ and of his apostles.[^xvi-q3-origen-isaiah7]
+
+### Origen, On Leviticus, Homily 5
+
+*[Marginal note: Things not revealed in the Word must not be searched out.]*
+
+If anything remains which divine Scripture does not determine, we ought to receive no other, third scripture for the authority of knowledge; but let us hand over to the fire what remains, that is, reserve it for God. For God did not will us to know all things in the present life, especially since the Apostle says that we know in part and we prophesy in part.[^xvi-q3-origen-lev5]
+
+### Hilary, To Constantine Augustus
+
+*[Marginal note: Faith is to be sought in the books of God.]*
+
+Do you seek the faith, Emperor? Hear it, not from new little papers, but from the books of God. Remember that it is not in a question of philosophy, but in the doctrine of the Gospel. Remember that there is none of the heretics who does not now lie that he preaches according to the Scriptures the things by which he blasphemes.[^xvi-q3-hilary-constantius]
+
+<!-- source: BNBBAAAAcAAJ, PA164-IA1 -->
+
+### Ambrose, Hexaemeron, Book 1, Chapter 6
+
+*[Marginal note: One must not dispute concerning divine matters.]*
+
+Therefore let us leave to their own contentions those who refute one another in mutual disputations. But for our salvation the truth of the precepts suffices, not the controversy of disputations; the faith of the mind, not the subtlety of argument.[^xvi-q2-hexaemeron]
+
+### Augustine, On John, Tractate 21
+
+*[Marginal note: It is better not to know something in Scripture than to err.]*
+
+For it is better not to know than to err, but it is better to know than not to know. Therefore we ought to attempt everything so that we may know. If we can, thanks be to God; but if for the time being we cannot reach and come to the truth, let us not go to falsehood. For we ought to consider who we are and what we are treating. We are human beings, bearing flesh, walking in this life; and although already born again from the seed of the Word, yet we have been so renewed in Christ that we have not yet been entirely stripped of Adam.[^xvi-q2-john21]
+
+### Justin, In the Book on the Trinity
+
+*[Marginal note: Faith alone resolves questions and hesitations.]*
+
+But while I am uncertain in my inquiry, then, especially marvelling at the Christian mysteries, I am compelled to exclaim that our matters are too sublime to be grasped by any mind, any reasoning, or any created nature. And whenever doubt comes upon you also as you examine similar matters, oppose to the questions the ready solution, namely faith, considering that, with God present and acting, even if something of what has been said is unknown, whether because of the excellence of the nature or because of the manner of the dispensation, no harm will thereby befall those who do not know. Therefore let reverence at last enter you, and calmly restrain your thoughts; let nothing other than faith alone resolve your hesitations. Hold fast to the divine utterances.[^xvi-q2-justin]
+
+## Question III. Have All Things Necessary for Salvation Been Handed Down in the Apostolic Writings, So That Every New Doctrine and Every Doctrine Dissenting from the Apostolic Writings Must Therefore Be Condemned?
+
+### Answer
+
+### Tertullian, In the Book against the Jews
+
+*[Marginal note: Christ is the seal of all the prophets.]*
+
+For this reason Daniel also said that vision and prophet were sealed, because Christ is the seal of all the prophets, fulfilling everything which had previously been announced concerning him. For after his coming and his passion there is no longer vision or prophet.[^xvi-q3-jews]
+
+### Tertullian, Against Marcion, Book 4
+
+*[Marginal note: That is apostolic which was held sacred among the churches of the apostles.]*
+
+In sum, if it is established that what is earlier is truer, that what is from the beginning is earlier, and that what is from the apostles is from the beginning, it will certainly likewise be established that what was held sacred among the churches of the apostles was handed down by the apostles.[^xvi-q3-marcion4]
+
+### Tertullian, Book against Heretics
+
+*[Marginal note: In Scripture we have no further need of inquiry after Christ.]*
+
+Our instruction is from Solomon's porch, who himself also taught that the Lord must be sought in simplicity of heart. Let those see to it who have preferred a Stoic, a Platonist, and a dialectician to Christians. We have no need of curiosity after Christ Jesus, nor of investigation after the
+
+<!-- source: BNBBAAAAcAAJ, PA165 -->
+
+gospel. When we believe, we desire to believe nothing further. For this we believe first: that there is nothing which we ought to believe further.[^xvi-q3-prescription7]
+
+### In the Same Place
+
+*[Marginal note: That is true which was handed down earlier; that is false which was introduced later.]*
+
+Therefore it is manifest from the order itself that what was handed down earlier belongs to the Lord and is true, whereas what was introduced afterward is foreign and false. This judgment will remain against all later heresies, to which no steadfastness and conscience grants the defence of truth as their own. See more in the same place, folio 118.[^xvi-q3-priority]
+
+### In the Same Place, Folio 120
+
+*[Marginal note: The surest testimony of truth must be taken from the apostolic writings.]*
+
+Our cause is not later; rather, it is earlier than all. This will be a testimony of truth, where that which holds the first place is not condemned by the apostles, but rather defended. This will be a judgment of ownership. For what they condemn they show to be foreign; what they have not condemned they show to be their own, and therefore defend it. See more in the same place.[^xvi-q3-folio120]
+
+### Tertullian, Book against Heretics
+
+*[Marginal note: All things necessary for salvation have been handed down in the apostolic writings.]*
+
+They are accustomed to say that the apostles did not know all things, driven by the same madness with which they turn around and say that the apostles indeed knew all things, but did not hand down all things to everyone. In both cases they subject Christ to reproach, as one who sent apostles either insufficiently instructed or insufficiently straightforward. For who of sound mind could believe that those knew nothing of some matter whom the Lord gave as teachers, keeping them inseparable in his company, in discipleship, and in shared life, to whom he explained all obscure things separately, telling them that it was given to them to know the mysteries which the people were not permitted to understand?[^xvi-q3-apostles]
+
+### In the Same Place
+
+*[Marginal note: Every doctrine not agreeing with the apostolic writings must be prejudged false.]*
+
+It is established that every doctrine which agrees with those apostolic churches, the mother churches and sources of the faith, must be reckoned true, and we hold without doubt what the churches received from the apostles, the apostles from Christ, and Christ from God. But all remaining doctrine must be prejudged false which savours of opposition to the truth of the churches, the apostles, Christ, and God.[^xvi-q3-churches]
+
+### Origen, On Isaiah, Homily 7
+
+*[Marginal note: No word after the word of Moses, the prophets, Christ, and the apostles.]*
+
+For there is no word after the word of Moses, after the word of the prophets, and much more after the word of Jesus Christ and his apostles.[^xvi-q3-isaiah7]
+
+### Origen, On Leviticus, Homily 5
+
+*[Marginal note: Things not revealed in the Word must not be investigated.]*
+
+If anything remains which divine Scripture does not determine, we ought to receive no other, third scripture as an authority for knowledge, but let us commit what remains to the fire, that is, reserve it for God. For God did not will us to know all things in the present life, especially since the apostle says that we know in part and prophesy in part.[^xvi-q3-leviticus5]
+
+### Hilary, To the Emperor Constantine
+
+*[Marginal note: Faith must be sought in God's books.]*
+
+Emperor, do you seek the faith? Hear it, not from new little documents, but from God's books. Remember that it lies not in philosophical questioning, but in evangelical doctrine. Remember that there is no heretic who does not falsely claim to preach according to the Scriptures those things by which he blasphemes.[^xvi-q3-constantine]
+
+<!-- RESUME: PA165-IA1 top, LocusXVI QuestionIII Chrysostom next. QII complete13/12;QIII first10extracts10margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -15351,3 +15527,55 @@ In the divine Scriptures let us not readily censure anything which we cannot und
 [^xvi-q2-romans1-again]: PA164. Printed providentiae tamen illius sermonem is represented by “the word of his providence.” The source's unusual construction is retained without silently replacing it with a presumed alternative. Exact independent Latin comparison remains open.
 
 [^xvi-q2-paradise2]: PA164. Historical Chapter 2 retained. The final Ambros. at the foot is the catchword for the following heading, not additional body text. Exact independent paragraph collation remains open.
+
+[^xvi-q2-hexaemeron1-6]: PA164-IA1. Historical Book 1, Chapter 6 retained. Complete short extract and marginal note compared against the enlarged scan; exact independent paragraph collation remains open.
+
+[^xvi-q2-john21]: PA164-IA1. The heading prints Tractate 21 (*TRACT. 21*). The extract and marginal note were compared against the enlarged scan; the printed tractate number has not yet been independently collated and is retained as printed.
+
+[^xvi-q2-justin-trinity]: PA164-IA1. Historical Justin attribution retained, as with the earlier *Book on the Trinity* extract in Question I; it is not certified as a genuine work of Justin Martyr. *Religio* is rendered “reverence.” This completes Question II: thirteen extracts and twelve marginal notes (the second Tertullian, *Against Heretics*, extract has none).
+
+[^xvi-q3-jews]: PA164-IA1. Decorated initial *P* begins the answer. Corresponds to Tertullian, *Against the Jews* 8; Daniel 9:24 is in view. Exact Latin collation remains open.
+
+[^xvi-q3-marcion4]: PA164-IA1. The abbreviation *qd'* is read *quod*. The argument corresponds to Tertullian, *Against Marcion* 4.5.1; exact independent collation remains open.
+
+[^xvi-q3-porch]: PA164-IA1/PA165. Corresponds to Tertullian, *Prescription Against Heretics* 7.10–13 (porch of Solomon; Wisdom 1:1). Musculus prints *Stoicum, & Platonicum, & Dialecticum, Christianis praetulerint* (“who have preferred the Stoic, the Platonist and the dialectician to Christians”); the modern text reads *Stoicum et Platonicum et dialecticum christianismum protulerunt* (“who have produced a Stoic, Platonic and dialectic Christianity”). The printed sense is translated and the difference disclosed. The sentence runs across the page join.
+
+[^xvi-q3-order]: PA165. Corresponds to *Prescription* 31.1–3, where the modern text reads *nulla constantia de conscientia competit*; Musculus prints *nulla constantia & conscientia concedit*. The printed construction is translated. “Folio 118” is the compiler's pointer to his own edition of Tertullian and is retained. Printed head numeral on this page is damaged in the scan and reads like 965; no folio sequence depends on it.
+
+[^xvi-q3-folio110]: PA165. Corresponds to *Prescription* 35.3. The modern text reads *ubique occupantis principatum* and *indicium proprietatis*; Musculus prints *vbi occupantis principatum* and *iudicium proprietatis*. The printed *vbi* changes the syntax, and the translation follows it without silently restoring the modern reading.
+
+[^xvi-q3-apostles-knew]: PA165. Corresponds to *Prescription* 22.2–4; Matthew 13:11 is alluded to. Exact independent collation remains open.
+
+[^xvi-q3-wombs]: PA165. Corresponds to *Prescription* 21.4–5. *Matricibus & originalibus fidei* is rendered “the wombs and sources of the faith.” Exact independent collation remains open.
+
+[^xvi-q3-origen-isaiah7]: PA165. Historical Homily 7 on Isaiah retained; exact location in the Latin homilies remains open.
+
+[^xvi-q3-origen-lev5]: PA165. This repeats the extract already given in Question II with a different marginal note. Here the source omits the clause explaining “because this is called the third day” and gives 1 Corinthians 13:9 in indirect speech; the shorter printed form is translated, not harmonized with the earlier one.
+
+[^xvi-q3-hilary-constantius]: PA165. The heading prints *AD CONSTANTINVM AVGVSTVM*; the passage belongs to Hilary's second book addressed to the Emperor Constantius (*Ad Constantium* II.8–9). The printed name is retained in the heading and the historical addressee disclosed here. Catchword *Chry-* introduces the next heading.
+
+[^xvi-q2-hexaemeron]: PA164-IA1. Book 1, Chapter 6 is legible in the enlarged heading. Both contrasts are retained. Exact independent collation remains open.
+
+[^xvi-q2-john21]: PA164-IA1. The enlarged heading reads Tractate 21; the OCR is unreliable here. The complete contrast between ignorance, knowledge, and error, and the concluding Adam/Christ qualification, are retained. Independent paragraph collation remains open.
+
+[^xvi-q2-justin]: PA164-IA1. Historical Justin attribution retained, without certifying authorship of the De Trinitate text. All qualifications about nature, dispensation, and ignorance are preserved. Exact identification remains unresolved. This extract completes Question II: 13 extracts and 12 marginal notes.
+
+[^xvi-q3-jews]: PA164-IA1. Compare Daniel 9:24. The source's statement that vision and prophet cease after Christ is retained without qualification added to the body. Exact independent chapter collation remains open.
+
+[^xvi-q3-marcion4]: PA164-IA1. Historical Book 4 retained. All three links in the priority argument and its conclusion are translated. Exact independent subsection collation remains open.
+
+[^xvi-q3-prescription7]: PA164-IA1–PA165. Corresponds to Tertullian, Prescription against Heretics 7; comparison text at https://www.newadvent.org/fathers/0311.htm. Compare Wisdom 1:1 for seeking in simplicity of heart. The print's Stoicum, Platonicum, Dialecticum are rendered as persons rather than silently expanded into names of schools. PA165's printed numeral appears as 965; the Google identifier remains PA165. Cross-page gospel continuation is complete.
+
+[^xvi-q3-priority]: PA165. The printed pointer to folio 118 is retained as an edition-specific reference, not converted to a modern chapter. The phrase nulla constantia et conscientia concedit is awkward and has been translated closely; exact Latin comparison remains open.
+
+[^xvi-q3-folio120]: PA165. The source's folio 120 and closing instruction to see more are retained. The compressed grammar around occupantis principatum is rendered as “that which holds the first place”; exact independent Latin collation remains open. The marginal reference to writings is distinct from the body's argument about apostolic approval and ownership.
+
+[^xvi-q3-apostles]: PA165. Compare the argument of Prescription against Heretics 22 and the Gospel distinction between disciples and the multitude (for example Mark 4:11). The complete alternatives about apostolic knowledge and transmission are retained. Exact Latin variant collation remains open.
+
+[^xvi-q3-churches]: PA165. Compare Prescription against Heretics 21. The body explicitly refers to apostolic churches, while the margin refers to apostolic writings; both formulations are preserved, not harmonized. The syntactically compressed et sine dubio tenentes is rendered as “and we hold without doubt,” with no new doctrinal content supplied. Exact variant collation remains open.
+
+[^xvi-q3-isaiah7]: PA165. Historical Homily 7 retained. The compressed statement lacks an explicit verb in Latin; “there is” supplies ordinary English grammar. Exact independent passage identification remains open.
+
+[^xvi-q3-leviticus5]: PA165. Repeated extract retained in full despite its earlier appearance in Question II. This version omits the earlier explanation about the third day; that explanation has not been imported into this occurrence. Compare 1 Corinthians 13:9. Exact independent collation remains open.
+
+[^xvi-q3-constantine]: PA165. The source explicitly prints CONSTANTINVM, “Constantine”; the title is not silently changed to Constantius. Exact address identification remains open. The last sentence retains the accusation of falsely claiming scriptural support rather than presenting that claim as valid. The bottom Chry- is a catchword for the next author's heading.

@@ -1,8 +1,12 @@
 {
-  "master_sha256": "ec9a82a21948b9e429f819dc3a7a7880c919ae0b7127d58e19b8ef9647974b0e",
-  "word_count_including_notes_and_anchors": 272189,
-  "footnote_definitions": 1514,
-  "duplicate_definitions": [],
+  "master_sha256": "36f32bd2913be7f863696b95d0c9fc799f9817445b1e9aa7534cd72376593cdf",
+  "word_count_including_notes_and_anchors": 275619,
+  "footnote_definitions": 1540,
+  "duplicate_definitions": [
+    "xvi-q2-john21",
+    "xvi-q3-jews",
+    "xvi-q3-marcion4"
+  ],
   "undefined_notes": [],
   "unused_notes": [],
   "epigram_verse_lines": 22,
@@ -12,7 +16,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA164-IA1 top, LocusXVI QuestionII Ambrose next. QII first10extracts9margins. Earlier Basil gap unresolved."
+    "PA165-IA1 top, LocusXVI QuestionIII Chrysostom next. QII complete13/12;QIII first10extracts10margins. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
