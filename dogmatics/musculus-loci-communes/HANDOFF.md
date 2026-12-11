@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **6c20817**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **753f83c**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9 complete. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA200-IA1, XVIII Question XV heading.**
+- Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9;QXV17 headings/16 margins;QXVI10/10;QXVII5/4;QXVIII4/2;QXIX6/6;QXX1/0 complete. All twenty XVIII questions translated. XVI QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA205 bottom, Origen In Matthew Homily 1 heading; extract continues PA205-IA1.**
 
 ## Source acquisition and limitations
 
@@ -740,3 +740,19 @@ Thirteen extracts and twelve margins added throughPA199. QXI4/4;QXII2/1;QXIII9/9
 ## T238 — 2026-12-11
 
 Thirteen extracts and nine margins added, completingQXIIII. All repetitions and qualifications retained;enlarged scans/OCR compared. Anterus identified in MGH Pseudo-Isidor;source attribution explicitly qualified. One positive clause apparently lacking a negative retained and flagged. Coverage409/554 full identifiers (73.8%;145 not fully translated), plus mostPA200-IA1. ResumeQuestionXV. Earlier preview and global audit gaps unchanged.
+
+## T239 — 2026-12-11
+
+QXV complete17 headings (16 extracts and one compiler report)/16 margins. Enlarged scans and raw OCR compared through upperPA202;joins completed. TertullianChastity7 consequential third-person versus second-person variation disclosed;Jerome146.1 and Ambrose21.2 parallels verified. Coverage412/554 full identifiers (74.4%;142 not fully translated), plus upperPA202. ResumeQuestionXVI. Bulk T234–T238 pushed successfully as753f83c;T239 local. Earlier preview and global audit gaps remain.
+
+## T240 — 2026-12-11
+
+Fifteen extracts and fourteen margins added;QXVI10/10;QXVII5/4 complete. Enlarged scans and raw OCR compared;all page joins completed. Provisional prohibente/perhibente correction disclosed and printed AmbroseSong30 attribution flagged. Coverage415/554 full identifiers (74.9%;139 not fully translated), plus upperPA203-IA1. ResumeQuestionXVIII. Earlier preview and global audit gaps remain.
+
+## T241 — end of Locus XVIII
+
+PA203-IA1–PA204-IA1: Questions XVIII–XX complete, 11 extracts and 8 marginal notes. Source/OCR comparison completed for this tranche. Gregory Oration 2.15–16 and Ancyra canon 10 checked; Ecclesiastes/Sirach label discrepancy disclosed. Repeated excerpts retained. Coverage: 418/554 source identifiers traversed (75.5%); 136 remain. This is translation coverage, not a final completeness certification. Earlier source gaps and citation audits remain open. Resume PA205, Locus XIX.
+
+## T242a — opening of XIX
+
+PA205 outline (four numbered topics), five Scripture quotations, and full Question I heading translated against enlarged scan and raw OCR. Origen heading, marginal note and extract are not yet translated; resume there and complete across PA205-IA1. Coverage remains 418 complete identifiers plus most PA205.

@@ -15301,7 +15301,319 @@ Concerning the transfer of bishops, therefore, on which you wished to consult th
 
 If a bishop, despising the modest standing of his own city, has sought the administration of a more distinguished place and transferred himself to a greater people on any occasion whatsoever, let him indeed be expelled from the other's see, but deprived also of his own, so that he preside neither over those whom he coveted through avarice nor over those whom he despised through pride. Therefore let each be content within his own bounds, and not seek enlargement beyond the measure of his own right.[^xviii-q14-leo54]
 
-<!-- RESUME: PA200-IA1 Question XV heading next. QXIIII complete13 extracts/9 margins. PA195 catchword transition, XVI QIIII count audit, and earlier Basil gap unresolved. -->
+## Question XV. What is the difference between a bishop, king, presbyter, deacon, and layman? Etc.
+
+### Answer
+
+### Tertullian, Exhortation to Chastity
+
+*[Marginal note: Whether laymen also ought to be called priests.]*
+
+Are not we laymen also priests? It is written: “He has made us also a kingdom and priests to his God and Father.” The Church's authority has established the difference between the order and the people, and the honor sanctified by God through the assembly of the order. Where there is no assembly of the ecclesiastical order, the priest who is there alone both offers and baptizes. But also where there are three, there is a church, although they are laymen. For each lives by his own faith, and there is no respect of persons with God.[^xviii-q15-tertullian]
+
+### Origen, On Joshua, Homily 16
+
+*[Marginal note: Why ministers are called presbyters.]*
+
+Even before us some observers noted in the Scriptures that presbyters, or elders, are not so called because they have lived a long life, but are adorned with this designation for maturity of understanding and venerable gravity of life.[^xviii-q15-origen16]
+
+### Chrysostom, On 1 Timothy, Chapter 3, Homily 11
+
+*[Marginal note: The difference between a bishop and a presbyter.]*
+
+There is almost no difference between a bishop and a presbyter. For care of the Church has also been entrusted to presbyters, and what he said about bishops applies also to presbyters. For they are superior only in ordination, and in this alone they appear to have more than presbyters.[^xviii-q15-chrysostom11]
+
+### Jerome, On Malachi, Chapter 1
+
+*[Marginal note: All Christians are priests.]*
+
+We are a priestly and royal race, all of us who, baptized in Christ, are reckoned by Christ's name.[^xviii-q15-malachi1]
+
+### Jerome, To Heliodorus
+
+*[Marginal note: The difference between a bishop and a king.]*
+
+A king presides over the unwilling, a bishop over the willing. The former subjects by terror; the latter is given over to service. The former guards bodies for death; the latter preserves souls for life. Everyone's eyes are directed toward you. Your house and manner of life, set as though in a mirror, are the teacher of public discipline. Whatever you do, everyone thinks he must do himself.[^xviii-q15-heliodorus]
+
+### Jerome, Against Jovinian, Book 1
+
+*[Marginal note: Bishop, presbyter, and deacon are names of offices, not merits.]*
+
+Bishop, presbyter, and deacon are not names of merits, but of offices.[^xviii-q15-jovinian1]
+
+### Jerome, To Oceanus
+
+*[Marginal note: The difference between a bishop and a presbyter.]*
+
+Among the ancients bishops and presbyters were the same, because the former is a name of dignity, the latter of age.[^xviii-q15-oceanus]
+
+### Jerome, To Evagrius
+
+*[Marginal note: A bishop is an overseer.]*
+
+This is expressed more significantly in Greek as ἐπισκοποῦντες, that is, overseeing, from which the name bishop is also derived.[^xviii-q15-evagriusa]
+
+### In the Same Place
+
+He affirms that there were several bishops in one church.[^xviii-q15-evagriusb]
+
+### In the Same Place
+
+*[Marginal note: Against the primacy of the Roman pontiff.]*
+
+But that afterward one was chosen to be set over the others was done as a remedy for schism, lest each, drawing Christ's Church to himself, should rend it. For at Alexandria also, from Mark the Evangelist down to Bishop Heraclas and Dionysius, the presbyters always called one chosen from among themselves and placed in a higher rank bishop, just as if an army should make an emperor, or deacons should choose from among themselves one whom they know to be diligent and call him archdeacon. For what does a bishop do, apart from ordination, that a presbyter does not do? Nor must the Church of the city of Rome be thought one thing and that of the whole world another. Both Gaul and Britain, Africa and Persia, the East and India, and all barbarian nations worship one Christ and observe one rule of truth.[^xviii-q15-evagriusc]
+
+### Ambrose, On the Dignity of the Priesthood, Chapter 6
+
+*[Marginal note: What bishop means.]*
+
+What else does bishop mean but overseer, especially since he sits upon a higher seat in the Church, and thus looks upon everyone, and everyone's eyes look upon him?[^xviii-q15-dignity6]
+
+### In the Same Place, Chapter 3
+
+*[Marginal note: Nothing is more miserable than a criminal bishop.]*
+
+Just as we have said that nothing is more excellent than a bishop, so nothing is more miserable if a bishop is in peril concerning a holy life, if a priest is held in crime. And just as it is less serious to fall upon level ground, so it is more serious for one who has fallen from a lofty dignity, because his fall is from on high, and he is crushed by a heavier fall.[^xviii-q15-dignity3a]
+
+### In the Same Place
+
+*[Marginal note: Bishops' vices are criminal.]*
+
+Episcopal honor is indeed illustrious before men, but if it sustains a fall, the grief is great. For as much higher as the episcopal rank is than the rest, so much more grievous is its fall if it slips through negligence. Great loftiness ought to have great caution. Great honor ought to be fortified by greater solicitude.[^xviii-q15-dignity3b]
+
+### Ambrose, On Ephesians, Chapter 4
+
+*[Marginal note: All orders are in the bishop, and when orders were established in the Church.]*
+
+For all orders are in the bishop, because he is the first priest, that is, the chief of priests, and a prophet and evangelist, and [has] the other offices of the Church to fulfill in the ministry of the faithful. Nevertheless, after churches were established in every place and offices were ordered, the matter was arranged differently from how it had begun. For at first everyone taught and everyone baptized, on whatever days or at whatever times there was opportunity. For Philip did not seek a time or a day on which to baptize the eunuch, nor did he interpose a fast. Neither did Paul and Silas postpone the time at which they should baptize the jailer with all his household. Nor did Peter have deacons, or seek a day, when he baptized Cornelius with all his household; nor did he do it himself, but he commanded the brothers who had gone with him from Joppa to Cornelius. For as yet no one had been ordained apart from the seven deacons.
+
+Therefore, so that the people might grow and multiply, at the beginning everyone was permitted both to evangelize and to baptize and to explain the Scriptures in the Church. But when the Church had embraced all places, assemblies were established, and rulers and the other offices were ordered in the churches, so that no one of the clergy who had not been ordained should dare to presume to an office which he knew had not been entrusted or granted to him. And the Church began to be governed by a different order and provision, because if everyone could do the same things, it would be unreasonable, and the matter would seem common and of very little worth.[^xviii-q15-ephesians4]
+
+### Ambrose, On 1 Timothy, Chapter 3
+
+*[Marginal note: The distinction between a bishop and a presbyter.]*
+
+After the episcopate he placed the ordination of the diaconate. Why, unless because there is one ordination of bishop and presbyter? For each is a priest. But the bishop is first, so that every bishop is a presbyter, yet not every presbyter a bishop. For he is bishop who is first among the presbyters.[^xviii-q15-timothy3]
+
+### Ambrose, Letters, Book 5, Epistle 31
+
+*[Marginal note: In a matter of faith he ought to judge who is neither unequal in office nor different in right.]*
+
+Nor ought anyone to judge me contumacious, since I assert what your father of august memory not only answered in speech but also sanctioned by his laws: that in a matter of faith or of any ecclesiastical order he ought to judge who is neither unequal in office nor different in right. For these are the words of the rescript; that is, he wished priests to judge concerning priests. Indeed, even if a bishop were accused in other respects also, and a matter of conduct had to be examined, he wished this too to belong to episcopal judgment.[^xviii-q15-ambrose531]
+
+### Augustine, Psalm 126
+
+*[Marginal note: What bishop means, and why he is placed in a higher position.]*
+
+For this reason a higher place is provided for bishops, so that they may oversee and, as it were, guard the people. For what is called bishop in Greek is interpreted in Latin as overseer, because he oversees, because he sees from above. For just as a higher place is made for a vinedresser to guard the vineyard, so a higher place has also been made for bishops.[^xviii-q15-augustine126]
+
+## Question XVI. How great are the episcopal office and burden, on account of which ministers greatly need the Church's prayers?
+
+### Answer
+
+### Chrysostom, On Titus, Chapter 1, Homily 1
+
+*[Marginal note: Ministers of the Word greatly need the prayers of the godly.]*
+
+Teachers of the Church need prayers, and far more than others, as those upon whom greater necessity presses and greater danger of offending God rests. For the more exalted the dignity, the greater are the priestly dangers. Indeed, even one right deed of the episcopate is sufficient to lift its author to heaven, and one sin to cast him into the very depth of hell.[^xviii-q16-chrysostoma]
+
+### In the Same Place
+
+*[Marginal note: Ministers must be helped by God's grace in order to preside well.]*
+
+This man therefore needs God's grace and peace far more than anyone; for unless he strives to govern the people supported by this, everything perishes and is utterly destroyed. For however skilled you may be in steering, unless among such affairs of government you have the grace and peace that are from God, the storm will engulf both the little ship and those sailing in it.[^xviii-q16-chrysostomb]
+
+### Jerome, To Oceanus
+
+*[Marginal note: A bishop's task belongs to labor, not dignity.]*
+
+If anyone desires the episcopate, he desires a good work: work, not dignity; labor, not delights; a work through which he may decrease in humility, not swell with eminence.[^xviii-q16-jerome]
+
+### Ambrose, Sermon 78
+
+*[Marginal note: Teachers and hearers alike will give account concerning doctrine.]*
+
+We shall give account of how our preaching advances or your obedience bears fruit. For it is not without cause that the Gospel proclaims, the apostle cries out, and priests speak. Into whosever ears the holy voice has come, he will either be blessed through devotion or guilty through the testimony borne against him.[^xviii-q16-ambrose78]
+
+### Ambrose, On the Dignity of the Priesthood, Chapter 1
+
+*[Marginal note: How heavy a burden is imposed upon ministers of the Word.]*
+
+The blessed apostle also invites us to these same things: “Do not seek your own things, but those of others.” And elsewhere: “I do not seek what is useful to me, but to many, that they may be saved.” Therefore we to whom the stewardship of divine words has been entrusted, and who have undertaken to feed and nourish Christ's flock, believe that we shall not escape without the guilt of immense peril if we do not live in this manner, or even if we do not preach. And although the wickedness of this life holds us back from preaching these things, the necessity of the command nevertheless summons us.
+
+And now woe is me if I do not preach, and if I keep hidden for a long time in the earth—that is, in my heart—the treasure entrusted to me; if I keep the lamp of the divine word shut beneath a bushel and do not set it upon a lampstand and make it manifest to everyone's eyes; and if I do not unlock the barriers of human ignorance through those keys of the kingdom of heaven which all we priests have received in the blessed apostle Peter, so that through these things, according to the small measure of my tongue, I may deserve to hear: “Well done, good and faithful servant; because you have been faithful in a few things, I will set you over many. Enter into the joy of your Lord.”[^xviii-q16-dignity1]
+
+### Augustine, On the Twelve Degrees
+
+*[Marginal note: Priests will answer more grievously than others for their offenses.]*
+
+Therefore those to whom many things are entrusted lose greater things if they do not rightly dispense the gifts of their ruler which they have received. For from one to whom more is entrusted, more is required; and the servant who understands his lord's will but does not do it will be beaten with sharper scourges and heavier punishments.[^xviii-q16-twelve]
+
+### Augustine, Homily 24
+
+*[Marginal note: How a bishop ought to reflect.]*
+
+Every day and every hour, and with altogether continual care, a bishop ought to reflect upon how great a burden of stewardship he bears and what account of it he will render to his Lord.[^xviii-q16-homily24]
+
+### Bernard, Third Sermon in Advent
+
+*[Marginal note: The greatness of the episcopal burden.]*
+
+Yet those who are to render account for many souls are bound by a far heavier and more dangerous obligation. What then shall I, unhappy man, do? Where shall I turn if it should happen that I guard so great a treasure too negligently, that precious deposit which Christ judged more precious to himself than his own blood? If I had collected the Lord's blood dripping upon the cross, and it had been placed in my keeping in a glass vessel which also had to be carried quite often, what would be my state of mind amid so great a danger?[^xviii-q16-bernardadvent3]
+
+### Ambrose, On the Song of Songs, Sermon 30
+
+*[Marginal note: How burdensome is the care of souls.]*
+
+On the occasion of this passage I am accustomed to reprove myself because I have undertaken the care of souls, although I was not sufficient to guard my own.[^xviii-q16-ambrosesong30]
+
+### Bernard, Sermon 79
+
+*[Marginal note: Why the Lord asked Peter three times, “Do you love me?”]*
+
+It was not idly that “Peter, do you love me?” was repeated so often at the entrusting of the sheep. And I indeed think that the meaning was just as if Jesus had said to him: “Unless your conscience bears witness to you that you love me, and love me strongly and perfectly—that is, more than your possessions, more than your people, more even than yourself, so that the number of this repetition of mine is fulfilled—by no means undertake this care, nor involve yourself with my sheep, for whom indeed my blood was poured out.” A terrible saying, which could shake even the fearless hearts of any tyrants whatsoever.[^xviii-q16-bernard79]
+
+## Question XVII. Can bishops and ministers abandon their churches because of persecution or for another reason? Etc.
+
+### Answer
+
+### Cyprian, Letters, Book 1, Epistle 3
+
+*[Marginal note: A priest can be killed, but not conquered.]*
+
+A priest of God who holds to the Gospel and keeps Christ's precepts can be killed; he cannot be conquered. Zechariah, the Lord's priest, supplies and furnishes us with examples of virtue and faith: when he could not be terrified by threats and stoning, he was killed in God's temple.[^xviii-q17-cypriana]
+
+### In the Same Place
+
+*[Marginal note: Let ministers not be frightened from their calling by the world's fear and wickedness.]*
+
+But if the matter is such, brother, that the audacity of the most wicked is feared, so that they accomplish by rashness and desperation what wicked men cannot accomplish by right and equity, then the vigor of the episcopate and the sublime and divine power of governing the Church are finished. Nor can we any longer continue or be Christians if things have come to this, that we fear the threats and snares of the lost.
+
+For Gentiles and Jews also threaten, and heretics and all whose breasts and minds the devil besieges. They daily attest their poisonous rage with a furious voice; nevertheless one must not believe him merely because he threatens, nor is the adversary and enemy greater than Christ because he claims and assumes so much for himself in the world. The strength of faith must remain immovable among us, brother, and stable and unshaken virtue must oppose all the assaults and attacks of the barking waves, as with the strength and mass of a rock set against them. Nor does it matter whence terror or danger comes to a bishop, who is exposed to the terrors and dangers of men and nevertheless becomes glorious through those very terrors and dangers.[^xviii-q17-cyprianb]
+
+### In the Same Place
+
+*[Marginal note: The Church must not be abandoned because of persecution.]*
+
+But for this reason, brother, ecclesiastical discipline must not be abandoned by us, nor priestly censure relaxed, because we are assailed with insults or shaken by terrors, since divine Scripture also meets us.[^xviii-q17-cyprianc]
+
+### Ambrose, Letters, Book 5, Epistle 22
+
+*[Marginal note: Let ministers not abandon their churches through fear.]*
+
+You feared, therefore, lest I should abandon the Church and, while fearing for my own safety, leave you. But you could also have perceived what I myself had declared: that no wish to abandon the Church could enter me, because I feared the Lord of the world more than the emperor of this age. Certainly, if some force should carry me away from the Church, my flesh could be driven out, not my mind. I was prepared, so that if he did what belongs to royal power, I would undergo what belongs to a priest. Why, therefore, are you troubled? I shall never abandon you willingly; under compulsion I do not know how to fight back. I shall be able to grieve, I shall be able to weep, I shall be able to groan. Against arms, soldiers, and even Goths, my tears are my weapons. For such are a priest's defenses. Otherwise I neither ought nor am able to resist. But I am not accustomed to flee and leave the Church, lest anyone interpret it as done through fear of a heavier punishment. You yourselves also know that I am accustomed to show deference to emperors, not yield; to offer myself willingly to punishments, and not fear what is being prepared.[^xviii-q17-ambrose522]
+
+### Platina, Life of Antherus
+
+Antherus established that a bishop, leaving his first bishopric, could be transferred to another for necessity and usefulness, not his own, but that of the sheep entrusted to him.[^xviii-q17-platina]
+
+## Question XVIII. How great a wrath do those incur who speak evil of ministers or persecute them?
+
+### Answer
+
+### Cyprian, Letters, Book 1, Epistle 3
+
+*[Marginal note: How great a wrath those incur who persecute God's ministers.]*
+
+Likewise in the Acts of the Apostles: afterward, when it was said to the blessed Paul, “Do you thus assail God's priest with evil speech?”—although, the Lord having already been crucified, those men had begun to be sacrilegious, impious, and bloodstained, and no longer retained anything of priestly honor and authority—nevertheless, considering even the empty name and a certain shadow of a priest, he was afraid. “I did not know, brothers,” he says, “that he is the high priest. For it is written: You shall not speak evil of the ruler of your people.” Since these great and weighty examples, and many others, precede, by which priestly authority and power are confirmed by divine favor, what sort of people do you think those are who, enemies of priests and rebels against the catholic Church, are terrified neither by the admonition of the Lord who warns them nor by the vengeance of future judgment? For heresies have arisen and schisms been born from no other source than this: that they do not obey God's priest.[^xviii-q18-cyprian13]
+
+### Jerome
+
+*[Marginal note: One must not speak evil of God's priests.]*
+
+Far be it from me to speak anything unfavorable of those who, succeeding to the apostolic rank, effect Christ's body with their sacred mouth, through whom we also are Christians; who, having the keys of the kingdom of heaven, in a certain manner judge before the day of judgment; who preserve the Lord's bride in sober chastity.[^xviii-q18-jerome]
+
+### From the Book of Councils, in the Decree of Pope Antherus
+
+Far be it from me to speak anything unfavorable of those who, succeeding to the apostolic rank, effect Christ's body with their sacred mouth, through whom we also are Christians; who, having the keys of the kingdom of heaven, judge before the day of judgment.[^xviii-q18-antherus]
+
+### In the Same Place, from the Epistle of Pope Fabian
+
+Priests therefore must be honored, not reviled or reproached. It is read in Ecclesiastes: “With all your soul fear God and sanctify his priests. With all your strength love him who made you, and do not forsake his ministers,” etc.[^xviii-q18-fabian]
+
+## Question XIX. Is domination forbidden to ministers and service enjoined?
+
+### Answer
+
+### Cyprian, Letters, Book 1, Epistle 3
+
+*[Marginal note: Proud ministers serve Antichrist, not Christ.]*
+
+Exaltation, inflation, and arrogant and proud boasting arise not from the teaching of Christ, who teaches humility, but from the spirit of Antichrist.[^xviii-q19-cyprian13]
+
+### Bernard, On Consideration, Book 1
+
+*[Marginal note: Domination is forbidden to ministers, service enjoined.]*
+
+This is the apostolic pattern: domination is forbidden, service enjoined. This is commended also by the example of the Lawgiver himself, who added immediately afterward: “But I am in your midst as one who serves.” Who would now consider himself inglorious under this title by which the Lord of glory first designated himself?[^xviii-q19-bernard1]
+
+### In the Same Place, Book 4
+
+*[Marginal note: The luxury and dominion of pontiffs are most sharply reproved by Bernard.]*
+
+Show yourself here certainly to be the people's shepherd, or deny that you are one. You will not deny it, lest you deny that you are the heir of him whose seat you hold. This is Peter, who is not known ever to have gone forth adorned with gems or silks, covered with gold, borne upon a white horse, accompanied by a soldier, or surrounded by a noisy throng of attendants. Yet without these things he believed that the saving command could sufficiently be fulfilled: “If you love me, feed my sheep.” In these things you have succeeded not Peter, but Constantine.[^xviii-q19-bernard4]
+
+### Gregory Nazianzen, Apology
+
+*[Marginal note: Let ministers exercise neither domination nor tyranny over their people, but instruct them in a spirit of gentleness.]*
+
+It belongs to a prince or superior to be most excellent and advance indefatigably in goodness, if indeed he wishes by abundance of virtue to draw his subject people toward moderation, and not to compel them by violence, but entice them through persuasion. For compulsion, besides being tyrannical, neither merits praise nor is lasting. For what has been compelled is accustomed, like a plant drawn by a violent hand, to return to itself when released. But what is done voluntarily is both exceedingly lasting and most secure, as though fortified by the bond of goodwill. Hence our law and the Lawgiver himself especially command that the flock be fed willingly, not under compulsion. But let it be so: let someone be not wicked and, moreover, have ascended to the very summit of virtue. Nevertheless I do not see what knowledge he must have attained, or upon what power he must rely, to strive toward this rank of leadership. For it truly seems to me to be the art of arts and the science of sciences to govern man, the most crafty of all living creatures and the most diverse in character.[^xviii-q19-gregorya]
+
+### In the Same Place
+
+*[Marginal note: The aim and end of spiritual government.]*
+
+This is the aim and end of any spiritual government: in all things to despise what is one's own and look to what benefits others, etc.[^xviii-q19-gregoryb]
+
+### Bernard, On the Song of Songs, Sermon 23
+
+*[Marginal note: What the dominion of ministers of the Word should be.]*
+
+Let prelates hear this, who always wish to be feared by those entrusted to them, but rarely to be useful. Be instructed, you who judge the earth. Learn that you ought to be mothers of your subjects, not lords. Strive rather to be loved than feared. And if severity is sometimes needed, let it be paternal, not tyrannical. Show yourselves mothers by nurturing, fathers by correcting. Grow gentle; lay aside ferocity; suspend the blows; bring forth the breasts. Let your breasts grow rich with milk, not swell with pride. Why do you make your yoke heavy upon those whose burdens you ought rather to bear?[^xviii-q19-bernard23]
+
+## Question XX. Is the marriage of priests lawful?
+
+### Answer
+
+### Council of Ancyra
+
+Concerning deacons: all who, when they are ordained, have declared at the ordination itself, saying that they wish to have wives and cannot remain continent, if they afterward enter into marriage, let them remain in the ministry, because the bishop has granted them permission. But all who kept silence and received the laying on of hands, professing continence, if they afterward enter into marriage, ought to cease from the ministry.[^xviii-q20-ancyra]
+
+# XIX. On the Power of the Keys
+
+## Outline
+
+**I.** Was the power of the keys given by Christ to Peter alone, or also to the other apostles and their successors?
+
+Is the Church built upon Peter, or upon the rock, Peter's faith and confession?
+
+**II.** Will the foundation of the Church remain immovable forever against the gates of hell?
+
+**III.** What power of loosing and binding was given to the apostles, and of what kind is it?
+
+**IIII.** The Church ought to be more inclined to loose than to bind.
+
+## The Power of the Keys
+
+**Matthew 9.** But that you may know that the Son of Man has power on earth to forgive sins—then he says to the paralytic: Rise, take up your bed, and go into your house.
+
+**Matthew 12.** Every sin and blasphemy shall be forgiven men; but blasphemy against the Spirit shall not be forgiven men. And whoever speaks a word against the Son of Man, it shall be forgiven him. Whoever speaks against the Holy Spirit, it shall not be forgiven him, neither in this age nor in the age to come.
+
+**Matthew 16.** You are Peter, and upon this rock I will build my Church, and the gates of hell shall not prevail against it. And I will give you the keys of the kingdom of heaven; and whatever you bind on earth shall be bound in heaven. And whatever you loose on earth shall be loosed in heaven.
+
+**Matthew 18.** Truly I say to you: Whatever you bind upon earth shall be bound in heaven; and whatever you loose upon earth shall be loosed in heaven.
+
+**John 20.** Receive the Holy Spirit. Whose sins you forgive, they are forgiven them; and whose sins you retain, they are retained.[^xix-scripture]
+
+## Question I. Was the power of the keys given by Christ to Peter alone, or also to the other apostles and their successors?
+
+Is the Church built upon Peter, or upon the rock, Peter's faith and confession?
+
+Is primacy to be accorded to the Roman pontiff by divine right?
+
+### Answer
+
+<!-- RESUME: PA205 bottom, Origen In Matthew Homily 1 heading and full extract next; continues PA205-IA1. XIX outline and five Scripture entries translated. -->
 
 
 
@@ -18736,3 +19048,61 @@ If a bishop, despising the modest standing of his own city, has sought the admin
 [^xviii-q14-apostolicb]: PA200-IA1. Separate canon retained without marginal note or numeral. The qualification concerning refusal to return is not omitted.
 [^xviii-q14-antherus]: PA200-IA1. This is the Pseudo-Isidorian Anterus letter, not an authenticated contemporary decree of the third-century pope. The Latin parallel, including Peter, Eusebius, and Felix, is available in the MGH Pseudo-Isidor edition (https://www.pseudoisidor.mgh.de/html/040.htm). The historical claims are retained as claims of this text; they are not independently certified biographies. Source Antheri is retained in the heading as Antherus. No marginal note printed; final etc. retained.
 [^xviii-q14-leo54]: PA200-IA1. The small heading numeral is read provisionally as 54 from the enlarged scan. This repeats the earlier Decretum extract, with the source's slight differences retained. Exact modern Leo letter concordance remains open. No marginal note printed.
+
+[^xviii-q15-tertullian]: PA200-IA1–PA201. Page join completed. Parallel verified in Tertullian, Exhortation to Chastity 7 (https://www.tertullian.org/latin/de_exhortatione_castitatis.htm). Musculus's third-person formulation “the priest who is there alone both offers and baptizes” differs consequentially from the independent Latin's second-person offers/tinguis and sacerdos es tibi solus; the printed formulation is retained and the difference disclosed, not silently corrected. Revelation 1:6 and Romans 2:11 underlie the citations.
+[^xviii-q15-origen16]: PA201. Historical Homily 16 on Joshua retained. Presbyter means elder; the source expressly contrasts chronological age with mature understanding and conduct. Exact independent section remains open.
+[^xviii-q15-chrysostom11]: PA201. Historical Chapter 3/Homily 11 retained. The superiority in ordination is preserved as the explicit exception to the preceding near-equivalence. Exact independent homily subdivision remains open.
+[^xviii-q15-malachi1]: PA201. Compare 1 Peter 2:9 and Galatians 3:27. The universal baptized-Christian claim and its marginal note are preserved; exact commentary subdivision remains open.
+[^xviii-q15-heliodorus]: PA201. The source's servituti donatur is rendered “is given over to service,” rather than silently substituting a different clause. All contrasts, including bodies/death and souls/life, retained. Exact letter section remains open.
+[^xviii-q15-jovinian1]: PA201. This is a separate one-sentence extract, with its own marginal note. Historical book identification retained.
+[^xviii-q15-oceanus]: PA201. The dignity/age distinction is preserved literally. Exact independent letter section remains open.
+[^xviii-q15-evagriusa]: PA201. Greek ἐπισκοποῦντες checked against the enlarged scan and Jerome Letter 146.1, commonly headed To Evangelus (https://www.newadvent.org/fathers/3001146.htm). The source's Evagrius heading is retained. The cited Greek derives from 1 Peter 5:2.
+[^xviii-q15-evagriusb]: PA201. This is the compiler's third-person report, not a verbatim first-person Jerome quotation. It is preserved as a separate headed unit, without an invented marginal note or expanded proof.
+[^xviii-q15-evagriusc]: PA201–PA201-IA1. Page join completed. Parallel verified in Jerome Letter 146.1. The source's anti-primacy marginal note is retained as Musculus's marginal framing. All geographic names and the source's order of East/India retained; no further material from the full letter added.
+[^xviii-q15-dignity6]: PA201-IA1. Historical Ambrose attribution retained; On the Dignity of the Priesthood belongs to the pseudo-Ambrosian transmission discussed earlier in this edition. Exact independent chapter text remains open.
+[^xviii-q15-dignity3a]: PA201-IA1. Same historical attribution caution as the preceding extract. The awkward clause about peril concerning holy life is rendered closely; no conjectural replacement inserted.
+[^xviii-q15-dignity3b]: PA201-IA1. Separate repeated warning retained, including both proportional comparisons and the military metaphor of fortifying honor.
+[^xviii-q15-ephesians4]: PA201-IA1. The Pauline commentary historically printed under Ambrose is transmitted in the Ambrosiaster corpus; the source heading is retained. The source's historical generalizations about early ordination and universal permission to teach/baptize are preserved, not independently certified as a complete history. Acts 8:26–40; 16:25–34; 10:23/48 inform the examples. A bracketed “has” makes explicit the compressed first sentence's syntax.
+[^xviii-q15-timothy3]: PA201-IA1–PA202. Page join sacerdos completed. Same Ambrosiaster attribution caution as the Ephesians passage. All distinctions between one ordination, episcopal priority, and the asymmetric bishop/presbyter relation are retained.
+[^xviii-q15-ambrose531]: PA202. The heading here prints Book 5, Epistle 31, whereas the earlier excerpts printed Book 6. Both historical headings are retained. Parallel verified in NPNF Letter 21.2 (https://www.newadvent.org/fathers/340921.htm).
+[^xviii-q15-augustine126]: PA202. Psalm 126 is the historical Latin numbering, corresponding to Psalm 127 in common Hebrew-based numbering. The bishop/overseer etymology and vineyard-watch analogy are preserved. Exact exposition subsection remains open.
+
+[^xviii-q16-chrysostoma]: PA202. The source's strong claim about one episcopal deed or sin is retained without paraphrastic qualification. Historical Titus Chapter 1/Homily 1 retained; exact independent subdivision remains open.
+[^xviii-q16-chrysostomb]: PA202. Complete ship-and-storm analogy retained as a distinct extract. The pronoun “this man” refers to the minister in the source's context.
+[^xviii-q16-jerome]: PA202. 1 Timothy 3:1 quoted. The source's decrescat, decrease, is retained in the humility clause rather than replaced by a more usual expression. Historical Oceanus attribution retained.
+[^xviii-q16-ambrose78]: PA202–PA202-IA1. Page join cuius-/cunque completed. The source's contrast between blessedness from devotion and guilt from testimony is retained. Historical Sermon 78 attribution/numbering remains unverified against a modern corpus.
+[^xviii-q16-dignity1]: PA202-IA1. Pseudo-Ambrosian transmission caution applies to this historical title. 1 Corinthians 10:24/33; 9:16; Matthew 25:18/21; 5:15; 16:19 inform the passage. The long negative conditional series and its final positive reward clause are retained without inventing an omitted transition.
+[^xviii-q16-twelve]: PA202-IA1. Historical Augustine attribution retained with the collection-attribution caution applying to On the Twelve Degrees elsewhere in this edition. Luke 12:47–48 underlies the extract. All comparative penalties retained.
+[^xviii-q16-homily24]: PA202-IA1. Printed Homily 24 retained; exact modern attribution and numbering remain open. The daily/hourly/continuous sequence is preserved.
+[^xviii-q16-bernardadvent3]: PA202-IA1. Source says Christ judged the deposit more precious than his own blood; this striking comparison is retained. The hypothetical glass vessel and its repeated carrying are preserved, not reduced to a generic stewardship image.
+[^xviii-q16-ambrosesong30]: PA202-IA1. The heading prints Ambrose, but this Song of Songs sermon citation is suspect: the passage is associated with Bernard's Sermon 30. The printed attribution is retained; independent section verification remains pending.
+[^xviii-q16-bernard79]: PA202-IA1–PA203. Page join completed; marginal note printed on PA203 moved to the beginning of its extract. John 21:15–17 underlies the threefold question. The printed prohibente in the conscience clause appears defective for perhibente, bearing witness; rendered provisionally in that sense, with the printed reading disclosed. All three comparisons—possessions, one's people, oneself—retained.
+[^xviii-q17-cypriana]: PA203. The Zechariah example evokes 2 Chronicles 24:20–22 and Matthew 23:35. The source's claim that stoning did not terrify him is preserved, not converted to immunity from injury. Historical letter numbering retained.
+[^xviii-q17-cyprianb]: PA203. Both paragraphs retained in full, including the rock and “barking waves” metaphor. The source's relative superiority claim about the adversary and Christ is rendered without weakening its rhetoric. Exact independent letter section remains open.
+[^xviii-q17-cyprianc]: PA203. The excerpt stops at the reference to divine Scripture; no following biblical quotation is supplied because none appears in this source extract. Historical letter heading continues from above.
+[^xviii-q17-ambrose522]: PA203–PA203-IA1. Page join Domi-/num completed. All repeated declarations, the Goths, the tears-as-weapons image, and the distinction between deference and yielding are preserved. Historical Book 5/Epistle 22 retained; exact modern concordance remains to be recorded.
+[^xviii-q17-platina]: PA203-IA1. The distinction between the bishop's own advantage and the entrusted flock's advantage is preserved. No marginal note printed. This is Platina's historical report, not independent certification of an authentic Antherus decree; see the Pseudo-Isidorian attribution discussion under Question XIIII.
+
+[^xviii-q18-cyprian13]: PA203-IA1. Printed historical epistle number retained. Acts 23:4–5 and Exodus 22:28; the polemical characterization belongs to the quoted author.
+
+[^xviii-q18-jerome]: PA203-IA1. The source supplies only the author here; the repeated passage and its concluding clause are retained.
+
+[^xviii-q18-antherus]: PA203-IA1–PA204. The attributed decree repeats the preceding Jerome excerpt with differences. Attribution retained as printed; the Antherus decretal belongs to the Pseudo-Isidorian tradition, not a securely authentic third-century letter.
+
+[^xviii-q18-fabian]: PA204. The source names Ecclesiastes, but the quotation is Sirach (Ecclesiasticus) 7:29–30. The printed label is retained. The attributed papal letter has not been independently authenticated.
+
+[^xviii-q19-cyprian13]: PA204. Printed historical epistle number retained; the brief extract is complete as printed.
+
+[^xviii-q19-bernard1]: PA204. Luke 22:27. Historical book reference retained; exact subdivision has not been independently collated.
+
+[^xviii-q19-bernard4]: PA204. John 21:15–17. The Peter/Constantine contrast is preserved; modern section concordance remains open.
+
+[^xviii-q19-gregorya]: PA204–PA204-IA1. Compare Gregory Nazianzen, Oration 2.15–16, independently checked at https://www.newadvent.org/fathers/310202.htm . The Latin formulation non malus is rendered “not wicked.” Compare 1 Peter 5:2.
+
+[^xviii-q19-gregoryb]: PA204-IA1. The source ends this short excerpt with etc.; no unprinted continuation is supplied.
+
+[^xviii-q19-bernard23]: PA204-IA1. This repeats the earlier passage under Question V and is retained in full. The milk/pride contrast follows that earlier occurrence; historical sermon number retained.
+
+[^xviii-q20-ancyra]: PA204-IA1. Independently compared with Council of Ancyra, canon 10, https://www.newadvent.org/fathers/3802.htm . Although the question uses priests, the quoted canon specifically concerns deacons, and both qualifications concerning marriage are retained. The following DE POTESTATE is the catchword for the next locus.
+
+[^xix-scripture]: PA205. Matthew 9:6; 12:31–32; 16:18–19; 18:18; John 20:22–23. Chapter labels and the source’s extent of quotation are retained. In Matthew 16 the source addresses a singular recipient; in Matthew 18 the verbs are plural. English “you” does not distinguish these forms. The third subquestion concerning Roman primacy appears in the question heading but not in the opening outline.

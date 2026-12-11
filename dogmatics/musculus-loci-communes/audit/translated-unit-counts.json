@@ -1311,6 +1311,49 @@
       "actual_extracts": 13,
       "expected_marginal_notes": 9,
       "actual_marginal_notes": 9
+    },
+    {
+      "unit": "LocusXVIII-QXV",
+      "expected_extracts": 17,
+      "actual_extracts": 17,
+      "expected_marginal_notes": 16,
+      "actual_marginal_notes": 16,
+      "note": "17 headings comprise 16 extracts and one compiler report."
+    },
+    {
+      "unit": "LocusXVIII-QXVI",
+      "expected_extracts": 10,
+      "actual_extracts": 10,
+      "expected_marginal_notes": 10,
+      "actual_marginal_notes": 10
+    },
+    {
+      "unit": "LocusXVIII-QXVII",
+      "expected_extracts": 5,
+      "actual_extracts": 5,
+      "expected_marginal_notes": 4,
+      "actual_marginal_notes": 4
+    },
+    {
+      "unit": "LocusXVIII-QXVIII",
+      "expected_extracts": 4,
+      "actual_extracts": 4,
+      "expected_marginal_notes": 2,
+      "actual_marginal_notes": 2
+    },
+    {
+      "unit": "LocusXVIII-QXIX",
+      "expected_extracts": 6,
+      "actual_extracts": 6,
+      "expected_marginal_notes": 6,
+      "actual_marginal_notes": 6
+    },
+    {
+      "unit": "LocusXVIII-QXX",
+      "expected_extracts": 1,
+      "actual_extracts": 1,
+      "expected_marginal_notes": 0,
+      "actual_marginal_notes": 0
     }
   ]
 }

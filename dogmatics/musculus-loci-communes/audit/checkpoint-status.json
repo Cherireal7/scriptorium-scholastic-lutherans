@@ -1,7 +1,7 @@
 {
-  "master_sha256": "6b7e60ca18a2193992b20fddd2772547d0642abf5eae1105f0723071ce8bbc69",
-  "word_count_including_notes_and_anchors": 328872,
-  "footnote_definitions": 1962,
+  "master_sha256": "2aa4698249fede121f99bb0124eb442aa395bb4148d6d3f1efb61d29e665bbe2",
+  "word_count_including_notes_and_anchors": 334671,
+  "footnote_definitions": 2006,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA200-IA1 Question XV heading next. QXIIII complete13 extracts/9 margins. PA195 catchword transition, XVI QIIII count audit, and earlier Basil gap unresolved."
+    "PA205 bottom, Origen In Matthew Homily 1 heading and full extract next; continues PA205-IA1. XIX outline and five Scripture entries translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
