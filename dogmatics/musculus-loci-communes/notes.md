@@ -48,3 +48,5 @@ Melanchthon non-Loci systematics, after Musculus: https://archive.org/details/co
 T140: PA120 first two extracts and margins translated after interruption;QVII5/5. Resume middle of PA120 at Firmum fundamentum Dei stat. Exact independent subdivisions and first heading numeral flagged for follow-up. T134–T140 local;latest verified push936074c.
 
 T165–T170: LocusXIV complete;38 extracts38 margins added;XV outlineI–IIII translated. ResumePA139-IA1 top afterIIII. See HANDOFF andP235–P240; uncertain historical readings retained.
+
+T171–T175: XV outline13, Scripture79 labels20 pointers andQI16 extracts17 margins complete. ResumePA142-IA1 QuestionII. Batch saved for later bulk push. SeeP241–P245.

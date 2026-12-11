@@ -1023,6 +1023,20 @@
       "actual_extracts": 7,
       "expected_marginal_notes": 7,
       "actual_marginal_notes": 7
+    },
+    {
+      "unit": "LocusXV-scripture-catena",
+      "expected_entries": 79,
+      "actual_entries": 79,
+      "expected_outline_items": 13,
+      "actual_outline_items": 13
+    },
+    {
+      "unit": "LocusXV-QI",
+      "expected_extracts": 16,
+      "actual_extracts": 16,
+      "expected_marginal_notes": 17,
+      "actual_marginal_notes": 17
     }
   ]
 }

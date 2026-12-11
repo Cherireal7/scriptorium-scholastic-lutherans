@@ -10567,7 +10567,299 @@ III. That one must always repent of sins, and that continual repentance is most 
 
 IIII. That God's grace toward the penitent is always greater than sin. In no sins, not even in the gravest offences, should one despair, but one should flee to God's grace. And pardon must be denied to no penitent.
 
-<!-- RESUME: PA139-IA1 top, LocusXV outline continuation after itemIIII; catchword Sanctorum. LocusXIV complete; earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA139-IA1 -->
+
+V. The examples of saints who sinned have been set forth by God in Scripture as consolation for the penitent against despair, provided that, having fallen with them, we also rise again with them.
+
+VI. That repentance is at no time too late and fruitless.
+
+VII. What should be hoped concerning those who defer repentance until the agony of death.
+
+VIII. That one must repent even of the smallest offences. Sins must not be concealed, but immediately confessed. Repentance must not be deferred from day to day.
+
+IX. That repentance must be practised in this life, because in the other life it is fruitless.
+
+X. That repentance is the sacred anchor of the saints, the harbour of salvation. Nothing is more salutary for the saints than this. How great are the force, efficacy, and power of true repentance.
+
+XI. How ruinous impenitence is. How great are the evils and dangers that follow the impenitent.
+
+XII. That one must not sin because of the hope of repentance and the greatness of God's grace. Let the penitent not fall back into their former sins against conscience. One must not take licence to sin because of the hope of repentance.
+
+XIII. That without God's help and preceding mercy no one can truly practise repentance by his own powers. And therefore sins are forgiven not on account of the work and worthiness of repentance, but solely on account of God's grace and mercy.
+
+## Scripture Testimonies Concerning Repentance
+
+**Leviticus 26.** Then they shall confess their iniquity and the iniquity of their fathers in their transgression, by which they have transgressed against me. Etc.
+
+**Numbers 21.** Therefore the people came to Moses and said: “We have sinned, because we have spoken against the Lord and against you. Pray to the Lord that he may take these serpents away from us.” And Moses prayed for the people. Etc.[^xv-scripture-opening]
+
+<!-- source: BNBBAAAAcAAJ, PA140 -->
+
+**Deuteronomy 4.** See the chapter.
+
+**Deuteronomy 30.** See the chapter.
+
+**2 Samuel 24.** But after David had thus numbered the people, he grieved in his heart. And David said to the Lord: “I have sinned greatly in what I have done. Take away, I pray, O Lord, the iniquity of your servant, because I have acted very foolishly.”
+
+**2 Kings 12.** And David said to Nathan: “I have sinned against the Lord.” And Nathan said to David: “The Lord also has taken away your sin; you shall not die.”[^xv-scripture-david]
+
+**1 Kings 21.** Then the word of the Lord came to Elijah the Tishbite in this manner: “Have you not seen that Ahab has humbled himself before me? Therefore, because he has humbled himself before me, I will not bring that affliction.” Etc.
+
+**2 Kings 20.** See the chapter concerning Hezekiah.
+
+**2 Kings 22.** See the chapter.
+
+**2 Chronicles 7.** If I shut heaven and rain does not fall, and command and order the locust to devour the land, and send pestilence among my people; but my people, upon whom my name has been invoked, turn and beseech me and seek my face and repent of their most evil ways, then I will hear from heaven and be merciful to their sins.
+
+**2 Chronicles 12.** See the chapter.
+
+**2 Chronicles 30.** For the Lord your God is gracious and merciful, and will not turn his face away from you if you return to him.
+
+**2 Chronicles 35.** After he was distressed, he prayed to the Lord his God and greatly repented before the God of his fathers; and he entreated him and earnestly besought him, and he heard his prayer and brought him back to Jerusalem into his kingdom.[^xv-scripture-manasseh]
+
+**2 Chronicles 36.** I have sinned beyond the number of the sand of the sea. Etc. And now I bend the knee of my heart, praying for goodness from you, O Lord. I have sinned, Lord, I have sinned, and I acknowledge my iniquity. I ask, beseeching you, O Lord: forgive me, forgive me. For you will save me, unworthy as I am, according to your great mercy.[^xv-scripture-prayer]
+
+**Judith 8.** But because the Lord is patient, let us repent for this very reason, and with tears poured out let us seek his indulgence. For God will not threaten as a man does, nor be inflamed to wrath like the son of man. Therefore let us humble our souls before him, and, established in a humbled spirit serving him, let us say to the Lord with weeping that, according to his will, he may thus speedily show us his mercy.[^xv-scripture-judith]
+
+**Tobit 13.** Therefore turn, you sinners, and do righteousness before the Lord, believing that he will show you his mercy.
+
+**Proverbs 24.** For the righteous man falls seven times and will rise again; but the ungodly will fall into evil.
+
+**Proverbs 28.** He who conceals transgressions will not prosper; but he who confesses and forsakes them will obtain mercy. Blessed is the man who always fears; but he who hardens his heart will fall into evil.
+
+**Wisdom 11.** And you have mercy on all, because you can do all things, and you overlook men's sins for the sake of repentance.
+
+**Wisdom 12.** For when you judge, you grant room for repentance concerning sins.
+
+**Ecclesiasticus 5.** Do not say: “After I sinned, what sorrowful thing happened to me?” For the Lord is patient indeed, but he will not let you go. Do not be secure concerning pardon granted, so as to heap sins upon sins; nor say: “God's mercy is very great; he will pardon the multitude of my sins.” For both wrath and mercy flow from him. Etc. More in the same place.
+
+**Ecclesiasticus 5.** Do not delay turning to the Lord, and do not put it off from day to day. For his wrath will come suddenly, and in the time of vengeance he will destroy you.
+
+**Ecclesiasticus 7.** Beware of doubling sin, for you will not be unpunished even for one.
+
+**Ecclesiasticus 8.** Do not cast reproach upon a man who turns away from sin, but remember that we are all under guilt.
+
+**Ecclesiasticus 14.** The Most High hates sinners and has mercy on the penitent.[^xv-scripture-sirach]
+
+<!-- source: BNBBAAAAcAAJ, PA140-IA1 -->
+
+**Ecclesiasticus 17.** But to the penitent he gave a way of righteousness, and strengthened those who were failing to endure, and appointed for them the portion of truth. Turn to the Lord and forsake your sins. Pray before the face of the Lord and lessen offences. Return to the Lord, and turn away from your unrighteousness, and greatly hate the accursed thing, and know righteous deeds. Etc.
+
+**Ecclesiasticus 21.** If you have sinned, son, do not go on sinning, but pray concerning your former deeds. Flee sin as from the sight of a serpent. For if you approach, it will bite you: its teeth are the teeth of a lion, deadly to the souls of men.[^xv-scripture-sirach17]
+
+**Isaiah 9.** For this people has not returned to him who struck it, and they have not sought the Lord of hosts.
+
+**Isaiah 55.** Seek the Lord while he can be found; call upon him while he is near. Let the ungodly forsake his way, and the unrighteous man his thoughts, and let him return to the Lord, and he will have mercy upon him; and to our God, for he is abundant in pardoning.
+
+**Isaiah 57.** For thus says the high and exalted one, who inhabits eternity and whose name is holy: “I dwell on high and in the holy place, and with the contrite and lowly in spirit, to revive the spirit of the lowly and to revive the heart of the contrite. For I do not contend for ever.” Etc.
+
+**Isaiah 64.** See the chapter.
+
+**Isaiah 66.** But to this man will I look: to him who is humble and broken in spirit, and who trembles with reverence at my word.[^xv-scripture-isaiah]
+
+**Jeremiah 3.** Return, backsliding Israel, says the Lord, and I will not turn my face away from you; for I am holy, says the Lord, and I will not be angry for ever.
+
+**Jeremiah 3.** Turn, you returning children, and I will heal your backslidings.
+
+**Jeremiah 4.** See the chapter.
+
+**Jeremiah 18.** If that nation repents of its evil, against which I have spoken, I also will repent of the evil which I thought to do to it.
+
+**Jeremiah 18.** Thus says the Lord: “Behold, I am forming evil against you and devising a plan against you. Let each one return from his evil way, and set your ways and your pursuits right.”
+
+**Jeremiah 24.** See the chapter.
+
+**Jeremiah 25.** Return, each one, from his evil way and from your most evil thoughts.
+
+**Jeremiah 26.** See the chapter.
+
+**Jeremiah 31.** You chastised me, O Lord, and I was instructed, like an untamed young bull. Turn me, and I shall be turned, because you are the Lord my God. For after you turned me, I repented, and after you showed me, I struck my thigh.
+
+**Jeremiah 36.** Let each one return from his most evil way, and I will be merciful to their iniquity and their sin.[^xv-scripture-jeremiah]
+
+**Joel 2.** But even now, says the Lord: “Turn to me with all your heart, with fasting, weeping, and lamentation; and rend your heart and not your garments, and turn to the Lord your God, because he is gracious, inclined to mercy, longsuffering, and of great goodness.” Etc.
+
+**Ezekiel 3.** Son of man, I have made you a watchman for the house of Israel, and you shall hear a word from my mouth and announce it to them from me. If, when I say to the ungodly man, “You shall surely die,” you do not announce it or speak so that he may turn from his ungodly way and live, that ungodly man shall die in his iniquity; but his blood I will require at your hand. But if you announce it. Etc.
+
+**Ezekiel 9.** And the Lord said to him: “Pass through the midst of the city and through Jerusalem, and mark Taf on the foreheads of the men who groan and grieve because of all the abominations done in its midst.” And to those others he said in my hearing: “Pass through the city after him, and strike. Let not your eye spare, nor have pity. Strike the old man, young man, virgin, infant, and woman unto destruction. But do not approach anyone upon whom Taf is.” Etc.[^xv-scripture-ezekiel9]
+
+**Ezekiel 18.** But if the ungodly man repents of all his sins which he has committed, and keeps all my precepts, and does judgment and righteousness, he shall surely live and shall not die. I will not remember any of his iniquities which he has committed.
+
+**In the Same Place.** When the ungodly man turns away from his ungodliness which he has committed, and does judgment and righteousness, he himself shall make his soul live. For by considering and turning away from all his iniquities which he has committed, he shall surely live and shall not die.[^xv-scripture-ezekiel18]
+
+<!-- source: BNBBAAAAcAAJ, PA141 -->
+
+**In the Same Place.** Turn and repent of all your iniquities, and iniquity shall not be your ruin. Cast away from yourselves all your iniquities in which you have transgressed, and make yourselves a new heart and a new spirit.
+
+**In the Same Place.** I do not desire the death of the dying, says the Lord God. Return and live.
+
+**Ezekiel 33.** As I live, says the Lord God, I do not desire the death of the ungodly man, but that the ungodly man should turn from his way and live. Turn, turn from your most evil ways.
+
+**Zechariah 1.** Return to me, says the Lord of hosts, and I will return to you.
+
+**Hosea 6.** In their affliction they will rise early to seek me. Come, and let us return to the Lord, because he has torn us and will heal us; he has struck us and will cure us.
+
+**Hosea 14.** See the chapter.
+
+**Daniel 9.** See the chapter.
+
+**Malachi 3.** Return to me, and I will return to you.
+
+**Jonah 3.** See the whole chapter.
+
+**Psalm 25.** See Psalm 38, Psalm 51, Psalm 130.[^xv-scripture-prophets-end]
+
+**Matthew 3.** Repent of your former life, for the kingdom of heaven is at hand.
+
+**Matthew 4.** Repent; the kingdom of heaven is at hand.
+
+**Matthew 9.** Those who are well have no need of a physician, but those who are ill.
+
+**In the Same Place.** For I have not come to call the righteous, but sinners to repentance.
+
+**Matthew 11.** See the whole chapter.
+
+**Matthew 18.** See the chapter.
+
+**Luke 13.** See the chapter as far as the account of the woman with the issue of blood.
+
+**Luke 15.** See the whole chapter.[^xv-scripture-gospels-pointers]
+
+**John 3.** But this is the condemnation, that light has come into the world, and men have loved darkness more than light, for their deeds were evil. For everyone who does evil hates the light and does not come to the light, lest his deeds be reproved. But he who does the truth comes to the light, that his deeds may be manifest, that they have been done through God.
+
+**Acts 2.** See the chapter.
+
+**Acts 3.** Therefore repent of your error, and turn, that your sins may be blotted out.
+
+**Acts 5.** God has exalted him with his right hand as Prince and Saviour, to give repentance to Israel and remission of sins.
+
+**Acts 20.** And I taught you publicly and in individual houses, testifying to Jews and Greeks alike concerning repentance toward God and faith toward our Lord Jesus.[^xv-scripture-acts]
+
+**Romans 2.** Or do you despise the riches of his goodness and forbearance and gentleness, not knowing that God's goodness invites you to repentance? But according to your hardness and your heart which knows not how to repent, you are storing up wrath for yourself in the day of wrath.
+
+**2 Corinthians 7.** For sorrow according to God produces repentance unto salvation, not to be repented of; on the contrary, the sorrow of the world brings death.
+
+**1 Peter 3.** But he is patient toward us, not willing that any should perish, but that all should turn to repentance.
+
+**2 Peter 2.** See the chapter.
+
+**2 Peter 3.** But he is patient toward us, not willing that any should perish, but that all should turn to repentance.
+
+**Hebrews 6 and 7.** See the chapter.[^xv-scripture-epistles]
+
+**1 John 1.** If we confess our sins, he is faithful and righteous to forgive us our sins and cleanse us from all iniquity.
+
+**1 John 3.** For if our heart condemns us, God is greater than our heart and knows all things.
+
+**Revelation 3.** Behold, as many as I love I rebuke and chastise. Therefore be zealous and repent. Behold, I stand at the door and knock. If anyone hears my voice and opens the door, I will enter in to him and sup with him. Etc.[^xv-scripture-close]
+
+<!-- source: BNBBAAAAcAAJ, PA141-IA1 -->
+
+## Question I. What is repentance? What does it mean to practise repentance?
+
+*[Marginal note: Read the sayings of the ancients concerning repentance cautiously, for they rarely add the other part, namely faith.]*
+
+### Answer
+
+### Tertullian, Against Marcion, Book 2
+
+*[Marginal note: Whence the name of repentance comes.]*
+
+In its Greek sound, the name of repentance is composed not from confession of an offence, but from a change of mind.[^xv-q1-tertullian-marcion]
+
+### Tertullian, Book on Repentance
+
+*[Marginal note: What exomologesis is.]*
+
+That act which is more commonly expressed and used by a Greek word is exomologesis, by which we confess our offence to the Lord—not indeed as to one who is ignorant, but inasmuch as satisfaction is arranged through confession, repentance is born through confession, and God is appeased through repentance. Therefore exomologesis is a discipline of prostrating and humbling a man, enjoining a manner of life that entices mercy.[^xv-q1-tertullian-repentance]
+
+### Hilary, Psalm 118
+
+*[Marginal note: What true confession of sin and repentance are.]*
+
+For confession of sin is to repent without interruption of time. But repentance for sin is to have ceased from that which you have understood must be repented of.[^xv-q1-hilary118]
+
+### In the Same Author, Psalm 137
+
+*[Marginal note: What confession of sin is, and why it ought to be made.]*
+
+But confession of sin is not like a declaration of things unknown to others, as when a thief questioned about theft, or a murderer about killing, confesses. Nor does God, who searches hearts and reins, need your confession for his knowledge, as though he were ignorant; for it is ready at hand for him to perceive not only what has been thought, but what is yet to be thought. Rather, confession of sin is this: that through recognition of sin you confess that what you have done is sin.[^xv-q1-hilary137]
+
+### In the Same Place
+
+*[Marginal note: Confession of sin is a profession of ceasing.]*
+
+But no one ought thereafter to commit that which he has confessed to be sin. For confession of sin is a profession of ceasing.[^xv-q1-hilary137-again]
+
+### In the Same Author, Psalm 135
+
+*[Marginal note: What confession is.]*
+
+Confession of error is a profession of ceasing. Therefore one must cease from the sin on account of which confession of sin has begun. But he is outside pardon who has recognized sin and does not confess it when recognized. Yet one must always confess—not because one must always sin in order that one may always confess, but because unwearied confession of an old and ancient sin is useful.[^xv-q1-hilary135]
+
+### Lactantius, Book 6, Chapter 13, On True Worship
+
+*[Marginal note: What it means to practise repentance.]*
+
+For God greatly desires that men be cleansed of sins, and therefore commands them to practise repentance. But to practise repentance is nothing other than to profess and affirm that one will sin no further. Therefore those are pardoned who fall into sin ignorantly, unwittingly, and incautiously. He who sins knowingly has no pardon.[^xv-q1-lactantius]
+
+### Chrysostom, Sermon on Repentance
+
+*[Marginal note: How sins should be confessed.]*
+
+But now it is not even necessary to confess in the presence of witnesses. Let the examination of offences be made in thought; let this judgment be made without a witness. Let God alone see you confessing—God who does not reproach you with your sins, but releases sins because of shame.[^xv-q1-chrysostom]
+
+<!-- source: BNBBAAAAcAAJ, PA142 -->
+
+### Jerome, On Daniel
+
+*[Marginal note: What repentance is.]*
+
+Repentance is the second plank after shipwreck, because if anyone has corrupted by sinning the robe of innocence received in baptism, he can restore it by the remedy of repentance.[^xv-q1-jerome]
+
+### Chrysostom, To the People of Antioch, Homily 80
+
+*[Marginal note: Repentance requires amendment of life.]*
+
+For repentance is said to consist not only in ceasing from former evils, but also in pursuing better duties. For it is said: “Turn away from evil and do good.” Nor is it enough for our health merely to have drawn out the arrow; medicines must also be applied to the wound.[^xv-q1-antioch]
+
+### Ambrose, Book 1, Chapter 1, On Repentance
+
+*[Marginal note: Who practises repentance well.]*
+
+No one can practise repentance well except one who has hoped for pardon.[^xv-q1-ambrose]
+
+### Augustine, in the Book of Soliloquies, Chapter 19
+
+*[Marginal note: The etymology of repentance.]*
+
+For one must grieve continually over sin, as the very force of the expression declares. For to repent is to hold to punishment, so that one may always punish in oneself, by taking vengeance, what one has committed by sinning.[^xv-q1-soliloquies]
+
+### Augustine, On Ecclesiastical Dogmas, Chapter 54
+
+*[Marginal note: What true repentance is.]*
+
+True repentance is not to commit things that must be repented of, and to weep over those committed. The satisfaction of repentance is to cut off the causes of sins and not to grant access to their suggestions.[^xv-q1-dogmas]
+
+### Augustine, Book on Romans
+
+*[Marginal note: What the true discipline of human righteousness is.]*
+
+For this at last is the discipline of human righteousness: to love nothing in oneself except what belongs to God, and to hate what is one's own; neither to approve one's own sins nor to blame another for them, but oneself; and not to think it enough that one's own sins displease one, unless they are also thereafter avoided with the most vigilant attention; nor to think one's own powers sufficient to avoid them, unless one is divinely assisted.[^xv-q1-romans]
+
+### Gregory
+
+*[Marginal note: What it means to practise repentance.]*
+
+To practise repentance is both to lament evils committed and not to commit things that must be lamented. For he who deplores some things in such a way that he again commits others still either does not know how to practise repentance or dissembles. For what does it profit if someone weeps over sins of lust and yet pants with the heats of avarice?[^xv-q1-gregory]
+
+### Fulgentius, On Repentance, Letter 7
+
+*[Marginal note: Saving conversion consists in a twofold manner.]*
+
+But saving conversion consists in a twofold manner: if neither repentance forsakes him who hopes, nor hope forsakes him who repents; and through this, if someone renounces his sin with his whole heart and places with his whole heart his hope of remission in God. For sometimes the devil either takes hope away from a penitent man or removes repentance from one who hopes. The one he crushes by loading him down; the other he casts down by lifting him up. Judas, who betrayed Christ, repented of his sin, but lost salvation because he did not hope for pardon.[^xv-q1-fulgentius]
+
+<!-- RESUME: PA142-IA1 top, LocusXV QuestionII. Outline13 andScripture79 labels20 pointers complete;QI complete16 extracts17 margins including introductory warning. Earlier Basil gap unresolved. -->
 
 
 
@@ -12915,3 +13207,40 @@ IIII. That God's grace toward the penitent is always greater than sin. In no sin
 [^xiv-q7-jacob6]: PA138-IA1–PA139. The boast in redemption and the striking comparison of guilt with innocence occur in [On Jacob and the Blessed Life, Book1](https://sophiascriptura.com/fathers/ambrose-iacob/1-1/?hl=5-6); historical Chapter6 is retained. The source's repeated sed quia and all its paradoxical language are translated, not softened. Its quotation of Psalm31:5 (English32:5) reads “impieties of my heart”; this is not silently replaced by the usual biblical wording. Romans2:14–15,3:19–20,5:20 and1John2:1 also underlie the argument.
 [^xiv-q7-pelagius4]: PA139. Historical title retained. Romans7:7 supplies the explicit quotation. The precise independent section of the anti-Pelagian work remains uncollated; no stronger verification is claimed.
 [^xiv-q7-letter200]: PA139. Historical Letter200 retained; its correspondence with modern letter numbering remains unresolved. The final sentence quotes Joel2:32/Romans10:13. This citation is not silently reassigned to Letter196 merely because that letter contains a similar account of the law's usefulness.
+
+[^xv-scripture-opening]: PA139-IA1. Leviticus26:40 and Numbers21:7. The source's excerpt boundaries and explicit etc. are retained. The outline's apparently unqualified “at no time” in VI is preserved alongside IX's explicit restriction to this life, not silently harmonized.
+[^xv-scripture-david]: PA140. The first David passage is 2Samuel24:10. The second is 2Samuel12:13 in modern English numbering, although the source prints 2Reg.12; that historical designation is retained. Ahab's passage is 1Kings21:28–29; the omitted qualification about his lifetime is not supplied to the excerpt.
+[^xv-scripture-manasseh]: PA140. The source prints 2Para.35, but the account of Manasseh's distress and restoration is 2Chronicles33:12–13. Its “repented” translates egit poenitentiam, rather than silently substituting the English Bible's “humbled himself.” The earlier catena entries are 2Chronicles7:13–14 and30:9; the former ends at forgiveness, without the biblical continuation concerning healing the land.
+[^xv-scripture-prayer]: PA140. Historical label 2Para.36 retained. The text belongs to the Prayer of Manasseh, rather than the narrative of modern 2Chronicles36. Its explicit omission marker after the comparison with the sand of the sea is retained. Exact Latin-edition collation remains open.
+[^xv-scripture-judith]: PA140. The expanded Latin form of Judith8 is translated as printed, including the appeal to divine patience, tears, and humble service. It should not be replaced by a shorter English recension. Independent Latin-edition collation remains open; the subsequent Tobit13 wording is likewise retained.
+[^xv-scripture-sirach]: PA140. Ecclesiasticus is Sirach. The final saying is commonly numbered Sirach12:6, not the printed14; the historical label is retained. Other entries preserve the source's wording, including “pardon granted” (data venia), its explicit etc., and its instruction to read more in the same place. Proverbs24:16 and28:13–14 supply the preceding proverbial passages. Exact verse numbering for the Latin Sirach recension remains to be collated.
+
+[^xv-scripture-sirach17]: PA140-IA1. The Latin recension's fuller Sirach17 wording is retained, including the portion of truth and “know righteous deeds.” The next extract is Sirach21:1–2. Its “former deeds” translates ante acta; no sentence absent from Musculus is supplied. Exact Latin-edition collation remains open.
+[^xv-scripture-isaiah]: PA140-IA1. Isaiah9:13;55:6–7;57:15–16;66:2. The source's “with reverence” in the last passage is retained. Isaiah64 is a reference-only entry, not an omitted quotation.
+[^xv-scripture-jeremiah]: PA140-IA1. Jeremiah3:12,22;18:8,11;25:5;31:18–19;36:3. The source reads “holy” (sanctus) in3:12, “returning children” in3:22, “thoughts” in25:5, and “after you turned me” in31:19; these are not silently replaced by the corresponding KJV forms. Chapter labels18 and24 were checked in an enlarged crop against defective OCR. Reference-only entries4,24,26 are retained.
+[^xv-scripture-ezekiel9]: PA140-IA1. Ezekiel9:4–6. The source twice uses Taf, the letter-name, rather than merely “a mark”; that wording and the whole quoted command are retained. The preceding passages are Joel2:12–13 and Ezekiel3:17–19, with their original omission markers.
+[^xv-scripture-ezekiel18]: PA140-IA1. Ezekiel18:21–22 and27–28. The enlarged scan confirms Chapter18; OCR is unreliable here. The statements concerning the sinner's turning and preserving his soul are translated as printed, without theological paraphrase.
+
+[^xv-scripture-prophets-end]: PA141. Ezekiel18:30–32;33:11;Zechariah1:3;Malachi3:7. The Hosea6 extract begins with the clause commonly placed at5:15, then continues6:1; its historical label and repeated healing language are retained. The Psalm25 label and the three additional psalm pointers are printed together as one entry and retained together.
+[^xv-scripture-gospels-pointers]: PA141. Matthew3:2;4:17;9:12–13. The source's “former life” in the first passage is retained. Luke13 contains the woman bent over, whereas the woman with the issue of blood is in Luke8:43–48. The source expressly prints mulieris menstruatae under Luke13; neither the reference nor the description is silently corrected.
+[^xv-scripture-acts]: PA141. John3:19–21;Acts3:19;5:31;20:20–21. The source has “error” inActs3:19, and “through God” (per Deum) inJohn3:21; both are retained. The Acts20 excerpt begins with teaching publicly and ends with faith toward Jesus; it is not expanded to the whole surrounding speech.
+[^xv-scripture-epistles]: PA141. Romans2:4–5 and2Corinthians7:10. The same patience passage is printed twice, first as1Peter3 and then as2Peter3; both occurrences are retained. It is2Peter3:9 in modern numbering. The intervening2Peter2 pointer and the historical Hebrews6and7 pointer are also retained, without replacing7 with a conjectured chapter.
+[^xv-scripture-close]: PA141. 1John1:9;3:20;Revelation3:19–20. The opening “Behold” in the Revelation extract is in the source. Its final etc. stands in place of further text and has not been expanded. The following QuestionI heading is continued onPA141-IA1.
+
+[^xv-q1-tertullian-marcion]: PA141-IA1. The Greek sense concerns metanoia, change of mind; the phrase is located in [Against Marcion, Book2](https://beta.perseus.tufts.edu/urn:cts:latinLit:stoa0275.stoa006.opp-lat1:2/). The source's Latin wording contrasts this with confession of an offence; the Greek word is not supplied in the body where Musculus does not print it. The compiler's introductory warning about the omission of faith is retained as a separate marginal note.
+[^xv-q1-tertullian-repentance]: PA141-IA1. Exomologesis is the Greek term for confession. Satisfaction, appeasement, bodily humiliation, and the manner of life that entices mercy are all translated explicitly; none is replaced by a doctrinal paraphrase. Located at [On Repentance9.2–3](https://www.tertullian.org/latin/de_paenitentia.htm). Musculus stops before the ensuing directions concerning dress and diet; nothing from those unquoted directions is imported.
+[^xv-q1-hilary118]: PA141-IA1. Historical Psalm118 heading retained (Psalm119 in ordinary English numbering). The clause begins Quia vero in print, even though excerpted without its preceding context. Exact subsection remains uncollated.
+[^xv-q1-hilary137]: PA141-IA1. Historical Psalm137 heading retained. “Hearts and reins” is the source's biblical image. The full contrast between giving God information and acknowledging one's own deed as sin is retained. Exact subsection remains uncollated.
+[^xv-q1-hilary137-again]: PA141-IA1. A separate Ibidem extract and marginal note in the source, retained separately despite its repetition of the following extract's opening claim.
+[^xv-q1-hilary135]: PA141-IA1. Historical Psalm135 heading retained. The distinction between repeatedly confessing an old sin and continuing to commit sins in order to confess is preserved. A parallel is located in [Hilary on Psalm135](https://www.sophiascriptura.com/fathers/hilary-tractatus-psalmos/135-1/?hl=3); exact subsection numbering remains uncollated.
+[^xv-q1-lactantius]: PA141-IA1. The print gives Book6 Chapter13. Its categorical final statement is translated without qualification; the compiler's opening caution applies to the collected statements. Located in [Divine Institutes6.13](https://www.newadvent.org/fathers/07016.htm), confirming the printed chapter number.
+[^xv-q1-chrysostom]: PA141-IA1. Historical sermon label retained; exact independent location and attribution remain uncollated. The ending reads propter confusionem, “because of shame,” not “because of confession”; this distinction is retained rather than silently normalizing the text.
+
+[^xv-q1-jerome]: PA142. Historical attribution and work heading retained. The two images—plank after shipwreck and baptismal robe—both occur in Musculus and have not been reduced to one. Exact location in the Daniel commentary remains unverified.
+[^xv-q1-antioch]: PA142. The heading prints Homily80 to the people of Antioch. That historical collection numbering remains unverified, and should not be silently equated with a modern homily number. Psalm33:15 (English34:14) supplies the quoted injunction.
+[^xv-q1-ambrose]: PA142. The source supplies Book1 Chapter1; its single sentence and marginal note are retained as a complete extract. Independent subsection collation remains open.
+[^xv-q1-soliloquies]: PA142. The etymological wordplay is poenitere / poenam tenere, rendered “to repent / to hold to punishment.” It is an author's wordplay, not an endorsed modern linguistic derivation. The historical Soliloquies attribution and Chapter19 require verification; this has not been certified as a passage from Augustine's authentic Soliloquies.
+[^xv-q1-dogmas]: PA142. On Ecclesiastical Dogmas circulates under Augustine's name but is attributed to Gennadius of Marseille. The printed Augustine heading and Chapter54 are retained; the exact subdivision in a critical edition remains uncollated.
+[^xv-q1-romans]: PA142. The print gives no chapter. All components of the discipline are preserved, especially self-accusation, future vigilance, and the necessity of divine aid. Exact independent location remains open.
+[^xv-q1-gregory]: PA142. The print supplies only the author's name. The distinction between lamenting former sins and continuing to commit other sins is retained, along with the contrast between lust and avarice. Exact work and subdivision remain open.
+[^xv-q1-fulgentius]: PA142. The passage is located in the [Letters of Fulgentius](https://la.wikisource.org/wiki/Epistolae_%28Fulgentius_Ruspensis%29). The print reads consistit where the comparison has subsistit; both indicate that saving conversion rests on these two inseparable elements. Historical Letter7 retained; precise modern subdivision remains to be collated. The Judas example is preserved in full.

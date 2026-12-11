@@ -1,7 +1,7 @@
 {
-  "master_sha256": "fa5b88c214b240d7f546c699275c7771afa6ea5ced9cd14bd7e46c699526e5bd",
-  "word_count_including_notes_and_anchors": 230936,
-  "footnote_definitions": 1226,
+  "master_sha256": "ec27abf08b930aca32341d0e8e8c8d4ed78b1d1e10518a540285be8fe0238f3a",
+  "word_count_including_notes_and_anchors": 235762,
+  "footnote_definitions": 1258,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA139-IA1 top, LocusXV outline continuation after itemIIII; catchword Sanctorum. LocusXIV complete; earlier Basil gap unresolved."
+    "PA142-IA1 top, LocusXV QuestionII. Outline13 andScripture79 labels20 pointers complete;QI complete16 extracts17 margins including introductory warning. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
