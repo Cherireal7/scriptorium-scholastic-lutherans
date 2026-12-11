@@ -12499,7 +12499,95 @@ Let God himself, who created it, teach me the mystery of heaven, not man, who ha
 
 We ought not to withdraw from divine authority if we wish to reach the place toward which we are striving.[^xvi-q1-rebuke1]
 
-<!-- RESUME: PA163-IA1 top, LocusXVI QuestionI Cyril next. QI first16 extracts16 margins;Cyprian cross-page continuation complete. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA163-IA1 -->
+
+### Cyril, To the Queens on the Right Faith
+
+*[Marginal note: In nothing must one depart from the prescription of the Scriptures.]*
+
+It is necessary for us to follow the divine writings and in nothing to depart from their prescription.[^xvi-q1-cyril-queens]
+
+### Augustine, The City of God, Book 18, Chapter 40
+
+*[Marginal note: Why an unassailable authority of truth must be attributed to the sacred histories, but not likewise to other writings.]*
+
+For whom do we better believe when he recounts past things than him who also foretold future things which we now see present? For the disagreement of historians among themselves itself affords us grounds for believing rather those who do not contradict the divine history which we hold. But others, when they read very learned men, none of whose authority seems contemptible, disagreeing among themselves about events very remote from the memory of our age, cannot discover whom they ought rather to believe. But we, supported by divine authority in the history of our religion, do not doubt that whatever opposes it is utterly false, however other matters in secular writings may stand, which, whether true or false, contribute nothing toward our living rightly and happily.[^xvi-q1-city18]
+
+### Justin, Book on the Trinity
+
+*[Marginal note: Divine matters must not be examined by human reasonings.]*
+
+For among the Church's children divine matters ought not to be examined by human reasonings, but discourse ought to be conducted according to spiritual teaching.[^xvi-q1-justin]
+
+## Question II. Should the Reason for God's Works Be Demanded and Sought Out? Should Things Not Revealed in the Word Be Investigated with Curiosity? Is It Better to Be Ignorant of Certain Things Than to Err by Seeking Them?
+
+### Answer
+
+### Tertullian, From the Book on the Resurrection, Folio 48
+
+*[Marginal note: It is permissible to understand God's matters also by common perceptions, but to what extent.]*
+
+It is indeed possible also to understand God's matters by common perceptions, but as testimony to the truth, not as assistance to falsehood; provided that this is according to the divine ordinance, not against the divine ordinance.[^xvi-q2-resurrection]
+
+### Tertullian, Against Heretics
+
+No divine utterance is so loose and diffuse that only its words are defended and the meaning of the words is not established.[^xvi-q2-utterance]
+
+### In the Same Place
+
+*[Marginal note: It is better to be ignorant in Scripture than to investigate it with curiosity. To know nothing is to know all things.]*
+
+It is better to be ignorant, lest you know what you ought not. “Faith,” he says, “has saved you,” not exercise in the Scriptures. Faith is placed within a rule; it has a law, and salvation from observance of the law. But exercise consists in curiosity, having its glory from the pursuit of expertise. Let curiosity yield to faith; let glory yield to salvation. Certainly, let them either not clamour, or let them be quiet against the rule:
+
+To know nothing is to know all things.[^xvi-q2-ignorance]
+
+### Tertullian, Book on Repentance
+
+But we, according to our limited capacity, insist upon one thing: that what God commands is good and
+
+<!-- source: BNBBAAAAcAAJ, PA164 -->
+
+best. I consider it audacity to dispute concerning the goodness of a divine command. For we ought to obey not because it is good, but because God has commanded it. In rendering obedience, the majesty of divine power takes precedence. The authority of him who commands takes precedence over the benefit of him who serves.[^xvi-q2-tertullian-repentance]
+
+*[Marginal note: One must not dispute concerning divine precepts.]*
+
+### Origen, On Leviticus, Homily 5
+
+*[Marginal note: What is not expressed in Holy Scripture must be committed to the fire.]*
+
+But if anything remains which divine Scripture does not determine, no other, third scripture ought to be received as an authority for knowledge, because this is called the third day. But let us commit what remains to the fire, that is, reserve it for God. For God did not will us to know all things in the present life, especially since the apostle also says this: “For we know in part, and we prophesy in part.”[^xvi-q2-origen5]
+
+### Hilary, On the Trinity, Book 3
+
+*[Marginal note: All the world's works bear witness that it is not permissible to doubt concerning God's matters.]*
+
+And indeed all the world's works besides could stand as testimony for us, lest we believe it permissible to doubt concerning God's matters and powers. But our unbelief rushes against truth itself, and violently we burst forth to overthrow God's power. If it were permitted, we would raise both our bodies and hands to heaven; we would throw the sun, the other stars, and the courses of the year out of their bounds; we would mingle the ocean's ebb and flow; we would also restrain the streams of springs and curb the natures of rivers. We would shake the foundations of the earth and rage against these works of God with utter parricide. But it is well that the nature of our bodies confines us within this necessity of restraint. Surely we deceive ourselves as to what we would do if it were permitted! For because we cannot, with the profane audacity of our will we tear at the nature of truth and prepare war against God's sayings.[^xvi-q2-hilary3]
+
+### Hilary, On the Trinity, Book 1
+
+*[Marginal note: There is no comparison of earthly things to God.]*
+
+There is no comparison of earthly things to God; but the weakness of our understanding compelled us to seek certain forms from lower things as indications of higher things, so that, admonished by familiarity with accustomed things, we might be taught, from awareness of our own perception, to form a conception of unfamiliar perception. Therefore every comparison should be regarded as useful to man rather than suitable to God, because it indicates understanding rather than fulfils it.[^xvi-q2-hilary1]
+
+### Chrysostom, On Romans, Chapter 1
+
+*[Marginal note: One must not demand a reason for God's deeds.]*
+
+Let us never demand from God a reason for his deeds, even if very many things that have been done disturb us. For it belongs to the Lord alone to command, but to servants to obey.[^xvi-q2-romans1]
+
+### In the Same Place
+
+*[Marginal note: It is peculiar to faith to embrace God's Word.]*
+
+For this is, as it were, peculiar to faith: even if we have not known the manner of the divine ordering, nevertheless to embrace the word of his providence.[^xvi-q2-romans1-again]
+
+### Ambrose, On Paradise, Chapter 2
+
+*[Marginal note: How Holy Scripture is to be read.]*
+
+In the divine Scriptures let us not readily censure anything which we cannot understand. For there are very many things which must not be measured by our own ability, but must be judged from the loftiness of the ordering and of the Word.[^xvi-q2-paradise2]
+
+<!-- RESUME: PA164-IA1 top, LocusXVI QuestionII Ambrose next. QII first10extracts9margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -15237,3 +15325,29 @@ We ought not to withdraw from divine authority if we wish to reach the place tow
 [^xvi-q1-ambrose31]: PA163. Historical Book 5, Letter 31 retained. The complete short extract has been checked against the enlarged scan; modern letter numbering and independent textual collation remain open.
 
 [^xvi-q1-rebuke1]: PA163. Historical Chapter 1 retained. The bottom Cyril. is a catchword for the following author's heading, not an omitted extract on this page. Exact independent paragraph collation remains open.
+
+[^xvi-q1-cyril-queens]: PA163-IA1. Historical title To the Queens on the Right Faith retained. Full short extract and marginal note checked against the enlarged scan; exact independent section identification remains open.
+
+[^xvi-q1-city18]: PA163-IA1. The heading reads Book 18, Chapter 40; the raw OCR misreads 18 as 13. The full paragraph, including the distinction between religious history and other secular matters, is retained. Independent comparison with Augustine's chapter remains open; the printed chapter label has not been silently changed.
+
+[^xvi-q1-justin]: PA163-IA1. The source gives Justin, De Trinitate, without a book number. This historical attribution is not a certification that the passage is by Justin Martyr; exact work identification and authorship remain unresolved.
+
+[^xvi-q2-resurrection]: PA163-IA1. The enlarged print reads fol. 48, not the OCR's 45. This is an edition-specific folio reference, not a chapter number. The limiting clause concerning the divine ordinance is retained. Exact independent location remains open.
+
+[^xvi-q2-utterance]: PA163-IA1. There is no marginal note for this extract. The historical title Against Heretics is retained; exact independent chapter identification remains open.
+
+[^xvi-q2-ignorance]: PA163-IA1. The argument corresponds to Tertullian, Prescription against Heretics 14; comparison: https://www.newadvent.org/fathers/0311.htm. Musculus's punctuation attaches adversus regulam, “against the rule,” to the preceding sentence and sets Nihil scire, omnia scire est on a separate line. The comparison joins the qualification to the maxim: knowing nothing against the rule is knowing everything. The body's wording and separate maxim follow Musculus's arrangement, while this note discloses the consequential difference. The separate marginal maxim likewise omits the qualification. “Faith has saved you” recalls the Gospel formula (for example Luke 7:50); it is not silently enlarged into an exact verse quotation.
+
+[^xvi-q2-tertullian-repentance]: PA163-IA1–PA164. Latin parallel located in Tertullian, De paenitentia: https://tertullian.org/latin/de_paenitentia.htm. The entire opening, which begins on the preceding page, is retained. The scan reads utilitas servientis, “the benefit of him who serves,” not vilitas. The marginal note stands beside the continued paragraph on PA164.
+
+[^xvi-q2-origen5]: PA164. The heading reads Homily 5. The unusual “third scripture” and “third day” are both printed and retained; they belong to the sacrificial-food interpretation, rather than a newly supplied reference to a third biblical canon. Compare Leviticus 7:16–17 and 1 Corinthians 13:9. Exact independent homily collation remains open; no explanatory text has been inserted into the extract itself.
+
+[^xvi-q2-hilary3]: PA164. All physical examples and the final contrast between physical inability and verbal attack are retained. Parricidio is rendered literally as “parricide,” preserving the extreme figure rather than reducing it to ordinary damage. The source's question about what we would do is represented as a rhetorical exclamation; no proposition has been omitted. Exact independent paragraph collation remains open.
+
+[^xvi-q2-hilary1]: PA164. Latin parallel located in Hilary, De Trinitate 1.19: https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/1. Musculus prints coegit and edoceremur where the comparison excerpt has cogit and educeremur; the translation follows the scan. The caution that analogies indicate rather than exhaust understanding is retained. Complete variant collation remains open.
+
+[^xvi-q2-romans1]: PA164. Historical Chapter 1 label retained. Complete short extract and marginal note compared against the scan; exact independent homily location remains open.
+
+[^xvi-q2-romans1-again]: PA164. Printed providentiae tamen illius sermonem is represented by “the word of his providence.” The source's unusual construction is retained without silently replacing it with a presumed alternative. Exact independent Latin comparison remains open.
+
+[^xvi-q2-paradise2]: PA164. Historical Chapter 2 retained. The final Ambros. at the foot is the catchword for the following heading, not additional body text. Exact independent paragraph collation remains open.

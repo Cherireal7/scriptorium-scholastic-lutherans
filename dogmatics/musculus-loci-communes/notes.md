@@ -80,3 +80,7 @@ T202: XVI Scripture33labels/12reference-only pointers. ResumeRomans1 PA161-IA1bo
 T203: XVI Scripture43/12complete;QI8/8. ResumePA163. SeeP273;Irenaeus and Hilary readings need independent collation.
 
 T204: Cyprian continuation completed;QI16/16. ResumePA163-IA1 Cyril. SeeP274.
+
+T205: XVI QI19/19complete;QII3/2. ResumeTertullianRepentance PA163-IA1bottom. SeeP275.
+
+T206: XVI QII10/9. ResumePA164-IA1 Ambrose. SeeP276.
