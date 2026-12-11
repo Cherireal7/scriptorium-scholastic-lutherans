@@ -10859,7 +10859,181 @@ To practise repentance is both to lament evils committed and not to commit thing
 
 But saving conversion consists in a twofold manner: if neither repentance forsakes him who hopes, nor hope forsakes him who repents; and through this, if someone renounces his sin with his whole heart and places with his whole heart his hope of remission in God. For sometimes the devil either takes hope away from a penitent man or removes repentance from one who hopes. The one he crushes by loading him down; the other he casts down by lifting him up. Judas, who betrayed Christ, repented of his sin, but lost salvation because he did not hope for pardon.[^xv-q1-fulgentius]
 
-<!-- RESUME: PA142-IA1 top, LocusXV QuestionII. Outline13 andScripture79 labels20 pointers complete;QI complete16 extracts17 margins including introductory warning. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA142-IA1 -->
+
+## Question II. Does God await the conversion of the ungodly with his ineffable gentleness? Does he grant an interval and time for repentance? Does he call the wicked to repentance in various ways?
+
+### Answer
+
+### Tertullian, Book on Repentance
+
+*[Marginal note: God commands, exhorts, and invites us to repent, and promises pardon with an oath.]*
+
+Is it good to repent, or not? Why do you turn the matter over? God commands it. But indeed he not only commands, but also exhorts. He invites by a reward—salvation—even swearing when he says, “As I live.” He desires to be believed. O blessed are we, for whose sake God swears! O most wretched are we, if we do not believe the Lord even when he swears! Therefore what God so earnestly commends, what he even attests by an oath after the manner of men, we certainly ought both to undertake and to observe with the utmost seriousness, so that, remaining in the assurance of divine grace, we may accordingly persevere also in its fruit and benefit. For this is what I say: repentance, which, shown and enjoined upon us through God's grace, recalls us into favour with the Lord, ought, once known and undertaken, never thereafter to be annulled by repetition of the offence.[^xv-q2-tertullian]
+
+### Hilary, Psalm 2
+
+*[Marginal note: God calls us to repentance by his gentleness.]*
+
+Kindness follows terror, and for those to whom punishment for their crime is already due, the blessed confession of a conscience of repentance still prevails. For God does not immediately destroy in his wrath, but speaks, and, punishment being still withheld, only troubles them in indignation.[^xv-q2-hilary2]
+
+### In the Same Place
+
+*[Marginal note: God moderates the manner both of his anger and of his speaking.]*
+
+Speaking in anger and troubling in indignation, he moderates the manner both of his anger and of his speaking. For he neither conceals his wrath when his power has been displayed, nor departs from his goodness when terror has been sent before, so that fear of him whose power had been demonstrated might call us to godliness.[^xv-q2-hilary2-again]
+
+### Cyprian, Sermon on the Washing of Feet
+
+*[Marginal note: God awaits men's repentance with his gentleness.]*
+
+Now God does not immediately avenge contempt of himself, nor does the wrath of the Judge run through each individual offence; nor has he blocked the mouths and manifold channels of the fountain of his mercy. Rather, he meets those who flee and compels the despairing to enter, showing them the way of repentance, than which none broader is found, and grants returns, so that the sacraments which have been wronged may again benefit them. If repentance did not underlie these, they could in no way thereafter experience their effect.[^xv-q2-feet]
+
+### In the Same Place
+
+*[Marginal note: God's gentleness toward sinners.]*
+
+Most merciful Master, how often have I transgressed the rules of your teaching? How often, holy Lord, have I despised your decrees? And when you said to me, “Return,” I did not return; when you threatened, I did not fear; when you were good and gentle, I was provocative. Beyond seventy times seven I have sinned against heaven and before you. Who will wash away so much filth? Who will scrape away the accumulated dung? Whatever Peter may say, it is necessary that you yourself wash us. For we cannot wash ourselves, but in everything we do we need the washing of your pardon.[^xv-q2-feet-again]
+
+<!-- source: BNBBAAAAcAAJ, PA143 -->
+
+### Chrysostom, On 2 Timothy, Chapter 1, Homily 3
+
+*[Marginal note: The greatness of God's patience in giving room and an interval for repentance.]*
+
+If God exacted from us each day the penalties for the things in which we have sinned, the human race would long ago have been swept away; we would scarcely have been permitted to live even a few years. For no day at all passes free from our crimes, but every day we offend in innumerable ways, so that none of us would have reached his twentieth year unless there were immense patience and the greatest kindness, giving us an interval for repentance so that we may be able to wash away our sins. Therefore let each one enter the chamber of his conscience and look down upon everything he has done; and, examining his whole life, he will perceive that he deserves innumerable penalties and punishments.[^xv-q2-timothy]
+
+### Chrysostom, To the People of Antioch, Homily 3
+
+*[Marginal note: God calls us to repentance by his gentleness.]*
+
+For God is accustomed to do this: when we have sinned, he does not immediately rush upon our sins, but relents, giving us an appointed time for repentance so that we may be corrected and changed. But if we have despised this [the printed construction is defective], then afterwards we shall certainly be caught where we do not expect it. This happens so that, when we have sinned and have not been punished, we may not be confident unless we have been changed, knowing that we shall certainly fall where we do not expect it. Therefore, if you have sinned and have not been punished, do not despise this, beloved, but fear the more on this very account, knowing that it is easy for God, whenever he wishes, to repay in turn. For he has not punished you for this reason: that you may receive time for repentance.[^xv-q2-antioch3]
+
+### In the Same Work, Homily 80
+
+*[Marginal note: To sin is not so great an evil as to remain in sins.]*
+
+For to sin is not so great an evil as to remain in sins. Therefore God, going before us, confers benefits upon us, and again makes transgressors worthy of pardon, and does not immediately inflict penalties, so that by all means he may draw us to repentance.[^xv-q2-antioch80]
+
+### Ambrose, Book 1, Chapter 4, On Repentance
+
+*[Marginal note: The fruit of God's indignation.]*
+
+God's indignation is not the execution of vengeance, but rather the working of absolution. For thus he said: “If you turn and groan, you shall be saved.” He awaits our groans, but temporal ones, so that he may remit perpetual ones. He awaits our tears so that he may pour out his lovingkindness. But because we incur offence through our sins, he is indignant so that we may be humbled. We are humbled so that we may be worthy rather of compassion than of punishment.[^xv-q2-ambrose4]
+
+### Augustine, Book on the Christian Life, Chapter 2
+
+*[Marginal note: If God were not so patient, the human race would long ago have ceased. Yet he does not pardon sins, but defers them.]*
+
+For if he were not so patient, the stock of the human race would long ago have failed. Nor would we have righteous men made from sinners if God wished immediately to punish those who sin. For we know and have read of some who formerly, deceived either by the blindness of ignorance, or by the cause of unbelief, or by the vanity of youth, were held subject to manifold and varied kinds of sins; and who afterwards, through the clemency and patience of God who sustained them, turned from error and did still greater works of righteousness than the sins they had committed before. For God does not pardon sins, but defers them. Nor does he deliver the persevering sinner from death; rather, he patiently waits so that, even late, he may turn and live.[^xv-q2-christian-life]
+
+<!-- source: BNBBAAAAcAAJ, PA143-IA1 -->
+
+### In the Same Place
+
+*[Marginal note: Why God delays and does not immediately punish those who sin.]*
+
+Thus the blessed apostle Peter says: “The Lord does not delay his promise, but patiently waits, or acts, for our sake, not willing that any should perish, but that all should turn to repentance.” For he, being kind, loving, and merciful, does not strike you immediately for this reason: that you may recognize how great is his lovingkindness toward your salvation, how great his mercy, who prefers to await you, a sinner and ungodly man, and to save you when converted, rather than to punish you while sinning. Thus the Lord himself speaks through the prophet and expresses, through the kindness of his own voice, how much mercy and lovingkindness he wishes to bestow upon man, saying: “And if the unrighteous man turns from all his iniquities which he has committed, and keeps my commandments, and does judgment and righteousness in the earth, and mercy, he shall live, he shall live, and shall not die.”[^xv-q2-life-again]
+
+### In the Same Place
+
+*[Marginal note: God loves us more than we ourselves do, because he wishes rather to save us by his lovingkindness than that we should perish by our own sin.]*
+
+Therefore learn from this how God loves you, whom he has preferred to live rather than to perish. And you scorn and despise him who loves you more than you yourself do, who wills you to live when you desire to die. “I do not desire,” says the Lord, “the death of sinners, but that they should turn and live.” Therefore you have wished to die by sinning; he wishes you to live by turning. O fool, O irreverent and ungrateful man, who do not agree even in this with God, who wishes to have mercy upon you, who wishes rather to save you by his lovingkindness than that you should perish by your sin.[^xv-q2-life-love]
+
+### In the Same Work, Chapter 3
+
+*[Marginal note: Let no one abuse God's gentleness to sin.]*
+
+Therefore let no one flatter himself on this account; let no one be deceived by a foolish and empty supposition; let no one therefore offend securely and freely because God's wrath and judgment do not immediately come upon sinners, so as to think from this that he has sinned with impunity because he is not punished immediately. Rather, let him recognize that God defers this instead of overlooking it, and that God's wrath, though late, will come upon sinners suddenly and unexpectedly. As it is written: “Do not say, ‘I have sinned, and what sorrowful thing has happened to me?’ For the Most High is a patient requiter. Do not delay turning to the Lord, nor defer it from day to day, for his wrath will come suddenly.”[^xv-q2-life3]
+
+### Augustine, Questions on the Old and New Testaments, Question 102
+
+*[Marginal note: God overlooks men's sins for the sake of repentance.]*
+
+Finally, it was preached to the Ninevites that after three days their city would be overthrown. Why after three days, except that either they might repent and the sentence be removed, or, remaining in that condition, might perish more justly? This is what he said through the prophet: “I do not desire the death of the dying, but only that he should return and live.” Thus it came about that the Ninevites, who were about to die because of their sins, were pardoned when repentance followed. For what purpose do we find the ark built under Noah over a hundred years, except that, seeing and hearing what threatened, they might amend themselves? For God wishes no one to perish. Hence it is that we read in Solomon: “For,” he says, “the Most High is merciful to the penitent.” And again: “You have mercy on all because you can do all things, and you overlook men's sins for the sake of repentance.” In this sense the Lord also, grieving over the unbelief of the Jews, says: “Jerusalem, Jerusalem, who kill the prophets and stone those sent to you, how often have I wished to gather your children,
+
+<!-- source: BNBBAAAAcAAJ, PA144 -->
+
+as a hen gathers her chicks under her wings, and you were unwilling.”[^xv-q2-questions102]
+
+### In the Same Place
+
+*[Marginal note: Why God is found more merciful in the New Testament.]*
+
+Therefore throughout the whole law the Lord always exhorts sinners to turn to him, unwilling that his work should be subject to destruction, since there was no other purpose of the law than that men should be turned from error to truth; yet in such a way that the author of the law appears more merciful in the New Testament. For at the time when he deigned to reveal the mystery of the Son, our Lord, he wished to be more generous and abundant in mercy, so that there should be more grace when the Son preached than there had been when the servants preached.[^xv-q2-questions102-again]
+
+### Fulgentius, On Repentance, Letter 7
+
+*[Marginal note: God calls us to repentance by scourges.]*
+
+Therefore God's kindness leads us to repentance. For this reason he afflicts us with tribulations, chastises us with infirmities, and instructs us with distresses, so that we who have sinned in bodily health may learn in infirmity to abstain from sins; that we who have despised God's mercy in gladness, chastised by the scourge of sorrow, may fear his righteousness. Thus it comes about that we who have brought infirmity upon ourselves by abusing health may recover the benefits of health through infirmity; and we who through gladness have fallen into tribulations may return through tribulations to gladness.[^xv-q2-fulgentius]
+
+## Question III. Must one always repent of sins? Is continual repentance necessary even for the holiest?
+
+### Answer
+
+### Hilary, Psalm 137
+
+*[Marginal note: The righteous man passes no day without fear.]*
+
+No righteous man passes a day without fear, nor does faith, always anxious concerning itself, admit the leisure of a secure time. It knows that every day is full of snares for it, the devil and his angels always stirring up destruction against it. It knows that that day will be hidden and unexpected, and sudden in the manner of a thief by night.[^xv-q3-hilary]
+
+### Cyprian, Sermon on the Washing of Feet
+
+*[Marginal note: The washing of repentance was instituted for daily transgressions.]*
+
+We have said above that those once washed in baptism have no further need of that same washing. But this washing of repentance was instituted for daily transgressions; and continual re-examination, extending to the last things, ought to search all works and individual thoughts, and to correct and wash the affections which run through vices, carrying the wandering and unstable soul through vanities; nor ought it to leave anything in life undiscussed which has not been expiated by groans and sighs.[^xv-q3-feet]
+
+### Lactantius, Book 6, Chapter 24, On True Worship
+
+*[Marginal note: In great human frailty, repentance is a harbour of salvation.]*
+
+No one can be so prudent, so circumspect, that he does not sometimes slip. Therefore God, knowing our weakness, in his lovingkindness has opened a harbour of salvation for man, so that the medicine of repentance might come to the aid of this necessity to which our frailty is subject. Therefore whoever has strayed should retrace his steps and as soon as possible recover and reform himself.[^xv-q3-lactantius]
+
+<!-- source: BNBBAAAAcAAJ, PA144-IA1 -->
+
+### Eusebius, Tripartite History, Book 9, Chapter 35
+
+*[Marginal note: The penitent obtain pardon. The impenitent acquire a greater burden.]*
+
+For it is recognized that not to sin at all is divine and beyond human nature. But God commands that pardon be given to those who sin and practise repentance. Those, however, who shrink from confessing seek a greater burden of sins.[^xv-q3-tripartite]
+
+### Jerome, To Furia, on Preserving Widowhood
+
+*[Marginal note: In Christians, beginnings are not sought, but the end.]*
+
+In Christians, beginnings are not sought, but the end. Paul began badly, but finished well. Judas's beginnings are praised, but his end is condemned for betrayal. Read Ezekiel: “The righteousness of the righteous man will not deliver him on whatever day he sins. And the ungodliness of the ungodly man will not harm him on whatever day he turns from his ungodliness.” This is Jacob's ladder, by which angels ascend and descend, upon which the Lord leans, stretching out his hand to the weary and sustaining the tired steps of those ascending by the contemplation of himself. But just as he does not so much desire the death of the sinner as that he should turn and live, so he hates the lukewarm, who quickly make him nauseated. He to whom more is forgiven loves more. That harlot in the Gospel, baptized in her tears and wiping the Lord's feet with the hair by which she had formerly deceived many, was saved.[^xv-q3-furia]
+
+### Ambrose, On the Song of Songs, Sermon 58
+
+*[Marginal note: No one in this life will be able to cut away everything superfluous from himself; and he errs who thinks that vices are dead, rather than suppressed.]*
+
+For who has so perfectly cut away everything superfluous from himself that he thinks he has nothing worthy of pruning? Believe me: things pruned sprout again, things driven away return, things extinguished are rekindled, and things lulled to sleep are awakened again. Therefore it is little to have pruned once: one must prune often, indeed, if it could be done, always, because you always find something that ought to be pruned, if you do not pretend otherwise. However much you have advanced while remaining in this body, you err if you think that vices are dead rather than suppressed. Whether you wish it or not, the Jebusite dwells within your borders; he can be subjugated, but not exterminated. “I know,” he says, “that good does not dwell in me.” It is little unless he also confesses that evil is present. He says: “I do not do what I wish, but what I hate, that I do. But if I do what I hate, it is no longer I who work it, but sin which dwells in me.” Therefore either, if you dare, set yourself above the apostle—for this is his own voice—or confess with him that you too are not free from vices.[^xv-q3-song58]
+
+### Ambrose, Book 1 of Letters, Letter 3
+
+*[Marginal note: Repentance is difficult in this life.]*
+
+To sin in nothing belongs to God alone; to amend and correct an error and to repent of sin belongs to wisdom. Yet this is difficult in this life of men. For what is so rare as to find a man who reproves himself and condemns his own deed?[^xv-q3-letter3]
+
+### In the Same Author, Book 9, Letter 76
+
+*[Marginal note: Repentance is not without grace, nor grace without repentance.]*
+
+Where punishment is prescribed, there ought to be repentance for sins; where remission is bestowed, there is grace. Repentance precedes, grace follows. Therefore neither repentance without grace, nor grace without repentance; for repentance ought first to condemn sin so that grace may abolish it.[^xv-q3-letter76]
+
+### Ambrose, Book 1, Chapter 2, On Repentance
+
+*[Marginal note: How repentance should be practised.]*
+
+For repentance should be practised not only diligently, but also promptly, lest perhaps that householder in the Gospel, who planted a fig tree
+
+<!-- source: BNBBAAAAcAAJ, PA145 -->
+
+in his vineyard, should come and, seeking fruit on it, if he finds none, say to the keeper of the vineyard: “Cut it down; for why should it occupy the ground?”[^xv-q3-repentance2]
+
+<!-- RESUME: PA145 upper, LocusXV QuestionIII Ambrose On the Intercession of David. QIII first9 extracts9 margins translated. Earlier Basil gap unresolved. -->
 
 
 
@@ -13244,3 +13418,32 @@ But saving conversion consists in a twofold manner: if neither repentance forsak
 [^xv-q1-romans]: PA142. The print gives no chapter. All components of the discipline are preserved, especially self-accusation, future vigilance, and the necessity of divine aid. Exact independent location remains open.
 [^xv-q1-gregory]: PA142. The print supplies only the author's name. The distinction between lamenting former sins and continuing to commit other sins is retained, along with the contrast between lust and avarice. Exact work and subdivision remain open.
 [^xv-q1-fulgentius]: PA142. The passage is located in the [Letters of Fulgentius](https://la.wikisource.org/wiki/Epistolae_%28Fulgentius_Ruspensis%29). The print reads consistit where the comparison has subsistit; both indicate that saving conversion rests on these two inseparable elements. Historical Letter7 retained; precise modern subdivision remains to be collated. The Judas example is preserved in full.
+
+[^xv-q2-tertullian]: PA142-IA1. This passage is in [On Repentance4](https://tertullian.org/latin/de_paenitentia.htm). The divine oath alludes to Ezekiel33:11. The source's assurance, grace, and warning against repetition of sin are all retained; “annulled” renders resignari.
+[^xv-q2-hilary2]: PA142-IA1. The difficult construction poenitentiae conscientiae beata confessio is retained closely as “the blessed confession of a conscience of repentance.” No additional penitential act has been supplied. The passage expounds Psalm2:5; exact independent subsection remains uncollated.
+[^xv-q2-hilary2-again]: PA142-IA1. A separate Ibidem extract, not merged with the preceding passage. The text balances the display of power and the preservation of goodness. Exact independent subsection remains uncollated.
+[^xv-q2-feet]: PA142-IA1. The historical Cyprian heading is retained. This sermon circulated as Cyprian's but is associated with Arnold of Bonneval; attribution should not be treated as securely Cyprianic. The source prints reversus dat, rendered “grants returns,” and affectum at the end, rendered “effect” in context; those readings still require independent Latin collation. The unusually broad way of repentance and the sacraments “wronged” (iniuriata) are not paraphrased away.
+[^xv-q2-feet-again]: PA142-IA1. The same attribution caution applies. The source's graphic images of filth and dung are retained, as are its allusions to Matthew18:22, Luke15:18, and John13:8. The claim that we cannot wash ourselves is translated without qualification. Exact independent subdivision remains open.
+
+[^xv-q2-timothy]: PA143. The source supplies 2Timothy Chapter1 Homily3. The twentieth year and the full examination-of-conscience conclusion are retained. Exact independent homily collation remains open.
+[^xv-q2-antioch3]: PA143. Musculus prints Si vero quod contempserimus, a defective construction; the sense of despising the granted respite is indicated without claiming to restore its missing or corrupt Latin. All ensuing warnings and repeated explanations are preserved. Historical homily numbering remains unverified.
+[^xv-q2-antioch80]: PA143. A separate extract and marginal note, retained despite its repetition of the question's principal argument. The print has praeveniens and dignos efficit; God's preceding action and the making worthy of pardon are translated explicitly. Exact collection numbering remains unverified.
+[^xv-q2-ambrose4]: PA143. Historical Book1 Chapter4 retained. The quotation alludes to Isaiah30:15 in a Latin form using groaning; the KJV's wording is not substituted for the source's argument about temporal and perpetual groans. Independent subsection collation remains open.
+[^xv-q2-christian-life]: PA143. Historical Augustine heading retained; the [University of Glasgow catalogue](https://www.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/a123/) classifies De vita Christiana as pseudo-Augustinian and reports uncertain attributions to Pelagius or Fastidius. Its categorical non donat peccata, sed differt occurs in both text and margin and is preserved in both, without silently adding “yet” to qualify the body sentence. The closing contrast specifies the sinner who perseveres in sin. Exact independent edition and subsection remain open.
+
+[^xv-q2-life-again]: PA143-IA1. The source's paraphrase of 2Peter3:9 includes vel agit, “or acts”; it is retained rather than removed as redundant. The Ezekiel18:21 paraphrase includes “in the earth, and mercy” and repeats “he shall live”; all are preserved. The attribution caution for On the Christian Life remains applicable.
+[^xv-q2-life-love]: PA143-IA1. A separate extract with a separate marginal note. Its direct address, repeated contrast between God's will and the sinner's will, and emphatic rebuke are retained in full.
+[^xv-q2-life3]: PA143-IA1. Historical Chapter3 retained. The warning draws on Sirach5:4,7 in the Latin tradition; its description of the Most High as a “patient requiter” is retained. Exact independent Latin collation remains open.
+[^xv-q2-questions102]: PA143-IA1–PA144. Historical Augustine attribution retained; Questions on the Old and New Testaments is associated with Ambrosiaster. The source explicitly has three days for Nineveh, reflecting the Greek Jonah3:4 tradition rather than the Hebrew/KJV forty days. It also explicitly gives a hundred years for building the ark; this is a historical claim in the extract, not a duration stated in Genesis. Neither is silently corrected. Other quotations include Ezekiel18:32, Sirach12:6, Wisdom11:23, and Matthew23:37. Exact independent subdivision remains uncollated.
+[^xv-q2-questions102-again]: PA144. A separate Ibidem extract. Sacramentum is rendered “mystery” here in the description of the revealed Son. The comparison between the Son's preaching and that of the servants is retained without abridgment.
+[^xv-q2-fulgentius]: PA144. Historical Letter7 retained. Romans2:4 underlies the opening statement. The two reversals—health through infirmity and gladness through tribulation—are both preserved. Exact independent subdivision remains open.
+[^xv-q3-hilary]: PA144. Historical Psalm137 retained. The text's anxious faith and approaching hidden day are preserved without softening; the thief-by-night image recalls 1Thessalonians5:2. Exact subsection remains uncollated.
+[^xv-q3-feet]: PA144. The attribution caution concerning the pseudo-Cyprianic Sermon on the Washing of Feet applies here too. The source distinguishes a once-received baptism from daily repentance; “expiated” renders expiatum and is not replaced by a doctrinal paraphrase. The dense closing construction is translated in full.
+[^xv-q3-lactantius]: PA144. The source labels Divine Institutes6.24, the chapter on repentance. The harbour and medicine images are both preserved. Exact sentence-level independent collation remains pending.
+
+[^xv-q3-tripartite]: PA144-IA1. Historical Eusebius heading retained; the Latin Tripartite History is a compilation associated with Cassiodorus and Epiphanius Scholasticus, not a work authored by Eusebius. Exact Book9 Chapter35 passage and underlying Greek historian remain to be collated. Requirunt is rendered “seek” in the body; the margin's acquirunt is rendered “acquire,” preserving their difference.
+[^xv-q3-furia]: PA144-IA1. The historical letter title is retained. The extract combines Ezekiel33:12, Genesis28:12–13, Revelation3:16, and Luke7:47–48. Its rhetorical qualification “not so much ... as” and its description of the woman as a harlot are translated as printed, not replaced by the wording of a modern Bible. Exact letter subsection remains uncollated.
+[^xv-q3-song58]: PA144-IA1. The print attributes this to Ambrose, but the passage is [Bernard of Clairvaux, Sermons on the Song of Songs58.10](https://monumenta.ch/latein/a.php?apparat=&domain=&id=Bernardus+Claraevallensis%2C+Sermones+in+Cantica+Canticorum%2C+++58%2C++10&inframe=1&lang=0&not_first_frame=&nummer=&s=2949&sectio=10&string=&tabelle=Bernardus_Claraevallensis&target=). The erroneous historical attribution is retained and disclosed. The pruning repetitions, Jebusite image, and Romans7 argument are all preserved.
+[^xv-q3-letter3]: PA144-IA1. The heading repeats EPIST. in print; rendered as Book1 of Letters, Letter3. Historical numbering retained; independent modern-letter identification remains open.
+[^xv-q3-letter76]: PA144-IA1. Historical Book9 Letter76 retained. The sequence of repentance and grace and their mutual inseparability are translated exactly as stated. Independent modern-letter identification remains open.
+[^xv-q3-repentance2]: PA144-IA1–PA145. Historical Book1 Chapter2 retained. The quotation paraphrases Luke13:6–7. Its ending is “occupy the ground” (terram accipiat), not a silent substitution of the KJV's “cumbereth.” The sentence continues over the leaf boundary without omission.

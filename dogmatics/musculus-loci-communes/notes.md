@@ -50,3 +50,5 @@ T140: PA120 first two extracts and margins translated after interruption;QVII5/5
 T165–T170: LocusXIV complete;38 extracts38 margins added;XV outlineI–IIII translated. ResumePA139-IA1 top afterIIII. See HANDOFF andP235–P240; uncertain historical readings retained.
 
 T171–T175: XV outline13, Scripture79 labels20 pointers andQI16 extracts17 margins complete. ResumePA142-IA1 QuestionII. Batch saved for later bulk push. SeeP241–P245.
+
+T176–T179:25 extracts25 margins;XV QII complete16/16,QIII first9/9. ResumePA145 upper AmbroseIntercessionDavid. Attribution and reading notes P246–P249.
