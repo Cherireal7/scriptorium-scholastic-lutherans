@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **6c48cb4**, 2026-12-11; git push confirmed remote master advanced from a21f780 to6c48cb4.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XV translated; XVI outline7, Scripture43labels/12pointers, QI19/19 and QII13/12 complete;QIII first10extracts10margins.
-- **Exact next untranslated point: PA165-IA1 top, LocusXVI QuestionIII, Chrysostom.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XV translated; XVI QIIII first34extracts34margins.
+- **Exact next untranslated point: PA167-IA1 lower, QuestionIIII, On the Usefulness of Believing Chapter11; continuesPA168.**
 
 ## Source acquisition and limitations
 
@@ -676,3 +676,7 @@ Seven extracts and seven marginal notes added;XVI QII10/9. Enlarged scan and raw
 ## T207 reconciliation — 2026-12-11
 
 Existing T207 translation throughPA165 retained after validation detected an overlapping insertion;duplicate insertion and its duplicate notes removed. QII13/12 complete;QIII10/10. Source scans and OCR reviewed in this turn. Coverage339/554 identifiers (61.2%;215remaining). ResumePA165-IA1. Earlier695page preview unchanged.
+
+## Isolated continuation — 2026-12-11
+
+Shared checkout was reset toe4c3fff parent05d3c04; recovered commit e4c3fff in branch musculus-continuation at /Users/cheri/Documents/Github/scriptorium-musculus-continuation. Subsequent uncommitted work seen in earlier turns was no longer present; do not claim it recovered. T210 here adds six extracts/six margins to that committed baseline, QIIII34/34. Current resume marker governs. Coverage342/554 full identifiers throughPA167 plus mostPA167-IA1 (61.7%;212not fully translated). Shared Selnecker files untouched.

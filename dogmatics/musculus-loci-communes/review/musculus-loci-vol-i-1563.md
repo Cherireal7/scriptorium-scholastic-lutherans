@@ -12885,7 +12885,61 @@ For we believe in order to know; we do not know in order to believe. For what we
 
 No one is so learned, no one so taught, that he does not need illumination from above. For no increases of divine goods are so sufficient that there does not always remain something which the rational mind may desire both to understand and to carry out.[^xvi-q4-innocence27]
 
-<!-- RESUME: PA167 bottom, LocusXVI QuestionIIII Augustine TrueInnocence Q193 next. QIIII first28extracts28margins. -->
+### In the Same Place, Question 193
+
+The hearer of the Word ought to be like the animals which, because they
+
+<!-- source: BNBBAAAAcAAJ, PA167-IA1 -->
+
+chew the cud, are called clean; and let him not be reluctant to ponder the things which he has received into the belly of his heart. When he hears, let him be like one eating; but when he recalls what he has heard to memory, let him be like one chewing the cud.[^xvi-q4-innocence193]
+
+*[Marginal note: Let the hearer of Scripture be like animals that chew the cud.]*
+
+### Augustine, On the Morals of the Church, Book 1, Chapter 1
+
+*[Marginal note: Both diligence and piety must be employed in Scripture.]*
+
+Therefore both diligence and piety must be employed: by the one we shall find those who know, by the other we shall deserve to know. But because there are two chief allurements of the Manichaeans, by which the unwary are deceived into wishing to have them as teachers: one, when they censure Scriptures which either they understand badly or wish to be understood badly; the other, when they display an appearance of a chaste life and remarkable continence.[^xvi-q4-morals1]
+
+### Augustine, On Psalm 95
+
+*[Marginal note: Whatever doubt anyone has, let him not depart from Christ.]*
+
+Whatever doubt a man has in his mind after hearing God's Scriptures, let him not depart from Christ. When Christ has been revealed to him in those words, let him understand that he has understood. But before he arrives at an understanding of Christ, let him not presume that he has understood.[^xvi-q4-psalm95]
+
+### Augustine, Against Adimantus, Chapter 3
+
+*[Marginal note: What readers of Scripture ought to be like.]*
+
+The holy Scriptures desire not rash and proud readers, but diligent and pious ones.[^xvi-q4-adimantus3]
+
+### Augustine, On the Usefulness of Believing, Chapter 3
+
+*[Marginal note: The fourfold understanding of Scripture.]*
+
+All Scripture which is called the Old Testament is handed down in four ways to those who desire to know it diligently: according to history, according to etymology, according to analogy, and according to allegory.
+
+It is handed down according to history when what has been written or what has been done is taught.
+
+According to etymology: for what cause anything has been done or said.
+
+According to analogy, when it is demonstrated that the two Testaments, Old and New, do not oppose one another.
+
+According to allegory, when it is taught that certain things which have been written are not to be taken literally, but understood figuratively.[^xvi-q4-usefulness3]
+
+### In the Same Place, Chapter 4
+
+*[Marginal note: Three kinds of error.]*
+
+There are three kinds of error by which people err when they read something.
+
+The first kind is that in which what is false is thought true, although the writer thought something else.
+
+The second, although not so widespread, is nevertheless no less harmful: when what is false is thought true, yet what is thought is what the writer thought.
+
+The third is when something true is understood from another's writing, although the writer did not understand this.[^xvi-q4-usefulness4]
+
+<!-- RESUME: PA167-IA1 lower, LocusXVI QuestionIIII UsefulnessOfBelieving Chapter11 next;continuesPA168. QIIII first34extracts34margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -15739,3 +15793,15 @@ No one is so learned, no one so taught, that he does not need illumination from 
 [^xvi-q4-john40]: PA167. Augustine, *Tractate on John* 40.9, on John 8; the chapter numeral is read as 8 from an enlarged crop. 1 Corinthians 2:9 follows the KJV's wording, adjusted to the source's order.
 
 [^xvi-q4-innocence27]: PA167. The collection called *On True Innocence* corresponds to Prosper's *Sentences* drawn from Augustine; compare the earlier notes on that title. Historical Question 27 retained; exact collation remains open.
+
+[^xvi-q4-innocence193]: PA167–PA167-IA1. The historical True Innocence attribution and Question 193 are retained; the collection's Prosper/Augustine transmission is not here resolved at paragraph level. The complete chewing-the-cud analogy and cross-page join are preserved. Compare the clean-animal distinction in Leviticus 11.
+
+[^xvi-q4-morals1]: PA167-IA1. The source leaves the sentence introduced by quoniam, “because,” without a completing main clause after its two examples. That incompleteness is retained, not repaired by invented text. Both Manichaean allurements are translated in full. Exact independent collation remains open.
+
+[^xvi-q4-psalm95]: PA167-IA1. The enlarged heading reads Psalm 95 (English Psalm 96), not the OCR's 91. The Christological criterion and final prohibition of presumption are both retained. Exact independent paragraph collation remains open.
+
+[^xvi-q4-adimantus3]: PA167-IA1. The heading reads Chapter 3. Complete extract and margin retained; exact independent collation remains open.
+
+[^xvi-q4-usefulness3]: PA167-IA1. Musculus prints Ethymologiam in both the list and its explanation. The definition concerns causes, ordinarily called aetiology in this Augustinian passage, rather than word derivation. The printed term is retained in the translation with this disclosure. All four modes and their separate definitions are preserved.
+
+[^xvi-q4-usefulness4]: PA167-IA1. All three errors are retained, including the distinction between misunderstanding an author's thought and accepting the author's false thought. The third category concerns a true interpretation not intended by the author. Exact independent variant collation remains open.

@@ -1,7 +1,7 @@
 {
-  "master_sha256": "b67038bbb25a14c32977a6b38c8e015cc130bb975936c1664fe5e8c677884800",
-  "word_count_including_notes_and_anchors": 277243,
-  "footnote_definitions": 1559,
+  "master_sha256": "2d0068928305482761cfe335dc99c142a2373d67fac80e313d73e217896d8055",
+  "word_count_including_notes_and_anchors": 277969,
+  "footnote_definitions": 1565,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA167 bottom, LocusXVI QuestionIIII Augustine TrueInnocence Q193 next. QIIII first28extracts28margins."
+    "PA167-IA1 lower, LocusXVI QuestionIIII UsefulnessOfBelieving Chapter11 next;continuesPA168. QIIII first34extracts34margins. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
