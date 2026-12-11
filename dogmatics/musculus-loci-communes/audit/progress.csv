@@ -234,5 +234,10 @@ T230,PA188-IA1,PA189 end,XVIII QIII next11/11;total14/14,translated,Enlarged sca
 T231,PA189-IA1,PA190 end,XVIII QIII next14 headings/12 margins,translated,Enlarged scans and raw OCR compared,One reference-only heading;Jerome versus Origen attribution disclosed,See marker
 T232,PA190-IA1,PA191-IA1 Jerome join,QIII complete30 headings/26 margins;QIIII12/12,translated,Enlarged scans and raw OCR compared;joins completed,Corrupt hair reading and Chrysostom syntax disclosed,See marker
 T233,PA191-IA1 after Jerome,PA192-IA1 end,QIIII complete27/24;QV4/4,translated,Enlarged scans and raw OCR compared;joins completed,Bernard correction;Cyril attribution and Gregory reading unresolved,See marker
-PENDING,PA193 top XVIII QV Ambrose,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
+T234,PA193,PA194-IA1 end,XVIII QV complete18/15;QVI2/2,translated,Enlarged scans and raw OCR compared;all joins completed,AugustineJohn46.8 and GregoryOration2 parallels verified;other citations disclosed,See marker
+T235,PA195,PA196-IA1 upper,XVIII QVI4/4;QVII4/4;QVIII9/6 complete,translated,Enlarged scans and OCR compared;PA195 catchword mismatch flagged,AugustineJohn46 parallel;canonical uncertainties disclosed,See marker
+T236,PA196-IA1 Question IX,PA197-IA1 end,XVIII QIX8/6;QX3/2 complete;QXI2/2,translated,Enlarged scans and raw OCR compared;join completed,JustinFirstApology67 mapped;problematic Bernard/Chalcedon readings disclosed,See marker
+T237,PA198,PA199 end,XVIII QXI4/4;QXII2/1;QXIII9/9 complete,translated,Enlarged scans and raw OCR compared;join completed,AmbroseLetter21 and CyprianANF65 parallels;compressed readings disclosed,See marker
+T238,PA199-IA1,PA200-IA1 Question XV heading,XVIII QXIIII13/9 complete,translated,Enlarged scans and raw OCR compared;joins completed,Pseudo-Isidorian Anterus identified;missing-negative clause flagged,See marker
+PENDING,PA200-IA1 Question XV heading,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim

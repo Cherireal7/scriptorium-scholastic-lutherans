@@ -1,7 +1,7 @@
 {
-  "master_sha256": "c19dd6b407b106fd96a2d58310e8482457db9423d98af14ad5dfde40c4d35daa",
-  "word_count_including_notes_and_anchors": 317699,
-  "footnote_definitions": 1892,
+  "master_sha256": "6b7e60ca18a2193992b20fddd2772547d0642abf5eae1105f0723071ce8bbc69",
+  "word_count_including_notes_and_anchors": 328872,
+  "footnote_definitions": 1962,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA193 top, XVIII QV Ambrose next. QIII complete30 headings (29 extracts +1 pointer)/26 margins;QIIII complete27/24;QV4/4. XVI QIIII count audit and earlier Basil gap unresolved."
+    "PA200-IA1 Question XV heading next. QXIIII complete13 extracts/9 margins. PA195 catchword transition, XVI QIIII count audit, and earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

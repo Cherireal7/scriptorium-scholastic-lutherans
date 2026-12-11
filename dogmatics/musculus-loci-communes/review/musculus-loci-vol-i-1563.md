@@ -14841,7 +14841,467 @@ For we are indeed ignorant of future things; hence we cannot judge concerning th
 
 Therefore, although he knew that Judas would not be recalled from betrayal, he nevertheless did not cease drawing him back from betrayal by constant counsels, admonitions, benefits, threats, and finally every kind of teaching, nor did he desist from restraining that man as with a bridle. But he did this to instruct us that, even if we foreknow that the brothers will not obey, we should nevertheless perform whatever lies in our power, as those for whom the reward of our admonition is prepared.[^xviii-q5-lazarus1b]
 
-<!-- RESUME: PA193 top, XVIII QV Ambrose next. QIII complete30 headings (29 extracts +1 pointer)/26 margins;QIIII complete27/24;QV4/4. XVI QIIII count audit and earlier Basil gap unresolved. -->
+### Ambrose, On Duties, Book 2, Chapter 28
+
+*[Marginal note: A bishop's disposition toward rotten members.]*
+
+Let a bishop use clerics as his members, and especially the ministers who are truly sons; let him assign each to the duty for which he sees him fitted.
+
+Even a part of the body that has become rotten is amputated with grief, and is treated for a long time if it can be healed by medicines; if it cannot, then it is cut off by a good physician. Such is the disposition of a good bishop: he desires to heal the sick, to remove spreading ulcers, to cauterize some things rather than cut them off, and finally, with grief, to cut off what cannot be healed.[^xviii-q5-ambrose228]
+
+### Augustine, On John, Tractate 46
+
+Who is the hireling? He who sees the wolf and flees, because he seeks his own things, not those of Jesus Christ. He does not freely dare to reprove someone who sins. Look: someone or other has sinned; he has sinned grievously; he must be rebuked, he must be excommunicated. But once excommunicated he will be an enemy; he will lay traps; he will do harm when he can. Look: the wolf has seized the sheep's throat; the devil has persuaded a believer to commit adultery. You are silent; you do not rebuke. O hireling, you have seen the wolf coming and fled! Perhaps he answers and says: “Look, I am here; I have not fled.” You have fled, because you were silent. You were silent, because you were afraid. Fear is the flight of the soul. You stood firm in body; you fled in spirit.[^xviii-q5-augustinejohn46]
+
+### Ambrose, Sermon 83
+
+*[Marginal note: The disposition of priests in chastising or reproving.]*
+
+The hearer advances when the preacher proclaims sterner things; salvation is brought forth for him when the sorrow of correction is laid upon him. Rightly, therefore, do I rejoice, because I work salvation when I reprove. Though my son may grieve at the harshness of my speech, I nevertheless take delight, because I understand that he advances through grief. Therefore, when one who is loved is chastised, affection is then exercised toward him. For love too has its blows, which are sweeter when they are inflicted more bitterly. For religious chastisement is sweeter than flattering indulgence.[^xviii-q5-ambrose83]
+
+### Augustine, Epistle 64
+
+*[Marginal note: What the severity of priests ought to be.]*
+
+Severity must be exercised against the sins of a few; and if we threaten anything, let it be done with grief, threatening future vengeance from the Scriptures, so that it may not be we ourselves who are feared in our power, but God in our speech.[^xviii-q5-augustine64]
+
+### Augustine, Book on Galatians
+
+*[Marginal note: Ministers of the Word are compelled to tolerate many things; only let us not also do them.]*
+
+But now innumerable people from among the faithful say to our faces with great confidence: “I do not set out on the day after the Kalends.” And we scarcely forbid such things mildly, smiling, lest they become angry; and timidly, lest they marvel as at something new. Woe to the sins of men, which alone we shudder at when they are unusual! But customary sins, for whose washing away the blood of the Son of God was poured out, however great they may be, and although they altogether shut the kingdom of God against them, we are often compelled to tolerate everything through seeing it; often, through tolerating it, even to do some things. And would that, O Lord, we may not do everything that we have been unable to forbid![^xviii-q5-augustinegalatians]
+
+### Bernard, On the Song of Songs, Sermon 23
+
+*[Marginal note: What the dominion of ministers of the Word should be.]*
+
+Let prelates hear this, who always wish to be feared by those entrusted to them, but rarely to be useful. Be instructed, you who judge the earth. Learn that you ought to be mothers of your subjects, not lords. Strive rather to be loved than feared. And if severity is sometimes needed, let it be paternal, not tyrannical. Show yourselves mothers by nurturing, fathers by correcting. Grow gentle; lay aside ferocity; suspend the blows; bring forth the breasts. Let your breasts grow rich with milk, not swell with pride. Why do you make your yoke heavy upon those whose burdens you ought rather to bear?[^xviii-q5-bernard23]
+
+### In the Same Place, Sermon 29
+
+*[Marginal note: Ministers love more those who have recovered after reproof.]*
+
+But I do not know how it is that those who, after rebukes and through rebukes, have at last recovered from infirmity are bound to me even more tenderly than those who remained strong from the beginning.[^xviii-q5-bernard29]
+
+### Cyril, On John, Book 4, Chapter 34
+
+*[Marginal note: Much hatred arises against ministers from reproving.]*
+
+For one who censures wickedness itself seems to reprove those who are wicked. Therefore, when a teacher is necessarily called to reprove, since a cure does not seem attainable otherwise, and the person reproved then takes it ill, many evils arise from hatred. For this reason Christ says that he is hated by the world, because the world cannot bear admonition, which always contains something of rebuke.[^xviii-q5-cyril434]
+
+### Gregory Nazianzen, Apology
+
+*[Marginal note: What ministers of the Word ought to observe in reproving.]*
+
+Just as bodies do not all bear the same treatment and nourishment equally, but different ones require different things, according as they are of good or bad constitution, so also they treat souls by differing methods and rules of life. Witnesses to this treatment are those to whom the sufferings also belong. Some of them are led by words; others are brought into order by examples. Again, some need spurs, others a bridle. For the former are sluggish and difficult to move toward good, and must be roused by the lash of speech; but the latter are more ardent in spirit than moderation permits, and are carried by an impulse not easily restrained, like spirited horses running far beyond the bounds of the starting enclosure. They are made better when recalled and restrained by words. Some benefit if they are praised; others are helped if they are censured: either treatment, if the suitable occasion presents itself. For others, on the contrary, both are harmful if applied without occasion and reason. Exhortation corrects some, rebuke others; and this again corrects some when they are reproved publicly, others when admonished in secret. For some habitually despise private admonitions and are amended by chastisement before the multitude; others are driven toward shamelessness by frank public reproof, but are brought back to the way of discipline by secret rebuke and respond to the admonisher's compassion by obedience.[^xviii-q5-gregorya]
+
+### In the Same Place
+
+*[Marginal note: With what spirit and disposition ministers ought to reprove their people.]*
+
+But there are many things in others which are better overlooked, so that, according to the proverb, seeing we do not see, and hearing we do not hear; lest, by the persistence of our reproof, we press them down and drive them to despair, and at last make them reckless toward shameful deeds of every kind and destroy the medicine of persuasion, namely shame. We ought also to be angry with some without being angry, to close our eyes to certain things without closing our eyes, to despair of some without despairing, wherever the nature of the matters to be handled requires it. It is helpful to cure some by gentleness and humility, and by striving together with them toward a better hope; to overcome some, and again to be overcome by others. Finally, it is fitting either to praise or to reject the prosperity and power of some, and, on the contrary, the adversity of others.[^xviii-q5-gregoryb]
+
+### In the Same Place
+
+*[Marginal note: A useful rule to be observed in reproving.]*
+
+But this is known to us generally: just as it is not safe for those who walk upon a rope suspended high above the ground to lean either this way or that, and an unsteady movement, however slight it may seem, brings no slight fall, but they are safe if they preserve the balance of their weight, so it happens here also. To whichever side anyone inclines, whether through wickedness or through sluggishness, he brings upon himself and upon the subjects whom he leads no ordinary danger through a fall into sin. Therefore we must assuredly walk by the royal road, and neither look nor turn aside to the right or the left, as it is said in the proverb.
+
+Thus indeed are our affections constituted, and so much labor in this matter must be undertaken by a good shepherd who is to know rightly the souls of his flock and govern it according to the principles of a right and just knowledge of shepherding, worthy of our true Shepherd.[^xviii-q5-gregoryc]
+
+### In the Same Place
+
+*[Marginal note: The distinction between persons and human dispositions must be observed in reproving.]*
+
+Therefore, just as if someone should attempt to tame and govern a beast of many shapes and forms, composed of many larger and smaller beasts, tame and fierce—which is no slight business and struggle, to take upon himself the care of so diverse and monstrous a nature, because individual animals do not delight in the same voices, foods, touches, whistles, or other identical methods of rearing, but different ones are delighted and led by different things according to each one's nature and habit—what must the keeper and governor of such a beast do? What else than accommodate his knowledge to many and varied forms, and bestow appropriate care upon each, by which he may rightly govern and preserve that beast? In this manner, since this common body of the Church is composed of many and varied customs as well as tongues, like a certain heterogeneous and composite animal, it is altogether necessary that the one who presides over it should be simple and consistent in the uprightness that belongs in all things, and again exceedingly manifold and varied according to each one's particular character, and accommodating and suitable in his address toward all.
+
+For some need to be nourished with milk, that is, with simpler and elementary doctrines: namely, all those who are still little children in their disposition and, so to speak, newly formed in faith, and who for this reason do not admit the manly food of doctrine. If someone should offer them this beyond their strength, perhaps they would be overwhelmed and burdened, because their understanding is less capable—as happens with bodily food—of drawing in and appropriating what is offered, and the result will be that they lose even their former strength. But others need the wisdom spoken among the perfect, and higher and more solid foods, because their senses have been sufficiently trained for this, to distinguish between truth and falsehood. If these are given milk to drink and fed with vegetables, which are food for the weak, they will take it ill.[^xviii-q5-gregoryd]
+
+### Council of Agde
+
+Above all, let drunkenness be avoided by clerics, for it is the tinder and nurse of all vices. Therefore we decree that one who is established to have been drunk, as his order permits, either be removed from communion for a period of thirty days or subjected to corporal punishment.[^xviii-q5-agde]
+
+### Council of Orléans
+
+If deacons or presbyters have committed a capital crime, let them be expelled both from office and from communion at the same time.[^xviii-q5-orleans]
+
+## Question VI. How and to what extent must bishops and ministers be obeyed?
+
+### Answer
+
+### Chrysostom, On Timothy, Chapter 1, Homily 2
+
+*[Marginal note: To what extent preachers must be obeyed.]*
+
+“And how,” you say, “does he tell me something that he does not do himself?” It is not he himself who tells you; for if you obey him, you are deprived of the reward. Christ gives these admonitions. I will say something more: one ought not even to obey Paul if he says anything of his own, anything human, but the apostle bearing about Christ speaking in him.[^xviii-q6-chrysostomtimothy]
+
+### Decretum, Causa 6, Question 1
+
+*[Marginal note: It is not lawful for the people to reprove or rebuke priests.]*
+
+Priests, who make the body of the Lord with their own mouth, must be obeyed and feared by all, not torn apart or disparaged. For those by whom the Lord's people desire to be blessed, saved, and instructed they ought in no way to reprove, nor ought the common people to be admitted to accuse them. For the people must be taught and corrected by them, not they by the people, because the disciple is not above the master. Therefore he accuses God's ordinance who accuses, or desires to condemn, those whom God appoints as priests.
+
+If any are not fit, they are not admitted to bring an accusation; but we judge all who arm themselves against the fathers, that is, the priests, to be infamous. For all fathers, that is, priests, must be revered, not rejected or accused, plotted against or defamed.
+
+Let the sheep not reprove their shepherd. Let the people not accuse their bishop, nor the common crowd reprove him, because the disciple is not above the master. For bishops must be judged by God, who chose them as his own eyes. For they must not be accused, reproved, or reviled by subjects or men of wicked life.[^xviii-q6-decretum61]
+
+### In the Same Place, Causa 7, Question 1
+
+*[Marginal note: One who does not have peace with the bishop is not in the Church.]*
+
+You ought to know that the bishop is in the Church, and the Church in the bishop; and if anyone is not with the bishop, he is not in the Church. Those who do not have peace with God's priests flatter themselves in vain when they creep in and believe that they secretly hold communion with certain people, since the Church, which is one and catholic, is neither rent nor divided.[^xviii-q6-decretum71]
+
+### In the Same Place, Causa 11, Question 3
+
+*[Marginal note: The shepherd's sentence must be feared.]*
+
+The shepherd's sentence, whether it has been just or unjust, must be feared.[^xviii-q6-decretum113]
+
+## Question VII. Is it lawful for ministers of the Word also to read secular literature?
+
+### Answer
+
+### Bede, On the Book of Kings
+
+*[Marginal note: Secular books must not be rejected altogether.]*
+
+He troubles the discernment of readers and compels it to fail who thinks they should by all means be forbidden to read secular books, in which, if any useful things are found, it is lawful to take them as one's own. Otherwise Moses and Daniel would not have allowed themselves to be instructed in the wisdom and literature of the Egyptians and Chaldeans, whose superstitions and pleasures they nevertheless abhorred alike. Nor would the Teacher of the Gentiles himself have inserted some verses of poets into either his writings or his sayings.[^xviii-q7-bede]
+
+### Ambrose, On Luke
+
+*[Marginal note: With what purpose secular writings should be read.]*
+
+We read some things lest they be neglected; we read lest we be ignorant; we read not to retain them, but to reject them.[^xviii-q7-ambrose]
+
+### Jerome, On the Epistle to Titus
+
+*[Marginal note: To what extent the arts should be learned.]*
+
+But if anyone has learned grammar or dialectic so that he may have a method of speaking rightly and distinguish between falsehoods and truths, we do not disapprove. Geometry, arithmetic, and music have truth in their knowledge, but that knowledge is not the knowledge of godliness. The knowledge of godliness is to know how to read the Scriptures and understand the prophets, to believe in the Gospel, and not to be ignorant of the apostles. Yet the teaching of grammarians can also benefit life when it has been taken up for better uses.[^xviii-q7-jerome]
+
+### Pope Clement: Decretum, Distinction 37
+
+*[Marginal note: To what extent something from liberal studies can be applied to sacred things.]*
+
+For when someone has received from the divine Scriptures an entire and firm rule of truth, it will not be absurd if he also brings something from general learning and liberal studies, which perhaps he touched upon even in boyhood, toward the establishment of true doctrine; yet in such a way that, when he has learned true things, he avoids false and counterfeit ones.[^xviii-q7-clement]
+
+## Question VIII. Can even wicked ministers teach and administer the sacraments?
+
+### Answer
+
+### Decretum, Causa 1, Question 1
+
+*[Marginal note: Good and wicked priests equally effect the body of Christ.]*
+
+Within the catholic Church, in the ministry of the Lord's body and blood, nothing greater is accomplished by a good priest, nothing less by a wicked one, because it is accomplished not in the merit of the consecrator, but in the word of the Creator and the power of the Holy Spirit. For if it lay in the priest's merit, it would in no way pertain to Christ. But now, just as it is Christ himself who baptizes, so it is he who through the Holy Spirit effects this flesh of his and pours forth his blood. For it must be believed that the sacraments are effected in Christ's words: what is first created by his command is by his word recreated for the better.[^xviii-q8-decretuma]
+
+### In the Same Place
+
+*[Marginal note: Even through a wicked minister God's gifts reach those who receive with faith.]*
+
+What did Christ do for us, who bore his betrayer with such patience that he gave him, as to the other apostles, the first Eucharist, effected by his hands and commended by his mouth? What did God do for us, who sent that same betrayer of his, whom he called a devil, who even before the betrayal of the Lord could not show faithfulness to the Lord's money bag, together with the other disciples to preach the kingdom of heaven, so that it might be shown that God's gifts reach those who receive with faith, even if the one through whom they receive is such as Judas was?[^xviii-q8-decretumb]
+
+### In the Same Place
+
+*[Marginal note: The bishop's wickedness does not harm the sacraments.]*
+
+The bishop's wickedness does no harm either to an infant's baptism or to the consecration of a church, because baptism is given by God; it does not come from man. So also the Eucharist and everything placed upon the altar receive sanctification not from man but from God.[^xviii-q8-decretumc]
+
+### In the Same Place
+
+*[Marginal note: Although the sacraments harm those who handle them unworthily, they nevertheless benefit those who receive worthily.]*
+
+Through Isaiah the Lord says: “The evildoer who sacrifices a calf to me is as one who kills a dog; and he who cooks fine flour, as one who offers swine's blood; and he who offers incense as a memorial, as a blasphemer.” Whoever anywhere offers sacrifice with such a heart or deeds that he deserves to hear this concerning himself brings destruction upon himself, not upon those good people who receive the same sacraments from them, who, according to the prophet Ezekiel, groan because of them and mourn the sins and iniquities in their midst, although they do not separate themselves bodily from there.
+
+And below: The sacrifices of the impious harm those who offer impiously. For the sacrifice is one and the same because of the Lord's name, which is invoked there, and it is always holy; and to each it becomes such as the heart with which he has approached to receive it. For he who eats and drinks unworthily eats and drinks judgment upon himself, not upon others, but upon himself.
+
+And below: We admonish that this must be understood in almost all such questions, because all the sacraments alike, although they harm those who handle them unworthily, nevertheless benefit those who through them receive worthily.[^xviii-q8-decretumd]
+
+### In the Same Place
+
+*[Marginal note: Whether the minister is good or wicked, the effect of grace follows through either.]*
+
+If the minister is righteous, I reckon him with Paul, who does not seek his own glory, saying: “I planted; Apollo watered; but God gave the increase.” But a minister who is proud will be reckoned with the devil; yet Christ's gift is not contaminated, because through him a pure stream passes and comes to fertile ground. I know that stone and water cannot bear fruit, but water passes through stone channels to the garden beds. Nothing is produced in the stone channel, but the garden brings forth very much fruit. For the spiritual power of the sacrament is received as pure light by those to be illuminated, but is not defiled as it passes through the unclean.[^xviii-q8-decretume]
+
+### Augustine, Against Petilian, Chapter 17
+
+Although there was so great a difference between Peter and Judas, there was nevertheless no difference between the baptism given through Peter and that given through Judas. For that which was given through them was one; but of them, one belonged to Christ's members, the other to the devil's party.[^xviii-q8-petilian17]
+
+### Augustine, Against Cresconius, Book 3, Chapter 6
+
+Furthermore, if among good ministers, although one is better than another, the baptism given through the better is not better, then in no way is that given even through a wicked one worse, when the same baptism is given. Therefore God's gift is equal through unequal ministers, because it is not theirs, but his.[^xviii-q8-cresconius36]
+
+### Bernard, On the Song of Songs, Sermon 66
+
+*[Marginal note: Whether a sinner can be a bishop.]*
+
+“Apostles, archbishops, bishops, and presbyters are sinners,” he says, “and hence are fit neither to give nor to receive the sacraments. These two things will never agree: to be a bishop and a sinner.” This is false. Caiaphas was a bishop, and yet how great a sinner was he who pronounced the sentence of death against the Lord? If you deny that he was a bishop, John's testimony will reprove you, for he relates that Caiaphas even prophesied as a testimony to his pontificate. Judas was an apostle, and although avaricious and wicked, chosen by the Lord. Do you doubt the apostleship of one whom the Lord chose? “Did I not,” he says, “choose you twelve, and one of you is a devil?” You hear that the same man was chosen as an apostle and was a devil; do you deny that one who is a sinner can be a bishop? The scribes and Pharisees sat upon Moses' seat, and those who did not obey them as bishops showed disobedience even to the Lord himself, who commanded and said: “Do what they say.”[^xviii-q8-bernard66]
+
+### Augustine, On John, Tractate 46
+
+Sometimes a cluster springing from the root of a vine hangs upon a hedge; the branch grows, becomes entangled in thorns, and the thorn bears fruit that is not its own. For the vine did not produce the thorn; rather, the branch lay upon the thorns. Ask only about the roots: seek the thorn's root, and you will find it apart from the vine. Seek the grape's origin: it comes through the branch from the vine's root. Therefore Moses' seat was the vine; the Pharisees' conduct was the thorns; but the teaching through wicked men was the branch in the hedge. Gather the cluster among the thorns carefully, lest, while seeking the fruit, you tear your hand; and when you hear one speaking good things, do not imitate him doing evil things. “Do what they say”: gather the grapes. “But do not do what they do”: beware the thorns.[^xviii-q8-augustinejohn46]
+
+## Question IX. Ought ministers of the Word to dispense freely what they have received freely, and to flee avarice as a plague?
+
+### Answer
+
+### Jerome, To Oceanus
+
+*[Marginal note: Avarice must be avoided in a priest.]*
+
+That avarice must be avoided in a priest is taught both by Samuel, who proved before the people that he had seized nothing from anyone, and by the poverty of the apostles, who received assistance for their expenses from the brothers and boasted that, apart from food and clothing, they neither had nor wanted anything else.[^xviii-q9-jerome]
+
+### Bernard, On the Song of Songs, Sermon 23
+
+*[Marginal note: Ministers' luxury and avarice are censured.]*
+
+Let clerics fear; let ministers of the Church fear, who act so unjustly upon the lands of the saints which they possess that, far from being content with the stipends that ought to suffice, they impiously and sacrilegiously retain for themselves the surplus by which the needy should be supported. They are not ashamed to consume the sustenance of the poor for the purposes of their own pride and luxury, sinning indeed with a twofold iniquity, because they both plunder what belongs to others and abuse laypeople in their vanities and shameful acts.[^xviii-q9-bernard23]
+
+### Decretum, Causa 1, Question 1
+
+*[Marginal note: Let no prices be exacted from those to be baptized or signed.]*
+
+Let priests set no prices for the faithful who are to be baptized and signed, nor desire to burden those being reborn with any imposed payments. For we are commanded to give freely what we have received freely. Therefore let them attempt to exact nothing whatsoever from the aforesaid persons, whereby, either deterred by the compulsion of poverty or turned back by indignation, they might justly despise the means of their redemption. Let them know for certain that those who are found to have committed what is forbidden, or who have not rather corrected their offenses of their own accord, incur danger to their own office.[^xviii-q9-decretuma]
+
+### In the Same Place
+
+*[Marginal note: No price ought to be exacted from one receiving the grace of communion.]*
+
+Let no bishop, presbyter, or deacon who dispenses holy communion exact any price from one receiving the grace of communion. For grace is not sold, nor do we give the grace of the Holy Spirit for a price; rather, we permit the worthy to participate in the gifts without fraudulent dealing. But if any of those numbered among the clergy has exacted any price from one to whom he dispenses holy communion, let him be deposed as an imitator of simoniacal fraud.[^xviii-q9-decretumb]
+
+### In the Same Place
+
+*[Marginal note: Gifts of invisible grace must not be prostituted for any gain.]*
+
+Whatever is bestowed through the consolation of invisible grace ought never at all to be sold for any profits or rewards, since the Lord says: “What you have received freely, give freely.” Therefore whoever hereafter is placed in ecclesiastical order and receives any prices or rewards, unless voluntarily offered, for baptizing and signing the faithful, for chrism, or for promotions in rank, through ambition of this kind—indeed, if anything of this kind has been perpetrated by subjects with the knowledge of the bishop of the place, let that bishop be subject to excommunication for two months.[^xviii-q9-decretumc]
+
+### In the Same Place
+
+*[Marginal note: Nothing must be exacted from those who bring their infants to be baptized.]*
+
+It has been resolved that each bishop should arrange this throughout his churches: if those who present their infants for baptism voluntarily offer anything according to their vow, let it be received from them. But if through the constraint of poverty they have nothing to offer, let no pledge be forcibly taken from them by clerics. For many poor people, fearing this, withhold their children from baptism. If perhaps some, while being delayed, depart from this life without the grace of baptism, their perdition must be required of those from whose plundering they shrank in fear and withdrew themselves from baptismal grace.[^xviii-q9-decretumd]
+
+### Council of Chalcedon
+
+If any bishop has performed an ordination after receiving money, and has brought priceless grace under a price, and has ordained for money a bishop or co-bishop, or a presbyter or deacon, let him be anathema.[^xviii-q9-chalcedon]
+
+### Fourth Council of Carthage
+
+When a presbyter is ordained, while the bishop blesses him and holds his hand over his head, let all the presbyters who are present also hold their hands beside the bishop's hands over his head.[^xviii-q9-carthage]
+
+## Question X. Ought bishops and ministers to care for the poor?
+
+### Answer
+
+### Epiphanius, Against Heresies, Book 3, Tome 1, Heresy 75
+
+*[Marginal note: Care for the poor is enjoined upon ministers.]*
+
+For immediately afterward he appointed him a presbyter and entrusted to him a xenodochium, or lodging for strangers, which in Pontus is called a ptochotropheum from the feeding of the poor. For they build certain establishments of this kind from love of hospitality, and, arranging for the infirm to lodge there, the overseers of the churches supply food and necessities according to their resources.[^xviii-q10-epiphanius]
+
+### Jerome, On the Life of Clerics
+
+*[Marginal note: Care for the poor is a bishop's glory.]*
+
+It is a bishop's glory to provide for the needs of the poor. It is the disgrace of all priests to strive after their own riches.[^xviii-q10-jerome]
+
+### Justin, Second Apology for Christians
+
+The wealthier, if they wish, contribute, each according to his own will. The collections are deposited with the president. He assists orphans, widows, and those in need because of illness or any other necessity, also prisoners and strangers; in short, he becomes the caretaker of all who lack resources.[^xviii-q10-justin]
+
+## Question XI. Are judicial and civil affairs forbidden to bishops and ministers, and only matters of faith permitted? Etc.
+
+### Answer
+
+### Cyprian, Letters, Book 1, Epistle 9
+
+*[Marginal note: Ministers of the Word cannot be appointed curators or guardians, nor ought they in any way to be called away from divine administration.]*
+
+Since it was already established long ago in a council of bishops that no one should appoint in his testament a guardian and curator from among the clerics and ministers of God, because each person honored with the divine priesthood, and all who are placed in clerical ministry, ought to serve only the altar and sacrifices and devote themselves to supplications and prayers. For it is written: “No one serving as a soldier for God entangles himself in secular troubles, so that he may please him to whom he has proved himself.” Since this is said of everyone, how much more ought those not to be bound by secular troubles and snares who, occupied with divine and spiritual things, cannot withdraw from the Church and devote themselves to earthly and secular activities.
+
+The Levites formerly maintained the pattern of this ordinance and religious service under the law: when eleven tribes divided the land and apportioned possessions, the Levitical tribe, which devoted itself to the temple, altar, and divine ministries, received nothing from that allotment of the division. Rather, while the others cultivated the land, it cultivated God alone, and received from the eleven tribes tithes of the fruits that grew for its sustenance and nourishment. All this was done by divine authority and arrangement, so that those who applied themselves to divine works might be called away to no other things, nor compelled to think about or transact secular affairs.
+
+This principle and pattern are now maintained among the clergy, so that those promoted to clerical ordination in the Lord's Church may in no way be called away from divine administration, nor bound to secular troubles and business. Rather, receiving honor from the contributing brothers as though receiving tithes of the fruits, let them not withdraw from the altar and sacrifices, and let them serve heavenly and spiritual things day and night. The bishops, our predecessors, considering this religiously and providing for it beneficially, decreed that no departing brother should name a cleric for guardianship or curatorship; and if anyone did so, no offering should be made for him, nor sacrifice celebrated for his falling asleep.[^xviii-q11-cyprian19]
+
+### Ambrose, Letters, Book 6, Epistle 31
+
+*[Marginal note: In a matter of faith a bishop cannot be judged by a layman.]*
+
+When have you heard, most merciful Emperor, that in a matter of faith laymen have judged a bishop? Are we therefore so bent by a certain flattery that we forget priestly right, and that you yourself think what God has given me should be entrusted to others? If a bishop must be taught by a layman, what follows? Let the layman therefore dispute, and the bishop listen; let the bishop learn from the layman. But certainly, if we consider either the course of the divine Scriptures or ancient times, who is there who denies that in a matter of faith—in a matter, I say, of faith—bishops have been accustomed to judge Christian emperors, not emperors to judge bishops?[^xviii-q11-ambrose631]
+
+### In the Same Place
+
+*[Marginal note: In a matter of faith the conference ought to be of priests, not laymen.]*
+
+This was written at the Synod of Ariminum, and rightly do I abhor that council, following the deliberation of the Nicene Council, from which neither death nor the sword will be able to separate me. This faith also Theodosius, the most blessed Emperor, the father of your Clemency, both follows and has approved. The Gauls hold this faith, and Spain, and guard it with a pious confession of the divine Spirit. If a matter must be discussed, I have learned to discuss in the Church, as my predecessors did. If there must be a conference concerning faith, that conference ought to belong to priests, as was done under Constantine, the prince of august memory, who prescribed no laws beforehand, but gave free judgment to the priests.[^xviii-q11-ambrose631b]
+
+### Ambrose, On Duties, Book 3, Chapter 9
+
+*[Marginal note: A priest ought not to be involved in civil cases.]*
+
+It does not belong to a priest to intervene in pecuniary cases, in which it cannot be avoided that the other party, who is defeated, is frequently injured, because he thinks himself defeated through the favor of the intercessor. Therefore it belongs to a priest to harm no one, to wish to benefit everyone; but to be able to do so belongs to God alone. Therefore let the proposed pattern be maintained in the priest's office, that he harm no one, even when provoked and offended by some injury.[^xviii-q11-ambrose39]
+
+## Question XII. Is it lawful for ministers to possess earthly property?
+
+### Answer
+
+### Origen, On Genesis, Homily 16
+
+*[Marginal note: Whether it is lawful for priests to possess earthly property.]*
+
+Finally, do you wish to know the difference between God's priests and Pharaoh's priests? Pharaoh grants lands to his priests. But the Lord has granted his priests no portion in the land, but says to them: “I am your portion.” Therefore take heed, all you priests of the Lord who read these things, and see what the difference between priests is, lest perhaps those who have a portion in the land and devote themselves to earthly cultivation and pursuits appear to be not so much the Lord's priests as Pharaoh's. For he is the one who wishes his priests to have possessions of land and to practice cultivation of the field, not of the soul. But what does Christ our Lord command his priests? Let us hear: “He who has not renounced all that he possesses cannot be my disciple.” See more in the same place.[^xviii-q12-origen16]
+
+### Chrysostom, On 1 Timothy, Chapter 5, Homily 15
+
+I would boldly say that the overseers of the Church ought to have nothing except food and clothing, lest they be drawn by desire toward those things.[^xviii-q12-chrysostom15]
+
+## Question XIII. Ought ministers of the Word to be supported by their hearers?
+
+### Answer
+
+### Origen, On Numbers, Homily 11
+
+*[Marginal note: Ministers must be supported from the offering of firstfruits.]*
+
+For it is fitting, and useful also, that firstfruits be offered to the priests of the Gospel. For so also the Lord has ordained, that those who proclaim the Gospel should live from the Gospel, and those who serve the altar should partake of the altar. And just as this is worthy and fitting, so, on the contrary, I judge it unfitting, unworthy, and impious that one who worships God and enters God's Church, who knows that priests and ministers attend the altar and serve either God's word or the Church's ministry, should not offer firstfruits to the priests from the fruits of the earth which God has given by bringing forth his sun and supplying his rains.
+
+Such a soul does not seem to me to have remembrance of God, nor to consider or believe that God gave the fruits which it has received and stores up as though they were alien to God. For if it believed them given to it by God, it would certainly know how, by giving gifts to priests, to honor God in what he has given and in his gifts; and further, that we may be taught more fully by the words of God himself that these things must also be observed according to the letter.[^xviii-q13-origen11]
+
+### Epiphanius, Against Heresies, Book 3, Tome 2, Heresy 80
+
+*[Marginal note: Ministers ought to serve Scripture alone, and therefore to be supported by public stipends.]*
+
+But the apostles were told to be content with preaching the Word, so that they should not be occupied while traveling from city to city and from place to place to preach. For the worker is worthy of his wages. And let his food suffice him. Likewise, because of their continual occupation with the peoples, ecclesiastical administration, and frequent ministry, divine Scripture says also to shepherds: “Who feeds a flock of sheep and does not eat of its milk? Or who plants a vineyard and does not partake of its fruit?” And it says: “The laboring farmer ought first to become a partaker of the fruits,” so that it might not leave the presbyter or bishop destitute of daily nourishment, exhorting the peoples to contribute to priests from their honest labors what pertains to nourishment, through firstfruits, offerings, and other things.[^xviii-q13-epiphanius80]
+
+### Chrysostom, On 1 Timothy, Chapter 5, Homily 15
+
+*[Marginal note: Necessary sustenance ought to be supplied to teachers.]*
+
+Therefore necessary sustenance ought to be supplied abundantly to teachers, lest they fail or become enfeebled, and lest, occupied with the least things, they deprive themselves and others the more; so that they may perform spiritual works, taking no account of secular matters. Such were the Levites, who had no care for secular things as laymen did. For care of the Levites themselves had been entrusted [to others], and tithes, gold, firstfruits, vows, and very many other things had been established by law as revenues for them.[^xviii-q13-chrysostom15]
+
+### Jerome
+
+*[Marginal note: Clerics must be supported by their hearers.]*
+
+Clerics feed the sheep; I am fed. They live from the altar. For me, as for an unfruitful tree, the axe is laid at the root if I do not bring a gift to the altar. Nor can I plead poverty, since in the Gospel the Lord praised the old widow who put in two coins, which alone remained to her.[^xviii-q13-jerome]
+
+### Augustine, Sermon 220
+
+*[Marginal note: Priests must be supported from their hearers' substance.]*
+
+It is God who has deigned to give the whole, and he deigns to ask back a tenth from us, which will without doubt benefit not him, but us. You know that everything you receive belongs to God, and yet you do not lend from his own to the Maker of all things. The Lord God has no need; he asks not a reward but honor. He does not exact something of your own for you to return. He deigns to ask for the firstfruits of possessions and tithes, and do you, avaricious man, refuse? What would you do if, taking nine parts for himself, he had left you a tenth?
+
+You will give to an impious soldier what you are unwilling to give to a priest.
+
+Tithes are required as a debt, and one who is unwilling to give them has seized the property of others.
+
+For whatever God has given us beyond what is needed he has not given especially for ourselves, but has transmitted through them to be distributed to others. If we have not given it, we have seized the property of others.[^xviii-q13-augustine220]
+
+### Decretum, Causa 12, Question 2
+
+*[Marginal note: Two portions of revenues and offerings are granted to clerics.]*
+
+Let him divide the revenues and offerings of the faithful into four parts, of which let the bishop retain one for himself; let him distribute another to the clerics for their diligence in their offices; the third for buildings; and let him hold the fourth for faithful distribution to the poor and strangers.[^xviii-q13-decretuma]
+
+### In the Same Place
+
+*[Marginal note: How many portions of the offerings of the faithful there are, and which falls to whom.]*
+
+It is fitting that four portions be made both from the revenues and from the offering of the faithful, as the resources of each church permit, as was reasonably decreed long ago: one of them for the pontiff, another for the clerics, a third for the poor, and a fourth to be applied to buildings.[^xviii-q13-decretumb]
+
+### In the Same Place
+
+*[Marginal note: Four portions from the offerings and revenues of the Church are given to a presbyter to distribute.]*
+
+Of the Church's revenues or the offering of the faithful, let this one portion alone be remitted to the bishops. Let two, to benefit ecclesiastical buildings and the distribution to the poor, be administered by a presbyter at the risk of his order. Let the last be divided among the clerics according to the merits of each.
+
+And below: We specially command him, that is, Bishop Gaudentius, to restore those three portions which he is said to have claimed for himself alone for three years.[^xviii-q13-decretumc]
+
+### In the Same Place
+
+*[Marginal note: Four portions ought to be made from the Church's stipend.]*
+
+It is the custom of the Apostolic See to give instructions to an ordained bishop that four portions ought to be made from every stipend that comes in: namely, one for the bishop and his household for hospitality and reception of guests; another for the clergy; the third for the poor; and the fourth for repairing churches.[^xviii-q13-decretumd]
+
+## Question XIIII. Is it lawful for a bishop to pass from one church to another?
+
+### Answer
+
+### Jerome, To Oceanus
+
+*[Marginal note: Let a bishop not pass from his own church to another.]*
+
+At the Nicene Synod it was decreed by the fathers that a bishop should not be transferred from one church to another, lest, despising the companionship of his poor virgin bride, he seek the embraces of a richer adulteress.[^xviii-q14-jerome]
+
+### Decretum, Causa 7, Question 1
+
+*[Marginal note: Let clerics be excommunicated who, having left their own church, are unwilling to return to it.]*
+
+But if any, acting without regard for God, not having the fear of God before their eyes and not observing ecclesiastical statutes, have withdrawn from their own church, whether a presbyter or a deacon or persons placed in any ecclesiastical order, they ought not to be received in a church, but should be compelled by every necessity to return to their own church. If they persist, they ought to be excommunicated.[^xviii-q14-decretuma]
+
+### In the Same Place
+
+*[Marginal note: It is not lawful for a bishop to leave his own church and pass to another.]*
+
+A bishop ought not to pass from diocese to diocese, neither if he has thrust himself forward, nor if he has been forcibly drawn by the peoples, nor even if bishops urge this upon him. But we decree that he ought to remain in God's Church which he received at the beginning, and not migrate from it elsewhere, according to the rule formerly established on this matter by the fathers.[^xviii-q14-decretumb]
+
+### In the Same Place
+
+*[Marginal note: Let one who seeks another see be expelled from it and deprived also of his own.]*
+
+If any bishop, despising the modest standing of his own city, has sought the administration of a more distinguished one and transferred himself to a greater people by any means whatsoever, let him indeed be expelled from the other's see and deprived also of his own, so that he preside neither over those whom he coveted through avarice nor over those whom he despised through pride. Therefore let each be content within his own bounds, and not seek enlargement beyond the measure of his own right.[^xviii-q14-decretumc]
+
+### In the Same Place
+
+*[Marginal note: Let one who aspires to a greater church through contempt of a lesser be deprived of both.]*
+
+If anyone of the priestly order, through contempt of a lesser church, has ambitiously and wickedly aspired to a more powerful one, let the canonical determination against him be maintained: that is, let him be deprived of both.[^xviii-q14-decretumd]
+
+### In the Same Place
+
+*[Marginal note: Let a bishop pass from church to church by synodal authority, not ambition.]*
+
+Let a bishop not pass through ambition from an obscure place to a distinguished one, nor any cleric of a lower order. Yet if the benefit of the Church demands it, when a decree of clerics and laymen in his favor has been presented to the bishops, let him be transferred in the presence of a synod, another bishop nevertheless being substituted in his place. Priests of a lower rank, however, or other clerics, may migrate to other churches with the permission of their bishops.[^xviii-q14-decretume]
+
+### In the Same Place
+
+*[Marginal note: It is not lawful for a bishop to dismiss his own church.]*
+
+Just as a husband ought not to commit adultery against his wife, so neither ought a bishop against his church: that is, dismiss the church for which he was consecrated, without unavoidable necessity or an apostolic or regular transfer, in order to join himself to another for ambition's sake. And just as it is not lawful for a wife to dismiss her husband, to unite herself in marriage to another while he lives, or to commit adultery against him, although her husband has committed fornication, but according to the apostle she ought either to be reconciled to her husband or remain unmarried, so it is not lawful for a church to dismiss its bishop or separate itself from him in order to receive another while he lives. Rather, let it either have him or remain unmarried: that is, let it not receive another bishop while its own lives, lest it incur the crime either of fornication or of adultery. But if it has committed adultery—that is, if it has joined itself to another, brought another bishop over itself, caused him to be there, or desired him—let it, through most severe penitence, either be reconciled to its own bishop or remain unmarried.
+
+But a bishop ought to teach the Church in season and out of season and without interruption, and prudently govern and love it, so that it may abstain from vices and attain eternal salvation. And it in turn ought to receive his doctrine with such reverence, and love and cherish him as God's ambassador and herald of truth.[^xviii-q14-decretumf]
+
+### In the Same Place
+
+*[Marginal note: The church of one bishop ought not to be administered by another.]*
+
+Just as another man's wife is not permitted to be violated, judged, or governed by anyone except her own husband while he lives, so neither is the bishop's own wife, which is undoubtedly understood to be his church or parish, permitted, while he lives and without his counsel and will, to be judged or governed by another, or to enjoy his embrace, that is, his ordination. Hence the apostle says: “A wife is bound by her husband's law as long as her husband lives; but when he has died, she is released from her husband's law.” Similarly the bishop's bride—for the Church is called his bride and wife—is bound to him while he lives; when he dies she is released, and may marry whom she wishes, only in the Lord, that is, according to the rule. For if she marries another while he lives, she will be judged an adulteress. Likewise he too, if he voluntarily takes another, will be regarded as an adulterer and deprived of communion.
+
+But if he has suffered persecution in his own church, he must flee to another church and be joined to it, since the Lord says: “If they persecute you in one city, flee to another.” But if he must be transferred for the sake of usefulness, let him not do this by himself, but with the brothers' help let him do it by the authority of this holy see. Yet it must not be done for ambition's sake, but for usefulness or necessity, as has been said. This is understood not only of bishops but also of any ministers of the Church: namely, that another creep into the place of one who is living.[^xviii-q14-decretumg]
+
+### In the Same Place
+
+*[Marginal note: Concerning priests who leave their own churches and migrate to others.]*
+
+We hold those priests who migrate from their churches to other churches alien from communion until they return to the cities in which they were appointed. But if, when one has migrated elsewhere, another has been ordained in the place of the living man, he who deserted his own city is deprived of priestly dignity until his successor rests in the Lord.[^xviii-q14-decretumh]
+
+### Apostolic Canon
+
+It is not lawful for a bishop, having left his own parish, to invade another, although he is urged by very many, unless perhaps someone presses him with a reasonable cause, as one who, established there, might confer greater benefit and accomplish some advancement in the cause of religion. And let him not attempt this of himself, but carry it out by the judgment of many bishops and at their most earnest request.[^xviii-q14-apostolica]
+
+### In the Same Place
+
+If any presbyter or deacon, or anyone of the number of clerics, leaves his own parish and proceeds to another, and migrates altogether without his bishop's knowledge in order to dwell in another parish, we do not permit him to minister any further, especially if, summoned by his bishop, he has refused to return.[^xviii-q14-apostolicb]
+
+### From the Book of Councils, in the Decree of Pope Antherus
+
+Concerning the transfer of bishops, therefore, on which you wished to consult the holy Apostolic See, know that it is lawful for it to be done for common benefit or necessity, but not at anyone's whim or through domination. Saint Peter, our master and prince of the apostles, was transferred from Antioch to Rome for the sake of usefulness, so that he might make greater progress there. Eusebius too was invited by apostolic authority from a certain small city to Alexandria. Likewise Felix was transferred to Ephesus from the city in which he had been ordained by the citizens' election, because of the learning and good life he possessed, by the common counsel of the bishops, the other priests, and the peoples. For one does not pass from city to city who does this not at his own whim or through ambition, but is transferred for some usefulness or necessity, at others' exhortation and the counsel of superiors, etc.[^xviii-q14-antherus]
+
+### Book of Councils, Pope Leo's Epistle 54
+
+If a bishop, despising the modest standing of his own city, has sought the administration of a more distinguished place and transferred himself to a greater people on any occasion whatsoever, let him indeed be expelled from the other's see, but deprived also of his own, so that he preside neither over those whom he coveted through avarice nor over those whom he despised through pride. Therefore let each be content within his own bounds, and not seek enlargement beyond the measure of his own right.[^xviii-q14-leo54]
+
+<!-- RESUME: PA200-IA1 Question XV heading next. QXIIII complete13 extracts/9 margins. PA195 catchword transition, XVI QIIII count audit, and earlier Basil gap unresolved. -->
 
 
 
@@ -18201,3 +18661,78 @@ Therefore, although he knew that Judas would not be recalled from betrayal, he n
 [^xviii-q5-cyprian13b]: PA192-IA1. The exclusion warning and infected-flock analogy are preserved in full. The closing maxim parallels Sirach 16:3 (numbering varies); the object of “fears” is not supplied in the body because the source leaves it unstated. Exact modern letter concordance remains open.
 [^xviii-q5-lazarus1a]: PA192-IA1. Heading reads Luke 16, Sermon 1, against raw OCR's 15. The claim about the minister's ignorance is kept as a distinct short extract.
 [^xviii-q5-lazarus1b]: PA192-IA1. Judas's betrayal, the full list of interventions, and the reward clause retained. The opening “he” refers to Christ in the source's context; no name is supplied in the quotation itself. Exact independent sermon section remains open.
+
+[^xviii-q5-ambrose228]: PA193. Printed chapter 28 retained; independent chapter/paragraph concordance for this clerical-discipline passage remains open. Both assignment to office and the complete medical analogy are retained.
+[^xviii-q5-augustinejohn46]: PA193. Parallel verified in Augustine, Tractate on John 46.8 (https://www.newadvent.org/fathers/1701046.htm). Musculus omits intervening material found in the complete tractate; no material absent from this source is inserted. No marginal note is printed for this extract.
+[^xviii-q5-ambrose83]: PA193. Historical Sermon 83 attribution and numbering retained without claiming a modern Ambrosian concordance. The repeated contrasts between grief, correction, and love are all preserved.
+[^xviii-q5-augustine64]: PA193. Historical letter numeral 64 retained; modern letter concordance remains open. The qualification “of a few” is present in the source and is not omitted.
+[^xviii-q5-augustinegalatians]: PA193. The refusal to travel on the day after the Kalends is retained as the source's example, without replacing it with a generic statement about superstition. The awkward syntax concerning customary sins and repeated toleration is rendered closely; exact independent section concordance remains open.
+[^xviii-q5-bernard23]: PA193–PA193-IA1. Page join subdi-/torum completed. Psalm 2:10 underlies “Be instructed.” The source's typo in the swelling-breasts clause is understood as the Latin borrowing typhus, pride; it is not translated as a physical tumor. Historical sermon numbering retained.
+[^xviii-q5-bernard29]: PA193-IA1. The repetition “after rebukes and through rebukes” is deliberate in the source and retained. No material is supplied beyond this short extract.
+[^xviii-q5-cyril434]: PA193-IA1. Scan reads Chapter 34 against the poor raw OCR. John 7:7 informs the final sentence. Exact concordance with the transmitted Latin commentary remains open.
+[^xviii-q5-gregorya]: PA193-IA1. Parallel located in Gregory Nazianzen, Oration 2.30–31 (https://www.newadvent.org/fathers/310202.htm). The source's awkward “those to whom the sufferings also belong” is retained, rather than silently substituting the smoother independent translation's experience of treatment. The Latin starting-enclosure image is retained.
+[^xviii-q5-gregoryb]: PA193-IA1–PA194. Page join con-/niuere completed. Parallel located in Oration 2.32. The source's paradoxes and both alternatives of praise/rejection are retained; its closing compressed syntax is not expanded into additional examples.
+[^xviii-q5-gregoryc]: PA194. Parallel verified in Oration 2.34. The royal road and refusal to turn aside allude to Numbers 20:17 and Proverbs 4:27. Two source paragraphs retained.
+[^xviii-q5-gregoryd]: PA194–PA194-IA1. Page join completed. Parallel verified in Oration 2.44–45. The source's linguis is translated “tongues,” not silently changed to the independent translation's “minds.” Biblical allusions include 1 Corinthians 2:6; 3:1–2; Hebrews 5:12–14; Romans 14:2. The Latin vis-/ilem in the page-ending food clause is treated provisionally as a defective virilem, “manly,” supported by the parallel; the defective printed reading is disclosed here. The extract ends at the response to milk and vegetables; later words from the complete oration are not added.
+[^xviii-q5-agde]: PA194-IA1. No marginal note or canon number printed. The thirty-day exclusion and alternative corporal punishment are both retained. Exact canon concordance remains open.
+[^xviii-q5-orleans]: PA194-IA1. No marginal note, council ordinal, or canon number printed. Both removal from office and exclusion from communion are retained. Identification of the particular Orléans council remains open.
+[^xviii-q6-chrysostomtimothy]: PA194-IA1. The heading prints Timothy without specifying First or Second; that ambiguity is retained. The distinction between obedience to a merely human speaker and Christ speaking in the apostle is kept. Compare 2 Corinthians 13:3; exact homily concordance remains open.
+[^xviii-q6-decretum61]: PA194-IA1. All three paragraphs under the single source heading and marginal note are preserved, including their categorical assertions; these are historical quotations, not editorial endorsements. Causa 6, Question 1 is retained without inventing individual canon numbers. Matthew 10:24/Luke 6:40 underlies the repeated master/disciple saying. Exact canonical subdivisions and underlying decretal attributions remain open.
+
+[^xviii-q6-decretum71]: PA195. The passage repeats Cyprian's bishop-and-Church argument already encountered in this volume. The source gives Decretum Causa 7, Question 1; that citation is preserved. Exact canon numbering remains open.
+[^xviii-q6-decretum113]: PA195. The categorical sentence is preserved without supplying qualifications from other canonical passages. The maxim is attested in the canonical tradition; comparison located in the digitized Decretum tradition (https://geschichte.digitale-sammlungen.de/decretum-gratiani//kapitel/dc_chapter_1_1924), but the precise subdivision for Musculus's wording remains to be collated.
+[^xviii-q7-bede]: PA195. The source gives no book or chapter numeral. Scriptural examples correspond to Acts 7:22, Daniel 1:4/17, Acts 17:28, 1 Corinthians 15:33, and Titus 1:12. Exact Bedan concordance remains open.
+[^xviii-q7-ambrose]: PA195. The repeated “we read” is retained. The source's ne negligantur, “lest they be neglected,” is not silently altered to a more explanatory reading. Exact commentary subdivision remains open.
+[^xviii-q7-jerome]: PA195. All five named disciplines and the contrast with knowledge of godliness are preserved. Exact independent commentary section remains open.
+[^xviii-q7-clement]: PA195. The source explicitly calls the author Pope Clement and cites Decretum Distinction 37; both are retained as historical attribution, not certification of Clementine authorship. Exact canonical subdivision and underlying textual attribution remain open. The catchword Etiam does not match the opening of the following photographed page, which begins Question VIII (An etiam); no intervening text has been invented. Compare another witness before certifying this transition physically complete.
+[^xviii-q8-decretuma]: PA195-IA1. Full contrast between ministerial merit and Christ's word preserved, including the source's effecting of flesh and pouring forth of blood. Exact canon attribution and modern concordance remain open.
+[^xviii-q8-decretumb]: PA195-IA1. Judas's reception of the first Eucharist is the source's assertion and is retained. John 6:70 and 12:6 inform the quotation. Both rhetorical questions are preserved; exact canonical subdivision remains open.
+[^xviii-q8-decretumc]: PA195-IA1. The source expressly includes infant baptism and church consecration as well as the Eucharist; none is omitted or conflated. Exact canon subdivision remains open.
+[^xviii-q8-decretumd]: PA195-IA1–PA196. Page join completed, with both printed “And below” indicators retained. Isaiah 66:3 is quoted in the source's adapted wording, including fine flour and blasphemy; Ezekiel 9:4 and 1 Corinthians 11:29 underlie the later clauses. Exact constituent canonical/authorial passages remain open.
+[^xviii-q8-decretume]: PA196. Source Zabulo is a historical form for the devil, rendered accordingly. The water-and-stone comparison and its apparently paradoxical opening are retained. 1 Corinthians 3:6 is quoted; exact Decretum subdivision remains open.
+[^xviii-q8-petilian17]: PA196. Printed Chapter 17 retained without a supplied book number. No marginal note printed. The contrast between Peter and Judas is translated in full; modern section concordance remains open.
+[^xviii-q8-cresconius36]: PA196. Source heading Crescentium normalized to the conventional name Cresconius; Book 3, Chapter 6 retained. No marginal note printed. “Baptism” is construed as the subject of “worse,” as the argument requires.
+[^xviii-q8-bernard66]: PA196. The initial argument is an opponent's position, followed by the explicit “This is false”; quotation marks distinguish those voices. John 11:49–51; 6:70 and Matthew 23:2–3 underlie the examples. Caiaphas's description as bishop/pontiff and the source's statement about his death sentence are retained, not silently modernized. Historical sermon numbering retained.
+[^xviii-q8-augustinejohn46]: PA196–PA196-IA1. Join Phariseorum/mores completed. Parallel verified in Augustine, Tractate on John 46, in the vine-and-thorns discussion (https://www.newadvent.org/fathers/1701046.htm). The printed clause after Quaere originem uvae is defective or difficult to construe (vitis ... palmite ex radice); translated provisionally according to the clear parallel, tracing the grape through the branch to the vine's root. No marginal note printed. Matthew 23:3 supplies the final paired commands.
+
+[^xviii-q9-jerome]: PA196-IA1. 1 Samuel 12:3–5 and 1 Timothy 6:8 underlie the examples. The historical Oceanus attribution is preserved; exact independent section remains open.
+[^xviii-q9-bernard23]: PA196-IA1. The concluding printed Laicis is retained as “laypeople,” though the syntax and sense are problematic and may conceal a printing error. No conjectural replacement has been silently introduced. Historical Sermon 23 retained pending exact concordance.
+[^xviii-q9-decretuma]: PA196-IA1. Consignandis is rendered “to be signed,” retaining the historical wording for sacramental signing/sealing instead of silently replacing it with a later ritual description. Matthew 10:8 underlies the free-giving command. Honor in the disciplinary conclusion is rendered as ecclesiastical office/rank; exact canon numbering remains open.
+[^xviii-q9-decretumb]: PA196-IA1. The prohibition, participation clause, and deposition sanction are all retained. Simoniacal refers to the buying or selling of spiritual gifts, recalling Acts 8:18–24. Exact canon subdivision remains open.
+[^xviii-q9-decretumc]: PA196-IA1–PA197. Page join completed. The source's suspended opening condition, transition to the bishop's knowledge, exception for voluntary offerings, and two-month sanction are all retained; no missing sanction is supplied for the first conditional clause. Matthew 10:8 quoted. Exact canonical subdivision remains open.
+[^xviii-q9-decretumd]: PA197. The source's theological claim concerning death without baptism is retained as quoted historical material. No explanatory alternative or qualification is inserted into the text. Exact canon subdivision remains open.
+[^xviii-q9-chalcedon]: PA197. Printed Coepiscopum is rendered “co-bishop”; it may reflect a defective Chorepiscopum, rural bishop, but is not silently emended. The source's sanction “let him be anathema” is retained. Exact comparison with the council's simony canon remains open. No marginal note printed.
+[^xviii-q9-carthage]: PA197. The ordination passage is retained in its source position at the end of Question IX, despite its different immediate subject. No marginal note or canon number printed. Historical Fourth Carthage attribution retained pending canonical concordance.
+[^xviii-q10-epiphanius]: PA197. All three source identifiers, Book 3/Tome 1/Heresy 75, retained. The extract begins with unnamed persons; their names are not inserted without a verified context. Both Greek-derived institution names and the Pontus location are retained.
+[^xviii-q10-jerome]: PA197. The short contrast between providing for the poor and seeking private riches is retained in full. Exact independent letter/section concordance remains open.
+[^xviii-q10-justin]: PA197. The passage corresponds to Justin, First Apology 67 in conventional modern numbering (https://www.newadvent.org/fathers/0126.htm), although the source prints Apology 2. The historical heading is retained and the concordance disclosed here. No marginal note printed.
+[^xviii-q11-cyprian19]: PA197-IA1. Historical Book 1/Epistle 9 retained. The source's full Levitical analogy, eleven-tribe count, clerical support, and exclusion from offerings for the deceased are preserved. 2 Timothy 2:4 is quoted in the source's wording. The opening is a suspended “since” clause in the extract; no independent completion is invented. Parallel verified in ANF Epistle 65.1–2 (https://www.newadvent.org/fathers/050665.htm).
+[^xviii-q11-ambrose631]: PA197-IA1. Historical Book 6/Epistle 31 retained. Both repetitions “in a matter of faith” are deliberate and retained. Parallel verified in NPNF Letter 21.4 (https://www.newadvent.org/fathers/340921.htm); the source has putes, addressing the emperor, where the comparison translation has the speaker asking about himself. The source reading is retained.
+
+[^xviii-q11-ambrose631b]: PA198. Parallel verified in Ambrose, Letter 21.14–15 in the New Advent/NPNF numbering (https://www.newadvent.org/fathers/340921.htm). “Father of your Clemency” is the source's designation of Theodosius, retained without substituting a biological relationship. The initial “This” depends on the excerpt's original context; no missing argument is invented.
+[^xviii-q11-ambrose39]: PA198. Printed Book 3, Chapter 9 retained. The distinction between wishing to benefit all and being able to do so is preserved; exact paragraph concordance remains open.
+[^xviii-q12-origen16]: PA198. Genesis 47:22, Numbers 18:20, and Luke 14:33 underlie the contrast. The source's final “See more in the same place” is retained. Exact independent homily subdivision remains open.
+[^xviii-q12-chrysostom15]: PA198. No marginal note printed. The source says ad ista, “toward those things,” without a new explicit noun; the compressed reference is retained rather than expanded. Historical homily numbering retained.
+[^xviii-q13-origen11]: PA198-IA1. The firstfruits argument, repetition about God's gifts, and literal-observance conclusion are retained. The final Latin clause is syntactically suspended; the translation does not invent a missing continuation. 1 Corinthians 9:13–14 and Matthew 5:45 inform the passage. Exact independent homily subdivision remains open.
+[^xviii-q13-epiphanius80]: PA198-IA1. The heading reads Book 3, Tome 2, Heresy 80. Luke 10:7, 1 Corinthians 9:7, and 2 Timothy 2:6 underlie the citations. The source's added sufficiency-of-food sentence is retained. Exact independent passage concordance remains open.
+[^xviii-q13-chrysostom15]: PA198-IA1. The clause ipsos atque alios privent does not state an object for deprivation; this incompleteness is retained. The following clause about care of the Levites has compressed syntax, rendered provisionally with an explicit bracketed supplement. All five categories of support, including “other things,” are preserved.
+[^xviii-q13-jerome]: PA198-IA1–PA199. Page join completed; the marginal note printed on PA199 belongs to this extract and is retained here. Matthew 3:10/Luke 3:9 and Mark 12:42–44/Luke 21:2–4 underlie the examples. No title or letter number accompanies Jerome's name in the source.
+[^xviii-q13-augustine220]: PA199. Historical Augustine Sermon 220 attribution retained without certifying modern authorship or numbering. A parallel appears in the transmitted Caesarius homily collection, Homily XVI, itself citing Augustine (https://la.wikisource.org/wiki/Sermones_%28Caesarius%29); this locates a transmission parallel but does not settle the original authorship. Four separate source paragraphs are retained. The final per eos, “through them,” is grammatically awkward after “us” and is retained rather than silently altered. The claim that withholding tithes is taking others' property belongs to the quoted source.
+[^xviii-q13-decretuma]: PA199. All four shares retained in their printed order: bishop, clerics, buildings, poor/strangers. The marginal count of two clerical portions includes the bishop's share. Exact canon number remains open.
+[^xviii-q13-decretumb]: PA199. Repeated fourfold division retained as a distinct extract, including the different order of poor and buildings. Exact canon number remains open.
+[^xviii-q13-decretumc]: PA199. The source's marginal claim of four portions given to a presbyter is retained, although the text expressly assigns two to his administration. Gaudentius, the three-year duration, and the printed “And below” are retained. Exact canon attribution remains open.
+[^xviii-q13-decretumd]: PA199. All four purposes retained, including the bishop's household and hospitality. Exact canonical subdivision remains open; no author is supplied beyond the source's Decretum continuation heading.
+
+[^xviii-q14-jerome]: PA199-IA1. Historical Nicene prohibition and the virgin-bride/adulteress analogy are preserved. Exact section of the Oceanus letter remains open.
+[^xviii-q14-decretuma]: PA199-IA1. All ranks and the distinction between refusing reception and compelling return are retained. Exact canon number remains open.
+[^xviii-q14-decretumb]: PA199-IA1. The three prohibited grounds for transfer, including pressure from peoples and bishops, are all retained. Exact canon number remains open.
+[^xviii-q14-decretumc]: PA199-IA1. Both loss of the sought see and of the original see retained. This text is repeated with minor wording differences under Leo at the end of the question and is intentionally translated twice.
+[^xviii-q14-decretumd]: PA199-IA1. The short prohibition and double deprivation are retained as a separate extract. Exact canon number remains open.
+[^xviii-q14-decretume]: PA199-IA1. The exception for ecclesiastical benefit and its distinct procedures for bishops and lower clergy are preserved. Exact canon number remains open.
+[^xviii-q14-decretumf]: PA199-IA1–PA200. Page join absque completed. The extended marriage comparison, including its assertion concerning a husband's fornication, is historical source content and has not been silently harmonized with another treatment. Compare 1 Corinthians 7:10–11 and 2 Timothy 4:2. Apostolica vel regulari mutatione is rendered apostolic or regular transfer; exact decretal attribution remains open.
+[^xviii-q14-decretumg]: PA200. Romans 7:2–3 and 1 Corinthians 7:39 inform the marriage language; Matthew 10:23 supplies flight under persecution. The source's closing ut videlicet in locum viventis alter obrepat lacks the negative expected from the preceding prohibition. The resulting positive clause is retained here and flagged as a possible omitted non/ne, not presented as a settled coherent reading. Exact canonical text comparison remains outstanding.
+[^xviii-q14-decretumh]: PA200. The concluding quam diu successor eius quiescat in Domino is also attested in the independent canonical Latin tradition (https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6029936_001/pages/ldpd_6029936_001_00000350.html). Here quam diu with the prospective subjunctive is construed “until his successor rests in the Lord,” not “as long as” the successor is dead. Source vacat rather than vacet is rendered declaratively. Exact canon number remains open.
+[^xviii-q14-apostolica]: PA200–PA200-IA1. Page join per-/vadere completed. The exceptional benefit, religious progress, episcopal judgment, and earnest request are all retained. No marginal note or canon numeral printed.
+[^xviii-q14-apostolicb]: PA200-IA1. Separate canon retained without marginal note or numeral. The qualification concerning refusal to return is not omitted.
+[^xviii-q14-antherus]: PA200-IA1. This is the Pseudo-Isidorian Anterus letter, not an authenticated contemporary decree of the third-century pope. The Latin parallel, including Peter, Eusebius, and Felix, is available in the MGH Pseudo-Isidor edition (https://www.pseudoisidor.mgh.de/html/040.htm). The historical claims are retained as claims of this text; they are not independently certified biographies. Source Antheri is retained in the heading as Antherus. No marginal note printed; final etc. retained.
+[^xviii-q14-leo54]: PA200-IA1. The small heading numeral is read provisionally as 54 from the enlarged scan. This repeats the earlier Decretum extract, with the source's slight differences retained. Exact modern Leo letter concordance remains open. No marginal note printed.

@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **e7f20b2**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **6c20817**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV4/4. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA193 top, XVIII Question V, Ambrose next.**
+- Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9 complete. XVI QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA200-IA1, XVIII Question XV heading.**
 
 ## Source acquisition and limitations
 
@@ -720,3 +720,23 @@ Twenty-eight extracts and twenty-eight margins added. XVIII QI13/13;QII12/12 com
 ## T230–T233 — 2026-12-11
 
 Through PA192-IA1 translated and compared with enlarged scans and raw OCR, retaining all repetitions and cross-page joins. QIII complete: 30 headings (29 extracts and one reference-only pointer), 26 marginal notes. QIIII complete27/24;QV4/4. Hilary8.1 Latin comparison supports disclosed correction; Bernard repeated passage supports another. Unresolved Cyril attribution and Gregory reading remain explicit. Coverage394/554 source identifiers (71.1%;160remaining), not physical-page or word-weighted completion. ResumePA193. Earlier PDF remains stale;XVI QIIII count audit and Basil gap remain unresolved.
+
+## T234 — 2026-12-11
+
+Sixteen extracts and thirteen marginal notes added through PA194-IA1. QV complete18/15;QVI2/2. All four enlarged images and raw OCR compared; every cross-page join completed. Augustine John46.8 and Gregory Oration2.30–32/34/44–45 located; defective virilem reading explicitly corrected, other historical citation uncertainties retained. Coverage398/554 source identifiers (71.8%;156remaining), not physical pages or finished-book completion. ResumePA195. Bulk work throughPA192-IA1 pushed as6c20817;T234 currently local. Earlier PDF stale;prior audit gaps remain.
+
+## T235 — 2026-12-11
+
+Fifteen extracts and twelve margins added through the upper part ofPA196-IA1. QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9 complete. Enlarged scans and raw OCR compared;Augustine vine/thorns parallel supports a disclosed provisional correction. New source-sequence caution: PA195 catchword Etiam does not exactly match following QuestionVIII heading An etiam; alternate witness comparison required before physical-completeness certification. Coverage401/554 full source identifiers (72.4%;153 not fully translated), plus upperPA196-IA1. ResumeQuestionIX onPA196-IA1. No new PDF;earlier global audit gaps remain.
+
+## T236 — 2026-12-11
+
+Thirteen extracts and ten margins added throughPA197-IA1. QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9 complete. Enlarged scans and raw OCR compared. Justin source Apology2 corresponds to modernFirstApology67;difference disclosed. Bernard Laicis and Chalcedon Coepiscopum retained with cautions. Coverage404/554 source identifiers (72.9%;150remaining). ResumePA198. Earlier preview and unresolved global audits unchanged.
+
+## T237 — 2026-12-11
+
+Thirteen extracts and twelve margins added throughPA199. QXI4/4;QXII2/1;QXIII9/9 complete. Enlarged scans and raw OCR compared. AmbroseLetter21.4/14–15 and CyprianANF65.1–2 verified;source wording differences disclosed. Four repeated revenue-division extracts retained separately. Coverage407/554 full source identifiers (73.5%;147remaining). ResumePA199-IA1. No new PDF;global audit gaps remain.
+
+## T238 — 2026-12-11
+
+Thirteen extracts and nine margins added, completingQXIIII. All repetitions and qualifications retained;enlarged scans/OCR compared. Anterus identified in MGH Pseudo-Isidor;source attribution explicitly qualified. One positive clause apparently lacking a negative retained and flagged. Coverage409/554 full identifiers (73.8%;145 not fully translated), plus mostPA200-IA1. ResumeQuestionXV. Earlier preview and global audit gaps unchanged.
