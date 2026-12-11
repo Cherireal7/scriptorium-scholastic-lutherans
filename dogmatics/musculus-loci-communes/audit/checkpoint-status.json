@@ -1,7 +1,7 @@
 {
-  "master_sha256": "736856897e841bfbe6ae1e104e1aa512e2eb08edf6e9f0933810d2c7a9955503",
-  "word_count_including_notes_and_anchors": 254483,
-  "footnote_definitions": 1367,
+  "master_sha256": "841d4eb387d98fe550f7ba90ca334e605d7032ae2d47c97cadc5be98c944c81f",
+  "word_count_including_notes_and_anchors": 255202,
+  "footnote_definitions": 1373,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA154 top, LocusXV QuestionVIII next Ibidem extract. QVIII first13 extracts13 margins. Earlier Basil gap unresolved."
+    "PA154 lower, LocusXV QuestionVIII BernardDeCuteEtCarneAnimae next extract;continuesPA154-IA1. QVIII first19 extracts18 margins. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

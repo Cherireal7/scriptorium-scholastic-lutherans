@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><script:module xmlns:script="http://openoffice.org/2000/script" script:name="Module1" script:language="StarBasic">Sub Main
+Dim args(0) As New com.sun.star.beans.PropertyValue
+args(0).Name = "Hidden"
+args(0).Value = True
+Dim doc As Object
+Dim path As String
+path = "file:///Users/cheri/Documents/Github/scriptorium-scholastic-lutherans/catechetical/andreae-disputationes/review/build/house-proof.docx"
+doc = StarDesktop.loadComponentFromURL(path, "_blank", 0, args())
+doc.TextFields.refresh()
+Dim indexes As Object
+indexes = doc.getDocumentIndexes()
+Dim i As Integer
+For i = 0 To indexes.Count - 1
+indexes.getByIndex(i).update()
+Next i
+doc.TextFields.refresh()
+For i = 0 To indexes.Count - 1
+indexes.getByIndex(i).update()
+Next i
+Dim saveArgs(1) As New com.sun.star.beans.PropertyValue
+saveArgs(0).Name = "FilterName"
+saveArgs(0).Value = "Office Open XML Text"
+saveArgs(1).Name = "Overwrite"
+saveArgs(1).Value = True
+doc.storeAsURL(path, saveArgs())
+Dim filterData(0) As New com.sun.star.beans.PropertyValue
+filterData(0).Name = "IsSkipEmptyPages"
+filterData(0).Value = False
+Dim pdfArgs(2) As New com.sun.star.beans.PropertyValue
+pdfArgs(0).Name = "FilterName"
+pdfArgs(0).Value = "writer_pdf_Export"
+pdfArgs(1).Name = "Overwrite"
+pdfArgs(1).Value = True
+pdfArgs(2).Name = "FilterData"
+pdfArgs(2).Value = filterData()
+doc.storeToURL(Replace(path, ".docx", ".pdf"), pdfArgs())
+doc.close(True)
+StarDesktop.terminate()
+End Sub</script:module>

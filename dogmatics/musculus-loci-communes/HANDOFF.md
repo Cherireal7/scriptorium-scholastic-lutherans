@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **045e885**, 2026-12-11; T183–T186 pushed together. Remote master verified as045e885714301f3d5502c31a537035dca757642e.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIV translated. XV outline13 andScripture79 labels20 pointers complete;QI16/17,QII16/16,QIII22/22,QIIII34/33,QV7/7,QVI9/9,QVII8/8 complete;QVIII first13 extracts13 margins translated.
-- **Exact next untranslated point: PA154 top, LocusXV QuestionVIII, next Ibidem extract.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: Loci I–XIV and XV QI–VII translated;XV QVIII first19 extracts18 margins translated.
+- **Exact next untranslated point: PA154 lower, LocusXV QuestionVIII, Bernard De cute et carne animae; continuesPA154-IA1.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -618,3 +618,9 @@ Coverage313/554 fully traversed Google identifiers throughPA152 (56.5% source-se
 16 extracts and16 marginal notes added. QVII complete8/8;QVIII first13/13. Enlarged PA152-IA1 throughPA153-IA1 and rawOCR compared. Sermon393 comparison clarifies printed laborare against liberare;body flags the source reading. Celestine passage andProsper parallel located. Basil sentence breaks off before predicate;no completion invented. Psalm102.16 comparison helps with uncertain sicero/sincero;reading remains explicitly flagged.
 
 Coverage316/554 fully traversed Google identifiers throughPA153-IA1 (57.0% source-sequence coverage;238 remaining). These are source-image identifiers, not finalEnglishPDFpages or a physical completeness certification. ResumePA154.
+
+## T192 and requested working preview — 2026-12-11
+
+Six extracts and five marginal notes added onPA154;QVIII now19/18.316full source identifiers plus mostPA154 translated. ResumeBernardDeCuteEtCarneAnimae.
+
+User-requested incomplete PDF and matching DOCX: review/Musculus-Loci-1563-Vol-I-WORK-IN-PROGRESS.pdf and .docx. Snapshot throughPA153-IA1 (beforeT192),695PDFpages. Built bybuild-preview.py using adapted local formatter;Andreae files untouched. Embedded Palatino/IMFell fonts checked;expandedTOC,titleyear and finaltext checked;1381 footnote occurrences matchDOCXreferences (1367distinct masterdefinitions);title andbody rendered samples inspected. Preview is not a finished edition. Build manifest inreview/build/proof-manifest.json.

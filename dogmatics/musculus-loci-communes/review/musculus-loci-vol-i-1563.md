@@ -11659,7 +11659,43 @@ It is a slack and paralysed way of thinking to think of tomorrow's conversion an
 
 God promises you forgiveness when you turn from sins; he has not promised you the assurance of living long. Therefore let each one turn more quickly to the Lord, and let the ungodly forsake his way. If the last day enters suddenly, delay perishes, and condemnation remains.[^xv-q8-brothers71-again]
 
-<!-- RESUME: PA154 top, LocusXV QuestionVIII next Ibidem extract. QVIII first13 extracts13 margins. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA154 -->
+
+### In the Same Place
+
+*[Marginal note: The disadvantages of delaying repentance.]*
+
+If you wish to repent only when you cannot sin, your sins have left you, not you them. He is far removed from faith who waits for old age in order to repent. There is reason to fear lest, while he hopes for mercy, he fall into judgment. For he will not then find pardon who has now lost the time suitable for pardon. There he cannot obtain from God what he asks, who here was unwilling to hear what God commanded. He who neglects the time given for repentance pours forth prayers in vain before Christ's judgment seat.[^xv-q8-brothers71-third]
+
+### Augustine, Homily 43
+
+*[Marginal note: Repentance must not be deferred.]*
+
+He has promised you that on the day when you turn he forgets your past evils; but has he promised you tomorrow's life? God has beneficially made the day of death uncertain. It is God's mercy that a man does not know when he will die. The last day is hidden, so that all days may be watched.[^xv-q8-homily43]
+
+### Gregory Nazianzen, Apology
+
+*[Marginal note: That sins must not be concealed is explained by apt comparisons.]*
+
+Indeed, as much effort as we ought to expend in laying our diseases bare to physicians, so much do we expend to prevent the physicians' hands from gaining experience of them. We are strong and vigorous against ourselves, and industrious in guarding against being healed. For either we cunningly hide our sin in the manner of slaves, and conceal in the depths of the soul a kind of putrid and malignant disease, as though we could deceive that great eye of God while escaping human judgments; or we invent excuses for our sins and discover reasons by which to defend our passions; or, like the deaf asp that stops its ears lest it hear the voice of enchanters, we close our hearing and stubbornly resist being healed by the medicines of wisdom.[^xv-q8-gregory-apology]
+
+### In the Same Place
+
+*[Marginal note: Repentance must not be deferred.]*
+
+Let us not wait to be reproved by others, but examine ourselves. Confession and flight from sin are a great remedy for wickedness.[^xv-q8-gregory-again]
+
+### Bernard, On the Interior House, Chapter 37
+
+*[Marginal note: Sin promptly disclosed is promptly healed, and crime is increased by silence.]*
+
+For sin disclosed is quickly healed. But crime is increased by silence. If a vice is made manifest, it becomes small from being great; if it lies hidden, it becomes great from being very small. For swift confession swiftly brings healing.[^xv-q8-house37]
+
+### Bernard, Sermon 1 on the Conversion of Paul
+
+Let no one say in his heart: “These are light things; I do not care to correct them. It is no great matter if I remain in these venial and very small sins.” For this is impenitence; this is blasphemy against the Holy Spirit, unforgivable blasphemy.[^xv-q8-conversion1]
+
+<!-- RESUME: PA154 lower, LocusXV QuestionVIII BernardDeCuteEtCarneAnimae next extract;continuesPA154-IA1. QVIII first19 extracts18 margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -14169,3 +14205,10 @@ God promises you forgiveness when you turn from sins; he has not promised you th
 [^xv-q8-homily42]: PA153-IA1. The scan reads Homily42. The repeated calls to pardon past sins and cease future sins, and both the drops/river and cracks/ship analogies, are retained. Exact historical homily numbering remains open.
 [^xv-q8-brothers71]: PA153-IA1. The scan reads Sermon71, against incomplete OCR. Historical attribution retained; the Sermons to the Brothers require attribution scrutiny and are not authenticated solely by this heading. The physical metaphor paralytica is retained. Exact independent location remains open.
 [^xv-q8-brothers71-again]: PA153-IA1. A separate Ibidem extract. Isaiah55:7 underlies “let the ungodly forsake his way”; the final contrast between delay and condemnation is translated in full. Attribution caveat as in the preceding note.
+
+[^xv-q8-brothers71-third]: PA154. This is another separate Ibidem extract under the historical Sermon71 to the Brothers heading. Its earlier comparison between leaving sins and being left by them is repeated in full, followed by the warnings concerning old age and judgment. The attribution caveat attached to the preceding extracts remains applicable.
+[^xv-q8-homily43]: PA154. Historical Homily43 retained. The passage is located in [Augustine, Sermon39 §1](https://www.augustinus.it/latino/discorsi/discorso_050_testo.htm). Musculus omits intervening statements about the astrologer and reflection on one's last day; those statements have not been imported. The complete printed extract and its concluding contrast are preserved.
+[^xv-q8-gregory-apology]: PA154. Historical Apology heading retained. The medical, slave, and deaf-asp analogies are all translated, including the reference to God's eye. Psalm57:5–6 (English58:4–5) underlies the asp image. Exact independent paragraph and Latin intermediary remain uncollated.
+[^xv-q8-gregory-again]: PA154. A distinct Ibidem extract. Both self-examination and confession together with flight from sin are retained. Exact independent paragraph remains open.
+[^xv-q8-house37]: PA154. Historical Bernard attribution and Chapter37 retained without authenticating the transmitted Interior House from the heading alone. Both directions of the contrast, great becoming small and small becoming great, are preserved. Exact independent recension remains open.
+[^xv-q8-conversion1]: PA154. Historical Sermon1 retained. No separate marginal note accompanies this extract in the scan. Its claim identifies deliberately remaining in sin with impenitence and blasphemy; it is translated without softening or adding a doctrinal explanation not present in the excerpt. Exact independent subsection remains open.

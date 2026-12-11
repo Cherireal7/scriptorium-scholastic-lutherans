@@ -60,3 +60,5 @@ T183–T186:17 extracts17 margins;XV QIIII now27/27. ResumePA149-IA1 bottom Fulg
 T187–T189:28 extracts27 margins. XV QIIII34/33,QV7/7,QVI9/9 complete;QVII5/5. ResumePA152-IA1 top. SeeP257–P259. Fulgentius three/thirty-year variant and truefalse nunquam/unquam disclosed.
 
 T190–T191:16 extracts16 margins;QVII8/8 complete,QVIII13/13. ResumePA154top. SeeP260–P261.316/554 source-image identifiers traversed;238remaining.
+
+T192:6extracts5margins;resumePA154lower BernardDeCuteEtCarneAnimae. Requested695page WIPpreview is snapshot throughPA153-IA1, beforeT192.
