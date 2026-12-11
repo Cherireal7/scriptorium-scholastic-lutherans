@@ -12675,7 +12675,217 @@ If anything remains which divine Scripture does not determine, we ought to recei
 
 Do you seek the faith, Emperor? Hear it, not from new little papers, but from the books of God. Remember that it is not in a question of philosophy, but in the doctrine of the Gospel. Remember that there is none of the heretics who does not now lie that he preaches according to the Scriptures the things by which he blasphemes.[^xvi-q3-hilary-constantius]
 
-<!-- RESUME: PA165-IA1 top, LocusXVI QuestionIII Chrysostom next. QII complete13/12;QIII first10extracts10margins. Earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA165-IA1 -->
+
+### Chrysostom, On Matthew, Chapter 22, Homily 41
+
+*[Marginal note: All things pertaining to salvation are contained in the Scriptures.]*
+
+Whatever is sought for salvation has now all been fulfilled in the Scriptures. He who is ignorant will find there what he may learn. He who is contumacious and a sinner will find the scourges of the future judgment, which he may fear. He who labours will find there the glories and the promises of everlasting life.[^xvi-q3-chrys-matt41]
+
+### Ambrose, Book 3, On Virgins
+
+*[Marginal note: All new things which Christ did not teach must be condemned.]*
+
+We rightly condemn all new things which Christ did not teach, because for the faithful Christ is the way. If, therefore, Christ did not teach what we teach, we too judge it detestable.[^xvi-q3-virgins3]
+
+### Augustine, On John, Tractate 49, Chapter 11
+
+*[Marginal note: All things that suffice for salvation have been written.]*
+
+For although the Lord Jesus had done many things, not all have been written, as the same holy evangelist himself testifies that the Lord Christ both said and did many things which have not been written. But those things were chosen to be written which seemed to suffice for the salvation of believers.[^xvi-q3-john49]
+
+### Maxentius, In the Book of Faith
+
+*[Marginal note: The Catholic faith, since it is perfect, must be believed not to receive increase.]*
+
+And first indeed, it is wicked to believe that the Catholic faith can receive any increase. For since it is perfect and full in all things, it cannot receive increase; for that without doubt receives increase which is imperfect. But if the question concerns not the understanding of the faith but words, this is not always contrary. For sometimes an addition of words makes an explanation of the faith, sometimes a corruption, which is not an increase but rather a detriment of the faith. Wherefore an addition of words is to be forbidden then, when it works not explanation but corruption or contrariety of the faith.[^xvi-q3-maxentius]
+
+### In the Same Place
+
+*[Marginal note: Whether some things may be brought forward which neither Scripture nor the synods say.]*
+
+Whence that also is superfluous which is objected to us: that what the synod does not say ought in no way to be said. For there are many things which are not said by the synod, nor in any canonical scripture, and yet, when reason has required it, we in no way hesitate to bring them forward, as is “Trinity,” or when we say of the Father that he is unbegotten, and many other things. For in matters one must not consider, as the most blessed Augustine says, what the usage of our speech permits or does not permit to be said, but what understanding of the things themselves shines forth.[^xvi-q3-maxentius-synod]
+
+## Question IIII. Who Is the Best Reader and Interpreter of Scripture? And Where Is the Understanding of Scripture to Be Sought?
+
+### Answer
+
+### Origen, On Exodus, Homily 12
+
+*[Marginal note: One must not only study diligently, but also pray to God for the genuine understanding of Scripture.]*
+
+Whence it is shown that not only must study be applied by us for learning the sacred letters, but also that we must make supplication to the Lord and entreat him day and night that the Lamb from the tribe of Judah may come and, himself taking the sealed book, may deign to open it. For it is he who, opening the Scriptures,
+
+<!-- source: BNBBAAAAcAAJ, PA166 -->
+
+kindles the hearts of the disciples, so that they say: “Was not our heart burning within us, while he opened to us the scriptures?”[^xvi-q4-exodus12]
+
+### Origen, On Leviticus, Homily 9
+
+*[Marginal note: What the nourishments of the spirit are.]*
+
+The nourishments of the spirit, therefore, are divine reading, constant prayers, the word of doctrine. By these foods it is nourished, by these it grows strong, by these it is made victor.[^xvi-q4-lev9]
+
+### Origen, On Numbers, Homily 27
+
+*[Marginal note: In the holy letters nothing is idle or superfluous.]*
+
+But we cannot say this of the letters of the Holy Spirit, that anything in them is idle or superfluous, even if to some they seem obscure. Rather we ought to do this: turn the eyes of our mind to him who commanded these things to be written, and ask of him the understanding of them.[^xvi-q4-num27]
+
+### Origen, On Jesus Nave, Homily 8
+
+*[Marginal note: With what zeal Holy Scripture is to be read.]*
+
+We beseech you, O hearers of the sacred volumes, not to hear the things which are read with weariness or distaste because their narration seems less delightful. For you ought to know that the things which are read are indeed worthy of the utterance of the Holy Spirit, but to explain them we need the grace of the Holy Spirit.[^xvi-q4-joshua8]
+
+### Hilary, On the Trinity, Book 3
+
+*[Marginal note: In divine effects nothing must be treated by the opinion of the human mind.]*
+
+Nothing, therefore, in divine effects must be treated by the opinion of the human mind, nor does the material of his handiwork pass judgment on its creator. But foolishness must be taken up by us that we may take up wisdom: not in the sense of imprudence, but in the consciousness of our nature, so that what the reason of earthly thought does not conceive, the reason of divine power may in turn instil into us.[^xvi-q4-hilary3]
+
+### In the Same Work, Book 4
+
+*[Marginal note: Since human eloquence does not suffice for explaining divine things, why we nevertheless use human words in explaining them.]*
+
+But we are not ignorant that, for explaining divine matters, neither the speech of men nor a comparison with human nature can suffice. For what is unspeakable has no limit and measure of any signification, and what is spiritual is different from the appearance and example of bodily things. Yet, since the discourse is about heavenly natures, those very things which are contained in the perception of minds must be expressed by the common usage both of nature and of speech: not indeed befitting the dignity of God, but necessary to the weakness of our understanding, since we are to speak by our own things and words of the things which we both perceive and understand.[^xvi-q4-hilary4]
+
+### In the Same Place
+
+*[Marginal note: An account must be rendered by us, not of the divine sayings, but of our understanding.]*
+
+For an account must be rendered by us, not of the divine sayings, but of our understanding.[^xvi-q4-hilary4-account]
+
+### In the Same Work, Book 5
+
+*[Marginal note: Sense is to be followed from the words, and not the reverse.]*
+
+Words declare the sense; the sense declares the motion of reason; truth stirs the motion of reason. From the words, therefore, let us follow the sense; and from the sense let us understand the reason; and from the reason let us apprehend the truth.[^xvi-q4-hilary5]
+
+### In the Same Work, Book 8
+
+*[Marginal note: Faith is not from our own choice.]*
+
+For faith is to be entered upon not from our own choice, but from the powers of the things said.[^xvi-q4-hilary8]
+
+### Hilary, On Psalm 65
+
+*[Marginal note: What is proper to apostolic doctrine.]*
+
+For this is proper to apostolic doctrine: to preach God from the Law and the Prophets in the Gospels.[^xvi-q4-psalm65]
+
+<!-- source: BNBBAAAAcAAJ, PA166-IA1 -->
+
+### The Same, On Psalm 118
+
+*[Marginal note: Scripture is a guide on the way of life.]*
+
+For all heavenly doctrine is a guide for us on the way of life, which, like a lamp in this night of the world, is to be carried before us whenever we either do or think or speak anything, so that we may use it for every advance of any undertaking whatever.[^xvi-q4-psalm118]
+
+### Hilary, To Constantius Augustus
+
+*[Marginal note: The Scriptures consist not in reading, but in understanding.]*
+
+The Scriptures consist not in reading but in understanding; they consist not in prevarication but in charity.[^xvi-q4-constantius]
+
+### Hilary, On Psalm 125
+
+*[Marginal note: Where the understanding of Scripture is to be sought.]*
+
+It is not, therefore, from ourselves that we understand, but from him who made the things that were unknowable to be understood. Therefore understanding is to be hoped for from him who will both open to those who knock, and show to those who seek, and not refuse to those who ask.[^xvi-q4-psalm125]
+
+### Hilary, On the Trinity, Book 4
+
+*[Marginal note: Understanding is to be taken from the causes of speaking.]*
+
+For the understanding of things said is to be taken from the causes of saying them, because the thing is not subject to the word, but the word to the thing.[^xvi-q4-hilary4-causes]
+
+### In the Same Work, Book 7
+
+*[Marginal note: Of God one must speak only by the word of God.]*
+
+For concerning the things of God, once the utterances of men are left aside, there is no other speech than the word of God; all the rest are narrow, and confined, and hindered, and obscure. If anyone wishes to demonstrate this by other words than those by which it was spoken by God, either he himself does not understand, or he leaves it not to be understood by those who read.[^xvi-q4-hilary7]
+
+### In the Same Work, Book 9
+
+*[Marginal note: Whence the understanding of things said is to be taken.]*
+
+Let the understanding of things said be looked for either from what precedes or from what follows.[^xvi-q4-hilary9]
+
+### In the Same Work, Book 2
+
+*[Marginal note: How the Word of God is to be interpreted.]*
+
+For there have arisen many who have taken it upon themselves to interpret the simplicity of the heavenly words according to the sense of their own will, not according to the plain meaning of the truth itself, otherwise than the force of the sayings demanded. For heresy concerns the understanding, not the Scripture; and it is the sense, not the word, that becomes the crime.[^xvi-q4-hilary2]
+
+### In the Same Work, Book 1
+
+*[Marginal note: Who is the best reader of the Word of God.]*
+
+He is the best reader who looks for the understanding of things said from the things said rather than imposes it, and who has carried away more than he brought, and does not compel that to seem to be contained in the sayings which he had presumed, before reading, was to be understood.[^xvi-q4-hilary1-reader]
+
+### Basil, On the Holy Spirit, Book, Chapter 1
+
+*[Marginal note: With what zeal Scripture is to be read.]*
+
+For not to hear theological terms with a yawn, but to strive to search out the meaning hidden in each word and syllable, belongs not to those who are sluggish toward godliness, but to those who know the aim of our calling: that it is set before us to become like God, so far as is possible to human nature.[^xvi-q4-basil-spirit1]
+
+### Chrysostom, On Genesis, Chapter 1, Homily 4
+
+*[Marginal note: The divine utterances are to be heard with great zeal: explained by a likeness.]*
+
+For as to be hungry is an indication of bodily health, so also to hear the divine utterances with great
+
+<!-- source: BNBBAAAAcAAJ, PA167 -->
+
+zeal is the surest proof of the soul's good health. For which reason our Lord Jesus Christ also, in his beatitudes which he promised on the mount, said: “Blessed are they which do hunger and thirst after righteousness: for they shall be filled.”[^xvi-q4-genesis4]
+
+### In the Same Work, Chapter 2, Homily 15
+
+*[Marginal note: To love the divine utterances is an indication of the soul's health.]*
+
+For as to be hungry is a sign of good health, so to love the divine utterances will be the greatest indication of spiritual health.[^xvi-q4-genesis15]
+
+### Jerome, In the Apology, Book Against Jovinian
+
+*[Marginal note: What the duty of a commentator is.]*
+
+It was my purpose not to drag the Scriptures to my own will, but to say what I understood the Scriptures to mean. It is the duty of a commentator to set forth not what he himself wishes, but what he thinks is meant by the one whom he interprets; otherwise, if he says contrary things, he will be not so much the interpreter as the adversary of the one he strives to explain.
+
+Certainly, wherever I am not interpreting the Scriptures and speak freely from my own sense, let whoever pleases rebuke me.[^xvi-q4-jerome-apology]
+
+### Ambrose, To the Corinthians 1, Chapter 1
+
+*[Marginal note: Christian preaching does not need the pomp and adornment of speech.]*
+
+Because Christian preaching does not need the pomp and adornment of speech, therefore fishermen, unskilled men, were chosen to preach the Gospel, so that the truth of doctrine might commend itself, with power as its witness, lest it should seem acceptable by the craft of men and the cunning of human wisdom, and not by truth, like the disciplines invented by men, in which not reason, not power, but the arrangement of words is sought. And for this reason he seeks his own glory who wishes to adorn the faith of Christ with words; for he obscures it with the splendour of words, so that not it, but he himself, is praised.[^xvi-q4-ambrosiaster-1cor1]
+
+### Augustine, On John, Tractate 9, On Chapter 2
+
+*[Marginal note: All Scripture without Christ is insipid and foolish.]*
+
+Read all the prophetic books: if Christ is not understood, what will you find so insipid and foolish? Understand Christ there, and what you read not only has savour but even intoxicates, changing the mind from the body, so that, forgetting the things that are behind, you reach forth unto those things which are before.[^xvi-q4-john9]
+
+### In the Same Work, Tractate 29, On Chapter 5
+
+*[Marginal note: Understanding is the reward of faith.]*
+
+For understanding is the reward of faith. Therefore do not seek to understand in order to believe, but believe in order to understand, since “unless you believe, you will not understand.”[^xvi-q4-john29]
+
+### In the Same Work, Tractate 40, On Chapter 8
+
+*[Marginal note: We believe in order to know; we do not know in order to believe.]*
+
+For we believe in order to know; we do not know in order to believe. For what we are going to know, eye has not seen, nor ear heard, neither has it entered into the heart of man. For what is faith, except to believe what you do not see?[^xvi-q4-john40]
+
+### Augustine, On True Innocence, Book, Question 27
+
+*[Marginal note: No one is so learned that he does not need illumination from above.]*
+
+No one is so learned, no one so taught, that he does not need illumination from above. For no increases of divine goods are so sufficient that there does not always remain something which the rational mind may desire both to understand and to carry out.[^xvi-q4-innocence27]
+
+<!-- RESUME: PA167 bottom, LocusXVI QuestionIIII Augustine TrueInnocence Q193 next. QIIII first28extracts28margins. -->
 
 
 
@@ -15465,3 +15675,67 @@ Do you seek the faith, Emperor? Hear it, not from new little papers, but from th
 [^xvi-q3-origen-lev5]: PA165. This repeats the extract already given in Question II with a different marginal note. Here the source omits the clause explaining “because this is called the third day” and gives 1 Corinthians 13:9 in indirect speech; the shorter printed form is translated, not harmonized with the earlier one.
 
 [^xvi-q3-hilary-constantius]: PA165. The heading prints *AD CONSTANTINVM AVGVSTVM*; the passage belongs to Hilary's second book addressed to the Emperor Constantius (*Ad Constantium* II.8–9). The printed name is retained in the heading and the historical addressee disclosed here. Catchword *Chry-* introduces the next heading.
+
+[^xvi-q3-chrys-matt41]: PA165-IA1. Historical Chapter 22, Homily 41 retained. The numbering matches the Latin *Opus imperfectum in Matthaeum*, transmitted under Chrysostom's name but not by him; the passage is not certified as genuine Chrysostom. Exact collation remains open.
+
+[^xvi-q3-virgins3]: PA165-IA1. Historical Book 3, *On Virgins*, retained. The exact location of this sentence in Ambrose has not yet been established and is disclosed as open.
+
+[^xvi-q3-john49]: PA165-IA1. Augustine, *Tractate on John* 49.1, on John 11, with John 20:30 and 21:25 in view. The printed chapter label 11 refers to the Gospel chapter. Exact independent collation remains open.
+
+[^xvi-q3-maxentius]: PA165-IA1. John Maxentius, the Scythian monk, *Libellus fidei*. *Improbum* is rendered “wicked.” Exact independent collation remains open.
+
+[^xvi-q3-maxentius-synod]: PA165-IA1. The synod is presumably Chalcedon, though the extract does not say so. Maxentius's appeal to Augustine's principle is retained as quoted; the Augustinian source of the maxim has not been independently located. This completes Question III: fifteen extracts and fifteen marginal notes.
+
+[^xvi-q4-exodus12]: PA165-IA1/PA166. Decorated initial *V* begins the answer. Revelation 5:5–9 and Luke 24:32 are in view. Musculus omits the KJV clause “while he talked with us by the way”; the printed form is retained. KJV “Did not our heart burn” is adjusted to the source's imperfect *erat ardens*. Exact homily collation remains open.
+
+[^xvi-q4-lev9]: PA166. Historical Homily 9 on Leviticus retained; exact collation remains open.
+
+[^xvi-q4-num27]: PA166. Historical Homily 27 on Numbers retained; exact collation remains open.
+
+[^xvi-q4-joshua8]: PA166. *Iesum Nave* is the Latin title of the Book of Joshua (Jesus son of Nun) and is retained. The homily numeral is slightly blurred and is read as 8; exact homily location remains open.
+
+[^xvi-q4-hilary3]: PA166. Hilary, *On the Trinity* III, on 1 Corinthians 1:18–25. The phrase *non in prudentiae sensu* is rendered as printed; exact paragraph collation remains open.
+
+[^xvi-q4-hilary4]: PA166. Corresponds to the opening argument of *On the Trinity* IV. Exact paragraph collation remains open.
+
+[^xvi-q4-hilary4-account]: PA166. A one-sentence extract; the marginal note repeats it nearly verbatim. Exact location in Book IV remains open.
+
+[^xvi-q4-hilary5]: PA166. The first clause is elliptical in Latin (*Verba sensum enunciant, sensus rationis motus, rationis motum veritas incitat*); the repeated verb is supplied in English. Exact paragraph collation remains open.
+
+[^xvi-q4-hilary8]: PA166. *Ex dictorum … virtutibus* is rendered literally, “from the powers of the things said.” Exact paragraph collation remains open.
+
+[^xvi-q4-psalm65]: PA166. Hilary, *Tractate on Psalm* 65 (Vulgate numbering). The page's foot catchword *Idem* is the opening of the next heading on PA166-IA1, not part of this sentence. Exact paragraph collation remains open.
+
+[^xvi-q4-psalm118]: PA166-IA1. Hilary's *Tractates on Psalm 118* (Vulgate; Psalm 119 in English Bibles), with Psalm 119:105 in view. Exact section remains open.
+
+[^xvi-q4-constantius]: PA166-IA1. Corresponds to Hilary, *Ad Constantium* II.9. The heading prints *AD CONSTAN.*, an abbreviation that here suits Constantius; compare the earlier heading printed *Constantinum*.
+
+[^xvi-q4-psalm125]: PA166-IA1. The printed numeral is unclear in an enlarged crop and could be read 115 or 125. Hilary's surviving tractates include Psalm 125 but not Psalm 115, so 125 is adopted provisionally; Matthew 7:7–8 is in view. Exact collation remains open.
+
+[^xvi-q4-hilary4-causes]: PA166-IA1. Corresponds to Hilary, *On the Trinity* IV.14. Exact collation remains open.
+
+[^xvi-q4-hilary7]: PA166-IA1. Musculus prints *relictus hominum eloquijs*; modern texts of *On the Trinity* VII.38 read differently. The phrase is rendered as an absolute, “once the utterances of men are left aside”; no emended Latin is silently adopted.
+
+[^xvi-q4-hilary9]: PA166-IA1. Corresponds to the interpretive rule repeated in *On the Trinity* IX (compare IX.2). Exact collation remains open.
+
+[^xvi-q4-hilary2]: PA166-IA1. Corresponds to *On the Trinity* II.3. *Absolutione* is rendered “plain meaning.” Exact collation remains open.
+
+[^xvi-q4-hilary1-reader]: PA166-IA1. Corresponds to *On the Trinity* I.18. Exact collation remains open.
+
+[^xvi-q4-basil-spirit1]: PA166-IA1. Basil, *On the Holy Spirit* 1.2, in Latin translation. The heading's “Book” has no numeral in the print. Exact collation remains open.
+
+[^xvi-q4-genesis4]: PA166-IA1/PA167. Chrysostom, *Homilies on Genesis*, historical Homily 4. Matthew 5:6 follows the KJV. The sentence runs across the page join; the marginal note sits beside its conclusion on PA167.
+
+[^xvi-q4-genesis15]: PA167. Historical Chapter 2, Homily 15 retained; exact collation remains open.
+
+[^xvi-q4-jerome-apology]: PA167. Jerome's apology for his books against Jovinian is his Letter 48 to Pammachius (compare 48.17 for the commentator's duty). The final sentence is printed as a separate paragraph within the same extract and has been kept separate. Exact collation remains open.
+
+[^xvi-q4-ambrosiaster-1cor1]: PA167. The commentary on Paul's letters transmitted under Ambrose's name (Ambrosiaster), on 1 Corinthians 1:17. Historical Ambrose attribution retained in the heading. *Euangelizarent* is rendered “preach the Gospel.” Exact collation remains open.
+
+[^xvi-q4-john9]: PA167. Augustine, *Tractate on John* 9.3. Philippians 3:13 follows the KJV in its last clause. Exact collation remains open.
+
+[^xvi-q4-john29]: PA167. Augustine, *Tractate on John* 29.6, on John 7; the printed chapter label reads 5 in an enlarged crop and is retained as printed. The citation is Isaiah 7:9 in the Old Latin/Septuagint form, which differs from the KJV and is translated from the source.
+
+[^xvi-q4-john40]: PA167. Augustine, *Tractate on John* 40.9, on John 8; the chapter numeral is read as 8 from an enlarged crop. 1 Corinthians 2:9 follows the KJV's wording, adjusted to the source's order.
+
+[^xvi-q4-innocence27]: PA167. The collection called *On True Innocence* corresponds to Prosper's *Sentences* drawn from Augustine; compare the earlier notes on that title. Historical Question 27 retained; exact collation remains open.

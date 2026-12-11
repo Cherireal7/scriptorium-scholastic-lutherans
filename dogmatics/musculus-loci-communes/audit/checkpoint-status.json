@@ -1,7 +1,7 @@
 {
-  "master_sha256": "24016e4413264ba3ca4168efdc7e0f4d3ad3454d66c2f03b006b87a408a9f070",
-  "word_count_including_notes_and_anchors": 273911,
-  "footnote_definitions": 1527,
+  "master_sha256": "b67038bbb25a14c32977a6b38c8e015cc130bb975936c1664fe5e8c677884800",
+  "word_count_including_notes_and_anchors": 277243,
+  "footnote_definitions": 1559,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA165-IA1 top, LocusXVI QuestionIII Chrysostom next. QII complete13/12;QIII first10extracts10margins. Earlier Basil gap unresolved."
+    "PA167 bottom, LocusXVI QuestionIIII Augustine TrueInnocence Q193 next. QIIII first28extracts28margins."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
