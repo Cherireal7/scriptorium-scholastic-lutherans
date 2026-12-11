@@ -66,3 +66,7 @@ T192:6extracts5margins;resumePA154lower BernardDeCuteEtCarneAnimae. Requested695
 T193–T195:19extracts20margins;QVIII20/19,QIX11/11 complete,QX7/8. ResumePA156-IA1top. SeeP263–P265.321/554 identifiers traversed;233remaining.
 
 T196–T197:21extracts21margins;QX17/18complete,QXI11/11. ResumePA157-IA1bottom AmbroseRepentance1.2. SeeP266–P267.
+
+T198: nine extracts/nine margins; QXI20/20. ResumePA158-IA1top. SeeP268. Bulk push througha21f780 verified.
+
+T199:11extracts11margins;QXI24/24complete;QXII7/7. ResumePA159bottom AmbroseCanticles3. SeeP269.

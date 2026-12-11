@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified translation bulk push: **045e885**, 2026-12-11; T183–T186 pushed together. Remote master verified as045e885714301f3d5502c31a537035dca757642e.
+- Latest verified translation bulk push: **a21f780**, 2026-12-11; remote master verified as a21f7805d9fa9e527d8e76e97cb97c202d5433d5.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: Loci I–XIV and XV QI–X translated;XV QXI first11 extracts11 margins translated.
-- **Exact next untranslated point: PA157-IA1 bottom, LocusXV QuestionXI, Ambrose On Repentance Book1 Chapter2; continuesPA158.** Earlier Basil gap unresolved.
+- Latest translation: Loci I–XIV and XV QI–XI translated; XV QXII first7 extracts7 margins translated.
+- **Exact next untranslated point: PA159 bottom, LocusXV QuestionXII, Ambrose On Canticles Sermon3; continuesPA159-IA1.** Earlier Basil gap unresolved.
 
 ## Source acquisition and limitations
 
@@ -636,3 +636,11 @@ Coverage321/554 fully traversed source-image identifiers throughPA156 (57.9%;233
 21 extracts and21 marginal notes added. QX complete17/18;QXI first11/11. EnlargedPA156-IA1 throughPA157-IA1 andrawOCR compared. ProsperSentence72 located;the peccavi syllable argument retained explicitly inLatin. Medical analogies retained in full. A defectiveChrysostomThessalonians clause is flagged with a provisional bracketed aid;exactcomparison remains open.
 
 Coverage323/554 fully traversed identifiers throughPA157 plus mostPA157-IA1 (58.3%;231not fully translated). Not a physical-page orword-weighted completion measure. ResumePA157-IA1 bottom. Requested695page preview remains the earlier snapshot throughPA153-IA1.
+
+## T198 — 2026-12-11
+
+Nine extracts and nine marginal notes added; QXI20/20. Enlarged PA157-IA1/PA158 and raw OCR compared. Ambrose historical1.2 corrected in note to comparison2.1.5; DeVitaChristiana parallel located, attribution not certified. Coverage325/554 identifiers throughPA158 (58.7%;229not fully translated). ResumePA158-IA1top. Earlier695page preview remains throughPA153-IA1.
+
+## T199 — 2026-12-11
+
+Eleven extracts and eleven marginal notes added. QXI complete24/24;QXII first7/7. Enlarged PA158-IA1/PA159 and rawOCR compared. Bernard Latin parallel located;Basil dubitationem retained and flagged as potentially defective. Coverage326/554 fully traversed identifiers throughPA158-IA1 plus mostPA159 (58.8%;228not fully translated). ResumePA159bottom. Earlier695page preview unchanged.

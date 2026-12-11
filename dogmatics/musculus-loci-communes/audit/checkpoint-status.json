@@ -1,7 +1,7 @@
 {
-  "master_sha256": "9ef86a7f8b388ddefebeace0a16c13903ac5790d85edca99ef730271cc856115",
-  "word_count_including_notes_and_anchors": 261090,
-  "footnote_definitions": 1413,
+  "master_sha256": "bd5bf6b2d47d3c499abdcecaecc42744e16fe16f10008fbef2594150f1915eec",
+  "word_count_including_notes_and_anchors": 263695,
+  "footnote_definitions": 1433,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA157-IA1 bottom, LocusXV QuestionXI AmbroseRepentanceBook1Chapter2 next;continuesPA158. QXI first11 extracts11 margins. Earlier Basil gap unresolved."
+    "PA159 bottom, LocusXV QuestionXII AmbroseOnCanticlesSermon3 next;continuesPA159-IA1. QXI complete24/24;QXII first7/7. Earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

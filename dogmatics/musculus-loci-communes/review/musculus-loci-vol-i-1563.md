@@ -11979,7 +11979,141 @@ The righteousness of the righteous will not deliver him on whatever day he sins,
 
 The righteous man falls seven times and will rise again. If he falls, how is he righteous? If he is righteous, how does he fall? But he does not lose the name of righteous who always rises again through repentance. And not only seven times, but seventy times seven, sins are forgiven the offender if he turns to repentance. He to whom more is forgiven loves more, etc.[^xv-q11-rusticus-seven]
 
-<!-- RESUME: PA157-IA1 bottom, LocusXV QuestionXI AmbroseRepentanceBook1Chapter2 next;continuesPA158. QXI first11 extracts11 margins. Earlier Basil gap unresolved. -->
+### Ambrose, On Repentance, Book 1, Chapter 2
+
+*[Marginal note: The effect of repentance.]*
+
+Let us, therefore, not be ashamed to confess our sins to the Lord. There is shame in each person's disclosing his crimes; but that shame
+
+<!-- source: BNBBAAAAcAAJ, PA158 -->
+
+ploughs his field, removes the ever-recurring thorns, cuts away the brambles, and brings to maturity the fruits which you believed were dead within you.[^xv-q11-ambrose-field]
+
+### In the Same Place, Chapter 6
+
+*[Marginal note: The effect of repentance.]*
+
+Thus also the people of Nineveh wept and escaped the destruction pronounced against their city. For so great is the medicine of repentance that God seems to change his sentence. It is therefore in your power to escape: the Lord wishes to be entreated, wishes that hope be placed in him, wishes that supplication be made to him. You are a man, and wish to be entreated before you forgive; and do you think that God will forgive you without being entreated?[^xv-q11-ambrose-nineveh]
+
+### Ambrose, In the Exhortation to Repentance
+
+*[Marginal note: Those who truly repent pass daily from life to life.]*
+
+I am certain that a baptized man, if he has led a life—I do not dare say without sin, but if he has led a life without crime—and has had other sins which are daily forgiven him as he says in prayer, “Forgive us our debts, as we also forgive our debtors,” and does to others what he desires God to do to him, when he has finished his day, does not finish his life, but passes from life to life.[^xv-q11-ambrose-exhortation]
+
+### Ambrose, Book 5 of the Letters, Letter 25
+
+*[Marginal note: What is to be wondered at is not that a man sins, but that he does not acknowledge his sin.]*
+
+For it is not to be wondered at that a man sins; but this is reprehensible, if he does not acknowledge that he has erred and does not humble himself before God.[^xv-q11-ambrose-letter25]
+
+### Augustine, On True and False Repentance, Chapter 5
+
+*[Marginal note: Small sins are great through negligence.]*
+
+Although sins are small through God's mercy, they are great through the negligence of sinners. For no sin is so small that it does not grow when neglected.[^xv-q11-truefalse5]
+
+### Augustine, Book of Soliloquies, Chapter 10
+
+*[Marginal note: Criminal sins become venial through confession.]*
+
+For through confession that becomes venial which was criminal in its commission.[^xv-q11-soliloquies10]
+
+### Augustine, Sermon 71 to the Brethren
+
+*[Marginal note: The danger of the impenitent.]*
+
+He who delays turning puts his soul in danger, because death does not delay; and if it finds the soul delaying to turn, it leads it away to torments.[^xv-q11-brethren71]
+
+### Augustine, Homily 28
+
+*[Marginal note: Sins must not be despised.]*
+
+Do not despise, my brethren, sins in which perhaps you have already formed a habit. For every sin grows cheap through habit, and becomes to a man as though it were nothing. It has already hardened and lost its pain. What is very rotten does not hurt; what does not hurt is to be accounted not healthy, but dead.[^xv-q11-homily28]
+
+### Augustine, On the Life of Christ, Book, Chapter 3
+
+*[Marginal note: Why God does not seem to punish sinners in the present.]*
+
+And for this reason God does not seem to punish sinners in the present: because, when he punishes, it is not recognized. For there are many whom no one understands to be judged in the present, even before the day of judgment, because of the multitude of their sins. But someone may say to me, if he has been able to see any sacrilegious man, bloodthirsty man, robber, forger, murderer, thief, swindler, adulterer, or one guilty of other crimes living a long time even in the present age: we have examples of very many by which we are able to prove that wicked and ungodly men, when the measure of their sins has been filled up, are judged even at this time, and that the present life is denied them no less than the future.[^xv-q11-lifechrist3]
+
+<!-- source: BNBBAAAAcAAJ, PA158-IA1 -->
+
+### In the Same Place
+
+*[Marginal note: God bears with sinners until they have filled up the measure of their sins.]*
+
+But we ought rather to understand this: each person is borne with by God's patience so long as he has not yet filled up the limit and measure of his sins; when this has been completed, he is immediately struck down, and no pardon is any longer reserved for him.[^xv-q11-life-limit]
+
+### In the Same Place, Chapter 4
+
+*[Marginal note: Even if God does not immediately punish sinners, but allows them to fill up the measure, he does not therefore love them.]*
+
+The sins of the Amorites have not yet been filled up until now. By this example we are most plainly instructed and taught that individuals are brought to their end according to the fullness of their sins, and are borne with, so that they may turn, as long as they have not brought the heap of their offences to completion. Let no one, I say, delude himself; let no one deceive himself. God does not love the wicked; he does not love sinners; he does not love the unrighteous; he does not love robbers, the cruel, and the ungodly. But he loves the righteous, the good, the godly, the humble, the innocent, and the meek, as it is written: “For you are not a God who desires iniquity. The wicked man will not dwell beside you, nor will the unrighteous remain before your eyes. You have hated,” says David, “all who work iniquity; you will destroy all who speak falsehood.”[^xv-q11-life-amorites]
+
+### Bernard, On the Psalm “He Who Dwells,” etc., Sermon 3
+
+*[Marginal note: The impenitent will hear the words: Depart, accursed, into eternal fire.]*
+
+It seems hard to you when it is said, “Repent.” You are mistaken; but one day you will hear a harsh word, a hard saying, an evil report: “Depart, accursed, into eternal fire.”[^xv-q11-bernard-psalm3]
+
+### Bernard, On Consideration, Book 1
+
+*[Marginal note: A description of a hard heart.]*
+
+No one of hard heart has ever attained salvation, unless perhaps God, taking pity on him, removed from him, according to the prophet, the heart of stone and gave him a heart of flesh. What, then, is a hard heart? It is that which is neither rent by compunction, nor softened by piety, nor moved by prayers; it does not yield to threats, and is hardened by scourges, etc.[^xv-q11-bernard-consideration]
+
+## Question XII. Do the Hope of Repentance and the Greatness of God's Grace Grant Any Licence to Sin? Is It Dangerous to Relapse into Former Offences against Conscience?
+
+### Answer
+
+### Tertullian, Book on Repentance
+
+*[Marginal note: Let no one become worse because God forgives as often as he sins.]*
+
+Far be it that anyone should interpret this as though the way were even now open for him to sin because it is open for repentance, and as though the abundance of heavenly clemency should give licence to human rashness. Let no one become worse because God is better, sinning as often as he is forgiven.[^xv-q12-tertullian]
+
+### Hilary, On Psalm 1
+
+*[Marginal note: Who are called intermediate between the godly and the ungodly.]*
+
+There are also some between the ungodly and the godly who are intermediate, mingled from both, yet properly belonging to neither, because they consist of both together. They are not to be admitted to faith, because some unbelief is mingled in them, nor assigned to unbelief, because they also have something of faith. For many
+
+<!-- source: BNBBAAAAcAAJ, PA159 -->
+
+are kept within the Church by the fear of God, yet the world's blandishments entice these same people to worldly vices. They pray because they fear; they sin because they wish to. They call themselves Christians because the hope of eternity is good; they do heathen things because present things are alluring. They do not remain ungodly, because God's name is held in honour by them; they are not godly, because they pursue things that are alien to godliness.[^xv-q12-hilary1]
+
+### Hilary, On Psalm 137
+
+*[Marginal note: One must cease from sins after confessing sin.]*
+
+Therefore one must cease from sins after the acknowledgment of sin has brought shame, and one must confess, as the prophet taught, with the whole heart, not in part, nor with any practice of acknowledged sins still remaining with us. For what if someone, repenting of theft, has increased his money by unjust and shameful gains? He will indeed not be a thief, but he will be covetous and a robber.[^xv-q12-hilary137]
+
+### In the Same Place
+
+*[Marginal note: One does not confess with the whole heart while confidence in sinning remains.]*
+
+And how will anyone be able to confess with the whole heart when no small part of sin remains with him? Therefore, with all vices wiped away, there is need of a confession that ceases from them; and one must always pray to God that, in restraining sins and extinguishing their incitements, he may strengthen the wavering endeavours of our will.[^xv-q12-hilary137-again]
+
+### Basil, Sermon on Repentance
+
+*[Marginal note: He who does evil because of the hope of repentance is deprived of repentance.]*
+
+But he who does evil because of the hope of repentance has wicked habits and is deprived of repentance. There is hope even after sin; there is healing even after an ulcer, but a scar remains. Blessedness is not even to have doubt; a second blessedness is healing after a wound.[^xv-q12-basil]
+
+### Ambrose, On Repentance, Book 1, Chapter 9
+
+*[Marginal note: False repentance.]*
+
+Others, when the hope of practising repentance is set before them, think that licence to sin has been extended to them, although repentance is a remedy for sin, not an incentive to sinning. For medicine is necessary for a wound, not a wound for medicine. For medicine is sought because of a wound; a wound is not desired because of medicine. Weak is the hope that is entrusted to time, since all time is uncertain.[^xv-q12-ambrose-remedy]
+
+### In the Same Place
+
+*[Marginal note: Public and daily repentance.]*
+
+Those who think that repentance should be practised repeatedly are rightly reproved, because they grow wanton in Christ. For if they truly practised repentance, they would not think that it should afterward be repeated. For just as there is one baptism, so there is one repentance—which, however, is practised publicly. For we ought to repent of daily sin; but this repentance concerns lighter offences, that one graver offences.[^xv-q12-ambrose-public]
+
+<!-- RESUME: PA159 bottom, LocusXV QuestionXII AmbroseOnCanticlesSermon3 next;continuesPA159-IA1. QXI complete24/24;QXII first7/7. Earlier Basil gap unresolved. -->
 
 
 
@@ -14541,3 +14675,43 @@ The righteous man falls seven times and will rise again. If he falls, how is he 
 [^xv-q11-rusticus]: PA157-IA1. Historical letter heading retained. Death and life are expressly said to be joined through repentance; no explanatory expansion is added. Exact independent letter subsection remains open.
 [^xv-q11-rusticus-again]: PA157-IA1. Ezekiel33:12 and18:21–24 underlie the contrast. Both the judgment according to the present condition and the qualification about new conversion are retained. Exact independent letter subsection remains open.
 [^xv-q11-rusticus-seven]: PA157-IA1. Proverbs24:16, Matthew18:22 and Luke7:47 underlie the passage. “In a day” occurs in Musculus's marginal note, not in the body quotation; this distinction is preserved. The complete question-and-answer and final etc. are retained. Exact independent letter subsection remains open.
+
+[^xv-q11-ambrose-field]: PA157-IA1–PA158. The printed heading is Book 1, Chapter 2; the passage is located at Ambrose, On Repentance 2.1.5 in the comparison edition: https://orthodoxchurchfathers.com/fathers/npnf210/npnf2132.html. Musculus's heading is retained. The field metaphor and the change from third-person possessive to second-person address follow the printed Latin.
+
+[^xv-q11-ambrose-nineveh]: PA158. The heading reads “In the same place, Chapter 6”; compare Jonah 3:5–10. The Nineveh passage is also present in the comparison text of Ambrose's On Repentance, https://www.sermonindex.net/fathers/ambrose-of-milan-concerning-repentance/. The historical chapter label is retained; a complete Latin collation remains open.
+
+[^xv-q11-ambrose-exhortation]: PA158. Matthew 6:12. The distinction between sin and crime, and the marginal claim “daily,” are retained. This historical attribution belongs to the exhortation already encountered above; a parallel was identified in the Augustinian Sermon 393 tradition. Attribution to Ambrose is not certified by the heading, and this extract has not been independently collated in full.
+
+[^xv-q11-ambrose-letter25]: PA158. Printed “LIB. 5. EPIST. EPIST. 25.” The duplicated abbreviation is represented by the single English designation “Letter.” Historical book and letter numbering retained; exact correspondence in an independent edition remains open.
+
+[^xv-q11-truefalse5]: PA158. Historical attribution retained; On True and False Repentance is transmitted among works attributed to Augustine, not here certified as authentic. The full short extract and its marginal note have been checked against the enlarged scan; independent paragraph identification remains open.
+
+[^xv-q11-soliloquies10]: PA158. The source labels this “LIB. SOLILO. CAP. 10.” Its medieval devotional Soliloquies attribution must not be confused with a verified passage in Augustine's authentic early Soliloquies. “Venial” renders veniale and “criminal” criminale; the marginal wording is retained. Independent location remains open.
+
+[^xv-q11-brethren71]: PA158. The enlarged heading reads 71, not the OCR's 7. Historical Sermons to the Brethren attribution retained without certifying Augustinian authorship. The feminine pronoun refers to the soul; the English makes that referent explicit. Exact independent location remains open.
+
+[^xv-q11-homily28]: PA158. The enlarged heading reads 28. The complete progression from habit through lost sensation to death is retained. Exact correspondence with modern sermon numbering remains open.
+
+[^xv-q11-lifechrist3]: PA158. The heading prints DE VITA CHRISTI. LIB. CAP. 3, with no book number. The opening and argument are located in the Latin De vita Christiana transmitted among doubtful Augustinian works: https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_De_Vita_Christiana_%5BIncertus%5D%2C_MLT.pdf. A parallel witness is catalogued under Fastidius; the printed Augustinian attribution and shortened title are retained without certifying authorship. The awkward transition from an imagined objection to “we have examples” is present in Musculus and has not been smoothed into a newly supplied question. Full independent collation remains open.
+
+[^xv-q11-life-limit]: PA158-IA1. Continuation of the historical De vita Christi attribution on PA158. The passage is translated in full from the scan; the De vita Christiana parallel and authorship limitation are recorded in the preceding note. The statement about the completion of sins is retained without qualification added to the author's text.
+
+[^xv-q11-life-amorites]: PA158-IA1. Genesis 15:16 and Psalm 5:4–6 in English numbering. The repeated “does not love” and the entire contrasting list are present in the source and retained. Printed ama before iustos is understood as amat, with the final t omitted in print. Exact independent Latin collation remains open; the historical attribution is not certified.
+
+[^xv-q11-bernard-psalm3]: PA158-IA1. The enlarged heading reads Sermon 3, not the OCR's 5. Qui habitat is Psalm 90 in the Latin numbering, Psalm 91 in English. Matthew 25:41 supplies the concluding judgment saying; exact independent sermon location remains open.
+
+[^xv-q11-bernard-consideration]: PA158-IA1. Latin parallel located in Bernard, De consideratione, Book 1, https://la.wikisource.org/wiki/De_consideratione. Compare Ezekiel 36:26. Musculus ends this extract with etc.; no continuation has been supplied from the comparison text.
+
+[^xv-q12-tertullian]: PA158-IA1. Latin comparison text: https://www.tertullian.org/latin/de_paenitentia.htm. The complete short extract is translated from Musculus's scan; the exact section numbering and variant collation remain open. The marginal wording is stronger than a general statement of mercy and is retained without alteration.
+
+[^xv-q12-hilary1]: PA158-IA1–PA159. Historical Psalm 1 designation retained. The cross-page join Plures namque is continuous; the entire sequence of paired assertions is retained. Independent paragraph identification remains open.
+
+[^xv-q12-hilary137]: PA159. The enlarged heading reads 137, not the OCR's 97; English Psalm 138. The wording about shame renders in confusione est cognitio peccati. Exact independent collation remains open.
+
+[^xv-q12-hilary137-again]: PA159. The source prints confessione opus est desinendi, rendered as a confession that ceases from the vices, without replacing the unusual construction with an unverified Latin correction. The margin speaks of securitate peccandi, confidence or security in sinning, whereas the body speaks of a portion of sin remaining; both are retained distinctly. Exact independent collation remains open.
+
+[^xv-q12-basil]: PA159. The enlarged print reads ne dubitationem quidem habere, “not even to have doubt,” despite the surrounding wound-and-healing analogy. This potentially defective reading is retained rather than silently changed to a conjectural word for a wound. Independent comparison has not resolved it. Historical Basil attribution retained; authenticity and exact location remain open.
+
+[^xv-q12-ambrose-remedy]: PA159. Historical heading Book 1, Chapter 9 retained. The wound-and-medicine analogy and final warning about time are complete. Correspondence with an independent edition of Ambrose's On Repentance remains to be collated; the printed book/chapter designation is not certified.
+
+[^xv-q12-ambrose-public]: PA159. The source expressly limits “one repentance” to that practised publicly, then distinguishes daily repentance for lighter offences. That qualification and the distinction are retained in full. Independent location and textual collation remain open.
