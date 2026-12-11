@@ -11345,7 +11345,209 @@ The sinner, when he has come into the depth of evils, despises. And truly the de
 
 But perhaps it is said that those sinners can be saved who, after their sins, are granted cleansing by the washing of baptism; but that afterward the sins which a baptized person is seen to commit remain unforgivable. Was not John the apostle speaking to baptized people when he said to them: “My little children, these things write I unto you, that ye sin not. And if any man sin, we have an advocate with the Father, Jesus Christ the righteous; and he is the propitiation for our sins”? Therefore, whatever the sin may be, it can indeed be forgiven by God to the person who turns. But he does not allow himself to be forgiven who, by despairing, has closed against himself the door of pardon.[^xv-q4-fulgentius-baptism]
 
-<!-- RESUME: PA149-IA1 bottom, LocusXV QuestionIIII Fulgentius Ibidem Caeterum veritas non mentitur; continuesPA150. QIIII first27 extracts27 margins translated. Earlier Basil gap unresolved. -->
+### In the Same Place
+
+But Truth does not lie, who said: “Seek, and ye shall find;
+
+<!-- source: BNBBAAAAcAAJ, PA150 -->
+
+ask, and ye shall receive; knock, and it shall be opened unto you. For everyone who seeks shall find; he who asks shall receive; and to him who knocks it shall be opened.”
+
+*[Marginal note: Let no one despair, because God is abundant in forgiving.]*
+
+Hence also the most holy prophet Isaiah exhorts the ungodly and the unrighteous by no means to despair of the forgiveness of sins, saying: “Seek ye the Lord while he may be found, call ye upon him while he is near.” Let the ungodly therefore forsake his way, and the unrighteous man his thought, and let him turn to the Lord, who is abundant in forgiving.[^xv-q4-fulgentius-seek]
+
+### In the Same Place
+
+*[Marginal note: God's kindness is so great that there is nothing he is unwilling or unable to forgive.]*
+
+Let the ungodly therefore forsake his way, by which he sins; let the unrighteous man forsake his thought, by which he despairs of the forgiveness of sins. And according to the prophet's saying, let him turn to the Lord, because he is abundant in forgiving. Nothing is lacking in this abundance, in which mercy is almighty and almightiness is merciful. So great in God is the kindness of almightiness and the almightiness of kindness that there is nothing he is unwilling or unable to forgive the person who turns.[^xv-q4-fulgentius-abundance]
+
+### In the Same Place
+
+*[Marginal note: No wound is incurable to Christ the physician.]*
+
+Our Samaritan would never lead the wounded man to the inn, having mercifully placed him upon his beast, if he judged any wound in him incurable. Having given the two denarii, he would never have promised the innkeeper to repay whatever he spent in addition, if he did not foreknow that this additional expenditure would contribute to complete health. For to what purpose does the innkeeper spend anything in addition, if there is in the wounded man a wound that cannot be healed?
+
+Therefore, just as no wound is incurable to our physician, so neither for any wound nor at any time can the heavenly medicine fail. Therefore the physician himself testifies that he can always bestow salvation upon the person who turns, saying: “When you have turned and have groaned, you shall be saved.”[^xv-q4-fulgentius-samaritan]
+
+### Augustine, On True and False Repentance, Chapter 5
+
+*[Marginal note: Repentance must be denied to no one, because we all offend daily.]*
+
+For the Church ought to believe thus, because she confesses that she often sins. For he denies that truth is in himself who dares to boast that he is without sin. For in many things we all offend, and not even an infant one day old can be without sin upon earth. Therefore that error must be banished from the Church which never denies pardon to the penitent [so the print reads].[^xv-q4-truefalse5-again]
+
+### In the Same Place
+
+*[Marginal note: No one ever sins so greatly that, being penitent, he should despair.]*
+
+For why would God have washed Peter's feet, and taught the Church to do the same, except that, because offence is daily, forgiveness must be daily? Why would the Lord himself have taught those who pray to say, “Forgive us our debts,” unless he himself persevered in mercy, who does not wish us to desist from this petition? Therefore no one could ever sin so greatly that, being penitent, he should wish to despair, etc.[^xv-q4-truefalse-daily]
+
+### Augustine, On the Creed, Book 1, Chapter 6
+
+Let no one say: “I have done that; perhaps it is not forgiven me.” What have you done? How much have you done? Name something monstrous that you have committed, something grave, dreadful, which one shudders even to think of. Whatever you will, suppose you have done it. Have you
+
+<!-- source: BNBBAAAAcAAJ, PA150-IA1 -->
+
+killed Christ? There is nothing worse than that deed, because there is also nothing better than Christ. How great a crime it is to kill Christ! Yet the Jews killed him, and many afterward believed in him and drank his blood; the sin which they had committed was forgiven them, etc.[^xv-q4-creed1-6]
+
+### Augustine, Questions on the Old and New Testament, Question 102
+
+*[Marginal note: God forgives those who turn.]*
+
+For if God commands us to forgive one another seventy times seven for the things in which we sin against one another, if we turn, how much more does he himself, if a sin is committed against him, forgive those who turn?[^xv-q4-questions102-end]
+
+## Question V. Are the Sins of the Saints Set Forth in Scripture as a Consolation to the Penitent against Despair, Provided That, Having Fallen with Them, We Also Rise Again?
+
+### Answer
+
+### Basil, Sermon on Repentance
+
+*[Marginal note: Peter's fall is a consolation to the godly.]*
+
+Peter denies three times, so that Peter may not fall, but so that you also may have consolation. He shed tears; the tears moved him who has mercy upon us. For his readiness was good; everywhere he alone confesses. The spirit indeed is willing, but the flesh is weak. The potter knows his own handiwork, and sustains its weaknesses by pardoning offences.[^xv-q5-basil]
+
+### Chrysostom, To the People of Antioch, Homily 77
+
+*[Marginal note: David's fall was recorded as an occasion for rising, not for falling.]*
+
+Let us walk watchful and awake; for if anyone has slumbered even a little, he is immediately cast down. For we are not more vigilant than David, who, when he had been negligent for a little while, was hurled into the very abyss of sin, but quickly rose. Therefore do not look only at his having sinned, but also at his having wiped away the sin. For this reason he recorded that history: not that you might consider the fall, but that you might admire him as he rises, so that you may learn, when you have fallen, how you ought to rise.
+
+For just as physicians select and describe the most difficult diseases, and teach in books the method of such a cure, so that, trained in greater matters, they may easily deal with lesser ones, so also God brought forward the greatest of sins, so that those who offend even in small matters may through those examples find an easy correction of these. For if those received healing, much more will the lesser ones also.[^xv-q5-antioch77]
+
+### Augustine, Psalm 50
+
+*[Marginal note: The sins of the saints are set forth for rising again, not for ruin.]*
+
+Many wish to fall with David, and do not wish to rise with David. Therefore an example has been set forth, not of falling, but, if you have fallen, of rising again. Take heed lest you fall. Let the fall of the greater not be the delight of the lesser, but let the downfall of the greater be the trembling of the lesser. For this it has been set forth; for this it has been written; for this it has often been read and sung in the Church. Let those who have not fallen hear, lest they fall; let those who have fallen hear, that they may rise.[^xv-q5-psalm50]
+
+<!-- source: BNBBAAAAcAAJ, PA151 -->
+
+### Gregory, Homily 25
+
+*[Marginal note: God has set forth examples of mercy for the penitent.]*
+
+We ought to behold the immeasurable clemency of our Creator, who has placed before us as a notable example of repentance those whom he caused to live through repentance after a fall. For as I consider Peter, reflect upon the thief, look upon Zacchaeus, and contemplate Mary Magdalene, I see nothing else in them but examples of hope and repentance placed before our eyes.[^xv-q5-gregory25]
+
+### Bernard, Sermon 3 on the Solemnity of Peter and Paul
+
+*[Marginal note: One who rises again after a fall must not despair of pardon.]*
+
+Let him who has fallen not add to evil, so as to fall more deeply, but rather rise again, trusting that pardon will not be denied him, provided that he confesses his sins from the heart. For if Peter returned to so great an eminence of holiness after so grave a fall, who henceforth should despair, if only he is willing to depart from his sins?[^xv-q5-peterpaul3]
+
+### In the Same Place
+
+*[Marginal note: Peter and Paul are examples of mercy.]*
+
+You have heard what mercy our apostles obtained. May none of you be troubled beyond what is necessary over past sins, being pierced with remorse in the chamber of his conscience. For perhaps you have sinned in the world: have you sinned more than Paul? What if even in the religious life itself: have you sinned more than Peter? Yet they, repenting with their whole heart, obtained not only salvation but also holiness; they also attained the ministry of salvation and the office of teaching holiness. Do you therefore likewise, since it is on your account that Scripture speaks of those men as men of mercy, namely because of the great mercy which they were granted to obtain.[^xv-q5-peterpaul-again]
+
+### Bernard, On the Conversion of Saint Paul, Sermon 1
+
+*[Marginal note: Paul's conversion commends the greatness of God's grace against despair, even in the greatest offences.]*
+
+Who should any longer despair because of the greatness of any crime, when he hears that Saul, still breathing threats and slaughter against the Lord's disciples, was suddenly made a chosen vessel? Who should say, “Pressed down by the weight of iniquities, I can no longer rise to the pursuit of better things,” when on the very journey upon which, thirsting for Christian blood, he was breathing savage venom with his whole breast, the most cruel persecutor was suddenly changed into the most faithful preacher? Indeed, in this one conversion both the greatness of mercy and the efficacy of grace are magnificently commended.[^xv-q5-conversion1]
+
+## Question VI. Is Repentance at Any Time Too Late and Fruitless?
+
+### Answer
+
+### Cyprian, Sermon on the Lord's Supper
+
+*[Marginal note: No repentance is too late.]*
+
+But even at that very moment of time, when the soul is already hastening toward its departure and, as it goes forth, emerges at the lips of the dying person, the kindness of the most merciful God does not reject repentance. What is true is not too late, nor is what is voluntary unforgivable, whatever necessity may compel one to repentance. Neither the magnitude of the crime, nor the shortness of the time, nor
+
+<!-- source: BNBBAAAAcAAJ, PA151-IA1 -->
+
+the lateness of the hour, nor the enormity of one's life excludes a person from pardon, if there is true contrition, if there has been a pure change of pleasures. Rather, mother charity receives returning prodigals into the breadth of her bosom, and at every time, whether the heretic Novatus wills it or not, God's grace receives the penitent.[^xv-q6-supper]
+
+### Cyprian, Sermon on the Passion of Christ
+
+*[Marginal note: In the thief it is shown that the penitent are excluded from pardon at no time.]*
+
+He was reckoned among the ungodly, of whom one was taken and the other rejected, so that he might give an example and an enduring pattern, remaining in men's hearts: that God's clemency excludes the penitent not even at the end; that no hour is late when piercing remorse meets it; and that those who at any moment of time are true judges of their own life are not judged again.[^xv-q6-passion]
+
+### Jerome, To Sabinianus
+
+*[Marginal note: Repentance is never too late.]*
+
+Repentance is never too late. Although you descend from Jerusalem and are wounded upon the way, the Samaritan will carry you from there, placed upon his beast, to the inn to be healed. But even if you lie dead in the tomb, nevertheless the Lord will raise you, though you already stink.[^xv-q6-sabinianus]
+
+### Jerome, On the Education of a Daughter
+
+*[Marginal note: Conversion is never too late.]*
+
+Conversion is never too late. The thief passed from the cross into Paradise. Nebuchadnezzar, king of Babylon, after his body and heart had become savage, and after dwelling with beasts in the wilderness, recovered a human mind.[^xv-q6-daughter]
+
+### Ambrose, On the Calling of the Gentiles, Book 2, Chapter 10
+
+*[Marginal note: In this life we must despair of no one.]*
+
+While life is lived in this body, no one's conversion is to be neglected, and no one's restoration is to be despaired of.[^xv-q6-calling]
+
+### Fulgentius, On Repentance, Letter 7
+
+*[Marginal note: God delights in our conversion at every time.]*
+
+God always delights in our conversion, and has appointed no such time, as long as one is in this life, at which he cannot be propitious to the person who turns. Indeed, he is known to have assigned the whole time of the present life to our conversion.[^xv-q6-fulgentius-time]
+
+### In the Same Place
+
+*[Marginal note: The goodness of the unconquered is not conquered. The mercy of the infinite is not ended. Therefore every time is suitable for conversion.]*
+
+Or can perhaps the length of time be of use to anyone, so that, just as under human laws no one is permitted to recover what was taken away after a period of three years has elapsed, so under divine laws one may not ask for pardon after long periods of sinning? Far be it that there should be in our God what belongs to the human condition in lawsuits. For our God is merciful and good, just as he is infinite and unconquered. Therefore the goodness of the unconquered is not conquered, and the mercy of the infinite is not ended. Accordingly, he shows that the whole time of the present life is most suitable for conversion, saying: “If the unrighteous man turns from all his iniquities which he has done, and keeps all my commandments, and does justice and mercy, he shall surely live and shall not die.”[^xv-q6-fulgentius-limitation]
+
+### In the Same Place
+
+*[Marginal note: Repentance is never too late with God.]*
+
+But it is unjust if we think that an unrighteous man, whenever he turns, cannot be saved. God is just and merciful. Therefore, just as through justice he can condemn the person who has turned away, so through mercy he can always save the person who has turned to him. No length of time prejudices either divine equity or lovingkindness. Repentance is never too late with God, in whose sight both past and future are always held as present. If the long duration of sins overcame God's
+
+<!-- source: BNBBAAAAcAAJ, PA152 -->
+
+mercy, Christ would not have come in the latest age of the world to take away the sin of the perishing world.[^xv-q6-fulgentius-late]
+
+### In the Same Place
+
+*[Marginal note: No age, no time is unsuitable for the remedy of conversion.]*
+
+If the Lord judged any age unsuitable for the remedy of conversion, he would not call labourers to the vineyard at different times. For in the difference of the hours the difference of ages is not inappropriately understood: childhood is understood in the morning; puberty in the third hour; youth in the sixth; the maturity of declining age in the ninth; and old age itself, the very last age, in the eleventh. Therefore, at whatever age someone is called, if he does not spurn the kindness of the Lord who calls, he must receive the denarius of everlasting life. For it is not the case that he does not always delight in our conversion.[^xv-q6-fulgentius-vineyard]
+
+## Question VII. What Is to Be Hoped Concerning Those Who Defer Repentance until the Agony of Death?
+
+### Answer
+
+### Cyprian, Book 4, Letter
+
+*[Marginal note: Those who defer repentance are not worthy to receive consolation at death.]*
+
+And therefore, dearest brother, we have judged that those who do not repent, nor testify to sorrow for their offences with their whole heart and an open declaration of their lamentation, must altogether be barred from the hope of communion and peace if they begin to plead in sickness and danger. For it is not repentance for their offences but the warning of approaching death that compels them to ask; nor is he worthy to receive consolation at death who has not considered that he would die.[^xv-q7-cyprian4]
+
+### Ambrose, In the Exhortation to Repentance
+
+*[Marginal note: What is to be hoped concerning those who repent at the last hour.]*
+
+If someone, placed in the utmost extremity of his illness, has received penance and has immediately been reconciled, and departs—that is, goes out of the body—I confess to you that we do not deny him what he asks, but I do not presume to say that he departs well from here. I do not presume, I do not undertake it, I do not say it, I do not mislead you, I do not deceive you, I do not promise you.[^xv-q7-exhortation]
+
+### In the Same Place
+
+*[Marginal note: Whether those who repent in their agony depart from here in safety.]*
+
+But if someone who does penance at the last departs reconciled, does he depart from here in safety? I am not certain. I can grant penance; I cannot grant assurance. Attend to what I say; I explain it more plainly, lest anyone misunderstand me. Do I say, “He will be condemned”? I do not say it; but neither do I say, “He will be delivered.” “Do you tell me something else, holy bishop?” I do not know what to tell you. I have said that I do not presume, I do not promise; I am altogether ignorant of God's will. Brother, do you wish to be freed from doubt? Do you wish to escape what is uncertain? Do penance while you are healthy.[^xv-q7-exhortation-assurance]
+
+### In the Same Place
+
+*[Marginal note: What repentance is too late.]*
+
+If you wish to do that repentance only when you can no longer sin, your sins have left you, not you them.[^xv-q7-exhortation-sins]
+
+### Augustine, Book of Soliloquies, Chapter 17
+
+*[Marginal note: Those who repent late are not to be despaired of.]*
+
+If conversion occurs for someone even at the end, his forgiveness is not to be despaired of. But because so righteous a conversion scarcely occurs, or is rare, there is reason to fear concerning one who repents late.[^xv-q7-soliloquies17]
+
+<!-- RESUME: PA152-IA1 top, LocusXV QuestionVII next Augustine extract. QVII first5 extracts5 margins. Earlier Basil gap unresolved. -->
 
 
 
@@ -13806,3 +14008,34 @@ But perhaps it is said that those sinners can be saved who, after their sins, ar
 [^xv-q4-fulgentius7]: PA149-IA1. Historical Letter7 retained. Psalm102:1–5 (English103:1–5) supplies the opening. Musculus places the satisfaction of desire before the crowning and has future “will redeem”; the source's sequence and forms are preserved rather than silently normalized to the KJV. Exact independent letter subdivision remains open.
 [^xv-q4-fulgentius-depth]: PA149-IA1. Proverbs18:3 in the Latin tradition, Matthew9:12, and Wisdom7:30 underlie the quotations. The first quotation's bare “despises” is retained without supplying an object absent from this excerpt. The full argument about the physician's power and the harmful effect of despair is preserved. Exact independent subsection remains open.
 [^xv-q4-fulgentius-baptism]: PA149-IA1. The objection about sins after baptism is distinguished from Fulgentius's answer. 1John2:1–2 is quoted through “our sins”; its subsequent clause about the whole world is not present and has not been imported. Exact independent letter subsection remains open.
+
+[^xv-q4-fulgentius-seek]: PA149-IA1–PA150. Located in Fulgentius, Letter7 to Venantia, Chapter4 §6, in the [Latin letters](https://la.wikisource.org/wiki/Epistolae_%28Fulgentius_Ruspensis%29). The reordered Matthew7:7–8 and shortened Isaiah55:6–7 are retained as Musculus prints them; the omitted clauses of Isaiah have not been imported.
+[^xv-q4-fulgentius-abundance]: PA150. Fulgentius, Letter7, Chapter4 §6, in the same Latin comparison. Both reciprocal expressions—kindness of almightiness and almightiness of kindness—and the final condition of turning are preserved.
+[^xv-q4-fulgentius-samaritan]: PA150. Fulgentius, Letter7, Chapter8 §12, in the same Latin comparison. Luke10:30–35 and Isaiah30:15 underlie the passage. The final “turned and groaned” follows the source's Latin wording rather than the KJV form. The two denarii and the full argument about further expenditure are retained.
+[^xv-q4-truefalse5-again]: PA150. The historical Augustine attribution is retained for this pseudo-Augustinian work. The enlarged crop clearly reads nunquam, “never”; the [comparison text, Chapter5 §14](https://la.wikisource.org/wiki/De_vera_et_falsa_poenitentia), reads unquam, “ever.” Musculus's extra n reverses the final statement, so the printed reading is explicitly flagged in the body. James3:2 underlies “in many things”; the infant wording follows the Latin Job tradition. The source's singular confession of the absence of truth is retained, though the comparison has a plural construction.
+[^xv-q4-truefalse-daily]: PA150. Same comparison, Chapter5 §§14–15. Musculus begins a distinct extract after omitting intervening discussion; the omitted discussion has not been supplied. John13:5,15 and Matthew6:12 underlie the passage. Printed Deus, “God,” is retained against the comparison's Dominus, “Lord”; the final etc. belongs to the source.
+[^xv-q4-creed1-6]: PA150–PA150-IA1. Historical Book1 Chapter6 heading retained. The complete passage, including its historical collective language about the Jews and the subsequent conversion and drinking of Christ's blood, is translated as the source's argument. There is no separate marginal note attached to this extract in the scans. Exact independent work subdivision remains open.
+[^xv-q4-questions102-end]: PA150-IA1. Historical Augustine attribution retained for the Questions transmitted in the Ambrosiaster tradition. Matthew18:22 underlies the number; the condition of turning is present in Musculus and retained. Exact independent paragraph remains open.
+[^xv-q5-basil]: PA150-IA1. The source's opening, “Peter denies three times, so that Peter may not fall,” is difficult and is preserved rather than silently supplied with a missing word or clause. The historical Basil sermon attribution and exact Latin intermediary require collation. Matthew26:41 underlies the willing spirit and weak flesh; the potter and handiwork language is retained.
+[^xv-q5-antioch77]: PA150-IA1. Historical Homily77 retained. Both the example of David and the entire medical analogy are preserved. The subject of “he recorded” is not expressly named in the print and has not been supplied editorially. Exact independent collection numbering remains open.
+[^xv-q5-psalm50]: PA150-IA1. Historical Psalm50 (English51) retained. The contrasts between falling and rising, greater and lesser, and hearing before and after a fall are all preserved. Exact independent subsection remains to be collated.
+
+[^xv-q5-gregory25]: PA151. Historical Homily25 retained. All four examples—Peter, the thief, Zacchaeus, and Mary Magdalene—are preserved. Exact independent paragraph remains open.
+[^xv-q5-peterpaul3]: PA151. Historical Sermon3 heading retained. Confession from the heart and departure from sins are both explicit conditions in the source. Exact independent subsection remains open.
+[^xv-q5-peterpaul-again]: PA151. A distinct Ibidem extract. The contrast between sin in the world and in the religious life, and the distinction between attaining holiness and teaching it, are retained. “Men of mercy” recalls Sirach44:10 in the Latin tradition. Exact independent subsection remains open.
+[^xv-q5-conversion1]: PA151. Historical Sermon1 retained. Acts9:1–2,15 underlies the description of Saul; the source's additional images of thirst for blood and venom are retained. Exact independent subsection remains open.
+[^xv-q6-supper]: PA151–PA151-IA1. Historical Cyprian attribution retained; the Lord's Supper sermon belongs to the pseudo-Cyprianic sermon tradition and must not be certified as Cyprian solely from this heading. The print reads voluptatum, “of pleasures,” in the phrase pura ... voluptatum mutatio; this has not been silently changed to voluntatum, “of wills.” Exact independent recension and authorship verification remain open. The complete qualification concerning true contrition, voluntary repentance, and necessity is preserved.
+[^xv-q6-passion]: PA151-IA1. Historical Cyprian sermon attribution retained without treating the heading as authentication. Luke23:32–43 and Isaiah53:12 underlie the thief example; the concluding statement about judging one's life recalls 1Corinthians11:31. Exact independent text remains uncollated.
+[^xv-q6-sabinianus]: PA151-IA1. Historical letter heading retained. The Samaritan and Lazarus examples refer to Luke10:30–35 and John11:39–44. The source addresses the reader directly throughout; its “though you already stink” is preserved. Exact letter subsection remains open.
+[^xv-q6-daughter]: PA151-IA1. Historical title retained. Luke23:43 and Daniel4 underlie the examples. The text explicitly mentions both body and heart becoming savage; neither is omitted. Exact letter subsection remains open.
+[^xv-q6-calling]: PA151-IA1. The scan reads Book2 Chapter10, against the OCR's Chapter19. The historical Ambrose heading is retained; On the Calling of the Gentiles belongs to the Prosper-associated transmission rather than being securely authenticated by this attribution. Exact independent subsection remains open.
+[^xv-q6-fulgentius-time]: PA151-IA1. Historical Letter7 retained. Located in the [Latin letters](https://la.wikisource.org/wiki/Epistolae_%28Fulgentius_Ruspensis%29), in the discussion of the time of conversion. The qualification “as long as one is in this life” is explicit in Musculus. Precise subdivision remains to be recorded.
+[^xv-q6-fulgentius-limitation]: PA151-IA1. Fulgentius, Letter7; Latin comparison as above. The enlarged scan reads triennali, “three-year,” whereas the Latin comparison reads tricennali, “thirty-year.” Musculus also has prodesse, “be of use,” against praejudicare, “prejudice.” Both printed variants are retained and disclosed rather than silently repaired. Ezekiel18:21 underlies the concluding quotation, but Musculus's “justice and mercy” is preserved rather than replaced with the KJV's wording. Exact paragraph numbering remains to be recorded.
+[^xv-q6-fulgentius-late]: PA151-IA1–PA152. Fulgentius, Letter7, passage preceding Chapter8 §12 in the Latin comparison. The temporal argument and the complete sentence across the page boundary are retained. Musculus has singular “sin of the perishing world,” where the comparison has plural peccata; the source's number is preserved.
+[^xv-q6-fulgentius-vineyard]: PA152. Fulgentius, Letter7, same discussion. Matthew20:1–16 underlies the analogy; all five age/hour correspondences are retained. The concluding double negative is translated explicitly. The comparison locates this in Chapter10 §14.
+
+[^xv-q7-cyprian4]: PA152. The print gives Book4 and the abbreviation for Letter without a letter number; none has been invented. The passage is located in the Cyprianic letter tradition, quoted in the [PL4 editorial discussion](https://catholiclibrary.org/library/view?chunk.id=00000027&docId=%2FFathers-OR%2FPL.004.html). Exact correspondence between historical book numbering and modern letter numbering remains open. Communion and peace, and the contrast between repentance and fear of death, are all retained.
+[^xv-q7-exhortation]: PA152. Historical Ambrose heading retained. A close parallel occurs in the Augustinian sermon tradition, [Sermon393 §1](https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Sermones%2C+50%2C++393%2C+++1&inframe=1&lang=1&not_first_frame=&nummer=&s=155965&sectio=1&string=&tabelle=Augustinus&target=). The attribution and exact textual genealogy require further collation; this parallel does not authenticate the Ambrose heading. All six disclaimers are preserved. “Receive penance” renders the ecclesiastical act described with immediate reconciliation, rather than silently reducing it to an inward feeling.
+[^xv-q7-exhortation-assurance]: PA152. Same historical attribution and sermon parallel as the preceding note. The bishop's uncertainty concerns the particular dying person's outcome, and the text explicitly declines both an assertion of condemnation and one of deliverance. Every repeated disclaimer and the concluding exhortation to act while healthy are retained.
+[^xv-q7-exhortation-sins]: PA152. A distinct Ibidem extract; its complete antithesis is retained. Historical attribution and comparison limitations are as above.
+[^xv-q7-soliloquies17]: PA152. Historical Augustine title and Chapter17 retained without authenticating the transmitted Soliloquies as Augustine's genuine early dialogue. Both hope of forgiveness and the warning about the rarity of such conversion are preserved. Exact independent recension and subsection remain open.

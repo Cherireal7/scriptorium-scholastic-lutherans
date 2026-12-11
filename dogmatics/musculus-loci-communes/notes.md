@@ -56,3 +56,5 @@ T176–T179:25 extracts25 margins;XV QII complete16/16,QIII first9/9. ResumePA14
 T180–T182:23 extracts23 margins;XV QIII complete22/22,QIIII first10/10. ResumePA146-IA1 bottom AugustinePsalm94;continuesPA147. SeeP250–P252.
 
 T183–T186:17 extracts17 margins;XV QIIII now27/27. ResumePA149-IA1 bottom Fulgentius Caeterum veritas;continuesPA150. SeeP253–P256. Cyril/Clichtove transmission requires consequential follow-up.
+
+T187–T189:28 extracts27 margins. XV QIIII34/33,QV7/7,QVI9/9 complete;QVII5/5. ResumePA152-IA1 top. SeeP257–P259. Fulgentius three/thirty-year variant and truefalse nunquam/unquam disclosed.
