@@ -10,8 +10,8 @@
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
 - Latest verified translation bulk push: **fab71d7**, 2026-12-11; T165–T170 pushed together (38 extracts and38 margins).
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: preliminary matter and Loci I–XIV translated. XV outline13 and Scripture79 labels20 pointers complete;QI16 extracts17 margins andQII16/16 complete;QIII first9/9 translated.
-- **Exact next untranslated point: PA145 upper, LocusXV QuestionIII, Ambrose On the Intercession of David.** Earlier Basil gap unresolved. Continue without approval prompts.
+- Latest translation: preliminary matter and Loci I–XIV translated. XV outline13 andScripture79 labels20 pointers complete;QI16/17,QII16/16,QIII22/22 complete;QIIII first10 extracts10 margins translated.
+- **Exact next untranslated point: PA146-IA1 bottom, LocusXV QuestionIIII, Augustine Psalm94; continuesPA147.** Earlier Basil gap unresolved. Continue without approval prompts.
 
 ## Source acquisition and limitations
 
@@ -594,3 +594,9 @@ Coverage now293/554 Google identifiers (52.9% source sequence),261 remaining. Th
 25 extracts and25 marginal notes added. XV QII complete16/16;QIII first9/9. Enlarged PA142-IA1 throughPA145 opening compared with OCR, including both joins and the Sermon58 heading crop. Important attribution correction: printedAmbroseSong58 is Bernard58.10. Glasgow catalogue confirms ChristianLife is pseudo-Augustinian with disputedPelagius/Fastidius attribution. DefectiveSi vero quod and uncertainreversus/affectum disclosed. Ninevehthree days and arkone hundred years retained as source claims.
 
 Coverage298/554 full Google identifiers throughPA144-IA1, plus openingPA145 (53.8% source-sequence coverage;256 identifiers not fully translated). No physical-page, word-weighted or final-production completeness claim. NextPA145 AmbroseIntercessionDavid. Latest verified remote remainsfab71d7;T171 onward saved for a later bulk push.
+
+## T180–T182 bulk — 2026-12-11
+
+23 extracts and23 marginal notes added. XV QIII complete22/22;QIIII first10/10. Enlarged PA145 throughPA146-IA1 compared against OCR. Page joins preserved;Gregory crop confirmsincrepatio (rebuke), correcting an initial visual misreading before commit. Prosper parallels located for both historicalTrueInvocation references;OrigenLeviticus9 Latin parallel located;BernardSong17 located. Other exact subdivisions remain explicitly open.
+
+Coverage301/554 fully traversed Google identifiers throughPA146 plus most ofPA146-IA1 (54.3% source-sequence coverage;253 identifiers not fully translated). This is not physical-page or word-weighted completion. No finalPDF/DOCX. NextPA146-IA1 AugustinePsalm94.

@@ -52,3 +52,5 @@ T165–T170: LocusXIV complete;38 extracts38 margins added;XV outlineI–IIII tr
 T171–T175: XV outline13, Scripture79 labels20 pointers andQI16 extracts17 margins complete. ResumePA142-IA1 QuestionII. Batch saved for later bulk push. SeeP241–P245.
 
 T176–T179:25 extracts25 margins;XV QII complete16/16,QIII first9/9. ResumePA145 upper AmbroseIntercessionDavid. Attribution and reading notes P246–P249.
+
+T180–T182:23 extracts23 margins;XV QIII complete22/22,QIIII first10/10. ResumePA146-IA1 bottom AugustinePsalm94;continuesPA147. SeeP250–P252.

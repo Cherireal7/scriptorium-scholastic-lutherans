@@ -11033,7 +11033,163 @@ For repentance should be practised not only diligently, but also promptly, lest 
 
 in his vineyard, should come and, seeking fruit on it, if he finds none, say to the keeper of the vineyard: “Cut it down; for why should it occupy the ground?”[^xv-q3-repentance2]
 
-<!-- RESUME: PA145 upper, LocusXV QuestionIII Ambrose On the Intercession of David. QIII first9 extracts9 margins translated. Earlier Basil gap unresolved. -->
+### Ambrose, On the Intercession of David
+
+*[Marginal note: One must always repent of sins.]*
+
+“For I acknowledge my iniquity.” David acknowledges, and do you not recognize? David confesses, and do you deny? Paul proclaims himself guilty, and do you assert yourself innocent?
+
+Therefore there is not the greatest occasion for blushing, since fellowship in sin is shared with very many. Nevertheless let us pursue the endeavour of amendment. Nor, again, should you be afraid lest confession of guilt be held against you for punishment. For the good and merciful God is accustomed not only to forgive guilt to those who confess, but also to bestow rewards upon those who amend, provided that each asks that what he understands is not hidden may be forgiven him. Therefore declare your iniquities, that you may be justified. This is the voice of God, who wishes to forgive. This is the voice of God, promising that he wishes to blot out your sin.[^xv-q3-david]
+
+### Ambrose, Book 7, Chapter 15, On Luke
+
+*[Marginal note: Sins must be confessed to God, not concealed.]*
+
+The righteous man is his own accuser at the beginning of his speech. But in vain would you wish to conceal from him whom nothing escapes, and without danger you disclose what you know is already known. Confess rather, so that Christ, whom you have as an advocate with the Father, may intercede for you. Let the Church pray for you, and let the people weep. Nor fear that you may not obtain your request: the advocate pledges pardon, the patron promises grace, the defender promises reconciliation with the Father's lovingkindness. Believe, because he is truth; rest in him, because he is power. He has a reason to intercede for you, lest he should have died for you in vain. The Father also has a reason to forgive, because what the Son wills, the Father also wills.[^xv-q3-luke15]
+
+### Augustine, On True and False Repentance, Chapter 5
+
+*[Marginal note: Because baptism must not be repeated, repentance is applied.]*
+
+For just as Christ died once, so baptism must not be repeated. For by his one death he redeemed all, so that he should not have to die any more. Seeing this, the Church understood that baptism must not be repeated. Therefore through the fruits of repentance the hope of pardon is applied to the baptized.[^xv-q3-truefalse5]
+
+### In the Same Work, Chapter 8
+
+*[Marginal note: Repentance is continually necessary.]*
+
+For repentance is continually necessary for those who continually sin. For in many things we all offend; these are forgiven daily if they are always lamented.[^xv-q3-truefalse8]
+
+### Augustine, Homily 43
+
+*[Marginal note: In this life even the holy apostles practised perpetual repentance.]*
+
+What do the apostles say? Every day they ask that their debts be forgiven them. They enter as debtors, they leave absolved, they return to prayer as debtors. This life is not without sin, so that as often as prayer is offered, so often sins are forgiven.[^xv-q3-homily43]
+
+### Augustine, On True Invocation, Chapter 197
+
+*[Marginal note: How repentance should be practised.]*
+
+He runs well toward the remission of sins who is displeased with himself. Before that righteous and merciful judge, he who accuses himself excuses himself.[^xv-q3-invocation197]
+
+### Bernard, Sermon 2 on the Circumcision
+
+*[Marginal note: What the beginning of salvation is.]*
+
+This indeed is the beginning of our salvation: when we begin
+
+<!-- source: BNBBAAAAcAAJ, PA145-IA1 -->
+
+to reject what we loved, to grieve over that in which we rejoiced, to embrace what we feared, to follow what we fled, and to desire what we despised.[^xv-q3-circumcision2]
+
+### Bernard, On the Song of Songs, Sermon 17
+
+*[Marginal note: How the saints fall and rise again.]*
+
+Finally, the righteous man falls seven times and rises seven times, provided that he falls in the day, so that he may see himself falling, know that he has fallen, desire to rise again, and seek the hand of a helper.[^xv-q3-song17]
+
+### Bernard, Sermon 2 on the Psalm “He Who Dwells,” Etc.
+
+*[Marginal note: The difference between the sins of the righteous and of the unrighteous.]*
+
+For men must sometimes fall while they are detained in this age; but some are dashed down and others are not, because God puts his hand beneath them. But how shall we be able to distinguish them, so that, following the Lord's example, we may separate lambs from goats, the righteous from the unrighteous? For the righteous man too falls seven times in a day; but this is the difference between their falls: the righteous man is upheld by the Lord, and therefore rises stronger. But the unrighteous man, when he has fallen, will not proceed further to rise again; rather, he falls either into harmful shame or into shamelessness. For either he excuses what he has done—and this is shame bringing sin—or his forehead becomes that of a harlot, and he now neither fears God nor reveres man, but proclaims his sin like Sodom. But the righteous man falls upon the Lord's hand, and in a wonderful manner even sin itself works together for his righteousness. For we know that all things work together for good for those who love God. Does not that fall work together for our good, through which we become both humbler and more cautious?[^xv-q3-psalm2]
+
+### In the Same Work, Sermon 3
+
+*[Marginal note: One must fear and repent until the soul has laid aside this body.]*
+
+For we are not holier than the apostle, who nevertheless feared lest, after preaching to others, he himself should become reprobate. But one must fear for so long: until the snare is broken, until the soul has laid aside this body. For the body itself is a kind of snare, whence the eye also is said to despoil the soul. Therefore it is by no means fitting that a man should be secure who carries his snare with him. Rather, it is better to dwell in the help of the Most High, so that through him the snare may be avoided.[^xv-q3-psalm3]
+
+### Bernard, Sermon on the Words of Habakkuk
+
+*[Marginal note: The godly and prudent uncover their wounds.]*
+
+Therefore those who are prudent do not cover their wounds, but uncover them, and confess to the Lord, for he is good, for his mercy endures for ever; and thus the wine of rebuke is poured in, so that the oil of consolation may not be lacking. Therefore, I say, the wise man lays hold of discipline, lest the Lord at some time become angry and, according to the multitude of his wrath, no longer seek him, but his jealousy depart from him. Hence it is that the heart of the wise man is where sorrow is, but the heart of fools where gladness is. Etc.[^xv-q3-habakkuk]
+
+### Bernard, Devout Meditations, Chapter 11
+
+*[Marginal note: The great infirmity of the saints living in the flesh is most beautifully explained.]*
+
+If I do not examine myself, I do not know myself. But if I examine myself, I cannot endure myself. I find so many things in myself that are worthy of rebuke and shame. And the more closely and frequently I examine myself, the more abominations I find in the corners of my heart. For since I began to sin, I have never been able to pass a single day without sin,
+
+<!-- source: BNBBAAAAcAAJ, PA146 -->
+
+nor do I yet cease to sin, but from day to day I add sins to sins; and I inspect those things which I have before my eyes, yet do not groan. I see things to blush at, yet do not blush; I behold things to grieve over, yet do not grieve, which is a sign of death and an indication of damnation. For a member which feels no pain is dead, and a disease which is insensible is incurable. I am frivolous and dissolute, nor do I correct myself, but daily return to the sins which I have confessed, nor do I beware of the pit into which I, miserable man, have fallen, or have made or seen others fall.[^xv-q3-meditations11]
+
+### Gregory Nazianzen, Apology
+
+*[Marginal note: Confession of sins is the harbour and sacred anchor of the saints.]*
+
+Let us recognize that not to sin at all is above human powers and belongs to God alone—to omit for the present saying anything about angels, lest we give time to passions and open doors to disputes. Therefore what is incurable belongs to the evil and opposing nature, together with the things which operate under it. But that sinners should turn belongs indeed to men, but to meek men and those who are of the portion to be saved. For although this clay of ours draws to itself something of wickedness, and the earthly dwelling weighs down the mind which is borne upward, or was created to be borne upward, nevertheless the image purifies the matter and lifts up and raises the attached flesh on the wings of reason. Certainly it would be better not to need such purification at all, nor to be purified, provided that our first dignity remained safe for us—the dignity toward which we hasten from our present correction—and that we had not fallen from the tree of life through the bitter taste of sin. Nevertheless it is better that sinners should turn than that those who act unjustly should not be corrected. For the Lord corrects those whom he loves; for rebuke is paternal. But every soul is disobedient and difficult to cure. Therefore to be struck by a blow is not grievous; but not to be restrained at all by the blow is far more grievous.[^xv-q3-gregory]
+
+## Question IIII. Is God's grace toward the penitent always greater than sin? Should one despair in sins, even in the gravest offences, or rather flee to God's grace? Should pardon be denied to the penitent?
+
+### Answer
+
+### Tertullian, Book on Repentance
+
+*[Marginal note: Let no one despair. Let him be reluctant to sin, but not reluctant to repent.]*
+
+But the soul must not immediately be cast down and overwhelmed by despair if someone has become a debtor to a second repentance. Let him indeed be reluctant to sin again, but not reluctant to repent again; reluctant to be endangered again, but not to be delivered again. Let no one be ashamed. When ill health recurs, the medicine must be repeated. You will have shown yourself grateful to the Lord if you do not refuse what the Lord offers you. You have offended, but you can still be reconciled.[^xv-q4-tertullian]
+
+### Origen, On Leviticus, Homily 9
+
+*[Marginal note: Those who are pierced with remorse must not despair at all.]*
+
+Let those who have ears to hear hear, and let those who hear know
+
+<!-- source: BNBBAAAAcAAJ, PA146-IA1 -->
+
+that it is written: “For when you have turned and groaned, then you shall be saved, and you shall know where you have been. And if you first declare your sins, I will hear you as a holy people.” Do you hear how, even if you have been a sinner, provided only that you have turned and ceased from sin, you are already called holy?[^xv-q4-origen9]
+
+### Epiphanius, Against Heresies, Book 2, Tome 1, Heresy 59
+
+*[Marginal note: The Lord and his Church receive the penitent.]*
+
+Therefore the Lord and his Church receive the penitent, just as Manasseh the son of Hezekiah turned and was received by the Lord; and that holy Peter, chief of the apostles, who denied for a time.[^xv-q4-epiphanius59]
+
+### Chrysostom, On Genesis, Chapter 4, Homily 19
+
+*[Marginal note: No sin overcomes God's mercy, when repentance intervenes at the proper time.]*
+
+For there is no sin, however grave it may be, which overcomes his mercy, provided that we practise repentance at the proper time and seek pardon.[^xv-q4-genesis19]
+
+### Chrysostom, To the People of Antioch, Homily 40
+
+*[Marginal note: In the soul no wound is incurable, although there are such wounds in the body.]*
+
+But no wound of the soul is incurable. In the body indeed there are many such wounds, but in the soul none. And for the former we do not cease to labour, but concerning the latter we are sluggish.[^xv-q4-antioch40]
+
+### Chrysostom, On Repentance, Homily 3
+
+*[Marginal note: As a spark is to the sea, so is man's wickedness to God's mercy.]*
+
+Your wickedness indeed has a measure; but God's mercy and lovingkindness have no measure. Your wickedness, whatever it may have been, is human wickedness; God's mercy and lovingkindness are without limit. Therefore they surpass your wickedness. Consider a spark: if it falls into the sea, it cannot remain or appear. As a spark stands in relation to the sea, so man's wickedness stands in relation to God's mercy and lovingkindness—indeed, not merely so much, but far beyond. For even the ocean, though great, admits a measure; but God's mercy and lovingkindness have no measure.[^xv-q4-repentance3]
+
+### Chrysostom, On 1 Corinthians 10
+
+*[Marginal note: Let no one despair, because no sins are incurable for the penitent.]*
+
+Do not despair; for although the wounds are grave, they are not incurable. For such is our physician that, provided we acknowledge our wounds, even if we have come to the extremity of wickedness, he has nevertheless prepared many ways of salvation for us.[^xv-q4-corinthians10]
+
+### Jerome, On Ezekiel, Chapter 33
+
+*[Marginal note: Let the sinner not despair.]*
+
+By all these things it is shown both that the sinner ought not to despair of salvation if he practises repentance, and that the righteous man ought not to trust in his own righteousness.[^xv-q4-jerome33]
+
+### Ambrose, Book 1, Chapter 5, On Repentance
+
+*[Marginal note: No penitent is excluded from grace.]*
+
+For I think that even Judas could, through God's so great compassion, have avoided exclusion from pardon if he had practised repentance not before the Jews, but before Christ.[^xv-q4-ambrose5]
+
+### Augustine, On True Invocation, Chapter 101
+
+*[Marginal note: What good confession is.]*
+
+Confession of sin is good if healing also follows. For what does it profit to uncover a wound and not apply medicine?[^xv-q4-invocation101]
+
+<!-- RESUME: PA146-IA1 bottom, LocusXV QuestionIIII AugustinePsalm94 next extract; continuesPA147. QIIII first10 extracts10 margins translated. Earlier Basil gap unresolved. -->
 
 
 
@@ -13447,3 +13603,29 @@ in his vineyard, should come and, seeking fruit on it, if he finds none, say to 
 [^xv-q3-letter3]: PA144-IA1. The heading repeats EPIST. in print; rendered as Book1 of Letters, Letter3. Historical numbering retained; independent modern-letter identification remains open.
 [^xv-q3-letter76]: PA144-IA1. Historical Book9 Letter76 retained. The sequence of repentance and grace and their mutual inseparability are translated exactly as stated. Independent modern-letter identification remains open.
 [^xv-q3-repentance2]: PA144-IA1–PA145. Historical Book1 Chapter2 retained. The quotation paraphrases Luke13:6–7. Its ending is “occupy the ground” (terram accipiat), not a silent substitution of the KJV's “cumbereth.” The sentence continues over the leaf boundary without omission.
+
+[^xv-q3-david]: PA145. Psalm50:5 (English51:3) supplies the opening declaration; the later injunction recalls Isaiah43:26 in the Latin tradition. The passage's statement about shame being mitigated by shared sin does not displace its ensuing insistence on amendment. Historical work heading retained; exact independent subsection remains open.
+[^xv-q3-luke15]: PA145. The printed heading is Book7 Chapter15, not the OCR's14. Proverbs18:17 in the Latin tradition underlies the first sentence; 1John2:1 underlies the advocate language. Each of the source's three legal titles and promises is retained. Exact independent subsection remains open.
+[^xv-q3-truefalse5]: PA145. Historical Augustine attribution retained. De vera et falsa poenitentia is pseudo-Augustinian; the printed attribution must not be treated as authenticated. The once-only death and baptism analogy is preserved in full. Exact independent edition collation remains open.
+[^xv-q3-truefalse8]: PA145. The same pseudo-Augustinian attribution caution applies. James3:2 supplies the allusion “in many things we all offend.” This separate extract and its conditional statement are retained without theological paraphrase.
+[^xv-q3-homily43]: PA145. Historical Homily43 retained. A parallel appears in the tradition of Augustine's Sermon135; exact subsection remains to be collated. The three movements—entering, leaving, returning—are all retained, as is the concluding repeated forgiveness.
+[^xv-q3-invocation197]: PA145. The print reads De vera invocat., Chapter197. The text occurs in [Prosper's Sentences drawn from Augustine](https://www.documentacatholicaomnia.eu/02m/0390-0465%2C_Prosperus_Aquitanus%2C_Sententiae_Ex_Augustino_Delibatae%2C_MLT.pdf); the unusual historical title is retained rather than silently changed. Exact sentence number and underlying Augustinian location remain to be collated.
+[^xv-q3-circumcision2]: PA145–PA145-IA1. The five contrasts continue over the page boundary and are all retained. Historical Sermon2 heading preserved; exact independent subsection remains open.
+
+[^xv-q3-song17]: PA145-IA1. Located in [Bernard's Sermon17 on the Song of Songs](https://monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=3&links=&rumpfid=Bernardus+Claraevallensis%2C+Sermones+in+Cantica+Canticorum%2C+++17&satz=&string=&tabelle=Bernardus_Claraevallensis). The source stops before the following psalm quotation; that continuation is not imported. Its play on falling “in the day” and seeing the fall is preserved.
+[^xv-q3-psalm2]: PA145-IA1. Historical Sermon2 on Qui habitat retained. Psalm90 (English91) supplies the work's title; the extract alludes to Psalm36:24 (English37), Proverbs24:16, Matthew25:32–33, Jeremiah3:3, Isaiah3:9, and Romans8:28. Its distinction between harmful shame and repentance, and the claim that even the fall can serve righteousness, are translated without abridgment. Exact subsection remains open.
+[^xv-q3-psalm3]: PA145-IA1. Historical Sermon3 retained. 1Corinthians9:27 and Psalm123:7 (English124:7) underlie the apostle and snare images; Lamentations3:51 underlies the eye's spoiling of the soul in the Latin tradition. The body-as-snare image is retained, not paraphrased away. Exact subsection remains open.
+[^xv-q3-habakkuk]: PA145-IA1. Historical sermon title retained. The Latin psalm wording about laying hold of discipline and the image of wine and oil are preserved. The ending recalls Ecclesiastes7:4. The difficult progression from divine anger to withdrawal of divine jealousy is translated as printed. Exact independent location remains open.
+[^xv-q3-meditations11]: PA145-IA1–PA146. The print's Chapter11 and Bernard attribution are retained; the Meditations circulate in the pseudo-Bernardine tradition. A parallel beginning is present in the [digitized Liber meditationum](https://upload.wikimedia.org/wikipedia/commons/8/81/Liber_meditationu%28m%29_beati_Bernardi_%28IA_libermeditationu00pseu%29.pdf). The complete first-person complaint and the full continuation ontoPA146 are retained. Exact recension and chapter correspondence remain open.
+[^xv-q3-gregory]: PA146. Historical Apology title retained. A parallel belongs to Gregory Nazianzen's Oration16; exact paragraph and Latin intermediary require further collation. The source's distinction between image, matter, mind, and flesh is preserved. An enlarged crop confirms increpatio enim est paterna, “for rebuke is paternal”; the apparent broken word in the full-page view is not a source defect. “Every soul is disobedient” is also retained as printed rather than normalized into a claim only about a disobedient soul.
+[^xv-q4-tertullian]: PA146. Historical work title retained. The recurrence of sin, repentance, peril, deliverance, and medicine forms the whole argument and is preserved. Exact chapter verification remains pending; the source's “second repentance” is not generalized into an unlimited numerical claim.
+
+[^xv-q4-origen9]: PA146–PA146-IA1. The passage is located in the [Latin Origen edition](https://www.e-rara.ch/download/pdf/2840398.pdf). Isaiah30:15 and43:26 underlie the quotation in a Latin form differing from the KJV. Its additions “you shall know where you have been” and “as a holy people” are retained. Historical Homily9 heading preserved; exact edition-page correspondence remains to be recorded.
+[^xv-q4-epiphanius59]: PA146-IA1. The heading gives Book2 Tome1 Heresy59. Manasseh and Peter are both retained as examples, including Peter's title summus Apostolorum. The text does not supply the verb for the second example; English preserves its elliptical form. Exact independent subsection remains open.
+[^xv-q4-genesis19]: PA146-IA1. The enlarged scan reads Homily19, whereas the OCR suggests18. Historical Chapter4 and Homily19 retained. The condition concerning timely repentance is preserved. Exact independent numbering remains uncollated.
+[^xv-q4-antioch40]: PA146-IA1. Historical Homily40 retained. The comparison between efforts spent on bodily and spiritual wounds is translated in full. Exact independent collection numbering remains open.
+[^xv-q4-repentance3]: PA146-IA1. Historical Homily3 retained. The source first compares the spark with the sea, then explicitly surpasses that comparison because even the sea is measurable; both stages and all repeated mentions of mercy and lovingkindness are retained. Exact independent subdivision remains open.
+[^xv-q4-corinthians10]: PA146-IA1. Historical 1Corinthians10 heading retained. The acknowledgement of wounds is an explicit condition in the source, not an editorial qualification. Exact homily subdivision remains open.
+[^xv-q4-jerome33]: PA146-IA1. Historical Ezekiel33 heading retained. Both halves of the claim are preserved: hope for the penitent and the warning against confidence in one's own righteousness. Exact independent subsection remains open.
+[^xv-q4-ambrose5]: PA146-IA1. Historical Book1 Chapter5 retained. The counterfactual concerning Judas and the contrast between approaching the Jews and approaching Christ are translated as the author's statement. Exact independent subsection remains open.
+[^xv-q4-invocation101]: PA146-IA1. The print gives De vera invocat., Chapter101. This saying occurs in [Prosper's Sentences](https://www.thelatinlibrary.com/prosperus.sententiae.html); the historical title and attribution are retained. Exact sentence-number correspondence and underlying Augustinian location remain to be collated.
