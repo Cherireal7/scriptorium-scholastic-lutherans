@@ -9885,7 +9885,93 @@ For why should God, the Creator of the universe, the Governor of the whole world
 
 Thus also the law of Moses was set over the wanton people like a stricter schoolmaster, to guard them and prepare them for the faith to come. After it came, and we believe in Christ, we are no longer under a schoolmaster; tutor and guardian depart from us, and, entering upon the lawful age, they are called true sons of God, unto whom we are begotten, not by the abolished law, but by mother faith, which is in Christ Jesus.[^xiv-q1-jerome]
 
-<!-- RESUME: PA131-IA1 top, LocusXIV QuestionI next Jerome extract. Scripture catena complete76 labels (5 reference-only pointers); QI first2 extracts2 margins; earlier Basil gap unresolved. -->
+<!-- source: BNBBAAAAcAAJ, PA131-IA1 -->
+
+### Jerome, Question 8 to Algasia
+
+*[Marginal note: What the use and abuse of the law are.]*
+
+Just as medicine is not the cause of death if it points out deadly poisons, although wicked men abuse them unto death, either to kill themselves or to lay snares for their enemies: so the law was given to show the poisons of sins, and to restrain with the bridle of the law the man who wickedly abuses his freedom, who previously was carried along heedlessly and fell down precipices, and to teach him to walk with ordered steps, so that we may serve in newness of spirit and not in oldness of the letter.[^xiv-q1-jerome-algasia]
+
+### Ambrose, Book 9, Letter 71
+
+*[Marginal note: Why the law was enacted.]*
+
+The law was therefore enacted first to take away excuse, lest anyone should say: I knew not sin, because what I should avoid had not been prescribed. Secondly, to make all men subject unto God through the knowledge of sin.[^xiv-q1-ambrose71]
+
+### Ambrose, On Galatians, Chapter 3
+
+*[Marginal note: Why the law was given.]*
+
+The law also had righteousness, but for the present, not because it justified before God. For it could not remit sins so as to make righteous men out of sinners; rather, it was given for this purpose, to be a terror, provoking men unto a good life and punishing the irreverent. Therefore the law was not given so that it could give life, but so that it could condemn.[^xiv-q1-ambrose-gal]
+
+### Augustine, In the Preface to the Epistle to the Galatians
+
+*[Marginal note: The law shows sins; it does not take them away.]*
+
+The Lord gave a righteous law to unrighteous men, to show their sins, not to take them away. For nothing takes away sin except the grace of faith, etc.[^xiv-q1-augustine-preface]
+
+### Augustine, Sermon 6 on the Words of the Apostle
+
+*[Marginal note: Why the law was given.]*
+
+That law was therefore given that infirmity might be discovered. This is too little: not only that it might be discovered, but also that it might be increased, and that even thus the physician might be sought. For if the disease were slight, it would be despised. If the disease were despised, the physician would not be sought. If the physician were not sought, the disease would not be ended. Therefore where sin abounded, grace did much more abound, which blotted out all the sins it found and supplied help to our will striving not to sin, so that our will itself might be praised not in itself, but in the Lord.[^xiv-q1-sermon6]
+
+### Augustine, On the Spirit and the Letter, Chapter 19
+
+*[Marginal note: The law was given that grace might be sought; grace was given that the law might be fulfilled.]*
+
+The law was therefore given that grace might be sought; grace was given that the law might be fulfilled.[^xiv-q1-spirit19]
+
+### Augustine, Against Pelagius and Celestius, Book 2, Chapter 24
+
+*[Marginal note: The law was given that we might seek God's aid.]*
+
+For the law was not given which could give life, but which ought to show the dead, for whose quickening grace was necessary, not only laid prostrate by the propagation and condemnation of sin, but also convicted by the added transgression of the law itself. Not that anyone who understood this even then in God's mercy should perish, but that, destined to punishment through the reign of death, he might seek God's aid, so that where sin abounded, grace might much more abound, which alone delivers from the body of this death.[^xiv-q1-pelagius24]
+
+### In the Same Work
+
+*[Marginal note: The law was given as an aid.]*
+
+For the law itself also was given as an aid for this purpose to those who use it lawfully:
+
+<!-- source: BNBBAAAAcAAJ, PA132 -->
+
+that through it they might know either what righteousness they have already received, for which to give thanks, or what is still lacking in them, that they may ask for it earnestly.[^xiv-q1-law-aid]
+
+### Augustine, Psalm 83
+
+*[Marginal note: The law was given that sin might be shown and increased, not taken away.]*
+
+The law was therefore given to convince of his disease the sick man who seemed to himself sound, so that sins might be shown, not taken away. Sin having been shown through the giving of the law, sin was increased, because sin is also against the law.[^xiv-q1-ps83]
+
+### Augustine, Psalm 118
+
+*[Marginal note: Why the good law was given by the good God, although it could not give life.]*
+
+Be not proud, therefore; presume not upon thy strength, which is none, and thou wilt understand why a good law was given by the good God, although it cannot give life. For it was given for this purpose: to make thee little from being great, to show that thou hast no strength of thine own to perform the law, and thus that, poor, unworthy, and needy, thou mightest flee unto grace and cry: Have mercy upon me, O Lord, for I am weak.[^xiv-q1-ps118]
+
+### In the Same Work, Psalm 120
+
+*[Marginal note: The law makes guilty; the Giver of the law delivers.]*
+
+For a holy, righteous, good law was given to the Jews, but it could make them guilty. The law was not given which could give life, but which should show sins to the sinner. For the sinner had forgotten himself and did not see himself. The law was given to him that he might see himself. The law made him guilty; the Giver of the law delivered him, for the Giver of the law is the Ruler. The law was given to terrify and bind unto guilt; the law does not loose from sins, but shows sins.[^xiv-q1-ps120]
+
+### Augustine, To Simplicianus, Book 1, Question 1
+
+*[Marginal note: Why the law was enacted by God.]*
+
+Here again a difficulty arises: if the law is not sin, but nevertheless the begetter of sin, it is censured by these words nonetheless. Wherefore it must be understood that the law was given for this purpose: not that sin should be introduced, nor that it should be rooted out, but nevertheless that it should be shown, whereby through this very showing of sin it might make guilty the human soul which was, as it were, secure in its innocence. Thus, because sin cannot be conquered without God's grace, it might be turned by the very anxiety of guilt to receive grace.[^xiv-q1-simplicianus]
+
+### Augustine, Questions on the Old and New Testament, Question 4
+
+*[Marginal note: Why the law formed in letters was not given immediately, but was delayed until Moses.]*
+
+At first the law ought not to have been given formed in letters, because it is in a certain manner implanted in nature itself, and knowledge of the Creator did not lie hidden from the stock. For who does not know what accords with a good life, or is ignorant that he ought by no means to do to others what he does not wish to be done to himself? But when natural law faded away, overwhelmed by the habit of offending, then it was necessary for the law to be manifested, that all might hear it among the Jews. Not that it had been wholly obliterated, but because they lacked its greatest authority: they pursued idolatry, the fear of God was not upon the earth, fornication was practised, and desire was greedy for a neighbour's property.
+
+The law therefore had to be given, both that the things which were known might have authority and that those which had begun to lie hidden might be manifested. For we find that before Moses sins not only were not hidden, but were even punished. Hence many are also found to have been righteous, who, knowing God as an avenger, feared to sin. When this also had begun to be neglected, natural law had to be revealed, that all might know by clear reason that the Lord would call human deeds to account.[^xiv-q1-questions4]
+
+<!-- RESUME: PA132-IA1 top, LocusXIV QuestionI Cyril next extract. QI first15 extracts15 margins translated; earlier Basil gap unresolved. -->
 
 
 
@@ -12110,3 +12196,29 @@ Thus also the law of Moses was set over the wanton people like a stricter school
 [^xiv-q1-tertullian]: Independently located in *Against the Jews* 2, Latin text at https://catholiclibrary.org/library/view?chunk.id=00000007&docId=%2FSynchronized-EN%2Fanf.000063.Tertullian.AnAnswertotheJews.html . The source's question and all three concluding qualifications of divine will are retained. *Sator* denotes the begetter or sower; it is not an additional assertion of physical generation.
 
 [^xiv-q1-jerome]: Independently located in Jerome's commentary on Galatians 3, in the exposition of the schoolmaster passage: https://www.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Commentariorum_In_Epistolam_Beati_Pauli_Ad_Galatas_Libri_Tres%2C_MLT.pdf . The print has *credimus* (“we believe”) and *nominantur* (“they are called”), whereas the comparison text has *credidimus* and *nominamur*. The resulting shift of grammatical person is retained and disclosed. Both tutor and guardian, the lawful age, and mother faith are preserved.
+
+[^xiv-q1-jerome-algasia]: Musculus prints Question 8 to Algasia. The closing quotation is Romans 7:6. The medicine/poison analogy distinguishes a thing's proper use from its abuse; both examples and the bridle image are retained. An independent intermediary parallel was found, but exact collation of Jerome's letter remains open.
+
+[^xiv-q1-ambrose71]: Located in Ambrose's letter to Irenaeus on why the law was given, section 6, in *Epistolarum classis II*: https://la.wikisource.org/wiki/Epistolarum_classis_II_(Ambrosius) . Musculus's Book 9, Letter 71 is retained as historical numbering. The two stated purposes of the law are translated separately.
+
+[^xiv-q1-ambrose-gal]: The historical Ambrose attribution is retained; this Pauline commentary tradition is associated with Ambrosiaster. The print has *vivificare*, “give life,” not “justify,” in the final sentence. Exact independent passage collation remains open; its contrast between present righteousness and justification before God is not abbreviated.
+
+[^xiv-q1-augustine-preface]: The source explicitly ends with “etc.” and gives no numbered subdivision. Exact collation of the Galatians preface remains open. “Grace of faith” renders *gratia fidei* without expansion.
+
+[^xiv-q1-sermon6]: Located in Augustine, Sermon 155, https://www.augustinus.it/latino/discorsi/discorso_200_testo.htm . The source's historical Sermon 6 heading is retained. Its repeated disease/physician reasoning and the Romans 5:20 allusion are complete. The print reads *finiretur*, “would be ended,” rather than the OCR's proposed *sanaretur*, “would be healed.”
+
+[^xiv-q1-spirit19]: Located in Augustine, *On the Spirit and the Letter* 19.34, https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm . The scan clearly reads Chapter 19, unlike the incomplete OCR. The margin repeats the body's statement; both are retained.
+
+[^xiv-q1-pelagius24]: Located in *On the Grace of Christ and Original Sin*, Book II, in the passage on death reigning from Adam to Moses: https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_De_Gratia_Christi_Et_De_Peccato_Originali_Contra_Pelagium_Et_Coelestinum%2C_MLT.pdf . Musculus prints Chapter 24 and *damnatione*, “condemnation,” where the independent text has *dominatione*, “dominion.” He omits an intervening clause about becoming manifest to oneself through transgression. The printed wording and omission are retained. The biblical allusions are Galatians 3:21 and Romans 5:20; 7:24–25. Exact numbered subdivision requires follow-up.
+
+[^xiv-q1-law-aid]: An independent reference identifies this sentence in Augustine, Letter 157.2.6, rather than the work implied by Musculus's *Ibidem*. Direct collation of that letter remains to be completed; the apparent citation mismatch is disclosed. The PA131-IA1 catchword *utuntur* is translated once at the join, not twice.
+
+[^xiv-q1-ps83]: The historical Psalm 83 reference is retained. The distinction between showing sin, taking it away, and adding transgression is preserved. Exact independent subsection remains to be collated.
+
+[^xiv-q1-ps118]: The final prayer is Psalm 6:2. The source prints *indignus*, “unworthy,” between poor and needy; it is retained rather than assimilated to either neighbouring term. Exact independent sermon subdivision under Psalm 118 remains open.
+
+[^xiv-q1-ps120]: The scan reads Psalm 120. The alternation between the law's disclosure of guilt and the Lawgiver's deliverance is retained, including “the Giver of the law is the Ruler.” Exact independent subsection remains open.
+
+[^xiv-q1-simplicianus]: The heading reads Book 1, Question 1. The source begins with an objection: calling the law the begetter of sin would still censure it. The answer distinguishes introducing, rooting out, and showing sin; the objection is not presented as the author's unqualified conclusion. Exact independent subsection remains open.
+
+[^xiv-q1-questions4]: This work's historical attribution to Augustine is retained; the *Questions on the Old and New Testament* tradition is associated with Ambrosiaster. The source's *ex traduce*, “from the stock,” and *in Iudaeis*, “among the Jews,” are retained. The account of natural law and the full second paragraph on pre-Mosaic punishment are included. Exact independent Question 4 collation remains open.

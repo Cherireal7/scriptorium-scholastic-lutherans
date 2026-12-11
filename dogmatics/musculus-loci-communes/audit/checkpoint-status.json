@@ -1,7 +1,7 @@
 {
-  "master_sha256": "f139113ed578f21e9b98915aa48aecab9f5b97d8513196a54c8f6be3e3a8b5c9",
-  "word_count_including_notes_and_anchors": 217402,
-  "footnote_definitions": 1128,
+  "master_sha256": "7cb6a865b8c3080189b3ff38eb1b7302b43d0306eaad0e91c0da67e04cdd92ad",
+  "word_count_including_notes_and_anchors": 219286,
+  "footnote_definitions": 1141,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA131-IA1 top, LocusXIV QuestionI next Jerome extract. Scripture catena complete76 labels (5 reference-only pointers); QI first2 extracts2 margins; earlier Basil gap unresolved."
+    "PA132-IA1 top, LocusXIV QuestionI Cyril next extract. QI first15 extracts15 margins translated; earlier Basil gap unresolved."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
