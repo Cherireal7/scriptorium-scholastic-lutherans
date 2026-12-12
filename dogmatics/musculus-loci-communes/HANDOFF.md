@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **bd7585f**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **0941f60**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9;QXV17 headings/16 margins;QXVI10/10;QXVII5/4;QXVIII4/2;QXIX6/6;QXX1/0 complete. All twenty XVIII questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA218-IA1, Job 4 in the XXI Scripture collection.**
+- **Exact next untranslated point: PA222-IA1, Jerome To Rusticus heading; continue across PA223.**
 
 ## Source acquisition and limitations
 
@@ -808,3 +808,19 @@ Final four excerpts and three margins of QXII translated, full Chrysostom page j
 ## T254 — XXI opened
 
 Six-topic outline and first five Scripture quotations translated from PA218 enlarged scan, compared with raw OCR. Printed Genesis wording and Exodus34 label retained with notes. Coverage445/554 identifiers fully traversed (80.3%);109 remain. Resume PA218-IA1 Job4. XX all twelve questions complete; global audits and final exports remain unfinished.
+
+## T255 — XXI Scripture collection complete; QI begun
+
+Remaining Scripture quotations and pointers retained in source order, including erroneous/displaced labels. QI first six extracts/six margins translated; full Tertullian page join preserved. Three enlarged scans compared with raw OCR; Tertullian Repentance3 parallel located. Psalm numeral provisionally read33 requires renewed close collation; Jerome compressed clause disclosed. Coverage447/554 complete identifiers (80.7%), plus most PA219-IA1;107 not fully translated. Resume Enchiridion81.
+
+## T256 — XXI Question I complete; II begun
+
+Six more excerpts/six margins translated, completing QI11/11 and opening QII1/1. Both Enchiridion and Decretum joins preserved. Pelagius Letter to Demetrias27 Latin parallel establishes correction to printed Jerome attribution, disclosed in footnote. Enchiridion81 parallel checked. PA220 and upperPA220-IA1 scans compared with raw OCR. Coverage449/554 complete identifiers (81.0%), plus upper PA220-IA1;105 not fully translated. Resume second Origen extract.
+
+## T257 — XXI Question II continued
+
+Fourteen additional extracts/fourteen margins;QII now15/15. Full Origen join and repetitions retained. Three enlarged scans/raw OCR compared. Consequential printed a divinitate corrected explicitly in brackets using Augustine’s a deviante parallel; footnote preserves printed reading. Gennadius attribution disclosed; Innocence compilation and historical chapter numerals remain open. Coverage452/554 identifiers (81.6%);102 remain. Resume PA222.
+
+## T258 — XXI Question II complete; III begun
+
+Ten additional excerpts/ten margins:QII16/16 complete;QIII first9/9. Enlarged scans/raw OCR compared. Jerome AgainstPelagiansI parallel checked;LactantiusVI19 parallel located. Historical numerals, pseudo-Cyprian attribution and inusta wording disclosed. Coverage453/554 identifiers fully traversed (81.8%), plus most PA222-IA1;101 not fully translated. Resume Jerome To Rusticus.

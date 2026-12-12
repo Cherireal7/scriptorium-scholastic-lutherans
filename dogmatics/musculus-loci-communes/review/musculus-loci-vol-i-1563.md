@@ -16505,7 +16505,327 @@ When you have been baptized, maintain a good life in God's commandments, so that
 
 **Tobit 4.** Keep God in mind all the days of your life, and beware lest at any time you consent to sin.[^xxi-script-tob4]
 
-<!-- RESUME: PA218-IA1, Job4 Scripture testimony next. XXI six-topic outline and first five Scripture quotations complete. -->
+**Job 4.** Will a human being be justified in comparison with God, or will a man be purer than his Maker? Behold, those who serve him are not steadfast.[^xxi-job4]
+
+**Job 7.** Why do you not take away my sin, and why do you not remove my iniquity?
+
+**Job 9.** I know that it is so, and that a human being is not justified when compared with God. If he wishes to contend with him, he will not be able to answer him one thing out of a thousand. I feared all my works.
+
+Even if I have anything just, I will not answer, but will entreat my Judge.
+
+If I wish to justify myself, my mouth will condemn me. If I show myself innocent, he will prove me perverse. If I wash myself as though with snow water, and my hands shine most clean, nevertheless you will plunge me in filth, and my garments will abhor me.[^xxi-job9]
+
+**Job 12.** Nevertheless I will argue my ways in his sight, and he himself will be my Savior.[^xxi-job12]
+
+**Job 13.** How many iniquities and sins do I have? Show me my crimes and my offenses.
+
+**Job 14.** You have indeed numbered my steps, but spare my sins. You have sealed my offenses as though in a sack, but you have healed my iniquity.
+
+**Job 15.** What is a human being, that he should be unspotted, and that one born of woman should appear just? Behold, among his holy ones no one is unchangeable, and the heavens are not clean in his sight. How much more abominable and useless is the human being who drinks iniquity like water!
+
+**Job 25.** Can a human being be justified in comparison with God, or can one born of woman appear clean? Behold, even the moon does not shine, and the stars are not clean in his sight. How much more is the human being rottenness, and the son of man a worm!
+
+**Psalm 13.** They have become corrupt and abominable in their pursuits. There is no one who does good; there is not even one. More in the same place.
+
+The Lord looked down from heaven upon the children of men, to see whether there was anyone understanding or seeking God.
+
+All have turned aside; together they have become useless. There is no one who does good; there is not even one.
+
+**Psalm 18.** Who understands his offenses? Cleanse me from my hidden ones.
+
+**Psalm 33.** Blessed are those whose iniquities have been forgiven and whose sins have been covered.
+
+Blessed is the man to whom the Lord has not imputed sin, and in whose spirit there is no deceit.
+
+I made my offense known to you, and I did not hide my injustice. I said, “I will confess against myself my injustice to the Lord,” and you forgave the iniquity of my sin.
+
+For this every holy person will pray to you at a fitting time.[^xxi-psalms-first]
+
+**Psalm 50.** For I know my iniquity, and my sin is always before me.
+
+**Psalm 51.** See the psalm.
+
+Against you alone have I sinned, and I have done evil before you, so that you may be justified in your words and prevail when you are judged.
+
+For behold, I was conceived in iniquities, and in sins my mother conceived me.[^xxi-psalm51]
+
+**Psalm 129.** If you keep account of iniquities, Lord, Lord, who will endure?
+
+**Psalm 142.** And do not enter into judgment with your servant, for no living person will be justified in your sight.[^xxi-psalms-last]
+
+**Proverbs 20.** Who can say, “My heart is clean; I am pure from sin”?
+
+**Ecclesiastes 7.** For there is no righteous person on earth who does good and does not sin.
+
+**Ecclesiastes 21.** If you have sinned, my son, do not go on sinning, but pray for your former deeds. Flee sin as from the sight of a serpent: for if you approach, it will bite you. Its teeth are lions' teeth, deadly to human beings. Every wickedness is like a two-edged sword, and for its wound there is no healing.
+
+**Ecclesiastes 8.** Do not despise a person who turns away from sin, nor reproach him; remember that we are all in corruption.[^xxi-sirach]
+
+**Isaiah 64.** Behold, you are angry, and we have sinned; in these things we have always been, and we shall be saved. And we have all become like the unclean, and all our righteous deeds like the cloth of a menstruating woman, etc.[^xxi-isa64]
+
+**John 8.** Let whoever among you is free from sin be the first to throw a stone at her.
+
+**John 13.** One who has been washed has no need except to wash his feet, but is wholly clean.
+
+**Romans 2 and 3.** See the chapters.
+
+**Romans 6.** Therefore let sin not reign in our mortal body.[^xxi-rom6]
+
+**Romans 7.** For we know that the law is spiritual, but I am carnal, sold under sin. For what I do, I do not approve. For I do not do what I wish, but what I hate, that I do.
+
+For I know that good does not dwell in me, that is, in my flesh. For to will is present with me, but I do not find how to do good.
+
+I see another law in my members, rebelling against the law of my mind and making me captive to the law of sin which is in my members.
+
+**Romans 8.** The disposition of the flesh is death.
+
+The disposition of the flesh is enmity against God.
+
+**1 John 1.** If we say that we have no sin, we deceive ourselves, and the truth is not in us.
+
+My little children, I write these things to you so that you may not sin; and if anyone sins, we have an advocate with the Father, Jesus Christ the righteous. More in the same place.[^xxi-john1]
+
+**1 John 5.** Everyone who is born of God does not sin; but one who has been begotten of God keeps himself, and that evil one does not touch him.[^xxi-john5]
+
+## Question I. What is sin? In how many ways is it committed? Who is called a sinner, ungodly, and unrighteous? What difference is there between sin and crime, and between sins of the mind and of the flesh, etc.?
+
+### Answer
+
+### Tertullian, On Repentance
+
+*[Marginal note: Sins are of two kinds, bodily and spiritual; what each is, and how the medicine of repentance is necessary for both.]*
+
+Nevertheless, it will not be irksome to touch briefly upon the fact that some offenses are carnal, that is, bodily, while others are spiritual. For since a human being is formed from this union of a twofold substance, he sins through nothing other than that of which he consists. But they do not differ from one another because body and spirit are two; otherwise they are all the more equal because the two make one. Let no one distinguish their sins according to the difference of their materials, so as to consider one lighter or graver than the other. For both flesh and spirit belong to God: the one formed by his hand, the other completed by his breath.
+
+Since, therefore, they belong equally to the Lord, whichever of them sins offends the Lord equally. Will you distinguish the acts of flesh and spirit, whose communion and partnership in life, death, and resurrection are so great that then they are raised together either to life or to judgment, because together they have either sinned or acted innocently? We have stated this beforehand so that we may understand that the necessity of repentance presses no less upon either part than upon both, if it has committed any offense. The guilt of both is common, and their Judge is common—God, namely; therefore the medicine of repentance is also common.
+
+They are called spiritual and bodily because every offense is either acted or thought. Thus the bodily offense is that which is in a deed, because a deed, like a body, can be seen and touched. The spiritual offense, however, is that which is in the mind, because spirit is neither seen nor grasped. This shows that offenses not only of deed but also of will must be avoided and cleansed by repentance.[^xxi-q1-tert]
+
+### Jerome, Against the Pelagians, Book I
+
+*[Marginal note: Who is properly called a sinner, ungodly, and unrighteous.]*
+
+What rashness it is to join the unrighteous and sinners with the ungodly! We define them in this way: every ungodly person is unrighteous and a sinner. But the proposition is not convertible, so that we could say: every sinner and unrighteous person is also ungodly. For ungodliness properly belongs to those who have no knowledge of God, or who change that knowledge through transgression. But sin and unrighteousness, according to the character of the vices, receive healing after the wounds of sin and iniquity.[^xxi-q1-jeromepelag]
+
+### Jerome, On Ephesians, Chapter 2
+
+*[Marginal note: The difference between παραπτώματα and ἁμαρτίαι.]*
+
+We ask what they signify and how they differ from sins, that is, what difference there is between παραπτώματα and ἁμαρτίαι. For they say that παραπτώματα are, as it were, the beginnings of sins, when a thought creeps in silently and we in some measure connive at it, yet it has not so far driven us to ruin. But sin is when something, completed in action, reaches its end.[^xxi-q1-eph2]
+
+### In the Same Place
+
+*[Marginal note: The difference between sins of the flesh and of the mind.]*
+
+I think the difference between sin of the flesh and of the mind is this: sin of the flesh is immodesty and lust, and those things which, through its service, are carried out in acts of lust. But offenses of the mind concern teachings contrary to the truth.[^xxi-q1-eph2b]
+
+### Augustine, Psalm 79
+
+*[Marginal note: Two things cause all sins: desire and fear.]*
+
+Two things cause all sins in a human being: desire and fear. Think, examine, question your hearts, search your consciences; see whether there can be sins except through desiring or fearing. A reward is set before you so that you may sin—that is, something that delights you: you act because you desire it. But perhaps you are not led by gifts; you are frightened by threats: you act because you fear.[^xxi-q1-ps79]
+
+### Augustine, To Simplicianus, Book I, Question 2
+
+*[Marginal note: What sin is.]*
+
+Human sin is disorder and perversity, that is, a turning away from the more excellent Creator and a turning toward inferior created things.[^xxi-q1-simp]
+
+### Augustine, Enchiridion to Laurentius, Chapter 81
+
+*[Marginal note: We sin from two causes.]*
+
+We sin from two causes: either by not yet seeing what we ought to do, or by not doing what we already see ought to be done. Of these two, the former is the evil of ignorance, the latter of weakness. We ought indeed to fight against them, but we are assuredly overcome unless we are helped by God, so that we may not only see what must be done, but also, as healing comes, the delight of righteousness may overcome in us the delights of those things through desiring to possess or fearing to lose which we sin knowingly and with our eyes open. We are then no longer merely sinners, as we were even when we sinned through ignorance, but also transgressors of the law, when we do not do what we already know must be done, or do what we already know must not be done.[^xxi-q1-enchir81]
+
+### Bernard, Sermon 3 on the Feast of Peter and Paul
+
+*[Marginal note: The difference between those who sin through ignorance and those who sin against conscience.]*
+
+For those who sin before they have known God, before they have experienced his mercies, before they have borne his sweet yoke and light burden, before they have received the grace of devotion and the consolations of the Holy Spirit—for them there is plentiful redemption; and such were we all. But of those who after their conversion become entangled in sins and vices, ungrateful for the grace they have received, and after putting their hand to the plow look back, having become lukewarm and carnal, or who after knowing the way of truth turn back, showing themselves to be apostates—of these you will certainly find very few who afterward return to their former standing. Rather, placed in filth, they become filthier still. Yet if anyone is of this kind, we do not despair of him, provided only that he is willing to rise again quickly. For the longer he remains, the more difficult his escape will be.[^xxi-q1-bernard3]
+
+### Jerome, To Demetrias, On Virginity
+
+*[Marginal note: How thoughts in the saints are to be distinguished, and in which there is sin.]*
+
+We must distinguish between those thoughts which the will favors and embraces with affection, and those thoughts which commonly flit past the mind like a thin shadow and show themselves only in passing, which the Greeks call τύποι; or, again, between those and the thoughts suggested to a resistant and unwilling mind, which the mind strives against and resists with a certain horror, grieving when they are admitted and rejoicing when they are expelled. In those which present themselves lightly to the mind and reveal themselves as though in flight, there is neither sin at all nor struggle. But in those with which the soul wrestles for some time, which the will resists, the contest is evenly balanced. For either we consent and are overcome, or we reject them and overcome, and gain victory from the struggle.
+
+Therefore sin is only in that thought which has given the mind's consent to the suggestion, which fondly cherishes its evil, which longs to break forth into action. Such a thought, even if prevented by some circumstance from fulfilling its intention, is nevertheless condemned by the Lord as a criminal act, as we read in the Gospel: “Whoever,” he says, “has looked upon a woman to desire her has already committed adultery with her in his heart,” before God, to whom all things are known even before they happen. A fully formed will to do a thing is reckoned as the deed accomplished.[^xxi-q1-demetrias]
+
+### Decretum, Distinction 6
+
+*[Marginal note: Every sin is completed in three ways.]*
+
+For every sin is completed in three ways, namely, suggestion, delight, and consent. Suggestion comes through the devil, delight through the flesh, consent through the spirit. For at the beginning the serpent suggested the fault, Eve delighted in it as the flesh, and Adam consented as the spirit. And great discernment is necessary between suggestion and delight, and between delight and consent, so that the ruling mind may make itself its own judge. For when the evil spirit suggests sin to the mind, if no delight in sin follows, no sin at all has been committed. But when the flesh begins to take delight, then sin begins to arise. If, moreover, it gives deliberate consent, then sin is known to be completed. Therefore in suggestion is the seed of sin; in delight is its nourishment; in consent is its completion.[^xxi-q1-decret6]
+
+### Augustine, The City of God, Book XIV, Chapter 9
+
+*[Marginal note: One who lives without crime lives sufficiently well.]*
+
+But now one lives sufficiently well if one lives without crime. Whoever thinks he lives without sin does not bring it about that he has no sin, but that he receives no forgiveness.[^xxi-q1-city149]
+
+## Question II. Who are and who are called the devil's sinners, and God's holy sinners, in whom sin does not condemn but is condemned, etc.?
+
+### Answer
+
+### Origen, Homily 10 on Numbers
+
+*[Marginal note: In their infirmities the saints practice continual repentance.]*
+
+Because they are not holy, they die in their sins. Those who are holy repent of their sins, feel their wounds, recognize their falls, seek a priest, and ask for healing.[^xxi-q2-origen1]
+
+### In the Same Place
+
+*[Marginal note: Who the saints are, and how these same people are also sinners, is beautifully explained.]*
+
+Those are called holy, and at the same time sinners, who have indeed vowed themselves to God and have separated their life from the common way of living in order to serve the Lord. Such a person, therefore, is called holy insofar as, cutting himself off from other activities, he has devoted himself to the Lord. Yet it can happen that in this very service which he renders to the Lord he does not do everything as it ought to be done, but errs and sins in some things. For just as someone who separates and withdraws himself from all activities to acquire a discipline—for example, medicine or philosophy—will certainly not, immediately upon devoting himself to such disciplines, be so perfect that he is found to err in nothing. Rather, by making very many mistakes, he will scarcely at length attain perfection; and yet, as soon as he has entered such schools, it is certain that he is counted among physicians or philosophers. So also we must understand the saints: as soon as someone devotes himself to the pursuit of holiness, he is called holy according to the purpose he has formed.
+
+But insofar as he must err in many things until the habit of sinning is cut away from him through practice, discipline, and diligence, he will also be called a sinner, as we said above. Yet I add something further: unless someone has a holy purpose and pursues holiness, when he has sinned he does not know how to repent of his sin; he does not know how to seek a remedy for his offense. Those who are not holy die in their sins. Those who are holy repent of their sins, feel their wounds, recognize their falls, seek a priest, ask for healing, and seek purification through the high priest. Therefore the language of the law indicates carefully and significantly that high priests and priests take upon themselves the sins not of just anyone, but only of the holy. For he is holy who treats his sin through the high priest.[^xxi-q2-origen2]
+
+### Hilary, Psalm 118
+
+*[Marginal note: Everyone in whom there is a will to sin is empty of God, and in him there is room for the devil.]*
+
+For everyone in whom there is a will to sin is empty of God; and where God is not, there is room for the devil, who, lying in wait and besieging, wherever he has an opportunity to approach, occupies it like an empty house handed over to him when God abandons it.[^xxi-q2-hilary]
+
+### Jerome, On Galatians, Chapter 5
+
+*[Marginal note: Reigning sin excludes one from God's kingdom.]*
+
+Therefore in a soul in which sin reigns, God's kingdom cannot reign. And we think that we attain God's kingdom if we are free from fornication, idolatry, and sorcery! Behold, enmities, contention, anger, quarrelling, dissension, drunkenness also, and the other things which we consider small exclude us from God's kingdom. Nor does it matter whether someone is excluded from blessedness by one or by many, since all alike exclude.[^xxi-q2-gal5]
+
+### Jerome, On Psalm 92
+
+*[Marginal note: Vices committed willingly and through ignorance.]*
+
+For the vices which we often commit willingly, sometimes through ignorance and error, are foreign to us. And yet, when there is no will in the crime, there is error in the fault.[^xxi-q2-ps92]
+
+### Jerome, On Jeremiah, Chapter 13
+
+*[Marginal note: How dangerous perseverance in sins is.]*
+
+From these things we learn that, as long as the sins are lesser, the Lord exercises patience and awaits our repentance. But if we wish to join offenses to offenses and make a heap of sins, our shameful parts will be uncovered and the soles of our feet shown to everyone, either in the present age or in the future. For there is nothing hidden that will not be revealed.[^xxi-q2-jer13]
+
+### Ambrose
+
+*[Marginal note: One who accuses himself begins to be righteous.]*
+
+One who accuses himself, even though he is a sinner, begins to be righteous, because he neither spares himself nor fails to confess God's righteous judgments.[^xxi-q2-ambrose]
+
+### Augustine, On True Innocence, Chapter 46
+
+*[Marginal note: Just as sins do not prevent a righteous person from attaining eternal life, so good works do not benefit an ungodly person.]*
+
+Just as certain venial sins, without which this life will not be lived, do not prevent a righteous person from attaining eternal life, so certain good works, without which the life of even the very worst person is most rarely found, do not benefit an ungodly person toward eternal salvation.[^xxi-q2-innocence46]
+
+### Augustine, On Ecclesiastical Dogmas, Chapter 86
+
+*[Marginal note: The saints, though not without sin, nevertheless do not cease to be holy.]*
+
+No holy and righteous person is without sin, yet he does not on that account cease to be righteous or holy, since he holds fast to holiness in his disposition. For we acquire holiness not by the powers of human nature, but with the aid of purpose, through God's grace. And therefore all the saints truthfully declare themselves sinners, because they truly have something to lament: if not through the reproach of conscience, certainly through the instability and changeableness of a transgressing nature.[^xxi-q2-dogmas86]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: Sin not reigning in the saints.]*
+
+But when a person does not allow sin to reign in his mortal body so as to obey its desires, and does not present his members to sin as weapons of unrighteousness, sin is indeed in his members, but does not reign, because its desires are not obeyed.[^xxi-q2-perfect1]
+
+### In the Same Place
+
+*[Marginal note: How the saints are sinners and not sinners.]*
+
+Insofar as we have been born of God, we abide in him who appeared to take away sins, that is, in Christ, and we do not sin. But insofar as we have been born of that man through whom sin entered the world, we are not without sin, until all our infirmity is healed through that renewal which takes place from day to day, since it is according to that renewal that we have been born of God.[^xxi-q2-perfect2]
+
+### Augustine, Against the Pelagians, Book III, Chapter 2
+
+*[Marginal note: How the saints sin and do not sin.]*
+
+Some, therefore, are children of this age and yet are not children of the devil. For although the devil is the author and prince of all sins, not every sin makes people children of the devil. For God's children sin, since if they say they have no sin, they deceive themselves and the truth is not in them. But they sin according to that condition by which they are still children of this age. Yet according to the grace by which they are children of God, they certainly do not sin, because everyone who is born of God does not sin. Unbelief, however, makes people children of the devil; this is called sin in a special sense, as though it were the only sin, when the kind of sin is not specified.[^xxi-q2-pelag32]
+
+### Augustine, On the Correction of the Donatists, Chapter 24
+
+*[Marginal note: How the saints are righteous and unrighteous.]*
+
+Now, therefore, insofar as that which we have through being born of God flourishes in us, we are righteous, living by faith. But insofar as we derive the remnants of mortality from Adam, we are not without sin. For this is true: “One who is born of God does not sin.” And this is true: “If we say that we have no sin, we deceive ourselves, and the truth is not in us.”[^xxi-q2-correction]
+
+### Augustine, Psalm 118
+
+*[Marginal note: How the saints are sinners, and why they are regarded as not sinning.]*
+
+But on the way of faith, those to whom sins are not imputed are regarded as not sinning. Concerning them the apostle Paul, commending the righteousness of faith, showed that it is written in the psalm: “Blessed are those whose iniquities have been forgiven and whose sins have been covered. Blessed is the man to whom the Lord has not imputed sin.” This the ways of the Lord accomplish, and thus the righteous person lives by faith. From this way of the Lord that iniquity which is unbelief alienates a person. But on this way of the Lord, that is, in devout faith, whoever walks either does not commit sin, or, if anything is committed [by one who strays], it is not imputed on account of the way, and he is regarded as though he had not done it.[^xxi-q2-ps118]
+
+### Bernard, Sermon 3 on the Vigil of the Nativity
+
+*[Marginal note: Sins separate us from God; when they are removed, we are joined to God.]*
+
+Our sins separate us from God; but when they are removed, we are joined to him, to be illuminated by the true light and, as it were, incorporated with him, just as an extinguished light is brought into immediate contact with a shining and burning light so that it may be lit.[^xxi-q2-bernardnat]
+
+### Bernard, Sermon 23 on the Song of Songs
+
+*[Marginal note: These alone are holy and blessed: not those who have no sin, but those to whom it is not imputed.]*
+
+God's purpose stands; his sentence of peace stands over those who fear him, overlooking their evils and rewarding their good deeds, so that in a wonderful manner not only good things but even evil things work together for their good. O truly blessed is he alone to whom the Lord has not imputed sin! For who has had no sin? No one: for all have sinned and lack the glory of God. Yet who will bring an accusation against God's elect? For all righteousness it suffices me to have him alone propitious, against whom alone I have sinned. Everything that he has decreed not to impute to me is as though it had not been. Not to sin is God's righteousness; human righteousness is God's pardon.[^xxi-q2-bernard23]
+
+## Question III. Are all the saints sinners, and subject throughout their whole life to the gravest infirmities and remnants of sin? Is any of God's elect without sin in this life, etc.?
+
+### Answer
+
+### Origen, Homily 10 on Numbers
+
+*[Marginal note: Why Scripture calls people holy while nevertheless recording their sins.]*
+
+Hence we must inquire how some people are both called holy and have their sins recorded. For it is not the case, as some think, that as soon as someone has begun to be holy he cannot sin and must immediately be thought without sin.
+
+For if a holy person did not sin, it certainly would not have been written: “You shall take the sins of the holy.” If a holy person were without sin, the Lord would not say through the prophet Ezekiel to the angels whom he was sending to punish sinners: “And you shall begin with my holy ones.” For if the holy are without sin, how will they themselves be the first to fall under the punishments of sinners? If the holy were without sin, Scripture would never say: “The righteous person is his own accuser at the beginning of his speech.”[^xxi-q3-origen10]
+
+### Cyprian, Sermon on Fasting
+
+*[Marginal note: All the saints are not without offenses.]*
+
+Even before Christ there were distinguished men, prophets and priests; but, conceived and born in sins, they were free neither from original nor from personal offense. And there is a mark burned into them all, either ignorance or insufficiency, in which they erred and sinned; and they needed God's mercy. Instructed and taught by it, they gave thanks to God and confessed that they lacked much of the fullness of righteousness; and, hoping in God, they did not presume to attribute any firmness to themselves.[^xxi-q3-cyprfast]
+
+### Lactantius, On True Worship, Book VI, Chapter 13
+
+*[Marginal note: Human infirmity occurs in three ways.]*
+
+No one can be without offense as long as he is burdened with the clothing of flesh, whose infirmity is subject to sin's dominion in three ways: deeds, words, and thoughts.[^xxi-q3-lact13]
+
+### In the Same Place
+
+*[Marginal note: Not to sin at all is beyond human measure.]*
+
+It is almost beyond human measure not to admit even into thought anything that is either evil to do or wicked to say. Thus even those people who can restrain themselves from every unjust deed are nevertheless sometimes overcome by their very frailty.[^xxi-q3-lact13b]
+
+### In the Same Place, Chapter 19
+
+*[Marginal note: Three passions which drive people headlong into sins.]*
+
+There are three passions which drive people headlong into every crime: anger, greed, and lust. For this reason the poets said that there are three Furies which harass human minds. Anger desires revenge, greed riches, lust pleasures.[^xxi-q3-lact19]
+
+### Basil, Constitutions, Chapter 1
+
+*[Marginal note: Even the saints, sinning in many things, do not understand all their offenses.]*
+
+No one is without sin except God alone. For, sinning in many things, we do not even understand very many of them. Therefore the apostle says: “I am conscious of nothing against myself, yet I am not thereby justified”; that is, I sin in many things and do not understand it. Hence the prophet also says: “Who understands his offenses?” Therefore you do not lie if you call yourself a sinner.[^xxi-q3-basilconst]
+
+### Basil, Sermon on Repentance
+
+*[Marginal note: How great is the infirmity even of the holiest people.]*
+
+We are not angels but human beings, and we fall and rise again, and that quite often within the same hour.[^xxi-q3-basilrep]
+
+### Jerome, Against the Pelagians, Book I
+
+*[Marginal note: We are righteous when we confess ourselves sinners; and the highest righteousness is to attribute nothing to oneself.]*
+
+We are therefore righteous when we confess ourselves sinners, and our righteousness consists not in our own merit but in God's mercy, as Holy Scripture says: “The righteous person is his own accuser at the beginning of his speech.” And elsewhere: “Declare your sins, that you may be justified.” For God has enclosed all things under sin, so that he may have mercy on all. And this is a human being's highest righteousness: to think that whatever virtue he may possess is not his own, but belongs to the Lord who bestowed it.[^xxi-q3-jerome1]
+
+### In the Same Place
+
+*[Marginal note: True wisdom is to know oneself imperfect.]*
+
+This is a human being's true wisdom: to know himself imperfect. And, so to speak, the perfection of all the righteous in the flesh is imperfect.[^xxi-q3-jerome2]
+
+<!-- RESUME: PA222-IA1, Jerome To Rusticus heading next; continue across PA223. XXI QII16/16 complete;QIII first9 extracts/9 margins. -->
 
 
 
@@ -20258,3 +20578,97 @@ When you have been baptized, maintain a good life in God's commandments, so that
 [^xxi-script-kings8]: PA218. Historical 3 Kings corresponds to modern 1 Kings; compare 1 Kings 8:46.
 
 [^xxi-script-tob4]: PA218. Tobit 4:5. The warning against consenting to sin is translated as printed.
+
+[^xxi-job4]: PA218-IA1. Job4:17–18. The excerpt stops after those who serve him; the remainder of the biblical verse is not supplied.
+
+[^xxi-job9]: PA218-IA1. Job9:2–3,28,15,20,30–31, in the compiler’s printed order. The separated fragments and their order are preserved.
+
+[^xxi-job12]: PA218-IA1. Printed Job12; the passage corresponds to Job13:15–16. The source label is retained.
+
+[^xxi-psalms-first]: PA218-IA1. Historical Psalm13 corresponds to modern Psalm14; Psalm18 to modern Psalm19. The next printed numeral is provisionally read 33, although its quotations correspond to Vulgate Psalm31 (modern Psalm32), verses1–2,5–6; the numeral needs renewed close collation. No quotation is omitted because of the label discrepancy.
+
+[^xxi-psalm51]: PA218-IA1. The printed sequence is Psalm50 quotation, Psalm51 See the psalm, then two further quotations. All three quotations belong to Vulgate Psalm50 (modern Psalm51), verses5–7. The intervening pointer and the printed sequence are preserved.
+
+[^xxi-psalms-last]: PA218-IA1. Historical Psalms129 and142 correspond to modern Psalms130 and143; passages are130:3 and143:2.
+
+[^xxi-sirach]: PA218-IA1. The printed abbreviation Eccle. is retained in expanded form. Chapter7 quotation is Ecclesiastes7:20; chapter21 and chapter8 passages are from Ecclesiasticus (Sirach), not Ecclesiastes. Exact verse numbering varies by textual tradition. The full serpent, lion, sword and wound sequence is retained.
+
+[^xxi-isa64]: PA218-IA1. Isaiah64:5–6 in common modern numbering. The difficult phrase in ipsis fuimus semper is rendered in these things we have always been; its ambiguity is retained. The compiler’s etc. remains.
+
+[^xxi-rom6]: PA219. Printed nostro, our, rather than the more familiar your. The translation follows the source.
+
+[^xxi-john1]: PA219. First quotation1John1:8; My little children corresponds to1John2:1, though no new chapter label intervenes in the source. The pointer More in the same place is retained.
+
+[^xxi-john5]: PA219. 1John5:18. The source explicitly reads servat seipsum, keeps himself; the translation does not substitute a different textual reading.
+
+[^xxi-q1-tert]: PA219–PA219-IA1. Full page join retained. Parallel located in Tertullian On Repentance3, https://www.newadvent.org/fathers/0320.htm . The translation follows Musculus’s Latin extract and its precise endpoint.
+
+[^xxi-q1-jeromepelag]: PA219-IA1. Printed BookI attribution retained. Cognita transgressione mutant is construed as changing their knowledge through transgression; the compressed construction remains subject to independent Latin collation.
+
+[^xxi-q1-eph2]: PA219-IA1. Greek terms retained: paraptōmata (trespasses) and hamartiai (sins). Accents normalized; the distinction is the cited author’s report, not an editorial definition.
+
+[^xxi-q1-eph2b]: PA219-IA1. Both bodily acts and doctrines contrary to truth are retained as the author’s distinction.
+
+[^xxi-q1-ps79]: PA219-IA1. Historical Psalm79 label retained; exact sermon/section concordance remains open. All imperatives and the reward/threat contrast are preserved.
+
+[^xxi-q1-simp]: PA219-IA1. Printed BookI Question2 retained; exact section concordance remains open.
+
+[^xxi-q1-enchir81]: PA219-IA1–PA220. Full page join retained. Parallel confirmed in Enchiridion81, https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_I/Volume_III/Doctrinal_Treatises_of_St._Augustin/The_Enchiridion/Chapter_81 . The longer original introduction and following prayer discussion are not imported into Musculus’s excerpt.
+
+[^xxi-q1-bernard3]: PA220. Historical sermon number3 retained pending exact concordance. The warning is followed by an explicit refusal to despair; both are translated in full.
+
+[^xxi-q1-demetrias]: PA220. Musculus prints Jerome, but the passage matches Pelagius, Letter to Demetrias27, including the Latin opening Distinguendum est autem and the concluding Voluntas perfecta faciendi. Attribution and Latin parallel checked at https://epistolae.ctl.columbia.edu/letter/1296.html . The Greek is printed in an oblique form τύπους; rendered in nominative citation form τύποι (impressions). Matthew5:28 supplies the Gospel quotation. The translation retains the compiler’s text without endorsing its attribution.
+
+[^xxi-q1-decret6]: PA220–PA220-IA1. Complete page join retained. Printed Distinction6 retained; exact canonical chapter and underlying source remain to be collated. The compressed ad consensum ex deliberatione consentit is rendered gives deliberate consent. All stages and the Adam/Eve analogy are preserved.
+
+[^xxi-q1-city149]: PA220-IA1. Printed XIV.9 retained. Crimen is translated crime, preserving the contrast with peccatum, sin. Exact section concordance remains open.
+
+[^xxi-q2-origen1]: PA220-IA1. The initial Quia non sunt sancti is retained as Because they are not holy. The excerpt’s abrupt opening is not silently reconstructed from its longer context. Historical Homily10 retained.
+
+[^xxi-q2-origen2]: PA220-IA1–PA221. Full page join and the repeated repentance/wounds/priest sequence are retained. The medical/philosophical school comparison is translated in full; historical Homily10 numbering remains to be concorded.
+
+[^xxi-q2-hilary]: PA221. Historical Psalm118 retained. The empty-house analogy and the explicit will to sin are preserved.
+
+[^xxi-q2-gal5]: PA221. Galatians5:19–21 supplies the list; every item printed in this excerpt is retained.
+
+[^xxi-q2-ps92]: PA221. Printed numeral read92; raw OCR offers95. The compact final contrast between will and error is translated literally; exact attribution and section remain open.
+
+[^xxi-q2-jer13]: PA221. Jeremiah13:22 supplies the exposure imagery; the final saying compares Matthew10:26/Luke12:2. The reference to soles is retained as printed.
+
+[^xxi-q2-ambrose]: PA221. No work or section is supplied by the compiler. The expression Dei iustitias is rendered God’s righteous judgments; exact source unresolved.
+
+[^xxi-q2-innocence46]: PA221. Printed Augustine attribution and chapter46 retained. De vera innocentia has a compilation history associated with Prosper’s Augustinian sentences; the exact source of this item remains to be established, rather than treated as a securely identified independent Augustinian work.
+
+[^xxi-q2-dogmas86]: PA221. This work is transmitted here under Augustine; the Latin corpus is attributed to Gennadius of Marseille: https://la.wikisource.org/wiki/De_ecclesiasticis_dogmatibus . The printed chapter86 is retained. The final praevaricationis naturae differs from the parallel praevaricatricis naturae in Hrabanus, De universo IV.10, and the translation transgressing nature is provisional; no silent alteration of the Latin record is intended.
+
+[^xxi-q2-perfect1]: PA221-IA1. Romans6:12–13 underlies the wording. The distinction between sin’s presence and its reign is retained.
+
+[^xxi-q2-perfect2]: PA221-IA1. All qualifications concerning birth from God and from Adam and daily renewal are preserved. Exact section concordance remains open.
+
+[^xxi-q2-pelag32]: PA221-IA1. Printed BookIII chapter2 retained. The two senses of children and the special designation of unbelief as sin are not conflated.
+
+[^xxi-q2-correction]: PA221-IA1. Printed chapter numeral provisionally read24; raw OCR is incomplete. The work is also circulated as Augustine’s letter on correcting the Donatists; exact chapter concordance remains open. Quotations compare1John3:9 and1:8.
+
+[^xxi-q2-ps118]: PA221-IA1. The scan prints a divinitate committitur, literally committed by the divinity, a consequential apparent corruption. The bracketed rendering by one who strays follows the independently located Latin a deviante committitur in Augustine’s Enarrationes: https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/12 . The correction is explicitly marked rather than silently attributed to the 1563 printing. Psalm118 label and Romans4:7–8/Psalm31 quotation retained.
+
+[^xxi-q2-bernardnat]: PA221-IA1. Printed sermon3 retained. The extinguished-light comparison and sine aliquo medio (without an intervening medium) are preserved as immediate contact; exact sermon concordance remains open.
+
+[^xxi-q2-bernard23]: PA222. Printed sermon numeral provisionally read23. The full distinction between God’s righteousness and human righteousness is retained. Biblical language compares Romans3:23,8:28,8:33 and Psalm31:2; exact sermon concordance remains open.
+
+[^xxi-q3-origen10]: PA222. Historical Homily10 retained. The priestly bearing of sins compares Numbers18:1; Ezekiel9:6 is quoted with holy ones rather than a silently substituted sanctuary. The final saying follows the Latin tradition of Proverbs18:17.
+
+[^xxi-q3-cyprfast]: PA222. The sermon is transmitted under Cyprian here; the attribution is not independently authenticated. The difficult inusta est in omnibus is rendered there is a mark burned into them all, preserving the printed metaphor. Exact source and reading require further collation.
+
+[^xxi-q3-lact13]: PA222. Historical BookVI chapter13 retained. The threefold classification deeds/words/thoughts is complete; modern chapter concordance remains open.
+
+[^xxi-q3-lact13b]: PA222. Separate same-place excerpt. The qualifying pene, almost, is preserved, although the margin states the proposition without it.
+
+[^xxi-q3-lact19]: PA222-IA1. Parallel located in Divine InstitutesVI.19 and the related Epitome61; the printed BookVI context is retained. The three Furies are reported as the poets’ account, not introduced editorially.
+
+[^xxi-q3-basilconst]: PA222-IA1. Printed Constitutions chapter1 retained. Quotations compare1Corinthians4:4 and Psalm18:13 (modern19:12). Exact work attribution and chapter concordance remain open.
+
+[^xxi-q3-basilrep]: PA222-IA1. Printed Basil sermon attribution retained pending exact identification. The entire short excerpt is translated.
+
+[^xxi-q3-jerome1]: PA222-IA1. Historical BookI retained. Quotations compare Proverbs18:17 in the Latin tradition, Isaiah43:26, and the combined language of Galatians3:22/Romans11:32. The source’s formulation enclosed all things under sin is retained.
+
+[^xxi-q3-jerome2]: PA222-IA1. Parallel located in Jerome Against the PelagiansI: https://www.newadvent.org/fathers/30111.htm . The paradox imperfect perfection is retained without simplification.
