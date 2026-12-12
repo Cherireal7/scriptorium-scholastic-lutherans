@@ -1,9 +1,9 @@
 {
   "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
-  "master_sha256": "6e560fce1d6a52df342649d8d4408e8621c41590bd238a7b3348d4b3c72fe758",
+  "master_sha256": "a89205b03b5d077a521cf4fd8dfe25aff4da45640b48d5a0dc21efbcc372c2ee",
   "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
   "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
-  "occurrence_count": 187,
+  "occurrence_count": 186,
   "unmatched_count": 0,
   "occurrences": [
     {
@@ -848,20 +848,6 @@
           "chapter": 18,
           "first_verse": 42,
           "last_verse": 42
-        }
-      ],
-      "status": "wording_match"
-    },
-    {
-      "column": 31,
-      "line": 471,
-      "quotation": "I am not worthy of the least of all the mercies",
-      "candidate_references": [
-        {
-          "book_number": 1,
-          "chapter": 32,
-          "first_verse": 10,
-          "last_verse": 10
         }
       ],
       "status": "wording_match"

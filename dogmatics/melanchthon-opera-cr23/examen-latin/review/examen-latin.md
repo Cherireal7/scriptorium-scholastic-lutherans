@@ -155,17 +155,17 @@ To this belong these rules: He that taketh the sword shall perish with the sword
 
 God beholdeth all things as their avenger.
 
-Ὅια τ’ ἀνὴρ ῥέξῃ, τοῖον τέλος αὐτὸν ἱκάνει.
+Οἷα τ’ ἀνὴρ ῥέξῃ, τοῖον τέλος αὐτὸν ἱκάνει.
 
 As a man doeth, such an end cometh upon him.
 
 And innumerable like sayings.
 
-Ἔντι μὲν θνατῶν φρένες ὠκύτεραι
+Ἐντὶ μὲν θνατῶν φρένες ὠκύτεραι
 Κέρδος αἰνῆσαι πρὸ δίκης δόλιον,
-Τραχεῖαν ἑρπόντων πρὸς ἐπέβαν δ’ ὅμως.
+Τραχεῖαν ἑρπόντων πρὸς ἐπίβδαν δ’ ὅμως.
 
-Mortals’ minds are swift to praise deceitful gain before justice; yet as they creep onward, they have entered upon a rough path.[^T13-verse]
+Mortals’ minds are swift to praise deceitful gain before justice, though they move toward a harsh reckoning.[^T13-verse]
 
 Again:
 
@@ -385,7 +385,7 @@ An altogether similar argument is that which is wrested to this purpose from **E
 
 It is therefore plain that Solomon’s saying entirely agreeth with our position, which commandeth us to judge God’s will from the Word. Nor is it difficult to refute the Papists’ expositions at length. For they are mad if they say that murderers and adulterers do not know whether they are worthy of God’s hatred. It is therefore manifest that their interpretations are a foul corruption.
 
-But let the universal rule be retained: We must judge God’s will from his own Word. And the Word of God universally condemneth all who are not converted unto God, according to these sayings in **1 Cor. 6:** Be not deceived: idolaters, murderers, adulterers, etc., are not heirs of eternal life. Again: He that believeth not in the Son, the wrath of God abideth upon him. Conversely, God universally receiveth all who in conversion or repentance believe in the Son, according to these sayings: As I live, saith the Lord, I desire not the death of the sinner, but that he turn and live. Again: *“God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.”* Let these chief rules always be before our eyes; they cast light upon many other sayings.
+But let the universal rule be retained: We must judge God’s will from his own Word. And the Word of God universally condemneth all who are not converted unto God, according to these sayings in **1 Cor. 6:** Be not deceived: idolaters, murderers, adulterers, etc., are not heirs of eternal life.[^T2-corinthians] Again: He that believeth not in the Son, the wrath of God abideth upon him. Conversely, God universally receiveth all who in conversion or repentance believe in the Son, according to these sayings: As I live, saith the Lord, I desire not the death of the sinner, but that he turn and live. Again: *“God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.”* Let these chief rules always be before our eyes; they cast light upon many other sayings.
 
 ### X. Argument
 
@@ -468,7 +468,7 @@ If this solution pleaseth anyone not, let him use another. Synecdoches are custo
 
 **I answer most briefly.** The manner of speech is familiar: “reward” signifieth not only recompense owed, but also the fruit which followeth. Moreover, it is true that eternal life, even though given for another cause, is nevertheless also a reward, because it recompenseth good deeds; just as an inheritance is a reward for a son’s services, even though received for another cause.
 
-This too must be considered. The prophets often use the language of the Law where the interpretation must nevertheless be taken from the Gospel. Thus: He shall render unto every man according to his works. Here the whole of conversion is understood; yet we must know that reconciliation is first received freely by faith, and afterwards faith and begun obedience are pleasing unto God. And it becometh godly minds always to utter Jacob’s saying: *“I am not worthy of the least of all the mercies”* which thou hast shown me.[^T3-jacob]
+This too must be considered. The prophets often use the language of the Law where the interpretation must nevertheless be taken from the Gospel. Thus: He shall render unto every man according to his works. Here the whole of conversion is understood; yet we must know that reconciliation is first received freely by faith, and afterwards faith and begun obedience are pleasing unto God. And it becometh godly minds always to utter Jacob’s saying: I am unworthy of all thy mercies.[^T3-jacob]
 
 ### XIX. Argument
 
@@ -1651,7 +1651,7 @@ The End.
 
 [^T3-trust]: The print reads *et fiducia praesentis beneficii*, leaving the clause incomplete. The translation supplies “it is” to express the apparent sense; the preceding statement concerns faith’s reception of a present benefit.
 
-[^T3-jacob]: The Latin abbreviates Jacob’s saying to “I am less than all thy mercies.” The translation follows the sense of the King James wording, without importing the remainder of Genesis 32:10.
+[^T3-jacob]: The Latin abbreviates Genesis 32:10 to *Minor sum cunctis miserationibus tuis*, literally “I am less than all thy mercies.” The abbreviated source is translated without supplying the rest of the biblical verse.
 
 [^T3-ink]: Ink damage partly obscures several words in these four reasons, particularly “consolation,” the Law/Gospel contrast, and the beginning of the fourth reason. The translation supplies the readings supported by the surviving letters, syntax, and OCR; confirmation from another copy remains necessary.
 
@@ -1697,7 +1697,7 @@ The End.
 
 [^T12-reign]: The print reads “shall reign in the ministry of the Gospel, but immediately.” The translation supplies “not” before “in the ministry,” as required by the contrast with “immediately” and the preceding comparison of present and future vision. Comparison with another printing remains necessary.
 
-[^T13-verse]: The three Greek lines are reproduced from the scan. Their compressed syntax is rendered provisionally; “path” supplies the noun understood with “rough.” The quotation’s text and accents remain flagged for a final Greek collation.
+[^T13-verse]: Pindar, *Pythian* 4.139–140; compare the [Greek text in the Perseids CTS edition](https://cts.perseids.org/read/greekLit/tlg0033/tlg002/perseus-grc2/4.121-4.140). CR prints δίκης and ἐπίβδαν δ’ where that edition has δίκας and ἔπιβδαν. The CR wording is retained. The last noun denotes an outcome or reckoning.
 
 [^T14-isaiah]: The printed quotation reads *Noticia servi mei iusti iustificabit multos*, “The knowledge of my righteous servant shall justify many.” This differs in construction from the KJV of Isaiah 53:11, “by his knowledge shall my righteous servant justify many”; the source’s construction is retained.
 

@@ -83,3 +83,17 @@ The printed doubts at cols.77 (*auxilium*), 84 (*Nec habet prohibitionem*) and 9
 Displayed PDF page 21, printed XIX–XX, and verified the publisher notice: *has non ex editoris voluntate, sed ex bibliopolae iussu esse praetermissas, ut maior librorum Melanthonis numerus in eo possit exhiberi*. Introduction now includes its stated reason. Saved readable render in sources-original/pdf-pages/21-read.png.
 
 The reproducible quotation index finds KJV candidate wording matches for all 187 explicitly italic curly-quoted occurrences (including punctuation variants missed by the earlier ad hoc count). Case and punctuation are normalized; ellipses must match in sequence in a span of up to four verses of one chapter. Candidate references are not automatic adjudications, especially where several books repeat wording. Paraphrases and unmarked quotations remain outside this mechanical check.
+
+## Continuation review — second reading, cols.1–36
+
+Displayed and compared local PDF pages 76–93 against the master, completing the second source-image reading of all 102 columns. The current reading covered the opening doctrine of God and Christ, invocation, Law and sin, free will, justification with all twenty objections, good works, blasphemy, and the comparison of justification doctrines. No omitted question or paragraph was found. This is translator self-review, not an independent audit.
+
+The enlarged col.10 Greek image exposed the erroneous transcription ἐπέβαν. Corrected to the printed ἐπίβδαν and translated the clause as moving toward a harsh reckoning, removing the former invented “path” and finite-verb interpretation. Identified the quotation as Pindar, Pythian 4.139–140. The comparison text has δίκας and ἔπιβδαν without δ’; CR's δίκης and ἐπίβδαν δ’ remain in the body and are distinguished in T13-verse. Corrected initial Οἷα in the preceding maxim and Ἐντὶ in the Pindar excerpt from the enlarged scan. These specific corrections do not certify every Greek accent elsewhere.
+
+Comparison sources: https://cts.perseids.org/read/greekLit/tlg0033/tlg002/perseus-grc2/4.121-4.140 and Karl Maurer's Unicode transcription of the Perseus text, https://udallasclassics.org/wp-content/uploads/maurer_files/Pindar1.htm .
+
+Col.31: replaced the expanded KJV fragment and added “which thou hast shown me” with “I am unworthy of all thy mercies,” following the actual abbreviated Latin Minor sum cunctis miserationibus tuis. Updated T3-jacob. Col.26: linked the repeated 1 Corinthians 6 paraphrase to the existing note about homicidae. The previous log's reference to that paraphrase at col.34 should read col.35.
+
+Cols.33 and 36: displayed the damaged passages again. Their supplied readings remain contextually supported, but the same scan cannot resolve the missing letters; T3-ink and T3-ink36 remain. No claim of another-copy confirmation is made.
+
+The KJV wording index has been regenerated after removing the expanded Jacob quotation: 186 marked occurrences, all with candidate wording matches. Unmarked paraphrases, printed references, attributions, outstanding source doubts and publication formatting remain separate work.

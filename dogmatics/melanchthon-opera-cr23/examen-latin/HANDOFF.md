@@ -14,15 +14,15 @@ Separate English volume of the Latin Examen. Bindseil’s prolegomena CXI–CXXV
 ## Completed checks
 - Source pages displayed/read for all text; opening cols.1–14 repaired against complete local scans.
 - Consecutive columns, footnote references/definitions, no translation placeholders: `audit/structural-check.json`.
-- Reproducible local KJV wording index: audit/check-kjv.py produces audit/kjv-quotation-index.json. All 187 explicit italic quotation occurrences have candidate wording matches; punctuation/case ignored, ellipses matched in order. This is NOT a complete Scripture/reference audit.
-- Second source reading completed for cols.37–102. Corrected Isaiah 53:11 paraphrase at col.51, John 17:3 construction at col.82, and Shepherd paraphrase at col.94; preserved source deviations with notes.
+- Reproducible local KJV wording index: audit/check-kjv.py produces audit/kjv-quotation-index.json. All 186 explicit italic quotation occurrences have candidate wording matches; punctuation/case ignored, ellipses matched in order. This is NOT a complete Scripture/reference audit.
+- Second source reading completed for all cols.1–102. Corrected Isaiah 53:11 paraphrase at col.51, John 17:3 construction at col.82, and Shepherd paraphrase at col.94; preserved source deviations with notes.
 - Introduction summarizes the printed bibliography rather than claiming a fresh historical investigation.
 
 ## Still required before a publication claim
-1. Full second source reading remains to be documented for cols.1–36. A second image-to-translation reading of cols.37–102 was completed in the continuation review; see audit/image-check.md. Translator self-checking is not an independent audit.
-2. Greek letter/diacritic collation throughout, especially the poetic quotation in col.10 (T13-verse).
+1. Second image-to-translation reading of all cols.1–102 is documented in audit/image-check.md. Translator self-checking is not an independent audit; independent review remains outstanding.
+2. Complete Greek letter/diacritic collation throughout. The col.10 poetic quotation is now identified as Pindar, Pythian 4.139–140; corrected ἐπίβδαν and its translation, retaining the CR variants (T13-verse).
 3. Resolve or retain explicitly as textual doubts: col.77 auxilium/exilium (T9-exile), col.84 Nec habet prohibitionem (T9-prohibition), col.98 supplied non (T12-reign); compare another printing where possible.
-4. Review earlier ink-damaged readings in cols.33 and 36 and all supplied readings.
+4. Ink-damaged readings in cols.33 and 36 were rechecked in the same scan; confirmation from another copy and review of all supplied readings remain necessary.
 5. Complete KJV/reference pass, including nonitalic paraphrases, combined quotations, Psalm numbering and printed errors. Local reference: shared/kjv.json.
 6. Patristic attributions, historical names and Greek etymologies need a separate check; source claims must not be silently rewritten as modern facts.
 7. Publisher/apparatus notice verified on PDF page 21 (printed XIX–XX): critical notes omitted at the publisher’s command to accommodate more works. Introduction updated.

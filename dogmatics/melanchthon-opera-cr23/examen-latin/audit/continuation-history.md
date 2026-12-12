@@ -47,3 +47,7 @@ Completed the formal definition of justification and the full questions on grace
 ## Second-reading continuation
 
 Completed second source-image reading of cols.37–102 and verified the contents-page apparatus notice. Corrected the source-specific Isaiah and Shepherd paraphrases and the John 17 construction. Added a reproducible KJV quotation index (187 occurrences with candidate matches). First-draft translation remains complete; publication review remains open for cols.1–36, Greek, source doubts, reference adjudication, attributions and formatting.
+
+## Second reading completed — cols.1–102
+
+Completed the remaining cols.1–36 against PDF images 76–93. Identified and corrected the Pindar quotation at col.10, tightened the abbreviated Jacob quotation at col.31, and retained the unresolved ink-damage notes after reinspection. All columns now have a documented second translator reading. Independent review, complete Greek/reference/attribution checks, alternate-source comparisons, and house-format exports remain outstanding. See HANDOFF.md and audit/image-check.md for the current state.
