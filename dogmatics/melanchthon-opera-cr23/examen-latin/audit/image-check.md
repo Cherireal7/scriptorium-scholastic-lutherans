@@ -71,3 +71,15 @@ Read local PDF pages 67–75, CR XXIII cols.CXI–CXXVIII. Added the approved su
 ## Structural result at completion of draft
 
 All 102 body column markers occur once in ascending order. No undefined footnotes, duplicate note definitions, or awaiting-translation placeholders. Approximately 43,500 words including introduction and notes. This supersedes older progress counts above. A full second source reading, Greek accent/citation verification, KJV conformance pass, and final house-format build remain outstanding; none is certified by these structural checks.
+
+## Continuation review — second reading, cols.37–102
+
+Displayed and compared IIIF images 94–119 and local PDF renders 120-read.png through 126-read.png against the master, including all intervening questions, numbered arguments, paragraph joins and editor notices. This is the translator’s second reading, not an independent review. No omitted paragraph or question was found in this range.
+
+Corrections: col.51 *Noticia servi mei iusti iustificabit multos* now renders the knowledge of the righteous servant as the grammatical subject; note T14-isaiah distinguishes the printed paraphrase from KJV Isaiah 53:11. Col.52 second-person verb forms corrected. Col.82 *agnoscant te Deum verum, et quem misisti Iesum esse Christum* now makes knowledge govern both predicates instead of making “to be Christ” the purpose of sending. Col.93 obedience clause clarified. Col.94 *pro vobis* restored as “for you,” with T14-shepherd explaining the difference from John 10:15. The repeated “murderers” in the 1 Corinthians 6 paraphrase at cols.34 and 46 now links the existing source-error note.
+
+The printed doubts at cols.77 (*auxilium*), 84 (*Nec habet prohibitionem*) and 98 (apparent missing *non*) were reconfirmed, not resolved by another edition. Greek strings were inspected in context, but this reading does not certify a complete letter-and-diacritic or patristic attribution audit.
+
+Displayed PDF page 21, printed XIX–XX, and verified the publisher notice: *has non ex editoris voluntate, sed ex bibliopolae iussu esse praetermissas, ut maior librorum Melanthonis numerus in eo possit exhiberi*. Introduction now includes its stated reason. Saved readable render in sources-original/pdf-pages/21-read.png.
+
+The reproducible quotation index finds KJV candidate wording matches for all 187 explicitly italic curly-quoted occurrences (including punctuation variants missed by the earlier ad hoc count). Case and punctuation are normalized; ellipses must match in sequence in a span of up to four verses of one chapter. Candidate references are not automatic adjudications, especially where several books repeat wording. Paraphrases and unmarked quotations remain outside this mechanical check.

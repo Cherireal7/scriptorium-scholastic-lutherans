@@ -43,3 +43,7 @@ Appended the four reasons for outward discipline and subsequent paragraphs throu
 
 ## Latest continuation — definitions of justification, grace, faith
 Completed the formal definition of justification and the full questions on grace and faith, ending “ad invocationem exuscitat” in col.20. Next question: “Quomodo accipit homo remissionem peccatorum, et reconciliationem, seu iustificationem et donationem Spiritus sancti et vitae aeternae?” Its answer crosses into col.21; obtain IIIF 86 / BookReader n85 before appending. Current image: /tmp/cr23-85-iiif.jpg, session 22057 (readable progressive image; preserve on completion). Older gaps and final diacritic/Scripture/audit passes remain outstanding.
+
+## Second-reading continuation
+
+Completed second source-image reading of cols.37–102 and verified the contents-page apparatus notice. Corrected the source-specific Isaiah and Shepherd paraphrases and the John 17 construction. Added a reproducible KJV quotation index (187 occurrences with candidate matches). First-draft translation remains complete; publication review remains open for cols.1–36, Greek, source doubts, reference adjudication, attributions and formatting.

@@ -14,17 +14,18 @@ Separate English volume of the Latin Examen. Bindseil’s prolegomena CXI–CXXV
 ## Completed checks
 - Source pages displayed/read for all text; opening cols.1–14 repaired against complete local scans.
 - Consecutive columns, footnote references/definitions, no translation placeholders: `audit/structural-check.json`.
-- Local KJV exact-substring precheck of explicitly italicized quotations; one source paraphrase de-quoted. This is NOT the complete Scripture audit.
+- Reproducible local KJV wording index: audit/check-kjv.py produces audit/kjv-quotation-index.json. All 187 explicit italic quotation occurrences have candidate wording matches; punctuation/case ignored, ellipses matched in order. This is NOT a complete Scripture/reference audit.
+- Second source reading completed for cols.37–102. Corrected Isaiah 53:11 paraphrase at col.51, John 17:3 construction at col.82, and Shepherd paraphrase at col.94; preserved source deviations with notes.
 - Introduction summarizes the printed bibliography rather than claiming a fresh historical investigation.
 
 ## Still required before a publication claim
-1. Full second source reading, especially cols.37–102. Translator self-checking is not an independent audit.
+1. Full second source reading remains to be documented for cols.1–36. A second image-to-translation reading of cols.37–102 was completed in the continuation review; see audit/image-check.md. Translator self-checking is not an independent audit.
 2. Greek letter/diacritic collation throughout, especially the poetic quotation in col.10 (T13-verse).
 3. Resolve or retain explicitly as textual doubts: col.77 auxilium/exilium (T9-exile), col.84 Nec habet prohibitionem (T9-prohibition), col.98 supplied non (T12-reign); compare another printing where possible.
 4. Review earlier ink-damaged readings in cols.33 and 36 and all supplied readings.
 5. Complete KJV/reference pass, including nonitalic paraphrases, combined quotations, Psalm numbering and printed errors. Local reference: shared/kjv.json.
 6. Patristic attributions, historical names and Greek etymologies need a separate check; source claims must not be silently rewritten as modern facts.
-7. Verify the publisher/apparatus notice on the contents image; currently known from the original source handoff.
+7. Publisher/apparatus notice verified on PDF page 21 (printed XIX–XX): critical notes omitted at the publisher’s command to accommodate more works. Introduction updated.
 8. House front matter, formatting, PDF/DOCX build and visual checks. Do not label this review draft print-ready.
 
 ## Workflow
