@@ -16009,7 +16009,215 @@ After we promised that we believe, we immersed our heads three times in the sacr
 
 Concerning the triple immersion of baptism, no truer answer can be given than what you yourselves think: that, within the one faith, diversity of custom does no harm to the holy Church. For since there is one substance in three subsistences, it can in no way be reprehensible to immerse an infant even once in baptism, since in three immersions the Trinity of persons can be signified, and in one the unity of the Godhead. But we who immerse three times also signify the sacrament of the three-day burial.[^xx-q3-gregory]
 
-<!-- RESUME: PA211, XX Question IIII heading next. QII9 extracts/9 margins;QIII7 extracts/6 margins complete. -->
+## Question IIII. Why are we baptized in one name, not in many names?
+
+### Answer
+
+### Hilary, On the Trinity, Book 2
+
+*[Marginal note: Why we are baptized in the name of the Trinity.]*
+
+He commanded baptism in the name of the Father and of the Son and of the Holy Spirit: that is, in the confession of the Author, the Only-begotten, and the Gift.[^xx-q4-hilary1]
+
+### In the Same Place
+
+*[Marginal note: How baptism is to be administered in the name of the Trinity.]*
+
+The Lord had said that the nations were to be baptized in the name of the Father and of the Son and of the Holy Spirit. The form of faith is certain; but as far as heretics are concerned, every meaning is uncertain. Therefore nothing is to be added to the precepts, but a limit must be set to audacity: since malice, stirred up by the prompting of diabolical deceit, evades the truth of things through the names of their nature, let us set forth the natures signified by the names. And when the dignity and office of the Father and of the Son and of the Holy Spirit have been declared as we find them in the words, let them not evade the natures by means of the distinctive names, but be confined by the names within the meaning of the nature.[^xx-q4-hilary2]
+
+### Jerome, On Corinthians, Chapter 4
+
+*[Marginal note: Why we are immersed three times in baptism.]*
+
+In the same manner we are baptized into the Father and into the Son and into the Holy Spirit, and we are immersed three times, so that the Trinity may appear as one sacrament. And we are not baptized in the names of the Father and of the Son and of the Holy Spirit, but in one name, by which God is understood.[^xx-q4-jerome]
+
+### Ambrose, On the Sacraments, Book 2, Chapter 7
+
+*[Marginal note: We ought to be baptized in one name.]*
+
+But we ought to be baptized in one name, that is, in the name of the Father and of the Son and of the Holy Spirit. Do not wonder that I said one name, where there is one substance, one divinity, one majesty. This is the name concerning which it was said that in it all must be saved. In this name you have all been saved; you have been restored to the grace of life.[^xx-q4-ambrose]
+
+## Question V. How is uncleanness washed away in baptism? By whose virtue, generation, and power: water's, or rather that of the Word and the Holy Spirit?
+
+### Answer
+
+### Cyprian, To Pompey
+
+*[Marginal note: Baptism cannot exist without the Spirit.]*
+
+For water alone cannot purge sins and sanctify a person unless it also has the Spirit. They must concede that the Holy Spirit is there where they say baptism exists; otherwise neither is there baptism where the Spirit is absent, because baptism cannot exist without the Spirit.[^xx-q5-pompey]
+
+### Cyprian, Sermon on Christ's Baptism
+
+*[Marginal note: The Holy Spirit baptizes.]*
+
+Christ came to baptism, having no need of washing, since there was no sin in him, but so that perpetual authority might be given to the sacrament and no respect of persons might commend the power of so great a work. For forgiveness of sins, whether bestowed through baptism or through other sacraments, properly belongs to the Holy Spirit, and to him alone remains the privilege of this efficacy. The solemn form of words, the invocation of the sacred name, and the signs assigned by apostolic institutions to the ministries of priests celebrate the visible sacrament; but the Holy Spirit forms and accomplishes the thing itself, and the Author of all goodness invisibly puts his hand to the visible consecrations.[^xx-q5-sermon]
+
+### Cyprian, Letters, Book 4, Epistle 7
+
+*[Marginal note: How the water of baptism is said to wash away sins.]*
+
+You have also asked, dearly beloved brother, what I think of those who obtain God's grace in sickness and weakness: whether they are to be regarded as genuine Christians, because they have not been washed in the saving water, but have had it poured over them. In this matter our reserve and modesty prejudge no one, so as to prevent each from thinking what he wishes and doing what he thinks. As far as our limited understanding comprehends, we judge that the divine benefits cannot in any respect be mutilated or weakened, nor can anything less be received there where what is drawn from the divine gifts is received with the full and entire faith both of the giver and of the recipient.
+
+For in the saving sacrament the contagion of offenses is not washed away in the same way as the dirt of skin and body in a fleshly and ordinary bath, so that soap, cleansing salts, and other aids, a tub and a pool, are needed by which the little body may be washed and cleansed. The believer's breast is washed in another way; the human mind is cleansed in another way, through the merit of faith. In the saving sacraments, when necessity compels and God grants his indulgence, divine abridgments confer the whole upon believers.[^xx-q5-letter]
+
+### Basil, Discourse on the Holy Spirit, Chapter 15
+
+*[Marginal note: Grace in baptism belongs not to the water, but to the presence of the Spirit.]*
+
+Therefore, if there is any grace in the water, it comes not from its nature but from the presence of the Spirit. For baptism is not the removal of the uncleanness of the flesh, but the pledge of a good conscience toward God.[^xx-q5-basil]
+
+### Chrysostom, On John, Chapter 5, Homily 35
+
+*[Marginal note: Baptismal water does not by itself wash away sins.]*
+
+And just as the nature of this water did not heal by itself—for then it would always have healed—but only when it was moved by the angel, so also in us it is not mere water that works; rather, when it receives the grace of the Spirit, it washes away all sins.[^xx-q5-chrysostom]
+
+### Jerome, Against the Luciferians
+
+*[Marginal note: That sins are washed away not by water, but by the grace of the Spirit, is demonstrated from the sheep pool.]*
+
+For water does not wash the soul; rather, it is itself first washed by the Spirit, so that it may wash others spiritually. “The Spirit of the Lord,” says Moses, “was borne over the waters”; from this it is evident that baptism does not exist without the Holy Spirit.
+
+Bethesda, a pool in Judea, could not heal bodily infirmities except through the coming of an angel. And do you bring forth for me a whole soul from mere water, as though from a bath? Our Lord Jesus Christ himself, who was not so much cleansed in the washing as by his washing cleansed all waters, received the Holy Spirit immediately when he raised his head from the stream—not because he had ever been without the Holy Spirit, since he was born in the flesh of the Holy Spirit, but so that it might be shown that the baptism at which the Holy Spirit comes is true baptism.[^xx-q5-jerome]
+
+### Ambrose, On the Sacraments, Book 1, Chapter 5
+
+*[Marginal note: Not all water heals, but water that has Christ's grace.]*
+
+You saw water; but not all water heals. Rather, water that has Christ's grace heals. The element is one thing, consecration another; the work is one thing, the operation another. Water does not heal unless the Holy Spirit has descended and consecrated that water.[^xx-q5-ambrose1]
+
+### In the Same Place, Book 2, Chapter 5
+
+*[Marginal note: Certainty of the Spirit's presence in baptism.]*
+
+The priest comes, says a prayer at the font, invokes the Father's name and the presence of the Son and of the Holy Spirit, and uses heavenly words. The heavenly words are Christ's: that we should baptize in the name of the Father and of the Son and of the Holy Spirit. If, therefore, the Trinity was present at a man's speech, at a holy man's invocation, how much more is it present there where the eternal Word works? Do you wish to know that the Spirit descended? Hear: he descended like a dove. Why like a dove? So that unbelievers might be called to faith. At the beginning there ought to be a sign; afterward there ought to be perfection. Take another example:
+
+After the death of our Lord Jesus Christ the apostles were gathered in one place and were praying on the day of Pentecost. Suddenly there came a great sound, as though the Spirit were borne along with great force, and divided tongues appeared, like fire. What does this signify but the descent of the Holy Spirit, who wished to manifest himself to unbelievers even bodily? That is, bodily through a sign, spiritually through the sacrament. Thus there is manifest testimony of his coming. But to us the privilege of faith is now accorded, because at the beginning signs were performed for unbelievers; now, in the fullness of the Church, we must apprehend the truth by faith, not by signs.[^xx-q5-ambrose2]
+
+### Augustine, Questions on the Old and New Testaments, Question 49
+
+*[Marginal note: Not water, but the Spirit, washes the soul.]*
+
+Whoever thinks that baptism consists in a fleshly manner is not spiritual, nor will he be able to obtain the heavenly gift if he believes that he is changed through water, not through faith. For water is seen, but the Spirit works what is not seen, so that faith may be in him. For just as water washes bodily dirt away, so the Spirit washes sins from the soul: so that, as visible things benefit visible things, the Spirit likewise benefits spiritual things. Thus a spiritual operation is at work in baptism; for what is heard there is greater than what is seen.[^xx-q5-questions49]
+
+### Augustine, On the Presence of God, Chapter 15
+
+*[Marginal note: In baptism we are born again through the operation of the Spirit's grace.]*
+
+For no one is born except through the operation of fleshly concupiscence, which is derived from the first man, Adam; and no one is born again except through the operation of spiritual grace, which has been given through the second man, Christ.[^xx-q5-presence]
+
+### Augustine, On John, Tractate 80
+
+*[Marginal note: Water without the Word is not a sacrament.]*
+
+“You are already clean because of the word which I have spoken to you.” Why does he not say, “You are clean because of the baptism with which you have been washed,” but says, “Because of the word which I have spoken to you,” unless it is because the Word also cleanses in the water? Take away the Word, and what is water but water? The Word comes to the element, and it becomes a sacrament, itself also, as it were, a visible word.[^xx-q5-john80a]
+
+### In the Same Place
+
+*[Marginal note: Cleansing in baptism does not belong to the element.]*
+
+Read the Apostle and see what he adds: “That he might sanctify her,” he says, “cleansing her by the washing of water in the Word.” Cleansing, therefore, would by no means be attributed to the flowing and unstable element unless it were added in the Word. This word of faith has such power in God's Church that through her believing, offering, blessing, and baptizing, it cleanses even a little infant, although not yet able to believe with the heart unto righteousness and confess with the mouth unto salvation. All this takes place through the Word, concerning which the Lord says: “You are already clean because of the word which I have spoken to you.”[^xx-q5-john80b]
+
+### Augustine, On the Flood, Chapter 3
+
+*[Marginal note: Baptismal water cleanses both body and soul.]*
+
+That water not only cleanses the body's dirt, but frees the soul from sins. But you ought to know why the power of that water benefits both soul and body: for not all water cleanses. This water is sanctified through the consecration of the Word. For take away the Word, and what is water but water? The Word comes to the element, and it becomes a sacrament.[^xx-q5-flood]
+
+### Augustine, On the Creed, Book 1, Chapter 6
+
+*[Marginal note: We are washed once by baptism, daily by prayer.]*
+
+Baptism was instituted on account of all sins; prayer was instituted on account of the light sins without which we cannot be. We are washed once by baptism; daily we are washed by prayer.[^xx-q5-creed]
+
+### Augustine, Homily 80
+
+*[Marginal note: A sacrament without the Word is an element.]*
+
+Take away the Word: what will it be but water? The Word comes to the element, and it becomes a sacrament. From where comes this great power of water, that it touches the body and washes the heart, unless the Word also brings it about—not because it is spoken, but because it is believed? For even in the Word itself the passing sound is one thing, the abiding power another.[^xx-q5-hom80]
+
+### Augustine, Homily 41
+
+*[Marginal note: Forgiveness of sins is given once in baptism, continually in prayer.]*
+
+There is one forgiveness of sins which is given once in holy baptism; another is given here, for as long as we live, in the Lord's Prayer, on account of which we say: “Forgive us our debts.”[^xx-q5-hom41]
+
+### Ambrose, On Those Being Initiated into the Mysteries, Chapter 2
+
+*[Marginal note: Water does not cleanse without the Spirit.]*
+
+I see waters which I used to see every day. Are these to cleanse me, into which I have often descended and have never been cleansed? Learn from this that water does not cleanse without the Spirit. Therefore you have read that the three witnesses in baptism are one: water, blood, and Spirit. If you remove one of these, the sacrament of baptism does not stand. For what is water without Christ's cross? A common element, without any effect of the sacrament.[^xx-q5-mysteries]
+
+### Cyril, On John, Book 6, Chapter 14
+
+*[Marginal note: In baptism water does not work alone.]*
+
+The nature of the water in the pool did not heal by itself, for then it would always have done so, but at the angel's descent. So also in the baptized, water does not work by itself; but when it has received the grace of the Holy Spirit, then it looses all sins.[^xx-q5-cyrilpool]
+
+### Cyril, Against Julian, Book 7
+
+*[Marginal note: How great the power and efficacy of the Spirit are in baptism.]*
+
+“I indeed baptize you with water, but after me comes one who is stronger than I, whose sandals I am not worthy to carry. He will baptize you with the Holy Spirit and fire.” For he compares to fire the Holy Spirit's power and the efficacy of the washings which he works in us. For just as fire applied to silver vessels removes the impurities ingrained in them, so also the power of the divine Spirit, like fire, is sent into our souls: in a spiritual and divine manner it frees us from every stain, and in a certain manner impels nature toward every work contrary to us.[^xx-q5-cyriljulian]
+
+### Justin, Dialogue with Trypho the Jew
+
+Therefore, through the washing of repentance and of the knowledge of God, which was instituted to expiate the iniquity of peoples dedicated to God, as Isaiah cries, we believe and know for certain that this is that baptism which was foretold long ago, which alone can purify the penitent, which is the water of life. But those wells which you have dug for yourselves are broken and of no use to you. For what is the benefit of that immersion which makes the flesh alone cleaner?[^xx-q5-justin]
+
+## Question VI. Does the dignity of baptism depend upon the dignity or unworthiness of the one baptizing?
+
+### Answer
+
+### Cyprian, Sermon on Christ's Baptism
+
+*[Marginal note: Baptism does not depend upon the dignity or unworthiness of the one baptizing.]*
+
+If the grace of baptism were bestowed in Peter's or Paul's name, one could seem more exalted than another, and this singular grace could be assessed according to the merits of the ministers, so that the baptism of one who appeared holier would be better, and that received from one whom no higher esteem commended would be less worthy. This injury would be carried over into the other sacraments too, so that they would possess not unity but diversity, if those performed by better men were judged better, and those performed by the unworthy had less benefit and weight. Thus one Eucharist would be considered better than another, and baptism better or worse according to the ministry. Far be this from the catholic faith; far from Christian religion be the leaven of so great a corruption.[^xx-q6-cyprian1]
+
+### In the Same Place
+
+*[Marginal note: Why Christ was baptized by a servant.]*
+
+So that no presumption might thereafter claim for itself the glory of this gift, the kindness of our Lord provided for his Church in this, as in other things, that he himself should be baptized by a servant, lest fellow servants disdain the ministry of fellow servants, or anyone be preferred to another in this work. For whether Judas or Paul baptizes, Christ washes, absolves, and blots out sin.[^xx-q6-cyprian2]
+
+### Augustine, On John, Tractate 11
+
+*[Marginal note: Four kinds of people in baptismal regeneration.]*
+
+There are four kinds of all Christians: either good people are born through good people, or bad through bad, or bad through good, or good through bad. Good people are born through good when holy people are baptized by holy people; bad through bad when both those baptizing and those baptized live wickedly and impiously; good through bad when those baptizing are bad and those baptized are good; bad through good when those baptizing are good and those baptized are bad.[^xx-q6-aug11]
+
+### In the Same Place, Tractate 5
+
+*[Marginal note: Baptism's dignity does not reside in the one baptizing.]*
+
+Baptism is such as he is by whose power it is given, not such as he is through whose ministry it is given.[^xx-q6-aug5a]
+
+### In the Same Place
+
+Let the dove not shrink from the ministry of the wicked; let her look to the Lord's power. What does a bad minister do to you where the Lord is good? What hindrance is a malicious herald to you where the judge is benevolent?[^xx-q6-aug5b]
+
+### In the Same Place
+
+For the spiritual power of the sacrament is like light: it is received pure by the one to be illuminated, and if it passes through the unclean, it is not defiled.[^xx-q6-aug5c]
+
+## Question VII. How, and to what extent, is sin taken away in baptism?
+
+### Answer
+
+### Ambrose, On the Sacraments, Book 3, Chapter 1
+
+*[Marginal note: One who has been washed needs the washing of the feet.]*
+
+One who has washed has no need to wash again, except to wash his feet alone. Why is this? Because in baptism every fault is washed away. Fault therefore departs. But because Adam was tripped up by the devil, and poison was poured upon his feet, you therefore wash the feet, so that greater help of sanctification may come to that part where the serpent lay in wait, whereby he may not afterward be able to trip you up. Therefore you wash the feet so that you may wash away the serpent's poisons.[^xx-q7-ambrose]
+
+### Augustine, On John, Tractate 41
+
+*[Marginal note: How, and to what extent, sins are washed away in baptism.]*
+
+In part freedom, in part servitude. Freedom is not yet entire, not yet pure, not yet full, because eternity is not yet full. For in part we have weakness, and in part we have received freedom. Whatever sin was committed by us before was blotted out in baptism. Because all iniquity was blotted out, did no weakness remain? If none had remained, we would live here without sin. But who would dare to say this, unless he were proud, unless unworthy of the Deliverer's mercy, unless one who wishes to deceive himself and in whom the truth is not? Therefore, because some weakness remains, I dare to say: Insofar as we serve God, we are free; insofar as we serve the law of sin, we are still slaves.[^xx-q7-aug41]
+
+<!-- RESUME: PA213-IA1 bottom, Augustine On the Merits of Sins Book 1 Chapter 39 heading next; complete across PA214. XX QV20/19 and QVI6/4 complete;QVII2/2 translated. -->
 
 
 
@@ -19608,3 +19816,67 @@ Concerning the triple immersion of baptism, no truer answer can be given than wh
 [^xx-q3-augustine]: PA210-IA1. No homily number is supplied. Attribution remains unverified. Both the Trinity and the third-day resurrection explanations are retained.
 
 [^xx-q3-gregory]: PA210-IA1. Parallel located in Gregory’s letter to Leander, https://scholarly.romanletters.org/letters/gregory_great/1043/?view=original . The excerpt permits single immersion and also explains triple immersion; both statements are preserved. Full letter and exact historical numbering remain to be collated.
+
+[^xx-q4-hilary1]: PA211. Hilary, On the Trinity II.1; parallel at https://www.newadvent.org/fathers/330202.htm . Author, Only-begotten and Gift designate Father, Son and Holy Spirit.
+
+[^xx-q4-hilary2]: PA211. Parallel in Hilary, On the Trinity II, https://www.newadvent.org/fathers/330202.htm . The argument concerns preserving the realities signified by the names, not adding to the baptismal command. The source’s dense distinction between names and natures is retained.
+
+[^xx-q4-jerome]: PA211. Printed attribution and On Corinthians chapter 4 retained. Pauline commentary transmitted under Jerome’s name includes non-Hieronymian material; this particular attribution and chapter concordance remain unverified.
+
+[^xx-q4-ambrose]: PA211. Historical On the Sacraments II.7 retained. The name in which salvation is necessary alludes to Acts 4:12.
+
+[^xx-q5-pompey]: PA211. The question heading prints generatione, rendered generation rather than silently replaced by operation. The letter’s argument about baptism and the Spirit is retained in full.
+
+[^xx-q5-sermon]: PA211–PA211-IA1. The page join completes authoritas. As in Question II, the sermon’s traditional Cyprian attribution belongs to the pseudo-Cyprianic sermon tradition associated with Arnold of Bonneval, and is not certified as authentic Cyprian. The visible sacrament and the thing itself remain distinct in translation.
+
+[^xx-q5-letter]: PA211-IA1. Historical IV.7 retained. The passage concerns baptism by affusion in illness; perfusi is rendered had it poured over them, without imposing immersion on the text. Divine abridgments renders divina compendia, the shortened administration under necessity, not a shortened divine benefit. Exact modern letter concordance remains to be checked.
+
+[^xx-q5-basil]: PA211-IA1. On the Holy Spirit 15; 1 Peter 3:21. Stipulatio is rendered pledge here, preserving a difference from the wording in the opening Scripture collection.
+
+[^xx-q5-chrysostom]: PA211-IA1. Printed chapter 5 and Homily 35 retained. The comparison is with the pool and angel in John 5:4 as transmitted in the source’s biblical text; exact homily concordance remains open.
+
+[^xx-q5-jerome]: PA211-IA1–PA212. Parallel located in Jerome, Dialogue Against the Luciferians, https://www.newadvent.org/fathers/3005.htm . Genesis 1:2 and John 5 underlie the argument. The full page join and concluding qualification concerning Christ’s possession of the Spirit are retained.
+
+[^xx-q5-ambrose1]: PA212. Printed On the Sacraments I.5 retained. The source distinguishes elementum/consecratio and opus/operatio; both pairs are preserved.
+
+[^xx-q5-ambrose2]: PA212. Printed II.5 retained. Matthew 3:16 and Acts 2:1–4. Spiritus in the Pentecost description retains the author’s theological wording rather than being silently replaced by wind. Both paragraphs and the concluding faith/signs distinction are retained.
+
+[^xx-q5-questions49]: PA212. Historical Augustine attribution retained. Questions on the Old and New Testaments is transmitted among pseudo-Augustinian works and assigned to Ambrosiaster; compare the Latin corpus https://fgh.perseids.org/read/latinLit/stoa0022a/stoa001/opp-lat1/main.102.18-main.104.2 . Exact correspondence of the printed Question 49 remains to be established.
+
+[^xx-q5-presence]: PA212. Historical On the Presence of God chapter 15 retained; exact letter/section concordance remains open. The first/second man contrast alludes to 1 Corinthians 15:45–47.
+
+[^xx-q5-john80a]: PA212–PA212-IA1. John 15:3. The printed visible-word formulation and the full page join are retained. The source’s nisi quia et verbum in aqua mundat is rendered without silently changing the word order.
+
+[^xx-q5-john80b]: PA212-IA1. Ephesians 5:26; Romans 10:10; John 15:3. The source appears to print ipsum with masculine participles after Ecclesia Dei; her believing etc. provisionally takes the Church as the intended agent, and requires independent Latin collation. The source’s adderetur in verbo is retained in sense as added in the Word. Neither difficulty is certified as resolved.
+
+[^xx-q5-flood]: PA212-IA1. Historical On the Flood chapter 3 retained. Work identification and authenticity remain unresolved; repetition of the element/Word formula is intentional.
+
+[^xx-q5-creed]: PA212-IA1. Printed Book 1, chapter 6 retained. Light sins translates levia; no technical classification absent from the excerpt is added.
+
+[^xx-q5-hom80]: PA212-IA1. The formula is repeated under a separate Homily 80 heading. The distinction between spoken and believed, and passing sound and abiding power, is retained in full.
+
+[^xx-q5-hom41]: PA212-IA1. Historical Homily 41 label retained; Matthew 6:12. Exact sermon concordance remains open.
+
+[^xx-q5-mysteries]: PA212-IA1. Historical title and chapter 2 retained. The three witnesses allude to 1 John 5:8. The opening rhetorical question and the final distinction between an ordinary element and sacramental effect are preserved.
+
+[^xx-q5-cyrilpool]: PA212-IA1–PA213. The page join completes the opening sentence. Historical Cyril On John VI.14 retained; the pool comparison is John 5. Exact edition concordance remains open.
+
+[^xx-q5-cyriljulian]: PA213. Matthew 3:11. The concluding Latin in omne nobis contrarium opus is difficult: it literally refers to work contrary to us. This wording is retained rather than silently changed to works contrary to sin; the intended object requires independent comparison. Mente is rendered in a spiritual manner in context. Historical Book 7 retained.
+
+[^xx-q5-justin]: PA213. Parallel located in Dialogue with Trypho 14, https://www.newadvent.org/fathers/01282.htm . The broken-well image echoes Jeremiah 2:13; Isaiah supplies the washing appeal. The polemical comparison and final rhetorical question are retained.
+
+[^xx-q6-cyprian1]: PA213. The source’s Cyprian attribution is retained; as previously noted, this sermon is transmitted in pseudo-Cyprianic material associated with Arnold of Bonneval. The extension from baptism to the Eucharist and other sacraments is retained in full.
+
+[^xx-q6-cyprian2]: PA213. The same historical sermon attribution applies. The source contrasts Christ’s agency with that of Judas or Paul; it does not assert that the ministers have equal personal worth.
+
+[^xx-q6-aug11]: PA213-IA1. The source first lists bad-through-good before good-through-bad, but explains them in the opposite order. Both sequences are preserved; no category is omitted.
+
+[^xx-q6-aug5a]: PA213-IA1. Compare Augustine, On John, Tractate 5, https://www.newadvent.org/fathers/1701005.htm . Power and ministerial service remain distinct.
+
+[^xx-q6-aug5b]: PA213-IA1. The dove represents the Church in the surrounding Augustinian argument. The separate heading and both rhetorical questions are retained; there is no new printed marginal note here.
+
+[^xx-q6-aug5c]: PA213-IA1. The light analogy is a separate printed excerpt without a new marginal note. Historical same-place reference retained.
+
+[^xx-q7-ambrose]: PA213-IA1. John 13:10 and Genesis 3 underlie this exposition of foot washing. The source expressly distinguishes baptismal cleansing and the washing of feet; this is retained without harmonizing the argument with later practice.
+
+[^xx-q7-aug41]: PA213-IA1. Historical Tractate 41 retained. Romans 7 and 1 John 1:8 underlie the argument. Antea is construed with sins committed before baptism, not as claiming baptism erased future sins in advance.

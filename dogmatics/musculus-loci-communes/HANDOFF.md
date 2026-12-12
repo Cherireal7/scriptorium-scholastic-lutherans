@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **78816e1**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **718921c**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9;QXV17 headings/16 margins;QXVI10/10;QXVII5/4;QXVIII4/2;QXIX6/6;QXX1/0 complete. All twenty XVIII questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA211, XX Question IIII heading.**
+- **Exact next untranslated point: PA213-IA1 bottom, Augustine On the Merits of Sins I.39 heading; complete across PA214.**
 
 ## Source acquisition and limitations
 
@@ -772,3 +772,15 @@ PA208–PA209 complete: twelve-topic outline, full Scripture collection with all
 ## T245 — XX Questions II and III
 
 PA209-IA1–PA210-IA1 complete: QII nine headings/nine margins (Renatus heading contains two historical reports), QIII seven extracts/six margins. Enlarged scans/raw OCR compared; Faith to Peter page join complete. Fulgentius attribution identified; pseudo-Cyprian and pseudo-Augustine cautions retained. Basil dispositionem and Chrysostom iudicia/numeral explicitly flagged. Coverage 430/554 identifiers (77.6%); 124 remain. Resume PA211 QIIII. Global source and citation audits remain open.
+
+## T246 — XX Question IV and opening V
+
+PA211 through PA211-IA1 before Jerome: QIIII four extracts/four margins complete, QV first five/five. Enlarged scans/raw OCR compared and Cyprian sermon page join completed. Hilary TrinityII parallel checked; historical attributions and printed generatione disclosed. Coverage 431/554 identifiers fully traversed (77.8%), plus most PA211-IA1; 123 not fully translated. Resume Jerome heading on PA211-IA1.
+
+## T247 — XX Question V continued
+
+Twelve additional extracts and twelve margins translated through Ambrose On the Mysteries, bringing QV to17/17. Both page joins completed; enlarged scans and OCR compared. Jerome parallel located; infant-clause grammatical uncertainty and pseudo-Augustinian attribution recorded. Coverage433/554 fully traversed identifiers (78.2%), plus most PA212-IA1;121not fully translated. Resume Cyril heading at bottom PA212-IA1.
+
+## T248 — XX Questions V–VII
+
+QV complete20 extracts/19 margins;QVI complete6/4;QVII first2/2. Eleven additional excerpts through most PA213-IA1. Enlarged scans and raw OCR compared;Cyril page join completed. JustinTrypho14 and AugustineJohn5 parallels located;Cyril final clause preserved with explicit uncertainty. Coverage435/554 fully traversed identifiers (78.5%), plus most PA213-IA1;119not fully translated. Resume Augustine Merits of Sins heading.

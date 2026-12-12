@@ -1403,6 +1403,34 @@
       "actual_extracts": 7,
       "expected_marginal_notes": 6,
       "actual_marginal_notes": 6
+    },
+    {
+      "unit": "LocusXX-QIIII",
+      "expected_extracts": 4,
+      "actual_extracts": 4,
+      "expected_marginal_notes": 4,
+      "actual_marginal_notes": 4
+    },
+    {
+      "unit": "LocusXX-QV",
+      "expected_extracts": 20,
+      "actual_extracts": 20,
+      "expected_marginal_notes": 19,
+      "actual_marginal_notes": 19
+    },
+    {
+      "unit": "LocusXX-QVI",
+      "expected_extracts": 6,
+      "actual_extracts": 6,
+      "expected_marginal_notes": 4,
+      "actual_marginal_notes": 4
+    },
+    {
+      "unit": "LocusXX-QVII-partial",
+      "expected_extracts": 2,
+      "actual_extracts": 2,
+      "expected_marginal_notes": 2,
+      "actual_marginal_notes": 2
     }
   ]
 }

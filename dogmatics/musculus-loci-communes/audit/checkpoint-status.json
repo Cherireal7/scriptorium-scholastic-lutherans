@@ -1,7 +1,7 @@
 {
-  "master_sha256": "82fb8970d8247dbe2d01c6eb7e170ceeef057ea97aaa04640c4240590a14521e",
-  "word_count_including_notes_and_anchors": 341392,
-  "footnote_definitions": 2059,
+  "master_sha256": "f16d62ca0696f587a9b5dae707c25c3fa5c60da5a2ff3167d06fa703c0b3860e",
+  "word_count_including_notes_and_anchors": 345737,
+  "footnote_definitions": 2091,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA211, XX Question IIII heading next. QII9 extracts/9 margins;QIII7 extracts/6 margins complete."
+    "PA213-IA1 bottom, Augustine On the Merits of Sins Book 1 Chapter 39 heading next; complete across PA214. XX QV20/19 and QVI6/4 complete;QVII2/2 translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

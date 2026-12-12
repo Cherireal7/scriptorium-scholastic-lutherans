@@ -247,5 +247,8 @@ T242b,PA205 Origen heading,PA206-IA1 before On Repentance,XIX QI10/8;QII4/4 comp
 T243,PA206-IA1 On Repentance,PA207-IA1 end,XIX QIII9/8;QIIII3/3 complete,translated,Enlarged scans compared;PA207 OCR compared,AmbroseRepentanceI.2.7–8;Bible;Urban syntax flagged,PA208 XX next
 T244,PA208 heading,PA209 end,XX outline12;Scripture collection;QI6/4 complete,translated,Three enlarged scans compared with raw OCR,Printed Scripture reference errors disclosed;Tertullian and Justin parallels,PA209-IA1 QII next
 T245,PA209-IA1,PA210-IA1 end,XX QII9/9;QIII7/6 complete,translated,Three enlarged scans compared with raw OCR;page join complete,Cyprian and Basil parallels;Fulgentius identified;historical attributions flagged,PA211 QIIII next
-PENDING,PA211 XX QIIII heading,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
+T246,PA211,PA211-IA1 before Jerome,XX QIIII4/4;QV first5/5,translated,Enlarged scans and raw OCR compared;page join complete,Hilary TrinityII parallel;historical attribution cautions,Jerome Against Luciferians next
+T247,PA211-IA1 Jerome,PA212-IA1 before Cyril,XX QV12 additional extracts/12 margins;17/17 total,translated,Enlarged scans and raw OCR compared;Jerome and Augustine joins completed,Jerome parallel;Ambrosiaster attribution caution;infant clause flagged,Cyril heading next
+T248,PA212-IA1 Cyril,PA213-IA1 before Merits of Sins,XX QV20/19;QVI6/4 complete;QVII2/2,translated,Enlarged scans and raw OCR compared;Cyril page join completed,JustinTrypho14;AugustineJohn5;Cyril difficult clause flagged,Merits of Sins heading next
+PENDING,PA213-IA1 Augustine Merits of Sins,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim
