@@ -16353,7 +16353,159 @@ Moreover, if forgiveness of sins is given even to the gravest offenders and to t
 
 Therefore, dearly beloved brother, this was our judgment in the council: that no one ought to be barred by us from baptism and from the grace of God, who is kind, merciful, and gracious to all. Since this ought to be observed and maintained with regard to everyone, we think it should especially be observed with regard to infants themselves and newborn children. For they deserve more from our aid and from divine mercy for this very reason: that, immediately at the first beginning of their birth, crying and weeping, they do nothing other than plead.[^xx-q9-fidus2]
 
-<!-- RESUME: PA216, Chrysostom Homily on Adam and Eve heading next. XX QVIII13 extracts/10 margins complete;QIX first2/2. -->
+### Chrysostom, Homily on Adam and Eve
+
+*[Marginal note: Infants are to be baptized because of original sin.]*
+
+Therefore the Catholic Church, spread throughout the world, proclaims that infants ought to be baptized because of original sin: for the begetting of children comes from God's command, but the desire that causes children to be begotten comes from the punishment of sin. And therefore that most holy man cried out, and rightly cried out: “In iniquities I was conceived”; for no human being is conceived without desire.[^xx-q9-adam1]
+
+### In the Same Place
+
+*[Marginal note: Whence an infant contracts from its parents the sin that must be washed away in baptism.]*
+
+Marriages, therefore, are good and holy and ordained by God, so that human beings may increase and multiply and fill the earth. But because conception itself does not occur without the desire of the flesh, I therefore spoke of the transgression of sin: I come to the original condition of desire, so that the baptism of infants may wash away all original sin. Having received grace, therefore, he grows among human beings, stricken with compunction. With grace showing the way, a person becomes chaste through the light of wisdom: he fights against the desires of the flesh; he fights against Adam's transgression.[^xx-q9-adam2]
+
+### Augustine, On the Merits of Sins, Book I, Chapter 20
+
+*[Marginal note: Whether baptism in infancy benefits an unbelieving adult.]*
+
+Moreover, who does not know that, if an infant who has been baptized reaches the years of reason and does not believe, nor abstain from unlawful desires, what he received as a little child will profit him nothing?[^xx-q9-merits20]
+
+### Augustine, On the Origin of the Soul, Chapter 20
+
+*[Marginal note: Whether an infant is to be baptized before the eighth day.]*
+
+Blessed Cyprian, indeed, was not establishing some new decree, but maintaining the Church's most firmly established faith. In correcting those who thought that an infant should not be baptized before the eighth day after birth, he said that it was not the flesh but the soul that would be lost; and, together with certain of his fellow bishops, he judged that a child could rightly be baptized immediately after birth.[^xx-q9-origin20]
+
+*[Marginal note: Whether infants are baptized in their own faith or in another's.]*
+
+Whether infants are baptized in their own faith or in another's, see Augustine, On Free Choice, Book III, Chapter 23.
+
+Likewise, Sermon 14 on the Words of the Apostle.
+
+Likewise, Letter 23.
+
+Likewise, Letter 57.
+
+Likewise, Letter 105.
+
+Likewise, Homily 150.[^xx-q9-pointers]
+
+### Augustine, On Baptism against the Donatists, Book IV, Chapter 24
+
+*[Marginal note: Whether the baptism of infants has efficacy.]*
+
+And if anyone seeks divine authority in this matter, although what the whole Church holds, which was not instituted in councils but has always been retained, is most rightly believed to have been handed down by apostolic authority, nevertheless we can truly infer what efficacy the sacrament of baptism has in infants from the circumcision of the flesh which the former people received.[^xx-q9-donatists24]
+
+## Question X. Why is a holy person not born of one who is baptized and holy?
+
+### Answer
+
+### Augustine, On the Merits of Sins, Book II, Chapter 17
+
+*[Marginal note: No one is born a Christian from a Christian, and an unbaptized infant is condemned.]*
+
+But if anyone is still troubled as to why those who are born of people already baptized should themselves be baptized, let him receive this brief explanation. Just as the generation of sinful flesh through the one Adam draws into condemnation all who are generated in that manner, so the regeneration of the Spirit of grace, through the one Jesus Christ, leads to the justification of eternal life all who, being predestined, are regenerated in that manner. Now the sacrament of baptism is assuredly the sacrament of regeneration. Therefore, just as a person who has not lived cannot die, and one who has not died cannot rise again, so one who has not been born cannot be born again. From this it follows that no one, while not yet born, could have been born again in his parent. But once he has been born, he must be born again: for unless someone has been born anew, he cannot see the kingdom of God. Therefore even a little child must be imbued with the sacrament of regeneration, lest without it he depart unhappily from this life.[^xx-q10-merits17]
+
+### Augustine, Sermon 14 on the Words of the Apostle
+
+*[Marginal note: Why a sinner is born of a baptized person.]*
+
+If sinners are born of a sinner, why are righteous persons not born of one who has been baptized and is now a believer, to whom all sins have been forgiven? A righteous person is not born of a baptized person for this reason: he does not beget him from that whereby he was regenerated, but from that whereby he was generated.[^xx-q10-sermon14a]
+
+### In the Same Place
+
+*[Marginal note: Why a sinner is born from the seed of a righteous person.]*
+
+Do you wonder why a sinner is born from the seed of a righteous person? Does it not please you to wonder why a wild olive is born from the seed of an olive? Take another comparison: suppose a righteous baptized person to be a cleaned grain. Do you not observe that from a cleaned grain wheat grows with chaff, although the grain is sown without it?[^xx-q10-sermon14b]
+
+### In the Same Place
+
+*[Marginal note: A baptized person is not born of a baptized person.]*
+
+Since there is spiritual generation in the offspring of those who are born, do you wish a baptized person to be born of a baptized person, when you see that a circumcised person is not born of a circumcised person? That generation is certainly carnal, and circumcision is carnal; and yet a circumcised person is not born of a circumcised person. Thus, therefore, a baptized person cannot be born of a baptized person, because no one is reborn before being born.[^xx-q10-sermon14c]
+
+### Augustine, On the Merits of Sins, Book III, Chapter 12
+
+Yet this must be maintained without doubt: whatever that sanctification may be, it does not avail to make people Christians and to remit sins unless they are made believers through Christian and ecclesiastical instruction and the sacraments. For unbelieving spouses, however closely they may be joined in marriage to spouses who are holy and righteous, are not cleansed of the iniquity which, separating them from God's kingdom, drives them into condemnation. Nor are little children begotten of any holy and righteous persons absolved from the guilt of original sin unless they have been baptized in Christ.[^xx-q10-merits312]
+
+## Question XI. Is one baptized by a heretic to be baptized again?
+
+### Answer
+
+### Augustine, On the One Baptism, Chapter 9
+
+*[Marginal note: Whether one baptized by heretics is to be baptized again.]*
+
+Whoever has been outside the Church among heretics or schismatics, yet consecrated by Christ's baptism, when he comes to the Church, must not have the sacrament of truth with which he has been imbued denied; rather, the piety of unity must be added, from which he has been separated, and without which that sacrament can be in him but cannot benefit him. This we do; this we have received as handed down by our forebears; this we preserve against all the clouds of falsehood in the Catholic Church, which is spread throughout the world.[^xx-q11-onebaptism]
+
+### Augustine, On Faith to Peter, Chapter 36
+
+*[Marginal note: One rightly baptized by a heretic is not to be baptized again.]*
+
+And because it is manifest that, wherever this baptism has been given, it is to be given once, therefore even if it has been given by heretics in the name of the Father and of the Son and of the Holy Spirit, it must be reverently acknowledged and must on no account be repeated. For the Savior says: “He who has once been washed has no need except to wash his feet.” See on the same matter Chapter 52 in the book On Ecclesiastical Dogmas.[^xx-q11-faithpeter]
+
+## Question XII. Ought the whole of life to be a time for remembering and meditating on baptism?
+
+### Answer
+
+### Basil, Sermon on Great Baptism
+
+*[Marginal note: The time of baptism is the whole of human life.]*
+
+Different times, then, are suited to different things: there is a time proper to sleep and a time proper to waking, a time proper to war and a time proper to peace. But the time of baptism is the whole of human life. For neither can a body live without breathing, nor can a soul subsist without knowing its Creator. For ignorance of God is the death of the soul.[^xx-q12-basil]
+
+### Chrysostom, On Matthew, Chapter 12, Homily 40
+
+*[Marginal note: Without meditation on baptism we cannot ascend to heaven.]*
+
+And just as it was altogether impossible to cross the Red Sea unless a way had been made by a miracle, so we cannot ascend from our former life to heaven without meditation on baptism.[^xx-q12-chrys]
+
+### Ambrose, On the Sacraments, Book I, Chapter 2
+
+*[Marginal note: Let the baptized person always remember what he promised in baptism.]*
+
+You have therefore renounced the world; you have renounced the age: be watchful. One who owes money always considers his bond. And you, who owe faith to Christ, keep that faith, which is far more precious than money. For faith is an eternal inheritance; money is a temporal one. Therefore always remember what you have promised. If you keep your promise, you will keep your bond more securely.[^xx-q12-ambrose1]
+
+### Ambrose, On Those Who Are Initiated into the Mysteries, Chapter 2
+
+*[Marginal note: We must often recall what we promised in baptism.]*
+
+You have entered the sanctuary of regeneration: recall what you were asked; recollect what you answered. You renounced the devil and his works, the world and its luxury and pleasures.[^xx-q12-ambrose2]
+
+### Augustine, On the Creed, Book I, Chapter 6
+
+When you have been baptized, maintain a good life in God's commandments, so that you may preserve your baptism to the end. I do not tell you that you will live here without sin; but there are venial sins, without which this life is not lived. Baptism was instituted for all sins. Prayer was instituted for the lighter sins, without which we cannot be. What does the prayer contain? “Forgive us our debts, as we also forgive our debtors.” We are washed once by baptism; we are washed daily by prayer. But do not commit those sins on account of which we must be separated from Christ's body—which may be far from us.[^xx-q12-creed]
+
+# XXI. Actual Sin and the Remnants of Sin in the Saints after Baptism
+
+## Outline
+
+**I.** What sin is. In how many ways it is committed. Who is called a sinner, unrighteous, and ungodly. What difference there is between sin and crime, and between sins of the mind and of the flesh.
+
+**II.** Who are and who are called the devil's sinners, and God's holy sinners, in whom sin does not condemn but is condemned.
+
+**III.** That all the saints are sinners and throughout their whole life are subject to the gravest infirmities and remnants of sin, and that none of God's elect is without sin in this life.
+
+**IIII.** Where the saints must take refuge while the remnants of sin remain, so that sinning and having sinned may not harm them.
+
+**V.** How the saints must fight against sin in this life, until this body of sin is swallowed up.
+
+**VI.** What the characteristic of neglected sin is, and how sin begets sin.
+
+## Actual Sin and the Remnants of Sin in the Saints after Baptism, etc.
+
+**Genesis 4.** If you do well, will you not receive? But if you do ill, your sin will immediately be at the doors. Yet its desire will be subject to you, and you will rule over it.[^xxi-script-gen4]
+
+**Exodus 34.** No one is innocent in your sight.[^xxi-script-ex34]
+
+**Numbers 5.** When a man or woman has committed any of the sins that commonly befall human beings, and through negligence has transgressed the Lord's commandment and offended, they shall confess their sin, etc.[^xxi-script-num5]
+
+**3 Kings 8.** There is no person who does not sin.[^xxi-script-kings8]
+
+**Tobit 4.** Keep God in mind all the days of your life, and beware lest at any time you consent to sin.[^xxi-script-tob4]
+
+<!-- RESUME: PA218-IA1, Job4 Scripture testimony next. XXI six-topic outline and first five Scripture quotations complete. -->
 
 
 
@@ -20060,3 +20212,49 @@ Therefore, dearly beloved brother, this was our judgment in the council: that no
 [^xx-q9-fidus1]: PA215-IA1–PA216. Full page join retained. The passage is independently quoted by Jerome, Against the Pelagians III, https://www.newadvent.org/fathers/30113.htm . The distinction between personal sins and inherited death is preserved; precise modern Cyprian letter numbering remains to be collated.
 
 [^xx-q9-fidus2]: PA216. The source’s council judgment and explanation of infants’ crying are retained. The printed plus merentur is translated deserve more, without silently replacing the author’s wording with a different theological formulation.
+
+[^xx-q9-adam1]: PA216. Attribution and title are those printed by Musculus; authorship of this Latin homily has not been established. The quotation is Psalm 51:5 (Vulgate 50:7); the argument about desire is retained as the cited author’s claim.
+
+[^xx-q9-adam2]: PA216. Two difficult printed clauses are retained provisionally: venio in originale cupiditatis (I come to the original condition of desire) and crescit cum hominibus compunctus (he grows among human beings, stricken with compunction). Their precise construction and textual soundness remain unresolved; no conjectural replacement has been introduced. The change of grammatical person is in the source.
+
+[^xx-q9-merits20]: PA216. Printed chapter 20, misread as 10 by raw OCR. The distinction between reception in infancy and subsequent unbelief is retained.
+
+[^xx-q9-origin20]: PA216. Printed chapter 20. Historical title and numbering retained; the exact modern work/book concordance remains open. This is the author’s report of Cyprian’s judgment.
+
+[^xx-q9-pointers]: PA216. All six reference-only pointers retained in their printed order. Historical letter and homily numbering has not been independently concorded. This compiler paragraph is counted separately from extract headings in the audit.
+
+[^xx-q9-donatists24]: PA216-IA1. Parallel located in Augustine, On Baptism against the Donatists IV.24, https://www.newadvent.org/fathers/14084.htm . Musculus ends the extract at the former people’s reception of circumcision; the longer original passage is not imported.
+
+[^xx-q10-merits17]: PA216-IA1. Full extract and marginal assertion retained. John 3:3 supplies the rebirth quotation. Historical chapter numbering retained pending exact concordance.
+
+[^xx-q10-sermon14a]: PA216-IA1. The contrast between generation and regeneration is preserved. Historical sermon numbering retained; modern concordance remains open.
+
+[^xx-q10-sermon14b]: PA216-IA1. Both olive and cleaned-grain comparisons retained; the rhetorical question is not abridged.
+
+[^xx-q10-sermon14c]: PA216-IA1. The opening is printed Cum sit in propagine natorum spiritalis generatio. Its affirmative construction is difficult in context; the translation retains it provisionally rather than inserting a negative. Independent textual collation remains necessary.
+
+[^xx-q10-merits312]: PA217. Printed Book III, Chapter 12; no new marginal note. The opening reference to that sanctification depends on the context of the original work, omitted by the compiler; no explanation is silently inserted into the extract.
+
+[^xx-q11-onebaptism]: PA217. Historical title and chapter 9 retained. The distinction between possessing the sacrament and receiving its benefit is explicit in the printed text.
+
+[^xx-q11-faithpeter]: PA217. As previously noted for Question II, On Faith to Peter is transmitted under Augustine here but is the work of Fulgentius of Ruspe. John 13:10 supplies the saying. The additional pointer to On Ecclesiastical Dogmas, chapter 52, is preserved; exact historical chapter concordance remains open.
+
+[^xx-q12-basil]: PA217. The heading reads Ad magnum baptisma concio. Parallel located in the translated Basil sermon at https://www.ecatholic2000.com/basil/treatise.shtml . The excerpt concerns the time suitable for baptism; Musculus places it beneath his question about lifelong remembrance. That difference is retained.
+
+[^xx-q12-chrys]: PA217–PA217-IA1. Complete page join retained. The source reads meditatione, rendered meditation, both in the extract and its margin. Historical Homily 40 and chapter 12 retained; exact concordance and the unusual wording remain open.
+
+[^xx-q12-ambrose1]: PA217-IA1. Printed Book I, chapter 2. Cautio is rendered bond in the financial comparison; the final comparative cautior is retained as more securely.
+
+[^xx-q12-ambrose2]: PA217-IA1. Historical title retained; commonly known as On the Mysteries. Renunciation and all three objects in the final clause retained.
+
+[^xx-q12-creed]: PA217-IA1. No new marginal note. The entire concluding excerpt is preserved, including the Lord’s Prayer petition (Matthew 6:12) and distinction between baptism and daily prayer. Historical Book I, chapter 6 numbering retained pending concordance.
+
+[^xxi-script-gen4]: PA218. Genesis 4:7. The printed wording recipies (will you receive) and its formulation of desire and dominion are preserved rather than replaced with a modern Bible translation.
+
+[^xxi-script-ex34]: PA218. Printed label Exodus 34. The phrase is retained as printed; its exact correspondence with Exodus 34:7 requires collation, and it is not silently reassigned to a different biblical passage.
+
+[^xxi-script-num5]: PA218. Numbers 5:6–7. The compiler’s terminal etc. is preserved; the unquoted continuation is not supplied.
+
+[^xxi-script-kings8]: PA218. Historical 3 Kings corresponds to modern 1 Kings; compare 1 Kings 8:46.
+
+[^xxi-script-tob4]: PA218. Tobit 4:5. The warning against consenting to sin is translated as printed.

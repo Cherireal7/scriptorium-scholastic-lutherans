@@ -1,7 +1,7 @@
 {
-  "master_sha256": "eb3433150975492563e5a01e1c46fd56771642b0a4dd7472c2e7820613a2db9b",
-  "word_count_including_notes_and_anchors": 348600,
-  "footnote_definitions": 2113,
+  "master_sha256": "dfb8932737c4e1c6364019fa960d4c6e5419cabe473902f72127279dec5e9f98",
+  "word_count_including_notes_and_anchors": 351319,
+  "footnote_definitions": 2136,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA216, Chrysostom Homily on Adam and Eve heading next. XX QVIII13 extracts/10 margins complete;QIX first2/2."
+    "PA218-IA1, Job4 Scripture testimony next. XXI six-topic outline and first five Scripture quotations complete."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

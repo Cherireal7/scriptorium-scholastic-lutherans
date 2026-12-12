@@ -1,6 +1,6 @@
 # Andreas Musculus — 1563 Loci communes theologici, Volume I
 
-## Current checkpoint — 2026-12-11
+## Current checkpoint — 2026-12-12
 
 **INCOMPLETE translation. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
 
@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **04740bb**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **bd7585f**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9;QXV17 headings/16 margins;QXVI10/10;QXVII5/4;QXVIII4/2;QXIX6/6;QXX1/0 complete. All twenty XVIII questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA216, Chrysostom Homily on Adam and Eve heading.**
+- **Exact next untranslated point: PA218-IA1, Job 4 in the XXI Scripture collection.**
 
 ## Source acquisition and limitations
 
@@ -796,3 +796,15 @@ Seven additional excerpts and six margins; QVIII now9/8. Ambrose page join compl
 ## T251 — XX Question VIII complete; IX begun
 
 QVIII complete13 extracts/10 margins;QIX first2/2. Six additional excerpts/four margins. Both page joins completed and scans/OCR compared. Cyprian passage independently quoted in JeromeAgainstPelagiansIII. Inungitur and plus merentur retained with notes. Coverage440/554 identifiers fully traversed (79.4%), plus upper PA216;114not fully translated. Resume Chrysostom Adam and Eve heading.
+
+## T252 — XX Questions IX–XI complete; XII begun
+
+Thirteen additional extracts, thirteen margins, and all six compiler pointers translated. QIX7 extracts/8 margins (one margin belongs to compiler pointers);QX5/4;QXI2/2 complete;QXII first1/1. Three enlarged scans compared with raw OCR. Augustine Baptism IV24 and Basil sermon parallels located. Adam/Eve attribution and two clauses, and Sermon14 affirmative opening explicitly unresolved. Coverage442/554 identifiers fully traversed (79.8%), plus most PA217;112 not fully translated. Resume Chrysostom Matthew heading. No final completeness claim.
+
+## T253 — XX On Baptism complete
+
+Final four excerpts and three margins of QXII translated, full Chrysostom page join retained. QXII5/4 complete; all twelve questions of XX translated. Enlarged scan/raw OCR compared; raw OCR on this leaf is unusable and the scan governs. Historical concordances and meditatione remain flagged. Coverage444/554 identifiers fully traversed (80.1%);110 remain. Resume PA218. Final source and citation audits remain incomplete.
+
+## T254 — XXI opened
+
+Six-topic outline and first five Scripture quotations translated from PA218 enlarged scan, compared with raw OCR. Printed Genesis wording and Exodus34 label retained with notes. Coverage445/554 identifiers fully traversed (80.3%);109 remain. Resume PA218-IA1 Job4. XX all twelve questions complete; global audits and final exports remain unfinished.
