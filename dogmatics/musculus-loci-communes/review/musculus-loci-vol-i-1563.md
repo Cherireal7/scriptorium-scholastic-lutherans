@@ -15781,7 +15781,235 @@ Nowhere ought tender mercy to flourish so much as in the catholic Church, so tha
 
 Therefore the catholic Church ought willingly to forgive her children who have been corrected and strengthened in piety, since we see that pardon was granted to Peter himself, who represents her person: both when he faltered upon the sea, and when in a carnal manner he called the Lord back from his Passion, and when he cut off the servant's ear with a sword, and when he denied the Lord himself three times, and when afterward he fell into superstitious dissimulation.[^xix-q4-augpeter]
 
-<!-- RESUME: PA208, Locus XX On Baptism heading next. XIX all four questions translated; global audits remain open. -->
+# XX. On Baptism
+
+## Outline
+
+**I.** What is baptism?
+
+What were the rites of baptism in the ancient Church?
+
+**II.** There is only one baptism in the one Church, and therefore it is not to be repeated.
+
+**III.** What is the significance of baptism and of the triple immersion?
+
+**IIII.** Why are we baptized in one name, and not in names?
+
+**V.** How is uncleanness washed away in baptism: by water, or rather by the virtue and power of the Word and the Holy Spirit?
+
+**VI.** Does the dignity of baptism depend upon the dignity or unworthiness of the one baptizing?
+
+**VII.** How, and to what extent, is sin taken away in baptism?
+
+**VIII.** How great are the force, power, and efficacy of baptism?
+
+**IX.** Do infants have need of baptism?
+
+Are infants to be baptized?
+
+Are they baptized in their own faith or in another's?
+
+**X.** Why is one who is holy not born from one who is baptized and holy?
+
+**XI.** Is one baptized by a heretic to be baptized again?
+
+**XII.** Baptism ought to be remembered throughout one's whole life.
+
+## On Baptism
+
+**Exodus 14.** The Egyptians whom you have seen today you shall never see again hereafter.
+
+**Exodus 23.** See the end of the chapter.[^xx-scripture-exodus]
+
+**2 Kings 5.** See the chapter concerning Naaman the Syrian.
+
+**Jeremiah 1.** See concerning Jeremiah sanctified in his mother's womb.
+
+**Matthew 3.** See the whole chapter.
+
+**Matthew 28.** All power has been given to me in heaven and on earth. Go therefore, teach all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit.
+
+**Mark 1.** John was baptizing in the wilderness, preaching a baptism of repentance for the forgiveness of sins.
+
+**Mark 1.** I indeed have baptized you with water, but he will baptize you with the Holy Spirit.
+
+**Mark 16.** Go into all the world and preach the Gospel to every creature. Whoever believes and is baptized shall be saved; but whoever does not believe shall be condemned.
+
+**Luke 3.** And he came into all the region bordering the Jordan, preaching a baptism of repentance for the forgiveness of sins.
+
+**Luke 3.** I indeed baptize you with water, but one stronger than I will come, the strap of whose sandals I am not worthy to untie. He will baptize you with the Holy Spirit and fire.
+
+**John 1.** I baptize with water, but in your midst stands one whom you do not know, etc.
+
+**John 1.** But that he might be made manifest to Israel, for this reason I came baptizing with water.
+
+**John 1.** He who sent me to baptize with water said to me: Upon whom you see the Spirit descending and remaining upon him, this is he who baptizes with the Holy Spirit.
+
+**John 3.** Unless someone is born again of water and the Spirit.[^xx-scripture-main]
+
+**Acts 1.** John indeed baptized with water, but you shall be baptized with the Holy Spirit.
+
+**Acts 2.** Repent of your offenses, and let each of you be baptized in the name of Jesus Christ for the forgiveness of sins, and you shall receive the gift of the Holy Spirit.
+
+**Acts 17.** Into what, then, were you baptized? But they said: Into John's baptism. Then Paul said: John indeed baptized with the baptism of repentance, telling the people to believe in him who would come after him, that is, in Christ Jesus. Hearing these things, they were baptized in the name of the Lord Jesus.[^xx-scripture-acts]
+
+**Romans 6.** Do you not know that all of us who have been baptized into CHRIST JESUS have been baptized into his death? Therefore we have been buried together with him through baptism into death.
+
+**Romans 6.** For all of you who have been baptized have put on Christ.
+
+One Lord, one faith, one baptism, one God, etc.
+
+**Galatians 3.** Buried together with him through baptism.
+
+**Ephesians 4. Colossians 2. Titus 3.** But after the kindness and love toward mankind of God our Savior appeared, he saved us, not from works done in righteousness which we had performed, but according to his mercy, through the washing of regeneration and renewal of the Holy Spirit.[^xx-scripture-labels]
+
+**1 Peter 3.** When God's patience once waited in the days of Noah, while the ark was being prepared, in which a few, that is, eight souls, were saved through water: corresponding now to that figure, baptism also saves us, by which the uncleanness of the flesh is not cast away, but by which it comes about that a good conscience answers well before God, through the resurrection of Jesus Christ.[^xx-scripture-peter]
+
+## Question I. What is baptism? From where does it flow? What were its rites in the ancient Church?
+
+### Answer
+
+### Tertullian, On the Soldier's Crown
+
+*[Marginal note: What the rite of baptism was in Tertullian's time.]*
+
+When about to approach the water, under the hand of the presiding minister we solemnly declare that we renounce the devil, his pomp, and his angels. Then we are immersed three times, answering somewhat more than the Lord determined in the Gospel. Then, having been received, we first taste a mixture of milk and honey. And from that day we abstain from the daily bath for a whole week.[^xx-q1-tertullian]
+
+### Jerome, To Oceanus
+
+*[Marginal note: The sacraments flow from Christ's side.]*
+
+Christ's side is struck by a lance, and the sacraments of baptism and martyrdom are poured forth together.[^xx-q1-jerome]
+
+### Augustine, On John, Tractate 15
+
+*[Marginal note: What Christ's baptism is.]*
+
+What is Christ's baptism? The washing of water in the Word. Take away the water: it is not baptism. Take away the Word: it is not baptism.[^xx-q1-augustine]
+
+### Cyril, On John, Book 6, Chapter 14
+
+*[Marginal note: The water of baptism came forth from Christ's side.]*
+
+The prophet also saw this water of baptism when he said: “I saw water coming forth from the temple, from the right side; and all to whom that water came were saved.”
+
+Finally, Christ's side, pierced on the cross by the soldier's lance, poured forth this water for the forgiveness of sins; through it the Church was sanctified and cleansed from her stains.[^xx-q1-cyril]
+
+### Justin, Apology 2 for the Christians
+
+This washing is called illumination, because it imparts light to those who learn these things. Meanwhile the name of Jesus Christ, crucified under Pontius Pilate, is also invoked, and that of the Holy Spirit, who foretold all things concerning Jesus through the proclamation of the prophets; and thus those immersed are cleansed by this washing. Because the demons had learned of this washing from the prophets, they brought it about that those approaching temples sprinkle themselves before offering to them pleasing sacrificial fumes and libations, or even wash themselves entirely before entering their shrines.[^xx-q1-justin1]
+
+### In the Same Place
+
+But we lead the person thus washed and instructed to those whom they call brothers, where the assemblies take place, so that we may pray both for ourselves and for the newly illuminated person, that through true doctrine and good works we may be found observers and keepers of the commandments, and may attain eternal salvation. After prayer we greet one another with a mutual kiss. Then bread and a cup diluted with water are brought to the presiding brother, etc. See more in the same place.[^xx-q1-justin2]
+
+## Question II. Is there only one baptism in the one Church? Can it be repeated?
+
+### Answer
+
+### Cyprian, To Pompey
+
+*[Marginal note: One baptism in the one Church.]*
+
+It has been handed down to us that there is one God and one Christ, and one hope and one faith, and one Church and one baptism, established nowhere but in the one Church. Whoever departs from this unity must necessarily be found among the heretics.[^xx-q2-cyprian1]
+
+### In the Same Place
+
+*[Marginal note: There is no baptism outside the Church.]*
+
+Peter himself also, demonstrating and vindicating unity, commanded and warned that salvation is impossible except through the one baptism alone of the one Church. “In Noah's ark,” he says, “a few, that is, eight souls, were saved through water; baptism likewise shall save us also.” In how brief and spiritual a compass he manifested the sacrament of unity! For just as in that baptism of the world, by which ancient iniquity was purged, whoever was not in Noah's ark could not be saved through water, so neither can one now be saved through baptism who has not been baptized in the Church, which is founded in the Lord's unity according to the sacrament of the one ark.[^xx-q2-cyprian2]
+
+### Cyprian, Sermon on Christ's Baptism
+
+*[Marginal note: Even the unworthy can baptize.]*
+
+We have one faith, one Lord, one baptism. If it should happen to have been consecrated by an unworthy person, a righteous man does not dare to repeat or correct what has once been done, because through whomever it is performed, it is the same. Nor has this privilege been given to merits, but to grace; and God's omnipotence retains this effect as its own.[^xx-q2-cypriansermon]
+
+### Cyprian, Sermon on the Washing of Feet
+
+*[Marginal note: Baptism may not be repeated.]*
+
+Ecclesiastical rules prohibit baptism from being repeated, and no hand thereafter presumes to approach those once sanctified to consecrate them again. No one renews sacred orders once given; no one again anoints or consecrates things anointed with sacred oil; no one detracts from the laying on of hands or from the ministry of priests. For it would be an insult to the Holy Spirit if what he sanctifies could be made void, or if another sanctification corrected what he has once established and confirmed.[^xx-q2-feet]
+
+### Augustine, On John, Tractate 11
+
+*[Marginal note: Baptism is not to be repeated.]*
+
+I have already been born of Adam; Adam cannot beget me again. I have already been born of CHRIST; CHRIST cannot beget me again. Just as the womb cannot be entered again, so neither can baptism be repeated.[^xx-q2-aug11]
+
+### Augustine, On Faith to Peter, Chapter 36
+
+*[Marginal note: Baptism can exist outside the Church, but cannot also profit there.]*
+
+Hold most firmly and in no way doubt that the sacrament of baptism can exist not only within the catholic Church, but also among heretics who baptize in the name of the Father and of the Son and of the Holy Spirit; but outside the catholic Church it cannot profit. Indeed, just as salvation is conferred through the sacrament of baptism upon those who believe rightly within the Church, so destruction is increased by that same baptism for those baptized outside the Church, if they do not return to the Church.[^xx-q2-faithpeter]
+
+### Augustine, On the Soul, To Renatus, Chapter 9
+
+*[Marginal note: Baptism is not to be repeated.]*
+
+A council decreed that children baptized by children in play were not to be baptized again, as Eusebius relates in Book 10, chapter 14.
+
+Likewise, that baptism is not to be repeated is shown by a miracle in the Tripartite History, Book 11, chapter 14.[^xx-q2-renatus]
+
+### Augustine, On True and False Repentance, Chapter 3
+
+*[Marginal note: Baptism is not to be repeated.]*
+
+Just as Christ was crucified once, so baptism is not to be repeated. For by his one death he redeemed all, so that he ought no longer to die again. Seeing this, the Church understood that baptism was not to be repeated. Therefore, through the fruits of repentance, hope of pardon is offered to the baptized.[^xx-q2-repentance]
+
+### Augustine, On John, Tractate 12
+
+*[Marginal note: Spiritual regeneration is one, just as fleshly generation is one.]*
+
+Spiritual regeneration is one, just as fleshly generation is one. And what Nicodemus said to the Lord was true: that a man, when he is old, cannot return again into his mother's womb and be born. He indeed said that a man cannot do this when he is old, as though he could if he were an infant. For he cannot do it at all, whether newly come from the womb or already advanced in years: he cannot return again into his mother's womb and be born. But just as the woman's womb has power for fleshly birth, to give birth once, so the Church's womb has power for spiritual birth, that each person may be baptized once.[^xx-q2-aug12]
+
+## Question III. What is the significance of baptism and of the triple immersion?
+
+### Answer
+
+### Basil, Discourse on the Holy Spirit, Chapter 15
+
+*[Marginal note: What immersion in baptism signifies.]*
+
+For the bodies of those who are baptized are, as it were, buried in the water. Thus baptism figuratively signifies the disposition of the works of the flesh, according to the Apostle's saying: “You have been circumcised with a circumcision not performed by hand, in putting off the body of the flesh, in Christ's circumcision, buried together with him in baptism.” And it is, as it were, a cleansing of the soul from the defilements that come upon it from fleshly wisdom itself, according to what is written: “You shall wash me, and I shall be made whiter than snow.”[^xx-q3-basil1]
+
+### In the Same Place
+
+*[Marginal note: Baptism bears the figure of death and life.]*
+
+For this reason the Lord who governs our life established for us the covenant of baptism, which bears the figure of death and life: the water fulfilling the image of death, and the Spirit furnishing the pledge of life.[^xx-q3-basil2]
+
+### In the Same Place
+
+*[Marginal note: Two aims are set forth in baptism.]*
+
+For since two aims are set forth in baptism—namely, to abolish the body of sin so that it may no longer bear fruit for death, and to live by the Spirit and have fruit in sanctification—the water indeed presents the image of death, receiving the body as in a tomb; but the Spirit imparts life-giving power, renewing our souls from the death of sin to the life that was in the beginning.
+
+This, therefore, is to have been born from above, of water and the Spirit: namely, when mortification is accomplished in the water and the Spirit works our life. Thus in three immersions and as many namings or invocations the great mystery of baptism is accomplished, so that both the figure of death may be expressed and, through the imparting of divine knowledge, the souls of those baptized may be enlightened.[^xx-q3-basil3]
+
+### Chrysostom, On John, Chapter 3, Homily 22
+
+*[Marginal note: In baptism the divine judgments concerning four things are accomplished.]*
+
+First, divine judgments are accomplished in this: burial, mortification, resurrection, life—and all these together. For when we immerse our head in the water as in a tomb, the old man is buried; when we emerge, the new man rises from it. As it is easy for us to be immersed and, having emerged, to breathe again, so it is easy for God to bury the old man and bring forth the new. Moreover, from this you understand that the power of the Father and of the Son and of the Holy Spirit accomplishes all these things.[^xx-q3-chrysostom]
+
+### Ambrose, On the Sacraments, Book 2, Chapter 7
+
+*[Marginal note: What the triple questioning and immersion in baptism signify.]*
+
+You were asked: “Do you believe in God the Father almighty?” You said: “I believe,” and you were immersed, that is, you were buried. Again you were asked: “Do you believe in our Lord Jesus Christ and in his cross?” You said: “I believe,” and you were immersed; therefore you were also buried with Christ. Whoever is buried with Christ rises again with Christ. A third time you were asked: “Do you believe also in the Holy Spirit?” You said: “I believe”; a third time you were immersed, so that the threefold confession might absolve the manifold fall of your former life.[^xx-q3-ambrose]
+
+### Augustine, Homily
+
+*[Marginal note: Why we are immersed three times in baptism.]*
+
+After we promised that we believe, we immersed our heads three times in the sacred font. This order of baptizing is celebrated with a twofold significance of the mystery. For rightly were you immersed three times, because you received baptism in the name of the Trinity. Rightly were you immersed three times, because you received baptism in the name of Christ, who rose from the dead on the third day. For that immersion repeated three times expresses the figure of the Lord's burial.[^xx-q3-augustine]
+
+### Gregory
+
+Concerning the triple immersion of baptism, no truer answer can be given than what you yourselves think: that, within the one faith, diversity of custom does no harm to the holy Church. For since there is one substance in three subsistences, it can in no way be reprehensible to immerse an infant even once in baptism, since in three immersions the Trinity of persons can be signified, and in one the unity of the Godhead. But we who immerse three times also signify the sacrament of the three-day burial.[^xx-q3-gregory]
+
+<!-- RESUME: PA211, XX Question IIII heading next. QII9 extracts/9 margins;QIII7 extracts/6 margins complete. -->
 
 
 
@@ -19326,3 +19554,57 @@ Therefore the catholic Church ought willingly to forgive her children who have b
 [^xix-q4-augcombat]: PA207-IA1. Historical chapter 30 retained. Viscera misericordiae is rendered tender mercy in both text and margin.
 
 [^xix-q4-augpeter]: PA207-IA1. Matthew 14:30–31;16:22–23;26:69–75;John18:10;Galatians2:11–14. The final event is Peter’s later dissimulation, not another denial. DE BAPTIS at the foot is the catchword for the following locus.
+
+[^xx-scripture-exodus]: PA208-IA1. The printed pointer reads Exodus 23, retained here. Its intended relevance is unresolved; no replacement chapter is conjectured. Exodus 14:13 precedes it.
+
+[^xx-scripture-main]: PA208-IA1. References: 2 Kings 5; Jeremiah 1:5; Matthew 3 and 28:18–19; Mark 1:4,8 and 16:15–16; Luke 3:3,16; John 1:26,31,33 and 3:5. John 3:5 is printed only as a conditional clause; its conclusion has not been supplied.
+
+[^xx-scripture-acts]: PA208-IA1. The source labels Acts 19:3–5 as Acts 17. The label is retained and the correction disclosed here. The preceding quotations are Acts 1:5 and 2:38.
+
+[^xx-scripture-labels]: PA208-IA1. The first Romans 6 quotation is Romans 6:3–4. The second, labelled Romans 6, is Galatians 3:27, with the source omitting into Christ. The unlabelled One Lord quotation is Ephesians 4:5–6. The line labelled Galatians 3 is Colossians 2:12. The following printed sequence Ephesians 4. Colossians 2. Titus 3. precedes Titus 3:4–5. These apparent displaced labels are preserved in their printed order rather than silently rearranged.
+
+[^xx-scripture-peter]: PA208-IA1. 1 Peter 3:20–21. The wording about a good conscience answering well before God follows this Latin version rather than replacing it with a different English Bible rendering.
+
+[^xx-q1-tertullian]: PA209. Compared with De Corona 3, https://www.newadvent.org/fathers/0304.htm . The fuller responses, triple immersion, milk and honey, and abstention from ordinary bathing all belong to the quoted historical rite and are retained.
+
+[^xx-q1-jerome]: PA209. The excerpt names both baptism and martyrdom. John 19:34 underlies the image. Exact letter subdivision remains to be checked.
+
+[^xx-q1-augustine]: PA209. Printed Tractate 15 retained; compare the scriptural phrase in Ephesians 5:26. Exact tractate subdivision remains uncollated.
+
+[^xx-q1-cyril]: PA209. Historical Book 6, chapter 14 retained. The first quotation resembles the liturgical Vidi aquam based on Ezekiel 47:1,9, rather than a continuous literal quotation of one biblical verse. John 19:34 and Ephesians 5:26–27 underlie the following sentence. Exact Cyril concordance remains open.
+
+[^xx-q1-justin1]: PA209. Printed Apology 2 corresponds here to First Apology 61–62, https://www.newadvent.org/fathers/0126.htm . The demon explanation is Justin’s stated account and is retained as such.
+
+[^xx-q1-justin2]: PA209. Parallel is First Apology 65, https://www.newadvent.org/fathers/0126.htm . Musculus’s Latin says calix, aqua dilutus, a cup diluted with water; unlike the independent English version, it does not expressly print wine here. The shorter wording and closing compiler pointer are preserved.
+
+[^xx-q2-cyprian1]: PA209-IA1. Parallel located in Cyprian, To Pompey, ANF Epistle 73, https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=1790 . The excerpt’s restriction of baptism to the one Church is retained.
+
+[^xx-q2-cyprian2]: PA209-IA1. 1 Peter 3:20–21. The marginal claim and the body’s distinction concerning salvation are both retained, without harmonizing them with later excerpts in this question.
+
+[^xx-q2-cypriansermon]: PA209-IA1. Historical Cyprian attribution retained. This sermon belongs to the pseudo-Cyprianic material associated with Arnold of Bonneval; the attribution requires distinction from Cyprian’s authentic letter above. Exact edition/subdivision remains open.
+
+[^xx-q2-feet]: PA209-IA1. The sermon’s historical attribution is retained without certifying Cyprianic authorship; compare the pseudo-Cyprianic sermon tradition. All analogies with orders, anointing and laying on of hands are retained.
+
+[^xx-q2-aug11]: PA209-IA1. Tractate 11 on John, https://www.newadvent.org/fathers/1701011.htm . Repeti of the womb means being sought or entered again; the concluding baptism analogy is retained.
+
+[^xx-q2-faithpeter]: PA209-IA1–PA210. Printed Augustine attribution and chapter 36 retained. The work is Fulgentius of Ruspe’s De fide ad Petrum; the matching Latin appears at https://la.wikisource.org/wiki/De_fide_(Fulgentius_Ruspensis) . Its distinction between existence and benefit of baptism is translated explicitly.
+
+[^xx-q2-renatus]: PA210. The Augustine heading is followed by historical reports citing Eusebius X.14 and the Tripartite History XI.14. These references are retained as printed; their exact concordance and the relation of the heading to the reports remain unresolved. The miracle is mentioned, not narrated, in this source.
+
+[^xx-q2-repentance]: PA210. De vera et falsa poenitentia is transmitted under Augustine’s name but is not securely authentic Augustine; the historical attribution and chapter 3 are retained. The repeated once/again argument is preserved.
+
+[^xx-q2-aug12]: PA210. Printed Tractate 12 retained; John 3:4 supplies the Nicodemus reference. Exact tractate subdivision remains to be collated.
+
+[^xx-q3-basil1]: PA210. Compare Basil, On the Holy Spirit 15, https://www.newadvent.org/fathers/3203.htm . The scan reads dispositionem; disposition is retained, though deposition or putting off is the expected sense in context and should be checked against the Latin edition used. Colossians 2:11–12; Psalm 50:9 Vulgate (51:7 in Hebrew numbering).
+
+[^xx-q3-basil2]: PA210. Same Basil chapter; the covenant, figure, image and pledge vocabulary is retained separately.
+
+[^xx-q3-basil3]: PA210-IA1. Parallel in Basil, On the Holy Spirit 15, https://www.newadvent.org/fathers/3203.htm . Two aims, triple immersion and three invocations all retained. Compare Romans 6:6,22 and John 3:5.
+
+[^xx-q3-chrysostom]: PA210-IA1. Homily numeral read provisionally as 22; exact edition concordance remains open. The source prints iudicia in both body and margin, rendered judgments, although a different reading such as indicia/signs may be expected. No silent emendation made.
+
+[^xx-q3-ambrose]: PA210-IA1. Printed On the Sacraments II.7 retained. The three questions and answers are preserved separately; the source explicitly includes belief in Christ’s cross.
+
+[^xx-q3-augustine]: PA210-IA1. No homily number is supplied. Attribution remains unverified. Both the Trinity and the third-day resurrection explanations are retained.
+
+[^xx-q3-gregory]: PA210-IA1. Parallel located in Gregory’s letter to Leander, https://scholarly.romanletters.org/letters/gregory_great/1043/?view=original . The excerpt permits single immersion and also explains triple immersion; both statements are preserved. Full letter and exact historical numbering remain to be collated.

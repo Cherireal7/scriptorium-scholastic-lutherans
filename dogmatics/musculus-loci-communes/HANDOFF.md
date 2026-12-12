@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **5bf788d**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **78816e1**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9;QXV17 headings/16 margins;QXVI10/10;QXVII5/4;QXVIII4/2;QXIX6/6;QXX1/0 complete. All twenty XVIII questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA208, Locus XX On Baptism heading.**
+- **Exact next untranslated point: PA211, XX Question IIII heading.**
 
 ## Source acquisition and limitations
 
@@ -764,3 +764,11 @@ Translated PA205 Origen through PA206-IA1 On the Holy Spirit. QI ten extract hea
 ## T243 — XIX completed
 
 All four questions of XIX translated: QI10/8, QII4/4, QIII9/8, QIIII3/3 (extract headings/margins). QI Carthage also retains compiler report. Eight additional extracts complete PA206-IA1–PA207-IA1. Ambrose Repentance I.2.7–8 checked; Urban compressed sentence explicitly flagged. Coverage 424/554 identifiers (76.5%), 130 remaining. PA207-IA1 scan and raw OCR comparison completed; restored the explicit threefold denial in the final Augustine excerpt. Earlier global audits remain open. Resume PA208.
+
+## T244 — opening of XX, On Baptism
+
+PA208–PA209 complete: twelve-topic outline, full Scripture collection with all pointers and displaced labels, Question I six extracts/four margins. All three enlarged scans compared with raw OCR. Tertullian DeCorona3 and Justin FirstApology61–62/65 parallels located; historical labels retained. Exodus23 pointer unresolved; Acts17 and several Pauline labels annotated. Coverage 427/554 source identifiers (77.1%), 127 remain. Resume PA209-IA1 QII. No global completion/proof claim.
+
+## T245 — XX Questions II and III
+
+PA209-IA1–PA210-IA1 complete: QII nine headings/nine margins (Renatus heading contains two historical reports), QIII seven extracts/six margins. Enlarged scans/raw OCR compared; Faith to Peter page join complete. Fulgentius attribution identified; pseudo-Cyprian and pseudo-Augustine cautions retained. Basil dispositionem and Chrysostom iudicia/numeral explicitly flagged. Coverage 430/554 identifiers (77.6%); 124 remain. Resume PA211 QIIII. Global source and citation audits remain open.

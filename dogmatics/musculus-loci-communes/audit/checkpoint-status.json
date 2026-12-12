@@ -1,7 +1,7 @@
 {
-  "master_sha256": "122582f5972acb76aaf32966891ac89d04bb32c3dcbda14854fabe7fcd831136",
-  "word_count_including_notes_and_anchors": 337751,
-  "footnote_definitions": 2032,
+  "master_sha256": "82fb8970d8247dbe2d01c6eb7e170ceeef057ea97aaa04640c4240590a14521e",
+  "word_count_including_notes_and_anchors": 341392,
+  "footnote_definitions": 2059,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA208, Locus XX On Baptism heading next. XIX all four questions translated; global audits remain open."
+    "PA211, XX Question IIII heading next. QII9 extracts/9 margins;QIII7 extracts/6 margins complete."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
