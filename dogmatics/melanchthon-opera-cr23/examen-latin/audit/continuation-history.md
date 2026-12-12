@@ -51,3 +51,7 @@ Completed second source-image reading of cols.37–102 and verified the contents
 ## Second reading completed — cols.1–102
 
 Completed the remaining cols.1–36 against PDF images 76–93. Identified and corrected the Pindar quotation at col.10, tightened the abbreviated Jacob quotation at col.31, and retained the unresolved ink-damage notes after reinspection. All columns now have a documented second translator reading. Independent review, complete Greek/reference/attribution checks, alternate-source comparisons, and house-format exports remain outstanding. See HANDOFF.md and audit/image-check.md for the current state.
+
+## Patristic quotation continuation
+
+Identified both Vigilius quotations in Contra Eutychetem and the Ambrosiaster commentary behind the Ambrose extracts. Added source notes without changing the printed attributions or excerpt order. Rechecked CR cols.101–102 to establish that the comparison text's extra concluding clause is absent from the source, not omitted by the translation. Details and open alternate-edition leads are in audit/patristic-sources.md. Full translation remains complete; wider review and formatting continue to be pending.

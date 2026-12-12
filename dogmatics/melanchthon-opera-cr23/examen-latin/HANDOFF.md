@@ -24,7 +24,7 @@ Separate English volume of the Latin Examen. Bindseil’s prolegomena CXI–CXXV
 3. Resolve or retain explicitly as textual doubts: col.77 auxilium/exilium (T9-exile), col.84 Nec habet prohibitionem (T9-prohibition), col.98 supplied non (T12-reign); compare another printing where possible.
 4. Ink-damaged readings in cols.33 and 36 were rechecked in the same scan; confirmation from another copy and review of all supplied readings remain necessary.
 5. Complete KJV/reference pass, including nonitalic paraphrases, combined quotations, Psalm numbering and printed errors. Local reference: shared/kjv.json.
-6. Patristic attributions, historical names and Greek etymologies need a separate check; source claims must not be silently rewritten as modern facts.
+6. Patristic attribution checks have identified the two Vigilius passages (Contra Eutychetem IV.5 and V.15) and the Ambrosiaster commentary behind Appendix II and its shorter quotation. See audit/patristic-sources.md and notes T11/T15. Other attributions, historical names and Greek etymologies remain open; source claims must not be silently rewritten as modern facts.
 7. Publisher/apparatus notice verified on PDF page 21 (printed XIX–XX): critical notes omitted at the publisher’s command to accommodate more works. Introduction updated.
 8. House front matter, formatting, PDF/DOCX build and visual checks. Do not label this review draft print-ready.
 

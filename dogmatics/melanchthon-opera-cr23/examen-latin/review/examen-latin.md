@@ -1597,13 +1597,13 @@ Chrysostom, speaking concerning the Mediator, giveth this reason why the Mediato
 
 Irenaeus speaketh thus in book 3: The Mediator of God and men ought, through his kinship with both, to bring both back into friendship and concord, and to cause God to receive man and man to be restored unto God. For how could we be sons of adoption except through the Son, and unless the Word had been made flesh and joined to our nature? He saith that there are two natures in the Mediator, because we could not be sons of adoption unless he who is Son by nature had assumed the substance of our nature.
 
-Vigilius saith thus: Such a victim was required, which should stand between God and men in such wise that it should both submit to death through that which it had of man, and conquer death by having the Godhead within itself. Again: Unless such a Mediator existed, who, coming from heavenly things, should be joined to earthly things—whence also shall he be in the midst, if he have not both? For unless thou givest such a one between God and men, who is in the midst in such wise that he is of both, that he is both God by reason of the Godhead and the same is man by reason of the human form, thou showest not how human things are reconciled to divine.
+Vigilius saith thus:[^T15-vigilius-mediator] Such a victim was required, which should stand between God and men in such wise that it should both submit to death through that which it had of man, and conquer death by having the Godhead within itself. Again: Unless such a Mediator existed, who, coming from heavenly things, should be joined to earthly things—whence also shall he be in the midst, if he have not both? For unless thou givest such a one between God and men, who is in the midst in such wise that he is of both, that he is both God by reason of the Godhead and the same is man by reason of the human form, thou showest not how human things are reconciled to divine.
 
 <!-- col.99 -->
 
 Cyril’s discussion is long in book 12 of the *Treasury*: Jesus Christ is Mediator of God and men, not only because he reconciled men unto God, but also because naturally and substantially he is both God and man in one hypostasis. Again: Christ is Mediator of God and men because in him alone God and man are joined.
 
-Ambrose: That the man Christ Jesus might be Mediator of God and men, not without the Godhead; because man was in God and God in man, that he might be Mediator from both.
+Ambrose:[^T15-ambrosiaster] That the man Christ Jesus might be Mediator of God and men, not without the Godhead; because man was in God and God in man, that he might be Mediator from both.
 
 Thus Epiphanius and Jerome also speak. Let not the mutilated saying in Lombard, distinction 19 of book 3, cited from Augustine, be preferred to these more ancient testimonies. It saith that Christ is Mediator according to the humanity, not according to the divinity. Yet in that same place contrary things are immediately cited, whence arose the idle distinction between “the middle” and “the Mediator.” They confess that Christ is in the middle according to both natures, but Mediator according to the human nature. It is manifest, however, that this saying is insufficient, because it speaketh only of the passion, not of victory, not of the perpetual intercession made before the Father, and not of the perpetual preservation of the Church.
 
@@ -1632,6 +1632,8 @@ Thanks be to God.
 <!-- col.101 -->
 
 ## Appendix II. The Words of Ambrose on the First Epistle to Timothy
+
+[Translator’s note: This extract is identified in the commentary transmitted under the name Ambrosiaster; the source’s attribution to Ambrose is preserved.][^T15-ambrosiaster]
 
 *“For there is one God, and one mediator between God and men, the man Christ Jesus.”* He signifieth that God and Christ have one will in saving men. Whence he confesseth that God the Father, because all authority is from him, is one, and that there is one Mediator of God and men, Christ Jesus. For, sent by the Father and made an arbiter, he reconciled God and men by restoring <!-- col.102 --> them to the knowledge of him. For because the Father and the Son are one, not in person but in undiffering nature, that he might be arbiter between God and men, the Son of God, having assumed flesh, was born man: that the man Christ Jesus might be Mediator of God and men, that is, not without the Godhead, because man was in God and God in man, that from both he might be Mediator and reconcile both.
 
@@ -1691,7 +1693,7 @@ The End.
 
 [^T10-sergius]: The print reads *Servius Proconsul*. “Sergius” is supplied for the proconsul named in Acts 13:7.
 
-[^T11-vigilius]: The name and designation “Vigilius the martyr, Bishop of Trent” reproduce the source’s attribution. The patristic attribution has not yet been independently checked.
+[^T11-vigilius]: The name and designation “Vigilius the martyr, Bishop of Trent” reproduce the source’s attribution. The passage is found in Vigilius of Thapsus, *Contra Eutychetem* IV.5, PL 62, cols.121D–122A; compare the [Latin text](https://la.wikisource.org/wiki/Contra_Eutychetem). The attribution in the body has not been silently changed.
 
 [^T12-psalm47]: The print reads “Psal. 47.” The quotation corresponds to Psalm 45:11 in KJV numbering, Psalm 44:12 in Latin numbering. The source reference is retained.
 
@@ -1702,3 +1704,7 @@ The End.
 [^T14-isaiah]: The printed quotation reads *Noticia servi mei iusti iustificabit multos*, “The knowledge of my righteous servant shall justify many.” This differs in construction from the KJV of Isaiah 53:11, “by his knowledge shall my righteous servant justify many”; the source’s construction is retained.
 
 [^T14-shepherd]: The source reads *Ego pono animam meam pro vobis*, “I lay down my life for you,” in its paraphrase of the Shepherd’s saying. John 10:15 in the KJV reads “I lay down my life for the sheep.”
+
+[^T15-vigilius-mediator]: These excerpts are found in Vigilius of Thapsus, *Contra Eutychetem* V.15, PL 62, cols.145B–D; compare the [Latin text](https://la.wikisource.org/wiki/Contra_Eutychetem). Melanchthon abbreviates and rearranges the passages: the sentence concerning the sacrificial victim follows the other material in the comparison text. His order and wording are retained.
+
+[^T15-ambrosiaster]: Compare Ambrosiaster, *Commentary on 1 Timothy* 2:5, [Latin text, chapter II, section 8](https://monumenta.ch/latein/text.php?tabelle=Ambrosiaster&rumpfid=Ambrosiaster%2C%20In%20Epistolas%20Beati%20Pauli%2C%2010%2C%20%20%20%202&level=&domain=&lang=0&links=1&inframe=1&hide_apparatus=&translation_links=). This identifies both the short quotation in the response concerning Stancarus and the longer extract in Appendix II. The latter stops before the comparison text’s concluding clause, “he first did this in himself”; that clause is absent from CR XXIII and has not been added to the translation.

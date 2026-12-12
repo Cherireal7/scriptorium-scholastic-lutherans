@@ -1,6 +1,6 @@
 {
   "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
-  "master_sha256": "a89205b03b5d077a521cf4fd8dfe25aff4da45640b48d5a0dc21efbcc372c2ee",
+  "master_sha256": "3d27cac6290806025438b8bc219d9ab46629fa35462c564c3f12a8b32723ffc1",
   "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
   "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
   "occurrence_count": 186,
@@ -2754,7 +2754,7 @@
     },
     {
       "column": 101,
-      "line": 1636,
+      "line": 1638,
       "quotation": "For there is one God, and one mediator between God and men, the man Christ Jesus.",
       "candidate_references": [
         {
