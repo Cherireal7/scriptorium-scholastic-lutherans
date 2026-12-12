@@ -18569,7 +18569,1013 @@ God's foundation is faith, which holds what God has promised. Our faith is the s
 
 O faith, richer than all treasures! O faith, stronger than all the body's powers![^xxiii-q4-ambvirg3]
 
-<!-- RESUME: PA245, XXIII Question IV, Ambrose next. QIV19/19 partial. -->
+### Ambrose, Book on Joseph, Chapter 8
+
+*[Marginal note: Faith is the price by which divine mysteries are purchased.]*
+
+For Christ is purchased not with money, but with grace. Your price is faith; with this divine mysteries are purchased. And that ass, unclean under the law but now clean through grace, carries this grain.[^xxiii-q4-ambjoseph8]
+
+### Ambrose, Sermon 45
+
+*[Marginal note: Faith covers sins and conquers crimes.]*
+
+But faith bestowed this great glory upon the thief. For it is faith which covers sins, which conquers crimes, which makes innocent men out of thieves. For although the guilt of offenders is great, the grace of faith is greater. For to have believed Christ is greater than to have sinned against the world; and to have hoped for pardon from the Lord is of fuller merit than to have contracted guilt from the world.[^xxiii-q4-amb45b]
+
+### Augustine, in the Manual, Chapter 22
+
+*[Marginal note: Our merits are the Lord's compassion.]*
+
+My whole hope is in the death of my Lord, for his death is my merit, my refuge, salvation, life, and resurrection. My merit is the Lord's compassion. I am not destitute of merit so long as that Lord of mercies does not fail. And if the Lord's mercies are many, I am abundant in merits; the more powerful he is to save, the more secure I am.[^xxiii-q4-augmanual22]
+
+### In the Same Place, Chapter 23
+
+*[Marginal note: One must not despair, even in the greatest sins.]*
+
+I have sinned a great sin, and I am conscious of many offenses; yet even so I do not despair, because where offenses have abounded, grace also has abounded still more. He who despairs of the forgiveness of sins denies that God is merciful. He does God a great injury who distrusts his mercy. As far as lies in him, he denies that God has love, truth, and power, in which my whole hope consists: namely, in the love of adoption, in the truth of the promise, and in the power of redemption.[^xxiii-q4-augmanual23]
+
+### Augustine, On Ecclesiastical Dogmas, Chapter 28
+
+*[Marginal note: Grace is given for justification and for assistance.]*
+
+Whoever says that God's grace, by which we are justified through Jesus Christ the Lord, avails only for the forgiveness of sins already committed, and not also for the assistance of grace so that they may not be committed, let him be anathema.[^xxiii-q4-augdogm28]
+
+### Augustine, Psalm 88
+
+*[Marginal note: Let believers in Christ be secure concerning his promises, believe past things, acknowledge present things, and hope for future things.]*
+
+Therefore, secure concerning his promises, let us believe past things, acknowledge present things, and hope for future things. Let the enemy not turn us aside from the way, so that he who gathers us like his chicks may cherish us beneath his wings; and let us not wander from his wings, lest the hawk of the air snatch away the chicks while they are still unfledged. For a Christian ought not to hope in himself. If he wishes to be strong, let him be nourished by maternal warmth. For he is that hen gathering her chicks, concerning which he reproaches that unbelieving city Jerusalem: How often I wished to gather your children, as a hen gathers her chicks beneath her wings, and you would not.[^xxiii-q4-aug88]
+
+### Augustine, Psalm 130
+
+*[Marginal note: Why Christ showed his mercy in Paul, the greatest sinner, is demonstrated by a comparison.]*
+
+The Apostle Paul, although he was made a preacher from a persecutor, obtained more abundant grace in all apostolic labor than the other Apostles, so that God might show more clearly that what he gives is his own, not man's. Just as physicians are accustomed to show the power of their art in hopeless cases, so also our Lord Jesus Christ, our physician and Savior, showed the greatness of his art in a hopeless case who had been a persecutor of the Church: that he might make him not only a Christian but also an Apostle, and not merely an Apostle, but one who, as he himself says, labored more than all the others.[^xxiii-q4-aug130]
+
+### Augustine, To Simplicianus, Book I, Question 2
+
+*[Marginal note: Men's hearts are moved to believe in various different ways.]*
+
+For we see that different people are moved differently to believe when the same things are demonstrated or signified. Thus, for example, Simeon believed in our Lord Jesus Christ while he was still a tiny infant, recognizing him through the Spirit's revelation. Nathanael, upon one saying which he heard from him—Before Philip called you, when you were beneath the fig tree, I saw you—answered: Rabbi, you are the Son of God; you are the king of Israel. Because Peter confessed this so much later, he merited hearing that he was blessed and that the keys of the kingdom of heaven would be given him.
+
+When the miracle was performed in Cana of Galilee, which John the Evangelist records as the beginning of the signs, and water was turned into wine, his disciples believed in him. By speaking he instructed many in faith; many had not believed even when the dead were raised. Terrified by his cross and death, even the disciples wavered; and yet the thief then believed, although he saw him not as superior in works, but as his equal in the suffering of the cross. One also of the number of the disciples, after his resurrection, believed not so much because of his living limbs as because of his recent scars. Many of the number of those by whom he was crucified, who had despised him when they saw him working miracles, believed when the disciples preached him and did such things in his name.
+
+Since, therefore, one is moved to faith in this way and another in that, and the same thing often moves when spoken in one way but does not move when spoken in another, who would dare to say that a manner of calling was lacking by which even Esau would apply his mind and join his will to that faith in which Jacob was justified?[^xxiii-q4-augsimp12]
+
+### Augustine, Book of Meditations, Chapter 14
+
+*[Marginal note: Every occasion for despair is removed by God's ineffable mercy shown in Christ.]*
+
+I certainly could have despaired because of my excessive sins and my infinite acts of negligence, had not your Word, O God, become flesh and dwelt among us. But now I do not dare to despair, because when we were enemies we were reconciled through the death of your Son; how much more, being reconciled, have we been saved through him?
+
+For all my hope and the certainty of my whole confidence are in his precious blood, which was poured out for us and for our salvation. In it I breathe again, and trusting in it, I desire to come to you, not having my own righteousness, but that which is from your Son, our Lord JESUS Christ. Therefore we give thanks to you, most merciful and most kind lover of mankind, O God, who through Jesus Christ your Son, our Lord, powerfully made us when we did not exist; and when we had been lost through our own fault, wonderfully delivered and recovered us.[^xxiii-q4-augmed14]
+
+### Cyril, On John, Book I, Chapter 14
+
+*[Marginal note: Through faith we partake of the divine nature and are made children of God.]*
+
+By partaking of Christ through faith we partake of the divine nature, and are made children of God, and are gods, not only because through grace we soar to supernatural glory, but also because we possess God dwelling within us, as it is written: He will also give life to your mortal bodies because of his Spirit dwelling in you.[^xxiii-q4-cyr114]
+
+### In the Same Place, Book III, Chapter 15
+
+*[Marginal note: Faith most easily apprehends God's difficult works.]*
+
+And when God is said to have done something, or to be about to do it, let us believe with simple faith, with all rash concern far removed, that it is easy for God; and let us not measure divine powers by our own weakness.[^xxiii-q4-cyr315]
+
+### In the Same Place
+
+*[Marginal note: We apprehend supernatural things not from certain principles, but by faith alone.]*
+
+For we can comprehend nothing of supernatural things with greater certainty, but we believe, possessing no principles from which we may infer them. Therefore these things are comprehended by believing, not by inquiring; and just as the one who believes is praised, so the one who doubts is not free from blame, as the Savior himself testifies, saying: He who believes in the Son is not judged; but he who does not believe has already been judged.[^xxiii-q4-cyrsupernatural]
+
+### In the Same Place, Book V, Chapter 14
+
+*[Marginal note: That mercy is most fittingly compared to oil.]*
+
+For God's mercy is often expressed in Scripture by the name of oil, because the nature of the former corresponds to the condition of the latter. For oil is borne above other liquids and floats on top. Thus mercy rises above all God's works and shines forth toward men more than the others. For mercy exalts itself above judgment, and his compassions are over all his works. Moreover, oil mitigates the pains of wounds and heals swellings and sores; but God's mercy treats the wounds of our soul and drives away every sickness of sin, as the prophet says: Who is propitious to all your iniquities, who heals all your infirmities, who fills your desire with good things, who crowns you with mercy and compassions.[^xxiii-q4-cyr514]
+
+### In the Same Place, Book VII, Chapter 18
+
+*[Marginal note: Whoever believes in Christ, although he dies in the flesh, nevertheless lives in the soul.]*
+
+For whoever believes in Christ and lives according to faith, even if he dies in the flesh, paying the universal debt of all men, nevertheless lives in the soul by cleaving to Christ, because he is the soul's life.[^xxiii-q4-cyr718]
+
+### Cyril, On the Trinity, Book V
+
+*[Marginal note: Faith makes us God's intimates.]*
+
+Therefore, justified through faith, we have peace with God through Christ our Lord. For faith makes us intimates of God the Father and through the Son places us near him. It justifies us according to the true and sincere word.[^xxiii-q4-cyrtr5]
+
+### Bernard, Sermon 3 on the Circumcision
+
+*[Marginal note: How great a confidence in Christ must be conceived from his being God and man.]*
+
+Therefore, beloved, let us love Christ as true man and our brother; let us honor him as God's Son; let us adore him as God. Let us believe in him securely; let us securely entrust ourselves to him, brothers, who lacks neither the power to save us, since he is true God and God's Son, nor good will, since he is true man and the Son of Man, like one of us. For how will he be inexorable toward us, for whose sake he became like us, capable of suffering?[^xxiii-q4-berncirc3]
+
+### Bernard, Sermon 4 on Prayer
+
+*[Marginal note: God's lovingkindness is greater than our sins.]*
+
+But if my iniquity is great, your lovingkindness, Lord, is much greater. Therefore, when my soul has been troubled within me, I have remembered the multitude of your mercy, and in it I breathe again.[^xxiii-q4-bernpray4]
+
+### Bernard, Sermon 2 on the Three Magi
+
+*[Marginal note: Faith has the eyes of Lynceus.]*
+
+Therefore I ask you, look and see how discerning faith is; consider more diligently what eyes of Lynceus it has. It recognizes God's Son nursing; it recognizes him hanging upon the wood; it recognizes him dying. For the thief on the gibbet and the Magi in the stable recognize him: the former fastened with nails, the latter wrapped in cloths. The centurion recognized life in death; the Magi recognized God's power in the weakness of a tender body. The former recognized the supreme Spirit in the expiring breath; the latter recognized God's Word in infancy. Whatever the former confess in words, the latter confess in gifts. The thief declares him king; the centurion declares him both God's Son and man.[^xxiii-q4-bernmagi2]
+
+### Bernard, Sermon 1 on the Octave of Easter
+
+*[Marginal note: Faith accomplishes and obtains all things.]*
+
+For by faith we are adopted as God's children. In us the world, which lies in the evil one, hates and persecutes faith; by faith it is also conquered, as it is written: The saints through faith conquered kingdoms. Why should victory not be attributed to faith, to which life also belongs? The righteous, he says, lives by faith. Therefore, whenever you resist temptation, whenever you conquer the evil one, do not attribute it to your own powers; do not boast in yourself, but rather in the Lord. For when would that armed strong man have yielded to your weakness?[^xxiii-q4-berneaster1]
+
+### Bernard, Sermon 3 on the Seven Mercies
+
+*[Marginal note: Examples of God's grace exceeding the greatness of sin.]*
+
+God acts liberally and forgives fully, so that, to give confidence to sinners—but penitent sinners—where offense has abounded, grace also is accustomed to abound still more. Paul, the teacher of the Gentiles, is witness, who with divine grace labored more than all. Matthew is witness, chosen from the tax booth as an Apostle, to whom it was also granted to be the first writer of the New Testament. Peter is witness, to whom, after his threefold denial, the pastoral care of the whole Church was entrusted. Finally, that most notorious sinful woman is also witness, etc.[^xxiii-q4-bernmercies3]
+
+### Bernard, Sermon 62
+
+*[Marginal note: The efficacy of meditation on Christ's wounds.]*
+
+For what is so effective for healing the wounds of conscience, and also for cleansing the mind's sight, as diligent meditation on Christ's wounds?[^xxiii-q4-bern62]
+
+### Bernard, Sermon 20 on the Song of Songs
+
+*[Marginal note: The security of faith in Christ.]*
+
+To him I securely entrust myself, who wills, knows how, and is able to save me. Whom he has sought, him he has also called through his grace. Will he cast out the one who comes? Indeed, I fear neither any force nor any fraud which could tear me from his hand, who both conquered death, which conquers all things, and outwitted the serpent, the deceiver of the whole world, by an altogether holier art: wiser than the latter and more powerful than the former.[^xxiii-q4-bern20]
+
+### Bernard, Sermon 61 on the Song of Songs
+
+*[Marginal note: The saints' rest is in Christ's wounds alone.]*
+
+And truly, where is there safe and firm security and rest for the weak except in the Savior's wounds? I dwell there the more securely, the more powerful he is to save. The world rages, the body presses, the devil lies in wait; I do not fall, for I am founded upon the firm rock. I have sinned a great sin; conscience is troubled, but will not be thrown into confusion, because I shall remember the Lord's wounds: for he was wounded for our iniquities. What is so deadly that it cannot be saved by Christ's death? Therefore, if so powerful and effective a medicine comes to mind, I can no longer be terrified by any malignancy of disease.[^xxiii-q4-bern61rest]
+
+### In the Same Place
+
+*[Marginal note: What we lack must be sought from Christ's wounds.]*
+
+But I confidently take for myself from the Lord's inward parts what I lack from myself, because they overflow with mercy, and openings are not lacking through which it may flow forth. They pierced his hands and feet and bored through his side with a lance; and through these clefts I may suck honey from the rock and oil from the hardest stone—that is, taste and see that the Lord is sweet.[^xxiii-q4-bern61wounds]
+
+### Fulgentius, Book I to Monimus
+
+*[Marginal note: Grace exceeds every merit.]*
+
+But this itself also is rightly called grace, because God not only repays his own gifts with his own gifts, but because even there the grace of divine recompense so abounds that it incomparably and ineffably exceeds every merit of human will and action, however good and given by God.[^xxiii-q4-fulgmerit]
+
+### In the Same Place
+
+*[Marginal note: Recompense is grace in this life and in the other.]*
+
+He says that this grace remains grace not only in the justification of the present life, but also in the recompense of the age to come; and he declares that it abounds in kindness toward us—that is, beyond all the good merits of any man—saying: That in the surpassing ages he might show the abundant riches of his grace in kindness toward us in Christ Jesus.[^xxiii-q4-fulgreward]
+
+## Question V
+
+### Can true faith and an evil conscience coexist in those in whom there is no newness of life, but dreadful complacency and license to do anything whatever?
+
+**Answer.**
+
+### Origen, On Romans, Book IV, Chapter 4
+
+*[Marginal note: The sign of true faith is not to sin; for faith has no share with unbelief.]*
+
+But do not suppose that if someone has such faith that, justified by it, he has glory before God, he can at the same time also have unrighteousness together with it. For faith has no share together with unbelief, nor righteousness any communion with iniquity, just as light cannot have fellowship with darkness. For if he who believes that Jesus is the Christ is born of God, and he who is born of God does not sin, it is evident that he who believes Jesus Christ does not sin. But if he sins, it is certain that he has not believed. Therefore the sign of true faith is where sin is not committed, just as, conversely, where sin is committed there is a sign of unbelief.[^xxiii-q5-orig44a]
+
+### In the Same Place
+
+*[Marginal note: He who truly believes performs the work of faith and righteousness.]*
+
+For it is certain that he who truly believes performs the work of faith and righteousness and of all goodness, and becomes capable of both kinds of glory: both that which is hidden before God, and also that which is open and is not before God alone.[^xxiii-q5-orig44b]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: The righteous are clothed with that righteousness by which one lives through faith.]*
+
+Therefore in this conflict we are clothed with that righteousness by which we live here through faith, and in a certain manner are armored with it. We also take up judgment, which we perform even against ourselves on our own behalf, when we condemn our sins by accusing them.
+
+Then in this life, in which we live through faith, our heart will not reprove us if that same faith, in which one believes with the heart unto righteousness, does not neglect to reprove our heart.[^xxiii-q5-augperfect]
+
+### Origen, On Romans, Book IV, Chapter 4
+
+*[Marginal note: God's righteousness cannot be reckoned to one who has any unrighteousness in himself.]*
+
+For it is not possible that righteousness should be reckoned to one who has any unrighteousness in himself, even if he believes in him who raised the Lord Jesus from the dead. For unrighteousness can have nothing in common with righteousness, just as light cannot with darkness, nor life with death. Thus also, to those who indeed believe Christ but do not put off the old man with his unrighteous deeds, faith cannot be reckoned for righteousness.
+
+In a similar manner we may say: Just as righteousness cannot be reckoned to the unrighteous, so neither can chastity be reckoned to the unchaste, nor equity to the unjust, nor liberality to the avaricious, nor godliness to the ungodly, so long as he does not cast off the old garments of vices and clothe himself with the new man, who has been created according to God and is renewed in the knowledge of God, after the image of him who created him.[^xxiii-q5-orig44c]
+
+### In the Same Place
+
+*[Marginal note: Those who again have fellowship with sin regard Christ's death as nothing.]*
+
+“Who was delivered up for our sins and rose again for our justification”: to show that we also ought to abhor and cast away those things for which Christ was delivered up. For if we believe that he was delivered up for our sins, how is every sin, for which our Redeemer is recorded as having been delivered to death, not regarded as alien and hostile to us? For if any fellowship or friendship with sin is again formed by us, we show that we regard Christ Jesus' death as nothing, embracing and following those things which he fought against and conquered.[^xxiii-q5-orig44d]
+
+### In the Same Place
+
+*[Marginal note: Christ has not yet risen for those who have not yet put off the old man.]*
+
+For if we have risen to Christ, who is righteousness, and walk in newness of life and live according to righteousness, Christ has risen for us for our justification. But if we have not yet put off the old man with his deeds, but live in unrighteousness, I dare to say that Christ has not yet risen for us for justification, nor has he been delivered up for our sins. For if I believe this, how do I love that for which he endured death? If I believe that he rose for my justification, how does unrighteousness please me? Therefore Christ justifies only those who have undertaken a new life after the example of his resurrection and cast away the old garments of unrighteousness and iniquity as the cause of death.[^xxiii-q5-orig44e]
+
+### Augustine, Book on the Christian Life, Chapter 6
+
+*[Marginal note: No one ought to be called a Christian unless a Christian's deeds appear in him.]*
+
+Who is so mad and senseless as to profess himself a soldier when he does not know how to bear arms? For no one obtains any name whatever without a cause. To be called a shoemaker, one must make shoes. Skill in a craft makes someone be called a craftsman or artisan. To be named a merchant, one sells at a higher price what one bought more cheaply. From human examples we recognize that no name is without action, but every name comes from action. How, then, are you called a Christian, in whom a Christian's deeds do not appear? “Christian” is a name of righteousness, goodness, integrity, patience, chastity, prudence, humility, humanity, innocence, and godliness; and how do you defend it for yourself and claim it as yours, when not even a few of so many things exist in you? He is a Christian who is so not in name only, but in deed, who in all things imitates and follows Christ.[^xxiii-q5-auglife6]
+
+### In the Same Place, Chapter 13
+
+*[Marginal note: How great is the folly of those who boast of faith while neglecting all works.]*
+
+But I have known others whom the dark mist and ignorance of folly and imprudence so misleads and deceives that they suppose the faith which they pretend to have will profit them before God without works of righteousness. Deceived by this kind of error, they commit unspeakable crimes without fear, believing God to be an avenger not of crimes, but only of faithlessness.[^xxiii-q5-auglife13]
+
+### Bernard, Sermon 24 on the Song of Songs
+
+*[Marginal note: Let him who believes in Christ also do Christ's works, so that love may enliven faith and action may prove it.]*
+
+Are you upright, even when you stretch out your hand to God, whose heart envy and hatred of a brother drag toward the earth? How is he upright whose faith is dead, whose work is death, whose devotion is none, whose bitterness is great? There was indeed faith in the one making the offering, but no love in the faith: an upright offering, but a cruel division. The death of faith is the separation of love. You believe in Christ: do Christ's works, so that your faith may live. Let love enliven your faith; let action prove it. Let earthly work not bend down one whom faith raises to heavenly things. You who say that you abide in Christ ought also to walk as he walked. But if you seek your own glory, envy the prosperous, slander the absent, or repay one who injures you, Christ did not do this. You confess that you know God, but deny him by your deeds. Clearly not rightly, but impiously, you have given your tongue to Christ and your soul to the devil.[^xxiii-q5-bern24]
+
+# XXIV. The Lord's Supper
+
+## Outline
+
+**I.** That with firm faith, the eyes of reason closed, according to the sound of the words, the true, real, and substantial presence of Christ in the form of bread and wine must be maintained against all who are made dizzy by a mad Sacramentarian spirit.
+
+**II.** That, according to Christ's institution, administration of both kinds has always remained inviolable in the Church.
+
+**III.** With what rites and ceremonies the Lord's Supper was celebrated among the ancients.
+
+**IV.** That Christ whole and entire is received by the faithful under each kind.
+
+**V.** How those who are about to commune ought to prepare themselves, so that they may worthily receive Christ's body.
+
+**VI.** How great are the use, power, and efficacy of receiving Christ's body and blood.
+
+**VII.** How often one should commune.
+
+**VIII.** Whether the dignity of the Lord's Supper depends upon the worthiness or unworthiness of the one administering it.
+
+**IX.** Who ought to be kept from the sacred synaxis.[^xxiv-outline]
+
+## Scriptural Testimonies: The Lord's Supper
+
+**Matthew 26.** While they were eating, Jesus took bread, etc.
+
+**1 Corinthians 10.** The cup of blessing which we bless, is it not the communion of Christ's blood? The bread which we break, is it not the communion of Christ's body?
+
+**1 Corinthians 11.** For I received from the Lord what I also delivered to you, etc.[^xxiv-scripture]
+
+## Question I
+
+### Must the true, real, and substantial substance of Christ in the form of bread and wine be maintained with firm faith, the eyes of reason closed, according to the sound of the words, against all who are made dizzy by a mad Sacramentarian spirit?
+
+**Answer.**[^xxiv-q1-heading]
+
+### Irenaeus, Book V against Valentinus
+
+*[Marginal note: The Eucharist becomes Christ's body and blood when the word is added.]*
+
+When, therefore, both the mixed cup and the prepared bread receive God's word, the Eucharist of Christ's blood and body comes to be, from which the substance of our flesh is increased and constituted.[^xxiv-q1-iren5]
+
+### Origen, Homily 35 on Matthew
+
+*[Marginal note: The bread is the word, the nourishment of souls. The drink is the word which inebriates hearts.]*
+
+That bread which God the Word declares to be his body is the word that nourishes souls: a Word proceeding from the Word, and bread from the heavenly bread. And that drink which God the Word declares to be his blood is the Word giving drink and splendidly inebriating the hearts of those who drink.[^xxiv-q1-orig35]
+
+### Hilary
+
+*[Marginal note: No room for doubt is left concerning the reality of Christ's body and blood in the sacrament.]*
+
+Therefore no room for doubt is left concerning the reality of Christ's flesh and blood, for now, by the Lord's own declaration and our faith, it is truly flesh and truly blood. This, therefore, is the cause of our life: that we have Christ abiding through the flesh in us who are fleshly, since through it we shall live in that manner in which he lives through the Father.[^xxiv-q1-hilary]
+
+### Chrysostom, On 1 Corinthians 10
+
+*[Marginal note: What kind of body Christ gives us in the Supper.]*
+
+For he did not simply deliver his body, but when the former nature of flesh, formed from earth and made mortal by sin, had been deserted by life, he introduced another lump and leaven, so to speak—that is, his own flesh, the same indeed by nature, but free from sin and full of life—which he imparted to all, so that they might become partakers; and, nourished by it and casting away the former, which was dead, through this table they might be mingled with the living and immortal flesh.[^xxiv-q1-chryscor10]
+
+### Chrysostom
+
+*[Marginal note: Christ's true presence under bread and wine.]*
+
+The words are pronounced by the priest's mouth, and they are consecrated by God's power and grace; by this word which he says—“This is my body”—the things set forth are consecrated. And just as that utterance which says, “Increase and multiply and fill the earth,” was indeed spoken once, but at every time experiences its effect, with nature working toward generation, so also this utterance was indeed spoken once, but throughout all the Church's tables, even to this day and until his coming, it gives firmness to the sacrifice.[^xxiv-q1-chryswords]
+
+### Chrysostom
+
+*[Marginal note: In the Old Testament, the blood of sheep; in the New, the Lord's blood.]*
+
+This belongs to the proclamation of the new law. For the Old Testament promised what the New contains. For just as the Old Testament had the blood of calves and sheep, so the New has the Lord's blood.[^xxiv-q1-chrysnew]
+
+### Chrysostom, To the People of Antioch, Homily 60
+
+*[Marginal note: God's word is infallible; therefore faith must be placed in it in all things.]*
+
+Therefore let us obey God in all things and not contradict him, even if what is said seems contrary to our thoughts and eyes; but let his word be held worthier than both thought and sight. Let us act thus also in the mysteries, looking not only at the things set before our eyes, but holding fast to his words. For his word is infallible, whereas our sense is easily deceived: the former never fails, but the latter very often errs.
+
+Since, therefore, the word says, “This is my body,” let us both obey and believe, and behold it with the eyes of the understanding. For Christ handed down to us nothing perceptible by sense, but things indeed perceptible by sense, yet all intelligible.[^xxiv-q1-chrysant60]
+
+### Chrysostom, On Matthew, Chapter 26, Homily 83
+
+*[Marginal note: Faith must be placed in the words, “This is my body,” without any ambiguity.]*
+
+Therefore let us yield to God everywhere and not resist him, even if what he says seems absurd to our sense and thought. Let his [word], I beseech you, surpass both our sense and reason; let us do this in all things and especially in the mysteries, looking not merely at those things which lie before us, but also holding his words. For we cannot be deceived by his words, whereas our sense is most easily deceived: the former cannot be false; the latter is deceived repeatedly and very often. Since, therefore, he said, “This is my body,” let us be held by no ambiguity, but believe, and perceive it with the eyes of the understanding.[^xxiv-q1-chrysmatt83]
+
+### Jerome
+
+*[Marginal note: Christ whole under each kind.]*
+
+Let each receive Christ the Lord, and he is whole in each portion, nor is he diminished through each individual, but presents himself entire to each.[^xxiv-q1-jerwhole]
+
+### Ambrose
+
+*[Marginal note: Christ's true presence in the bread.]*
+
+By this bread which we receive, I certainly understand him who was formed by the hand of the Holy Spirit in the Virgin's womb and baked by the fire of the Passion on the altar of the cross.[^xxiv-q1-ambbread]
+
+### Ambrose, in the Book on Those Initiated into the Sacred Mysteries, Chapter 9
+
+*[Marginal note: Christ's presence in the sacrament according to both natures.]*
+
+But why do we use arguments? Let us use his own examples and establish the truth of the mystery of the incarnation. Did the customary course of nature precede when the Lord Jesus was born of Mary? If we seek the order, a woman joined to a man was accustomed to give birth. Therefore it is evident that the Virgin gave birth beyond nature's order, from this: that the body which we consecrate is from the Virgin. Why do you seek nature's order here in Christ's body, when the Lord Jesus himself was born of the Virgin beyond nature? Certainly it is Christ's true flesh which was crucified, which was buried; therefore it is truly the sacrament of that flesh. The Lord himself cries: This is my body. Before the consecration of the heavenly words, another kind is named; after the consecration, Christ's body is signified.[^xxiv-q1-ambinit9a]
+
+### Ambrose, On the Sacraments, Book IV, Chapter 4
+
+*[Marginal note: Christ's body in the bread.]*
+
+This bread is bread before the words of the sacraments. When consecration has been added, from the bread comes Christ's flesh.[^xxiv-q1-ambsac44a]
+
+### In the Same Place
+
+*[Marginal note: Christ's body in the bread after consecration.]*
+
+Therefore, to answer you, it was not Christ's body before consecration, but after consecration I tell you that it is now Christ's body.[^xxiv-q1-ambsac44b]
+
+### In the Same Place
+
+*[Marginal note: Christ's word, not the priest's, effects the sacrament.]*
+
+Therefore let us establish this: how that which is bread can be Christ's body—by consecration. With what words, then, and whose utterances is the consecration performed? The Lord Jesus'. For all the remaining things which are said offer praise to God; through prayer petition is made for the people, for kings, for others. When the point is reached at which the venerable sacrament is effected, the priest then uses not his own utterances, but Christ's utterances. Therefore Christ's word effects this sacrament. What word of Christ? Certainly that by which all things were made. The Lord commanded, and heaven was made. The Lord commanded, and earth was made. The Lord commanded, and the seas were made. The Lord commanded, and every creature was brought forth. Do you see, therefore, how operative Christ's word is?[^xxiv-q1-ambsac44c]
+
+### In the Same Place, Book VI, Chapter 1
+
+*[Marginal note: One who receives the bread partakes in this nourishment of the divine substance of God's Son.]*
+
+“I am,” he says, “the living bread which came down from heaven.” But flesh did not come down from heaven; that is, he assumed flesh on earth from the Virgin. How, then, did bread come down from heaven, and living bread? Because our same Lord Jesus Christ is a participant in both divinity and body. And you, because you receive the bread, partake in that nourishment of his divine substance.[^xxiv-q1-ambsac61]
+
+### Ambrose, Book on Those Initiated into the Sacred Mysteries, Chapter 9
+
+*[Marginal note: In the sacrament, spiritual food.]*
+
+Christ is in that sacrament, because it is Christ's body. Therefore it is not bodily food, but spiritual.[^xxiv-q1-ambinit9b]
+
+### Augustine
+
+*[Marginal note: Christ's flesh and blood in bread and wine.]*
+
+It is his flesh which we receive, wrought under the form of bread in the sacred rite; and it is his blood which we drink under the appearance and taste of wine.[^xxiv-q1-augflesh]
+
+### Augustine
+
+*[Marginal note: Christ's body invisibly in the bread.]*
+
+Indeed the very body which was seen is eaten, and yet not that very body: that very body invisibly, not that very body visibly.[^xxiv-q1-augvisible]
+
+### Augustine, Book of Prosper's Sentences
+
+*[Marginal note: The sacrament consists of two things.]*
+
+This is what we say, what we strive in every way to prove: that the Church's sacrifice is effected by two things and consists of two things—the visible appearance of the elements and the invisible flesh and blood of our Lord Jesus Christ; the sacrament and the reality of the sacrament, that is, Christ's body—just as Christ's person consists of and is constituted from God and man.[^xxiv-q1-augprosper]
+
+### Bernard, Epistle 77
+
+*[Marginal note: The sacrament must be received by faith.]*
+
+The sacrament of God Most High must be received, not scrutinized; revered, not judged; allotted by faith, not innate; sanctioned by tradition, not invented by reason.[^xxiv-q1-bern77]
+
+### Gregory
+
+*[Marginal note: True flesh and blood in the sacrament.]*
+
+For his body is received; his flesh is distributed to the peoples for salvation; his blood is poured no longer into the hands of unbelievers, but into the mouths of the faithful.[^xxiv-q1-gregbody]
+
+### Gregory, Dialogue IV
+
+*[Marginal note: How the ungodly receive Christ's body.]*
+
+In sinners and those who receive unworthily there are indeed Christ's true flesh and true blood, but in essence, not in saving efficacy.[^xxiv-q1-gregdial4]
+
+### Cyril
+
+*[Marginal note: The words of the Supper must be received in faith, without doubt.]*
+
+Nor should you doubt whether this is true, when he plainly says: This is my body. Rather, receive the Savior's words in faith. For since he is truth, he does not lie.[^xxiv-q1-cyrwords]
+
+### Cyril, On John, Book IV, Chapter 16
+
+*[Marginal note: In the Supper we receive God's Son himself.]*
+
+For it is not simply the blood of a man, but of him who, united with the life that is such by nature, has been made life. Therefore we are Christ's body and members, because through this blessing of the mystery we receive God's Son himself.[^xxiv-q1-cyr416]
+
+### Theophylact
+
+*[Marginal note: Christ's true flesh in the bread.]*
+
+Observe that the bread which we receive in the mysteries does not merely bear a figure of Christ's flesh, but is itself Christ's true flesh.[^xxiv-q1-theoph]
+
+### Lyra
+
+*[Marginal note: The difference of Christ's presence in baptism and in the Supper.]*
+
+Christ is in the sacrament of baptism only according to power, but in the sacrament of the Eucharist he is according to substance.[^xxiv-q1-lyra]
+
+### Bede
+
+*[Marginal note: In the New Testament Christ substituted his flesh for the flesh of the lamb.]*
+
+When the solemnities of the old Passover were finished, he passed to the new, which he desired the Church to celebrate in memory of his redemption, substituting for the lamb's flesh and blood the sacrament of his own flesh and blood in the figure of bread and wine, having been made a priest forever according to the order of Melchizedek.[^xxiv-q1-bede]
+
+### Cyril, Volume IV, Epistle 10
+
+*[Marginal note: How we eat the Son of Man's flesh in the Supper.]*
+
+But it is necessary that we add this also: While we proclaim the death according to the flesh and the resurrection from the dead of God's only-begotten Son, that is, JESUS CHRIST, and confess his ascension into heaven, we perform the bloodless worship in the churches; and thus we approach the mystical blessings and are sanctified, having become partakers of the holy flesh and precious blood of Jesus Christ, the Savior of us all. Nor do we receive it as common flesh—far be it!—nor as the flesh of a sanctified man joined to the Word according to a unity of dignity, as though he had obtained a divine indwelling, but as truly life-giving and belonging to the Word himself.[^xxiv-q1-cyrep10]
+
+## Question II
+
+### Has the administration of both kinds always remained inviolable in the Church according to Christ's institution?
+
+**Answer.**
+
+### Tertullian, Book on the Soldier's Crown
+
+*[Marginal note: The administration of the sacrament of the Eucharist in Tertullian's time.]*
+
+The sacrament of the Eucharist, commanded by the Lord both at mealtime and to all, we receive even in assemblies before dawn, and from the hands of none other than those who preside. We suffer anxiously if anything even of our cup or bread is knocked to the ground.[^xxiv-q2-tertcrown]
+
+### In the Annotations on Tertullian's Book on the Soldier's Crown
+
+*[Marginal note: Formerly even infants were admitted to communion.]*
+
+For thus it is read there: If the bishop is present, one ought to be confirmed immediately, and afterward to commune. If the bishop is not present, before the infant is suckled or has tasted anything, let the priest communicate him with the Lord's body and blood, even before Mass, if necessity presses.[^xxiv-q2-tertannot]
+
+### Hilary
+
+*[Marginal note: Under both kinds, not two sacraments, but one.]*
+
+Nor should they be called two sacraments, but one, because the same thing is received under each kind.[^xxiv-q2-hilone]
+
+### The Same
+
+*[Marginal note: The use of both kinds.]*
+
+If the sins are not so great that one is excommunicated, he ought not to separate himself from the medicine of the Lord's body and blood.[^xxiv-q2-hilmedicine]
+
+### Cyprian, Book II of Epistles, Epistle 3
+
+*[Marginal note: Both kinds must be retained in the churches.]*
+
+But if the Lord commands, and this same thing is confirmed and handed down by his Apostles, that whenever we drink in remembrance of the Lord we should do what the Lord also did, we are found not to observe what has been commanded unless we too do the same things which the Lord did and, mixing the cup in like manner, do not depart from divine instruction.[^xxiv-q2-cyp23a]
+
+### In the Same Place
+
+*[Marginal note: The use of both kinds.]*
+
+For how do we teach them or urge them to shed their own blood in confession, if we deny Christ's blood to those who are about to fight? Or how do we make them fit for the cup of martyrdom if we do not first admit them to drink in the Church, by the right of communion, the Lord's cup?[^xxiv-q2-cyp23b]
+
+### In the Same Place
+
+*[Marginal note: Christ's institution in the sacrament must not be changed.]*
+
+Certain bishops, ignorantly or in simplicity, in sanctifying the Lord's cup and administering it to the people, do not do what Jesus Christ, our Lord and God, the author and teacher of this sacrifice, did and taught. But know that we have been admonished that in offering the cup the Lord's tradition be observed, and that nothing else be done by us than what the Lord first did for us: that the cup which is offered in his remembrance be offered mixed with wine.[^xxiv-q2-cyp23c]
+
+### In the Same Place
+
+*[Marginal note: The institution of the Supper must not be changed.]*
+
+Whoever breaks one of these least commandments and thus teaches men will be called least in the kingdom of heaven. But if it is not permitted to break even the least of the Lord's commandments, how much more is it unlawful to violate things so great, so weighty, so pertaining to the very sacrament of the Lord's Passion and our redemption, or by human tradition to change them into something other than what has been divinely instituted?[^xxiv-q2-cyp23d]
+
+### In the Same Place
+
+*[Marginal note: Both kinds.]*
+
+But how can we shed blood for Christ, we who blush to drink Christ's blood?[^xxiv-q2-cyp23e]
+
+### In the Same Place
+
+*[Marginal note: In the sacrifice which is Christ, Christ alone must be followed.]*
+
+For if in the sacrifice which is Christ none but Christ must be followed, certainly we ought to obey and do what Christ did and what he commanded to be done, since he himself says in his Gospel: If you do what I shall command you, I no longer call you servants, but friends. And that Christ alone ought to be heard, the Father also bears witness from heaven, saying: This is my beloved Son, in whom I am well pleased; hear him. Therefore, if Christ alone is to be heard, we ought to attend not to what someone before us thought ought to be done, but to what Christ, who is before all, first did. For we ought to follow not man's custom, but God's truth, since God speaks through Isaiah the prophet and says: In vain do they worship me, teaching the commandments and doctrines of men.[^xxiv-q2-cyp23f]
+
+### In the Same Place
+
+*[Marginal note: Let us also do what the Lord is known to have done in the Supper.]*
+
+Whenever you eat this bread and drink this cup, you will proclaim the Lord's death until he comes. Therefore, whenever we offer the cup in remembrance of the Lord and his Passion, let us do what the Lord is known to have done. And therefore, dearest brother, if any of our predecessors, either ignorantly or in simplicity, did not observe and maintain what the Lord taught us to do by his example and instruction, pardon may be granted to his simplicity by the Lord's indulgence. But forgiveness cannot be granted to us, who have now been admonished and instructed by the Lord to offer the Lord's cup mixed with wine, according to what the Lord offered.[^xxiv-q2-cyp23g]
+
+### Cyprian, Book I of Epistles, Epistle 2
+
+*[Marginal note: The use of both kinds.]*
+
+And communion must be given by us not to the dying, but to the living, so that we may not leave unarmed and naked those whom we stir up and exhort to battle, but fortify them with the protection of Christ's blood and body. And since the Eucharist is made for this purpose, that it may be a protection to those who receive it, let us arm those whom we wish to be safe against the adversary with the defense of being filled with the Lord.[^xxiv-q2-cyp12]
+
+### Cyprian, Sermon on the Lord's Supper
+
+*[Marginal note: Both kinds.]*
+
+But from the time when the Lord said, “Do this in remembrance of me; this is my flesh, and this is my blood,” whenever it has been performed with these words and this faith, that substantial bread and the cup consecrated by the solemn blessing avail for the life and salvation of the whole man, being at once a medicine and a whole burnt offering for healing infirmities and cleansing iniquities.[^xxiv-q2-cypserm]
+
+### Epiphanius, Against Heresies, Book II, Tome I, Heresy 55
+
+*[Marginal note: Melchizedek's offering of bread and wine is a figure of the Lord's Supper.]*
+
+For when Abraham was eighty-eight years old, or about ninety, then Melchizedek came to meet him and set bread and wine before him, prefiguring the mysteries' enigmas and exemplars, since our Lord says: I am the living bread; and an exemplar of his blood, which flowed from his pierced side for the cleansing of the defiled and the sprinkling and salvation of our souls.[^xxiv-q2-epiph55]
+
+### Jerome
+
+*[Marginal note: Both kinds administered to all.]*
+
+Priests who serve the Eucharist and distribute his blood to the peoples act impiously against Christ's law, thinking that the words of the one praying, not his life, effect the Eucharist.[^xxiv-q2-jerpriests]
+
+### Augustine
+
+*[Marginal note: Both kinds given to the people.]*
+
+While the host is broken, while the blood is poured from the cup into the mouths of the faithful, what else is signified but the immolation of the Lord's body on the cross and the pouring of his blood from his side?[^xxiv-q2-aughost]
+
+### Gregory
+
+*[Marginal note: Both kinds given even to the laity.]*
+
+For what the Lamb's blood is, you have now learned not by hearing, but by drinking.[^xxiv-q2-gregdrink]
+
+### Gregory
+
+For his body is received; his flesh is offered to the peoples for salvation; his blood is poured no longer into the hands of unbelievers, but into the mouths of the faithful.[^xxiv-q2-gregrepeat]
+
+### Thomas
+
+*[Marginal note: Although Christ is whole under each kind, he is not given under both without purpose.]*
+
+Although Christ is whole under each kind, this is the true use of the sacrament: that Christ's body be separately presented to the faithful as food, and his blood as drink, because the body is presented for the body's salvation and the blood for the soul's salvation.[^xxiv-q2-thomas]
+
+### Remigius
+
+*[Marginal note: Both kinds administered to the faithful.]*
+
+But he taught that not only bread but also wine must be offered, to teach that those who hunger and thirst for righteousness are to be refreshed by these mysteries.[^xxiv-q2-remig]
+
+### Pope Gelasius
+
+*[Marginal note: It is sacrilege to commune under one kind.]*
+
+We have discovered that some, having received only the portion of the body, abstain from the cup of the consecrated blood. Let them either receive the whole sacraments or be kept from the whole, because division of one and the same mystery cannot occur without great sacrilege.[^xxiv-q2-gelas]
+
+### The Council of Ephesus
+
+Thus also we approach the mystical blessings and are sanctified, having become partakers of Christ's holy body and precious blood, the Redeemer of us all, etc.[^xxiv-q2-ephesus]
+
+### The Third Council of Toledo
+
+Let all the churches of the Spains and Gaul observe this rule: at every celebration of the sacrifice, before communion in Christ's body and blood, according to the custom of the eastern regions, let them unanimously recite with a clear voice the most holy creed of faith, so that the peoples may first confess what belief they hold and thus present hearts purified by faith to receive Christ's body and blood.[^xxiv-q2-toledo3]
+
+### The Fourth Council of Toledo
+
+Then at last let the sacrament of the Lord's body and blood be received, in this order: let priests and Levites commune before the altar, the clergy in the choir, and the people outside the choir.[^xxiv-q2-toledo4]
+
+### The Ancient Canon of the Mass
+
+*[Marginal note: Both kinds given to the laity.]*
+
+Let the one communicating others say: May the reception of the body of our Lord Jesus Christ profit your soul unto eternal life. May the blood of our Lord Jesus Christ profit you for the forgiveness of all your sins unto eternal life.[^xxiv-q2-canon]
+
+### The Gloss
+
+*[Marginal note: Why the sacrament was instituted under two kinds.]*
+
+For just as bodily refreshment takes place through food and drink, so the Lord prepared spiritual refreshment for us under the form of food and drink. Moreover, it was fitting for signifying the Lord's Passion that this sacrament should be instituted under two kinds; for in the Passion he poured out his blood, and this blood was separated from his body. Therefore, to represent the Lord's Passion, it was necessary that bread and wine, which are the sacraments of the body and blood, should be set forth separately.[^xxiv-q2-gloss]
+
+### Appendix
+
+*[Marginal note: How long the use of both kinds endured in the Church.]*
+
+This custom of communing under both kinds endured in the Greek and Latin Church for many centuries. And it is established that in certain places the ancient custom was abolished scarcely four hundred years ago.
+
+But the universal prohibition, or certainly the confirmation of the prohibition, was made in the western Church at the Council of Constance, about 136 years ago. The eastern Church, however, praiseworthy in this respect, never interrupted the use of both kinds. Charlemagne's age also maintained this custom, and the acts of certain German synods after Charlemagne's death, which Roman presbyters also attended, testify that communion in the Eucharist was undivided at that time. Nor did any of the ancient interpreters, or even those of the middle period, prescribe a manner of divided Eucharist, which could not have happened if anything on that subject had been determined by the Church in those centuries.
+
+And Gratian, the compiler of so many ancient and more recent constitutions and decrees, in those pandects of canons of his, nowhere mentions either part of the sacred Supper being given separately to the laity, but everywhere mentions one sacrament instituted with two signs.
+
+In the same manner, the Lombard, Gratian's contemporary, who in Book IV carefully examines everything concerning the sacrament of the Eucharist in many distinctions, nowhere divides the Supper, nor prescribes that the laity receive one thing and priests another, but simply makes a twofold eating, of Christ's body and blood.
+
+These two men flourished under Emperor Frederick I, about three hundred and seventy years ago, from which time the written law which they call canon law and the theology which is called scholastic first emerged into the Christian commonwealth.[^xxiv-q2-appendix]
+
+## Question III
+
+### With what rites and ceremonies was the Lord's Supper celebrated among the ancients?
+
+**Answer.**
+
+### Justin, Apology II for the Christians
+
+*[Marginal note: How the Lord's Supper was celebrated in Justin's time, and that Christ's flesh and blood are truly received under bread and wine.]*
+
+After prayer we greet one another with a mutual kiss. Then bread and a cup diluted with water are offered to the chief brother. Having received these, he offers praise and thanksgiving to the Father of all through the name of the Son and of the Holy Spirit, and thus celebrates the Eucharist for some time. After the prayers and Eucharist, the whole assembly joins in saying Amen. When the presiding minister's thanksgiving and the whole people's acclamation have been completed, those whom we call deacons give each of those present a portion of the bread and diluted cup over which thanksgiving has been made, and also carry them to the absent.
+
+Among us this nourishment is called Eucharist, to which no one is admitted except one who believes that our doctrine is true, has been washed with the washing of regeneration for the forgiveness of sins, and lives as Christ taught.
+
+For we do not receive these as common bread and a common cup. But just as Jesus Christ our Savior was made flesh through God's word and had flesh and blood for our salvation, so also we have learned that the nourishment consecrated by him through the word of prayer and thanksgiving, which, being changed, nourishes our flesh and blood, is the flesh and blood of that incarnate Jesus.[^xxiv-q3-justin1]
+
+### In the Same Place
+
+*[Marginal note: The rite of performing the ministry of the word and the Lord's Supper in Justin's time.]*
+
+But afterward we always call these things to mind, and the wealthier among us assist the needy, and we continually associate together. For all the things we enjoy, we bless their Creator through his Son Jesus Christ and the Holy Spirit. On the day of the Sun, assemblies of town-dwellers and country people are held, where the writings of the Apostles and prophets are read aloud as far as possible. Then, when the reader ceases, the president speaks words of exhortation, inviting a change toward such honorable things. After this we all rise and offer prayers; when these have been finished, bread, wine, and water are brought forth, as we have said. Then the president offers prayers and thanksgivings as much as he can, and the people join in saying Amen. Next the consecrated things are distributed to each person and are sent to the absent through the deacons. Let the wealthier, if they wish, contribute, each according to his own will. The collections are deposited with the president; he assists orphans, widows, and those in need through illness or other necessity, also residents and strangers, and, in sum, becomes the caretaker of all the poor.
+
+We hold our assembly on this day of the Sun because on this day God first created the world, driving away darkness and forming matter; Jesus Christ our Savior also rose from the dead on the same day.[^xxiv-q3-justin2]
+
+## Question IV
+
+### Do the faithful receive Christ whole and entire under each kind?
+
+**Answer.**
+
+### Hilary
+
+Nor should they be called two sacraments, but one, because the same thing is received under each kind.[^xxiv-q4-hilary]
+
+### Jerome
+
+*[Marginal note: Christ whole under each kind.]*
+
+Let each receive Christ the Lord, and he is whole in each portion, nor is he diminished through each individual, but presents himself entire to each.[^xxiv-q4-jerome]
+
+### Ambrose
+
+*[Marginal note: Christ whole is received under each kind.]*
+
+Nevertheless Christ whole is received under each kind; neither is more received under both nor less under only one.[^xxiv-q4-ambrose]
+
+### Thomas
+
+*[Marginal note: Christ whole under each kind is not given under both without purpose.]*
+
+Although Christ is whole under each kind, nevertheless he is not given under both without purpose. For thus the true use of the sacrament is observed: that Christ's body be separately presented to the faithful as food and his blood as drink.[^xxiv-q4-thomas]
+
+## Question V
+
+### How ought those who are about to commune to prepare themselves, so that they may worthily receive Christ's body?
+
+**Answer.**
+
+### Cyprian, Sermon on the Lord's Supper
+
+*[Marginal note: The meaning and efficacy of communion.]*
+
+Whenever we perform these things, we do not sharpen our teeth for biting, but with sincere faith break and share the holy bread, while we distinguish and separate what is divine and what is human, and again, joining together what has been separated, confess one who is God and man. But we ourselves also, made his body, are joined and united to our head by the sacrament and the reality of the sacrament. Each being a member of the other, displaying the ministry of love toward one another, we share in charity and participate in solicitude, eating the same food and drinking the same drink, which food and drink is our Lord Jesus Christ.[^xxiv-q5-cypserm]
+
+### Basil, On Baptism, Book I, Chapter 3
+
+*[Marginal note: How those approaching the Supper ought to be prepared.]*
+
+Therefore one approaching Christ's body and blood in remembrance of him who died and rose for us ought not only to be pure from all defilement of flesh and spirit, so that he may not eat and drink unto judgment, but also manifestly to show the remembrance of him who died and rose for us in this: that he has been put to death to sin, to the world, and to himself, but lives to God in Christ Jesus our Lord.[^xxiv-q5-basil13]
+
+### Chrysostom, On 1 Corinthians 11
+
+*[Marginal note: How the Lord's table becomes judgment.]*
+
+Tell me, I beseech you: does the table which is the cause of such great good things and which bestows life become judgment? Certainly not because of its nature, but because of the will of the one approaching it. For just as his presence, which brings us those great and hidden good things, condemns more if it is not received, so also the mysteries furnish provisions for greater punishment to those who commune unworthily.[^xxiv-q5-chryscor11]
+
+### Chrysostom, On Ephesians, Chapter 2, Sermon 3
+
+*[Marginal note: How those who stand at the Lord's table ought to be prepared.]*
+
+Consider, I beseech you: the royal table stands ready; the angels, ministers of this table, are present; the king himself is present; and you stand there yawning, clothed in filthy garments, and care nothing? But are your garments clean? Then recline and commune.[^xxiv-q5-chryseph3]
+
+### In the Same Place
+
+*[Marginal note: Let those who have offended the Lord not stand at the Lord's table.]*
+
+For whoever is not a partaker of the mysteries stands there shamelessly and wickedly. Therefore those who are in sins are first cast out. For just as, when the master reclines at table, those who have offended him are not permitted to stand among the attendants but are driven away from their midst, so also in this place, while the offering is offered, while Christ and that Lamb of the Lord is immolated, when you hear, “Let us all pray together,” when you see the curtains lifted, then think that heaven itself is opened above and the angels descend.[^xxiv-q5-chryscurtains]
+
+### Chrysostom, On Matthew, Chapter 7, Homily 24
+
+*[Marginal note: Why the ancients celebrated the Lord's Supper with closed doors.]*
+
+For this reason also we celebrate the mysteries with closed doors and exclude those who have not yet been initiated: not because we have detected any weakness in the mysteries, but because many are profanely disposed and affected toward them.[^xxiv-q5-chrysmatt24]
+
+### Jerome, To Theophilus
+
+*[Marginal note: Christ's body cannot be worthily received without peace with one's neighbor.]*
+
+If we cannot offer our gifts without peace, how much less can we receive Christ's body? With what conscience shall I approach Christ's Eucharist and answer Amen, when I doubt the love of the one administering it?[^xxiv-q5-jertheoph]
+
+### Jerome, Apology for the Books against Jovinian
+
+*[Marginal note: By examples it is proved that at the time of communion one must abstain from a wife's embrace.]*
+
+We said in the same volume that by the law David and his companions could not have eaten the showbread unless they had answered that they had been clean from women for three days: certainly not from prostitutes, which the law condemned, but from wives, to whom they were lawfully joined. The people also, when they were about to receive the law on Mount Sinai, were commanded to abstain from their wives for three days. I know that at Rome there is this custom, that the faithful always receive Christ's body, which I neither blame nor approve. For let each abound in his own judgment; but I appeal to the conscience of those who commune on the same day after intercourse and, according to Persius, cleanse the night in a river.
+
+Let each examine himself and thus approach Christ's body: not that one or two days' postponement of communion makes a Christian holier, so that what I have not merited today I may merit tomorrow or the day after, but that, while I grieve that I have not communed in Christ's body, I may abstain for a little while from my wife's embrace.[^xxiv-q5-jerjov]
+
+## Question VI
+
+### What are the use, power, and efficacy of receiving Christ's body and blood?
+
+**Answer.**
+
+### Irenaeus, Against Valentinus, Book IV, Chapter 34
+
+*[Marginal note: What the bread is like after consecration.]*
+
+For just as the bread which is from the earth, receiving the invocation of God, is no longer common bread but Eucharist, consisting of two things, earthly and heavenly, so also our bodies, receiving the Eucharist, are no longer corruptible, having the hope of resurrection.[^xxiv-q6-iren434]
+
+### Chrysostom, On 1 Corinthians 10
+
+*[Marginal note: How we are joined to Christ in the Lord's Supper.]*
+
+For we commune not only by participation and reception, but by unity. For just as that body was united to Christ, so also we through this bread are joined in union.[^xxiv-q6-chrysunion]
+
+### In the Same Place
+
+*[Marginal note: What those who receive Christ's body become.]*
+
+But what do those who receive Christ's body become? Not many bodies, but one body. For just as bread is united from many grains so that the grains are not at all apparent, yet they are grains, joined without distinction, so we are joined to one another in Christ. For you are not nourished from one body and the other person from another, but all from the same.[^xxiv-q6-chrysgrains]
+
+### In the Same Place
+
+*[Marginal note: How great the fruit of communion is.]*
+
+Just as a cold approach is dangerous, so absence of participation in that mystical Supper is plague and destruction. For the table itself is the strength of our soul, the sinews of the mind, the bond of confidence, our foundation, hope, salvation, light, and life. If we depart hence fortified by this sacrifice, we shall ascend to the holy entrance with mingled confidence, as though covered on every side with golden garments.[^xxiv-q6-chrysfruit]
+
+### Chrysostom, To the People of Antioch, Homily 60
+
+*[Marginal note: The eminence and splendor of the Lord's Supper are such that the angels do not dare to gaze quite freely.]*
+
+Consider with what honor you are distinguished, what a table you enjoy. That at which the angels shudder when they see it and do not dare freely to gaze, because of the splendor shining from it—this we feed upon; to this we are united; and we have become Christ's one body and one flesh.[^xxiv-q6-chrysant60]
+
+### Ambrose, On the Sacraments, Book VI, Chapter 1
+
+*[Marginal note: One who receives the bread partakes in this nourishment of the divine substance of God's Son.]*
+
+“I am,” he says, “the living bread which came down from heaven.” But flesh did not come down from heaven; that is, he assumed flesh on earth from the Virgin. How, then, did bread come down from heaven, and living bread? Because our same Lord Jesus Christ is a participant in both divinity and body. And you, because you receive the bread, partake in that nourishment of his divine substance.[^xxiv-q6-ambsac61]
+
+### Cyril, On John, Book IV, Chapter 17
+
+*[Marginal note: How one receiving Christ's flesh and blood is joined to Christ.]*
+
+For just as, if someone pours other wax into melted wax, he must thoroughly mix the one with the other, so if someone receives the Lord's flesh and blood, he is joined to him in such a way that Christ is found in him and he in Christ.[^xxiv-q6-cyr417]
+
+### In the Same Place, Book X, Chapter 13
+
+*[Marginal note: Through communion in Christ's flesh, the Lord's Supper causes Christ to dwell in us even bodily.]*
+
+Does he perhaps think that the power of the mystical blessing is unknown to us, which, when it takes place in us, does it not also bodily cause Christ to dwell in us through communion in Christ's flesh? For why are the members of the faithful Christ's members? Do you not know, he says, that your members are Christ's members? Shall I therefore make Christ's members the members of a prostitute? Far be it![^xxiv-q6-cyr1013]
+
+### In the Same Place
+
+*[Marginal note: How Christ is said to dwell in us.]*
+
+Hence it must be considered that Christ is in us not only by a relation understood through love, but also by natural participation. For just as, if someone mixes wax melted by fire with other wax similarly melted, one thing appears to have been made from both, so through communion in Christ's body and blood he is in us and we in him. For this corruptible nature of the body could not otherwise be brought to incorruptibility and life unless the body of him who is life by nature were joined to it.[^xxiv-q6-cyrwax2]
+
+### In the Same Place, Book XI, Chapter 26
+
+*[Marginal note: Through mystical communion Christ makes us one body both with himself and among ourselves.]*
+
+For communion of the Spirit was first in Christ, so to speak, and from him penetrated into us when, having become man, he himself anointed his temple with his own Spirit and sanctified it. Therefore the mystery of Christ is the origin and way by which we partake of the Holy Spirit and are united to God. For we are all sanctified in him. Therefore, to unite each of us among ourselves and to God, although we differ in both body and soul, he nevertheless found a way fitting the Father's counsel and his own patience: for, blessing believers with his body through mystical communion, he makes us one body both with himself and among ourselves. For who will think that those who are united in one Christ by the union of one holy body are strangers to this natural union?[^xxiv-q6-cyr1126]
+
+## Question VII
+
+### How often should one commune?
+
+**Answer.**
+
+### Tertullian, Book on the Soldier's Crown
+
+*[Marginal note: Under both kinds, not two sacraments, but one.]*
+
+The sacrament of the Eucharist, commanded by the Lord both at mealtime and to all, we receive even in assemblies before dawn, and from the hands of none other than those who preside. We suffer anxiously if anything even of our cup or bread is knocked to the ground.[^xxiv-q7-tert]
+
+### Origen, On Genesis, Homily 10
+
+*[Marginal note: One should always commune.]*
+
+And because the law of Passover is such that it should be eaten in the evening, therefore the Lord suffered in the world's evening, so that you may always eat of the flesh of the Word, because you are always in the evening until morning comes.[^xxiv-q7-origgen10]
+
+### Origen, On Leviticus, Homily 5
+
+*[Marginal note: Christ gave the disciples bread to eat, not to postpone or preserve.]*
+
+For concerning the bread which he gave the disciples, the Lord also said to them: Take and eat. He did not postpone it, nor command it to be kept until tomorrow. Perhaps something of this mystery is also contained in his not commanding bread to be carried on the way.[^xxiv-q7-origlev5]
+
+### Hilary
+
+*[Marginal note: The use of both kinds.]*
+
+If the sins are not so great that one is excommunicated, he ought not to separate himself from the medicine of the Lord's body and blood.[^xxiv-q7-hilary]
+
+### Cyprian, Sermon 6 on the Lord's Prayer
+
+*[Marginal note: One should commune daily.]*
+
+But we ask that this bread be given us daily, lest we who are in CHRIST and daily receive the Eucharist as the food of salvation, through the intervention of some graver offense, should be separated from Christ's body when, being restrained and not communing, we are forbidden the heavenly bread.[^xxiv-q7-cyppray6]
+
+### In the Same Place
+
+*[Marginal note: One should commune daily.]*
+
+Therefore we ask that our bread—that is, CHRIST—be given us daily, so that we who remain and live in CHRIST may not depart from his sanctification and body.[^xxiv-q7-cypdaily]
+
+### Chrysostom, On 1 Corinthians 10
+
+*[Marginal note: How great the fruit of communion is.]*
+
+Just as a cold approach is dangerous, so absence of participation in that mystical Supper is plague and destruction. For the table itself is the strength of our soul, the sinews of the mind, the bond of confidence, our foundation, hope, salvation, light, and life. If we depart hence fortified by this sacrifice, we shall ascend to the holy entrance with mingled confidence, as though covered on every side with golden garments.[^xxiv-q7-chrysfruit]
+
+### Chrysostom, On 1 Timothy 1, Homily 5
+
+*[Marginal note: Whether it is fitting to approach the Lord's table more often or more rarely.]*
+
+Do you think it the greatest reverence and religion if you do not approach that heavenly table more often? Do you not know that approaching unworthily, even if it happens only once, delivers you to punishment, whereas by approaching worthily, even if often, you obtain salvation from it? It is not audacity to approach the Lord's table more often, but to approach unworthily, even if someone approaches only once in his whole lifetime. See more in the same place.[^xxiv-q7-chrystim5]
+
+### Jerome, in the Apology
+
+*[Marginal note: At Rome there was a custom of always communing.]*
+
+I know that at Rome there is this custom, that the faithful always receive Christ's body, which I neither blame nor approve.[^xxiv-q7-jerapol]
+
+### Jerome, Epistle 29
+
+*[Marginal note: Daily communion in the Spanish churches.]*
+
+He says that the Spanish and Roman churches observed the custom of receiving the Eucharist daily.[^xxiv-q7-jerep29]
+
+### Ambrose, Sermon 1 on the Grain of Mustard Seed
+
+*[Marginal note: Sacred communion on every Lord's Day.]*
+
+For any brother who does not attend the LORD'S SACRAMENTS is necessarily before GOD a deserter of the divine camp. For how can he excuse himself who, on the day of the SACRAMENTS, preparing a meal for himself at home, despises the heavenly meal and, caring for his belly, neglects the medicine of his soul?[^xxiv-q7-ambmustard]
+
+### Ambrose, On Repentance, Book II, Chapter 3
+
+*[Marginal note: One should commune as often as one seeks forgiveness of sins.]*
+
+Therefore, just as he was sacrificed once for all, so, whenever sins are forgiven, we receive the sacrament of his body, so that through his blood there may be forgiveness of sins.[^xxiv-q7-ambrep]
+
+### Ambrose
+
+*[Marginal note: Because we always sin, let us also always commune.]*
+
+If, whenever Christ's blood is poured out, it is poured out for the forgiveness of sins, I ought rightly always to receive the medicine of his blood, because I always sin. Therefore the testament was established in blood, because blood is the witness of the divine benefit; hence we receive it for the protection of body and soul, because Christ's flesh is received for the salvation of the body, but his blood for our soul, and was poured out.[^xxiv-q7-ambblood]
+
+### Ambrose, On the Sacraments, Book IV, Chapter 6
+
+*[Marginal note: One should commune daily.]*
+
+If, whenever the blood is poured out, it is poured out for the forgiveness of sins, I ought always to receive it, so that my sins may always be forgiven me.[^xxiv-q7-ambsac46]
+
+### In the Same Place, Book V, Chapter 4
+
+*[Marginal note: Daily communion is proved from the fourth petition of the Lord's Prayer.]*
+
+He indeed said bread, but he said *epiousion*, that is, supersubstantial. This is not the bread that passes into the body, but that bread of eternal life which sustains the substance of our soul. Therefore it is called *epiousion* in Greek; but the Latin called this bread daily, which the Greeks call coming. For the Greeks say *tēn epiousan hēmeran*, the coming day. Therefore both what the Latin said and what the Greek said seem useful. The Greek expressed both in one word; the Latin said daily. If the bread is daily, why do you receive it after a year, as the Greeks in the East have been accustomed to do? Receive daily what may benefit you daily. Live in such a way that you may deserve to receive daily. Whoever does not deserve to receive daily does not deserve to receive after a year.[^xxiv-q7-ambdaily]
+
+### In the Same Place
+
+*[Marginal note: Daily communion is explained by comparisons.]*
+
+Just as holy Job offered sacrifice daily for his sons, lest perhaps they had sinned in anything either in heart or in speech. Therefore you hear that, whenever the sacrifice is offered, the Lord's death, the Lord's resurrection, the Lord's ascension, and the forgiveness of sins are signified, and do you not receive that bread of life daily? Whoever has a wound requires medicine. The wound is that we are under sin. The medicine is the heavenly and venerable sacrament: Give us this day our daily bread. If you receive daily, every day is today for you. If it is today for you, Christ rises for you daily.[^xxiv-q7-ambjob]
+
+### Augustine, On Ecclesiastical Dogmas, Chapter 53
+
+*[Marginal note: One should commune on every Lord's Day.]*
+
+I neither praise nor blame receiving communion in the Eucharist daily. Nevertheless, I advise and urge communion on every Lord's Day, provided that the mind is free from the disposition to sin. For I say that one who still has the will to sin is burdened more by receiving the Eucharist than purified. See more in the same place.[^xxiv-q7-augdog53]
+
+### Augustine, Epistle 118
+
+*[Marginal note: Diverse customs of communion in the Church.]*
+
+Some commune daily in Christ's body and blood; others receive on certain days. In some places no day passes without an offering; elsewhere it is made only on the Sabbath and the Lord's Day, elsewhere only on the Lord's Day, and whatever else of this kind may be observed. This whole class of matters admits of free observances.[^xxiv-q7-aug118]
+
+### In the Same Place
+
+*[Marginal note: Let no one separate himself from communion.]*
+
+But if the sins are not so great that any person is judged worthy of excommunication, he ought not to separate himself from the daily medicine of the Lord's body.[^xxiv-q7-augmedicine]
+
+### In the Same Place
+
+This comparison also applies: among the first people, manna tasted in each person's mouth according to his own desire; so that sacrament is to be judged in each Christian's mouth according to how it is received. For one, out of reverence, does not dare receive daily, and another, out of reverence, does not dare omit it on any day. That food admits only no contempt, just as manna admitted no disdain.[^xxiv-q7-augmanna]
+
+### In the Same Place
+
+*[Marginal note: Daily communion is demonstrated from the gathering of manna.]*
+
+It clearly appears that when the disciples first received the Lord's body and blood, they did not receive fasting. Yet is the universal Church therefore to be accused because it is always received by those who are fasting? For it pleased the Holy Spirit on this account that, in honor of so great a sacrament, the Lord's body should enter the Christian's mouth before other foods. For this reason that custom is observed throughout the whole world.[^xxiv-q7-augfast]
+
+### In the Same Place
+
+*[Marginal note: The custom of some to commune on the day of the institution.]*
+
+A certain plausible reason pleases some, namely, that on one fixed day each year, on which the Lord gave the Supper itself, it should be permitted to offer and receive the Lord's body and blood after food, as a more notable commemoration.[^xxiv-q7-augannual]
+
+### In the Same Place
+
+*[Marginal note: No one is to be compelled to the Lord's Supper.]*
+
+Therefore we compel no one to eat at that Lord's Supper, but neither do we dare contradict anyone. See more in the same place.[^xxiv-q7-augnocompel]
+
+### Cyril, On John, Book III, Chapter 37
+
+*[Marginal note: Those who commune more rarely separate themselves from eternal life.]*
+
+For Christ's body gives life, and through participation in itself brings us back to incorruption. For it is not the body of some other person, but of life itself, retaining the power of the incarnate Word and full of his power, by whom all things both live and exist. Since these things are so, let baptized persons who have been made partakers of divine grace know that, if they go to church more rarely and for a long stretch of time, on account of pretended religion, refuse to commune mystically with CHRIST, they drive themselves far away from eternal life. Indeed, refusal of this kind, although it seems to proceed from religion, both causes a stumbling block and lays snares. Therefore one ought with every effort to be cleansed from sin and, having laid the foundations of right living, to hasten with great confidence to receive life.[^xxiv-q7-cyr337]
+
+### Platina
+
+*[Marginal note: When daily communion was instituted.]*
+
+Anacletus, the fifth pontiff, under Trajan instituted that Christians should receive the Eucharist every day.[^xxiv-q7-platina]
+
+### Apostolic Canon
+
+All the faithful who enter the church and hear the Scriptures, but do not persevere in prayer or receive holy communion, ought to be deprived of communion, as stirring up disturbances in the Church.[^xxiv-q7-apostcanon]
+
+### Council of Antioch
+
+All who enter God's church and hear the sacred Scriptures, but do not join with the people in prayer, and turn away from the sacred reception of the Lord's sacrament according to some private discipline, ought to be cast out of the Church until, confessing, they demonstrate the fruit of repentance.[^xxiv-q7-antioch]
+
+### Council of Agde
+
+Laypeople who have not communed at the Lord's Nativity, Easter, and Pentecost are not to be considered Catholics, nor numbered among Catholics.[^xxiv-q7-agde]
+
+## Question VIII
+
+### Does the dignity of the Lord's Supper depend on the dignity or indignity of the person administering it?
+
+**Answer.**
+
+### Chrysostom, On 2 Timothy 1, Homily 2
+
+*[Marginal note: The dignity of the sacraments does not depend on the dignity of the ministers.]*
+
+I wish to add something altogether wonderful; and do not marvel or be disturbed. What is it? The sacred offering itself, whether Peter offers it, or Paul, or a priest of any merit whatever, is the same as that which Christ himself gave the disciples and which priests now consecrate. This one has nothing less than that one. Why is this? Because men do not sanctify it, but Christ, who had consecrated it before. For just as the words Christ spoke are the same as those which priests now pronounce, so the offering is also the same, and the nature of Baptism is the same. Thus everything rests in faith.[^xxiv-q8-chrystim]
+
+### Chrysostom, On Matthew, Chapter 24, Homily 51
+
+*[Marginal note: There is no difference between the first Supper and that which is now celebrated.]*
+
+Therefore believe, all of you, that even now that Supper is celebrated at which Christ reclined. For there is no difference between that one and this one. For this one is not consecrated by man and that one by him. Therefore, when you see the priest offering you the body, do not think that the priest's hand is extended to you, but Christ's.[^xxiv-q8-chrysmatt51]
+
+### In the Same Place, Chapter 26, Homily 83
+
+*[Marginal note: The same nature of the first Supper and ours.]*
+
+These are not works of human power. What he accomplished then at that Supper, he himself also works now; he himself perfects it. We hold the rank of ministers; but he himself is the one who sanctifies and transforms these things. Therefore approach with this disposition: With my disciples I keep the Passover. For this is that table, not another; this one is in no respect less than that one. For Christ did not make that one and some man this one, but he himself made both.[^xxiv-q8-chrysmatt83]
+
+## Question IX
+
+### Who are to be kept away from the sacred communion?
+
+**Answer.**
+
+### Chrysostom, On Matthew, Chapter 24, Homily 51
+
+*[Marginal note: Let no Judas, no Simon approach the Lord's table.]*
+
+Therefore let no Judas, no Simon approach this table, of whom the latter perished through desire for money.[^xxiv-q9-chrys51]
+
+### In the Same Place, Chapter 26, Homily 83
+
+*[Marginal note: Even a ruler and an emperor approaching unworthily are to be kept from communion.]*
+
+Therefore, if some ruler, if the consul himself, if one adorned with a diadem approaches unworthily, restrain and check him: you have greater authority than he.[^xxiv-q9-chrysruler]
+
+### In the Same Place
+
+*[Marginal note: All who approach unworthily are to be expelled without exception.]*
+
+Therefore let us without exception expel all whom we see approaching unworthily. Let no one commune unless he is among the disciples; let no one with an impure soul, like Judas, receive the bread, lest he suffer similar things.[^xxiv-q9-chrysdisciples]
+
+### In the Same Place
+
+*[Marginal note: One should rather surrender one's life than permit an unworthy person to approach the Lord's table.]*
+
+But if you yourself do not dare expel him, tell me: I will not permit those things to happen. I will sooner surrender my life than give the Lord's body to anyone unworthily; and I will rather suffer my own blood to be poured out than grant that most sacred blood to anyone other than one who is worthy. But if someone comes with defilements without your knowing it, there is no fault on your part.[^xxiv-q9-chryslife]
+
+### Augustine, Questions on the Testament, Question 102
+
+*[Marginal note: Those who have not been publicly exposed are not rejected.]*
+
+Why, you say, do they give the Lord's body to those whom they know to be sinners? As though those who are judges could themselves be accusers! But if they have been accused and exposed, they may be cast out. For what judge would assume the role of an accuser? For if the Lord himself tolerated Judas, whom he knew to be a thief and to carry away what was put into the money bag, and did not cast him out because he had not been accused, we ought to use this example, so that it is not permitted to cast out one who has not been publicly exposed.[^xxiv-q9-aug102]
+
+### In the Same Place
+
+For it is known to God the Judge alone with what mind each person approaches. Therefore it belongs to the bishop to perform the office entrusted to him; but to the Judge, either to accept or to reject the case of the person received.[^xxiv-q9-augjudge]
+
+**END.**[^xxiv-end]
+
+<!-- RESUME: PA258, post-text matter and indexes. XXIV QIX complete6/5; main loci text reaches printed END. -->
 
 
 
@@ -22894,3 +23900,313 @@ O faith, richer than all treasures! O faith, stronger than all the body's powers
 [^xxiii-q4-ambtim]: PA244-IA1. Compare2Timothy2:19. The printed identification of both foundation and seal with faith retained;historical authorship remains open.
 
 [^xxiii-q4-ambvirg3]: PA244-IA1. Printed De virg. expanded provisionally as On Virgins, BookIII;exact passage remains to be collated.
+
+[^xxiii-q4-ambjoseph8]: PA245. Grain and ass imagery retained;historical On Joseph8 locator remains open.
+
+[^xxiii-q4-amb45b]: PA245. Repeated thief passage retained. Saeculo deliquisse translated sinned against the world;fuller merit rendered literally rather than harmonized.
+
+[^xxiii-q4-augmanual22]: PA245. Printed Manual22 under Augustine retained as historical attribution, not authenticated authorship. Overlaps Bernard61 cited earlier;compilation provenance requires review.
+
+[^xxiii-q4-augmanual23]: PA245. Printed chapter23 retained. Three grounds of hope resemble earlier Bernard excerpt, but redemption here differs from fulfillment there;source distinction retained.
+
+[^xxiii-q4-augdogm28]: PA245. Printed Ecclesiastical Dogmas28 under Augustine retained as historical attribution, not an authenticated work. Both forgiveness and subsequent assistance, with anathema, preserved.
+
+[^xxiii-q4-aug88]: PA245. Historical Psalm88 retained. Full hen/chicks/hawk illustration and Matthew23:37 wording retained.
+
+[^xxiii-q4-aug130]: PA245–PA245-IA1. Complete page join and margin on continuation;compare1Corinthians15:10.
+
+[^xxiii-q4-augsimp12]: PA245-IA1. Entire three-paragraph example sequence preserved;compare Luke2:25–32;John1:48–49;Matthew16:16–19;John2:11;20:27;Luke23:42. Final Esau/Jacob calling question retained without doctrinal interpolation.
+
+[^xxiii-q4-augmed14]: PA245-IA1–PA246. Complete two-paragraph prayer including thanksgiving across page break. Historical Meditations attribution retained,not independently authenticated. Compare John1:14;Romans5:10;Philippians3:9.
+
+[^xxiii-q4-cyr114]: PA246. Printed are gods retained;compare2Peter1:4;Romans8:11. Historical numbering remains open.
+
+[^xxiii-q4-cyr315]: PA246. Simple faith and refusal to measure divine power by human weakness retained.
+
+[^xxiii-q4-cyrsupernatural]: PA246. Certius comparative retained as with greater certainty;the marginal certain principles differs from the body no principles. Compare John3:18.
+
+[^xxiii-q4-cyr514]: PA246. All oil/mercy parallels retained;compare James2:13;Psalm144:9 (modern145:9);Psalm102:3–5 (modern103). Printed order of Psalm clauses retained.
+
+[^xxiii-q4-cyr718]: PA246. The lives according to faith qualification retained,as well as soul/flesh distinction.
+
+[^xxiii-q4-cyrtr5]: PA246. Compare Romans5:1. Historical TrinityV retained;exact Cyril work/section concordance remains open.
+
+[^xxiii-q4-berncirc3]: PA246–PA246-IA1. Complete page join. Power/good-will and divine/human nature contrasts retained.
+
+[^xxiii-q4-bernpray4]: PA246-IA1. Historical title and Sermon4 retained;precise section open.
+
+[^xxiii-q4-bernmagi2]: PA246-IA1. Lynceus is the classical sharp-sighted figure invoked by Lynceos;the image is retained rather than reduced to keen sight. All thief/Magi/centurion contrasts preserved;compare Luke23;Matthew2;Mark15:39.
+
+[^xxiii-q4-berneaster1]: PA246-IA1. Compare1John5:19;Hebrews11:33;Romans1:17;Luke11:21. Mundus in maligno positus rendered world which lies in the evil one;full exhortation retained.
+
+[^xxiii-q4-bernmercies3]: PA246-IA1. Penitent qualification retained. Matthew as first New Testament writer is the excerpt’s historical claim,not an independently established chronology. Printed etc. retained.
+
+[^xxiii-q4-bern62]: PA246-IA1. Numeral62 read from scan;no collection title supplied.
+
+[^xxiii-q4-bern20]: PA246-IA1–PA247. Full page join. Compare John6:37;10:28. Serpent/Death antecedents in final comparison clarified without dropping either.
+
+[^xxiii-q4-bern61rest]: PA247. Compare Isaiah53:5. Body/conscience/distress and medicinal images retained.
+
+[^xxiii-q4-bern61wounds]: PA247. Compare Psalm21:17 (modern22:16);John19:34;Deuteronomy32:13;Psalm33:9 (modern34:8). Full bodily imagery retained.
+
+[^xxiii-q4-fulgmerit]: PA247. Printed quam bona formulation is awkward;however good provisionally conveys the concession without altering the claim that both will and action are God-given. Exact Latin collation remains open.
+
+[^xxiii-q4-fulgreward]: PA247. Compare Ephesians2:7. Both present justification and future recompense retained.
+
+[^xxiii-q5-orig44a]: PA247–PA247-IA1. Complete page join. Compare2Corinthians6:14;1John5:1;3:9. The categorical statements about sin and belief are translated as printed,not doctrinally softened.
+
+[^xxiii-q5-orig44b]: PA247-IA1. Both hidden and public glory retained;no work omitted.
+
+[^xxiii-q5-augperfect]: PA247-IA1. Full two-paragraph contrast of accusing oneself and the heart not reproving retained;compare Romans10:10;1John3:21. Exact treatise section remains open.
+
+[^xxiii-q5-orig44c]: PA247-IA1. All chastity/equity/liberality/godliness comparisons retained. Compare Colossians3:9–10 and Ephesians4:24. Historical IV.4 retained.
+
+[^xxiii-q5-orig44d]: PA247-IA1. Romans4:25 lemma distinguished from commentary. Full argument against renewed fellowship with sin retained.
+
+[^xxiii-q5-orig44e]: PA247-IA1–PA248. Complete page join and margin on continuation. Printed surrexerimus Christo rendered risen to Christ. The qualified for us claims are retained;no universal denial of resurrection supplied.
+
+[^xxiii-q5-auglife6]: PA248. Historical Augustine attribution to On the Christian Life retained,not independently authenticated. All occupations and ten virtues preserved.
+
+[^xxiii-q5-auglife13]: PA248. Chapter numeral read13. The distinction between crimes and faithlessness retained;historical authorship open.
+
+[^xxiii-q5-bern24]: PA248. Printed Sermon24 retained;compare1John2:6;Titus1:16. The offering/division wording and all four examples retained. Tapered compositor layout is not verse and is rendered as continuous prose.
+
+[^xxiv-outline]: PA248-IA1. All nine numbered topics retained. Species is rendered form for the presence statement and kind for administration/communion. Synaxis denotes the Eucharistic assembly or communion. The polemical description of Sacramentarians belongs to the source.
+
+[^xxiv-scripture]: PA248-IA1. Three printed labels retained;Matthew26:26,1Corinthians10:16,and11:23. Printed etc. marks the source’s own abbreviated citations;not expanded into unprinted verses.
+
+[^xxiv-q1-heading]: PA249. The question prints vera,realis ac substantialis substantia,where the outline says praesentia. The repetitive substantial substance is retained,not silently changed to presence.
+
+[^xxiv-q1-iren5]: PA249. Historical Against ValentinusV retained. Mixed cup and prepared bread both preserved;parallel verified at [Against HeresiesV.2.3](https://www.newadvent.org/fathers/0103502.htm).
+
+[^xxiv-q1-orig35]: PA249. Homily numeral35 read from scan. The spiritual nourishment language is retained without harmonizing it to the question heading;historical Origen locator remains open.
+
+[^xxiv-q1-hilary]: PA249. No book locator printed. Reality,abiding through flesh,and living through the Father are retained;compare John6:57.
+
+[^xxiv-q1-chryscor10]: PA249. All lump/leaven and mortal/living-flesh contrasts retained. The final flesh is supplied from the sentence’s antecedent;not a source omission.
+
+[^xxiv-q1-chryswords]: PA249. No work locator printed. Consecration and sacrifice language retained;compare Genesis1:28. Exact sermon remains open.
+
+[^xxiv-q1-chrysnew]: PA249. Printed hoc est annuntiationis legis novae is elliptical;rendered belongs to the proclamation. No sentence from a presumed fuller text supplied;exact locator remains open.
+
+[^xxiv-q1-chrysant60]: PA249-IA1. Historical AntiochHomily60 retained. The final contrast prints sed res quidem sensibiles,omnes autem intelligibiles;its apparent contradiction is translated literally and awaits Latin collation,not silently repaired.
+
+[^xxiv-q1-chrysmatt83]: PA249-IA1. Homily numeral83 provisionally read. Repeated parallel to prior excerpt retained. Word supplied in brackets after the elliptical ipsius.
+
+[^xxiv-q1-jerwhole]: PA249-IA1. No work locator printed;historical Jerome attribution remains unverified.
+
+[^xxiv-q1-ambbread]: PA249-IA1. Formation/baking/altar imagery retained. No work locator printed;historical Ambrose attribution remains unverified.
+
+[^xxiv-q1-ambinit9a]: PA249-IA1. Historical title corresponds to On the Mysteries9. Incarnation and consecration example retained;significatur translated is signified,not silently strengthened to a different verb. Parallel checked against [On the Mysteries9](https://www.newadvent.org/fathers/3405.htm).
+
+[^xxiv-q1-ambsac44a]: PA250. Printed bread before/flesh after consecration contrast retained.
+
+[^xxiv-q1-ambsac44b]: PA250. Separate repeated excerpt retained in full.
+
+[^xxiv-q1-ambsac44c]: PA250. All prayer intentions and four creation commands retained;compare Genesis1. Priest/Christ utterance contrast preserved.
+
+[^xxiv-q1-ambsac61]: PA250. Compare John6:51. Both divinity and body and participation in divine substance retained;no metaphysical paraphrase supplied.
+
+[^xxiv-q1-ambinit9b]: PA250. Spiritual/bodily food contrast retained. Parallel in [On the Mysteries9](https://www.newadvent.org/fathers/3405.htm).
+
+[^xxiv-q1-augflesh]: PA250. Printed operatam in sacro rendered wrought in the sacred rite. No locator;Augustine attribution not authenticated.
+
+[^xxiv-q1-augvisible]: PA250. Both ipsum and non ipsum clauses retained without harmonization;invisible/visible distinction is the source’s explanation. No locator;historical attribution open.
+
+[^xxiv-q1-augprosper]: PA250. Historical Augustine/Prosper title retained,not authenticated. Full sacrament/reality and God/man comparison preserved;precise compilation provenance remains open.
+
+[^xxiv-q1-bern77]: PA250-IA1. Printed fide sortitum,non innatum is unusual;allotted by faith,not innate retains it provisionally. Historical Epistle77 awaits collation.
+
+[^xxiv-q1-gregbody]: PA250-IA1. No work locator printed;hands/mouths contrast retained.
+
+[^xxiv-q1-gregdial4]: PA250-IA1. Historical DialoguesIV attribution retained,not independently authenticated. Essence/saving efficacy distinction preserved exactly in sense.
+
+[^xxiv-q1-cyrwords]: PA250-IA1. No work locator printed;historical attribution remains open.
+
+[^xxiv-q1-cyr416]: PA250-IA1. Printed natural life union rendered life that is such by nature;no separation of Christ’s natures inferred beyond the text. Exact historical section remains open.
+
+[^xxiv-q1-theoph]: PA250-IA1. No work locator printed;both figure and true flesh clauses retained.
+
+[^xxiv-q1-lyra]: PA250-IA1. Historical Lyra attribution retained;no commentary passage supplied without verification.
+
+[^xxiv-q1-bede]: PA250-IA1. Old/new Passover,lamb,bread/wine,and priesthood clauses all retained;compare Psalm110:4;Hebrews5:6. Exact Bede passage open.
+
+[^xxiv-q1-cyrep10]: PA250-IA1. Historical VolumeIV Epistle10 retained. Entire anti-separation argument and bloodless worship wording retained;precise modern letter concordance remains open.
+
+[^xxiv-q2-tertcrown]: PA251. The source’s nocturnal assemblies and presiding ministers are both retained;parallel located in [Tertullian,De Corona3](https://www.newadvent.org/fathers/0304.htm).
+
+[^xxiv-q2-tertannot]: PA251. Explicitly printed as annotations on Tertullian,not Tertullian’s own words. Infant,confirmation,priest,and Mass sequence retained;annotation author/source unidentified.
+
+[^xxiv-q2-hilone]: PA251. Historical Hilary attribution without locator;one/two distinction retained.
+
+[^xxiv-q2-hilmedicine]: PA251. Historical Hilary attribution without locator;excommunication qualification retained.
+
+[^xxiv-q2-cyp23a]: PA251. Historical book/letter numbering retained;mixing the cup is explicit and not reduced to general communion language.
+
+[^xxiv-q2-cyp23b]: PA251. Historical same-place heading retained even though this martyrdom passage may belong to another letter. Lord’s cup supplies the grammatical object of drinking from context;exact letter concordance remains open.
+
+[^xxiv-q2-cyp23c]: PA251. Printed mixed with wine retained;not silently changed to wine mixed with water.
+
+[^xxiv-q2-cyp23d]: PA251–PA251-IA1. Complete page join and margin on continuation;compare Matthew5:19. All three great/weighty/pertaining clauses retained.
+
+[^xxiv-q2-cyp23e]: PA251-IA1. Separate brief excerpt retained.
+
+[^xxiv-q2-cyp23f]: PA251-IA1. The source conflates John15:14–15 and cites Isaiah through wording also in Matthew15:9;source forms retained. The unusual sacrifice which is Christ is explicit.
+
+[^xxiv-q2-cyp23g]: PA251-IA1. Compare1Corinthians11:26. Distinction between predecessors’ ignorance and present responsibility retained.
+
+[^xxiv-q2-cyp12]: PA251-IA1. Historical I.Epistle2 retained. Not to the dying,but to the living rendered as printed,without supplying a restrictive only absent from this excerpt.
+
+[^xxiv-q2-cypserm]: PA251-IA1. Historical Cyprian sermon attribution remains unauthenticated. Substantial bread and whole burnt offering are literal;no harmonization of sacrificial language.
+
+[^xxiv-q2-epiph55]: PA252. Printed Abraham age88 or about90 retained as the excerpt’s chronology. Historical II.TomeI.Heresy55 retained. The elliptical bread/blood-exemplar sentence is not silently expanded.
+
+[^xxiv-q2-jerpriests]: PA252. The categorical priests clause is translated as printed;its likely wider context is not invented. The alleged words/life contrast is attributed to the criticized priests. Historical Jerome source remains unidentified.
+
+[^xxiv-q2-aughost]: PA252. No work locator;historical Augustine attribution remains open. Host and signified sacrificial actions retained.
+
+[^xxiv-q2-gregdrink]: PA252. No work locator;full hearing/drinking contrast retained.
+
+[^xxiv-q2-gregrepeat]: PA252. Repeated Gregory excerpt retained separately. No separate marginal note printed here.
+
+[^xxiv-q2-thomas]: PA252. Printed quamvis...quia construction is awkward;the concessive opening and food/body,drink/soul rationale retained. Thomas work/section not supplied.
+
+[^xxiv-q2-remig]: PA252. Historical Remigius attribution without locator;hunger/thirst rationale retained.
+
+[^xxiv-q2-gelas]: PA252. Historical Gelasius attribution retained;no addressee/context supplied without collation. Whole/division contrast and marginal interpretation preserved.
+
+[^xxiv-q2-ephesus]: PA252. Repeated Cyril-like wording retained under the council heading,including printed etc. No separate marginal note.
+
+[^xxiv-q2-toledo3]: PA252–PA252-IA1. Full page join;no marginal note. Spains and Gaul retained. Exact canon remains to be checked.
+
+[^xxiv-q2-toledo4]: PA252-IA1. Priests/Levites/clergy/people and altar/choir/outside distinctions retained. No marginal note. Exact canon remains open.
+
+[^xxiv-q2-canon]: PA252-IA1. Both distinct administration formulas retained. Specific liturgical manuscript or edition not identified.
+
+[^xxiv-q2-gloss]: PA252-IA1. Both nourishment and Passion representation arguments retained. Specific gloss source not identified.
+
+[^xxiv-q2-appendix]: PA252-IA1. All five paragraphs retained. Relative figures400,136,and370 are those printed and must not be recalculated as if written in1563. The broad claims about eastern practice,Gratian,the Lombard,and origins of canon law/scholastic theology are the appendix’s historical assertions,not independently established conclusions. The [Constance session13 decree](https://www.documentacatholicaomnia.eu/03d/1414-1414%2C_Concilium_Constantiense%2C_Documenta_Omnia%2C_EN.pdf) is dated15June1415;136 years later would be1551,not1563. This suggests an inherited earlier chronology,but the appendix’s provenance remains unverified. No modern chronology silently inserted.
+
+[^xxiv-q3-justin1]: PA253. Historical ApologyII retained;the familiar Eucharistic description corresponds to First Apology65–66 in modern numbering. All three paragraphs retained,including admission conditions and nourishment transformation.
+
+[^xxiv-q3-justin2]: PA253. Corresponds to First Apology67 in modern numbering. Printed ad mutationem rendered change toward;likely imitation wording in fuller witnesses requires Latin collation. Printed incolis rendered residents,not silently substituted with prisoners. Full charitable collection and Sunday rationale retained.
+
+[^xxiv-q4-hilary]: PA253-IA1. Repeated excerpt retained;no marginal note printed. Historical attribution remains open.
+
+[^xxiv-q4-jerome]: PA253-IA1. Repeated excerpt retained with its margin;exact historical source remains open.
+
+[^xxiv-q4-ambrose]: PA253-IA1. No more/no less clause preserved. No work locator printed;attribution remains open.
+
+[^xxiv-q4-thomas]: PA253-IA1. Repeated but differently excerpted Thomas passage retained;exact locator remains open.
+
+[^xxiv-q5-cypserm]: PA253-IA1. Historical Cyprian sermon attribution unauthenticated. Distinguishing/rejoining divine and human,and sacrament/reality language retained in full.
+
+[^xxiv-q5-basil13]: PA253-IA1. Compare2Corinthians7:1;1Corinthians11:29;Romans6:11. Historical BaptismI.3 retained;all four death/life relations preserved.
+
+[^xxiv-q5-chryscor11]: PA253-IA1–PA254. Complete page join;the table’s nature/recipient’s will distinction retained.
+
+[^xxiv-q5-chryseph3]: PA254. Sermon numeral read3. Royal table,angels,yawning,and garments retained.
+
+[^xxiv-q5-chryscurtains]: PA254. Full dismissal and lifted-curtains illustration preserved;source sacrificial phrasing retained.
+
+[^xxiv-q5-chrysmatt24]: PA254. Homily numeral provisionally read24;chapter7 retained. Exact modern concordance remains open.
+
+[^xxiv-q5-jertheoph]: PA254. Historical To Theophilus retained. Doubt concerns the administrator’s love;no generalized doctrine of invalid sacraments inserted.
+
+[^xxiv-q5-jerjov]: PA254. All two paragraphs retained,including lawful marriage and Roman practice. Compare1Samuel21:4–5;Exodus19:15;Romans14:5;1Corinthians11:28. Persius allusion and exact letter/apology concordance remain open. Tapered compositor layout is prose.
+
+[^xxiv-q6-iren434]: PA254-IA1. Printed IV.34 retained pending modern concordance. Invocation and earthly/heavenly distinction preserved;hope of resurrection qualifies incorruptibility.
+
+[^xxiv-q6-chrysunion]: PA254-IA1. Participation/reception/unity distinction retained.
+
+[^xxiv-q6-chrysgrains]: PA254-IA1. Both grain unity and common nourishment arguments retained. Incerta discretione wording rendered without distinction provisionally;exact Latin collation open.
+
+[^xxiv-q6-chrysfruit]: PA254-IA1. Nulla participatio means absence of participation in this contrast,not a denial of harmful participation. Printed mixta cum fiducia is unusual;with mingled confidence retained provisionally pending collation. All eight descriptions of the table preserved.
+
+[^xxiv-q6-chrysant60]: PA254-IA1. Historical Homily60 retained;full angelic awe and bodily union clauses preserved.
+
+[^xxiv-q6-ambsac61]: PA254-IA1. Repeated Ambrose passage retained in full,with its separate margin.
+
+[^xxiv-q6-cyr417]: PA254-IA1. Historical IV.17 retained. Full wax analogy and mutual indwelling preserved.
+
+[^xxiv-q6-cyr1013]: PA255. Historical X.13 retained; compare 1 Corinthians 6:15. Interrogative construction preserved.
+
+[^xxiv-q6-cyrwax2]: PA255. Full repeated wax analogy retained; relation through love distinguished from natural participation.
+
+[^xxiv-q6-cyr1126]: PA255. Printed patientiae rendered patience; unusual reading remains unresolved, not silently changed to wisdom. Historical XI.26 retained.
+
+[^xxiv-q7-tert]: PA255. Repeated passage and apparently displaced margin retained. Compare On the Crown 3.
+
+[^xxiv-q7-origgen10]: PA255. Historical homily number retained; evening and morning imagery complete.
+
+[^xxiv-q7-origlev5]: PA255–PA255-IA1. Full page join retained, including bread on the journey.
+
+[^xxiv-q7-hilary]: PA255-IA1. Attribution as printed; exact work unidentified.
+
+[^xxiv-q7-cyppray6]: PA255-IA1. Historical sermon number retained; daily reception and exclusion clauses complete.
+
+[^xxiv-q7-cypdaily]: PA255-IA1. Separate repeated excerpt retained.
+
+[^xxiv-q7-chrysfruit]: PA255-IA1. Repetition retained. Nulla participatio rendered absence of participation. Mixta cum fiducia remains provisionally with mingled confidence; collation unresolved.
+
+[^xxiv-q7-chrystim5]: PA255-IA1. Printed homily number and concluding pointer retained.
+
+[^xxiv-q7-jerapol]: PA255-IA1. Repeated Roman custom passage retained.
+
+[^xxiv-q7-jerep29]: PA255-IA1. Printed third-person report and historical epistle number retained; concordance unresolved.
+
+[^xxiv-q7-ambmustard]: PA255-IA1. Historical Ambrose attribution retained, not independently authenticated.
+
+[^xxiv-q7-ambrep]: PA256. Printed II.3 retained; repeated sacramental forgiveness argument complete.
+
+[^xxiv-q7-ambblood]: PA256. No work specified in heading. Body/soul distinction and testament wordplay retained.
+
+[^xxiv-q7-ambsac46]: PA256. Short repeated excerpt retained independently.
+
+[^xxiv-q7-ambdaily]: PA256. Greek terms transliterated; historical explanation of epiousion and annual Eastern practice preserved as source claims.
+
+[^xxiv-q7-ambjob]: PA256. Compare Job 1:5. Opening comparative fragment retained. Elevatio rendered ascension.
+
+[^xxiv-q7-augdog53]: PA256. Historical Augustine attribution and chapter53 retained; authorship not authenticated. Final reading pointer preserved.
+
+[^xxiv-q7-aug118]: PA256-IA1. Historical epistle118 retained; daily and weekly customs all preserved.
+
+[^xxiv-q7-augmedicine]: PA256-IA1. Repeated medicine passage retained independently.
+
+[^xxiv-q7-augmanna]: PA256-IA1. No separate marginal note is printed beside this excerpt. Comparison and both reverential practices retained.
+
+[^xxiv-q7-augfast]: PA256-IA1. Printed manna margin occurs beside fasting paragraph; placement retained without silent reassignment.
+
+[^xxiv-q7-augannual]: PA256-IA1. Annual commemoration exception retained.
+
+[^xxiv-q7-augnocompel]: PA256-IA1. Concluding reading pointer retained. Exact historical context of coercion statement remains for concordance.
+
+[^xxiv-q7-cyr337]: PA256-IA1. Printed III.37 retained; full warning and final exhortation preserved. Historical chapter concordance unresolved.
+
+[^xxiv-q7-platina]: PA257 (printed running page357). Historical numbering fifth pontiff and reign of Trajan retained; chronology and exact Platina passage unverified.
+
+[^xxiv-q7-apostcanon]: PA257. No marginal note printed. Apostolic canon identification to be checked; do not infer apostolic-era authorship from title.
+
+[^xxiv-q7-antioch]: PA257. No marginal note printed. Council citation retained without supplied date or canon number.
+
+[^xxiv-q7-agde]: PA257. No marginal note printed. Three festival requirements retained; historical canon concordance open.
+
+[^xxiv-q8-chrystim]: PA257. Printed 2Timothy1 Homily2 retained. Full minister/sacrament distinction preserved.
+
+[^xxiv-q8-chrysmatt51]: PA257. Printed Matthew24 Homily51 retained; modern concordance unresolved.
+
+[^xxiv-q8-chrysmatt83]: PA257. Printed Matthew26 Homily83 retained. Compare Matthew26:18. Both tables and transformation language preserved.
+
+[^xxiv-q9-chrys51]: PA257-IA1. Historical Matthew24 Homily51 retained. Simon refers to the money-related episode; compare Acts8:18–24. Source judgement retained without expansion.
+
+[^xxiv-q9-chrysruler]: PA257-IA1. Printed Matthew26 Homily83 retained; ruler, consul and wearer of diadem all preserved.
+
+[^xxiv-q9-chrysdisciples]: PA257-IA1. Full exclusion and Judas comparison retained.
+
+[^xxiv-q9-chryslife]: PA257-IA1. Full first-person vow and exception for unknown impurity preserved.
+
+[^xxiv-q9-aug102]: PA257-IA1. Printed Augustine Questions on the Testament question102 retained as historical attribution, not authenticated authorship. Compare John12:6. Judicial accusation argument retained in full.
+
+[^xxiv-q9-augjudge]: PA257-IA1. No separate margin printed. Final suscepti rendered person received; compressed judicial phrasing remains for further collation. Tapered compositor layout rendered as prose.
+
+[^xxiv-end]: PA257-IA1. Printed Greek TELOS translated END. This closes the main loci text; following indexes and supplementary matter still require inventory and translation.

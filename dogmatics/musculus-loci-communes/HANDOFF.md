@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **9fdbe14**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **f6f49c1**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVIII–XX complete. XXI outline and Scripture collection complete;QI11/11,QII16/16,QIII37 headings/36 margins,QIIII20 headings/19 margins complete;QV13/13 complete;QVI13/13 complete. All six XXI questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA245, XXIII Question IV, Ambrose.**
+- Latest translation: all twenty-four main loci reach the printed END at PA257-IA1 (T294). Both original indexes remain to translate. XVI QIIII count discrepancy and other whole-source audit items remain open.
+- **Exact next untranslated point: PA258, post-text matter and indexes.**
 
 ## Source acquisition and limitations
 
@@ -908,3 +908,59 @@ QIII27/27 complete;QIV8/8 partial. Fourteen excerpts/margins added. EusebiusIII2
 ## T280 — XXIII Question IV continued
 
 Eleven excerpts/margins added;QIV19/19 partial. Full Ambrose Jacob three-paragraph join retained. Historical locators and mustard opening flagged. Resume PA245 Ambrose.
+
+## T281 — XXIII Question IV continued
+
+Fifteen excerpts/margins added;QIV34/34 partial. Psalm130 and Meditations joins complete;full Simplicianus examples retained. Historical compilation attributions disclosed. Bulk T272–T280 push verified at f6f49c1. Resume PA246 Bernard.
+
+## T282 — XXIII Question IV complete
+
+Eleven excerpts/margins added;QIV45/45 complete. Bernard page joins and all comparisons retained. Resume PA247 QV Origen.
+
+## T283 — XXIII complete
+
+QuestionV9/9 complete. Whole locus: Scripture139labels;QI7/7,QII81/79,QIII27/27,QIV45/45,QV9/9. All source examples retained;historical citations remain selectively checked rather than exhaustively authenticated. Resume PA248-IA1 next locus.
+
+## T284 — XXIV Lord’s Supper begun
+
+Nine outline points,three Scripture labels,and QI6/6 translated. Source substantia/praesentia distinction retained. Resume PA249-IA1 Chrysostom.
+
+## T285 — XXIV Question I continued
+
+Thirteen excerpts/margins added;QI19/19 partial. IrenaeusV2.3 and AmbroseMysteries9 parallel checks recorded. Chrysostom sensory clause translated literally and flagged;historical anonymous locators remain open. Resume PA250-IA1 Bernard.
+
+## T286 — XXIV Question I complete;II begun
+
+Twenty-two excerpts/margins added;QI28/28 complete;QII13/13 partial. Full Cyprian join and all sacramental qualifications retained. Annotation on Tertullian explicitly distinguished from author’s text. Resume PA252 Epiphanius.
+
+## T287 — XXIV Question II complete
+
+Fourteen headings/ten margins added;QII27headings/23margins including appendix complete. Four excerpts have no separate margin. All five appendix paragraphs and relative dates retained with historical reservations. Resume PA253 QIII.
+
+## T288 — XXIV Questions III–IV complete;V begun
+
+QIII2/2,QIV4/3 complete;QV2/2 partial. Justin full liturgical and charity descriptions retained. Constance1415 versus relative136-year figure flagged as suggesting earlier inherited chronology. Resume PA253-IA1 Chrysostom.
+
+## T289 — XXIV Question V complete;VI begun
+
+Thirteen excerpts/margins added;QV8/8 complete;QVI7/7 partial. Full Jerome and Chrysostom page join retained. Persius and unusual Latin flagged. Resume PA255 Cyril.
+
+## T290 — XXIV Question VI complete; VII begun
+
+Fourteen excerpts and margins added. QVI10/10 complete; QVII11/11 partial. Origen page join and all repetitions retained. Resume PA256 Ambrose.
+
+## T291 — XXIV Question VII continued
+
+Six excerpts and margins added from PA256. QVII17/17 partial. Resume PA256-IA1 Augustine.
+
+## T292 — XXIV Question VII continued
+
+Seven excerpts and six margins added from PA256-IA1. QVII24/23 partial; manna excerpt has no separate printed margin. Resume PA257 Platina.
+
+## T293 — XXIV Questions VII and VIII complete
+
+Seven excerpts and four margins added from PA257 (printed357). QVII28/24; QVIII3/3 complete. Three council excerpts have no printed margins. Resume PA257-IA1 QuestionIX.
+
+## T294 — Main loci body reaches END
+
+XXIV QuestionIX complete, six excerpts/five margins, including printed TELOS. Main loci body now translated through PA257-IA1. This does not complete the volume: following indexes/supplementary matter, outstanding source audits and final PDF/DOCX remain. Resume PA258.

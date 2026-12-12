@@ -1,7 +1,7 @@
 {
-  "master_sha256": "e1c64b808fc687e67f41c477a905e43e0bc24fbcf7279efbbb7ff8c17e717b17",
-  "word_count_including_notes_and_anchors": 390223,
-  "footnote_definitions": 2422,
+  "master_sha256": "fcf7ce9cd68a51c5310063d4c58da5c9e8d5e397b1ef64b6db706004e1cb8e89",
+  "word_count_including_notes_and_anchors": 406373,
+  "footnote_definitions": 2577,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA245, XXIII Question IV, Ambrose next. QIV19/19 partial."
+    "PA258, post-text matter and indexes. XXIV QIX complete6/5; main loci text reaches printed END."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

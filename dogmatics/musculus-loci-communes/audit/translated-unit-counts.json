@@ -1545,11 +1545,81 @@
       "actual_marginal_notes": 27
     },
     {
-      "unit": "LocusXXIII-QIV-partial",
-      "expected_extracts": 19,
-      "actual_extracts": 19,
-      "expected_marginal_notes": 19,
-      "actual_marginal_notes": 19
+      "unit": "LocusXXIII-QIV",
+      "expected_extracts": 45,
+      "actual_extracts": 45,
+      "expected_marginal_notes": 45,
+      "actual_marginal_notes": 45
+    },
+    {
+      "unit": "LocusXXIII-QV",
+      "expected_extracts": 9,
+      "actual_extracts": 9,
+      "expected_marginal_notes": 9,
+      "actual_marginal_notes": 9
+    },
+    {
+      "unit": "LocusXXIV-QI",
+      "expected_extracts": 28,
+      "actual_extracts": 28,
+      "expected_marginal_notes": 28,
+      "actual_marginal_notes": 28
+    },
+    {
+      "unit": "LocusXXIV-QII-including-appendix",
+      "expected_extracts": 27,
+      "actual_extracts": 27,
+      "expected_marginal_notes": 23,
+      "actual_marginal_notes": 23
+    },
+    {
+      "unit": "LocusXXIV-QIII",
+      "expected_extracts": 2,
+      "actual_extracts": 2,
+      "expected_marginal_notes": 2,
+      "actual_marginal_notes": 2
+    },
+    {
+      "unit": "LocusXXIV-QIV",
+      "expected_extracts": 4,
+      "actual_extracts": 4,
+      "expected_marginal_notes": 3,
+      "actual_marginal_notes": 3
+    },
+    {
+      "unit": "LocusXXIV-QV",
+      "expected_extracts": 8,
+      "actual_extracts": 8,
+      "expected_marginal_notes": 8,
+      "actual_marginal_notes": 8
+    },
+    {
+      "unit": "LocusXXIV-QVI",
+      "expected_extracts": 10,
+      "actual_extracts": 10,
+      "expected_marginal_notes": 10,
+      "actual_marginal_notes": 10
+    },
+    {
+      "unit": "LocusXXIV-QVII",
+      "expected_extracts": 28,
+      "actual_extracts": 28,
+      "expected_marginal_notes": 24,
+      "actual_marginal_notes": 24
+    },
+    {
+      "unit": "LocusXXIV-QVIII",
+      "expected_extracts": 3,
+      "actual_extracts": 3,
+      "expected_marginal_notes": 3,
+      "actual_marginal_notes": 3
+    },
+    {
+      "unit": "LocusXXIV-QIX",
+      "expected_extracts": 6,
+      "actual_extracts": 6,
+      "expected_marginal_notes": 5,
+      "actual_marginal_notes": 5
     }
   ]
 }

@@ -282,5 +282,19 @@ T277,PA240,PA241 QII end,XXIII QII complete81/79,translated,Scans/raw OCR compar
 T278,PA241 QIII,PA242-IA1 end,XXIII QIII21/21 partial,translated,Scans/raw OCR compared;Origen Basil Jerome joins complete,Historical attributions and awkward Latin disclosed,PA243 Ambrose
 T279,PA243,PA243-IA1 end,XXIII QIII27/27 complete;QIV8/8 partial,translated,Scans/raw OCR compared;Origen join complete,Eusebius/Galatians/Ephesians parallels checked;source variants retained,PA244 Chrysostom
 T280,PA244,PA244-IA1 end,XXIII QIV19/19 partial,translated,Scans/raw OCR compared;full Ambrose join retained,Historical sermon attributions and mustard opening flagged,PA245 Ambrose
-PENDING,PA245,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
+T281,PA245,PA246 before Bernard,XXIII QIV34/34 partial,translated,Scans/raw OCR compared;Psalm130 and Meditations joins complete,Historical Augustinian compilations flagged;source wording retained,PA246 Bernard
+T282,PA246 Bernard,PA247 QIV end,XXIII QIV45/45 complete,translated,Scans/raw OCR compared;Bernard joins complete,Historical numerals and Fulgentius syntax disclosed,PA247 QV
+T283,PA247 QV,PA248 end,XXIII QV9/9 complete;whole locus complete,translated,Scans/raw OCR compared;Origen joins complete,Categorical formulations retained;historical authorship disclosed,PA248-IA1 next locus
+T284,PA248-IA1,PA249 end,XXIV outline9 Scripture3 QI6/6,translated,Scans/raw OCR compared;all outline points and labels retained,Substantia/praesentia distinction flagged;historical locators open,PA249-IA1 Chrysostom
+T285,PA249-IA1,PA250 end,XXIV QI19/19 partial,translated,Scans/raw OCR compared;all repeated excerpts retained,IrenaeusV2.3 and AmbroseMysteries9 parallels checked;contradictory final Chrysostom clause flagged,PA250-IA1 Bernard
+T286,PA250-IA1,PA251-IA1 end,XXIV QI28/28 complete;QII13/13 partial,translated,Scans/raw OCR compared;Cyprian page join complete,Annotation versus Tertullian distinction;historical attributions and variants flagged,PA252 Epiphanius
+T287,PA252,PA252-IA1 end,XXIV QII27 headings/23 margins complete,translated,Scans/raw OCR compared;Toledo join and five-paragraph appendix retained,Relative dates and unlocated council/author sources disclosed,PA253 QIII
+T288,PA253,PA253-IA1 Basil end,XXIV QIII2/2 QIV4/3 complete;QV2/2,translated,Scans/raw OCR compared;full Justin paragraphs retained,Justin historical numbering/wording;Constance date discrepancy noted,PA253-IA1 Chrysostom
+T289,PA253-IA1 Chrysostom,PA254-IA1 end,XXIV QV8/8 complete;QVI7/7 partial,translated,Scans/raw OCR compared;Chrysostom join and full Jerome passage retained,Historical numerals;Persius allusion;mixta cum fiducia flagged,PA255 Cyril
+T290,PA255,PA255-IA1 end,XXIV QVI10/10 complete;QVII11/11 partial,translated,Scans and OCR compared; full Origen page join and repeated excerpts retained,Cyril patientiae; historical attributions and mixta cum fiducia unresolved,PA256 Ambrose
+T291,PA256,PA256 end,XXIV QVII17/17 partial,translated,Scan compared with OCR; six full excerpts and margins retained,Historical attributions and Greek interpretation disclosed,PA256-IA1 Augustine
+T292,PA256-IA1,PA256-IA1 end,XXIV QVII24/23 partial,translated,Seven excerpts and six margins compared directly with scan,Historical numbers and displaced manna margin retained,PA257 Platina
+T293,PA257,PA257 end,XXIV QVII28/24 complete; QVIII3/3 complete,translated,Seven excerpts and four margins compared directly with scan,Platina chronology and historical canon/homily concordances open,PA257-IA1 QIX
+T294,PA257-IA1,PA257-IA1 END,XXIV QIX6/5 complete; main loci text ends,translated,Six excerpts and five margins compared directly with scan; TELOS retained,Historical attributions and final judicial phrasing disclosed,PA258 post-text
+PENDING,PA258,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim
