@@ -1,6 +1,6 @@
 # Handoff — Melanchthon, doctrinal writings (Corpus Reformatorum vol. XXIII)
 
-Written 2026-12-12 for the Codex/Astra session. **Nothing has been translated and no source has been downloaded into this folder.** This file only scopes the job.
+Written 2026-12-12 for the Codex/Astra session. **Updated status:** the source PDF and OCR are acquired, and a complete first English draft of the Latin Examen (CR XXIII, cols.1–102, including appendices) is saved in `examen-latin/review/examen-latin.md`. See `examen-latin/HANDOFF.md` for the current review queue. The scope discussion below is the original project plan; subsequent decisions selected a separate Latin Examen volume, a summary of its prolegomena, and deferred the German text.
 
 ## The source
 

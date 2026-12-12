@@ -1,0 +1,45 @@
+# Latin Examen — continuation state
+
+12 December 2026. User approved a separate Latin Examen volume, summary of Bindseil’s prolegomena, and deferral of the German version.
+
+## Completed
+- Downloaded complete IA OCR to ../sources-original/cr23.txt.
+- Established TRANSLATOR-BRIEF.md.
+- Saved provisional translation from the opening through the argument “Opera Trinitatis ad extra sunt indivisa” and its response in review/examen-latin.md.
+
+## Verification status
+No scanned page has yet been read. This is an OCR-based draft, NOT audited or ready for publication. The full PDF download timed out after approximately 1 MB of 30 MB; cr23.pdf is incomplete and must not be treated as the source. Individual-image retrieval also needs resolution. No column markers have been guessed. The contents, 1559 edition heading, proper names, and wording must be checked visually. Scripture wording has received only a preliminary pass.
+
+## Resume
+First acquire the scan and verify the opening draft; establish exact image-to-column mapping. Then continue at “Quod est discrimen verae invocationis in Ecclesia, et aliarum impiarum invocationum?” (OCR around line 7208). The draft now includes about 2,600 words. Greek and ambiguous readings are explicitly bracketed; these are unresolved gaps, not completed translation. Verify and replace every bracket before publication. The answer on communication of attributes was completed across the OCR page boundary.
+
+Bindseil’s introduction has NOT yet been summarized. Do not invent a summary from the handoff. Final front matter, full translation, second image reading, Scripture audit and PDF/DOCX build remain outstanding.
+
+## Retrieval update
+Individual image download succeeded using https://archive.org/download/corpusreformato03melagoog/page/n69.jpg?scale=4 (about 2.4 MB; scale may be ignored). Saved as ../sources-original/ia-n69.jpg and visually inspected: this is Bindseil’s prolegomena CXVII–CXVIII, NOT the translated opening. The earlier statement “No scanned page has yet been read” applies to the translated body. Use this confirmed leaf as the mapping anchor. Full PDF is being resumed in ../sources-original/cr23.pdf.partial; verify completeness before renaming. Greek placeholders remain unresolved.
+
+## Latest continuation
+Continued through true invocation, the Moral Law (including its three uses), and the entire section Of Sin, ending with the scriptural grounds for reigning/mortal and non-reigning/venial sin. Next: “DE LIBERO ARBITRIO. Quomodo docendi sunt homines de libertate voluntatis humanae?” at OCR approximately line 7645. This supersedes the earlier resume point. All new text remains OCR-based and unaudited. The invocation paragraph has an explicit lacuna; Greek verse quotations and Greek terminology remain unresolved. Do not present this draft as complete or publication-ready.
+
+## Workflow correction
+The user asked explicitly about the Scholastic Lutherans workflow. The repository pipeline and formatting standard, Selnecker translator brief, and Selnecker audit brief have now been read. The separately referenced memory `reference-scholastic-lutherans-workflow` has not been located as a Markdown file under ~/.claude or ~/.agents. Do not claim it was read. Resume image-based checking before adding further OCR-only tranches.
+
+IA n78 is now preserved and visually compared (CR XXIII cols. 7–8); see audit/image-check.md. This restored the invocation lacuna and corrected the damaged 1 Corinthians reference to chapter 15. Remaining images and Greek gaps still need checking. IA n81 (expected cols. 13–14, mapping to be confirmed visually) is downloading to /tmp/cr23-n81.jpg.
+
+## Image-based continuation — supersedes preceding resume points
+Complete n81 (cols.13–14) is downloaded, preserved, and read. The preceding mortal/venial-sin section has been compared with the image; the “homicidae” note is now verified. Of Free Will is translated from the heading through the complete first numbered paragraph ending “scilicet docens et cohercens membra.” Resume at “Secundo sciendum est, homines sine Evangelio, et sine Spiritu sancto...” in col.14; read its continuation in col.15 before appending. n82 is downloading to /tmp/cr23-n82.jpg (exec session 30953). Do not use a partially downloaded image as though its grey/unrendered lower area were a complete source. Earlier Greek gaps remain outstanding.
+
+## Latest verified continuation
+Appended the complete “Secundo sciendum est” paragraph across cols.14–15 and the following paragraph “Et manifestissimum est” through “Legis impletione”, using n81 and the fully visible upper portion of downloading n82. Next starts “Rursus etiam errores Manichaeorum et Enthusiastarum fugiendi sunt.” Wait for the lower portion of n82 to render before continuing. Do not claim all of n82 has been checked. Greek ἀταξίαν is now verified in this new paragraph; older Greek placeholders remain unresolved.
+
+## Latest continuation — Manichaeans and Enthusiasts
+Translated the next two complete paragraphs of col.15, from “Rursus etiam errores” through “Gratia praeeunte, comitante voluntate”, against the fully visible text of the partial n82 image. Next: “Concurrunt igitur in conversione hae causae, verbum Dei...” near the foot of col.15, continuing into col.16. Do not skip this paragraph. The original n82 download failed with connection reset; saved partial image as ../sources-original/ia-n82-partial.jpg. A retry at /tmp/cr23-n82-small.jpg (session 55714) also appears to return full resolution despite scale=3. Full PDF download session 60074 also failed with connection reset, leaving roughly 20 MB; resume rather than redownload. Earlier Greek gaps and comprehensive audit remain outstanding.
+
+## Latest continuation — Free Will finished; Justification begun
+Recovered readable bottom lines using IIIF image 83 (BookReader n82): https://iiif.archive.org/iiif/corpusreformato03melagoog$83/full/1600,/0/default.jpg . Download is /tmp/cr23-83-iiif.jpg (session 52924); progressive JPEG rendered readable text before completion. Completed Of Free Will through its final prayer and began Of Justification through “punit eam aeternis poenis”. Next: “Sciamus autem quatuor esse causas, propter quas omnes etiam non renati debent praestare disciplinam.” Read next image (IIIF 84 / BookReader n83) to complete the numbered reasons before appending. Full PDF resume session 58605 is pending. Temporary PyMuPDF environment /tmp/cr23-pdf-tools is installed; partial PDF cannot yet recover its page tree. Earlier unresolved Greek and comprehensive audit remain pending.
+
+## Latest continuation — justification, cols.16–18
+Appended the four reasons for outward discipline and subsequent paragraphs through “nullam consolationem haberemus” in col.18. Next starts “Ideo iuxta Paulum semper hoc modo definimus Iustificationem: Iustificatio est acceptio remissionis...” and crosses into col.19. Obtain IIIF 85 (BookReader n84) before appending the complete paragraph. IIIF 84 is at /tmp/cr23-84-iiif.jpg, downloading in session 53944; preserve when complete. Greek in Clement quotation was read from the image; final high-resolution accent check pending. Earlier gaps remain unresolved.
+
+## Latest continuation — definitions of justification, grace, faith
+Completed the formal definition of justification and the full questions on grace and faith, ending “ad invocationem exuscitat” in col.20. Next question: “Quomodo accipit homo remissionem peccatorum, et reconciliationem, seu iustificationem et donationem Spiritus sancti et vitae aeternae?” Its answer crosses into col.21; obtain IIIF 86 / BookReader n85 before appending. Current image: /tmp/cr23-85-iiif.jpg, session 22057 (readable progressive image; preserve on completion). Older gaps and final diacritic/Scripture/audit passes remain outstanding.
