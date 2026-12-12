@@ -1,7 +1,7 @@
 {
-  "master_sha256": "cf3e1e7cbc26eed30471410dbf5f532afc203556898f43e2b033ea87f7f4c4b5",
-  "word_count_including_notes_and_anchors": 357625,
-  "footnote_definitions": 2183,
+  "master_sha256": "f3d87badf577c37e1e8f3a84fa77ce1b111c487c0ffea83bfb50401e4bf2c898",
+  "word_count_including_notes_and_anchors": 365927,
+  "footnote_definitions": 2239,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA222-IA1, Jerome To Rusticus heading next; continue across PA223. XXI QII16/16 complete;QIII first9 extracts/9 margins."
+    "PA228-IA1, Augustine next. XXI QV8 extracts/8 margins translated."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

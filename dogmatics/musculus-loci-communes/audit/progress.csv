@@ -260,5 +260,12 @@ T255,PA218-IA1,PA219-IA1 before Enchiridion,XXI Scripture collection complete;QI
 T256,PA219-IA1 Enchiridion81,PA220-IA1 first Origen excerpt,XXI QI11/11 complete;QII1/1,translated,Enlarged scans/raw OCR compared;two page joins retained,Pelagius Demetrias27 attribution established;Enchiridion81 parallel,PA220-IA1 Sancti dicuntur next
 T257,PA220-IA1 second Origen,PA221-IA1 end,XXI QII15/15 partial,translated,Enlarged scans/raw OCR compared;Origen join complete,Gennadius attribution;Augustine a deviante correction marked,PA222 Bernard next
 T258,PA222,PA222-IA1 before Rusticus,XXI QII16/16 complete;QIII9/9,translated,Enlarged scans/raw OCR compared,Jerome parallel located;Cyprian attribution and inusta flagged,PA222-IA1 Rusticus next
-PENDING,PA222-IA1 Rusticus,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
+T259,PA222-IA1 Rusticus,PA223 before Calling of Gentiles,XXI QIII17/17 partial,translated,Scans/raw OCR compared;Rusticus join complete,Jerome Letter22.7 parallel located;difficult readings disclosed,PA223 Calling of Gentiles next
+T260,PA223 Calling of Gentiles,PA224 before Nature and Grace,XXI QIII29/29 partial,translated,Scans/raw OCR compared;Calling page join complete,ConfessionsVIII9 checked;historical sermon references flagged,PA224 Nature and Grace next
+T261,PA224 Nature and Grace,PA225 end,XXI QIII37/36 complete;QIIII1/1,translated,Three enlarged scans/raw OCR compared;two joins retained,NatureGrace36 parallel;printed26 and unde scimus flagged,PA225-IA1 Basil next
+T262,PA225-IA1,PA226 end,XXI QIIII11/11 partial,translated,Scans/raw OCR compared;John56 page join complete,John56 parallel located;prayer attribution and historical numbers flagged,PA226-IA1 Augustine next
+T263,PA226-IA1,PA227 first Lord Supper excerpt,XXI QIIII19/18 partial,translated,Scans/raw OCR compared;Bernard PeterPaul join complete,Primitiis and es readings disclosed;historical concordances open,PA227 IBIDEM
+T264,PA227 IBIDEM,PA227-IA1 end,XXI QIIII20/19 complete;QV3/3 partial,translated,Scans/raw OCR compared;full Bernard page join,In homini syntax flagged;Josephus attribution open,PA228 IBIDEM
+T265,PA228,PA228 end,XXI QV8/8 partial,translated,Enlarged scan read;raw OCR unusable,Confessions numeral provisional;historical concordances open,PA228-IA1 Augustine
+PENDING,PA228-IA1,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim

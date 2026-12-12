@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **0941f60**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **eedf50c**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVII all eight questions translated; XVIII outline20 and Scripture103labels/22pointers complete;QI13/13 andQII12/12 complete;QIII30 headings/26 margins andQIIII27/24 complete;QV18/15 complete and QVI4/4;QVII4/4;QVIII9/6;QIX8/6;QX3/2 complete;QXI4/4;QXII2/1;QXIII9/9;QXIIII13/9;QXV17 headings/16 margins;QXVI10/10;QXVII5/4;QXVIII4/2;QXIX6/6;QXX1/0 complete. All twenty XVIII questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA222-IA1, Jerome To Rusticus heading; continue across PA223.**
+- Latest translation: XVIII–XX complete. XXI outline and Scripture collection complete;QI11/11,QII16/16,QIII37 headings/36 margins,QIIII20 headings/19 margins complete;QV8/8 partial. XVI QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA228-IA1, Augustine continuation of XXI Question V.**
 
 ## Source acquisition and limitations
 
@@ -824,3 +824,27 @@ Fourteen additional extracts/fourteen margins;QII now15/15. Full Origen join and
 ## T258 — XXI Question II complete; III begun
 
 Ten additional excerpts/ten margins:QII16/16 complete;QIII first9/9. Enlarged scans/raw OCR compared. Jerome AgainstPelagiansI parallel checked;LactantiusVI19 parallel located. Historical numerals, pseudo-Cyprian attribution and inusta wording disclosed. Coverage453/554 identifiers fully traversed (81.8%), plus most PA222-IA1;101 not fully translated. Resume Jerome To Rusticus.
+
+## T259 — XXI Question III continued
+
+Eight additional excerpts/eight margins;QIII17/17 partial. Rusticus page join complete; enlarged scans and raw OCR compared. Jerome22.7 parallel located;historical numbering and difficult Rusticus/Ambrose wording disclosed. Coverage454/554 identifiers fully traversed (81.9%), plus most PA223;100 not fully translated. Resume Calling of the Gentiles.
+
+## T260 — XXI Question III continued
+
+Twelve additional excerpts/twelve margins;QIII29/29 partial. Calling of Gentiles page join complete; scans/raw OCR compared. ConfessionsVIII9 checked;Calling attribution and historical sermon concordances disclosed. Coverage456/554 fully traversed identifiers (82.3%), plus most PA224;98 not fully translated. Resume Nature and Grace26.
+
+## T261 — XXI Question III complete; IV begun
+
+Nine additional headings/eight margins. QIII37 headings/36 margins complete (Antony heading includes second anonymous-elder report);QIIII1/1. Marian exception, council decree and explanation retained in full. Scans/OCR compared;two joins complete. NatureGrace36 parallel located;printed26 and unde scimus flagged. PA225 is visibly numbered229, a new foliation error; continuous Antony join confirms sequence. Coverage459/554 identifiers (82.9%);95 remain. Resume PA225-IA1 Basil.
+
+## T262 — XXI Question IV continued
+
+Ten additional excerpts/ten margins;QIIII11/11 partial. Full John56 page join retained;scans/raw OCR compared. John56 parallel located;prayer attribution and historical numerals disclosed. Coverage461/554 identifiers (83.2%);93 remain. Resume PA226-IA1.
+
+## T263–T264 — XXI Question IV completed; Question V begun
+
+T263 adds eight excerpts/seven margins;T264 completes the full Bernard foot-washing excerpt across PA227–PA227-IA1 and adds QV first three excerpts/margins. QIIII total20 headings/19 margins complete;QV3/3 partial. Primitiis, es and In homini readings explicitly disclosed. All supplied text retained, including suspended syntax and historical attributions. Coverage464/554 identifiers (83.8%);90 remain. This is identifier coverage, not final physical-source audit. Resume PA228 IBIDEM after Augustine Psalm118.
+
+## T265 — XXI Question V continued
+
+Five excerpts/five margins added from PA228 enlarged scan;raw OCR unusable and not relied upon. QV8/8 partial. Coverage465/554 identifiers (83.9%);89 remain. Resume PA228-IA1 Augustine.

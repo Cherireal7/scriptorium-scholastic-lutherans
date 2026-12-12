@@ -16825,7 +16825,365 @@ We are therefore righteous when we confess ourselves sinners, and our righteousn
 
 This is a human being's true wisdom: to know himself imperfect. And, so to speak, the perfection of all the righteous in the flesh is imperfect.[^xxi-q3-jerome2]
 
-<!-- RESUME: PA222-IA1, Jerome To Rusticus heading next; continue across PA223. XXI QII16/16 complete;QIII first9 extracts/9 margins. -->
+### Jerome, To Rusticus
+
+*[Marginal note: If the greatest saints were sinners, if the purest wheat had chaff, what can be said of us?]*
+
+No one, indeed, is clean from sin, even if his life has been only one day; yet the years of his life are innumerable. Even the stars themselves are not clean in his sight, and against his angels he has devised something perverse. If there is sin in heaven, how much more on earth? If there is offense in those who are free from bodily temptation, how much more in us, who are surrounded by frail flesh and say with the apostle: “Wretched man that I am! Who will deliver me from the body of this death?” For good does not dwell in our flesh; nor do we do what we wish, but what we do not wish. The soul desires one thing, while the flesh is compelled to do another.
+
+But if some are called righteous in the Scriptures, and not only righteous but righteous in God's sight, they are called righteous according to that righteousness of which it was said above: “The righteous person falls seven times and rises again”; and according to the saying that the iniquity of the unrighteous person will not harm him on whatever day he turns. Indeed, Zacharias, the father of John, who is described as righteous, sinned in that he did not believe and was immediately condemned to silence. And Job, who at the beginning of his book is described as righteous, unspotted, and blameless, is afterward shown to be a sinner both by God's words and by his own confession. If Abraham, Isaac, and Jacob, and also the prophets and apostles, were by no means without sin, if the purest wheat had chaff mixed with it, what can be said of us?[^xxi-q3-rusticus]
+
+### Jerome, Letter to Algasia, Question 8
+
+*[Marginal note: No saint is without sin.]*
+
+In saying these things we do not flatter vices, but follow the authority of the Scriptures: no human being is without sin, but God has enclosed all under sin so that he might have mercy on all, except him alone who committed no sin, nor was deceit found in his mouth.[^xxi-q3-algasia8]
+
+### Jerome, Letter 88
+
+*[Marginal note: In this life we can govern sins, but cannot cut them off.]*
+
+As long as we dwell in the tent of this body and are surrounded by frail flesh, we can govern passions and disturbances with moderation; we cannot cut them off.[^xxi-q3-letter88]
+
+### Jerome, To Theodosius
+
+*[Marginal note: Infirmity succeeds infirmity in the saints.]*
+
+Because little by little I have not so much ceased from vices as begun to wish to cease, now the devil binds me with new nets, now, setting new hindrances before me, he surrounds me with seas on every side and with an ocean everywhere.[^xxi-q3-theodosius]
+
+### Jerome, Against the Pelagians, Book II
+
+*[Marginal note: The saints can be without crime, but not without sin.]*
+
+I grant that the saints are righteous; but I do not at all agree that they are without every sin. For I say that a human being can be without vice, which in Greek is called κακία; I deny that he can be ἀναμάρτητος, that is, without sin. For this belongs to God alone, and every creature is subject to sin and needs God's mercy.[^xxi-q3-pelag2]
+
+### Jerome, To Eustochium, On the Preservation of Virginity
+
+*[Marginal note: The concupiscence of the flesh in Jerome.]*
+
+O how often, while I myself was dwelling in the desert, in that vast solitude which, scorched by the sun's heat, provides monks with a dreadful dwelling, I imagined myself amid the delights of Rome![^xxi-q3-eustoch1]
+
+### In the Same Place
+
+*[Marginal note: The remnants of sin in Jerome.]*
+
+Thus I, who from fear of hell had condemned myself to such a prison, companion only of scorpions and wild beasts, often found myself among dancing girls. My face was pale from fasting, and my mind burned with desires in a cold body; and though my flesh had already died before the man to whom it belonged, only the fires of lust boiled within me.[^xxi-q3-eustoch2]
+
+### Ambrose, In Defense of David
+
+*[Marginal note: It is common to a human being to sin.]*
+
+I acknowledge that David was a human being, and there is nothing surprising in that. I acknowledge that it is common for a human being to sin, for this is no new infirmity of the human condition; and it seems more surprising if a human being is without sin than if he has committed sinful iniquities. Therefore holy David sins—I will keep you in no uncertainty: he committed adultery, devised murder, and, having devised it, carried it through. He sinned as kings commonly do, but he repented and wept, as kings do not commonly do.[^xxi-q3-david]
+
+### Ambrose, On the Calling of the Gentiles, Book II, Chapter 9
+
+*[Marginal note: Unchangeable firmness of mind does not belong to this life.]*
+
+In human beings, as long as the flesh desires against the spirit and the spirit against the flesh, and as long as the spirit is indeed willing but the flesh weak, unchangeable firmness of mind cannot be found. For truly perfect and secure happiness belongs not to this life but to another. But in the uncertainty of the present contest, where the whole of life is temptation, even victory itself, unsafe from the pride that lies in wait, is not free from the danger of change. And although divine protection gives countless of its saints the strength to persevere to the end, nevertheless it takes away from none of them that which opposes them from within themselves, so that in all their endeavors and efforts willing and unwilling always contend with one another.[^xxi-q3-calling29]
+
+### Augustine, Confessions, Book VIII, Chapter 9
+
+*[Marginal note: The character of the saints' infirmity in the flesh.]*
+
+The mind commands the body, and it is obeyed at once. The mind commands itself, and is resisted. The mind commands the hand to move, and the ease is so great that command can scarcely be distinguished from service; and the mind is mind, while the hand is body. The mind commands the mind to will: it is not another mind, yet it does not do so.[^xxi-q3-conf89]
+
+### Augustine, On the Merits of Sins, Book II, Chapter 13
+
+*[Marginal note: The saints and righteous were great, but not without sin.]*
+
+There are therefore righteous people on earth: great, strong, prudent, continent, patient, devout, merciful, bearing all temporal evils with equanimity for the sake of righteousness. But if it is true—indeed, since it is true—that “if we say we have no sin, we deceive ourselves,” and “no living person will be justified in your sight,” they are not without sin; nor does any of them swell with such arrogance as to suppose that he has no need of the Lord's Prayer for his sins, whatever they may be.[^xxi-q3-merits213]
+
+### In the Same Place, Chapter 14
+
+*[Marginal note: The most excellent of the saints are sinners.]*
+
+Thus all who in this life have been praised by the testimonies of the divine Scriptures for their good will and deeds of righteousness, and all such people who have existed after them, or exist even now, or will exist afterward, are all great, all righteous, all truly praiseworthy; yet they are not without some sin. For through the testimonies of Scripture by which we believe what is said in their praise, we also believe this: that no living person is justified in God's sight, and therefore they ask that he not enter into judgment with his servants; and that the Lord's Prayer which he handed down to his disciples is necessary not only for all the faithful collectively, but also for each individually.[^xxi-q3-merits214]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: The saints are without crime, but not without sin.]*
+
+We do indeed read of a person without crime; we read of one without blame. But we do not read of one without sin, except the Son of Man, who is one and the same as the only Son of God.[^xxi-q3-perfectcrime]
+
+### Augustine, Book of Eighty-Three Questions, Question 66
+
+*[Marginal note: All the saints serve the law of sin with the flesh.]*
+
+It is sufficiently evident that, as long as we are in this life, troubles through mortal flesh are not lacking, nor certain provocations of carnal pleasures. For although one who, being under grace, serves God's law with the mind does not yield, nevertheless he serves the law of sin with the flesh.[^xxi-q3-questions66]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: One who teaches that the saints are without sin contradicts divine Scripture.]*
+
+Whoever, therefore, thinks that in this life there has been or is any human being, or any human beings, except the one mediator between God and humanity, for whom the remission of sins was not necessary, contradicts divine Scripture.[^xxi-q3-perfectmediator]
+
+### Augustine, Sermon 5 on the Words of the Apostle
+
+*[Marginal note: The saints are chosen vessels, but fragile.]*
+
+We are human beings. Let us recognize the holy apostles as human beings: chosen vessels, but still fragile, still remaining in the flesh, not yet triumphing in the heavenly homeland.[^xxi-q3-sermon5]
+
+### Augustine, On the Correction of the Donatists, Chapter 23
+
+*[Marginal note: Concupiscence is vigorous in the members of all the saints.]*
+
+Therefore I do not wish to desire, and yet I desire, although I do not give assent to my concupiscence, although I do not go after it. For I resist, I turn my mind away, I refuse it weapons, I restrain my members; and yet there is in me what I do not wish, what the law also does not wish. With the law I wish what it wishes; therefore I agree with the law. But because I am in the flesh, I am in the mind, yet I am more in the mind than in the flesh. Because I am in the flesh, I am in the mind, I am in that which rules: for the mind rules, the flesh is ruled; and I am more in that whereby I rule than in that wherein I am ruled.[^xxi-q3-correct23]
+
+### In the Same Place, Sermon 6
+
+*[Marginal note: Sin loses its kingdom in this life; in the other it perishes.]*
+
+As far as the saints are concerned, sin loses its kingdom in this life; in the other it perishes. For here it loses its kingdom when we do not go after our concupiscences; but there it perishes, when it will be said: “Where is your contention?”[^xxi-q3-sermon6]
+
+### Augustine, Psalm 118
+
+*[Marginal note: Although the saints are far from crimes, they are nevertheless not without sin.]*
+
+But because human life upon earth is temptation, even if we are far from crimes, occasions are nevertheless not lacking in which we obey sinful desires, whether in deed, word, or thought, when, as we keep watch against greater things, certain small things creep upon us unawares. If these are gathered against us, although individually they do not crush us by their own weight, together in a heap they overwhelm us. And for this reason also, it seems to me, those who walk in the Lord's ways say: “Forgive us our debts.”[^xxi-q3-ps118small]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: How nature is said to be good when it is impossible for it to be without evil.]*
+
+Again he says that we must ask: “If human nature is good—which no one except a Manichaean or Marcion will dare to deny—how, then, is it good if it is not possible for it to be without evil? For who would doubt that every sin is evil?”
+
+We answer that human nature is good, and that it can be without evil. For we cry out to God: “Deliver us from evil.” This is not brought to completion as long as the corruptible body weighs down the soul. But through grace by faith this is being accomplished, so that at length it may be said: “O death, where is your contention? O death, where is your sting?” The sting of death is sin, and the power of sin is the law. For the law, by prohibiting, increases the desire for sin unless the Spirit pours out love, which will then be full and perfect when we see face to face.[^xxi-q3-perfectnature]
+
+### Augustine, On Nature and Grace, Chapter 26
+
+*[Marginal note: All the saints, gathered together and asked whether they were without sin, would answer with one voice: If we say that we have no sin.]*
+
+Therefore, excepting the holy virgin Mary, concerning whom, for the Lord's honor, I wish to raise no question at all when sins are discussed—for how do we know what greater grace was bestowed upon her to overcome sin in every respect, who merited to conceive and bear him who manifestly had no sin?—excepting this virgin, therefore, if we could gather all those holy men and women when they were living here and ask whether they were without sin, what do we think they would have answered: what this man says, or what the apostle John says? I ask you, whatever excellence of holiness they may have possessed in this body, if they could have been asked this, they would have cried out with one voice: “If we say that we have no sin, we deceive ourselves, and the truth is not in us.”[^xxi-q3-nature26]
+
+### Augustine, Enchiridion to Laurentius, Chapter 80
+
+*[Marginal note: Ministers of the Church are compelled to tolerate many sins of its members.]*
+
+But customary sins, for the washing away of which the blood of God's Son was poured out, although they are so great that they cause God's kingdom to be entirely closed against them, we are often compelled, seeing them, to tolerate altogether; and often, through tolerating them, even to commit some. And would that, O Lord, we may not do all the things that we shall be unable to prevent![^xxi-q3-enchir80]
+
+### Bernard, On the Lord's Advent, Homily 1
+
+*[Marginal note: Concupiscence can indeed be restrained, but is not cast out except in death.]*
+
+Thus I tell you that this kind of sin which so often disturbs us—I speak of concupiscences and evil desires—ought indeed to be restrained, and can be restrained through God's grace, so that it does not reign in us. Nor should we give our members to sin as weapons of unrighteousness; and thus there is no condemnation for those who are in Christ Jesus. But it is not cast out except in death, when we are so torn apart that the soul is separated from the body.[^xxi-q3-advent1]
+
+### Bernard, Sermon 7 on the Threefold Benefit of Advent
+
+*[Marginal note: The threefold misery of the human race in this life.]*
+
+A threefold misery is common to the human race; and all of us who dwell in the region of the shadow of death, in bodily infirmity, in the place of temptation, if we observe carefully, labor miserably under this threefold affliction. For we are easily deceived, fragile in resistance, and weak in action. If we wish to distinguish between good and evil, we are deceived. If we attempt to do good, we fail. If we strive to resist evil, we are cast down and overcome.[^xxi-q3-advent7]
+
+### Bernard, Sermon 3 on the Vigil of the Nativity
+
+*[Marginal note: In this life all are exposed to three evils.]*
+
+If we were in that house, not made by hands, eternal in the heavens, where no enemy enters and no friend departs, there would be nothing to fear. But now we are exposed to three most malicious and powerful winds: the flesh, the devil, and the world. These strive to extinguish the enlightened conscience, breathing evil desires and unlawful impulses into our hearts and troubling you so suddenly that you can scarcely perceive whence you come or where you are going. Of these, although two often cease, from the third no one has ever obtained a truce in its blowing.[^xxi-q3-vigil3]
+
+### Blessed Antony
+
+*[Marginal note: The saints are not secure, because some remnant of sin always remains.]*
+
+A person is never good, even if he desires to be good, unless God dwells in him, because no one is good except God alone. Therefore we must always accuse ourselves and never be secure; for we always discover something remaining in us on account of which we are compelled to pray: “Forgive us our debts.”
+
+A certain elder was asked how some people said that they saw the appearance of angels. To this he replied: “Blessed is he who always sees his own sin and does not boast of visions of angels.”[^xxi-q3-antony]
+
+### Augustine, The City of God, Book XXI, Chapter 27
+
+*[Marginal note: Even the saints who live most righteously are compelled to pray: Forgive us our debts.]*
+
+But because sins exist, we therefore say: “Forgive us our debts”; it is not that they exist because this is said. For through this prayer the Savior wished to show us that, however righteously we live amid the darkness and infirmity of this life, we are not without sins for whose forgiveness we ought to pray. God also admonished the priests of the old law of this very thing through sacrifices, because he commanded them to offer first for their own sins, then for the people's.[^xxi-q3-city2127]
+
+### Council of Milevis
+
+It was decreed that whoever says that in the Lord's Prayer the saints say “Forgive us our debts” in such a way that they do not say this for themselves, because this petition is no longer necessary for them, but for others who are sinners among their people; and that for this reason each of the saints does not say “Forgive me my debts,” but “Forgive us our debts,” so that the righteous person is understood to ask this for others rather than for himself—let him be anathema.
+
+For the apostle James was holy and righteous when he said: “For in many things we all offend.” For why was “all” added, unless so that this statement should agree also with the psalm, where we read: “Do not enter into judgment with your servant, for no living person will be justified in your sight”; and with the prayer of the most wise Solomon: “There is no person who does not sin”; and with the book of Job: “He sets a seal upon the hand of every person, so that every person may know his infirmity”? Hence also holy and righteous Daniel, when he said in prayer in the plural, “We have sinned, we have committed iniquity,” and the other things which he truthfully and humbly confesses there, afterward said, lest these things should be thought—as some suppose—to concern not his own sins but rather those of his people: “While I was praying and confessing my sins and the sins of my people to the Lord our God.” He did not wish to say “our sins,” but spoke of his people's sins and his own, because as a prophet he foresaw that those who understand so wrongly would arise.[^xxi-q3-milevis]
+
+## Question IIII. Where must the saints take refuge while the remnants of sin remain, so that sinning and having sinned may not harm them, etc.?
+
+### Answer
+
+### Origen, Homily 3 on Psalm 36
+
+*[Marginal note: Every human being is prone and ready to fall.]*
+
+Every human being, as far as human frailty is concerned, is both weak and ready to fall. Let us therefore keep watch; and if at any time a fall threatens through infirmity, let us entreat the Lord to send us his Word and his Wisdom, to support and raise up those who are about to fall.[^xxi-q4-origen3]
+
+### Basil, Question 13
+
+*[Marginal note: The infirm saints must not despair in this age, which is the time of grace and mercy.]*
+
+Should one who has sinned after baptism despair of salvation, etc.? If it is possible to number the multitude of God's mercies and to measure God's greatness, let despair arise by comparison with the multitude and greatness of sins. But if these sins, as is likely, can be subjected to measure and can be numbered, while it is impossible to measure God's mercy and number his compassions, this is not a time for despair but for acknowledging mercy and condemning sins, whose remission is set forth in Christ's blood.[^xxi-q4-basil13]
+
+### Ambrose, Second Preparatory Prayer for Mass
+
+*[Marginal note: Against despair amid the infirmities of the flesh, set the examples of the publican and the thief on the cross.]*
+
+O in how many things I have offended and do offend! Yet despair does not steal upon me when I consider the publican justified in the temple, when I behold the thief confessing on the cross and passing from the cross into Paradise, when I contemplate Mary washed in the fountain of mercy after many guilty crimes, and Peter recovering the grace of apostleship after his denial. But I ask you, ineffable mercy: grant to me, to whom you have given confidence from so many examples, the publican's groans, the thief's confession, the harlot's tears, and the weeping of the apostle who denied you.[^xxi-q4-ambroseprayer]
+
+### Augustine, Psalm 102
+
+*[Marginal note: The infirmity remaining in the flesh is great, but the Physician's mercy is greater.]*
+
+After the remission of sins you bear an infirm body; there must be certain carnal desires which titillate you and suggest unlawful pleasures to you, but they come from your sickness. For you still bear infirm flesh. Death has not yet been swallowed up in victory. Even the soul itself is shaken by disturbances after the remission of sins. It is still amid the dangers of temptations; it takes delight in certain suggestions, sometimes consents to some, and is captured. It is sickness. “And he heals all your diseases.” All your diseases will be healed; do not fear. “They are great,” you will say, but the Physician is greater. No disease presents itself to the almighty Physician as incurable; only allow yourself to be treated, and do not repel his hands.[^xxi-q4-ps102]
+
+### Augustine, On John, Tractate 56, on Chapter 13
+
+*[Marginal note: Why those washed in baptism need the washing of their feet.]*
+
+The Lord says—Truth speaks—that even one who has been washed needs to wash his feet. What, my brothers, what do you think this means, except that in holy baptism a person is washed wholly—not apart from the feet, but entirely? Nevertheless, when afterward one lives amid human affairs, one certainly treads upon the earth. Human affections themselves, without which we do not live in this mortality, are therefore like feet: through them we are affected by human affairs, and so affected that, if we say we have no sin, we deceive ourselves and the truth is not in us.
+
+Thus he who intercedes for us washes our feet daily. And we confess in the Lord's Prayer itself that we daily need to wash our feet—that is, to direct the paths of our spiritual steps—when we say: “Forgive us our debts, as we also forgive our debtors.” For if, as it is written, we confess our sins, assuredly he who washed his disciples' feet is faithful and just to forgive us our sins and cleanse us from every sin.[^xxi-q4-john56]
+
+### Augustine, Psalm 42
+
+*[Marginal note: Sins must continually be acknowledged, and forgiveness hoped for.]*
+
+Strive to be righteous; and however righteous you may be, confess that you are a sinner, and always hope for mercy. Secure in this humble confession, address your soul which troubles you and makes a tumult against you: “Why are you sad, my soul, and why do you trouble me?” Perhaps you wished to hope in yourself. Hope in the Lord, not in yourself. For what are you in yourself? What are you of yourself? Let him be holiness in you who received wounds for you and says: “Hope in the Lord.”[^xxi-q4-ps42]
+
+### Augustine, On the Merits of Sins, Book II, Chapter 4
+
+*[Marginal note: How concupiscence in the saints is healed.]*
+
+If, therefore, we have consented to these desires of the flesh's concupiscence through an unlawful inclination of the will, to heal this we say: “Forgive us our debts.” But so that we may not consent to it, let us implore help, saying: “And lead us not into temptation.”[^xxi-q4-merits24]
+
+### In the Same Place, Book III, Chapter 13
+
+*[Marginal note: Daily sins are to be expiated by supplication.]*
+
+As for their saying that some people already exercising their own reason and will have lived or do live in this age without that sin, we should wish that it may come to pass; yet we must not be confident as though it had come to pass. For those who wish and strive for this and implore it with worthy supplication have whatever sins remain released daily through this: that we truthfully say in that prayer, “Forgive us our debts.” Whoever says that this prayer was unnecessary in this life for any human being, even one who is holy and knows and does God's will, except the one Holy of Holies, is greatly mistaken.[^xxi-q4-merits313]
+
+### Augustine, Book of Questions to Hilary, Question 1
+
+*[Marginal note: The Lord's Prayer is necessary for all the saints.]*
+
+For the Lord's Prayer is necessary for everyone. The Lord gave it even to the very rams of the flock, that is, his apostles, and each person must say to God: “Forgive us our debts.”[^xxi-q4-hilary1]
+
+### Augustine, On the Perfection of Righteousness
+
+*[Marginal note: The saints are armed by the righteousness of faith against the infirmity of the flesh.]*
+
+In this conflict, therefore, we put on that righteousness by which we live here through faith, and with it we are, as it were, clad in armor. We also take up judgment, which we exercise even against ourselves for our own benefit when we condemn our sins by accusing them.[^xxi-q4-perfectarmor]
+
+### In the Same Place
+
+*[Marginal note: Faith governs the sins of the saints.]*
+
+Then in this life in which we live by faith our heart does not reprove us, if that same faith, in which one believes with the heart unto righteousness, does not neglect to reprove our sin.[^xxi-q4-perfectfaith]
+
+### Augustine, Homily 19
+
+*[Marginal note: The daily washings of the sins of the saints.]*
+
+Moreover, I am not unaware that this mortal life, established in corruptible flesh, cannot be without sins. But those daily and light sins also have their daily washings: namely, that we beat our breast and say in prayer to the Lord our God, “Forgive us our debts,” etc. Indeed, the heavenly Master himself would not teach that prayer unless he foresaw that we are sinners. For he saw what we ought to avoid, and he saw what is difficult to avoid. He who taught this daily prayer not to just any Christians, but to the apostles themselves, the rams of the flock, judged that avoiding everything is impossible.[^xxi-q4-hom19]
+
+### Augustine, Against the Pelagians, Book III, Chapter 5
+
+Since, therefore, all the righteous, both those of old and the apostles, lived by the right faith which is in Christ Jesus our Lord, and together with faith had such holy conduct that, although they could not possess such perfect virtue in this life as in the life to come after this one, nevertheless whatever sin they incurred through human infirmity was immediately wiped away by the piety of that faith itself.[^xxi-q4-pelag35]
+
+### In the Same Place
+
+*[Marginal note: Even the most excellent were sinners.]*
+
+What was more excellent among the people of old than the holy priests? Yet God commanded them first to offer sacrifice for their own sins. And what is holier among the new people than the apostles? Yet the Lord commanded them to say in prayer: “Forgive us our debts.” Therefore all the devout who groan beneath this burden of corruptible flesh and in the infirmity of this life have one hope: that we have an advocate with the Father, Jesus Christ the righteous, and he himself is the propitiation for our sins.[^xxi-q4-pelag35b]
+
+### Augustine, Psalm 74
+
+*[Marginal note: In doing evil you cannot hide from God anywhere; from an angry God there is no refuge except with God appeased.]*
+
+Wishing to do something evil, you retreat from public view into your house, where none of your enemies can see you. From the open and visible places in your house you withdraw into a chamber. You fear that someone elsewhere may know even of your chamber; you withdraw into your heart and devise it there. He is more inward in your heart. Wherever, therefore, you flee, he is there. Where will you flee from yourself? Wherever you flee, will you not follow yourself? But since he is more inward even than you yourself, there is nowhere to flee from God angry except to God appeased: there is absolutely nowhere to flee. Do you wish to flee from him? Flee to him.[^xxi-q4-ps74]
+
+### Bernard, Sermon 1, First Sunday within the Octave of Epiphany
+
+*[Marginal note: In this infirmity of the flesh the saints need many purifications.]*
+
+For the Church has not yet attained perfect purification, when Christ will present her to himself glorious, without spot or wrinkle or anything of that kind. Meanwhile she needs many purifications, so that as sins abound, pardon may abound, and as misery multiplies, so may mercy—except that the gift is not like the offense. For grace not only washes away sins but also bestows merits.[^xxi-q4-epiphany]
+
+### Bernard, Sermon 3 on the Feast of Peter and Paul
+
+*[Marginal note: Paul and Peter are set forth as an example of God's grace.]*
+
+Perhaps you sinned in the world: did you sin more than Paul? And if even in religious life itself, did you sin more than Peter? Yet they, repenting with their whole heart, obtained not only salvation but also holiness, and attained the ministry of salvation and the office of teaching sanctification. Therefore do likewise, for it is on your account that Scripture calls them men of mercy, namely, on account of the abundant mercy which they merited to obtain.[^xxi-q4-peterpaul]
+
+### Bernard, Sermon on the Words of the Apostle
+
+*[Marginal note: Perfect boasting is to fear all one's works and to trust and glory in God's grace.]*
+
+Perfect and secure boasting is when we fear all our works, as blessed Job testifies of himself, and acknowledge with the prophet Isaiah that all our righteous deeds are to be reckoned as nothing other than the cloth of a menstruating woman. Nevertheless we still trust and glory in the Lord, whose mercy toward us is so great that he guards us from graver sins, those which lead to death, and so kindly deigns to disclose to us the very offenses of our imperfection and the impurity of our conduct, and to pardon it when acknowledged, so that, firmly rooted in humility, watchfulness, and thanksgiving, we may henceforth glory not in ourselves but in the Lord.[^xxi-q4-bernwords]
+
+### Bernard, Sermon on the Lord's Supper
+
+*[Marginal note: Whether we must despair because of the remnants of sin in the flesh, which it is impossible to be without in this life.]*
+
+But what are we to do, since in this body of sin and in this evil time we cannot be without sin? Shall we despair? Far be it! “If we say,” says blessed John, “that we have no sin, we deceive ourselves, and the truth is not in us.” But if we confess our sins, God is faithful to forgive us our sins and cleanse us from all iniquity. For, so that we may have no doubt at all concerning the remission of daily sins, we have its sacrament: the washing of feet.[^xxi-q4-supper1]
+
+### In the Same Place
+
+*[Marginal note: Who is said to have been washed and yet to need the washing of feet, and why remnants of sin are left in the saints.]*
+
+He has been washed who has no grave sins, whose head—that is, his intention—and hands—that is, his work and conduct—are clean. But the feet, which are the affections of the soul, cannot be entirely clean while we walk in this dust, because the mind sometimes yields more than it ought to vanity, sometimes to pleasure or curiosity, even if only for an hour. For in many things we all offend; nevertheless let no one despise these things or esteem them lightly.
+
+For it is impossible to be saved with them; it is impossible for them to be washed away except through Christ Jesus and by Christ. Let no one, I say, slumber in ruinous security, turning aside to words of wickedness, to devise excuses for sins. For, as Peter heard from him himself, unless Christ washes us, we shall have no part with him. Yet it is not therefore necessary to be excessively anxious about them. He will forgive readily, indeed willingly, if only we forgive. For in things almost unavoidable for a human being, both negligence and excessive fear are blameworthy.
+
+Hence, in the prayer which he himself established, he wished us to pray daily for those sins. For, as we said concerning concupiscence, although he has removed condemnation, because according to the apostle “there is no condemnation for those who are in Christ Jesus,” nevertheless, to humble us he still allows concupiscence itself to live in us and afflict us grievously, so that we may perceive what grace grants us and always have recourse to his help. So also concerning these lesser sins, we are dealt with by a merciful dispensation: they are not entirely removed, but God instructs us through them, so that, since we cannot guard against the smallest sins, we may be certain that we do not overcome the greater by our own strength, and may always be fearful and entirely intent on not losing his grace, which we perceive to be necessary to us in so many ways.[^xxi-q4-supper2]
+
+## Question V
+
+### How Must the Saints Fight against Sin in This Life, until This Body of Sin Is Swallowed Up?
+
+### Answer
+
+### Chrysostom, On Genesis, Chapter 9, Homily 29
+
+*[Marginal note: Why not only the good deeds of the saints, but also their evil deeds, are set forth in Scripture.]*
+
+For this reason not only the good deeds of the saints have been written down for us, but also their sins, so that we may flee the latter and imitate the former. Nor is this all: divine Scripture shows, moreover, both righteous people who have often fallen and sinners practicing great repentance, so that from both sides we too may have sufficient assurance, and neither may the one who stands be overconfident, seeing that even the righteous have fallen, nor may the one who is in sins despair, seeing so many who have come to their senses and have been able to attain the highest summit of virtue.[^xxi-q5-chrys29]
+
+### Jerome, Against the Pelagians, Book II
+
+*[Marginal note: The disturbances of the soul can be broken and governed, but not rooted out.]*
+
+Hence Josephus also, the writer of the history of the Maccabees, said that the disturbances of the soul can be broken and governed, but not rooted out. And Cicero's five books of Tusculan Questions are filled with these discussions. For, according to the apostle, the frailty of the body and spiritual wickedness in heavenly places fight against us. As the same apostle says, the works of the flesh and the works of the spirit are manifest, and these oppose one another, so that we do not do the things we wish. If we do not do what we wish, but perform what we do not wish, how do you say that a person can be without sin if he wishes? Behold, the apostle and all the others cannot fulfill what they wish.[^xxi-q5-jerome2]
+
+### Augustine, Psalm 118
+
+*[Marginal note: What it means that it is not we who do evil, but the sin that dwells in us.]*
+
+For he said both things: “I do not do what I wish,” and “It is not I who do it, but the sin that dwells in me.” Hence we ought to understand that, when the sin which dwells in us works in us, we do not do it when our will does not consent to it at all and also restrains the members of the body, so that they do not obey its desires. For what does sin produce against our will except unlawful desires alone? If the will's consent is not given to these, a certain affection is indeed stirred, but no effect follows.[^xxi-q5-ps118]
+
+### In the Same Place
+
+*[Marginal note: When we commit sin, and when it is not we but the sin dwelling in us that does it.]*
+
+There are, therefore, desires of sin which we are forbidden to obey. These desires accordingly work sin; if we obey them, we too do it. But if, obeying the apostle, we do not obey them, it is not we who do it, but the sin which dwells in us. If, however, we had no unlawful desires, neither we nor sin would work anything evil in us. Moreover, the movement of unlawful desire, which we do not ourselves produce by obeying it, is nevertheless also said to be something we do, because it is not the vigor of another nature, but the sickness of our own. We shall be wholly healed of this sickness when we have been made immortal in both soul and body.
+
+Therefore, because we walk in the ways of the Lord, we do not obey the desires of sin; and because we are not without sin, we have the desires of sin. Thus we ourselves now do not produce them, since we do not obey them; rather, the sin dwelling in us does so by stirring them up.[^xxi-q5-ps118b]
+
+### Augustine, On John, Tractate 41, on Chapter 8
+
+*[Marginal note: Let us take away the reign of sin, which we cannot be without.]*
+
+He does not say, “Let it not exist,” but, “Let it not reign.” As long as you live, sin must be in your members; at least let its reign be taken away, so that what it commands is not done. Anger rises: do not give anger a hand or foot with which to rage. That irrational anger would not rise unless sin were in your members. But take away its reign; let it have no weapons with which to fight against you. It will even learn not to rise when it begins to find no weapons. For if the mind holds the weapons, the members are not moved into the service of raging sin. Let the inward commander hold the citadel, for he stands under a greater Commander who will help him. Everyone who strives toward perfection ought to endeavor to do this, so that concupiscence itself, to which the members are not given in obedience, may diminish daily in the person who advances.[^xxi-q5-john41]
+
+### Augustine, On True Innocence, Chapter 92
+
+*[Marginal note: Peace must not be made with concupiscence; war must be declared.]*
+
+It belongs to human sickness to take delight in sinning in mortal flesh; but a disciple and lover of the virtues ought not to grant peace to this concupiscence, but to declare war upon it.[^xxi-q5-innocence92]
+
+### Augustine, Confessions, Book X, Chapter 32
+
+*[Marginal note: No one ought to be secure in this life.]*
+
+No one ought to be secure in this life, which is called wholly a temptation, lest one who could become better from being worse should also become worse from being better. There is one hope, one confidence, one firm promise: your mercy.[^xxi-q5-conf1032]
+
+### Augustine, Psalm 75
+
+*[Marginal note: Sin in saints who resist is sin, but sin which has lost its reign.]*
+
+Although it is not possible now for there to be no carnal desires, we must not consent to them. Therefore the apostle did not say, “Let there be no sin in your mortal body,” for he knew that as long as it is mortal, sin is in it. But what does he say? “Therefore let not sin reign in your mortal body.” What does “Let it not reign” mean? He himself explained: “To obey,” he says, “its desires.” There are desires; they are unlawful desires. Your body is not without its desires. Do not follow the desires themselves; do not consent to them. There is sin in you, but it has lost its reign when sin no longer reigns in you.[^xxi-q5-ps75]
+
+<!-- RESUME: PA228-IA1, Augustine next. XXI QV8 extracts/8 margins translated. -->
 
 
 
@@ -20672,3 +21030,115 @@ This is a human being's true wisdom: to know himself imperfect. And, so to speak
 [^xxi-q3-jerome1]: PA222-IA1. Historical BookI retained. Quotations compare Proverbs18:17 in the Latin tradition, Isaiah43:26, and the combined language of Galatians3:22/Romans11:32. The source’s formulation enclosed all things under sin is retained.
 
 [^xxi-q3-jerome2]: PA222-IA1. Parallel located in Jerome Against the PelagiansI: https://www.newadvent.org/fathers/30111.htm . The paradox imperfect perfection is retained without simplification.
+
+[^xxi-q3-rusticus]: PA222-IA1–PA223. Full page join retained. The opening juxtaposes a life of one day with innumerable years; this unusual wording is preserved pending independent collation. The phrase concerning perversity in angels is likewise retained as printed, without silently replacing it with a familiar biblical version. Scriptural allusions include Job14:4–5 in the Greek/Latin tradition, Job4:18 and25:5, Romans7, Proverbs24:16, Ezekiel33:12 and Luke1:20. Exact letter concordance remains open.
+
+[^xxi-q3-algasia8]: PA223. Printed Question8 retained. The exception refers to Christ, with1Peter2:22. The combined Pauline formulation enclosed all under sin is retained as printed.
+
+[^xxi-q3-letter88]: PA223. Historical Letter88 retained; modern numbering unresolved. The margin calls these sins while the body says passions and disturbances; that distinction is preserved.
+
+[^xxi-q3-theodosius]: PA223. The compiler gives no letter number. The extended sea/ocean metaphor is preserved; exact concordance remains open.
+
+[^xxi-q3-pelag2]: PA223. Printed BookII retained. Greek κακία and ἀναμάρτητος retained with normalized accents; distinction between vice and sin preserved.
+
+[^xxi-q3-eustoch1]: PA223. Parallel in Jerome Letter22.7 located, https://scholarly.romanletters.org/letters/jerome/22/?view=original . The source prints the desert recollection as a separate excerpt, followed by a second excerpt from the same passage.
+
+[^xxi-q3-eustoch2]: PA223. Same Letter22.7 parallel. Both separate excerpts and margins are retained; the intervening material of the original letter is not imported. Ante hominem suum iam carne praemortua is rendered literally as flesh dying before the man to whom it belonged.
+
+[^xxi-q3-david]: PA223. Printed Ambrose title retained. The awkward peccatum iniquitas fecit is provisionally rendered committed sinful iniquities; exact Latin reading requires further collation. The distinction between devising and carrying through murder, followed by repentance, is retained.
+
+[^xxi-q3-calling29]: PA223–PA223-IA1. Full page join retained. Printed Ambrose attribution retained as historical; De vocatione omnium gentium also circulates under Prosper, and authorship is not certified here. The opening and contrast of willing/unwilling are translated in full.
+
+[^xxi-q3-conf89]: PA223-IA1. Parallel checked in ConfessionsVIII.9, https://www.newadvent.org/fathers/110108.htm . The short compiler extract ends before the longer original explanation of divided willing.
+
+[^xxi-q3-merits213]: PA223-IA1. Printed II.13 retained; quotations compare1John1:8 and Psalm142:2 (modern143:2). The complete catalogue of virtues is preserved.
+
+[^xxi-q3-merits214]: PA223-IA1. Printed II.14 retained. The temporal sequence past/present/future and distinction between all collectively and each individually are retained.
+
+[^xxi-q3-perfectcrime]: PA223-IA1. Both crimen and querela are preserved as crime and blame. The exception of the Son of Man/Son of God is explicit in the source.
+
+[^xxi-q3-questions66]: PA223-IA1. Printed abbreviated Book83 Questions66 expanded as Book of Eighty-Three Questions, Question66. Romans7:25 underlies the final contrast; precise section remains open.
+
+[^xxi-q3-perfectmediator]: PA223-IA1. The explicit exception of the one mediator is retained; compare1Timothy2:5.
+
+[^xxi-q3-sermon5]: PA224. Printed historical Sermon5 on the Words of the Apostle retained; modern sermon number remains open.
+
+[^xxi-q3-correct23]: PA224. Printed chapter numeral provisionally read23. Repeated clauses are retained. The final quo rego is construed whereby I rule, in contrast with in quo regor, wherein I am ruled. Exact work/sermon concordance remains open.
+
+[^xxi-q3-sermon6]: PA224. The source shifts from a chapter heading to In the same place, Sermon6; that sequence is preserved without inventing a different citation. Contention follows the printed contentio; compare1Corinthians15:55.
+
+[^xxi-q3-ps118small]: PA224. Printed Psalm118 retained. The image of individually light offenses overwhelming by their accumulated weight is preserved, along with Matthew6:12.
+
+[^xxi-q3-perfectnature]: PA224. The objection and answer are both retained. Printed Marcion, not silently replaced with another adjective or name. Biblical language compares Matthew6:13, Wisdom9:15,1Corinthians15:55–56 and13:12. Contentio is rendered contention as printed.
+
+[^xxi-q3-nature26]: PA224–PA224-IA1. Entire Marian exception and page join retained. Printed chapter26 differs from chapter36 (§42) in the parallel at https://logoslibrary.org/augustine/nature/36.html . Printed unde enim scimus is rendered as a question how do we know; the parallel English construes it affirmatively from Him we know. Independent Latin collation is still needed for punctuation and force; the 1563 wording is not silently harmonized.
+
+[^xxi-q3-enchir80]: PA224-IA1. Printed chapter80. The awkward omnia tolerare is retained as tolerate altogether. The final non omnia ... faciamus means may we not do all, not may we do none; the source’s wording is retained pending fuller collation.
+
+[^xxi-q3-advent1]: PA224-IA1. Printed Homily1 retained; Romans6:12–13 and8:1 supply the scriptural language. The statement concerning death and separation of soul/body is retained in full.
+
+[^xxi-q3-advent7]: PA224-IA1. Printed Sermon7 and abbreviated title expanded. All three infirmities and their three applications are preserved.
+
+[^xxi-q3-vigil3]: PA224-IA1. The three winds and the contrast of two intermittently ceasing with the third never ceasing are retained; the compiler does not explicitly identify the third in that final sentence.
+
+[^xxi-q3-antony]: PA224-IA1–PA225. One printed heading contains both Antony’s saying and a separate report about an unnamed elder; both retained, including the page join. Exact collection and attribution of the second report remain unresolved.
+
+[^xxi-q3-city2127]: PA225. Printed XXI.27 retained. The causal contrast concerning the Lord’s Prayer and the priests’ sacrifices is preserved; compare Hebrews7:27.
+
+[^xxi-q3-milevis]: PA225. Council name retained as printed; exact canonical transmission/number remains open. Entire decree and explanatory paragraph retained, including anathema. Quotations compare James3:2, Psalm143:2,1Kings8:46, Job37:7 and Daniel9:5,20. No marginal note is printed for this heading.
+
+[^xxi-q4-origen3]: PA225. Printed Homily3 on Psalm36 retained. The closing casuros is rendered those who are about to fall, preserving its prospective force.
+
+[^xxi-q4-basil13]: PA225-IA1. Printed Question13; precise collection remains unidentified. The opening question and etc. are retained. The conditional contrast between measurable sins and immeasurable mercy is complete.
+
+[^xxi-q4-ambroseprayer]: PA225-IA1. Prayer attribution and preparatory-Mass designation follow the printed heading; Ambrosian authorship is not independently established. Mary and the harlot are retained as the prayer’s identifications, not asserted here as a modern harmonization of Gospel persons.
+
+[^xxi-q4-ps102]: PA225-IA1. Historical Psalm102 corresponds to modern103. The printed Sanat & omnes languores tuos is translated as the quoted healing promise. All stages of temptation, consent and capture are retained.
+
+[^xxi-q4-john56]: PA225-IA1–PA226. Full page join retained. Parallel located in Augustine Tractate56 on John13:6–10, https://www.newadvent.org/fathers/1701056.htm . The complete excerpt, daily intercession and prayer petition included, is translated from the scan.
+
+[^xxi-q4-ps42]: PA226. Printed Psalm numeral provisionally read42. The refrain occurs in the Psalm41–42 (modern42–43) sequence; exact exposition section remains open.
+
+[^xxi-q4-merits24]: PA226. Printed II.4 retained. Both prayer petitions are preserved, with the distinction between healing consent already given and asking help not to consent.
+
+[^xxi-q4-merits313]: PA226. Printed III.13 retained. Hope that sinlessness may occur is distinguished from confidence that it has occurred; the exception Holy of Holies is retained.
+
+[^xxi-q4-hilary1]: PA226. Printed abbreviated Questions to Hilary, Question1 retained; exact title/letter concordance remains open. The rams metaphor is translated literally.
+
+[^xxi-q4-perfectarmor]: PA226. The printed qua hic ex fide vivitur is rendered by which we live here through faith. The armor and self-judgment metaphors are retained.
+
+[^xxi-q4-perfectfaith]: PA226. Separate same-place excerpt. The margin’s regit is rendered governs, not silently changed to covers. Compare Romans10:10 and1John3:21 for the body’s scriptural language.
+
+[^xxi-q4-hom19]: PA226-IA1. Historical Homily19 designation retained; precise concordance remains open. Daily washings and the rams metaphor are preserved.
+
+[^xxi-q4-pelag35]: PA226-IA1. The printed excerpt begins Cum itaque and leaves the construction suspended. The English preserves this rather than supplying an absent main clause. Historical III.5 retained.
+
+[^xxi-q4-pelag35b]: PA226-IA1. The source reads primitiis, literally with firstfruits; the present rendering first provisionally interprets a possible corruption of primitus. This reading requires collation and is not silently certified. Compare Hebrews7:27 and1John2:1–2.
+
+[^xxi-q4-ps74]: PA226-IA1. Psalm74 heading retained; exact parallel remains unlocated. The clause Quando autem & teipso interior es appears to print es where the context calls for est. The English provisionally supplies the third-person sense he is; this is an explicit editorial interpretation, not a certified source reading.
+
+[^xxi-q4-epiphany]: PA226-IA1. Historical sermon designation retained. The distinction between washing sins and bestowing merits is explicit in the print; compare Ephesians5:27 and Romans5:15.
+
+[^xxi-q4-peterpaul]: PA226-IA1–PA227. Full page join and marginal note preserved. Meruerunt is translated merited; religious life renders in ipsa religione.
+
+[^xxi-q4-bernwords]: PA227. Exact sermon concordance remains open. Compare Job9:28, Isaiah64:6 and1Corinthians1:31. The source’s metaphor for righteous deeds is retained without euphemistic substitution.
+
+[^xxi-q4-supper1]: PA227. The source explicitly calls foot-washing a sacrament. Its wording and quotation boundaries are retained; compare1John1:8–9.
+
+[^xxi-q4-supper2]: PA227–PA227-IA1. Entire excerpt and page join retained. The awkward printed In homini namque quasi inevitabilibus is rendered provisionally as in things almost unavoidable for a human being; the syntactic difficulty remains open. Compare James3:2, Psalm140:4 (modern141:4), John13:8 and Romans8:1. The final distinction between condemnation removed and concupiscence remaining is preserved.
+
+[^xxi-q5-chrys29]: PA227-IA1. Printed Genesis9/Homily29 retained; exact edition concordance remains open. The source’s illa/ista antecedents are rendered by the sense of avoiding sins and imitating good deeds.
+
+[^xxi-q5-jerome2]: PA227-IA1. Historical attribution of a Maccabean history to Josephus is retained as Jerome’s report; work identification and authorship require external checking. Cicero’s five Tusculan books are retained. The quotation blends Pauline expressions; compare Ephesians6:12, Galatians5:17–19 and Romans7:15–20.
+
+[^xxi-q5-ps118]: PA227-IA1. Psalm118 (modern119) designation retained. Compare Romans7:15–20. The distinction between an affection being stirred and an effect following is preserved; exact exposition section remains open.
+
+[^xxi-q5-ps118b]: PA228. Raw OCR for this page is effectively unusable; translated directly from enlarged scan. Full two-paragraph distinction between desire, consent and the sickness of our own nature retained.
+
+[^xxi-q5-john41]: PA228. Printed Tractate41 on John8 retained. The source alludes to Romans6:12–13. Military imagery, including the inward commander and greater Commander, retained; exact Latin edition concordance remains open.
+
+[^xxi-q5-innocence92]: PA228. Printed chapter92 retained. As elsewhere, On True Innocence is a transmitted compilation associated with Prosper, not an independently authenticated Augustinian work under this title; precise chapter concordance remains open.
+
+[^xxi-q5-conf1032]: PA228. Chapter numeral provisionally read32; exact historical division requires collation. The shift from general exhortation to addressing divine mercy is retained.
+
+[^xxi-q5-ps75]: PA228. Historical Psalm75 (modern76) heading retained; exact exposition section remains open. Romans6:12 is the biblical quotation. The source distinguishes sin’s presence from its reign.
