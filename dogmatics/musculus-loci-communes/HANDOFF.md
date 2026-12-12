@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **b4736a1**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **9fdbe14**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
 - Latest translation: XVIII–XX complete. XXI outline and Scripture collection complete;QI11/11,QII16/16,QIII37 headings/36 margins,QIIII20 headings/19 margins complete;QV13/13 complete;QVI13/13 complete. All six XXI questions translated. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA234-IA1, XXIII Question I.**
+- **Exact next untranslated point: PA245, XXIII Question IV, Ambrose.**
 
 ## Source acquisition and limitations
 
@@ -872,3 +872,39 @@ Five outline entries and45 printed Scripture labels through Isaiah43 translated;
 ## T271 — XXIII Scripture collection complete
 
 41 labels added;139 total including pure chapter pointers (some contain multiple chapter references). All canonical quotations compared local KJV;source omissions and differences explicitly retained. Coverage477/554 identifiers (86.1%);77 remain. Resume PA234-IA1 QI.
+
+## T272 — XXIII Question I complete; II begun
+
+QI7/7 complete;QII2/2 partial. Full Ambrose page join preserved. Origen rest reading bracketed, Hilary non habent retained, Augustine lacertos syntax flagged. Coverage479/554 identifiers (86.5%);75 remain. Resume PA235-IA1 Irenaeus IBIDEM.
+
+## T273 — XXIII Question II continued
+
+Fourteen excerpts/twelve margins added;QII16/14 partial. Origen page join complete;literal readings and unresolved constructions disclosed. Coverage481/554 identifiers (86.8%);73 remain. Resume PA236-IA1 Basil.
+
+## T274 — XXIII Question II continued
+
+Seventeen excerpts/margins added;QII33/31 partial. Jerome ex lege quotation differs Romans3:30 and is explicitly flagged. Ambrose Timothy/Oration headings remain unresolved. Coverage483/554 identifiers (87.2%);71 remain. Resume PA237-IA1 Ambrose IBIDEM.
+
+## T275 — XXIII Question II continued
+
+Twelve excerpts/margins added;QII45/43 partial. NatureGrace1–2 and John3 parallels located;repeated excerpt preserved. Coverage485/554 identifiers (87.5%);69 remain. Resume PA238-IA1 Augustine.
+
+## T276 — XXIII Question II continued
+
+Twenty excerpts/margins added;QII65/63 partial. Psalm55 and Gregory joins complete;full Cyril Numbers passage retained. De fauce literal and historical numerals flagged. Coverage488/554 identifiers (88.1%);66 remain. Resume PA240 Bernard.
+
+## T277 — XXIII Question II complete
+
+Sixteen excerpts/margins added;QII81/79 complete. Bernard and Fulgentius joins preserved;catchword discrepancy and Ambrose syntax disclosed. Resume PA241 QIII Origen.
+
+## T278 — XXIII Question III begun
+
+Twenty-one excerpts/margins translated;Origen,Basil,Jerome page joins complete. Qualifications concerning subsequent wrongdoing preserved. Historical attributions and uncertain Latin disclosed. Resume PA243 Ambrose.
+
+## T279 — XXIII Question III complete;IV begun
+
+QIII27/27 complete;QIV8/8 partial. Fourteen excerpts/margins added. EusebiusIII27,Chrysostom Galatians3 and EphesiansHomily5 parallel checks recorded;source omissions/variants preserved. Resume PA244 Chrysostom.
+
+## T280 — XXIII Question IV continued
+
+Eleven excerpts/margins added;QIV19/19 partial. Full Ambrose Jacob three-paragraph join retained. Historical locators and mustard opening flagged. Resume PA245 Ambrose.

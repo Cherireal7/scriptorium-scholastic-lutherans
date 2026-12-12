@@ -17727,7 +17727,849 @@ But if we receive the testimony of human beings, the testimony is greater, becau
 
 **1 John 5.** I have written these things to you who believe in the name of the Son of God, so that you may know that you have eternal life, and so that you may believe in the name of the Son of God.[^xxiii-1john]
 
-<!-- RESUME: PA234-IA1, XXIII Question I. Scripture collection complete. -->
+## Question I
+
+### Are Even the Most Excellent and Very Best Things Acceptable to God without Faith?
+
+### Answer
+
+### Origen, On Job, Tractate 1
+
+*[Marginal note: We are accepted before God by faith alone.]*
+
+For just as one who builds without a foundation gains nothing except loss, so likewise one who appears to do something good, if he does it without faith, gains nothing. For just as all things are possible for the believer, so that he may be saved and find refreshment with him in whom he has believed, so nothing is possible for the unbeliever: neither that he should be saved, nor that he should find refreshment, nor that he should enter into life. For he did not lie who says: “Seek the Lord, and your soul will find [rest].” But if you do not seek in faith, you cannot enter into life. For just as, unless the sun shines upon the face of the earth, none of its fruits grows, develops, or ripens, so likewise, unless truth has shone through faith in human souls, they will never be acceptable before God.[^xxiii-q1-origen1]
+
+### In the Same Place
+
+*[Marginal note: Without faith nothing is acceptable to God.]*
+
+For just as nothing is delightful to human beings without light, so likewise nothing is delightful or acceptable to God without the light of faith.[^xxiii-q1-origen2]
+
+### In the Same Place
+
+*[Marginal note: God accepts nothing without faith, because he has no need of the things which are ours.]*
+
+Nothing is more just and true than that the Creator of all things and Benefactor of all should truly be worshiped and adored. Nothing is more just or true than that he who is the God, Maker, and Provider of all should be believed as he ought, confessed, and professed. Therefore God accepts nothing without the truth of faith. For he has no need of the things which are ours, except only our souls persisting in the truth of faith, except only our conscience confessing him in the truth of faith.[^xxiii-q1-origen3]
+
+### In the Same Place
+
+*[Marginal note: Only things done in faith are acceptable to God.]*
+
+For knowing these things, blessed Job built righteousness and laid the foundation of truth. But he fitted together and covered, concealed and perfected all these things by the worship of God, that is, by faith. So must we too, O learned men, walk in faith, stand in faith, persevere in faith, and not approach infidelity or unbelievers, nor share in their gatherings or assemblies, so that all the things we do in faith may be acceptable to God.[^xxiii-q1-origen4]
+
+### Hilary, On Matthew, Chapter 13
+
+*[Marginal note: Faith perceives the mysteries of the kingdom.]*
+
+Faith perceives the mysteries of the kingdom. In those in whom it is present, it will advance and abound in the increases of its progress; but from those in whom it is absent, even what they do not have will be taken away.[^xxiii-q1-hilary13]
+
+### Ambrose, Oration on the Death of Theodosius
+
+*[Marginal note: By faith the fathers obtained testimony and left it as an inheritance to their children.]*
+
+Good is faith, of which it is written: “But the righteous person lives by faith; but if he draws back, he will not please my soul.” But let us not draw back to the loss of the soul; rather, let us cling to faith for the gaining of our soul. For in this warfare of faith our elders Abraham, Isaac, and Jacob obtained testimony, and therefore left us the inheritance of faith.[^xxiii-q1-ambrose]
+
+### Augustine, Psalm 31, in the Preface
+
+*[Marginal note: What Abraham's faith was like, by which he was justified.]*
+
+Abraham offered his son to God to be sacrificed: a great work, but from faith. I praise the superstructure of the work, but I see the foundation of faith. I praise the fruit of a good work, but in faith I recognize the root. For if Abraham did this apart from right faith, it would profit him nothing, whatever kind of work it might be. Again, if Abraham held faith, and when God commanded him to offer his son to him for sacrifice, he said within himself, “I will not do it, and yet I believe, because God delivers me even when I despise his commands,” his faith without works would be dead and would remain barren and dry like a root without fruit. What then? We must place no works before faith, that is, so that someone should be said to have worked well before faith. For those very works which are said to precede faith, although they seem praiseworthy to human beings, are empty. They seem to me like great strength and the swiftest running off the road.
+
+Therefore let no one reckon his good works before faith. Where there was no faith, there was no good work. For intention makes a work good, and faith directs intention. You will attend not so much to what a person does as to what he looks toward when he does it, and where he directs his arms under the best guidance, etc. More in the same place.[^xxiii-q1-augps31]
+
+## Question II
+
+### Is a Person Justified and Received into Grace by God Only through the Righteousness of Faith, without Works of the Law?
+
+### Answer
+
+### Tertullian, On the Resurrection
+
+*[Marginal note: Although our flesh is weak, Christ nevertheless loves it as near to himself in many ways.]*
+
+We know God to be good; from his Christ we learn that he alone is supremely good. He who commands love toward one's neighbor after love toward himself will also do what he has commanded: he will love the flesh which is near to him in so many ways. Though it is weak, strength is perfected in weakness; though it is feeble, none desire a physician except those who are ill; though it is dishonorable, we bestow greater honor upon the more dishonorable parts; though it is lost, “I have come,” he says, “to save what has perished”; though it is sinful, “I prefer,” he says, “the sinner's salvation to his death”; though it is condemned, “I,” he says, “will strike and heal.”[^xxiii-q2-tertullian]
+
+### Irenaeus, Against Valentinus, Book III, Chapter 22
+
+*[Marginal note: The good of salvation is from God, not from us.]*
+
+Therefore, for this reason the sign of our salvation, he who is Emmanuel from the virgin, is the Lord himself, because it was the Lord himself who saved them, since they did not have the means of being saved through themselves. And for this reason Paul, declaring human infirmity, says: “For I know that good does not dwell in my flesh,” signifying that the good of our salvation is not from us but from God.[^xxiii-q2-irenaeus22]
+
+### The Same Author, Book IV, Chapter 13
+
+Faith which is directed toward God justifies a person.[^xxiii-q2-iren413]
+
+### In the Same Place, Chapter 45
+
+All human beings lack the glory of God. But they are justified not by themselves, but by the coming of the Lord, those who kindle his light.[^xxiii-q2-iren445]
+
+### Origen, On Romans, Book 13
+
+*[Marginal note: Boasting is not in our righteousness, but in faith in Christ's cross.]*
+
+“But far be it from me to glory except in the cross of our Lord Jesus Christ, through whom the world has been crucified to me, and I to the world.” You see the apostle glorying neither in his righteousness, nor in his chastity, nor in wisdom, nor in his other virtues or deeds, but most aptly declaring and saying: “Whoever glories, let him glory in the Lord.”
+
+For who will rightly glory even in his chastity, when he reads what is written: “If anyone looks upon a woman to desire her, he has already committed adultery with her in his heart”? Hence the prophet also says: “How will anyone boast that he has a chaste heart?” Or who will glory in wisdom, when he sees Christ, because the world through wisdom did not know God, and therefore it pleased God through foolish preaching to save believers? And again: “God chose the foolish things of the world to confound the wise.”
+
+But who will glory even in his righteousness when he hears God saying through the prophet: “All your righteousness is like the cloth of a menstruating woman”? Therefore the only righteous boasting is in faith in Christ's cross, which excludes all that boasting which descends from works of the law.[^xxiii-q2-origen13]
+
+### Origen, On Romans, Book IV
+
+*[Marginal note: Only the one who has been justified by faith has glory before God.]*
+
+But since it belongs to God alone to know the hidden things of the heart—for he himself foresees what disposition of faith dwells in each person—therefore the one who is justified by faith has glory before God alone, who alone examines hidden things and faith.[^xxiii-q2-origen4a]
+
+### In the Same Place
+
+*[Marginal note: Only the one whose faith is reckoned for righteousness, and whose sins are not imputed, is blessed.]*
+
+“Blessed is the one to whom the Lord has not imputed sin.” He therefore shows that the Lord does not refrain from imputing sin to just anyone, but that he does not reckon sins to the believer because of his faith. For just as faith was reckoned to Abraham for righteousness, so also to every believer, when faith is reckoned for righteousness, sins are certainly not imputed. For he does not say of those who are righteous that faith is reckoned to them for righteousness, because, if it were so understood, what would seem to be reckoned by grace to the righteous person—righteousness for righteousness? But certainly he says that faith was reckoned for righteousness to the one who, before he had this faith, did not have righteousness. And this is assuredly the blessed person to whom God credits righteousness without works, and to whom sin is not imputed, whose iniquities also are forgiven and whose sins, if there were any before, are covered.[^xxiii-q2-origen4b]
+
+### In the Same Place
+
+*[Marginal note: What kind of faith is reckoned for righteousness.]*
+
+Therefore the soul which has offered its faith to God like prepared wax tablets is inscribed with such letters of promise, so that God's grace may graciously be inscribed upon them. And therefore faith of this kind is reckoned for righteousness, having proved receptive to heavenly grace.[^xxiii-q2-origen4c]
+
+### Origen, On Romans, Book VIII, Chapter 10
+
+*[Marginal note: The distinction between the righteousness of Christ and of Moses.]*
+
+But observe the difference between the kinds of righteousness, and likewise between the kinds of life. For that righteousness of faith—that is, Christ, who has been made for us righteousness from God and peace—observe how it speaks: “But this is eternal life, that they should know you, the only true God, and Jesus Christ whom you have sent.” Therefore this righteousness grants not merely life, but eternal life. But that righteousness of the law says, “The person who does these things”—it did not say “forever,” but only “will live in it.” For the end of the law, as the apostle says, is Christ; nor can even the righteousness which is from the law be fulfilled without Christ, because it does not receive Christ as the end of the law.[^xxiii-q2-origen810]
+
+### Hilary, On the Trinity, Book VI
+
+*[Marginal note: True salvation and the merit of perfect faith are to believe that Christ Jesus is the Son of God.]*
+
+This, therefore, is true salvation; this is the merit of perfect faith: to have believed that Jesus Christ is the Son of God. For there is no love toward the Father in us except through faith in the Son.[^xxiii-q2-hilary6]
+
+### In the Same Place, Book X
+
+*[Marginal note: Piety is not to doubt; righteousness is to believe; salvation is to confess.]*
+
+“With the heart one believes unto righteousness, but with the mouth confession is made unto salvation.” Piety is not to doubt, and righteousness is to believe, and salvation is to confess. Not to drift into uncertainties, nor to seethe with foolish talk, nor by some reasoning to sift powers, nor to circumscribe power by a measure, nor to reconsider the causes of unsearchable mysteries, but to confess the Lord Jesus and believe that he was raised from the dead by God—this is salvation. But what madness it is to assail Jesus with questions of what he is like and of what kind he is, when salvation alone is to know precisely this, that he is Lord![^xxiii-q2-hilary10a]
+
+### In the Same Place
+
+*[Marginal note: Faith is safe, without danger.]*
+
+For faith has no danger, and every devout confession is safe in the hiddenness of God's mystery.[^xxiii-q2-hilary10b]
+
+### In the Same Place
+
+*[Marginal note: Through faith the way to life is easy.]*
+
+Therefore faith is in simplicity, righteousness is in faith, and piety is in confession. God does not call us to the blessed life through difficult questions, nor does he solicit us by the manifold forms of eloquent speech. Eternity lies for us in what is straightforward and easy: to believe that Jesus was raised from the dead by God, and to confess that he himself is Lord.[^xxiii-q2-hilary10c]
+
+### In the Same Place
+
+*[Marginal note: All things of Christ are ours.]*
+
+Christ on the cross, with the cup of vinegar, rejoices that he has accomplished all things, because, about to die, he fulfilled the prophecy. For us he was born; for us he suffered; for us he died; for us he rose again.[^xxiii-q2-hilary10d]
+
+### Hilary, On Matthew, Chapter 5
+
+*[Marginal note: Justification by faith without doubt.]*
+
+Therefore our Lord, having declared that the kingdom of heaven which the prophets announced and John preached is placed in himself, wishes it to be hoped for without any doubt concerning an uncertain will. Otherwise there is no justification by faith if faith itself becomes doubtful.[^xxiii-q2-hilarym5]
+
+### In the Same Place, Chapter 9
+
+*[Marginal note: Faith is not from merits, but merits are from faith.]*
+
+For the blind saw because they had believed; they did not believe because they had seen. From this it must be understood that what is sought must be merited by faith, and that faith must not be derived from the things obtained.[^xxiii-q2-hilarym9]
+
+### Basil, Psalm 114, Sermon 16
+
+*[Marginal note: Eternal life is given by grace, not by merit.]*
+
+For eternal rest is set before those who contend lawfully in this life. It is not repaid according to the debt and merit of works, but is bestowed, according to the grace of the most munificent God, upon those who have hoped in him.[^xxiii-q2-basil114]
+
+### Chrysostom, On Galatians, Chapter 3
+
+*[Marginal note: Faith is effective when nothing from the law has been added.]*
+
+For since they kept turning this over and over and casting it about everywhere, saying that faith is not effective unless the law is joined to it, Paul shows the contrary: when the commandments are added, faith will then profit nothing. For faith is effective when nothing from the law has been added.[^xxiii-q2-chrysgal3]
+
+### Chrysostom, On Ephesians, Chapter 1
+
+*[Marginal note: All good things are given freely.]*
+
+What do you still desire? You have been made immortal; you have been made free; you have been made a son; you have been made righteous; you have been made a brother; you have been made a coheir; you reign together; you have been glorified together. All things have been given to you freely.[^xxiii-q2-chryseph1]
+
+### In the Same Place, Chapter 2, Sermon 4
+
+*[Marginal note: He freely saves those destitute of works.]*
+
+What then? Will you say that he himself forbade us to be justified by works? By no means. But no one, he says, has been justified by works, so that in this way both God's grace and kindness might become evident. He did not turn away those who had works; rather, he freely saved those destitute of works, so that henceforth no one might have anything of which to boast.[^xxiii-q2-chryseph2]
+
+### Chrysostom, On Romans 10
+
+*[Marginal note: Whoever does not have Christ does not have the righteousness of the law either.]*
+
+If Christ is the end of the law, it follows that the person who does not have Christ, even if he seems to have the righteousness of the law, nevertheless does not have it. But the person who has Christ, even if he has not fulfilled the law, nevertheless has received the whole.[^xxiii-q2-chrysrom10]
+
+### Chrysostom, On Genesis, Chapter 21, Homily 46
+
+*[Marginal note: In Christ we find greater things than we lost.]*
+
+But the enemy of our salvation, through his envy, caused the immortal first-formed man to be condemned to death. The Lord, however, merciful and solicitous for us, through his own death again bestowed immortality upon us, so that we have found even greater things than we lost. He cast us out of paradise, and he brought us into heaven; he caused us to be condemned to death, and he gave us immortality; he deprived us of the delights of paradise, and he prepared the kingdom of heaven for us.[^xxiii-q2-chrysgen46]
+
+### In the Same Place, Chapter 29, Homily 54
+
+*[Marginal note: What true faith is.]*
+
+And let us trust the things promised by the Lord as confidently as if they had already been fulfilled. For this is true faith: not to attend to the things which are seen, even if they are altogether contrary to the promise, but only to the power of the one who promises.[^xxiii-q2-chrysgen54]
+
+### Jerome, Against the Pelagians, Book II
+
+*[Marginal note: Righteousness is not in human merit, but in God's grace.]*
+
+But he writes thus: “We judge that a person is justified by faith without works of the law, since there is one God who justifies the circumcision by the law and the uncircumcision by faith.” He clearly shows that righteousness is not in human merit but in God's grace, who receives the faith of believers without works of the law.[^xxiii-q2-jerpel2]
+
+### Jerome, Against the Pelagians, Book I
+
+*[Marginal note: We are righteous when we confess ourselves to be sinners.]*
+
+Then, therefore, we are righteous when we confess ourselves to be sinners, and our righteousness consists not in our own merit, but in God's mercy.[^xxiii-q2-jerpel1]
+
+### Jerome, On Romans, Chapter 4
+
+*[Marginal note: Faith, not the law, makes children of Abraham.]*
+
+Since, therefore, faith cannot be made void nor the promise abolished, the inheritance is not from the law but from faith. For the law does not forgive sins, but condemns them, and therefore cannot make all nations children of Abraham, because, insofar as all were found under sin, all certainly were to be punished. But faith, sins having been forgiven through grace, makes all believers children of Abraham.[^xxiii-q2-jerrom4]
+
+### Ambrose, Book V, Oration
+
+*[Marginal note: Faith, not the law, gathered the Church.]*
+
+Not the law, but the FAITH of Christ gathered the Church. For the law is not of faith, but the righteous person lives by faith. Therefore faith, not the law, makes a person righteous, because righteousness is not through the law but through Christ. But the one who rejects faith and prescribes the requirements of the law himself testifies that he is unrighteous, because the righteous person lives by faith.[^xxiii-q2-ambor5]
+
+### Ambrose, On Jacob, Chapter 2
+
+*[Marginal note: We are justified by faith, not by works.]*
+
+We are justified not by works but by faith, because the infirmity of the flesh hinders works, but the brightness of faith overshadows the error of deeds, and merits pardon for offenses.[^xxiii-q2-ambjac2]
+
+### Ambrose, On Repentance, Book I, Chapter 10
+
+*[Marginal note: No believer is excluded from pardon.]*
+
+If, therefore, you desire to recall someone who has fallen, do you exhort him to believe or not to believe? Certainly to believe. But the one who believes, according to the Lord's declaration, will have eternal life. Therefore the one who has faith has eternal life; the one who has life is not excluded from pardon. “Everyone,” he says, “who believes in him, may not perish.” When “everyone” is said, no one is excluded, no one excepted.[^xxiii-q2-ambrep110]
+
+### Ambrose, On 2 Timothy, Chapter 2
+
+*[Marginal note: Faith alone justifies.]*
+
+Clearly blessed are those whose iniquities are forgiven and whose sins are covered without labor or any work, with no work of repentance required from them except only that they believe.[^xxiii-q2-ambtim2]
+
+### Ambrose, On Duties, Book I, Chapter 29
+
+*[Marginal note: Faith is the foundation of righteousness.]*
+
+Therefore faith is the foundation of righteousness. For the hearts of the righteous meditate upon faith, and the righteous person who accuses himself places righteousness upon faith. For then his righteousness appears, if he confesses what is true.[^xxiii-q2-ambduties]
+
+### Ambrose, On the Good of Death, Chapter 12
+
+*[Marginal note: By faith we proceed to the assembly of the saints, by which the inheritance is defended even if works are lacking.]*
+
+Therefore, relying upon these things, let us proceed fearlessly to our Redeemer Jesus, fearlessly to the council of the patriarchs, fearlessly to Abraham our father. When the day comes, let us depart; let us proceed fearlessly to that assembly of the saints and gathering of the righteous. For there we shall go to our fathers; we shall go to those teachers of our faith, so that, even if works are lacking, faith may help and the inheritance may be defended.[^xxiii-q2-ambdeath12]
+
+### Ambrose, On Romans, Chapter 9
+
+*[Marginal note: Those depart from the law who do not believe in him whom the law promised alone to suffice for salvation.]*
+
+For those depart from the law who do not believe in him whom the law promised alone to suffice for salvation. Therefore they must be regarded as apostates, because, in not receiving Christ, they are guilty of violating the law.[^xxiii-q2-ambrom9]
+
+### In the Same Place, Chapter 10
+
+*[Marginal note: Whoever believes in Christ has the perfection of the law.]*
+
+“For Christ is the end of the law unto righteousness for everyone who believes,” etc. He says this because the one who believes in Christ has the perfection of the law. For since no one was justified by the law, because no one fulfilled the law except the one who hoped in the promised Christ, faith was established to believe in the perfection of the law, so that, all other things being left aside, faith might suffice for the whole law and the prophets.[^xxiii-q2-ambrom10]
+
+### In the Same Place, Chapter 11
+
+*[Marginal note: Those who believe that they are justified in Christ obtain election.]*
+
+Moreover, since all are guilty through the law, because everyone is accursed who has not continued in all things written in the book of the law to do them, those who have believed that they are justified through faith have obtained election, so that, justified, they might become children of God, mindful of Scripture saying that the righteous person lives by faith—that is, not by the law.[^xxiii-q2-ambrom11]
+
+### Ambrose, in the Preface to the Epistle to the Galatians, Chapter 2
+
+*[Marginal note: In the matter of faith the question is not what someone was, but what he is.]*
+
+For who accuses the one whom God does not accuse? For the question is not what someone was, but what he is; for past things neither condemn nor claim vengeance.[^xxiii-q2-ambgalpref]
+
+### Augustine, Psalm 58
+
+*[Marginal note: For freely given mercy we offer thanks; we do not return, repay, or requite it.]*
+
+Thanks to his mercy! What else shall I say but thanks to his grace? For we offer thanks; we do not give, return, take away, or repay favors, but only offer thanks in words; we do not make repayment. He himself saved us freely; he himself attended to our impieties; he himself sought us when we were not seeking him, found us, redeemed us, and freed us from the devil's dominion and the power of demons.[^xxiii-q2-augps58]
+
+### Augustine, Sermon 118
+
+*[Marginal note: We are made alive not in our righteousness, but in Christ's.]*
+
+“Make me alive not in my righteousness, but in yours”—that is, fill me with that love which I have desired. Help me to do what you command; give what you command. Make me alive in your righteousness, because in myself I had that whereby I might die, but that whereby I might live I find only in you. Your righteousness is Christ, who has been made for us wisdom from God, righteousness, and sanctification, so that, as it is written: “Whoever glories, let him glory in the Lord.” And in him I find your commandments which I have desired, so that in your righteousness—that is, in him—you may make me alive. For he is the Word, God; and the Word was made flesh, so that he might also be my neighbor.[^xxiii-q2-augserm118]
+
+### In the Same Place
+
+*[Marginal note: Christ's righteousness makes the ungodly godly; our own makes us proud.]*
+
+“This has been done for me because I sought your righteous ordinances,” etc. Your righteousness, certainly, by which you justify the ungodly, not mine, which never makes me godly, but proud.[^xxiii-q2-augserm118b]
+
+### In the Same Place, Sermon 24
+
+*[Marginal note: The Savior's grace found all to be transgressors.]*
+
+And through this all the sinners of the earth, with absolutely no one excepted, are rightly judged to be transgressors. For all have sinned and lack the glory of God. Therefore the Savior's grace found all transgressing, some more, others less. For the greater the knowledge of the law in anyone, the less the excuse for sin; the less the excuse for sin, the more manifest the transgression. It therefore remained that all should be helped not by their own righteousness, but by God's—that is, righteousness given by God.[^xxiii-q2-augserm24]
+
+### Augustine, On True Innocence, Question 352
+
+*[Marginal note: What true faith in Christ is.]*
+
+Faith in Christ is to believe in him who justifies the ungodly; to believe in the Mediator, without whom no one is reconciled to God; to believe in the Savior who came to seek and save what had perished; to believe in him who said, “Without me you can do nothing.” But the person who, ignorant of God's righteousness by which the ungodly is justified, wishes to establish his own does not apprehend this faith.[^xxiii-q2-innocence352]
+
+### Augustine, On Nature and Grace, Chapter 1
+
+*[Marginal note: The ungodly person is justified in Christ alone.]*
+
+Therefore the person who understands that this righteousness of God is established not in the commandment of the law, by which fear is instilled, but in the aid of Christ's grace, to which alone the fear of the law, like a schoolmaster, usefully leads, understands why he is a Christian. For if righteousness is through the law, then Christ died in vain. But if he did not die in vain, in him alone is the ungodly person justified; to the one who believes in him who justifies the ungodly, faith is reckoned for righteousness.
+
+For all have sinned and lack the glory of God, being justified freely through his blood. But whoever are thought not to belong to these “all” who have sinned and lack the glory of God certainly have no necessity of becoming Christians, because the healthy have no need of a physician, but the sick do; hence he came not to call the righteous, but sinners.[^xxiii-q2-nature1]
+
+### In the Same Place
+
+*[Marginal note: The ungodly person is justified in Christ alone.]*
+
+For if righteousness is through the law, then Christ died in vain. But if he did not die in vain, in him alone is the ungodly person justified. To the one who believes in him who justifies the ungodly, faith is reckoned for righteousness.[^xxiii-q2-nature1b]
+
+### In the Same Place, Chapter 2
+
+*[Marginal note: Human nature can in no way be justified except through faith and the sacrament of Christ's blood.]*
+
+If righteousness is through nature, then Christ died in vain. But if Christ did not die in vain, then the whole of human nature can in no way be justified and redeemed from God's most righteous wrath—that is, vengeance—except through faith and the sacrament of Christ's blood.[^xxiii-q2-nature2]
+
+### Augustine, On John, Tractate 3, on Chapter 1
+
+*[Marginal note: How we receive grace for grace is beautifully shown.]*
+
+For from his fullness we first received grace, and again we receive grace for grace. What grace did we first receive? Faith. Walking in faith, we walk in grace. For whence did we merit this? By what preceding merits of ours? Let no one flatter himself. Let him return to his conscience, search the hidden places of his thoughts, return to the course of his deeds. Let him attend not to what he is, if he is already something, but to what he was, that he might become something. He will find that he was worthy of nothing except punishment. Therefore, if you were worthy of punishment, and he came who would not punish sins but pardon sins, grace was given to you, not wages repaid.
+
+Why is it called grace? Because it is given freely. For you did not purchase by preceding merits what you received. Therefore the sinner received this first grace, that his sins should be forgiven. What did he merit? Let him ask righteousness: he will find punishment. Let him ask mercy: he will find grace.[^xxiii-q2-john3]
+
+### Augustine, On the Grace of the New Testament, Chapter 19
+
+*[Marginal note: The children of promise are children of freely given grace.]*
+
+Therefore the children of promise are children of a benefit. This is grace, which is given freely, not by the merits of the one who works, but by the compassion of the one who gives.[^xxiii-q2-newtest19]
+
+### Augustine, On the Spirit and the Letter, Chapter 17
+
+*[Marginal note: A person is justified not by precepts of a good life, but by faith.]*
+
+Therefore, having considered and discussed these things according to the strength which the Lord deigns to grant, we conclude that a person is not justified by the precepts of a good life except through faith in Jesus Christ—that is, not by the law of works, but by the law of faith; not by the letter, but by the Spirit; not by the merits of deeds, but by freely given grace.[^xxiii-q2-spirit17]
+
+### Augustine, On Grace and Free Choice, Chapter 6
+
+*[Marginal note: The perpetual justification of faith is necessary for the saints.]*
+
+Therefore it is necessary for a person that by God's grace he should not only be justified when ungodly—that is, become righteous from being ungodly, when good things are rendered to him for evil—but also, when he has already been justified by faith, that grace should walk with him and rest upon him, lest he fall.[^xxiii-q2-free6]
+
+### Augustine, Against the Pelagians, Book III
+
+*[Marginal note: Justification by faith has been given, is given, and will be given to believers.]*
+
+Therefore the times have changed, not faith. Justification through faith in Jesus Christ has been given, is given, and will be given to believers, because faith is a gift, just as grace is, not a wage.[^xxiii-q2-pelag3]
+
+### Augustine, Psalm 30
+
+*[Marginal note: Believers are not put to shame because they hope in him who does not put them to shame.]*
+
+Why grace? Because it is given freely. Why is it given freely? Because your merits did not precede it, but God's benefits came before you. Therefore let the glory belong to him who frees us. For all have sinned and lack the glory of God. In you, therefore, Lord, I have hoped, not in myself; I shall not be put to shame forever, because I hope in him who does not put to shame. Rescue me in your righteousness and deliver me. Because you did not find my righteousness in me, rescue me in yours—that is, let that rescue me which justifies me, which makes the ungodly godly, the unrighteous righteous, the blind seeing, the fallen rising, the weeping rejoicing. This frees me, not I myself.[^xxiii-q2-ps30a]
+
+### In the Same Place
+
+*[Marginal note: Our faith is our righteousness.]*
+
+I do not wish to ask you about your righteousness, for perhaps none of you would dare answer me, “I am righteous.” But I ask you about your faith. I do not yet ask how you live, but I ask what you believe. You will answer that you believe in Christ. Have you not heard the apostle: “The righteous person lives by faith”? Your faith is your righteousness.[^xxiii-q2-ps30b]
+
+### Augustine, Psalm 34
+
+*[Marginal note: The ungodly person who believes is justified by faith.]*
+
+The righteous person lives by faith, and Christ justifies the ungodly. But how does he justify the ungodly person except as one believing and confessing? For with the heart one believes unto righteousness, but with the mouth confession is made unto salvation. Therefore that thief also, although he was led from robbery to judgment and from the judge to the cross, nevertheless was justified on the cross itself. He believed with the heart and confessed with the mouth. For the Lord would not have said to one unrighteous and not already justified, “Today you will be with me in paradise.”[^xxiii-q2-ps34]
+
+### Augustine, Psalm 55
+
+*[Marginal note: We are justified by faith, freely, without works.]*
+
+“You will save them for nothing”: you will save them without any preceding merits of theirs. “I who formerly was a blasphemer,” he says, “and a persecutor,” etc. No good merits of his had preceded; indeed, such things had preceded as would condemn him. He brought nothing good and was saved. What had that thief brought to the cross? From the throat he came to judgment, from judgment to the wood, from the wood to paradise. He believed, and therefore spoke. But who gave even that faith except the one who hung beside him?[^xxiii-q2-ps55]
+
+### Augustine, Psalm 70
+
+*[Marginal note: We are freed by God's righteousness alone, not our own.]*
+
+“Lord, I shall remember your righteousness alone.” O “alone”! Why did he add “alone,” I ask you? “I shall remember your righteousness” would have sufficed. “Alone,” he says, entirely, where I do not think of my own. For what do you have that you did not receive? But if you received it, why do you glory as though you had not received it? Your righteousness alone frees me. The only things that are mine are sins.[^xxiii-q2-ps70a]
+
+### In the Same Place, Sermon 2
+
+*[Marginal note: We are justified by grace, not by our merits.]*
+
+Grace is given freely, for unless it were free, it would not be grace. Moreover, if it is grace because it is free, nothing of yours preceded your receiving it. For if any good works of yours preceded it, you received a payment, not a free gift. But the payment which was owed to you is punishment. Therefore our being freed is not due to our merits, but to his grace. Let us therefore praise him; to him we owe all that we are and that we are made safe.[^xxiii-q2-ps70serm2]
+
+### Augustine, Psalm 18
+
+*[Marginal note: Our merits are condemnation; justification is grace.]*
+
+For all have sinned and lack the glory of God, being justified freely through his blood. Because it is free, therefore it is grace. For grace is not grace unless freely given, because we had previously done nothing good by which we might merit such gifts. Rather, because punishment would not have been inflicted without cause, the benefit was therefore bestowed freely. Nothing had preceded in our merits except that we ought to be condemned. But he saved us through the washing of regeneration, not because of our righteousness but because of his mercy.[^xxiii-q2-ps18]
+
+### Augustine, Psalm 70
+
+*[Marginal note: We have all good things from God, evil things from ourselves.]*
+
+“Lord, I shall remember your righteousness alone”: I acknowledge none of my own; I shall remember your righteousness alone. Whatever good I have, I have from you. But whatever evil I have, I have from myself. You did not repay punishment to my merits, but freely bestowed grace. Therefore I shall remember your righteousness alone.[^xxiii-q2-ps70b]
+
+### Augustine, in the Prologue to Psalm 31
+
+*[Marginal note: Only those whose sins are forgiven are blessed.]*
+
+Who are blessed? Not those in whom he has found no sin, for he has found it in all. For all have sinned and lack the glory of God. Therefore, if sins are found in all, it remains that none are blessed except those whose sins have been forgiven.[^xxiii-q2-ps31pro]
+
+### In the Same Place
+
+*[Marginal note: God does not repay the punishment owed, but gives unowed grace to believers.]*
+
+You have done nothing good, and forgiveness of sins is given to you. Your works are examined, and all are found evil. If God repaid what was owed to those works, he would certainly condemn you. God does not repay you the punishment owed, but gives grace that is not owed.[^xxiii-q2-ps31pro2]
+
+### Gregory, On Ezekiel, Book I, Homily 7
+
+*[Marginal note: Confidence must be placed not in works, but in Christ alone as advocate.]*
+
+Therefore our righteous advocate will defend us as righteous in judgment, because we also recognize and accuse ourselves as unrighteous. Let us therefore trust not in our tears, not in our deeds, but in the pleading of our advocate.[^xxiii-q2-gregez7]
+
+### Cyril, On John, Book II, Chapter 50
+
+*[Marginal note: Salvation is to be hoped for in faith alone.]*
+
+The merciful Lord commanded Moses to lift up a serpent of bronze, so that in this matter they might learn to hope for salvation through faith. For those suffering from the serpent's bite had one remedy: to look with faith upon the serpent lifted up.[^xxiii-q2-cyr250]
+
+### In the Same Place, Book IV, Chapter 26
+
+*[Marginal note: Through faith we obtain forgiveness of sins.]*
+
+You see how he removes us from sins and from the way open to iniquity, so that we may obtain forgiveness of offenses through faith in Christ. For we are justified not by works of the law, but by the grace of Christ, which has been granted to us from above through God's mercy.[^xxiii-q2-cyr426]
+
+### In the Same Place, Chapter 29
+
+*[Marginal note: Christ is the beginning and foundation in sanctification and righteousness.]*
+
+For unless you have laid the foundation of faith without any doubt, you will not be able gradually to build upon it the knowledge which is in Christ, and thus become a spiritual man. For Christ is the beginning and foundation unto sanctification and righteousness, namely through faith, and not otherwise. For in this way he dwells in us.[^xxiii-q2-cyr429]
+
+### In the Same Place, Chapter 28
+
+*[Marginal note: God alone is to be followed as teacher, and to him alone we must cling.]*
+
+From this we also learn that Christ alone is to be followed as teacher, that we must cling to him alone who can lead us to eternal life. For thus, entering the Church of the firstborn, we shall enjoy ultimate blessedness. But although it is evident from the very nature of things that Christ alone is to be followed and that salvation is had from this alone, nevertheless it will not be irrelevant to confirm it also by ancient Scripture. When the Hebrews, fleeing Egypt, hastened toward the land of promise, they were not commanded to go wherever they wished, lest, proceeding in confusion without a guide, they should wander. For thus it is written in Numbers: On the day when the tabernacle was erected, the cloud covered it; but from evening until morning there was over the tent something like the appearance of fire. So it happened continually: by day the cloud covered it, and by night something like the appearance of fire. And when the cloud which sheltered the tabernacle went forward, then the children of Israel departed, and in the place where the cloud stood, there they encamped.
+
+At the Lord's command they departed, and at his command they pitched the tabernacle. Do you see how they are commanded to encamp when the cloud stands still, and to follow it when it departs? For it is most salutary always to obey the leader. Therefore, as the people of Israel then, so now we are commanded to be joined closely to Christ. For he himself is the tabernacle, the cloud, and the fire.[^xxiii-q2-cyr428]
+
+### In the Same Place, Book V, Chapter 12
+
+*[Marginal note: Christ alone, appointed as guide of life, is to be followed.]*
+
+Let Jesus Christ alone be appointed for us as the guide of life and teacher of conduct; let us follow him alone. Keeping his commandments in both mind and deed, we shall nowhere go astray, but walking on the royal road, shall turn aside neither to the right nor to the left.[^xxiii-q2-cyr512]
+
+### Bernard
+
+*[Marginal note: Three things must be believed.]*
+
+First of all, it is necessary to believe that you cannot have forgiveness of sins except through God's pardon. Next, that you can have absolutely no good work unless he himself has also given this. Finally, that you cannot merit eternal life by any works, unless that too is freely given.[^xxiii-q2-bern3things]
+
+### Bernard, Sermon 3 in Advent
+
+*[Marginal note: Those who declare their iniquities are justified freely.]*
+
+Let us only declare our iniquities, and he will justify us FREELY, so that grace may be commended. For he loves the soul which, in his sight, both considers itself without ceasing and judges itself without pretense.[^xxiii-q2-bernadv3]
+
+### Ignatius the Martyr, Epistle 6
+
+*[Marginal note: All saints obtain salvation through Christ.]*
+
+Therefore all the saints who have ever existed—that is, both those who formerly hoped in him and awaited him, and those who now are filled with that hope and are distinguished in the Gospel that has been given—have obtained salvation through Christ alone; and, sanctified in him, they have been made most worthy of love and admiration.[^xxiii-q2-ign6]
+
+### Bernard, Sermon 3 on the Seven Fragments
+
+*[Marginal note: Three things strengthen faith in us.]*
+
+I consider three things in which my whole hope consists: the love of adoption, the truth of the promise, and the power to fulfill it. Let my foolish thought now murmur as much as it wishes, saying: Who are you? Or how great is that glory, and by what merits do you hope to obtain it? And I shall confidently answer: I know whom I have believed, and I am certain that he has adopted me in his exceeding love, that he is true in his promise, and that he is powerful in its fulfillment. For he may do whatever he wishes. This is the threefold cord which is difficult to break. I beseech you, let us hold firmly to it, let down to us from our homeland even into this prison, so that it may lift us up, draw us, and draw us all the way into the presence of the glory of the great God.[^xxiii-q2-bernfrag3]
+
+### Bernard, Sermon 61
+
+*[Marginal note: Our merits are the Lord's compassion.]*
+
+My merit, therefore, is the Lord's compassion. Clearly I am not destitute of merit so long as he is not destitute of compassion. For if the Lord's mercies are many, I am nonetheless abundant in merits. For what if I am conscious of many offenses? Surely where the offense abounded, grace also abounded still more. And if the Lord's mercies are from eternity and unto eternity, I too shall sing of the Lord's mercies forever. Shall I sing of my own righteousnesses? Lord, I shall remember your righteousness alone, for it is also mine.[^xxiii-q2-bern61]
+
+### Bernard, Sermon 23 on the Song of Songs
+
+*[Marginal note: The sole righteousness of the saints is the perpetual forgiveness of sins.]*
+
+God's purpose stands; his decree of peace stands over those who fear him, both overlooking their evils and rewarding their good things, so that in a wonderful manner not only good things but also evil things work together for their good. O truly blessed is he alone to whom the Lord has not imputed sin! For who has not had sin? No one. For all have sinned, and all lack the glory of God. Yet who shall accuse God's elect? For all righteousness it suffices me to have him alone propitious to me, against whom alone I have sinned. Everything which he himself has decreed not to impute to me is as though it had not existed. Not to sin is God's righteousness; man's righteousness is God's pardon.[^xxiii-q2-bern23]
+
+### Bernard, Sermon 5 on the Vigil of the Lord's Nativity
+
+*[Marginal note: To trust oneself is faithlessness; and what it is truly to believe.]*
+
+For to trust oneself belongs not to faith but to faithlessness; and to have trust in oneself belongs rather to distrust than to confidence. But he is faithful who neither believes in himself nor hopes in himself, having become to himself like a broken vessel, but losing his soul in such a way that he may keep it unto eternal life.[^xxiii-q2-bernnativity5]
+
+### Bernard, Sermon 50
+
+*[Marginal note: Our righteousness is not pure in this life.]*
+
+Our humble righteousness, if there is any, is perhaps upright, but not pure, unless perhaps we believe ourselves better than our fathers, who said no less truthfully than humbly: All our righteousnesses are like the cloth of a menstruating woman. For how can righteousness be pure where guilt still cannot be absent?[^xxiii-q2-bern50]
+
+### Fulgentius, To Monimus, Book I
+
+*[Marginal note: Grace wipes away every evil merit by a benefit that is not owed.]*
+
+But when God gives eternal life, he perfects, by glorifying the righteous, his own work which he began by justifying the ungodly. Both these graces, however—that is, a good life and eternal life—are in Christ Jesus our Lord. For from his fullness we have all received, and grace for grace: namely, the grace of eternal glorification for the grace of justification that is not owed, so that the grace of justification may wipe away every evil merit by a benefit that is not owed.[^xxiii-q2-fulgmon1]
+
+### In the Same Place
+
+*[Marginal note: The order of redemption.]*
+
+This, therefore, is the order of divine redemption and recompense in man: that, justified now, he should believe what, glorified then, he will receive.[^xxiii-q2-fulgorder]
+
+### In the Same Place
+
+*[Marginal note: Free grace and unowed mercy are shown in the conversion of the ungodly.]*
+
+In all these good things, so many and so great, which the Lord repays to the evil, what else is sung but mercy that is not owed? Or what else is proclaimed but free lovingkindness? For in this, that he has not dealt with us according to our sins, nor repaid us according to our iniquities, the free justification of the ungodly is manifested. And in this, that as a father has compassion on his children, so the Lord has had compassion on those who fear him, the free adoption of children shines forth through this same justification by faith.[^xxiii-q2-fulgmercy]
+
+### In the Same Place
+
+*[Marginal note: What the cause of predestination in the saints is.]*
+
+This is the cause of divine predestination in the saints: namely, the preparation of justification and adoption that are not owed. Since man's evil will did not merit this, its cause is nothing other than God's good will alone.[^xxiii-q2-fulgpredest]
+
+### In the Same Place
+
+*[Marginal note: God's mercy is free, and his wrath is not unjust.]*
+
+Such is the true Lord, that his mercy is free and his wrath is not unjust; and thus he both anticipates with goodness those unworthy persons whom he justifies, and finds worthy of punishment those whom he condemns. And thus it is evident both that, in the vessels of mercy, their being good is not from themselves but from God, and that, in the vessels of wrath, their being evil is not from God but from themselves. Therefore the vessels of mercy have been prepared for glory that is not owed, because they have obtained mercy freely.[^xxiii-q2-fulgvessels]
+
+### Maxentius, in the Little Book of Faith
+
+*[Marginal note: Since Adam no one has been saved except by faith.]*
+
+Therefore we believe that from Adam until now no one has been saved through the strength of nature, except by the gift of the grace of the Holy Spirit, in faith in the name of Jesus; because there is no other name under heaven given to men in which they must be saved, except in the name of Jesus Christ.[^xxiii-q2-maxfaith]
+
+### Ambrose, On Jacob and the Blessed Life, Book I, Chapter 6
+
+*[Marginal note: What the true and holy boasting of the godly is.]*
+
+But this also profits me, that we are not justified by works of the law. Therefore I have nothing from which I can boast in my works; I have nothing from which I have been redeemed. I shall boast, not because I am free of sin, but because my sins have been forgiven me. I shall not boast because I have been of benefit, nor because anyone has benefited me, but because Christ is an advocate for me with the Father, and because Christ's blood has been shed for me. My guilt has become for me the price of redemption, through which Christ has come to me; for my sake Christ tasted death. Guilt is more fruitful than innocence: innocence had made me arrogant; guilt has rendered me subject.[^xxiii-q2-ambjac16]
+
+### Augustine, Psalm 31
+
+*[Marginal note: Punishment is owed to our works, but God gives grace that is not owed.]*
+
+You have done nothing good, and forgiveness of sins is given to you. Your works are examined, and all are found evil. If God repaid what was owed to those works, he would certainly condemn you. For the wages of sin are death. What is owed to evil works except condemnation? What is owed to good works? The kingdom of heaven. But you have been found in evil works; if what is owed is repaid to you, you must be punished. What, then, happens? God does not repay you the punishment owed, but gives you grace that is not owed. He owed vengeance; he gives pardon.[^xxiii-q2-aug31end]
+
+## Question III
+
+### Was the exclusive particle ALONE, which we now use in teaching, also customary among the orthodox teachers of the Church?
+
+**Answer.**
+
+### Origen, On Romans, Book XIII
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+We therefore conclude that a man is justified through faith, without works of the law. And he says that the justification of FAITH ALONE suffices, so that someone who merely believes is justified, even if no work has been accomplished by him. Therefore it falls to us, who endeavor to assert that the Apostle's writing is complete and that everything holds together in its proper order, to inquire who has been justified without works, by FAITH ALONE. As far as an example is concerned, therefore, I think that thief suffices who, crucified with Christ, cried to him from the cross: Lord Jesus, remember me when you come into your kingdom. Nor is any other good work of his described in the Gospels. But for this FAITH ALONE Jesus says to him: Truly I say to you, today you shall be with me in paradise.
+
+Let us now, if you please, apply the words of the Apostle Paul to the case of this thief, and say to the Jew: Where, then, is your boasting? Certainly it is excluded; excluded, however, not through the law of works, but through the law of faith. This thief was justified through faith without works of the law, because the Lord did not inquire further about what he had previously done, nor wait to see what work he would accomplish when he had believed, but, justified by confession ALONE, took him as a companion who would enter paradise with him.[^xxiii-q3-orig13]
+
+### In the Same Place
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+But also to that woman who is mentioned in the Gospel according to Luke, Christ says: Your sins are forgiven you for no work of the law, but for FAITH ALONE. For thus it is: YOUR FAITH has saved you; go in peace. And in many places of the Gospel we read that the Savior used this manner of speaking, saying that the believer's faith was the cause of salvation. From all these things it is clear that the Apostle rightly concludes that a man is justified through faith without works of the law.[^xxiii-q3-origwoman]
+
+### In the Same Place
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+But perhaps someone, hearing these things, may grow lax and become negligent in doing good, since FAITH ALONE suffices for justification. To him we shall say that if, after justification, anyone acts unjustly, he has undoubtedly cast away the grace of justification. Nor does anyone receive forgiveness of sins for this purpose, that he may again suppose that permission to sin has been given him. For pardon is granted not for future crimes, but for past ones. Therefore, to return to our subject, a man is justified through faith; works of the law contribute nothing to his justification. But where there is no faith to justify the believer, even if someone has works from the law, nevertheless, because they are not built upon the foundation of faith, however good they may appear, they cannot justify their doer if faith is lacking, which is the seal of those who are justified by God.[^xxiii-q3-origwarning]
+
+### Eusebius, Book III, Chapter 27
+
+*[Marginal note: FAITH ALONE suffices for salvation.]*
+
+The Ebionites also judge that observance of the law must be maintained, and they consider that FAITH in Christ ALONE does not suffice for salvation.[^xxiii-q3-eus327]
+
+### Hilary
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+Hence sins are forgiven the soul which the law could not release; for FAITH ALONE justifies.[^xxiii-q3-hilary]
+
+### Basil, Sermon on Humility
+
+*[Marginal note: What perfect and complete boasting in God is.]*
+
+For this is perfect and complete boasting in God: when someone does not boast of his own righteousness, but knows that he himself is indeed unworthy of righteousness, and is justified by FAITH ALONE in Christ. And Paul boasts in his contempt for his own righteousness, and that he seeks through Christ the righteousness from God in faith, that he may know him, and the power of his resurrection, and the fellowship of his afflictions, while he is conformed to his death, if by any means he may attain to the resurrection of the dead. Here all the height of pride has fallen. He has left you nothing, O man, for arrogance, whose boasting and hope consist in mortifying all that is your own and seeking the future life in Christ. Having its firstfruits, we are already in these things, living wholly in the grace and gift of God. And indeed it is God who works in us both to will and to accomplish, according to his good will.[^xxiii-q3-basilhum]
+
+### Chrysostom, On Faith and the Law
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+Before works, faith must first be considered. I cannot prove that one who performs works of righteousness without faith has lived. But I can show that a believer without works has both lived and obtained the kingdom of heaven: no one has had life without faith. The thief, however, merely believed, and was justified by the most merciful God. And here do not tell me that he lacked time in which to live righteously and do honorable works. For I would not dispute this, but would affirm this one thing: that FAITH ALONE by itself saved him. For if he had survived and had been negligent in faith and works, he would have fallen away from salvation. But what is now being asked and discussed is that faith also by itself saved him, whereas works by themselves have never justified any of those who perform them.[^xxiii-q3-chrysfaith]
+
+### Chrysostom, On Galatians, Chapter 3
+
+*[Marginal note: By FAITH ALONE we are blessed.]*
+
+For they said: Whoever has not kept the law is liable to a curse. But he declares that the one who keeps it is accursed; and conversely, that the one who does not keep it shares in the blessing. Again they said: Whoever relies on FAITH ALONE is accursed. Here, on the contrary, he demonstrates that the one who relies on FAITH ALONE is blessed.[^xxiii-q3-chrysgal3]
+
+### Chrysostom, On Ephesians, Chapter 2, Sermon 5
+
+*[Marginal note: By FAITH ALONE Christ saved transgressors of the law.]*
+
+“Abolishing,” he says, “his law of commandments in decrees”—oh, what kindness! He had given us the law that we might observe it. But since we did not keep it, and therefore were now to be punished, he abolished the law. It is as if someone were both to take away a boy entrusted to a tutor, because he would not obey, and to free him from the tutor. How great is that kindness! What is “abolishing his [law] in decrees”? For it is a great matter. Either he thus makes a distinction between commandment and decrees, or he means faith, calling it a decree; for indeed he saved us by FAITH ALONE.[^xxiii-q3-chryseph5]
+
+### Jerome, On Romans 4
+
+*[Marginal note: By FAITH ALONE the ungodly is justified.]*
+
+God justifies the ungodly man who turns to him through FAITH ALONE, not through good works, which he did not have.[^xxiii-q3-jerrom4]
+
+### In the Same Place
+
+*[Marginal note: God's purpose forgives sins through FAITH ALONE.]*
+
+“According to the purpose of God's grace”: who purposed freely to forgive sins through FAITH ALONE.[^xxiii-q3-jerpurpose]
+
+### In the Same Place
+
+*[Marginal note: FAITH ALONE is reckoned for righteousness.]*
+
+So that all who believe from among the Gentiles are children of Abraham, since to them also FAITH ALONE is reckoned for righteousness.[^xxiii-q3-jerabraham]
+
+### In the Same Place, Romans 5
+
+*[Marginal note: By FAITH ALONE Abraham and his children are justified.]*
+
+“Therefore, being justified by faith”: having discussed the reason why none of them was justified by works, but all by faith—which he proves by the example of Abraham, whose children the Jews alone thought themselves to be—he shows the reason: that neither descent nor circumcision, but faith makes children of Abraham, who was justified by his first FAITH ALONE. Having concluded this argument, he exhorts them to have peace, because no one has been saved by his own merit, but all equally by grace.[^xxiii-q3-jerrom5]
+
+### Ambrose, On 2 Timothy, Chapter 2
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+How, then, do the Jews suppose that they are justified through works of the law by Abraham's justification, when they see that Abraham was justified not by works of the law, but by FAITH ALONE? Therefore there is no need of the law when the ungodly is justified before God through FAITH ALONE.[^xxiii-q3-ambtim]
+
+### Ambrose, On Romans, Chapter 3
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+“Justified freely, through his grace.” They have been justified freely because, doing nothing and making no return, they have been justified by FAITH ALONE, by God's gift.[^xxiii-q3-ambrom3]
+
+### In the Same Place, Chapter 4
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+Thus it has been decreed by God, says Paul, that, the law ceasing, he should require FAITH ALONE in God's grace for salvation. “As David says.” He strengthens this very point by the example of the prophet: the blessedness of the man to whom God credits righteousness without works of the law. He calls those blessed concerning whom God has ordained this: that without labor and any observance they are justified before God by FAITH ALONE.[^xxiii-q3-ambrom4]
+
+### Ambrose, On 1 Corinthians 1
+
+*[Marginal note: It has been ordained by God that the believer be justified by FAITH ALONE.]*
+
+This has been ordained by God: that he who believes in Christ should be saved, without work, by FAITH ALONE, receiving forgiveness of sins FREELY.[^xxiii-q3-ambcor1]
+
+### Ambrose, On Romans, Chapter 10
+
+*[Marginal note: FAITH ALONE is to be offered in Christ's cause.]*
+
+He says that no work of the law, but FAITH ALONE, is to be offered in Christ's cause.[^xxiii-q3-ambrom10]
+
+### In the Same Place, Chapter 11
+
+*[Marginal note: God decreed this, that through FAITH ALONE sins should be wiped away.]*
+
+And since, through the adversary's craft, sins began to be heaped up, so that through the prohibition man became more guilty, God, ever providing for man in the clemency of his goodness, decreed this: that, since even what had been sinned without the law could not be wiped away under the law, he would establish FAITH ALONE, through which the sins of all would be abolished; so that, because there was no hope for any men through the law, they might be saved by God's mercy.[^xxiii-q3-ambrom11]
+
+### Ambrose, On 2 Corinthians 3
+
+*[Marginal note: The law of the Spirit requires FAITH ALONE.]*
+
+Through Christ he gave the law of the Spirit, certainly not written in letters but made known to souls through faith; not a law which teaches visible things, but which urges that invisible things be believed, which the mind may apprehend spiritually and the eyes cannot see. This law gives liberty, requiring FAITH ALONE, so that, because one believes what one has not seen, one may merit being rescued from that condition.[^xxiii-q3-ambcor3]
+
+### Ambrose, in the Preface to the Epistle to the Galatians
+
+*[Marginal note: FAITH ALONE suffices for salvation.]*
+
+If, therefore, they understood these sayings, they would withdraw from the law, knowing that from the preaching of John the Baptist the law already ceases, so that FAITH ALONE, abridged from the law, suffices for salvation.[^xxiii-q3-ambgalpref]
+
+### Ambrose, On Philippians, Chapter 6
+
+*[Marginal note: Through FAITH ALONE Satan is conquered.]*
+
+“Put on the armor of God, so that you may stand against the nations.” God's armor is steadfast FAITH, through which ALONE Satan has always been conquered.[^xxiii-q3-ambphil6]
+
+### Augustine, Psalm 85
+
+*[Marginal note: FAITH ALONE in Christ cleanses hearts.]*
+
+For we live by faith, and of faith it has been said: Cleansing their hearts by faith. And because FAITH ALONE in Christ cleanses, those who do not believe in Christ are excluded from cleansing.[^xxiii-q3-aug85]
+
+### Augustine, On True and False Repentance, Chapter 8
+
+*[Marginal note: Through FAITH ALONE sins are forgiven.]*
+
+For through the Church's FAITH ALONE the sins are forgiven which man contracted at his origin, so that, just as he received condemnation from the sinning father, so through the faith of mother Church he may obtain forgiveness.[^xxiii-q3-augrep8]
+
+### Bernard, Sermon on David
+
+*[Marginal note: By FAITH ALONE the saints conquer all evils.]*
+
+Casting his thought wholly upon the Lord and utterly despairing of his own exertion, armed with FAITH ALONE, let him not consider Goliath's height, lest perhaps he be crushed by the mass of his greatness. For Peter also, so long as he considered neither the violence of the winds, nor the depth of the sea, nor the weight of his body, casting himself upon the Lord's word, could neither perish nor fear. But when he saw the strong wind coming, he feared, and through that very fear immediately began to sink.[^xxiii-q3-berndavid]
+
+### Bernard, Sermon 22 on the Song of Songs
+
+*[Marginal note: Justified by FAITH ALONE, they have peace.]*
+
+Therefore whoever, pierced with sorrow for sins, hungers and thirsts for righteousness, let him believe in you, who justify the ungodly; and justified through FAITH ALONE, he will have peace with God.[^xxiii-q3-bern22]
+
+### The Ordinary Gloss on the Epistle of James
+
+*[Marginal note: FAITH ALONE justifies.]*
+
+That Abraham is said to have been justified through faith without works is understood of the works which preceded: because he was righteous not through the works which he did, but by FAITH ALONE.[^xxiii-q3-gloss]
+
+## Question IV
+
+### What are the force, efficacy, and power of faith?
+
+**Answer.**
+
+### Tertullian, Book on the Resurrection, Folio 5
+
+*[Marginal note: Christ's power is perfected in our weakness.]*
+
+For thus grace also will abound still more where iniquity also has abounded. Thus also power will be perfected in weakness: saving what has perished; giving life to what is dead; healing what has been struck; treating what languishes; redeeming what has been carried off; freeing what has been enslaved; recalling what has been led astray; raising what has been struck down.[^xxiii-q4-tertres]
+
+### Origen, On Joshua, Homily 15
+
+*[Marginal note: From the history of Joshua it is shown that no kind of sin is so great that Jesus is not greater.]*
+
+Well, therefore, does he say that Jesus killed all who went out to battle. For no kind of sin is so great that Jesus, who is God's Word and wisdom, is not greater; for he overcomes and conquers all things. Do we not believe this, that every kind of sin is taken away when we come to the saving washing? For the Apostle Paul also indicates this when, after enumerating all kinds of sinners, he adds after everything and says: And these indeed you were, but you have been washed, but you have been sanctified, but you have been justified in the name of the Lord Jesus Christ.[^xxiii-q4-origjosh15]
+
+### Origen, On Luke, Homily 1
+
+*[Marginal note: Those rooted and founded in faith remain unmoved, whatever storm arises.]*
+
+Hence the Apostle also says of those who were firm and strong: That you may be rooted and founded in faith. For if someone is rooted and founded in faith, though a storm has arisen, though winds have blown, though rain has poured down, he will not be shaken loose or fall, because his building has been founded with a solid mass upon the rock.[^xxiii-q4-origluke1]
+
+### Origen, On Romans, Book IV, Chapter 4
+
+*[Marginal note: Faith's power is to make the ungodly godly.]*
+
+This faith is so great that it justifies even one who was ungodly, so that he may no longer be ungodly, like that thief who hung upon the cross and blasphemed, but may be like the one who confessed and said: Lord Jesus, remember me when you come into your kingdom.[^xxiii-q4-origrom44]
+
+### In the Same Place
+
+*[Marginal note: What is called sound faith.]*
+
+Sound faith is that which is perfect and lacks nothing; and it is that which believes. It can eat all things, that is, grasp all things. He who has it is called spiritual and judges all things, and can be offended by no saying.[^xxiii-q4-origsound]
+
+### Hilary, On the Trinity, Book VI
+
+*[Marginal note: To believe Christ the Son of God is true eternity, and this faith itself does not die.]*
+
+For when he asked Martha, who was petitioning for Lazarus, whether she believed that those who had believed in him would never die, she uttered the faith of her conscience, saying: Yes, Lord, I have believed that you are the Christ, the Son of the living God, who have come into this world. This confession is eternity, and that faith does not die. Martha, pleading for her brother's life and asked whether she believed thus, believed thus. What life, I ask, or from whom, does one expect by denying this, when to believe thus is the only life? For great is the mystery of this faith, and perfect is the blessedness of that confession.[^xxiii-q4-hiltr6]
+
+### Basil, Question 13
+
+*[Marginal note: The greatness of grace is greater than the multitude of offenses; therefore no room remains for despair, etc.]*
+
+If it is possible to number the multitude of God's mercies and to measure God's greatness, let despair arise by comparison with the multitude and greatness of sins. But if these latter, as is probable, can both be subjected to measure and be numbered, whereas it is impossible to measure God's mercy and number his compassions, this is no time for despair, but for acknowledgment of mercy and the forgiveness of sins, whose remission has been set forth in Christ's blood.[^xxiii-q4-basil13]
+
+### Chrysostom, On Romans, Chapter 5
+
+*[Marginal note: Christ paid far more than we owed.]*
+
+For Christ paid far more for us than we owed, and as much more as the sea exceeds a tiny drop. Therefore do not distrust, O man, when you see such riches of good things, nor anxiously inquire how that spark of death and sin has been dissolved and extinguished by so great a sea of gifts poured over it.[^xxiii-q4-chrysrom5]
+
+### Chrysostom, Homily 12 on the Canaanite Woman
+
+*[Marginal note: In the Canaanite woman it is shown with what confidence one must flee to Christ.]*
+
+Tell me, woman, how have you dared, although you are a sinner and unrighteous, to approach him? I, she says, know what I am doing. See the woman's prudence: she does not ask James, does not entreat John, nor go to Peter, nor attend to the company of the Apostles. She did not seek a mediator, but in place of all these took repentance as her companion, which filled the place of an advocate, and thus proceeded to the highest fountain. For this reason, she says, he descended; for this reason he took flesh and became man, so that I too might dare to speak to him.[^xxiii-q4-chryscanaan]
+
+### Chrysostom, On Galatians, Chapter 3
+
+*[Marginal note: Whence faith has the power to justify.]*
+
+But how does faith have this power, to justify? Hear: for he set these things forth beforehand and proved them with great force. For since the law was too weak to bring man to righteousness, no slight remedy was found, namely faith, which could by itself make possible what was impossible for the law. Therefore, if Scripture also says that the righteous will live by faith, rejecting the righteousness which is through the law, and if Abraham was justified by faith, it is evident that the power of faith is great.[^xxiii-q4-chrysgal3]
+
+### Chrysostom, On 1 Thessalonians, Chapter 5, Homily 9
+
+*[Marginal note: Let the believer not lose heart, but hope for and expect all good things from God, who slew his Son for our sake.]*
+
+Do not lose heart, O man, when you go to God, who did not even spare his own Son for your sake; nor grow faint amid the evils of the present life. He who gave his only-begotten Son to save you and rescue you from hell—what will he spare thereafter that would contribute to your salvation? Therefore all good things are to be hoped for. For even if we must go before the judge, who will indeed judge us, yet since he has shown such love toward us and has slain his Son for our sake, we shall fear nothing. Let us therefore hope for pleasant and great things, for we have obtained the chief point and sum of the matter, if we believe.[^xxiii-q4-chrysthess9]
+
+### Chrysostom, Psalm 50, Homily 2
+
+*[Marginal note: Sin is compared to a spider's web in relation to the Lord's mercy.]*
+
+For what is sin in relation to the Lord's mercy? A spider's web, which, when the wind blows, is nowhere to be seen.[^xxiii-q4-chrysps50]
+
+### Chrysostom, On John, Chapter 1, Homily 9
+
+*[Marginal note: Faith wipes away all sins and numbers us among God's friends.]*
+
+Yet God's kindness did not exclude them from repentance, but showed itself so kind and so accessible to them that, if only they are willing, after such great iniquity they may through faith wash away and wipe out all sins, and be numbered among his friends as though they had never committed any crime.[^xxiii-q4-chrysjohn9]
+
+### In the Same Place
+
+*[Marginal note: How great the power of faith is, is shown by a comparison.]*
+
+So great is the power of faith, so great the abundance of grace! And just as fire, if it touches the earth containing metals, very quickly makes it gold, so—and far more—baptism makes golden, instead of earthen, those whom it washes, since the Holy Spirit, like fire, enters our souls at that very hour, and, the earthly likeness having been consumed, brings forth that heavenly likeness, new and bright, shining as though from a furnace.[^xxiii-q4-chrysgold]
+
+### Ambrose, On Jacob and the Blessed Life, Book I, Chapter 6
+
+*[Marginal note: How great God's concern for our salvation was, so that we should not fear that anything at all can be denied us.]*
+
+So great was the Lord's concern for your salvation that he almost risked what was his own while gaining you. For your sake he took upon himself our losses, to join you to divine things and consecrate you to heavenly things. He also added wonderfully: He delivered him up for us all, to show that he loves all in such a way that he would deliver up his most beloved Son for each individual. For those, therefore, for whom he gave what is above all things, can it happen that he has not bestowed all things in him? For he excepted nothing, who yielded the author of all things.
+
+Therefore there is nothing which we should fear can be denied us. There is nothing in which we ought to distrust the constancy of divine generosity, whose abundance was so enduring and continual that he first predestined, then called; and those whom he called, these he also justified; and those whom he justified, these he also glorified. Will he be able to abandon those whom he has accompanied with so many benefits of his own, all the way to the rewards? Amid so many benefits of God, are any snares of an accuser to be feared?
+
+But who would dare to accuse those whom he sees elected by divine judgment? Can God the Father himself, who has provided for them, revoke his own gifts and banish from the grace of paternal affection those whom he has received by adoption? But there is fear lest the judge be too severe. Consider whom you have as judge: namely, the Father has given all judgment to Christ. Will he, then, be able to condemn one whom he redeemed from death, for whom he offered himself, whose life he knows to be the recompense of his own death? Will he not say: What profit is there in my blood if I condemn one whom I myself have saved? Then, do you consider the judge and not consider the advocate? Can he pronounce too severe a sentence who does not cease to intercede that the grace of reconciliation with the Father may be bestowed upon us?[^xxiii-q4-ambjac16]
+
+### Ambrose, Sermon 45
+
+*[Marginal note: The faith of the thief on the cross is praised.]*
+
+Therefore, just as for the one it suffices for criminality to have deserted Christ, so for the other it suffices for innocence to have believed the Lord. Thus faith makes thieves innocent, and faithlessness makes Apostles guilty. Great and perfect, therefore, was the faith in that thief. Great indeed and wonderful is the faith which believed that the crucified Christ was being glorified rather than punished.[^xxiii-q4-amb45]
+
+### Ambrose, Sermon 1 on the Grain of Mustard Seed
+
+*[Marginal note: Faith grows and increases under the cross.]*
+
+Thus Christian faith also appears at first sight to be small, lowly, and slight, not displaying its power, not exhibiting pride, not supplying grace. But when it begins to be ground by various temptations, it immediately reveals its vigor, indicates its sharpness, breathes the warmth of belief in the Lord, and is so stirred by the ardor of divine fire that it both burns itself and compels the one who shares in it to burn.[^xxiii-q4-ambmustard]
+
+### Ambrose, On 2 Timothy, Chapter 2
+
+*[Marginal note: Faith is God's foundation, and faith is the seal of God.]*
+
+God's foundation is faith, which holds what God has promised. Our faith is the seal of God's promise, which confirms God's words.[^xxiii-q4-ambtim]
+
+### Ambrose, Book III on Virgins
+
+*[Marginal note: Faith is richer than treasures and stronger than powers.]*
+
+O faith, richer than all treasures! O faith, stronger than all the body's powers![^xxiii-q4-ambvirg3]
+
+<!-- RESUME: PA245, XXIII Question IV, Ambrose next. QIV19/19 partial. -->
 
 
 
@@ -21784,3 +22626,271 @@ But if we receive the testimony of human beings, the testimony is greater, becau
 [^xxiii-pastoralheb]: PA234.1Timothy1:15–16;Titus3:4–7;Hebrews11:1–3 checked local KJV. Hebrews meruerunt is rendered merited, not silently replaced by obtained; saecula is rendered ages. All source excerpt boundaries preserved.
 
 [^xxiii-1john]: PA234.1John4:9–10;5:7–13 checked local KJV. The heavenly witnesses are present in the source and retained in full. The earthly witnesses read in unum, unto one, distinguished from the heavenly unum, one. At5:9 the print says Sed testimonium hominum accipimus, testimonium et maius est: the conditional sense if is supplied in English, and the absent explicit of God in the first comparison is not inserted. Precise et reading remains provisional. Propitiatorem at4:10 is retained as propitiator.
+
+[^xxiii-q1-origen1]: PA234-IA1. Printed On Job, Tractate1 retained; attribution and work identification remain open. The scan appears to read regem or an abbreviated requiem in the embedded quotation. Rest is a provisional bracketed rendering supported by the surrounding refreshment/life imagery and Jeremiah6:16; exact reading requires further collation. No certainty is claimed.
+
+[^xxiii-q1-origen2]: PA234-IA1. Separate same-place excerpt retained with its own marginal note.
+
+[^xxiii-q1-origen3]: PA234-IA1. Printed confiteatur et profiteatur is compressed and grammatically awkward after the passive credatur; rendered as confessed and professed by context. Both repeated nothing is more just/true clauses retained.
+
+[^xxiii-q1-origen4]: PA234-IA1. Printed occultavit is rendered concealed, not silently replaced by a more expected word. The address O viri periti and both conventicles/assemblies are preserved.
+
+[^xxiii-q1-hilary13]: PA234-IA1. The print says etiam quod non habent, even what they do not have. This unusual wording is retained; compare Matthew13:12, but it has not been silently harmonized.
+
+[^xxiii-q1-ambrose]: PA234-IA1–PA235. Full page join retained. Hebrews10:38–39 and11:2 are the evident scriptural allusions; the source turns the latter portion into exhortation and adds the three patriarchs. Exact oration section remains open.
+
+[^xxiii-q1-augps31]: PA235. Historical Psalm31 corresponds to modern32. Both paragraphs and concluding etc./compiler pointer retained. Printed lacertos optimae gubernationis is syntactically difficult; arms under the best guidance is provisional. The source expressly distinguishes good works arising from faith from works preceding faith.
+
+[^xxiii-q2-tertullian]: PA235. Historical title retained; exact chapter remains open. All six concessions and responses retained. Scriptural allusions include2Corinthians12:9;Matthew9:12;1Corinthians12:23;Luke19:10;Ezekiel18:23/32;Deuteronomy32:39. These are the source’s adapted quotations, not reconstructed full verses.
+
+[^xxiii-q2-irenaeus22]: PA235. Historical Against Valentinus III.22 designation retained; exact modern concordance remains open. Compare Romans7:18. The introductory sentence is compressed but the sign/Emmanuel/Lord sequence is retained.
+
+[^xxiii-q2-iren413]: PA235-IA1. Printed IV.13 retained; no marginal note. Exact modern section concordance remains open.
+
+[^xxiii-q2-iren445]: PA235-IA1. Printed chapter45 retained; no marginal note. Qui incendunt lumen eius literally those who kindle his light is grammatically awkward but preserved without changing the verb or inventing an object.
+
+[^xxiii-q2-origen13]: PA235-IA1. The heading prints On Romans Book13; this division is not independently verified. The body’s cum Christum videat is rendered when he sees Christ despite its awkward transition into1Corinthians1:21; no conjectural dicat is silently substituted. Allusions:Galatians6:14;1Corinthians1:31;Matthew5:28;Proverbs20:9;1Corinthians1:21,27;Isaiah64:6.
+
+[^xxiii-q2-origen4a]: PA235-IA1. The hidden disposition of faith and glory before God alone are both retained. Exact historical section remains open.
+
+[^xxiii-q2-origen4b]: PA235-IA1. Full argument retained, including righteousness for righteousness and prior lack of righteousness. Compare Romans4:3–8.
+
+[^xxiii-q2-origen4c]: PA235-IA1–PA236. Full page join dignanter retained. Prepared wax tablets renders ceris praeparatis; the soul/faith/tablets metaphor is not shortened.
+
+[^xxiii-q2-origen810]: PA236. Historical VIII.10 retained. Compare John17:3;Romans10:4–5;1Corinthians1:30. The final quia clause is awkward: because it does not receive Christ follows the printed grammatical subject without supplying an unprinted person. Exact Latin parallel is needed to resolve the syntax.
+
+[^xxiii-q2-hilary6]: PA236. Merit renders meritum in both body and margin. Exact section remains open.
+
+[^xxiii-q2-hilary10a]: PA236. Romans10:10 quotation retained. Printed causas in investigabilium Sacramentorum is grammatically difficult; the English follows the evident unsearchable mysteries sense while recording the irregular construction. All five negative clauses retained.
+
+[^xxiii-q2-hilary10b]: PA236. Separate one-sentence excerpt and margin retained.
+
+[^xxiii-q2-hilary10c]: PA236. In absoluto et facili is rendered in what is straightforward and easy. No additional conditions are supplied.
+
+[^xxiii-q2-hilary10d]: PA236. The four repeated nobis clauses are preserved separately. The source links the vinegar cup with fulfillment;compare John19:28–30.
+
+[^xxiii-q2-hilarym5]: PA236. Source incertae voluntatis ambiguity is retained as uncertainty concerning will;the owner of that will is not editorially supplied.
+
+[^xxiii-q2-hilarym9]: PA236. Merendum is rendered merited, and the distinct faith/merits relation in the margin is retained. Compare Matthew9:27–30;exact commentary section remains open.
+
+[^xxiii-q2-basil114]: PA236-IA1. Historical Psalm114/Sermon16 retained; modern Psalm116 overlaps the historical psalm. The explicit distinction between debt/merit and grace is preserved;exact homily concordance open.
+
+[^xxiii-q2-chrysgal3]: PA236-IA1. Printed Galatians3 retained. The argument specifically concerns adding the law to faith;all its repeated contrasts retained.
+
+[^xxiii-q2-chryseph1]: PA236-IA1. All eight benefits followed by the concluding free gift clause retained. Historical chapter1 designation remains open.
+
+[^xxiii-q2-chryseph2]: PA236-IA1. Full question, rejection and explanation retained. The claim that God did not reject those with works is not omitted.
+
+[^xxiii-q2-chrysrom10]: PA236-IA1. Compare Romans10:4. The possession/fulfillment distinction is explicit in the source.
+
+[^xxiii-q2-chrysgen46]: PA236-IA1. Printed Genesis21/Homily46 retained. Alternating he clauses refer first to the enemy and then to the Lord;the English retains the repeated structure. No claim that the Lord is the agent of all six clauses is intended.
+
+[^xxiii-q2-chrysgen54]: PA236-IA1. Homily numeral read54 from scan, not raw OCR55. Chapter29 retained;exact historical concordance open.
+
+[^xxiii-q2-jerpel2]: PA236-IA1. Consequential printed reading ex lege, by the law, retained in the quotation about circumcision. Romans3:30 reads by faith;the source’s wording is inconsistent with that verse and with its own following argument. Jerome II.7 is the relevant parallel cluster in https://www.newadvent.org/fathers/30112.htm , but that edition abbreviates the quotation, so the source of this apparent error remains unverified. No silent correction.
+
+[^xxiii-q2-jerpel1]: PA236-IA1. Historical BookI retained. The sentence’s confession/mercy distinction is complete.
+
+[^xxiii-q2-jerrom4]: PA237. Printed Jerome attribution retained; the Pauline commentary’s authorship is not independently authenticated here. Compare Romans4:14–16.
+
+[^xxiii-q2-ambor5]: PA237. Printed LIB.5.ORAT. retained as BookV, Oration;precise work remains unidentified. Typographic emphasis FIDES preserved as FAITH. Compare Galatians3:11–12.
+
+[^xxiii-q2-ambjac2]: PA237. Quae meretur veniam is rendered and merits pardon, referring to the brightness of faith. Printed obumbrat is rendered overshadows;not silently paraphrased as removes. Exact section remains open.
+
+[^xxiii-q2-ambrep110]: PA237. Historical I.10 retained. Compare John3:16;the source’s universal everyone and both no one clauses are preserved.
+
+[^xxiii-q2-ambtim2]: PA237. Heading appears AD THIM.2.CAP.2 and is retained as On2Timothy2. The quotation corresponds to the blessedness discussion of Romans4:6–8 rather than an obvious2Timothy passage. Attribution/title/reference remain unresolved;the explicit margin faith alone justifies is retained.
+
+[^xxiii-q2-ambduties]: PA237. Historical On Duties I.29 retained. Faith renders fides;the exact sense and chapter concordance require contextual collation.
+
+[^xxiii-q2-ambdeath12]: PA237. Full exhortation retained, including even if works are lacking. The plural praeceptores is rendered teachers;chapter12 retained.
+
+[^xxiii-q2-ambrom9]: PA237. Printed Ambrose attribution retained; exact commentary authorship remains unverified in this entry. Margin and body both preserved.
+
+[^xxiii-q2-ambrom10]: PA237-IA1. Romans10:4 and source etc. retained. The entire faith/perfection/sufficiency argument is preserved;commentary attribution remains historical.
+
+[^xxiii-q2-ambrom11]: PA237-IA1. Compare Galatians3:10–11. Election and becoming children are both explicit in the excerpt.
+
+[^xxiii-q2-ambgalpref]: PA237-IA1. Printed preface/chapter2 combination retained without resolving its edition. Vindicant is provisionally rendered claim vengeance;precise parallel remains open.
+
+[^xxiii-q2-augps58]: PA237-IA1. Psalm numeral read58. Gratia/gratias wordplay cannot be fully reproduced: thanks/favors/grace retain the successive senses. Printed auferimus (take away) and attendit (attended to) retained despite unusual phrasing;exact Latin collation remains open.
+
+[^xxiii-q2-augserm118]: PA237-IA1. Heading literally Sermon118 retained, although Psalm118 exposition may be intended. Compare Psalm118:40 (modern119:40);1Corinthians1:30–31;John1:14. Source omission of redemption from the Pauline list not supplied.
+
+[^xxiii-q2-augserm118b]: PA237-IA1. Separate excerpt retained;compare Psalm118:56 (modern119:56). Source shifts from plural iustitias to theological righteousness;both senses represented.
+
+[^xxiii-q2-augserm24]: PA237-IA1. Same-place Sermon24 heading retained;precise Psalm118 sermon concordance remains open. Compare Romans3:23.
+
+[^xxiii-q2-innocence352]: PA238. Question numeral provisionally read352. True Innocence is a transmitted compilation;Augustinian attribution under this title is not independently authenticated. Compare Romans4:5;10:3;Luke19:10;John15:5.
+
+[^xxiii-q2-nature1]: PA238. Parallel verified in On Nature and Grace1, https://www.newadvent.org/fathers/1503.htm . The full two-paragraph excerpt retained. Through his blood is present in this patristic quotation of the Romans passage and retained.
+
+[^xxiii-q2-nature1b]: PA238. The source repeats part of the preceding excerpt under a new heading and margin. Repetition is retained in full.
+
+[^xxiii-q2-nature2]: PA238. Parallel verified in On Nature and Grace2, https://www.newadvent.org/fathers/1503.htm . Faith and sacrament of Christ’s blood are both explicit.
+
+[^xxiii-q2-john3]: PA238. Parallel located in Tractate3 on John1:15–18, https://www.newadvent.org/fathers/1701003.htm . Both paragraphs retained;no wages/merit/grace distinctions are abridged.
+
+[^xxiii-q2-newtest19]: PA238-IA1. Historical title and chapter19 retained;exact letter/work concordance remains open. Beneficium is rendered benefit, not merit.
+
+[^xxiii-q2-spirit17]: PA238-IA1. Historical chapter17 retained;all three contrasts and the opening methodological clause preserved. Modern section concordance remains open.
+
+[^xxiii-q2-free6]: PA238-IA1. The source explicitly requires grace after initial justification;both phases and the margin’s perpetual justification retained.
+
+[^xxiii-q2-pelag3]: PA238-IA1. Historical Against the Pelagians III retained without expanding which anti-Pelagian work;the three tenses are explicit.
+
+[^xxiii-q2-ps30a]: PA238-IA1. Historical Psalm30 (modern31). All five transformation pairs preserved;compare Romans3:23.
+
+[^xxiii-q2-ps30b]: PA238-IA1. Separate same-place excerpt. Quid vivas is rendered how you live, contrasted with what you believe.
+
+[^xxiii-q2-ps34]: PA238-IA1. Psalm numeral provisionally read34 from scan. Romans10:10 and Luke23:43 are evident allusions;the highwayman’s justification is retained without abridgment.
+
+[^xxiii-q2-ps55]: PA238-IA1–PA239. Full page join retained. Printed de fauce (from the throat) is rendered literally and remains unresolved;it may allude to the consuming violence of robbery, but that interpretation has not been inserted. Compare1Timothy1:13;Psalm115:1 (modern116:10);Luke23:43.
+
+[^xxiii-q2-ps70a]: PA239. Psalm70 (modern71). Repeated solius/sola emphasis retained;compare1Corinthians4:7.
+
+[^xxiii-q2-ps70serm2]: PA239. Same-place Sermon2 retained. Payment/free gift/punishment contrast preserved.
+
+[^xxiii-q2-ps18]: PA239. Printed Psalm18 retained. Non gratis inferretur supplicium is rendered punishment would not have been inflicted without cause;gratis shifts sense in the wordplay. Compare Romans3:23–24 and Titus3:5.
+
+[^xxiii-q2-ps70b]: PA239. Separate Psalm70 excerpt;its repeated righteousness-alone formula retained.
+
+[^xxiii-q2-ps31pro]: PA239. Historical Psalm31 (modern32). The argument is forgiveness, not absence of all prior sin;full contrast retained.
+
+[^xxiii-q2-ps31pro2]: PA239. Debita/indebita contrast preserved as owed/not owed;no meritorious work supplied.
+
+[^xxiii-q2-gregez7]: PA239–PA239-IA1. Full page join and margin on continuation page retained. Historical Ezekiel I.Homily7 remains to be matched to a precise section.
+
+[^xxiii-q2-cyr250]: PA239-IA1. Historical II.50 retained;compare Numbers21:8–9 and John3:14–15. Margin’s faith alone retained.
+
+[^xxiii-q2-cyr426]: PA239-IA1. Chapter numeral provisionally read26. Pervia iniquitatis via literally a way open to iniquity;wording retained pending Latin collation.
+
+[^xxiii-q2-cyr429]: PA239-IA1. Printed chapter29 retained. Both foundation and gradual building of knowledge are preserved.
+
+[^xxiii-q2-cyr428]: PA239-IA1. Printed chapter28 follows29;source order retained. Whole Numbers9:15–18 passage and application retained, including tabernacle/cloud/fire. Heading margin says God while body says Christ;both retained.
+
+[^xxiii-q2-cyr512]: PA239-IA1. Historical V.12 retained. Royal road/right-left imagery preserved;compare Numbers20:17 and Deuteronomy5:32. Exact Cyril sections remain open.
+
+[^xxiii-q2-bern3things]: PA240. The three necessary beliefs and the distinction between receiving good works and meriting eternal life are retained. No work locator is printed.
+
+[^xxiii-q2-bernadv3]: PA240. Historical Advent Sermon3 retained;the marginal subject is rendered in natural English despite the printed number disagreement.
+
+[^xxiii-q2-ign6]: PA240. Epistle numeral provisionally read6 from scan, against OCR5. The attribution to Ignatius and precise recension have not been independently established.
+
+[^xxiii-q2-bernfrag3]: PA240. Historical title and Sermon3 retained. Compare2Timothy1:12;Ecclesiastes4:12;Titus2:13. The cord image and all three grounds of hope are preserved.
+
+[^xxiii-q2-bern61]: PA240. Compare Romans5:20;Psalm70:16 (modern71:16). The deliberate claim of abundant merits through divine mercy is retained.
+
+[^xxiii-q2-bern23]: PA240–PA240-IA1. Complete page join. Printed Sermon23 retained pending section concordance;compare Romans8:28,33;3:23;Psalm31:2 (modern32:2).
+
+[^xxiii-q2-bernnativity5]: PA240-IA1. The contrast of faith and faithlessness and the loss/preservation of the soul are retained;compare John12:25.
+
+[^xxiii-q2-bern50]: PA240-IA1. Sermon50 retained without supplying a collection title. Isaiah64:6 imagery translated as printed.
+
+[^xxiii-q2-fulgmon1]: PA240-IA1. Historical To Monimus I retained. Compare John1:16. Indebita is rendered not owed throughout, rather than silently replacing the legal contrast with a paraphrase.
+
+[^xxiii-q2-fulgorder]: PA240-IA1. Present justification/future glorification and believing/receiving contrast preserved.
+
+[^xxiii-q2-fulgmercy]: PA240-IA1. Compare Psalm102:10,13 (modern103). Both justification and adoption clauses retained.
+
+[^xxiii-q2-fulgpredest]: PA240-IA1. Both unowed justification and adoption retained;no causal qualifications supplied.
+
+[^xxiii-q2-fulgvessels]: PA240-IA1–PA241. Full body-text join preserved. The catchword esse does not match the following page opening ac sic;the continuous argument is translated without inserting a conjectural clause. Exact Latin collation remains open.
+
+[^xxiii-q2-maxfaith]: PA241. Historical Maxentius attribution and Little Book of Faith title retained;compare Acts4:12. Exact work section remains open.
+
+[^xxiii-q2-ambjac16]: PA241. Printed non habeo unde redemptus sum is rendered literally and remains syntactically uncertain;no missing clause invented. The striking guilt/price and guilt/innocence contrasts are retained. Historical chapter locator awaits collation.
+
+[^xxiii-q2-aug31end]: PA241. A fuller repeated excerpt than the earlier Psalm31 prologue selection;all repetition retained. Compare Romans6:23. Historical Psalm31 corresponds to modern32.
+
+[^xxiii-q3-orig13]: PA241–PA241-IA1. Printed Book13 retained;full thief example and page join preserved. Compare Romans3:27–28;Luke23:42–43. Modern Origen book concordance remains open.
+
+[^xxiii-q3-origwoman]: PA241-IA1. Compare Luke7:48–50. The opening sentence is the commentator’s expansion, not a verbatim Gospel saying;translated as printed.
+
+[^xxiii-q3-origwarning]: PA241-IA1. The qualification concerning subsequent wrongdoing and loss of justification is retained in full, together with the distinction of past and future crimes.
+
+[^xxiii-q3-eus327]: PA241-IA1. Book numeral read3;chapter27 retained. Parallel located in [Eusebius, Church History III.27](https://greekdoc.com/DOCUMENTS/eusebius/eusebius/book-3.html);the fuller parallel also mentions a corresponding life, absent from Musculus’s excerpt. The negative assertion is explicitly attributed to the Ebionites, whereas the marginal note affirms sufficiency. Neither reversed.
+
+[^xxiii-q3-hilary]: PA241-IA1. No work locator supplied in print;attribution retained without inventing one.
+
+[^xxiii-q3-basilhum]: PA241-IA1–PA242. Complete page join;compare Philippians3:9–11 and2:13. All mortification and divine-operation clauses retained.
+
+[^xxiii-q3-chrysfaith]: PA242. Historical title retained;exact authorship/section remains open. The warning about negligence in faith and works and falling from salvation is not omitted.
+
+[^xxiii-q3-chrysgal3]: PA242. Chapter numeral read3. Curse/blessing antitheses and repetition retained;parallel verified in [Chrysostom, Galatians3](https://www.newadvent.org/fathers/23103.htm).
+
+[^xxiii-q3-chryseph5]: PA242. Historical Sermon5 retained. Printed suam abrogans is awkward in this Ephesians2:15 citation;his retained and bracketed law supplied only in the repeated elliptical question. Decrees/commandment alternatives preserved. Tutor illustration and faith/decree interpretation verified in [Chrysostom, Ephesians Homily5](https://www.newadvent.org/fathers/230105.htm);exact Latin collation remains open.
+
+[^xxiii-q3-jerrom4]: PA242. Historical Jerome attribution to Romans commentary retained;authorship not independently established.
+
+[^xxiii-q3-jerpurpose]: PA242. Lemma and gloss distinguished typographically;historical attribution retained.
+
+[^xxiii-q3-jerabraham]: PA242. Separate repeated faith-alone formulation retained.
+
+[^xxiii-q3-jerrom5]: PA242–PA242-IA1. Full join. Prima is retained as first;no interpretive expansion. Romans5:1 lemma distinguishes source from commentary.
+
+[^xxiii-q3-ambtim]: PA242-IA1. Printed On2Timothy2 retained although the argument concerns Abraham and Romans4. Historical attribution and locator require collation.
+
+[^xxiii-q3-ambrom3]: PA242-IA1. Romans3:24 lemma. Pauline commentaries printed under Ambrose require authorship review rather than automatic attribution to Ambrose himself.
+
+[^xxiii-q3-ambrom4]: PA242-IA1. Romans4:6 context. The decree, David lemma, and explanation all retained.
+
+[^xxiii-q3-ambcor1]: PA242-IA1. Printed1Corinthians1 retained;all three emphases preserved.
+
+[^xxiii-q3-ambrom10]: PA242-IA1. In causa Christi rendered in Christ’s cause without supplying a doctrinal paraphrase.
+
+[^xxiii-q3-ambrom11]: PA242-IA1. Long causal sentence preserved;no sins or classes of persons omitted.
+
+[^xxiii-q3-ambcor3]: PA242-IA1. Printed de conditione lacks a further qualifier;translated from that condition without inventing one. Mereretur explicitly rendered merit;exact Latin collation open.
+
+[^xxiii-q3-ambgalpref]: PA242-IA1. Abbreviata ex lege literally abridged from the law is retained and remains an unresolved formulation;no omitted clause invented.
+
+[^xxiii-q3-ambphil6]: PA243. Printed Philippians6 is impossible as a canonical chapter locator;the armor passage corresponds to Ephesians6:11. The source reads nationes (nations), not the canonical devil’s wiles. Both printed heading and wording retained;historical commentary attribution remains open.
+
+[^xxiii-q3-aug85]: PA243. Compare Acts15:9. Historical Psalm85 retained;soluti ab rendered excluded from in context.
+
+[^xxiii-q3-augrep8]: PA243. Historical Augustine attribution and chapter8 retained, not independently authenticated. The Church’s faith and original-sin context are explicit and have not been generalized to individual faith.
+
+[^xxiii-q3-berndavid]: PA243. Compare1Samuel17 and Matthew14:28–30. Full Peter illustration retained;precise sermon concordance open.
+
+[^xxiii-q3-bern22]: PA243. Sermon numeral read22. Compare Romans4:5;5:1. The source’s direct address to God retained.
+
+[^xxiii-q3-gloss]: PA243. Historical Ordinary Gloss attribution retained;exact edition/lemma remains open. Preceding works qualification retained.
+
+[^xxiii-q4-tertres]: PA243. Folio5 is the source’s edition-dependent locator. All eight healing/restoration clauses preserved;compare Romans5:20 and2Corinthians12:9.
+
+[^xxiii-q4-origjosh15]: PA243–PA243-IA1. Full washing/page join retained. Latin Iesus is used for both Joshua and Jesus;English heading identifies Joshua while the argument retains Jesus. Compare1Corinthians6:11;source omits the canonical closing Spirit clause.
+
+[^xxiii-q4-origluke1]: PA243-IA1. Printed Luke Homily1 retained. Rooted/founded in faith differs from Ephesians3:17 in love;source preserved. Compare Matthew7:24–25. Exact homily remains open.
+
+[^xxiii-q4-origrom44]: PA243-IA1. Both thieves distinguished as in print;compare Luke23:39–43. Historical IV.4 retained.
+
+[^xxiii-q4-origsound]: PA243-IA1. Printed punctuation after credit retained in sense;compare Romans14:2 and1Corinthians2:15. The eating/grasping gloss is not omitted.
+
+[^xxiii-q4-hiltr6]: PA243-IA1. Compare John11:26–27. Confession/eternity and only-life claims retained without doctrinal paraphrase.
+
+[^xxiii-q4-basil13]: PA243-IA1. Question13 retained without supplying a collection title. Contrast between countable sins and unmeasurable mercy preserved;compare Romans3:25.
+
+[^xxiii-q4-chrysrom5]: PA243-IA1. Complete sea/drop and sea/spark images preserved;historical Romans5 retained.
+
+[^xxiii-q4-chryscanaan]: PA244. Homily numeral provisionally read12. No intermediary/repentance-as-advocate contrast retained. Exact collection locator remains open.
+
+[^xxiii-q4-chrysgal3]: PA244. Romans1:17/Habakkuk2:4 and Abraham argument retained;compare previously located Galatians3 parallel.
+
+[^xxiii-q4-chrysthess9]: PA244. Historical Homily9 retained;compare Romans8:32. Both body and margin explicitly say God slew his Son;this has not been softened.
+
+[^xxiii-q4-chrysps50]: PA244. Historical Psalm50 Homily2 retained;exact attribution/section remains open.
+
+[^xxiii-q4-chrysjohn9]: PA244. Historical John1 Homily9 retained. Willingness condition preserved.
+
+[^xxiii-q4-chrysgold]: PA244. The metallurgical/baptismal comparison is retained as written, including the Holy Spirit and transformed likeness.
+
+[^xxiii-q4-ambjac16]: PA244–PA244-IA1. Full three-paragraph page join with marginal note on continuation. Compare Romans8:30–34;John5:22;Psalm29:10 (modern30:9). The almost-risking phrase and each rhetorical question are preserved.
+
+[^xxiii-q4-amb45]: PA244-IA1. Historical Sermon45 attribution retained. One/other contrast refers to the deserter and believing thief;no names absent from the excerpt inserted.
+
+[^xxiii-q4-ambmustard]: PA244-IA1. Opening primo fronte/fonte reading is uncertain;at first sight provisionally follows the visible context of appearance. Non gratiam subministrans is retained as not supplying grace. Historical sermon attribution remains open.
+
+[^xxiii-q4-ambtim]: PA244-IA1. Compare2Timothy2:19. The printed identification of both foundation and seal with faith retained;historical authorship remains open.
+
+[^xxiii-q4-ambvirg3]: PA244-IA1. Printed De virg. expanded provisionally as On Virgins, BookIII;exact passage remains to be collated.

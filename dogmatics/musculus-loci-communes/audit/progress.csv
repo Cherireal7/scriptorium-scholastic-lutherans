@@ -273,5 +273,14 @@ T268,PA230,PA231 before XXIII,XXII outline2;Scripture10labels;QI4/4;QII3/2 compl
 T269,PA231 XXIII,PA232 end,XXIII outline5;Scripture45labels partial,translated,Enlarged scans/raw OCR compared;Psalm32 join complete,Canonical excerpts compared local KJV;Psalm21/142 anomalies disclosed,PA232-IA1 Isaiah44
 T270,PA232-IA1,PA233 end,XXIII Scripture98labels partial,translated,Enlarged scans/raw OCR compared,Local KJV compared;Romans5:1 printed omission disclosed,PA233-IA1 Romans5
 T271,PA233-IA1,PA234 end,XXIII Scripture139labels complete,translated,Enlarged scans/raw OCR compared,Local KJV compared;Romans11 omission and1John5 variant disclosed,PA234-IA1 QI
-PENDING,PA234-IA1,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
+T272,PA234-IA1,PA235 end,XXIII QI7/7 complete;QII2/2 partial,translated,Scans/raw OCR compared;Ambrose join complete,Origen rest reading bracketed;Hilary non habent retained,PA235-IA1 Irenaeus IBIDEM
+T273,PA235-IA1,PA236 end,XXIII QII16/14 partial,translated,Scans/raw OCR compared;Origen wax-tablet join complete,Printed unusual Latin and historical references disclosed,PA236-IA1 Basil
+T274,PA236-IA1,PA237 end,XXIII QII33/31 partial,translated,Scans/raw OCR compared,Jerome ex lege error disclosed;Ambrose Timothy heading unresolved,PA237-IA1 Ambrose IBIDEM
+T275,PA237-IA1,PA238 end,XXIII QII45/43 partial,translated,Scans/raw OCR compared;repeated NatureGrace excerpt retained,NatureGrace1–2 and John3 parallels located,PA238-IA1 Augustine
+T276,PA238-IA1,PA239-IA1 end,XXIII QII65/63 partial,translated,Scans/raw OCR compared;Psalm55 and Gregory joins complete,De fauce literal flagged;historical Cyril numbering retained,PA240 Bernard
+T277,PA240,PA241 QII end,XXIII QII complete81/79,translated,Scans/raw OCR compared;Bernard and Fulgentius joins complete,Catchword discrepancy and Ambrose syntax disclosed,PA241 QIII Origen
+T278,PA241 QIII,PA242-IA1 end,XXIII QIII21/21 partial,translated,Scans/raw OCR compared;Origen Basil Jerome joins complete,Historical attributions and awkward Latin disclosed,PA243 Ambrose
+T279,PA243,PA243-IA1 end,XXIII QIII27/27 complete;QIV8/8 partial,translated,Scans/raw OCR compared;Origen join complete,Eusebius/Galatians/Ephesians parallels checked;source variants retained,PA244 Chrysostom
+T280,PA244,PA244-IA1 end,XXIII QIV19/19 partial,translated,Scans/raw OCR compared;full Ambrose join retained,Historical sermon attributions and mustard opening flagged,PA245 Ambrose
+PENDING,PA245,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim

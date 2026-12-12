@@ -1,7 +1,7 @@
 {
-  "master_sha256": "5f4391bbffcb7ee7242414fdcfd496cae64d7c27974ef4e6995cd980b1e9ebb6",
-  "word_count_including_notes_and_anchors": 374997,
-  "footnote_definitions": 2288,
+  "master_sha256": "e1c64b808fc687e67f41c477a905e43e0bc24fbcf7279efbbb7ff8c17e717b17",
+  "word_count_including_notes_and_anchors": 390223,
+  "footnote_definitions": 2422,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA234-IA1, XXIII Question I. Scripture collection complete."
+    "PA245, XXIII Question IV, Ambrose next. QIV19/19 partial."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
