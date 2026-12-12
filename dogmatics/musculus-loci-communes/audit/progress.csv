@@ -267,5 +267,11 @@ T262,PA225-IA1,PA226 end,XXI QIIII11/11 partial,translated,Scans/raw OCR compare
 T263,PA226-IA1,PA227 first Lord Supper excerpt,XXI QIIII19/18 partial,translated,Scans/raw OCR compared;Bernard PeterPaul join complete,Primitiis and es readings disclosed;historical concordances open,PA227 IBIDEM
 T264,PA227 IBIDEM,PA227-IA1 end,XXI QIIII20/19 complete;QV3/3 partial,translated,Scans/raw OCR compared;full Bernard page join,In homini syntax flagged;Josephus attribution open,PA228 IBIDEM
 T265,PA228,PA228 end,XXI QV8/8 partial,translated,Enlarged scan read;raw OCR unusable,Confessions numeral provisional;historical concordances open,PA228-IA1 Augustine
-PENDING,PA228-IA1,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
+T266,PA228-IA1,PA228-IA1 end,XXI QV13/13 complete;QVI2/2 partial,translated,Enlarged scan compared with fragmentary raw OCR,Untitled Augustine book50 reference disclosed;Basil references open,PA229 Basil IBIDEM
+T267,PA229,PA229-IA1 end,XXI QVI13/13 complete;XXI complete,translated,Enlarged scans/raw OCR compared;John41 page join complete,John41/49 parallels located;other historical references disclosed,PA230 next locus
+T268,PA230,PA231 before XXIII,XXII outline2;Scripture10labels;QI4/4;QII3/2 complete,translated,Enlarged scans/raw OCR compared;Sermon11 join complete,Scripture references checked;Mark13 mismatch retained;historical references open,PA231 XXIII title
+T269,PA231 XXIII,PA232 end,XXIII outline5;Scripture45labels partial,translated,Enlarged scans/raw OCR compared;Psalm32 join complete,Canonical excerpts compared local KJV;Psalm21/142 anomalies disclosed,PA232-IA1 Isaiah44
+T270,PA232-IA1,PA233 end,XXIII Scripture98labels partial,translated,Enlarged scans/raw OCR compared,Local KJV compared;Romans5:1 printed omission disclosed,PA233-IA1 Romans5
+T271,PA233-IA1,PA234 end,XXIII Scripture139labels complete,translated,Enlarged scans/raw OCR compared,Local KJV compared;Romans11 omission and1John5 variant disclosed,PA234-IA1 QI
+PENDING,PA234-IA1,PT5,Remaining text and two original indexes,not translated,not complete,not complete,Earlier Basil gap unresolved
 SOURCE,PP1,PT6,554 Google page identifiers,not applicable,download inventory complete only,not applicable,Resolve repeated and displaced scans before physical completeness claim

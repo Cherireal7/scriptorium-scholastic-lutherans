@@ -17183,7 +17183,551 @@ No one ought to be secure in this life, which is called wholly a temptation, les
 
 Although it is not possible now for there to be no carnal desires, we must not consent to them. Therefore the apostle did not say, “Let there be no sin in your mortal body,” for he knew that as long as it is mortal, sin is in it. But what does he say? “Therefore let not sin reign in your mortal body.” What does “Let it not reign” mean? He himself explained: “To obey,” he says, “its desires.” There are desires; they are unlawful desires. Your body is not without its desires. Do not follow the desires themselves; do not consent to them. There is sin in you, but it has lost its reign when sin no longer reigns in you.[^xxi-q5-ps75]
 
-<!-- RESUME: PA228-IA1, Augustine next. XXI QV8 extracts/8 margins translated. -->
+### Augustine, Psalm 50
+
+*[Marginal note: How dominion must be taken away from sin remaining in the flesh.]*
+
+“Therefore let not sin reign in your mortal body.” He did not say, “Let it not exist,” but, “Let it not reign.” Sin is present when you take delight; it reigns if you consent. Carnal delight, especially when it proceeds toward unlawful things and things belonging to another, must be restrained, not given free rein; it must be ruled by command, not placed in command.[^xxi-q5-ps50]
+
+### In the Same Place
+
+*[Marginal note: Prosperity is more dangerous than adversity.]*
+
+Many fear adversity but do not fear prosperity. Prosperity is more dangerous to the soul than adversity to the body. First prosperity corrupts, so that adversity may find something to break. My brothers, we must keep a sharper watch against good fortune.[^xxi-q5-ps50b]
+
+### Augustine, Sermon 5 on the Words of the Apostle
+
+*[Marginal note: The saints struggle with sins in this life; they do not conquer.]*
+
+I am still struggling; I have not yet conquered. It is a great thing for me not to be conquered. I do not do what I wish, but what I hate, that I do. What do you do? I desire. Although I do not consent to concupiscence, although I do not follow my desires, nevertheless I still desire.[^xxi-q5-words5]
+
+### Bernard, Sermon 3 on the Psalm “He Who Dwells,” etc.
+
+*[Marginal note: Throughout this life the saints must take care lest they become reprobate.]*
+
+For neither are we holier than the apostle, who nevertheless feared lest, after preaching to others, he himself should become reprobate. But this must be feared until the snare has been broken, until the soul has laid aside this body.[^xxi-q5-bern3]
+
+### Augustine, Book 50, Chapter 7
+
+*[Marginal note: What it means to rule over sin.]*
+
+For then will each person rule over sin, if he has not set it over himself by defending it, but has subjected it to himself by repenting.[^xxi-q5-book50]
+
+## Question VI
+
+### What Is the Characteristic of Neglected Sin, and How Does Sin Beget Sin?
+
+### Answer
+
+### Basil, Psalm 1, Homily 2
+
+*[Marginal note: To persist in sins introduces into souls a habit difficult to remove, because the practice of evil, strengthened by time, scarcely admits a cure.]*
+
+To persist in sins introduces into souls a certain habit difficult to remove. For an affection of the soul grown inveterate, and the practice of evil strengthened by time, scarcely admits a cure, or even becomes utterly incurable, since habit very often passes into nature. Therefore it is indeed desirable that we should not touch evil; but the second course is that immediately after temptation we should flee, as though from the wound of a beast injecting poison, according to what Solomon wrote concerning the wicked woman.[^xxi-q6-basil1]
+
+### In the Same Place
+
+*[Marginal note: How destructive persistence in sins is, shown by a comparison.]*
+
+For just as pigs, while they roll in the mire, continually cause mud to stick to themselves, so these people daily rub upon themselves and take up shamefulness from pleasure. Blessedness, therefore, is not to have known evil. But if, through the enemy's onslaught, you have received counsels of impiety into your soul, do not stand in sin. And if you have suffered even this, do not sit firmly established in evil.[^xxi-q6-basil2]
+
+### In the Same Place
+
+*[Marginal note: How neglected sin begets other sins, demonstrated by a comparison.]*
+
+For when fire has touched material readily suited to burning, it cannot be stopped from penetrating the whole of it, both in other circumstances and especially if it has a favorable wind carrying the flame onward. Nor can sin which has touched one person be stopped from advancing to all who approach, if the winds of wickedness kindle it.[^xxi-q6-basil3]
+
+### Chrysostom, To the People of Antioch, Homily 8
+
+*[Marginal note: What the disposition of sinners is like.]*
+
+Such is the disposition of sinners: they regard everything with suspicion, fear shadows, dread every noise, and think that everything is coming against them. Thus sinners, often seeing many people running on some other business, have thought that they were coming toward them; and when others discuss other matters among themselves, those conscious of their own sin think that they are speaking about them. For such a thing is sin: it ruins without anyone bringing a charge, condemns without anyone accusing, and makes the sinner fearful and timid, just as righteousness does the opposite.[^xxi-q6-antioch8]
+
+### Chrysostom, Against the Gentiles
+
+*[Marginal note: How sin grows in the saints unless it is suppressed.]*
+
+The soul which has once tasted sin and is touched neither by sorrow nor by repentance for it causes, through its negligence, the attack of the disease continually to grow. And just as a spark falling upon fresh material immediately sets alight what it touches and does not stop until it consumes what remains, so also the nature of sin, when it has invaded the thoughts of the mind and there is no one to extinguish the evil, becomes continually worse as it proceeds further, and more and more ungovernable. Therefore later sins are generally graver than earlier ones.[^xxi-q6-gentiles1]
+
+### In the Same Place
+
+*[Marginal note: The nature of sin.]*
+
+Once sin has begun, unless it is immediately checked, it rushes onward with such force that it cannot be restrained, just like raging horses which, having cast the bit from their mouths and thrown their rider, first trouble those they meet and then, with no one opposing them, hurl themselves from a high cliff.[^xxi-q6-gentiles2]
+
+### Augustine, On Contrition of Heart, Chapter 4
+
+*[Marginal note: Entry into sin is easy; departure is most difficult.]*
+
+O sins, how easy are the entrances you offer while you entice, and how difficult will be your exits! While you entice, you anoint; but after you have persuaded, you pierce even to the death of the soul.[^xxi-q6-contrition4]
+
+### Augustine, Questions on the Old and New Testaments, Question 1
+
+*[Marginal note: Which sinners are not worthy of pardon, and which are said to sin more mildly.]*
+
+For the person who is easily conquered has no mind to resist; nor is he conquered, but he consents. Such a person sins more bitterly. A person who has the desire to transgress is scarcely to be admitted to pardon. For one who meditates on not sinning, even if he has sinned, does not sin so harshly. For sometimes lesser, sometimes greater sins steal upon those who love God. But the lesser they are, the more subtle they are, and while they are despised, they are not avoided. For greater sins are visible from far away.[^xxi-q6-questions1]
+
+### Augustine, On John, Tractate 41, on Chapter 8
+
+*[Marginal note: Wherever the slave of sin flees, he drags sin with him.]*
+
+Where can the slave of sin flee? He drags himself along with himself wherever he flees. An evil conscience does not flee from itself; there is nowhere for it to go. It follows itself—indeed, it does not depart from itself, for the sin it commits is within. He committed sin to obtain some bodily pleasure: the pleasure passed, the sin remains. What delighted him passed away; what torments him remained.[^xxi-q6-john41]
+
+### In the Same Place, Tractate 49, on Chapter 11
+
+*[Marginal note: The three dead persons raised by Christ prefigure three kinds of sins.]*
+
+We rightly understand that those three dead persons whom he raised bodily signify and portray something concerning the resurrections of souls which take place through faith. He raised the ruler of the synagogue's daughter while she was still lying in the house. He raised the young man, the widow's son, who had been carried outside the city gate. He raised Lazarus, who had been buried for four days. Let each person look upon his own soul: if it sins, it dies. Sin is the death of the soul. But sometimes sin is committed in thought. What is evil delighted you; you consented; you sinned; that consent killed you. But the death is within, because the evil thought has not yet proceeded to action. Signifying that he raises such a soul, the Lord raised that girl who had not yet been carried outside, but lay dead in the house, as though the sin lay hidden. But if you not only consented to evil delight, but also did the evil itself, you have, as it were, carried your dead person outside the gate. You are now outside and have been carried out dead. Yet the Lord raised this person too and restored him to the widow, his mother. If you have sinned, repent, and the Lord will raise you and restore you to the Church, your mother.
+
+The third dead person is Lazarus. This is an enormous kind of death; it is called evil habit. For it is one thing to sin, another to make a habit of sinning. The person who sins and is immediately corrected quickly comes back to life, because he is not yet entangled; he has not been buried by habit. But the person who has become accustomed to sinning has been buried, and it is rightly said of him, “He stinks.” For he begins to have a most evil reputation, like a most foul odor. Such are all those accustomed to crimes and corrupt conduct.[^xxi-q6-john49]
+
+### Cyril, On John, Book VII, Chapter 23
+
+*[Marginal note: The habit of sin is reached by a fourfold progression.]*
+
+But the sinner who has already been buried by the evil habit of sinning and by despair has spent four days in the monument of his sin and in the grave in which he lies overwhelmed. For the habit of sin is reached by a certain fourfold progression. First there is a tickling in the heart, and a thought joined to delight with lingering; this is the first day of death. Second is the heart's consent to an evil deed, and this is the second day of destruction. Third is the deed and the perpetration of the evil work, and this is the third day of burial. Fourth is habit, and the habituation contracted through the frequent repetition of evil; this is the fourth day.[^xxi-q6-cyril723]
+
+### Gregory, Morals, Book II
+
+*[Marginal note: The faults common to human beings in their sins.]*
+
+It is a customary fault of the human race willingly to commit sin, to hide it when committed by denying it, and to excuse it when proved by defending it.[^xxi-q6-gregory2]
+
+### In the Same Place
+
+*[Marginal note: Whoever defends sin adds sin to sin.]*
+
+He adds sin to sin who joins a plea of defense to the fault which he has committed.[^xxi-q6-gregory2b]
+
+# XXII. Sin against the Holy Spirit
+
+## Outline
+
+**I.** What sin against the Holy Spirit is, and what it is like.
+
+**II.** What is to be understood by a word spoken against the Holy Spirit, and what kind of word it is.
+
+## Sin against the Holy Spirit
+
+**Matthew 12.** Every sin and vice will be forgiven human beings, but abuse against the Spirit will not be forgiven human beings. And whoever speaks a word against the Son of Man will be forgiven; but whoever speaks against the Holy Spirit will not be forgiven, neither in the present age nor in the age to come.[^xxii-script-matt12]
+
+**Mark 13.** Truly I say to you, all sins and abuses will be forgiven the sons of men, however they have spoken abusively. But whoever has spoken abusively against the Holy Spirit has no forgiveness forever, but is liable to eternal judgment.[^xxii-script-mark13]
+
+**Luke 12.** Whoever speaks a word against the Son of Man will be forgiven; but the one who has spoken abuse against the Holy Spirit will not be forgiven.
+
+**John 15.** If I had not come and spoken to them, they would not have sin; but now they have nothing with which to excuse their sin. If I had not done among them the works which no one else did, they would not have sin.
+
+**Acts 7.** Stiff-necked and uncircumcised in heart and ears, you always resist the Holy Spirit; as your fathers did, so do you.
+
+**Acts 13.** It was necessary that the word of God should first be spoken to you; but since you reject it and judge yourselves unworthy of eternal life, behold, we turn to the Gentiles, for so the Lord has commanded us.
+
+**Hebrews 6.** For it is impossible that those who have once been enlightened and have tasted the heavenly gift, and have been made partakers of the Holy Spirit, and have tasted the good word of God and the powers of the age to come, if they fall away, should again be renewed through repentance, crucifying the Son of God afresh for themselves and exposing him to mockery.
+
+**Hebrews 10.** For if we sin willingly after receiving the knowledge of the truth, no sacrifice for sins remains any longer, but a certain fearful expectation of judgment and the fierceness of fire which will devour the adversaries.
+
+**2 Peter 2.** For if, after they have escaped the defilements of the world through the knowledge of the Lord and Savior Jesus Christ, they are nevertheless again entangled in them and overcome, their latter state has become worse than the first. For it would have been better for them not to have known the way of righteousness than, after knowing it, to turn away from the holy commandment delivered to them. But what is commonly said in the true proverb has happened to them: a dog returned to its own vomit, and a washed sow to wallowing in the mud.
+
+**1 John 5.** If anyone sees his brother sinning a sin not unto death, he shall ask, and he will give him life, to those sinning not unto death. There is a sin unto death; I do not say that you should ask concerning that.[^xxii-script-rest]
+
+## Question I
+
+### What Is Sin against the Holy Spirit, and What Is It Like?
+
+### Answer
+
+### Augustine, Unfinished Exposition of Romans
+
+*[Marginal note: What sin against the Holy Spirit is.]*
+
+What else remains but that sin against the Holy Spirit, which the Lord says is forgiven neither in this age nor in the age to come, should be understood as nothing other than perseverance in wickedness and malignity, together with despair of God's pardon?[^xxii-q1-romans]
+
+### Augustine, On the Correction of the Donatists, Chapter 19
+
+*[Marginal note: Sin against the Holy Spirit.]*
+
+So also when he said, “Whoever sins against the Holy Spirit,” or, “Whoever speaks a word against the Holy Spirit,” he did not wish absolutely everything by which one sins against the Holy Spirit in deed or word to be understood, but something definite and particular. This is hardness of heart continuing to the end of this life, by which a person refuses to receive forgiveness of sins in the unity of Christ's body, which the Holy Spirit gives life.[^xxii-q1-donat19]
+
+### Augustine, On Repentance, Chapter 4
+
+*[Marginal note: Impenitence alone is sin against the Holy Spirit.]*
+
+Only those who remain impenitent until death sin against the Holy Spirit.[^xxii-q1-repent4]
+
+### In the Same Place
+
+*[Marginal note: Sin against the Holy Spirit.]*
+
+Therefore the person who sins and does not desire to recover his grace, and never cares to be loved by him who is wholly love and charity, nor returns to him from whom he received life, sins against the Holy Spirit and will never obtain pardon after death, just as he does not obtain it while living. And thus no one sins against the Holy Spirit who flees to him.[^xxii-q1-repent4b]
+
+## Question II
+
+### What Is to Be Understood by a Word Spoken against the Holy Spirit, and What Kind of Word Is It?
+
+### Answer
+
+### Augustine, Unfinished Exposition of Romans
+
+*[Marginal note: What a word spoken against the Holy Spirit is.]*
+
+For “to speak a word” does not seem to be used here in such a way that only what we fashion with the tongue is understood, but also what, received in the heart, we express in deed.[^xxii-q2-romans]
+
+### In the Same Place
+
+So also the one who speaks this word against the Holy Spirit, which the Lord wishes to be understood as without pardon, is the one who, despairing of the grace and peace which he gives, says to himself that he must persevere in his sins. See more in the same place.[^xxii-q2-romansb]
+
+### Augustine, On the Words of the Lord, Sermon 11
+
+*[Marginal note: How a word against the Holy Spirit is to be understood.]*
+
+But there is a great mystery in this question; therefore let the light of exposition be sought from the Lord. I say to your charity that perhaps in all the holy Scriptures no greater question, none more difficult, is found. First, therefore, I admonish you to observe that the Lord did not say, “Every blasphemy against the Spirit will not be forgiven.” Nor did he say, “Whoever speaks any word whatsoever against the Holy Spirit,” but, “Whoever speaks a word.”
+
+Therefore it is not necessary for anyone to think that every blasphemy and every word spoken against the Holy Spirit has no forgiveness. But it is plainly necessary that there be some word which, if spoken against the Holy Spirit, merits no forgiveness. The first benefit for believers, therefore, is forgiveness of sins in the Holy Spirit. Against this free gift the impenitent heart speaks. Impenitence itself, therefore, is the blasphemy against the Spirit which is forgiven neither in this age nor in the age to come. See more in the same place.[^xxii-q2-sermon11]
+
+# XXIII. Justification by Faith, without Works of the Law
+
+## Outline
+
+**I.** That without faith neither the most excellent nor the very best things are acceptable to God.
+
+**II.** That a person is justified, received into grace, and acceptable before God only by the righteousness of faith, without works of the law.
+
+**III.** Testimonies concerning the exclusive particle “alone,” retained and used in the Church in every age.
+
+**IIII.** How great are the force, efficacy, and power of faith.
+
+**V.** Whether true faith and an evil conscience can coexist; and how ruinously those deceive themselves by a vain imagining of faith in whom there is no newness of life, but dreadful security and license to do whatever one pleases.
+
+## Justification by Faith, without Works of the Law
+
+**Genesis 3.** I will put enmities between you and the woman, between your seed and her seed; it will bruise your head, and you will lie in wait for its heel.[^xxiii-gen3]
+
+**Genesis 4.** The Lord regarded Abel and his gifts, but he did not regard Cain.
+
+**Genesis 12.** In you all the families of the earth will be blessed.
+
+**Genesis 15.** Abraham believed God, and it was reckoned to him for righteousness.
+
+**Genesis 17.** I am the Lord Almighty; walk before me and be perfect. I will establish my covenant between me and you, and will multiply you exceedingly. Abraham fell on his face, and God said to him: I am, and my covenant is with you, and you will be the father of many nations. Nor will your name be called Abram any longer, but you will be called Abraham, because I have appointed you the father of many nations.[^xxiii-gen17]
+
+**Genesis 22.** In your seed all the nations of the earth will be blessed.
+
+**Genesis 26.** For to you and to your seed I will give all these regions, fulfilling the oath which I swore to Abraham your father; and I will multiply your seed like the stars of heaven. And I will give all these regions to your descendants, and in your seed all the nations of the earth will be blessed.
+
+**Genesis 28.** And in you and in your seed all the tribes of the earth will be blessed.
+
+**Genesis 49.** The scepter will not be taken away from Judah, nor a ruler from his thigh, until he who is to be sent comes, and he will be the expectation of the nations.[^xxiii-gen49]
+
+**1 Kings 19.** See the chapter: “Go out and stand on the mountain before the Lord,” etc.
+
+**1 Samuel 22.** All the afflicted men gathered to him, and all who were burdened with debt, and all who were bitter in spirit, and he became their leader.
+
+**2 Samuel 12.** Then David said to Nathan: I have sinned against the Lord. And Nathan said to David: The Lord also has taken away your sin; you will not die.
+
+**1 Chronicles 5.** Because they called upon God when they fought, and he heard them, because they had believed in him.
+
+**2 Chronicles 16.** For the eyes of the Lord behold the whole earth and supply strength to those who believe in him with a perfect heart.
+
+**2 Chronicles 20.** Believe in the Lord your God, and you will be secure; believe his prophets, and all things will turn out prosperously.
+
+**Job 13.** Even if he kills me, I will hope in him.[^xxiii-history]
+
+**Psalm 9.** The Lord has become a refuge for the poor, a helper at opportune times, in tribulation.
+
+And let those who know your name hope in you, because you have not forsaken those who seek you, Lord.
+
+**Psalm 2.** Blessed are all who trust in him.
+
+**Psalm 21.** But I have hoped in your mercy; my heart will rejoice in your salvation. I will sing to the Lord, who has bestowed good things upon me.
+
+In you our fathers hoped; they hoped, and you delivered them. They cried to you and were saved; in you they hoped and were not put to shame.[^xxiii-ps21]
+
+**Psalm 24.** To you, Lord, I have lifted up my soul. My God, I trust in you; I shall not be ashamed, nor let my enemies mock me. For none of those who wait for you will be put to shame.
+
+**Psalm 27.** The Lord is my helper and my protector; my heart hoped in him, and I was helped.
+
+**Psalm 30.** In you, Lord, I have hoped; let me never be put to shame. In your righteousness deliver me.
+
+Be to me a protecting God and a house of refuge, that you may save me.
+
+For you are my strength and my refuge, and for your name's sake you will lead me and nourish me. And you will lead me out of the snare which they have hidden for me, because you are my protector.
+
+Into your hands, Lord, I commend my spirit; you have redeemed me, Lord God of truth.
+
+But I have hoped in you, Lord; I have said: You are my God; my fortunes are in your hands.
+
+Act courageously, and let your heart be strengthened, all you who hope in the Lord.
+
+**Psalm 31.** Blessed are those whose iniquities are forgiven and whose sins are covered. Blessed is the man to whom the Lord has not imputed sin.
+
+I said: I will confess against myself my unrighteousness to the Lord, and you forgave the ungodliness of my sin.
+
+**Psalm 32.** A king is not saved by great might, and a giant will not be saved by the greatness of his strength. A horse is deceptive for salvation, and by the abundance of its strength it will not save.
+
+Behold, the eyes of the Lord are upon those who fear him and upon those who hope in his mercy, that he may snatch their souls from death.
+
+Our soul waits for the Lord, because he is our helper and protector.
+
+For in him our heart will rejoice, and we have hoped in his holy name.
+
+Let your mercy be upon us, Lord, just as we have hoped in you.[^xxiii-ps24to32]
+
+**Psalm 33.** Taste and see that the Lord is sweet; blessed is the man who hopes in him.
+
+**Psalm 33.** The Lord will redeem the souls of his servants, and none of those who hope in him will transgress.
+
+**Psalm 36.** Hope in him, and he himself will act.
+
+**Psalm 39.** Blessed is the man whose hope is the name of the Lord, and who has not looked upon vanities and false madnesses.
+
+**Psalm 56.** Have mercy on me, God, because my soul trusts in you; and in the shadow of your wings I will hope until iniquity passes away.
+
+**Psalm 61.** Will not my soul be subject to God? For from him is my salvation. For he himself is my God and my Savior, my defender; I shall not be moved any more.
+
+In God are my salvation and my glory; he is the God of my help, and my hope is in God.
+
+Hope in him, all the congregation of the people; pour out your hearts before him. God is our helper forever.
+
+**Psalm 70.** In you, Lord, I have hoped; let me never be put to shame. In your righteousness deliver me and rescue me; incline your ear to me and save me.
+
+Be to me a protecting God and a fortified place, that you may save me.
+
+**Psalm 90.** Because he has hoped in me, I will deliver him; I will protect him, because he has known my name.
+
+He has cried to me, and I will hear him; I am with him in tribulation. I will rescue him and glorify him.
+
+**Psalm 117.** It is good to trust in the Lord rather than to trust in a human being. It is good to hope in the Lord rather than to hope in princes.
+
+**Psalm 117.** The Lord is my strength and my praise, and he has become my salvation.
+
+**Psalm 124.** Those who trust in the Lord, like Mount Zion, will not be moved forever.
+
+**Psalm 129.** Because with you there is propitiation, and on account of your law I have waited for you, Lord.
+
+My soul has waited upon his word; my soul has hoped in the Lord.
+
+From the morning watch until night let Israel hope in the Lord.
+
+For with the Lord there is mercy, and with God abundant redemption.
+
+And he himself will redeem Israel from all its iniquities.
+
+**Psalm 142.** I have cried to you, Lord; I have said: You are my hope, my portion in the land of the living.
+
+**Psalm 146.** The Lord takes pleasure in those who fear him and in those who hope in his mercy.[^xxiii-ps33to146]
+
+**Wisdom 1.** God appears to those who have faith in him.
+
+**Ecclesiasticus 2.** Believe God, and he will restore you; direct your way, and hope in him.
+
+**Ecclesiasticus 2.** You who fear the Lord, hope in him, and mercy will come to you for delight.
+
+**Ecclesiasticus 2.** Look, children, upon the nations of men, and know that no one has hoped in the Lord and been put to shame. For who has remained in his commandments and been forsaken? Or who has called upon him and been despised? For the Lord is gracious and merciful, and forgives sins in the day of tribulation, and is the protector of all who seek him in truth.[^xxiii-wisdom]
+
+**Isaiah 9.** For a little child has been born to us, and a son has been given to us, and the government has been placed upon his shoulder.
+
+**Isaiah 12.** Behold, God is my Savior; I will act confidently and will not fear. For the Lord is my strength and my praise, and he has become my salvation.
+
+**Isaiah 43.** I am, I myself am he who blots out your iniquities for my own sake, and I will not remember your sins.[^xxiii-isa9to43]
+
+**Isaiah 44.** I have blotted out your iniquities like a cloud, and your sins like a mist. Return to me, because I have redeemed you.
+
+**Isaiah 53.** Truly he himself bore our infirmities, and he himself carried our sorrows.
+
+**Isaiah 53.** But he was wounded for our iniquities; he was crushed for our crimes.
+
+**Isaiah 53.** By his knowledge my righteous servant will himself justify many, and he himself will bear their iniquities.
+
+**Isaiah 55.** All you who thirst, come to the waters; and you who have no silver, hasten, buy and eat, without silver and without any exchange, wine and milk.
+
+Why do you spend silver on what is not bread, and your labor on what does not satisfy, etc.?
+
+**Isaiah 64.** See the chapter.
+
+**Jeremiah 5.** Lord, your eyes regard faith.
+
+**Jeremiah 17.** Blessed is the man who trusts in the Lord, and the Lord will be his confidence.
+
+**Jeremiah 17.** Heal me, Lord, and I shall be healed; save me, and I shall be saved, because you are my praise.[^xxiii-isa44jer17]
+
+**Matthew 1.** You will call his name Jesus, for he will save his people from their sins.
+
+**Matthew 9.** Take courage, daughter; your faith has saved you.
+
+**Matthew 18.** See the chapter concerning the servant who owed ten thousand talents.
+
+**Matthew 20.** See the parable of the vineyard.
+
+**Mark 9.** If you can believe, all things are possible to the believer.
+
+**Mark 16.** Go into all the world and preach the Gospel to every creature. Whoever believes and is baptized will be saved; but whoever does not believe will be condemned.
+
+**Luke.** See chapters 5, 7, 8, 10, 15, 18.[^xxiii-synoptic]
+
+**John 1.** But as many as received him, to them he gave permission to become children of God, namely, to those who believed in his name, who were born not of bloods, nor of the will of a man, but of God.
+
+**John 1.** From his fullness we all have received, and grace for grace; for the law was given through Moses, and grace and truth arose through Jesus Christ.
+
+**John 1.** Behold that Lamb of God who takes away the sin of the world.
+
+**John 3.** As Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, so that everyone who believes in him may not perish, but may have eternal life.
+
+**John 3.** God so loved the world that he gave his only-begotten Son, so that everyone who believes in him may not perish, but may have eternal life.
+
+**Hosea 12.** In the womb he supplanted his brother, and in his strength he prevailed against God; he prevailed, I say, against the angel and was superior. He wept and entreated him.
+
+**Joel 2.** Whoever calls upon the name of the Lord will be saved, because on Mount Zion and in Jerusalem there will be salvation.
+
+**John 3.** Whoever believes in him is not condemned; but whoever does not believe has already been condemned, because he has not believed in the name of the only-begotten Son of God.
+
+**John 3.** Whoever believes the Son has eternal life; but whoever does not believe the Son will not see life, but the wrath of God remains upon him.
+
+**John 5.** Truly I say to you, whoever hears my word and believes him who sent me has eternal life and will not come into condemnation, but will pass from death to life.
+
+**John 6.** What are we to do, that we may work the works of God? Jesus answered and said to them: This is the work of God, that you believe in him whom he has sent.
+
+**John 6.** I am the bread of life; whoever comes to me will not hunger, and whoever believes in me will never thirst.
+
+**John 6.** But this is the will of him who sent me, that everyone who sees the Son and believes in him should have eternal life.
+
+**John 10.** I am the door; if anyone enters through me, he will be saved, and will go in and go out and find pasture.
+
+**John 11.** I am the resurrection and the life; whoever believes in me, even if he has died, will live. And everyone who lives and believes in me will never die.[^xxiii-john1to11]
+
+**John 12.** I have come as a light into the world, so that everyone who believes in me should not remain in darkness.
+
+**John 13.** See the account of the washing of feet.
+
+**John 15.** See the chapter.
+
+**John 16.** For the Father himself loves you, because you have loved me and have believed that I came forth from God.
+
+**John 17.** But I ask not for these alone, but also for those who will believe in me through their word.
+
+**John 20.** But these things have been written so that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life through his name.[^xxiii-john12to20]
+
+**Acts 4.** For there is no other name under heaven given to human beings in which we must be saved.
+
+**Acts 5.** The God of our fathers raised Jesus, whom you killed, hanging him on a tree. God exalted him with his right hand as Prince and Savior, to give repentance to Israel and forgiveness of sins.
+
+**Acts 10.** All the prophets bear witness to him, that through his name everyone who believes in him will receive forgiveness of sins.
+
+**Acts 13.** Therefore let it be known to you, men and brothers, that through him forgiveness of sins is announced to you, and from all things from which you could not be justified by the law of Moses. Through him everyone who believes is justified.
+
+**Acts 15.** Now therefore why do you tempt God, by putting a yoke upon the necks of the disciples which neither our fathers nor we were able to bear? But through the grace of our Lord Jesus Christ we believe that we shall be saved, just as they also will.
+
+**Acts 16.** What must I do to be saved? But they said: Believe in the Lord Jesus, and you will be saved, you and your household.[^xxiii-acts4to16]
+
+**Romans 3.** But now the righteousness of God has been manifested apart from the law, being attested by the testimony of the law and the prophets: the righteousness of God through faith in Jesus Christ, to all and upon all those who believe.
+
+**Romans 3.** For there is no distinction, for all have sinned and fall short of the glory of God. But they are justified freely, through his grace, through the redemption which is in Christ Jesus, whom God set forth as a reconciler through faith.
+
+**Romans 3.** That he himself may be righteous and may justify the one who is of faith in Jesus.
+
+**Romans 3.** We therefore judge that a person is justified by faith, without works of the law.
+
+There is one God, who will justify the circumcision by faith and the uncircumcision through faith.
+
+**Romans 4.** What then shall we say that Abraham our father has found according to the flesh? For if Abraham was justified by works, he has something of which to boast, but not before God. For what does Scripture say? Abraham believed God, and it was imputed to him for righteousness.
+
+**Romans 4.** But to the one who works, the reward is not reckoned according to grace, but according to debt. Yet to the one who does not work, but believes in him who justifies the ungodly, his faith is imputed for righteousness.
+
+**Romans 4.** Therefore the inheritance is given by faith, so that it may be according to grace, that the promise may be firm to all the seed.
+
+**Romans 4.** But it was not written for his sake alone that it was imputed to him, but also for our sake, to whom it will be imputed, as we believe in him who raised Jesus our Lord from the dead, who was delivered up for our sins and raised for our justification.
+
+**Romans 5.** Being justified, therefore, we have peace with God through our Lord Jesus Christ.
+
+But God commends his love toward us, because, while we were still sinners, Christ died for us. Much more therefore, being now justified by his blood, we shall be saved through him from wrath. For if, when we were enemies, we were reconciled to God through the death of his Son, much more, being reconciled, shall we be saved through his life.
+
+**Romans 5.** For if by the offense of one many died, much more have the grace of God and the gift through the grace of the one man Jesus Christ abounded to many.[^xxiii-rom3to5]
+
+**Romans 5.** For if by the offense of one death reigned through one, much more will those who receive the abundance of grace and the gift of righteousness reign in life through the one Jesus Christ.
+
+**Romans 5.** Therefore, as through the offense of one evil was propagated, etc.
+
+**Romans 5.** But where sin abounded, grace abounded more, etc.
+
+**Romans 8.** Therefore there is now no condemnation for those who are in Christ Jesus, who live not according to the flesh but according to the Spirit.
+
+**Romans 8.** Moreover, those whom he predestined he also called; and those whom he called he also justified; and those whom he justified he also glorified.
+
+**Romans 8.** If God is for us, who is against us? He who did not spare his own Son, but delivered him up for us all, how can it be that he will not also give us all things with him? Who will bring an accusation against God's elect? It is God who justifies. Who is he who condemns? It is Christ who died, indeed who also was raised, who also is at God's right hand, who also intercedes for us.
+
+**Romans 9.** For when the children had not yet been born, and had done neither anything good nor evil, so that God's purpose according to election might remain, not from works of the law but from him who calls, it was said to her: The elder will serve the younger.
+
+**Romans 9.** I will have mercy on whomever I have mercy, and will have compassion on whomever I have compassion. Therefore it is not of the one who wills, nor of the one who runs, but of God who has mercy.
+
+**Romans 10.** This is the word of faith which we preach: namely, if you confess with your mouth the Lord Jesus and believe in your heart that God raised him from the dead, you will be saved. For with the heart one believes unto righteousness, but with the mouth confession is made unto salvation. For Scripture says: Everyone who trusts in him will not be ashamed.
+
+**Romans 10.** The same Lord of all is rich toward all who call upon him. For whoever calls upon the name of the Lord will be saved.
+
+**Romans 11.** But if by grace, it is no longer from works, since otherwise grace is no longer grace; since otherwise work is no longer work.
+
+**Romans 14.** Whatever is not of faith is sin.[^xxiii-rom5to14]
+
+**1 Corinthians 1.** But from him you are in Christ Jesus, who has been made for us wisdom from God, righteousness, sanctification, and redemption, so that, as it is written: Whoever glories, let him glory in the Lord.
+
+**1 Corinthians 3.** For no one can lay another foundation besides that which has been laid, which is Jesus Christ.
+
+**1 Corinthians 4.** For I am conscious of nothing against myself, but by this I have not been justified.
+
+**2 Corinthians 5.** Him who knew no sin he made sin for us, so that we might become the righteousness of God through him.[^xxiii-cor]
+
+**Galatians 1.** But even if we, or an angel from heaven, should preach to you a gospel other than that which we have preached to you, let him be anathema.
+
+**Galatians 2.** Since we know that a person is not justified from works of the law, but through the faith of Jesus Christ, we too have believed in Christ Jesus, so that we might be justified by the faith of Christ and not by works of the law, because no flesh will be justified by works of the law.
+
+**Galatians 2.** But the life which I now live in the flesh I live by the faith of the Son of God, who loved me and delivered himself up for me. I do not reject the grace of God; for if righteousness is through the law, then Christ died in vain.
+
+**Galatians 3.** This alone I desire to learn from you: Did you receive the Spirit from works of the law or from the preaching of faith?
+
+**Galatians 3.** Therefore he who supplies the Spirit to you and works mighty deeds among you, does he do this from works of the law or from the preaching of faith?
+
+**Galatians 3.** Know therefore that those who are of faith are the children of Abraham.
+
+**Galatians 3.** But that no one is justified before God by the law is evident, since the righteous person lives by faith. But the law is not of faith; rather, the person who does these things will live in them.
+
+**Galatians 3.** For if the inheritance is from the law, it is no longer from the promise. But God gave it to Abraham through promise.
+
+**Galatians 3.** Scripture has shut up all things under sin, so that the promise by the faith of Jesus Christ might be given to those who believe.
+
+**Galatians 3.** You are all children of God because you have believed in Christ Jesus.
+
+**Galatians 4.** See the chapter toward the end.
+
+**Galatians 5.** For in Christ Jesus neither circumcision nor uncircumcision avails anything, but faith working through love.[^xxiii-gal]
+
+**Ephesians 1.** Blessed be the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavenly places in Christ, just as he chose us in him before the foundations of the world were laid, that we should be holy and blameless before him through love; who predestined us to adoption as children through Jesus Christ to himself, according to the good pleasure of his will, to the praise of the glory of his grace, by which he made us beloved through that Beloved One, through whom we have redemption through his blood, forgiveness of sins, according to the riches of his grace.
+
+**Ephesians 2.** But God, who is rich in mercy, because of his great love with which he loved us, even when we were dead through offenses, made us alive together—namely, with Christ. By grace you have been saved.
+
+For by grace you have been saved through faith, and this not from yourselves. It is God's gift, not from works, lest anyone should boast.
+
+**Philippians 3.** If anyone else seems to have confidence in the flesh, I have more, circumcised on the eighth day, etc. But what things were gains to me, these I judged to be losses for Christ. Indeed, I judge all things to be losses because of the excellence of the knowledge of Christ Jesus my Lord, for whom I counted all things as losses and regard them as refuse, that I may gain Christ and be found in him, not having my own righteousness from the law, but that which is through the faith of Christ, the righteousness which is from God upon faith.
+
+**Colossians 1.** See the chapter.
+
+**Colossians 2.** And you, when you were dead through offenses and through the uncircumcision of your flesh, he made alive together with him, forgiving us all offenses, having blotted out the handwriting which was against us, which was contrary to us through decrees; and he took it out of the way, affixing it to the cross. And having stripped principalities and powers, he displayed them openly, triumphing over them through himself.[^xxiii-ephcol]
+
+**1 Timothy 1.** The saying is sure and worthy of being embraced in every way, that Christ Jesus came into the world to save sinners, of whom I am the foremost. But for this reason I obtained mercy, that in me first Jesus Christ might show all clemency, to display an example for those who would believe in him unto eternal life.
+
+**Titus 3.** But after the goodness and love toward human beings of God our Savior appeared, not from works done in righteousness which we had performed, but according to his mercy he saved us, through the washing of regeneration and renewal of the Holy Spirit, whom he poured out upon us abundantly through Jesus Christ our Savior, so that, justified by his grace, we might become heirs according to the hope of eternal life.
+
+**Hebrews 11.** But faith is the substance of things hoped for, the evidence of things not seen. For through this the elders merited testimony; through faith we understand that the ages were fashioned by the word of God.[^xxiii-pastoralheb]
+
+**1 John 4.** In this the love of God appeared in us, that God sent his only-begotten Son into the world, so that we might live through him.
+
+**1 John 4.** In this is love, not that we loved God, but that he loved us and sent his Son as propitiator for our sins.
+
+**1 John 5.** For there are three who bear witness in heaven: the Father, the Word, and the Holy Spirit; and these three are one. And there are three who bear witness on earth: the Spirit, the water, and the blood; and these three are unto one.
+
+But if we receive the testimony of human beings, the testimony is greater, because this is the testimony of God which he has borne concerning his Son. Whoever believes in the Son of God has the testimony in himself.
+
+**1 John 5.** And this is the testimony, that God has given us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life.
+
+**1 John 5.** I have written these things to you who believe in the name of the Son of God, so that you may know that you have eternal life, and so that you may believe in the name of the Son of God.[^xxiii-1john]
+
+<!-- RESUME: PA234-IA1, XXIII Question I. Scripture collection complete. -->
 
 
 
@@ -21142,3 +21686,101 @@ Although it is not possible now for there to be no carnal desires, we must not c
 [^xxi-q5-conf1032]: PA228. Chapter numeral provisionally read32; exact historical division requires collation. The shift from general exhortation to addressing divine mercy is retained.
 
 [^xxi-q5-ps75]: PA228. Historical Psalm75 (modern76) heading retained; exact exposition section remains open. Romans6:12 is the biblical quotation. The source distinguishes sin’s presence from its reign.
+
+[^xxi-q5-ps50]: PA228-IA1. Historical Psalm50 heading retained; compare Romans6:12. The contrast between delight and consent, and between ruling and being placed in command, is explicit in the scan.
+
+[^xxi-q5-ps50b]: PA228-IA1. Separate same-place excerpt; the comparison is deliberately between danger to the soul and adversity to the body.
+
+[^xxi-q5-words5]: PA228-IA1. Printed Sermon5 retained. The margin’s non vincunt is translated do not conquer, while the body distinguishes not yet conquering from not being conquered. Compare Romans7:15.
+
+[^xxi-q5-bern3]: PA228-IA1. Qui habitat is the opening of Vulgate Psalm90 (modern91). Compare1Corinthians9:27 and Psalm123:7 (modern124:7). Exact sermon edition remains open.
+
+[^xxi-q5-book50]: PA228-IA1. Heading literally reads LIB.50.CAP.7, with no work title. It is retained without inventing a title; exact reference remains unresolved.
+
+[^xxi-q6-basil1]: PA228-IA1. Printed Psalm1/Homily2 retained. Secunda navigatio, literally a second sailing, is rendered second course; the metaphor denotes the next available course after failing to avoid evil. Exact Solomon passage and patristic edition remain open.
+
+[^xxi-q6-basil2]: PA228-IA1. The standing/sitting sequence echoes Psalm1:1 and is retained. Printed per hostis raptum is rendered through the enemy’s onslaught; the potentially stronger sense seizure remains possible.
+
+[^xxi-q6-basil3]: PA229. Separate same-place excerpt; the spread from one person to all who approach is retained, not paraphrased as merely an individual habit.
+
+[^xxi-q6-antioch8]: PA229. Homily numeral read8 from enlarged scan; exact historical edition concordance remains open. The source says sin ruins and condemns without a human accuser; both clauses retained.
+
+[^xxi-q6-gentiles1]: PA229. Against the Gentiles designation retained; exact work/section remains unlocated. The margin explicitly says in sanctis, in the saints, although the body speaks generally of a soul.
+
+[^xxi-q6-gentiles2]: PA229. Separate excerpt retained with entire horse-and-cliff comparison.
+
+[^xxi-q6-contrition4]: PA229. Printed Augustine attribution and title retained; authorship not independently authenticated. The contrast inungitis/pungitis is rendered anoint/pierce.
+
+[^xxi-q6-questions1]: PA229. Printed Question1 retained; title attribution follows Musculus and is not a certification of Augustinian authorship. The contrast between being conquered and consenting is intentional in the print.
+
+[^xxi-q6-john41]: PA229–PA229-IA1. Complete page join retained. Parallel located in Augustine Tractate41 on John8, https://www.newadvent.org/fathers/1701041.htm . Translation follows the Musculus scan, including the shift from conscience to the sinner.
+
+[^xxi-q6-john49]: PA229-IA1. Parallel located in Augustine Tractate49 section3, https://www.newadvent.org/fathers/1701049.htm . All three resurrections and the complete second paragraph on habit are preserved. Compare Mark5:41–42, Luke7:14–15 and John11.
+
+[^xxi-q6-cyril723]: PA229-IA1. Printed VII.23 retained; precise historical edition and authorship concordance remain open. Four stages and their distinct death/destruction/burial terminology are preserved.
+
+[^xxi-q6-gregory2]: PA229-IA1. Printed Morals II retained; precise chapter remains open. Libendo is rendered willingly.
+
+[^xxi-q6-gregory2b]: PA229-IA1. Separate same-place excerpt retained; the defense itself is the added sin.
+
+[^xxii-script-matt12]: PA230, printed folio222: apparent foliation error in continuous sequence PA229-IA1–PA230–PA230-IA1. Matthew12:31–32. Printed vitium and convitium are rendered vice and abuse, preserving the witness’s wording rather than silently replacing both with blasphemy.
+
+[^xxii-script-mark13]: PA230. The source prints Mark13; the passage is Mark3:28–29. Historical label retained. Printed aeterno iudicio is rendered eternal judgment; compare KJV eternal damnation.
+
+[^xxii-script-rest]: PA230. Collection contains ten printed citation labels, all retained. Compared with local KJV: Luke12:10;John15:22,24 (separate verse portions);Acts7:51;13:46–47 (ending at the introductory command);Hebrews6:4–6;10:26–27;2Peter2:20–22;1John5:16. Excerpt boundaries and source wording retained. In1John the pronoun he remains as printed; no interpreter’s subject has been supplied.
+
+[^xxii-q1-romans]: PA230-IA1. Ad Rom. inchoa. expanded as Unfinished Exposition of Romans. The definition’s perseverance and despair are both retained; precise section remains open.
+
+[^xxii-q1-donat19]: PA230-IA1. Historical chapter19 retained; exact division remains open. Both formulae quoted in the source and the qualification until life’s end are preserved.
+
+[^xxii-q1-repent4]: PA230-IA1. Printed Augustine attribution and On Repentance4 retained; authorship and exact transmitted work remain to be established independently.
+
+[^xxii-q1-repent4b]: PA230-IA1. Full separate excerpt retained, including return to the giver of life and the concluding assurance concerning whoever flees to him. His grace follows gratiam suam; the pronoun is not further resolved by editorial addition.
+
+[^xxii-q2-romans]: PA230-IA1. The distinction between spoken language and expression in action is retained.
+
+[^xxii-q2-romansb]: PA230-IA1. Separate excerpt without marginal note. The compiler’s See more in the same place is preserved.
+
+[^xxii-q2-sermon11]: PA230-IA1–PA231. Full page join retained. Historical Sermon11 designation remains uncollated. The distinction between every/any word and a particular word, and the closing compiler pointer, are preserved. No claim is made that every act of blasphemy is unforgivable; the excerpt expressly rejects that reading.
+
+[^xxiii-gen3]: PA231. Genesis3:15; printed ipsum refers to the seed and is rendered it. Insidiaberis is rendered lie in wait for, preserving the source’s difference from KJV bruise his heel. Genesis4:4–5 and12:3 follow with exactly the printed excerpt boundaries.
+
+[^xxiii-gen17]: PA231-IA1. Genesis15:6;17:1–5. The source already calls him Abraham before the name change and reads Ego sum, et pactum meum tecum. These details are retained rather than silently harmonized with KJV.
+
+[^xxiii-gen49]: PA231-IA1. Genesis22:18;26:3–4;28:14;49:10. The last passage follows the Latin witness’s thigh, he who is to be sent, and expectation of the nations, rather than replacing them with KJV between his feet, Shiloh, and gathering of the people.
+
+[^xxiii-history]: PA231-IA1. Printed1Reg19 is here1Kings19:11;the compiler’s See the chapter and etc. retained. Other excerpts:1Samuel22:2;2Samuel12:13;1Chronicles5:20;2Chronicles16:9;20:20;Job13:15. Checked against local KJV; source phrases perfect heart/believe retained.
+
+[^xxiii-ps21]: PA231-IA1. Psalm9:9–10 and2:12 precede. Under printed Psalm21 the first quotation is actually Vulgate12:6 (modern13:5–6); the next paragraph is Vulgate21 (modern22:4–5). Both are retained under the single printed heading, with the mismatch disclosed.
+
+[^xxiii-ps24to32]: PA231-IA1–PA232. Historical Psalms24,27,30,31,32 correspond to modern25,28,31,32,33. Excerpts checked against local KJV; source wording retained, including nourish, fortunes (sortes), giant, and the printed omissions. Psalm32’s full page join and all continuation paragraphs preserved.
+
+[^xxiii-ps33to146]: PA232. Repeated Psalm33 and117 labels retained separately. Historical33/36/39/56/61/70/90/117/124/129/146 correspond to modern34/37/40/57/62/71/91/118/125/130/147. Printed142 quotation is modern142:5 (Vulgate141), so that label differs from the surrounding Vulgate pattern. Material source differences retained: non delinquent (will not transgress) at33; vanities/false madnesses at39; iniquity at56; hope rather than love at90; propitiation, on account of your law, and morning watch until night at129. All have been compared with local KJV without replacing the witness’s wording.
+
+[^xxiii-wisdom]: PA232. Wisdom1:2 and Sirach/Ecclesiasticus2, historically numbered passages around2:6,9–11, are quoted. The abbreviated Ecclesi. is expanded Ecclesiasticus by identified content, not Ecclesiastes. Precise Latin/English verse alignment remains open; these deuterocanonical texts are absent from the local KJV dataset.
+
+[^xxiii-isa9to43]: PA232. Isaiah9:6;12:2;43:25 checked against local KJV. Source excerpt boundaries retained;9:6 ends at shoulder, and the collection continues with Isaiah44 on the next leaf.
+
+[^xxiii-isa44jer17]: PA232-IA1. Isaiah44:22;53:4,5,11;55:1–2;Jeremiah5:3;17:7,14 compared local KJV. Isaiah64 is a chapter pointer, retained. Jeremiah5 prints fidem (faith), rather than KJV truth; this source difference is intentional in the translation.
+
+[^xxiii-synoptic]: PA232-IA1. Matthew1:21;9:22;Mark9:23;16:15–16 checked. Matthew18/20 and Luke5,7,8,10,15,18 are retained as pointers without supplied text. Luke’s third numeral read8 from scan, although raw OCR offers9. Matthew9 salvam is rendered saved, preserving the theological wording rather than substituting KJV made whole.
+
+[^xxiii-john1to11]: PA232-IA1. John1:12–13,16–17,29;3:14–16,18,36;5:24;6:28–29,35,40;10:9;11:25–26;Hosea12:3–4;Joel2:32 checked local KJV. Source order with Hosea/Joel interposed retained. John1 omits nor of the will of the flesh; no missing clause is supplied. The plural sanguinibus is rendered bloods. John5 prints future transibit, will pass, unlike KJV is passed. All excerpt endings retained.
+
+[^xxiii-john12to20]: PA233. John12:46;16:27;17:20;20:31 checked local KJV;John13 foot-washing and John15 chapter pointers retained.
+
+[^xxiii-acts4to16]: PA233. Acts4:12;5:30–31;10:43;13:38–39;15:10–11;16:30–31 checked local KJV. Acts13’s awkward sentence division follows the print; the dependent phrase and following justification clause are both preserved.
+
+[^xxiii-rom3to5]: PA233. Romans3:21–26,28,30;4:1–5,16,23–25;5:1,8–10,15 checked local KJV. Reconciliatorem is rendered reconciler; printed3:25 ends after through faith and omits in his blood. Crucially, the printed Romans5:1 lacks by faith (ex fide); the translation does not silently insert it. Romans4:16 explicitly adds inheritance (haereditas). Source variants and excerpt boundaries retained.
+
+[^xxiii-rom5to14]: PA233-IA1. Romans5:17,18,20;8:1,30–34;9:11–12,15–16;10:8–13;11:6;14:23 compared local KJV. The abbreviated5:18 wording evil was propagated and both etc. retained. Romans9 adds law to works. Romans11 omits the middle conditional but keeps the final work clause; the resulting compressed wording is preserved without supplying missing text.
+
+[^xxiii-cor]: PA233-IA1.1Corinthians1:30–31;3:11;4:4;2Corinthians5:21 compared local KJV. The last passage prints per illum, through him, rather than in him; retained.
+
+[^xxiii-gal]: PA233-IA1–PA234. Galatians1:8;2:16,20–21;3:2,5,7,11–12,18,22,26;5:6 checked local KJV;Galatians4 is a chapter-end pointer. Source praedicatione is preaching, not KJV hearing. All separate labels and abbreviated quotations preserved.
+
+[^xxiii-ephcol]: PA234. Ephesians1:3–7;2:4–5,8–9;Philippians3:4–9;Colossians2:13–15 checked local KJV. Colossians1 is a pointer. Philippians uses etc. after eighth day, omitting intervening material; the abbreviation is the source’s. Colossians reads through himself at the end, not KJV in it. Ephesians prints in caelestibus Christo without a second in; English supplies the natural relation in Christ.
+
+[^xxiii-pastoralheb]: PA234.1Timothy1:15–16;Titus3:4–7;Hebrews11:1–3 checked local KJV. Hebrews meruerunt is rendered merited, not silently replaced by obtained; saecula is rendered ages. All source excerpt boundaries preserved.
+
+[^xxiii-1john]: PA234.1John4:9–10;5:7–13 checked local KJV. The heavenly witnesses are present in the source and retained in full. The earthly witnesses read in unum, unto one, distinguished from the heavenly unum, one. At5:9 the print says Sed testimonium hominum accipimus, testimonium et maius est: the conditional sense if is supplied in English, and the absent explicit of God in the first comparison is not inserted. Precise et reading remains provisional. Propitiatorem at4:10 is retained as propitiator.

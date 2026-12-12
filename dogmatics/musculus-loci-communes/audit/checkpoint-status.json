@@ -1,7 +1,7 @@
 {
-  "master_sha256": "f3d87badf577c37e1e8f3a84fa77ce1b111c487c0ffea83bfb50401e4bf2c898",
-  "word_count_including_notes_and_anchors": 365927,
-  "footnote_definitions": 2239,
+  "master_sha256": "5f4391bbffcb7ee7242414fdcfd496cae64d7c27974ef4e6995cd980b1e9ebb6",
+  "word_count_including_notes_and_anchors": 374997,
+  "footnote_definitions": 2288,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,7 +12,7 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA228-IA1, Augustine next. XXI QV8 extracts/8 margins translated."
+    "PA234-IA1, XXIII Question I. Scripture collection complete."
   ],
   "translation_complete": false,
   "physical_scan_completeness_verified": false,

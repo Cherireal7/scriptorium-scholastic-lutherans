@@ -8,10 +8,10 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **eedf50c**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **b4736a1**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: XVIII–XX complete. XXI outline and Scripture collection complete;QI11/11,QII16/16,QIII37 headings/36 margins,QIIII20 headings/19 margins complete;QV8/8 partial. XVI QIIII source-unit count discrepancy remains open.
-- **Exact next untranslated point: PA228-IA1, Augustine continuation of XXI Question V.**
+- Latest translation: XVIII–XX complete. XXI outline and Scripture collection complete;QI11/11,QII16/16,QIII37 headings/36 margins,QIIII20 headings/19 margins complete;QV13/13 complete;QVI13/13 complete. All six XXI questions translated. XVI QIIII source-unit count discrepancy remains open.
+- **Exact next untranslated point: PA234-IA1, XXIII Question I.**
 
 ## Source acquisition and limitations
 
@@ -848,3 +848,27 @@ T263 adds eight excerpts/seven margins;T264 completes the full Bernard foot-wash
 ## T265 — XXI Question V continued
 
 Five excerpts/five margins added from PA228 enlarged scan;raw OCR unusable and not relied upon. QV8/8 partial. Coverage465/554 identifiers (83.9%);89 remain. Resume PA228-IA1 Augustine.
+
+## T266 — XXI Question V completed; VI begun
+
+Seven excerpts/seven margins added from PA228-IA1 enlarged scan;fragmentary raw OCR compared. QV13/13 complete;QVI2/2 partial. Untitled Augustine Book50 Chapter7 reference disclosed as unresolved. Coverage466/554 identifiers (84.1%);88 remain. Resume PA229 Basil IBIDEM.
+
+## T267 — XXI completed
+
+Eleven excerpts/eleven margins from PA229–PA229-IA1;full John41 join and full John49 resurrection exposition retained. QVI13/13 complete;all six XXI questions complete. John41/49 parallels located;remaining historical attributions qualified. Coverage468/554 identifiers (84.5%);86 remain. Resume PA230, next locus.
+
+## T268 — XXII complete
+
+Both outline questions, ten Scripture labels, QI4/4 and QII3/2 translated. Sermon11 page join complete. Mark13 actually Mark3 and PA230 printed222 disclosed. Scripture collection compared with local KJV;source wording and boundaries retained. Coverage470/554 identifiers (84.8%);84 remain plus upper PA231 translated. Resume PA231 XXIII title.
+
+## T269 — XXIII outline and Scripture collection begun
+
+Five outline entries and45 printed Scripture labels through Isaiah43 translated;repeated labels and Psalm32 page join retained. Canonical references compared local KJV;material source variants disclosed. Coverage473/554 identifiers (85.4%);81 remain. Resume PA232-IA1 Isaiah44.
+
+## T270 — XXIII Scripture collection continued
+
+53 labels added;98 total so far. Printed Romans5:1 omission of by faith explicitly disclosed, not silently supplied. All excerpts compared local KJV;raw OCR checked against enlarged scans. Coverage475/554 identifiers (85.7%);79 remain. Resume PA233-IA1 Romans5.
+
+## T271 — XXIII Scripture collection complete
+
+41 labels added;139 total including pure chapter pointers (some contain multiple chapter references). All canonical quotations compared local KJV;source omissions and differences explicitly retained. Coverage477/554 identifiers (86.1%);77 remain. Resume PA234-IA1 QI.
