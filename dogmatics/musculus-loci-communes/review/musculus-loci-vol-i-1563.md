@@ -16217,7 +16217,143 @@ One who has washed has no need to wash again, except to wash his feet alone. Why
 
 In part freedom, in part servitude. Freedom is not yet entire, not yet pure, not yet full, because eternity is not yet full. For in part we have weakness, and in part we have received freedom. Whatever sin was committed by us before was blotted out in baptism. Because all iniquity was blotted out, did no weakness remain? If none had remained, we would live here without sin. But who would dare to say this, unless he were proud, unless unworthy of the Deliverer's mercy, unless one who wishes to deceive himself and in whom the truth is not? Therefore, because some weakness remains, I dare to say: Insofar as we serve God, we are free; insofar as we serve the law of sin, we are still slaves.[^xx-q7-aug41]
 
-<!-- RESUME: PA213-IA1 bottom, Augustine On the Merits of Sins Book 1 Chapter 39 heading next; complete across PA214. XX QV20/19 and QVI6/4 complete;QVII2/2 translated. -->
+### Augustine, On the Merits of Sins, Book 1, Chapter 39
+
+*[Marginal note: How sin is taken away in baptism.]*
+
+Certainly in little children, through the grace of God, through the baptism of him who came in the likeness of sinful flesh, this is accomplished: that the flesh of sin is made void. But it is made void not so that, while the flesh itself lives, the concupiscence scattered through it and inborn in it is suddenly consumed and ceases to exist, but so that what was present at birth may do no harm at death.[^xx-q7-merits39a]
+
+### In the Same Place
+
+*[Marginal note: How sins are forgiven in baptism.]*
+
+For neither is this granted to older persons in baptism—unless perhaps by an ineffable miracle of the almighty Creator—that the law of sin which is in the members, warring against the law of the mind, should be wholly extinguished and cease to exist. Rather, whatever evil a person has done, said, or thought, when previously serving that same concupiscence with a mind subjected to it, is entirely abolished and regarded as though it had not been done.[^xx-q7-merits39b]
+
+### In the Same Place, Book 2, Chapter 7
+
+*[Marginal note: Whether all weakness is consumed in baptism.]*
+
+For from the hour when anyone is baptized, not all his old weakness is consumed; rather, renewal begins with the forgiveness of all sins. See more in the same place.[^xx-q7-merits27]
+
+### In the Same Place, Chapter 10
+
+*[Marginal note: Weakness remaining in the baptized.]*
+
+For as long as a person, although already wholly renewed in hope and already renewed in reality by spiritual regeneration, nevertheless still bears a body which is corrupted and weighs down the soul. See more in the same place.[^xx-q7-merits210]
+
+### In the Same Place, Chapter 27
+
+*[Marginal note: How sin is changed in baptism.]*
+
+We ought to attend and remember that in baptism only the full and perfect forgiveness of all sins takes place; the person's own condition is not immediately changed in its entirety. Rather, in those making good progress, the spiritual firstfruits, with newness increasing from day to day, change within themselves what is old in a fleshly manner, until the whole is so renewed that even the natural weakness of the body attains spiritual strength and incorruptibility.[^xx-q7-merits227]
+
+### In the Same Place, Chapter 29
+
+*[Marginal note: Remnants of sin in the baptized.]*
+
+The law of sin does not remain in the members of those born again of water and the Spirit as though its forgiveness had not taken place, where forgiveness of sins is altogether full and perfect, and all the enemies by which we were separated from God have been slain. Rather, it remains in the oldness of the flesh as something separated and put to death, provided that it does not in some manner revive through unlawful consent and is not recalled to its own dominion and condemnation.[^xx-q7-merits229]
+
+### Augustine, On the Trinity, Book 14, Chapter 17
+
+*[Marginal note: How a person is renewed.]*
+
+Certainly this renewal does not take place in the single moment of conversion itself, as that renewal in baptism takes place in a single moment through the forgiveness of all sins. For not even one, however small, remains unforgiven. But just as it is one thing to be free of fevers and another to recover from the weakness caused by fevers; and likewise one thing to remove a weapon lodged in the body and another, by a second treatment, to heal the wound made by it: so the first treatment is to remove the cause of the sickness, which is done through the forgiveness of all sins; the second is to heal the sickness itself, which takes place gradually by advancing in the renewal of this image. These things are shown in the Psalm, where we read: “Who is merciful to all your iniquities,” which takes place in baptism. Then follows: “Who heals all your sicknesses,” which takes place by daily advances as this image is renewed.[^xx-q7-trinity]
+
+## Question VIII. What are the force, power, and efficacy of baptism?
+
+### Answer
+
+### Cyprian, Letters, Book 4, Epistle 7
+
+*[Marginal note: How Satan is expelled in baptism is explained by examples and comparisons.]*
+
+All these things were figures of us. This also takes place today: through exorcists, by a human voice and divine power, the devil is scourged and burned, so that he is tormented. And although he often says that he goes out and releases God's people, he nevertheless deceives in what he has said and repeats, with the same falsehood of obstinacy and deceit, what was formerly done through Pharaoh. Yet when one comes to the saving water and the sanctification of baptism, we ought to know and trust that there the devil is overcome and the person dedicated to God is freed by divine indulgence.
+
+For just as scorpions and serpents, which prevail on dry land, cannot prevail or retain their poisons when cast headlong into water, so also wicked spirits, which are called scorpions and serpents and are nevertheless trodden underfoot by us through the power given by the Lord, can no longer remain in a person's body when, upon its baptism and sanctification, the Holy Spirit begins to dwell in it.[^xx-q8-cyprian]
+
+### Ambrose, On the Sacraments, Book 2, Chapter 2
+
+*[Marginal note: Explanation of the mystery of the pool.]*
+
+At that time, I say, in the figure, only the one who had descended first was healed. How much greater is the grace of the Church, in which all who descend are saved! But see the mystery: our Lord Jesus Christ came to the pool; many sick people lay there. And naturally many sick people lay where only one was healed. Then he says to that paralytic: “Descend.” He says: “I have no man.” See where you are baptized: from where does baptism come, if not from Christ's cross? There is the whole mystery, because he suffered for you; in him you are redeemed, in him you will be saved. “I have no man,” he says: that is, because through a man came death, and through a man the resurrection of the dead.[^xx-q8-ambrose2]
+
+### In the Same Place, Chapter 4
+
+*[Marginal note: Baptism's efficacy is explained by a comparison.]*
+
+Tell me, O man: Elijah invoked, and fire descended from heaven. Elisha invoked the Lord's name, and the iron of the axe, which had been submerged, rose from the water. Behold another kind of baptism. Why? Because every person before baptism is weighed down and submerged like iron. When baptized, he is raised up, not like iron, but like the lighter form of floating wood.[^xx-q8-ambrose4]
+
+### Augustine, Psalm 86
+
+*[Marginal note: The passage through the Red Sea was a figure of baptism.]*
+
+Therefore the passage through the sea signified nothing other than the sacrament of the baptized. The pursuing Egyptians signified nothing other than the abundance of past offenses. Do you see the most evident mysteries? The Egyptians press, urge, threaten: thus sins do also, but only as far as the water. Why, then, do you fear, you who have not yet come? To come to Christ's baptism is to cross the Red Sea. What does red mean? Consecrated by the Lord's blood. Why do you fear to come? Perhaps consciousness of some enormous offenses goads and torments your soul within you, and tells you that what you have committed is so great that you despair of its being forgiven you. Fear that some sins may remain if any of the Egyptians survived.[^xx-q8-augps86]
+
+### Augustine, On John, Tractate 11
+
+If, therefore, the figure of the sea had such power, how much power will the reality of baptism have? If what was done in a figure brought the people across to the seashore, what will Christ accomplish in the truth of his baptism, when his people have been brought across through it? Through his baptism he brought believers across, all sins slain like pursuing enemies, just as all the Egyptians perished in that sea. That Red Sea signified Christ's baptism. From where does Christ's baptism take its redness, unless from being consecrated by Christ's blood?[^xx-q8-aug11]
+
+### Augustine, On John, Tractate 12
+
+*[Marginal note: We are born again so that we may remain with God forever.]*
+
+A father who is going to die begets through his wife a son who will succeed him. God begets children from the Church, not to succeed him, but to remain with him.[^xx-q8-aug12]
+
+### Augustine, On the Merits of Sins, Book 1, Chapter 15
+
+*[Marginal note: In baptism there is forgiveness both of original and of actual sin.]*
+
+When the flesh begets, only that which is original sin is contracted. But when the Spirit regenerates, there is forgiveness not only of original sin, but also of voluntary sins.[^xx-q8-merits15]
+
+### Augustine, Homily 10
+
+*[Marginal note: Why baptism was instituted by God.]*
+
+And because through Adam's sin we have all been born miserable, misery is common to all. But against the generation which made us miserable, God provided regeneration, by which he would free us from misery. Generation sends us into misery; regeneration appoints us to blessedness.[^xx-q8-hom10]
+
+### Cyril, On John, Chapter 14, Book 8
+
+*[Marginal note: The waters of the flood are a figure of baptism.]*
+
+By the waters of the flood the sins of the whole world were expiated, and those who had been enclosed in the ark were saved through water. This bore the type of baptism, through which all the defilements of sins are put away and the oldness of life is removed.[^xx-q8-cyril8]
+
+### In the Same Place
+
+*[Marginal note: The power of baptism.]*
+
+The catechumen is anointed so that he may be taught; for the Greek word catechumen is rendered in Latin “instructed.” But he is baptized so that he may recognize the true light and receive forgiveness of all sins. Therefore let the power of the washing of baptism not be thought small: it dispels the soul's darkness and pours in heaven's light.[^xx-q8-catechumen]
+
+### In the Same Place
+
+In this baptismal font, not merely one person is healed at one time, as in the pool. Indeed, even if the whole world should come, grace is not exhausted, but remains the same. For just as the sun's rays give light each day and are not exhausted, nor is the sun's light diminished by its abundant giving, so, and much more, the Holy Spirit's action is in no way diminished by the multitude of those who obtain it.[^xx-q8-font]
+
+### In the Same Place
+
+*[Marginal note: The sheep pool prefigured the grace of baptism.]*
+
+Finally, the sheep pool prefigured this grace of baptism: whoever descended into it after the water had been stirred by the angel, afflicted with whatever disease, was immediately healed. For God wished through this pool to bring people nearer to the gift of baptism. Through the water of purification he now cleanses not only defilements, but also removes bodily infirmities and heals diseases, so that it may be signified that baptism drives away every sickness of the soul and wipes away sins. For just as ministers who are near the king are more illustrious than those far away, so also among figures, that which is nearer the truth expresses and represents it more clearly and manifestly.[^xx-q8-sheeppool]
+
+### In the Same Place
+
+For the angel descended, stirred the water, and imparted healing power, so that the Jews might learn that much more can the Lord of angels heal all the soul's diseases through baptism. But in the time of this pool, infirmity became an impediment to one wishing to be healed, for it prevented a person from descending into the water before others and being healed. Now, however, everyone can approach the washing of baptism: for it is not an angel who stirs the water, but the Lord of angels who works all things.[^xx-q8-angel]
+
+## Question IX. Do infants have need of baptism? Are infants to be baptized?
+
+### Answer
+
+### Cyprian, Letter to Fidus on the Baptism of Infants
+
+*[Marginal note: Infants also are to be baptized.]*
+
+Moreover, if forgiveness of sins is given even to the gravest offenders and to those who have previously sinned greatly against God, when they afterward believe, and no one is barred from baptism and grace, how much more ought an infant not to be barred, who, newly born, has committed no sin except that, born in the flesh according to Adam, he has contracted the contagion of ancient death at his first birth? He approaches the reception of forgiveness of sins all the more easily for this very reason: that the sins forgiven him are not his own, but another's.[^xx-q9-fidus1]
+
+### In the Same Place
+
+*[Marginal note: Infants are to be baptized.]*
+
+Therefore, dearly beloved brother, this was our judgment in the council: that no one ought to be barred by us from baptism and from the grace of God, who is kind, merciful, and gracious to all. Since this ought to be observed and maintained with regard to everyone, we think it should especially be observed with regard to infants themselves and newborn children. For they deserve more from our aid and from divine mercy for this very reason: that, immediately at the first beginning of their birth, crying and weeping, they do nothing other than plead.[^xx-q9-fidus2]
+
+<!-- RESUME: PA216, Chrysostom Homily on Adam and Eve heading next. XX QVIII13 extracts/10 margins complete;QIX first2/2. -->
 
 
 
@@ -19880,3 +20016,47 @@ In part freedom, in part servitude. Freedom is not yet entire, not yet pure, not
 [^xx-q7-ambrose]: PA213-IA1. John 13:10 and Genesis 3 underlie this exposition of foot washing. The source expressly distinguishes baptismal cleansing and the washing of feet; this is retained without harmonizing the argument with later practice.
 
 [^xx-q7-aug41]: PA213-IA1. Historical Tractate 41 retained. Romans 7 and 1 John 1:8 underlie the argument. Antea is construed with sins committed before baptism, not as claiming baptism erased future sins in advance.
+
+[^xx-q7-merits39a]: PA213-IA1–PA214. Page join completed. Parallel located in On the Merits and Remission of Sins I.39, https://logoslibrary.org/augustine/merits/139.html . Romans 8:3. The distinction between removal of liability and persistence of concupiscence is preserved.
+
+[^xx-q7-merits39b]: PA214. Same-place heading retained. Romans 7:23. The exception concerning an ineffable miracle and the full sequence done, said, thought are preserved.
+
+[^xx-q7-merits27]: PA214. Printed Book 2, chapter 7, followed by the compiler’s See more pointer. Neither omitted source context nor an invented continuation is supplied.
+
+[^xx-q7-merits210]: PA214. The printed excerpt begins Quamdiu and breaks off without completing the larger sentence; this suspended construction and the See more pointer are retained. Wisdom 9:15 supplies the body-weighing-down-the-soul phrase.
+
+[^xx-q7-merits227]: PA214. Printed chapter 27 retained. The source distinguishes complete remission from progressive renewal; the bodily conclusion is retained. Exact modern chapter/section concordance remains open.
+
+[^xx-q7-merits229]: PA214. The numeral is read as 29, pending independent edition concordance. The masculine/neuter shifts after lex peccati are reflected by treating the residual evil as something put to death, without supplying a new doctrinal assertion.
+
+[^xx-q7-trinity]: PA214–PA214-IA1. Parallel located in On the Trinity XIV.17, https://www.newadvent.org/fathers/130114.htm . Psalm 102:3 Vulgate (103:3 Hebrew numbering). Both medical analogies and the complete page join are retained; secunda curatio is rendered second treatment as printed.
+
+[^xx-q8-cyprian]: PA214-IA1. Historical IV.7 retained. The exorcism narrative and the animal comparison are the source’s claims, translated without modern factual endorsement. Exodus supplies Pharaoh; Luke 10:19 supplies serpents and scorpions.
+
+[^xx-q8-ambrose2]: PA214-IA1. Historical II.2 retained. John 5:7 and 1 Corinthians 15:21. Descend is the author’s reported command here, not the wording of the canonical dialogue in John 5; it is retained rather than silently substituted.
+
+[^xx-q8-ambrose4]: PA214-IA1–PA215. The complete axe-head comparison and page join are retained. 1 Kings 18:36–38 and 2 Kings 6:5–7 underlie the examples. The compressed lighter floating wood comparison follows the printed wording; historical chapter 4 retained.
+
+[^xx-q8-augps86]: PA215. The heading reads Psalm 86; a precise modern sermon concordance remains open. Exodus 14 supplies the comparison. The final conditional challenge is preserved as printed, not recast as a qualification limiting baptismal forgiveness.
+
+[^xx-q8-aug11]: PA215. Historical Tractate 11 retained. The source’s wording and punctuation around the people being brought across are compressed; the English connects that clause to the preceding question. Independent Latin collation remains desirable.
+
+[^xx-q8-aug12]: PA215. The complete short extract contrasts human succession with abiding eternally with God. Historical Tractate 12 label retained.
+
+[^xx-q8-merits15]: PA215. Historical I.15 retained. Actual sin belongs to the margin; voluntary sins belongs to the body. Both terms are translated distinctly.
+
+[^xx-q8-hom10]: PA215. No work other than Homily 10 is supplied. Historical numbering retained pending concordance; the parallel generation/regeneration structure is preserved.
+
+[^xx-q8-cyril8]: PA215. The printed heading reads Book 8, unlike earlier Cyril VI.14 excerpts. This is retained pending independent comparison. Genesis 6–9 and 1 Peter 3:20–21 underlie the flood/ark typology.
+
+[^xx-q8-catechumen]: PA215–PA215-IA1. Complete page join retained. The printed inungitur is rendered is anointed; the unusual connection with being taught is not silently changed. The source’s etymological explanation is retained as its own statement. Exact Cyril concordance remains open.
+
+[^xx-q8-font]: PA215-IA1. Separate same-place extract, without a new marginal note. The contrast with the pool and the entire sunlight analogy are retained.
+
+[^xx-q8-sheeppool]: PA215-IA1. John 5 supplies the pool narrative. The printed clause beginning Volens is syntactically compressed; the English completes its sense as God wished. The comparison of ministers near and far from the king is retained in full.
+
+[^xx-q8-angel]: PA215-IA1. Separate same-place excerpt, without a new marginal note. The impediment is arriving before others, not a claim that no sick person could reach the pool.
+
+[^xx-q9-fidus1]: PA215-IA1–PA216. Full page join retained. The passage is independently quoted by Jerome, Against the Pelagians III, https://www.newadvent.org/fathers/30113.htm . The distinction between personal sins and inherited death is preserved; precise modern Cyprian letter numbering remains to be collated.
+
+[^xx-q9-fidus2]: PA216. The source’s council judgment and explanation of infants’ crying are retained. The printed plus merentur is translated deserve more, without silently replacing the author’s wording with a different theological formulation.
