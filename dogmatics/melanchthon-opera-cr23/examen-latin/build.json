@@ -1,0 +1,13 @@
+{
+  "stem": "Melanchthon-Examination-of-Candidates-for-Ordination-Review",
+  "title": "Philip Melanchthon — Examination of Candidates for Ordination — Review Draft",
+  "front": "review/front.html",
+  "parts": ["review/build/print-source.md"],
+  "master": "review/build/assembled-print.md",
+  "toc_depth": 1,
+  "roman_as_printed": true,
+  "short_heads": {
+    "Appendix I. Philip Melanchthon’s Response concerning the Controversies of Stancarus": "Response concerning Stancarus",
+    "Appendix II. The Words of Ambrose on the First Epistle to Timothy": "Appendix II: On First Timothy"
+  }
+}
