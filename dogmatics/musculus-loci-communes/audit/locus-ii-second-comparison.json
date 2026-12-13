@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "completed": "Outline, Scripture catena, Questions I and II",
+  "source": "PA10 lower portion through PA14-IA1 upper portion",
+  "question_i": {
+    "excerpts": 9,
+    "margins": 9
+  },
+  "question_ii": {
+    "excerpts": 21,
+    "margins": 21,
+    "additional_council_pointers": 2
+  },
+  "findings": [
+    "Source-specific catena wording restored.",
+    "PA12-IA1 scriptum Christi: Spirit marked as contextual conjecture; printed writing recorded.",
+    "PA13 partibilis: printed divisible retained and flagged; Oration31.14 parallel says undivided."
+  ],
+  "next": "Question III begins PA14-IA1 middle; compare onward from here.",
+  "manuscript_sha256": "82581643d7a4ecedffbe7f47151bf70ec2e0287256a3544f77978a99eb634ace",
+  "whole_locus_second_comparison_complete": false
+}

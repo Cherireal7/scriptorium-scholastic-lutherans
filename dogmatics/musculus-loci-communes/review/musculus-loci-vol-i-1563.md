@@ -1023,9 +1023,9 @@ XI. Sayings of the philosophers concerning the mystery of the Trinity.
 
 **Deuteronomy 6.** “Hear, O Israel: The LORD our God is one LORD.”
 
-**Deuteronomy 32.** “See now that I, even I, am he, and there is no god with me.”
+**Deuteronomy 32.** “See therefore that I, I say, am he alone, and there are no gods with me.”
 
-**Numbers 6.** “On this wise ye shall bless the children of Israel, saying unto them, The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.”
+**Numbers 6.** “Thus shall ye bless the children of Israel, and say unto them: The Lord bless thee and keep thee. The Lord show his face unto thee and have mercy upon thee. The Lord turn his countenance toward thee and give thee peace.”
 
 **1 Kings 2.** “There is none holy as the LORD: for there is none beside thee.”
 
@@ -1055,17 +1055,17 @@ XI. Sayings of the philosophers concerning the mystery of the Trinity.
 
 **Matthew 28.** “Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.”
 
-**Romans 11.** “For of him, and through him, and to him, are all things.”
+**Romans 11.** “For of him, and through him, and in him, are all things.”
 
 **1 Corinthians 8.** “As concerning therefore the eating of those things that are offered in sacrifice unto idols, we know that an idol is nothing in the world, and that there is none other God but one. For though there be that are called gods, whether in heaven or in earth, (as there be gods many, and lords many,) but to us there is but one
 
 <!-- source: BNBBAAAAcAAJ, PA11; quotation continues -->
 
-God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.”
+God, who is that Father, of whom are all things, and we unto him; and one Lord Jesus Christ, by whom are all things, and we by him.”
 
-**1 Timothy 1.** “For there is one God, and one mediator between God and men, the man Christ Jesus; who gave himself a ransom for all.”
+**1 Timothy 1.** “There is one God, and also one reconciler of God and men, the man Jesus Christ, who gave himself as the price of redemption for all.”
 
-**Galatians 4.** “And because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.”
+**Galatians 4.** “And because ye are sons of God, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.”
 
 **1 John 5.** “For there are three that bear record in heaven, the Father, the Word, and the Holy Ghost: and these three are one.”[^ii-trinity-scripture]
 
@@ -1171,7 +1171,7 @@ But the Trinity is not a conjunction, as Sabellius thought; nor is it other than
 
 *Margin: In what words the mystery of the Trinity is expressed.*
 
-But in the Holy Scriptures the Trinity is announced to us and believed without curiosity, without contention, through the ascent of hearing. From this faith comes the salvation of grace; from faith, righteousness apart from the works of the Law. It is written that from the hearing of faith the Spirit of Christ is given to those who are saved. And this faith, as I think, is signified in the voices of the heralds of the universal Church, according as I myself have been instructed in the faith from the Scriptures: three holy, three equally holy, three without form, three of like form, three working, three working together, three existing in substance, three coexisting in substance, conversing with one another. This is called the Holy Trinity: three existing, one concord, one Godhead of the same essence, of the same substance, of the same power, like from like in equality of grace, of the Father and the Son and the Holy Spirit.[^ii-q2-ancoratus]
+But in the Holy Scriptures the Trinity is announced to us and believed without curiosity, without contention, through the ascent of hearing. From this faith comes the salvation of grace; from faith, righteousness apart from the works of the Law. It is written that from the hearing of faith the [Spirit] of Christ is given to those who are saved. And this faith, as I think, is signified in the voices of the heralds of the universal Church, according as I myself have been instructed in the faith from the Scriptures: three holy, three equally holy, three without form, three of like form, three working, three working together, three existing in substance, three coexisting in substance, conversing with one another. This is called the Holy Trinity: three existing, one concord, one Godhead of the same essence, of the same substance, of the same power, like from like in equality of grace, of the Father and the Son and the Holy Spirit.[^ii-q2-ancoratus]
 
 ### Jerome, Letter 6
 
@@ -1219,7 +1219,7 @@ But we worship the rule of one God—not a rule circumscribed by one person, sin
 
 *Margin: In the Trinity there is unity, one and equal majesty, power, and honour.*
 
-For us there is one God, since there is one Godhead; and those who proceed from it, though believed to be three, are nevertheless referred to one. For one is not more God or less God than another, nor is one earlier and another later. Neither do they differ in will, nor are they divided in power. In short, thou canst find here none of the things that ordinarily accompany divisions. To speak briefly, the Godhead is indivisible in those who are distinct, and there is, as it were, one mingling of light in three suns mutually embracing one another. For when we regard the Godhead itself, or the first cause, or the monarchy, we conceive one thing in the mind. Again, when I turn to those in whom the Godhead is, and who proceed from that first cause in equal glory without any consideration of time, I find three to be adored.
+For us there is one God, since there is one Godhead; and those who proceed from it, though believed to be three, are nevertheless referred to one. For one is not more God or less God than another, nor is one earlier and another later. Neither do they differ in will, nor are they divided in power. In short, thou canst find here none of the things that ordinarily accompany divisions. To speak briefly, the Godhead is divisible [so printed] in those who are distinct, and there is, as it were, one mingling of light in three suns mutually embracing one another. For when we regard the Godhead itself, or the first cause, or the monarchy, we conceive one thing in the mind. Again, when I turn to those in whom the Godhead is, and who proceed from that first cause in equal glory without any consideration of time, I find three to be adored.
 
 ### Bernard, Sermon 71 on the Song of Songs
 
@@ -21629,7 +21629,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^ii-catena-labels]: Printed references are preserved, including the second “Genesis 1,” whose Adam saying belongs to Genesis 3:22; “1 Kings 2,” corresponding to 1 Samuel 2:2; Psalm 17, corresponding to Psalm 18:31; and “1 Timothy 1,” corresponding to 2:5–6. The first “Malachi 2” saying belongs instead to the Latin Ecclesiasticus 1:8 tradition; the next Malachi entry correctly corresponds to 2:10. This wrong label is not used to manufacture a Malachi quotation. The summary about Abraham is Musculus’s interpretive wording, not a verbatim biblical sentence. The repeated baptism entry and the list of John chapters are retained.
 
-[^ii-trinity-scripture]: The catena was compared with the repository KJV at Genesis 1:1, 1:26, 3:22, 11:7, 19:24; Deuteronomy 6:4, 32:39; Numbers 6:23–26; 1 Samuel 2:2; 1 Chronicles 17:20; Psalms 2:7, 18:31, 110:1; Isaiah 6:3; Zechariah 3:2; Malachi 2:10; Matthew 3:17 and 28:19; Romans 11:36; 1 Corinthians 8:4–6; 1 Timothy 2:5–6; Galatians 4:6; 1 John 5:7. Original excerpt boundaries, reference-only entries, and repeated texts remain. Psalm 17 uses “God” twice, whereas KJV Psalm 18:31 has “rock” in the second question; the source is translated directly there, as in the shortened Zechariah sentence. Romans has “in him” where KJV has “to him”; the source’s Genesis Adam wording and introductory summary are retained. The heavenly-witnesses clause of 1 John 5:7 is present in Musculus and the KJV and is retained; this is not a claim about its earliest Greek manuscript attestation.
+[^ii-trinity-scripture]: The catena was compared with the repository KJV at Genesis 1:1, 1:26, 3:22, 11:7, 19:24; Deuteronomy 6:4, 32:39; Numbers 6:23–26; 1 Samuel 2:2; 1 Chronicles 17:20; Psalms 2:7, 18:31, 110:1; Isaiah 6:3; Zechariah 3:2; Malachi 2:10; Matthew 3:17 and 28:19; Romans 11:36; 1 Corinthians 8:4–6; 1 Timothy 2:5–6; Galatians 4:6; 1 John 5:7. Original excerpt boundaries, reference-only entries, and repeated texts remain. Psalm 17 uses “God” twice, whereas KJV Psalm 18:31 has “rock” in the second question; the source is translated directly there, as in the shortened Zechariah sentence. Romans has “in him” where KJV has “to him”; that source wording is retained in the body, as are Numbers6’s “show his face” and “turn his countenance,” 1 Corinthians8’s “we unto him,” 1 Timothy’s “reconciler,” and Galatians’ explicit “sons of God.” The source’s Genesis Adam wording and introductory summary are retained. The heavenly-witnesses clause of 1 John 5:7 is present in Musculus and the KJV and is retained; this is not a claim about its earliest Greek manuscript attestation.
 
 [^ii-jerome-letter]: The abbreviated heading reads *Hieren. Epist. 1.* Exact work and historical numbering remain to be established. The mind, word, and spirit-of-memory comparison is translated as printed; its attribution has not been authenticated.
 
@@ -21643,11 +21643,11 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^ii-q2-epiphanius]: The print gives Book 1, Heresy 25; Book 2, Heresy 25; and Book 2, Heresy 62. These references are retained pending collation with the particular historical division Musculus used. “Substance” translates *substantia* in these passages; the preceding question explains the Greek and Latin difference of usage. The confessions of one Godhead and three subsistences must be read together; no term has been silently flattened or removed. Biblical allusions include John 10:30, 14:10–11, 15:26, and 16:14–15, preserved in the wording of the excerpts.
 
-[^ii-q2-ancoratus]: The rhetorical series is complete: *tria sancta, tria consancta, tria informa, tria conforma, tria operantia, tria cooperantia, tria in substantia extantia, tria coextantia in substantia inter se conversantia*. The unusual “without form” and “of like form” are retained. The phrase preceding the series appears to read *per ascensum auditus* (“through the ascent of hearing”); *assensum* (“assent”) would give a more natural meaning, but requires verification against a clearer witness and the cited work. The anomalous printed reading is not silently emended. Exact external collation of this excerpt remains outstanding.
+[^ii-q2-ancoratus]: The rhetorical series is complete: *tria sancta, tria consancta, tria informa, tria conforma, tria operantia, tria cooperantia, tria in substantia extantia, tria coextantia in substantia inter se conversantia*. The unusual “without form” and “of like form” are retained. The phrase preceding the series appears to read *per ascensum auditus* (“through the ascent of hearing”); *assensum* (“assent”) would give a more natural meaning, but requires verification against a clearer witness and the cited work. The anomalous printed reading is not silently emended. The same enlarged page prints *scriptum Christi*, literally “the writing of Christ,” where the earlier draft silently read *spiritum Christi*. The body now brackets [Spirit] as a contextual conjecture; the printed form and unresolved status are disclosed here. Exact external collation of this excerpt remains outstanding.
 
 [^ii-q2-gregory-wording]: In the first Oration extract the syntax around *ac per unum, & hanc deitas, ut ita vocem, motum* is difficult and may contain printing errors; the rendering of unity, Godhead, and movement is provisional. No proposed reconstruction is treated as settled. In the following extract *cedentem* grammatically qualifies the Spirit and assigns precedence to the Father as unbegotten and the Son as begotten; the immediately following equality of nature, dominion, glory, and honour is also retained. The source’s relational order must not be expanded into an assertion of unequal divine nature. Exact Latin and Greek collation is still required.
 
-[^ii-q2-gregory-theology]: The printed theological book numbers are retained. The first passage’s argument about anarchy, polyarchy, and monarchy corresponds to Gregory’s Oration 29, section 2, despite the printed “Book 4.” The second corresponds to the unity discussion in Oration 31. These identifications do not establish Musculus’s intermediary numbering. “Duality,” “triad,” generation, and sending forth are translated as the passage expresses them, including its express prohibition of temporal, bodily, or passible interpretation.
+[^ii-q2-gregory-theology]: The printed theological book numbers are retained. The first passage’s argument about anarchy, polyarchy, and monarchy corresponds to Gregory’s Oration 29, section 2, despite the printed “Book 4.” The second corresponds to the unity discussion in Oration 31. These identifications do not establish Musculus’s intermediary numbering. The fresh enlarged-scan check of PA13 confirms *in distinctis partibilis est deitas*, “the Godhead is divisible in those who are distinct.” The print lacks the expected negative prefix. This conflicts with the surrounding argument and with [Oration31.14](https://www.newadvent.org/fathers/310231.htm), which says the Godhead is undivided. The body preserves and flags the probable printing error; it must not be taken as Gregory’s authenticated teaching. The earlier draft silently supplied “indivisible”; that normalization has been withdrawn. “Duality,” “triad,” generation, and sending forth are translated as the passage expresses them, including its express prohibition of temporal, bodily, or passible interpretation.
 
 [^ii-q2-bernard]: The paragraph plays on *una* and *unum* and on *esse*, *velle*, and *naturam esse*; the distinction between one nature/essence/will and their being one reality is retained. The final *capaces … capaces et non participes* is rendered as containing rather than partaking, not as division into parts. A small additional mark resembling “6.” precedes *Sermon. 71* in the heading; its function is unresolved. Exact sermon-number collation remains open.
 
