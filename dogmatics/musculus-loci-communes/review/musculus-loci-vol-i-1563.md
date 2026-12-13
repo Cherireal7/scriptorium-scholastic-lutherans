@@ -19575,7 +19575,1934 @@ For it is known to God the Judge alone with what mind each person approaches. Th
 
 **END.**[^xxiv-end]
 
-<!-- RESUME: PA258, post-text matter and indexes. XXIV QIX complete6/5; main loci text reaches printed END. -->
+# Index of the Loci, or Titles, of the First Volume, and of Their Questions[^index-loci-start]
+
+## Locus I. On God — folio 1
+
+1. What God is.
+2. God is everywhere, hearing and seeing all things.
+3. God is merciful, gracious, patient, kind, long-suffering.
+4. God is wonderful, unsearchable, incomprehensible, powerful and truthful in all his counsels, deeds and works.
+5. God cares for human affairs: he sustains, nourishes and preserves all things.
+
+## Locus II. God Triune and One — folio 10
+
+1. The mystery of the Trinity and unity is to be adored by faith, and not investigated with inquisitive reason.
+2. The pious and catholic confession of the unity and Trinity, and explanation of this mystery.
+3. The outward actions and works of the persons of the Trinity are inseparable.
+4. Father and Son are names of relation.
+5. The divinity, majesty, eternity and power of the persons of the Trinity are equal.
+6. The adoration of the persons of the Trinity is equal, one and the same.
+7. What distinction of persons in the Trinity is to be maintained, and what is to be confounded.[^index-loci-ii7]
+8. Testimonies, indications and most evident traces of the Trinity and unity of God's substance are expressed even in creatures.
+9. The ineffable generation of the Son from the Father and the procession of the Holy Spirit from both are to be explained cautiously, piously and without curiosity.
+10. In the confession of the unity and Trinity, no cutting, division, extension or confusion, but a hidden and imperceptible community and distinction, are comprehended.
+11. Sayings of philosophers concerning the mystery of the Trinity.
+
+## Locus III. Christ's Incarnation, and the Adorable Union of Both Natures in One Person — folio 25
+
+1. With what veneration the incarnation of the Son of God is to be considered, and what the greatness and excellence of this benefit are.
+2. Why the Son of God willed to descend and assume flesh.
+3. Explanation of the adorable mystery of the inseparable union of Christ's two natures in one person, and of the communication of attributes.
+4. Rules to be observed concerning the union and communication of the attributes of Christ's natures.
+5. Christ, true and perfect God and man, is mediator between God and men according to both natures.
+6. Whether Christ's flesh, or his true humanity, assumed by the divinity and united to the deity, is to be adored.
+
+## Locus IV. Christ's Passion, and in It the Wonderful Communication of the Attributes of the Two Natures — folio 46
+
+1. What communication of the attributes of Christ's natures in his death and passion is to be adored by faith and by no means investigated by reason: according to it the Son of God is truly said to have suffered and died in the flesh he assumed, remaining impassible and immortal in the divinity which he shares with God the Father. Against the old and new Nestorians, who say that not God but the man Jesus suffered and died, not without the greatest blasphemy and diminution of the greatness of redemption and of the price of the blood of the Son of God.
+2. The use and fruit of Christ's passion and death.
+3. The greatness of the price of redemption, and with what veneration meditation on the passion is to be embraced.
+4. Oracles of the Sibyls and Apollo concerning Christ's passion and nativity.
+
+## Locus V. Christ's Resurrection and Ascension — folio 63[^index-loci-vfolio]
+
+1. Explanation of the mystery of the resurrection and ascension of Christ, the only-begotten Son of God.
+2. With what faith Christ's resurrection is to be embraced.
+3. The fruit and meaning of Christ's resurrection and ascension.
+
+## Locus VI. On the Holy Spirit — folio 67
+
+1. The equal divinity of the Holy Spirit, and his procession from the Father and the Son.
+2. Explanation of the gift of the Holy Spirit.
+
+3. What the operation, power and efficacy of the Holy Spirit in the saints are, and how great they are.
+4. How and why the Holy Spirit appeared in the form of a dove and in tongues of fire.
+5. In how many senses spirit is spoken of, and how many different appellations it has.
+
+## Locus VII. On Creation — folio 74
+
+1. With what wonderful wisdom God manifested himself to men in the creation of the world, so that the invisible might be known from visible things, even so that he might be felt with the hands. Acts 17, etc.[^index-loci-vii1]
+2. What the cause of the world's creation is, and to what extent it is to be investigated.
+3. God still creates today and governs created things; therefore from every creature one must turn to the Creator, and glorify him alone in all his works. Romans 1, etc.
+4. All things were created for man's benefit and to display God's magnificence, even those which seem evil, harmful and useless.
+5. With what veneration and diligence the creation of all things, and each thing separately, are to be considered; and how greatly man excels the other creatures.
+
+## Locus VIII. On Angels — folio 80
+
+1. What angels are; whence they have holiness; when they were created; and whether all are equal in dignity.
+2. How angels assume human bodies and lay aside those they have assumed.
+3. The offices of angels toward men.
+4. Angels have been assigned as guardians to individual godly persons.
+5. What sort of life is to be led because of the guardianship and presence of angels.
+6. In what respects angels differ from men.
+
+## Locus IX. On the Soul — folio 87
+
+1. What the soul is and what it is like.
+2. Whence the soul derives its origin.
+3. How the union of soul and body takes place.
+4. Whence the soul derives faults and defilement.
+5. The soul is whole in each part of the body.
+6. What the soul's actions in the flesh are like.
+7. What the state of souls is after departure from the body.
+
+## Locus X. On Man, and on His Life and Frailty — folio 95
+
+1. Why man was created by God.
+2. Why man was created naked by God.
+3. What man's creation is like, and how greatly he excels all the other creatures.
+4. How great the vanity of this life is.
+5. How great the brevity and calamity of this life are.
+6. With what wonderful mercy God has mitigated the calamities of this life to a great extent.
+
+## Locus XI. On Free Choice — folio 107
+
+1. What free choice is.
+2. How many kinds of will there are in man.
+3. Whether man has free choice to do good and evil, or only evil.
+4. If free choice is only in evil things, whence comes the good will in those reborn to act well and piously?
+5. By whom wounded free choice is healed, and when.
+
+## Locus XII. On Predestination — folio 111
+
+1. What it is to be predestined, foreknown and provided for.
+2. The difference between providence, foreknowledge, predestination, purpose, etc.
+3. The secrets of predestination are not to be investigated too curiously.
+4. Whether God's foreknowledge is the cause of sin, and whether it imposes a fatal necessity.
+5. Whether anything happens without God's foreknowledge.
+6. Whether God remains just, and there is no injustice in him, in electing and rejecting, and in condemning and saving.
+7. What the cause of election and reprobation is; and whether the elect can perish, and conversely, etc.
+
+## Locus XIII. On Original Sin — folio 121
+
+1. What original sin is.
+2. Whence original sin comes.
+3. How original sin is propagated.
+4. How great original sin is.
+5. Why holy children are not born of reborn and holy parents, but unclean children who are to be cleansed by Baptism.
+6. How sin is remitted and taken away in Baptism.
+7. How the things lost through Adam are restored through Christ, and the evils brought in through the former are taken away through Christ.
+8. What kind and degree of concupiscence and struggle of the flesh against the spirit remain in the saints after Baptism.
+
+## Locus XIV. On the Law — folio 129
+
+1. Why the Law was given. When and to whom it was given.
+2. What the distinction between Law and Gospel is.
+3. What the office of the Law is.
+4. Whether the Law is opposed to faith and contrary to Christ, or rather a schoolmaster unto Christ.
+5. Whether there is righteousness before God in the Law.
+6. How those subject to the Law's curse are freed, and by whom.
+7. The Law is good and given by the good God, even on this very account, that it reveals and magnifies sin and kills transgressors.
+
+## Locus XV. On Repentance — folio 139
+
+1. What repentance is. What it is to repent.
+2. God with ineffable gentleness awaits the conversion of the ungodly, grants space and time for repentance, and in various ways calls the wicked to repentance.
+3. One must always repent of sins, and continual repentance is most necessary even for the holiest persons.
+4. God's grace toward the penitent is always greater than sin. In no sins, not even in the gravest offenses, should one despair, but one should flee to God's grace. Pardon is to be denied to no penitent.
+5. Examples of holy sinners are set forth by God in Scripture for the consolation of penitents against despair, provided that, having fallen with them, we rise again with them.
+6. Repentance is at no time too late and fruitless.
+7. What is to be hoped concerning those who defer repentance until the agony of death.
+8. One must repent even of the smallest offenses. Sins are not to be concealed but immediately confessed. Repentance is not to be deferred from day to day.
+9. One must repent in this life, because in the other life it is fruitless.
+10. Repentance is the sacred anchor of the saints, the harbor of salvation. Nothing is more salutary for the saints than this. How great the power, efficacy and might of repentance are.
+11. How destructive impenitence is. How great the evils and dangers are that follow the impenitent.
+12. One must not sin because of hope of repentance and the greatness of God's grace. Penitents are not to relapse into former sins against conscience. License to sin is not to be taken from hope of repentance.
+13. Without God's aid and preceding mercy no one can truly repent by his own powers. And therefore sins are remitted not because of the work and worthiness of repentance, but from God's grace and mercy alone.
+
+## Locus XVI. On Holy Scripture — folio 161
+
+1. One must not depart from God's Word. Nothing is to be added to the Word of God. God and divine things are to be discussed only by divine utterance.
+2. The reason for God's works is not to be demanded and sought. Things not revealed in the Word are not to be curiously investigated. It is better to be ignorant of certain things than to err in seeking them.
+3. All things necessary for salvation have been handed down in the apostolic writings, and therefore every new doctrine, differing from the apostolic writings, is to be condemned.
+4. Who is the best reader and interpreter of Scripture; and where understanding of Scripture is to be sought.
+5. How interpreters of Scripture are to be read; and in what other writings differ from the sacred writings.
+6. What the character and authority of Holy Scripture are. What its force, efficacy and power are.
+7. Holy Scripture becomes clearer and shines forth more through the attacks of heretics, etc.
+
+## Locus XVII. On the Church — folio 173
+
+1. What the Church is; whence it arises; that there is one Church dispersed throughout the whole world, and that it diligently preserves the doctrine handed down by the apostles.
+2. Where the Church is to be sought.
+3. The Church, built upon the immovable foundation, Peter's confession, will never collapse.
+4. How the Church is propagated, even under the greatest persecution and oppression.
+5. Good and evil are always together in the Church, to be separated only at the end of the world.
+
+6. The Church is never barren or without true members dwelling with one accord in one house.
+7. Who ought to be cast out of the Church. Those who separate themselves and withdraw.
+8. What the use of ecclesiastical goods ought to be. Whether they can be transferred to profane uses.
+
+## Locus XVIII. On the Ministry of the Word — folio 183
+
+1. The dignity, authority and excellence of the office of bishops and ministers of the Church.
+2. How the election of bishops and ministers ought to take place, and what sort of persons are to be elected.
+3. What the offices of bishops and ministers are.
+4. With what doctrine, conduct and life ministers ought to be furnished, so that they may edify by doctrine and life together.
+5. What ministers' dispositions toward their hearers ought to be in reproving and chastising. How they ought to rebuke.
+6. How and to what extent bishops and ministers are to be obeyed.
+7. Whether ministers of the Word may also read profane literature.
+8. Even evil ministers can teach and administer the sacraments.
+9. Ministers of the Word ought freely to dispense what they have freely received, and to flee avarice like a plague.
+10. Bishops and ministers ought to have the greatest care for the poor.
+11. Judicial and civil affairs are forbidden to bishops and ministers, and only matters of faith are entrusted to them.
+12. Whether ministers may possess earthly goods.
+13. Ministers of the Word are to be supported by their hearers.
+14. Whether a bishop may pass from one church to another.
+15. What the difference is between bishop, king, presbyter, deacon, layman, etc.
+16. The greatness of the episcopal office and burden, on account of which ministers greatly need the Church's prayers.
+17. Whether bishops and ministers may desert their churches because of persecution or some other cause.
+18. How great a wrath those incur who speak ill of ministers or persecute them.
+19. Dominion is forbidden to ministers; service is enjoined.
+20. Whether the marriage of priests is lawful.
+
+## Locus XIX. On the Power of the Keys — folio 205
+
+1. Whether the power of the keys was given by Christ to Peter alone or also to the other apostles and their successors. Whether the Church is built upon Peter, or upon the rock, Peter's faith and confession.
+2. The Church's immovable foundation will remain forever against the gates of hell.
+3. What power of loosing and binding was given to the apostles, and what it is like.
+4. The Church ought to be more inclined to loosing than to binding.
+
+## Locus XX. On Baptism — folio 208
+
+1. What Baptism is. What the rites of Baptism were in the ancient Church.
+2. There is only one Baptism in the one Church, and therefore it is not to be repeated.
+3. What Baptism and the threefold immersion signify.
+4. Why we are baptized in one name and not in names.
+5. How defilements are washed away in Baptism, by the virtue and power of water, or rather of the Word and Holy Spirit.
+6. Whether the dignity of Baptism depends on the dignity or indignity of the person baptizing.
+7. How and to what extent sin is taken away in Baptism.
+8. How great the force, power and efficacy of Baptism are.
+9. Whether infants need Baptism. Whether infants are to be baptized. Whether they are baptized in their own faith or another's.
+10. Why a holy child is not born of a baptized and holy person.
+11. Whether one baptized by a heretic is to be rebaptized.
+12. Baptism ought to be remembered throughout one's whole life.
+
+## Locus XXI. Actual Sin and the Remnants of Sin in the Saints after Baptism — folio 218
+
+1. What sin is. In how many ways it occurs. Who is called a sinner, unjust and ungodly. What the difference is between sin and crime; between sins of the mind and of the flesh.
+2. Who are, and who are called, sinners of the devil, and God's holy sinners, in whom sin does not condemn but is condemned.[^index-loci-xxi-join]
+3. All the saints are sinners and are subject throughout their whole life to the gravest infirmities and remnants of sin; nor is any of God's elect without sin in this life.
+4. Where the saints must take refuge while the remnants of sin remain, so that sinning and having sinned may not harm them.
+5. How the saints must fight against sin in this life, until this body of sin is swallowed up.
+6. What the character of neglected sin is, and how sin begets sin.
+
+## Locus XXII. On Sin against the Holy Spirit — folio 230
+
+1. What sin against the Holy Spirit is and what it is like.
+2. What kind of word spoken against the Holy Spirit is to be understood, and which word.
+
+## Locus XXIII. On Justification by Faith, without Works of the Law — folio 231
+
+1. Without faith, not even the most excellent and best things are acceptable to God.
+2. A man is justified, received into grace and accepted before God only by the righteousness of faith, without works of the Law.
+3. Testimonies concerning the word ALONE, retained and used in the Church in all ages.
+4. How great the force, efficacy and power of faith are.
+5. Whether true faith and a bad conscience can exist together; and how destructively those in whom there is no newness of life, but horrible security and license to do anything whatsoever, deceive themselves with an empty imagination of faith.
+
+## Locus XXIV. The Lord's Supper — folio 248
+
+1. With firm faith, the eyes of reason closed, according to the sound of the words, one must hold the true, real and substantial presence of Christ in the form of bread and wine, against all those made dizzy by the insane sacramentarian spirit.
+2. According to Christ's institution, the administration of both kinds has always remained unaltered in the Church.
+3. With what rites and ceremonies the Lord's Supper was celebrated among the ancients.
+4. The whole and entire Christ is received by the faithful under either kind.
+5. How those about to commune ought to prepare themselves, so that they may worthily receive Christ's body.
+6. How great the use, force and efficacy of receiving Christ's body and blood are.
+7. How often one should commune.
+8. Whether the dignity of the Lord's Supper depends on the dignity or indignity of the person administering it.
+9. Who are to be kept away from sacred communion.
+
+**END.**
+
+# Index of Things and Memorable Words in the First Volume, Most Diligently Compiled in Alphabetical Order[^subject-index-start]
+
+A signifies the first side, B the other. But where the devout reader sees neither of these letters attached to the numbers, he should know that both sides of the leaf are meant.
+
+## A
+
+| Entry | Source folio |
+|---|---|
+| Abel is a figure of Christ's death; Seth of his resurrection. | 67.b |
+| Abraham's faith. | 235.a |
+| Faith, not the Law, makes sons of Abraham. | 237.a and 240 |
+| Abraham adores and venerates the Son of God in man. | 21.b |
+| Abraham was justified by faith alone. | 242.b and 243.a |
+| The antithesis of Adam and Christ. | 127.b |
+| Adam is a figure of Christ's resurrection. | 67.a |
+| Adam left us two things as an inheritance. | 128.a |
+| Adam did not sin because God knew that this would happen. | 115.b |
+| Adam infected all his descendants. | 125.a |
+| How Adam, the first vessel possessed by the devil, was freed. | 127.a |
+| The first Adam cast us into corruption; the second raised us to life. | 66.b |
+| The Son of God and man is to be adored with one adoration. | 44 and 45 |
+| The adoration of the persons of the Trinity is one and equal. | 17.a |
+| One adoration of the Father, the incarnate Son and the Holy Spirit. | 44.b and 45.a |
+| Aeschylus's opinion concerning God. | 19.b |
+| We can govern the passions; we cannot cut them off. | 223.a and 227.b |
+| Three passions which drive men headlong into sins. | 222.b |
+| Alexander's opinion concerning providence. | 119.a |
+| Anacletus instituted the custom of daily communion. | 257.a |
+| Anathemas are hurled against errors concerning the mystery of the union of Christ's two natures. | 39.a, 40.a, 41.b and 45 |
+| Good and evil angels in individual provinces. | 85.b |
+| Angels assume human bodies, and how. | 83 |
+| Why angels were created. | 85.a |
+| Two angels attend each person. | 85.b |
+| The antithesis of angels and the serpent. | 127.b |
+| Angels are given in place of stronger aid. | 84.b |
+| Angels are God's ministers for men's salvation. | 80.b |
+| Angels do not undergo change. | 81.b |
+| Angels are our tutors. | 86.a |
+| All angels were created equal. | 82.b |
+| Angels offer the prayers of the godly to God. | 84.b and 85.a |
+| Angels attend the godly and offer our affairs to God. | 84.a and 85.a |
+| Angels fight for us. | 84.a and 85.b |
+| When angels were created. | 80.b, 82 |
+| When angels are given to believers. | 85.b |
+| Why angels rejoice at the conversion of sinners. | 85.a |
+| In what matters angels guard us. | 85.a |
+| How angels attain dignity. | 81.a |
+| Angels are sons of God and of men. | 82.b |
+| Angels need the aid of the Holy Spirit. | 81 |
+| Whence angels have holiness. | 81.a |
+| Angels, or bishops, care for the churches. | 84.a |
+| What reverence is to be shown to angels. | 86.a |
+| What the creation of angels is like. | 81.b |
+| Those protected by angels' guardianship fear nothing. | 86.a |
+| The distinct offices of angels. | 81.a |
+| The essence of angels. | 81.a |
+| The honor and power of angels are in God. | In the same place |
+| The ministry of angels both assists and terrifies. | 84.b |
+| The nature of angels. | 83.a |
+| The number and order of angels. | In the same place |
+| The office of all angels is useful. | 85.a |
+| What life is to be led because of the presence of angels. | 86 |
+| How diligent the ministry of angels toward believers is. | 84.b and 85.a |
+| How the knowledge of angels differs from human knowledge. | 86.b |
+| An angel flees sin as smoke drives away bees. | 86.a |
+| Every soul has an angel assigned to it from birth. | In the same place |
+| One angel is greater than another. | 82.a |
+| Whence angel, archangel and powers are named. | In the same place and 81.a |
+| An angel is joined to each believer. | 84.b |
+| An angel generally presides over each church. | 85.b |
+| Angel is the name of an office, not of a nature. | 82.b |
+| What an angel is. | 82.b |
+| The soul is like an artisan, the body an instrument. | 89.a, 94.a |
+| The soul has an unknown origin. | 87.b, 88 |
+| The soul is diffused through all the body's members. | 89.b and 91.a |
+| The soul is whole in any part of the body. | 91.a |
+| The soul was made from nothing. | 88.b |
+| The soul is invisible and incorporeal. | 87.b |
+| How the soul is a servant and free. | 91.b |
+| The soul in the flesh lives among thorns. | 91.b |
+| Every soul has an angel assigned to it. | 86.a |
+| The soul bears within itself a likeness of all things. | 87.b |
+| A soul disturbed by passions can accomplish nothing great. | 91 |
+| The soul is compared to a tutor, the body to a boy. | 94.b |
+| What the soul is. | 87 |
+| The soul needs the daily renewal of spiritual food. | 170.b |
+| Whence the soul derives faults. | 91 |
+| The souls of the departed do not wander here after death. | 93.a, 95.a |
+| Various appellations of the soul. | 88.a |
+| The closest and wonderful union of soul and body. | 90.b |
+| Pain of the flesh belongs to the soul. | 94.b and 95.b |
+| How souls are freed. | 94.a |
+| The state of the soul after death. | 95.a |
+| Faults and sins belong to the soul, not to the flesh. | 91 |
+| No wound of the soul is incurable. | 144.b |
+| What absurdities one falls into by denying that the soul comes from a root. | 90.a |
+| It is proved by testimonies of Scripture that the soul is propagated by descent. | 90.a |
+| The soul is not from descent, nor is it the breath of God. | 90.a |
+| God alone knows the origin of souls. | 88 |
+| Various opinions concerning the origin of souls. | 88, 89.a |
+| Clear testimonies are advanced concerning the origin of souls. | 89 |
+| Luther's opinion and discussion concerning the origin of souls. | 90 |
+| Although the origin of souls is hidden, their redemption is sufficiently clear. | 90.a |
+| Whether the origin of souls is to be investigated. | In the same place |
+| How serious a burden the care of souls is. | 201.b |
+| Three states of souls. | 95.a |
+| The mind can command the body, but cannot command itself. | 223.b |
+| An antidote against the serpent's deadly breath. | 127.b |
+| Apollo's prophecy concerning Christ's passion. | 61.b |
+| Who are to be regarded as apostates. | 237.a |
+| The apostles are to be read differently from their expositors. | 169.b |
+| The apostles knew and taught all things necessary for salvation. | 163.a, 165, 171.a |
+| Things handed down by apostolic authority are to be believed. | 171.b |
+| What is distinctive of apostolic doctrine. | 163.b |
+| The wonderful nature of bees and flying creatures. | 78.b |
+| A trace of the Trinity in water. | 18.b, 19 |
+| No one is governed well by his own choice. | 109.b |
+| For what purpose Noah's ark was built over a hundred years. | 141.b |
+| Noah's ark is a type of the Church. | 180.b |
+
+
+| Entry | Source folio |
+|---|---|
+| God's secrets are not to be curiously investigated. | 7.b |
+| Aristodemus the philosopher. | 11.b |
+| Aristotle thought that things beneath heaven are governed by no providence. | 9.b |
+| Aristotle's opinion concerning God's care for men. | 8.b |
+| Aristotle's opinion concerning God's providence is refuted. | In the same place |
+| Aristotle's opinion concerning providence. | 119.b |
+| Arians and Sabellians are refuted. | 14.a |
+| What Arians and Sabellians must concede in order to agree with us. | 23.b |
+| To what extent the arts are to be learned and used. | 195.a |
+| Augustine's terrible words concerning the learned. | 109.a |
+| Why Augustine wrote the book of Retractations. | 169.a |
+| What sort of reader Augustine desires. | 169.b |
+| Augustine confesses his own imperfection in writing. | 169.a |
+| Why Ausēs, son of Nun, was called Jesus. | 215.a, 130.b |
+
+## B
+
+| Entry | Source folio |
+|---|---|
+| Baptism cannot exist without the Spirit. | 211 |
+| Baptism can exist even outside the Church, but does not benefit. | 210.a |
+| There is no Baptism outside the Church. | 209.a |
+| There is only one Baptism in the one Church. | 209.b |
+| How great the efficacy of the Spirit is in Baptism. | 213.a |
+| How those approaching the temples were formerly washed with baptism. | 209.a |
+| How Satan is expelled by Baptism. | 214.b |
+| Two aims of Baptism. | 210.b |
+| The rites of Baptism in the time of Tertullian and Justin. | 209.a |
+| The significance of Baptism. | 210 |
+| The time for Baptism is the whole of human life. | 217 |
+| Three witnesses of Baptism. | 212.b |
+| What the threefold immersion of Baptism signifies. | 210.b |
+| The power and efficacy of Baptism. | 214.b, 215.a |
+| The water of Baptism from Christ's side. | 209.a |
+| How the water of Baptism washes away sins. | 211.b, 212 and 213.a |
+| The water of the flood is a figure of Baptism. | 215.a |
+| The passage through the Red Sea is a figure of Baptism. | In the same place |
+| Four kinds of men in baptismal regeneration. | 213.b |
+| Let us remember throughout life what we promised in Baptism. | 217.b |
+| How and to what extent sin is taken away in Baptism. | 213.b and 214.a |
+| We are washed once by Baptism, daily by prayer. | 217.b |
+| What Christ's Baptism is. | 209.a |
+| Whether the Baptism of infants is valid. | 216.b |
+| Baptism is not to be repeated. | 209, 210.a, 214.a and 245.a |
+| Baptism does not depend on the dignity or indignity of the person baptizing. | 212 |
+| Baptism was formerly called illumination. | 209.a |
+| Baptism indeed washes away all sins, but does not take away infirmity. | 126.b and 128.b |
+| Baptism administered by a better minister is not better. | 196.a |
+| Infants too are to be baptized. | 215.b and 216 |
+| Why one is to be baptized in the name of the Trinity. | 211.a |
+| Why one is to be baptized in one name. | In the same place |
+| Each person is to be baptized once. | 210.a |
+| Why Christ commanded baptism in the name of the Father, Son and Holy Spirit. | 22.a |
+| Even the unworthy can baptize. | 209.b |
+| Why the baptized do not beget baptized persons. | 216.b |
+| Whether one baptized by a heretic is to be rebaptized. | 217.a |
+| Blessed is he who does and teaches. | 191.a |
+| What a blessed person is like. | 236.b and 240.a |
+| All good things are from God, evil things from us. | 239.a |
+
+## C
+
+| Entry | Source folio |
+|---|---|
+| The faith of the Canaanite woman. | 244.a |
+| Christ loves our flesh, though infirm, in many ways. | 235.a |
+| Whence the concupiscence of the flesh comes. | 126.a |
+| The conflict of flesh and spirit. | 133.a |
+| The infirmity of the flesh is great, but the physician is greater. | 235.b |
+| The infirmity of the flesh is subject to sin's dominion in a threefold way. | [Reference not legible] |
+| How great the prerogative of the flesh before God is. | 93.b, 222.a |
+| Flesh is named from falling, because it falls. | 94.a |
+| A catechumen. | 215.a |
+| Only the Chaldeans and Hebrews attained wisdom. | 19.b |
+| A Christian's end is considered, not his beginnings. | 144.b |
+| The duty of a Christian person. | 190.b |
+| What a Christian person's concern ought to be. | 189.b |
+| Christians alone believe Christ's resurrection. | 67.a |
+| What the assemblies of Christians were on the day of the sun. | 253.a |
+| A Christian ought to abound in all good works and glory in the Lord alone. | 108.b |
+| No one is born a Christian from a Christian. | 216.b |
+| One in whom Christian deeds do not appear ought not to be called a Christian. | 223.a |
+| Whether Christ's flesh, or humanity, is to be adored. | 44 and 45 |
+| Christ's cross was prefigured by many figures. | 60.b and 61.a |
+| What the union of Christ's two natures is like. | 33.b, 34.a, 38.b, 39.b, 41 and 42 |
+| The union of Christ's two natures is not to be curiously investigated. | 39.b |
+| Christ's two nativities. | 42 |
+| What Christ's strength and infirmity have conferred on us. | 31.b |
+| Christ's coming in the flesh is not the dissolution but the fulfillment of the Law. | 134.b |
+| Christ's humility is our exaltation, his cross our victory, etc. | 50.b |
+| Christ's coming into the flesh is wonderful to angels and men. | 25.b |
+| The manner of Christ's conception in the womb. | 28.a and 41.b |
+| Rules to be observed concerning Christ's incarnation and the union of the two natures. | 41, 42 |
+| In Christ's incarnation the Trinity and unity are discerned. | 28.a |
+
+[^subject-index-pa262]
+
+| Entry | Source folio |
+|---|---|
+| The mystery of Christ's incarnation is beautifully explained. | 32.b, 33.a and 39.b |
+| Let us worship in silence Christ's generation from the Father. | 20.a |
+| Christ's infirmities are our strengths. | 62.a |
+| Christ's miracles on the cross, and their mystery. | 64.a |
+| What Christ's death was like. | 66.b |
+| What was prefigured by Christ's death and resurrection. | 67.a |
+| Christ's name is to be made known to the kingdoms of the earth. | 170 |
+| None of Christ's works is without mercy. | 5.a |
+| Christ's origin is not to be limited to his birth from the Virgin. | 40.b |
+| Both of Christ's natures are to be adored. | 44 |
+| Christ's new nativity. | 32.a |
+| Oracles of the Sibyls and Apollo concerning Christ's passion. | 64.b and 65.a |
+| A most beautiful antithesis of Christ redeeming and man sinning. | 63.a |
+| How broad Christ's kingdom is. | 179 |
+| No one can explain Christ's birth from the Virgin. | 27.b |
+| What signs of a great king there were at Christ's birth. | 28.b |
+| Christ's resurrection and ascension. | 65.b and following |
+| Christ's wounds are an opening through which we see the Lord's will. | 63.b |
+| The fruit of Christ's passion. | 59.b and following |
+| No wound is incurable for Christ the physician. | 150.a |
+| We find greater things in Christ than we lost. | 236.b |
+| It is required of Christ the mediator that he be God and man. | 43, 44.a, 47.b and 48.a |
+| What manner of confession concerning Christ is to be maintained. | 33.b |
+| In Christ, whatever belongs to the flesh is also attributed to the Word, and conversely. | 41.a |
+| Those who laid cruel hands on Christ obtained pardon when they repented. | 148.b and 150.b |
+| What thanks are to be given to Christ. | 63.a |
+| Every creature except man shares in the suffering of Christ dying. | 61.b |
+| One who does not have Christ does not have the righteousness of the Law either. | 236.b |
+| The Magi clearly show that Christ is God. | 34.a |
+| It was necessary for Christ to suffer. | 27.a |
+| Let us imitate Christ, the prophets and apostles alone. | 162.b |
+| Christ truly suffered for us, was crucified and afflicted with insults, sorrow, etc., in the flesh, and how. | 47 and following |
+| Christ received from us the pledge of the flesh, and left us the pledge of the Spirit. | 29.a |
+| Why God willed to become man: Christ. | 29.a, 31.a and 33.b |
+| Why Christ was baptized by a servant. | 211.a |
+| Why Christ came to us in the flesh. | 28.b, 29, 25.a, 30, 31 |
+| Why and how Christ assumed all things that belong to man. | 29.b, 35.b and 42.a |
+| Why Christ was conceived without male seed. | 32.b |
+| Why Christ died by so shameful a kind of death. | 60.a |
+| Why Christ is to be believed God. | 27.a |
+| Why Christ was baptized. | 211.a |
+| Christ is compared to Ulysses. | 61.a |
+| Why Christ appeared in the form of a servant. | 63.b |
+| Why Christ, rising with glorified flesh, willed to appear to his disciples without that glorification. | 66.b |
+| Why Christ washed Peter's feet. | 190.a |
+| What testament Christ left to his disciples when dying. | 60.a |
+| Christ paid much more than we owed. | 46.b |
+| Christ is invisible and impalpable, made visible and palpable. | 37.a, 38 |
+| Christ, man and God, ought not to be divided. | 35 and 37.b, 38, 39, 41 and 42.b, and 56.a |
+| How Christ is in heaven and on earth. | 38.a |
+| Christ became the beginning of the living, Adam of the dying. | 29.b |
+| With what joy Christ coming in the flesh is to be received. | 28.b |
+| With what faith Christ incarnate is to be adored. | In the same place |
+| Christ in the Virgin's womb is commander of the angels in heaven. | 27.b |
+| Christ, made what we are, made us to be what he is. | 29.a |
+| Christ, sent to die, also necessarily had to be born. | 31.b |
+| Christ took away all the evils brought in through Adam, to their roots. | 127.a |
+| By his descent Christ consecrated a saving ascent for us. | 63.b, 70.b |
+| Christ weighed the Law and Gospel in a balance. | 132.b |
+| Christ bore not his own wounds but ours. | 61.b, 62.a |
+| Christ is not a mere man, but God also, born of a virgin. | 34.b and 35.a |
+| Why Christ was crucified on wood. | 60.b |
+| Christ sought us first. | 106.b |
+| What Christ testified concerning himself in all respects. | 33.a |
+| On what day Christ was conceived and suffered. | 27.b and 64.a |
+| Whatever Christ did not teach is to be condemned. | 165.b |
+| How Christ is said to dwell in us. | 255.a |
+| How Christ suffered and did not suffer, died and did not die. | 51.b |
+| How Christ was glorified by the Father. | 48.a |
+| How Christ was born of the Virgin. | 28.b, 39.b, 40 and 41 |
+| How Christ is God and man. | 33.b, 34, 35, 36 and 40.a |
+| How Christ could be tempted and die. | 31.b |
+| Christ is a sack of mercy. | 61.a |
+| According to his humanity alone, Christ does not attain the price for redeeming the whole creation. | 56.b and 58.b |
+| Christ is the seal of the prophets. | 164.b |
+| Christ alone is to be followed as teacher. | 230.b |
+| Christ, the splendor of glory, etc., is made known to all by the study of the Scriptures. | 171.a |
+| How Christ is everywhere at one and the same time. | 34.b, 40 and 66.b |
+| To what extent Cicero knew the governance of the world. | 75.b |
+| Cicero's argument against God's foreknowledge is refuted. | 115.b |
+| Cicero's Tusculan Questions. | 227.b |
+
+[^subject-index-pa263-ia1]
+
+| Entry | Source folio |
+|---|---|
+| How the keys were given to ministers. | 206.b |
+| Whether the keys were given to Peter alone. | 178 and 205.b |
+| What Peter's key is. | 206.b |
+| No one is made worse by God's clemency and gentleness. | 158.b |
+| Chastisement deserves neither praise nor blame. | 204.a |
+| Which heavens are perfect, and which infirm. | 76.b |
+| Heavenly things are to be learned from God, not from man. | 136.a |
+| Human weakness cannot attain knowledge of heavenly things by itself. | 162.b |
+| Thoughts in the saints are to be distinguished. | 220.a |
+| The Lord's Supper is to be received fasting. | 256.b |
+| Who are to be kept away from the Lord's Supper. | 257.b |
+| How Christ's presence in the Lord's Supper differs from his presence in Baptism. | 250.b |
+| What kind of body Christ gives us in the Lord's Supper. | 249.a |
+| The Lord's Supper now celebrated differs in nothing from the first. | 257.a |
+| Christ's body and blood are truly and substantially present under bread and wine in the Lord's Supper. | 249 and 250 |
+| How the Lord's Supper was celebrated in Justin's time. | 253.a |
+| Not even angels dare gaze freely enough upon the excellence of the Lord's Supper. | 254.b |
+| The administration of the Lord's Supper in Tertullian's time. | 251.a and 252.a |
+| The force and efficacy of the Lord's Supper. | 250, 254.b and 255 |
+| The whole Christ is received under either kind of the Supper. | 252.a and 253.b |
+| Both kinds of the Lord's Supper are to be given even to laypeople, and retained in the churches. | 251 and 252 |
+| Why the ancients celebrated the Lord's Supper behind closed doors. | 254.a |
+| No one is to be compelled to the Lord's Supper. | 256.b |
+| The dove's body remained here when the Spirit returned to heaven. | 72.b |
+| Why the Holy Spirit assumed the form of a dove. | In the same place |
+| The commentator's office. | 167.a |
+| The custom of always communing existed at Rome and in the Spanish churches. | 256.b |
+| Diverse customs of communion in the churches. | 256.b |
+| When the custom of daily communion was instituted. | 257.a |
+| How long the custom of communion under both kinds lasted. | 252.b |
+| One should commune daily. | 255, 256 and 257.a |
+| One should commune on every Lord's Day. | 255.b, 256.a |
+| Those who commune more rarely separate themselves from eternal life. | 256.b |
+| How those about to commune ought to prepare themselves. | 253.b and 254.a |
+| Infants too were formerly admitted to communion. | 251.a |
+| Who are to be deprived of communion. | 257.a |
+| The significance and efficacy of communion. | 253.b |
+| At the time of communion one should abstain from embracing one's wife. | 254.a |
+| Every comparison is regarded as useful for man rather than fitting for God. | 164.a |
+| There is no comparison of earthly things to God. | In the same place |
+| Let preachers cast their seed even if no one attends. | 188.b |
+| To what extent preachers are to be obeyed. | 194.b |
+| How concupiscence is healed in the saints. | 226.a |
+| With what assaults concupiscence attacks the saints. | 128.b |
+| How concupiscence is to be restrained. | 228.b |
+| How concupiscence remains in the baptized. | 126.b, 127.a, 128.b and 129.a |
+| Concupiscence is remitted as to guilt and remains in its activity. | 126.b and 128.b |
+| Concupiscence can be repressed, but not cast out. | 226.b |
+| War, not peace, is to be declared against concupiscence. | 228.a |
+| How much the penitent's confession avails before God. | 157.a |
+| Confession is a plan for satisfaction; concealment is a plan for stubbornness. | 156.a |
+| Swift confession makes the remedy swift. | 154.a |
+| The operations of concupiscence. | 128.a |
+| One must trust not in one's own will, but in the Lord. | 104.a |
+| Confidence in our will and powers is vain. | 105.b |
+| Why conscience was implanted in us. | 133.b |
+| A bad conscience cannot escape itself. | 229.a |
+| The custom and habit of sinning. | 228.b and 229 |
+| Saving conversion consists in a twofold manner. | 142.a |
+| God always delights in our conversion. | 151.b |
+| Every time of this present life is fit for conversion. | 151 |
+| No age and no time is unfit for the remedy of conversion. | 152.a |
+| The sacrifice of a contrite heart suffers no rejection. | 154.a |
+| A description of a hard heart. | 158.b |
+| By what right the crown of righteousness is owed. | 109.b |
+| How we become one body with Christ. | 255.a |
+| All things created by God are good and useful. | 77.b and 78.a |
+| How the creation of man and of the other animals differs. | 87.b |
+| To what extent the nations knew the creation of the world. | 75.b |
+| Recreation is greater than creation. | 79.b |
+| The first and highest cause of creation. | 76.a |
+| The cause of the world's creation is not to be sought. | 76.a |
+| No one is created by God in order to perish. | 120.b |
+| Every creature except man shares in the suffering of Christ dying. | 61.b |
+| With what aim and fruit creatures ought to be considered. | 75.a and 76 |
+| What is to be thought when reason fails in the investigation of creatures. | 75.b and 76.a |
+| All creatures proclaim God as worthy of praise. | 9.a |
+| Creatures testify that the Son of God was crucified. | 25.a, 26.a, 58.a and 62.a |
+| God's works in all creatures are wonderful, but grow cheap through familiarity. | 75.b |
+
+[^subject-index-pa263]
+
+| Entry | Source folio |
+|---|---|
+| How great the diversity of natures and properties in creatures is. | 79.a |
+| How God is known from creatures. | 74.b, 75, 76 and 77 |
+| God created all things from nothing. | 77.a [reading uncertain] |
+| Let us believe so that we may understand. | 167.a |
+| By believing we receive what we lost by despising. | 127.a |
+| Supernatural things are comprehended by believing, not by investigating. | 246.a |
+| God assists the believer. | 7.a |
+| All things are possible for the believer; nothing for the unbeliever. | 209.b, 234.b |
+| One who believes in Christ does Christ's works. | 248.a |
+| One who believes in Christ has the perfection of the Law. | 237.b |
+| One who truly believes performs the work of faith and righteousness. | 247.b |
+| We must believe three things. | 240.a |
+| The mystery of the cross was prefigured by the bronze serpent. | 60.a and 61.a |
+| Christ's cross was prefigured by many figures. | 60.b and 61.a |
+| The cross is compared to a ship's mast. | 62.b |
+| How innocent our earliest parents were as guardians of the tree. | 241.a |
+| Curiosity in investigating divine things is forbidden. | 136.b, 164 and 189.a |
+| What the curious person gains in the Word of God. | 189.a |
+
+## D
+
+| Entry | Source folio |
+|---|---|
+| How demons are to be put to flight. | 59.b and 61.b |
+| A general remedy for condemnation. | 127.a |
+| Whenever David repented, he obtained forgiveness of sins. | 148.a |
+| David's fall. | 222.a |
+| Why David's fall was recorded. | 150.b |
+| Tithes are to be given to God, from which his ministers are supported. | 199.a |
+| God's secrets are not to be curiously investigated. | 7.b |
+| God's kindness is so great that he both can and wills to forgive all sins. | 150.a |
+| God's kindness and gentleness. | 5.a |
+| God's clemency has no measure. | 146.b and 160.b |
+| An enigmatic definition of God. | 1.b |
+| God's immense mercy and love toward us are shown in the Son. | 5.a |
+| Everything we can do belongs to God. | 107.b |
+| God's mercy, generosity and kindness. | 5.b |
+| God's presence, diffused through the world. | 77.a |
+| God's mercy is greater than our misery. | 5.a |
+| No one has ever thoroughly perceived God's nature. | 10.a |
+| God's hidden things are not to be investigated; his manifest things are not to be denied. | 7.a |
+| It is impossible thoroughly to investigate God's works. | In the same place |
+| God's depths are dangerously sought outside the Word. | 7.b |
+| God's patience is great. | 5.a |
+| It is proper to God to have mercy. | 5.b |
+| How great God's benefits toward us are. | 27.b |
+| We speak of God's matters only in God's language. | 162.b |
+| The reason for God's deeds is not to be demanded. | 164.a |
+| How great God's power and greatness are. | 7.a |
+| One who distrusts God's mercy does him a great injustice. | 145.a |
+| Nothing is acceptable to God without faith. | 234.b and 235.a |
+| Nothing is lacking to God. | 6.a |
+| God himself is to be believed when he speaks about himself. | 162.b |
+| Causes are not to be demanded from God. | 113.a |
+| To God all past, present and future things are most known. | 112.a |
+| How one should think and speak about God. | 7.a and 11.a |
+| What a reverent confession concerning God is. | 6.b |
+| Three principal opinions concerning God. | 11.a |
+| The opinions of Pythagoras, Plato, Aeschylus and Sophocles concerning one God. | 19.b and 20.a |
+| Where one must flee from God's wrath. | 6.a |
+| We cannot learn God except through his Son. | 29.a |
+| Every creature proclaims that God exists. | 9.a and 75 |
+| All creatures proclaim God as worthy of praise. | 9.a |
+| We offend God daily in innumerable ways. | 154.a |
+| The Church certainly proclaims one God. | 11.a |
+| We confess one God and three hypostases. | 12.b |
+| God hears thoughts. | 3.a |
+| Why God created all things. | 76.a, 77.b |
+| God the creator and governor never withdraws from the reins of government. | 77.a |
+| Why God permits evils to exist in his works. | 78.b |
+| Why God commands impossible things. | 108.b |
+| Since God wills all to be saved, why are not all saved? | 119.b |
+| Why God does not immediately punish sinners. | 143.b and 144 |
+| Why God assumed flesh. | 29.a |
+| Why God sometimes gives more slowly. | 6.a |
+| God provides for animals, much more for men. | 8.b |
+| God cares for human affairs; he sustains, nourishes and preserves all things. | 8.a |
+| Whatever substance is not a creature is God. | 2.a |
+| God causes us to act. | 108.a |
+| God calls to repentance by scourges. | 141.a |
+| God is just in helping and punishing, saving and condemning. | 117.a |
+| God, existing in all things, especially assists the innocent. | 8.a |
+| God is within, outside, above and below all things. | 1.b |
+| God contains all things in and from himself, by whom he is contained. | 2.b [wording uncertain] |
+| God is long-suffering so that we may be saved. | 4.b |
+| God is a most liberal giver. | 6.a |
+| God is better than nature. | 6.a |
+| God has mercy out of great goodness, and hardens out of no injustice. | 120.b |
+| God cares for mortal things, and nothing is done without his providence. | 8 |
+| God is neither contracted by personal union nor distinguished by diversity of substance. | 13.b |
+| God is known only with himself as author. | 162.b |
+
+[^subject-index-pa264-ia1]
+
+| Entry | Source folio |
+|---|---|
+| God is with us every day. | 3.a |
+| God is not changeable, but always is what he is. | 2.b |
+| God is of a simple nature. | 2.a |
+| God can neither be expressed in words nor comprehended in thought. | 1.b |
+| God does all things for our benefit. | 8.b |
+| God does not seek division in the raven's voice, but confession in the dove's groaning. | 153.b |
+| God does not forgive sins, but defers [punishment]. | 143.a [wording uncertain] |
+| God wills no one to perish. | 143.b |
+| God does not compel the unwilling. | 119.b |
+| God works in us both to will and to accomplish. | 107.b, 108, 109 and 110 |
+| God works; man cooperates. | 108.b |
+| How God is known from creatures. | 74.b, 75, 76 and 77 |
+| How God did not take away all honor and preeminence from man after the fall. | 77 |
+| How God provided for men's benefit. | 78.b |
+| How God blinds and hardens. | 119.b |
+| God loves us more than we love ourselves. | 143.b |
+| No one has doubted that God exists; no one has ever discovered what he is, and when shall we discover this? | 9.b |
+| God can do whatever he wills. | 7.b |
+| How God is said to be ignorant of something. | 2.b |
+| Because God is above all things, he exceeds everyone's understanding. | 1.b |
+| What God is. | 1, 2 and 10.a |
+| God always gives more than he is asked. | 9.a |
+| If God cares for sparrows, much more does he care for men. | In the same place |
+| How God works three things in us. | 110.a |
+| God triune and one. | 10.b, 12.b and 13.a |
+| God is everywhere, hearing and seeing all things. | 2 |
+| God is whole everywhere and all in all. | 2.b |
+| God is everywhere, but in a far different way, differently from other things. | 4.a |
+| God cares for each as though for him alone, and for all as for individuals. | 9.a |
+| How one God is preserved in the confession of the Trinity. | 12.b |
+| One God, Father and Son. | 22.b |
+| God wills all to be saved. | 117.b and 120.a |
+| No place is left for despair. | 143.b |
+| One must not despair, even in the greatest offenses. | 145.a |
+| No one should despair. | 146, 147, 148, 149 and 150 |
+| How all despair has been removed. | 63.b and 149.a |
+| What examples are to be set against despair in the infirmity of the flesh. | 235.b |
+| What destiny is. | 112.a |
+| What makes sons of the devil. | 221.b |
+| The devil is confounded when the Lord appears in man. | 30 |
+| How much the devil could do in man's fall. | 123.a |
+| How the devil holds men in sins. | 160.a |
+| The devil fights alone against us; we conquer with God. | 156.b |
+| Dialectic, though powerful, cannot define God by defining every doubt. | 1.b |
+| Whence understanding of sayings is to be taken. | 166.b |
+| No day passes empty of our crimes. | 143 |
+| There is no difference in the deity of the Trinity. | 12.a |
+| What things in the flood were types of Baptism. | 215.a |
+| One should not dispute about divine things. | 164 |
+| The divine nature works indivisibly. | 14.b |
+| Divine things are not to be examined by human reasons. | 163.b |
+| Nothing can be compared to the divine nature. | 3.a |
+| Let us not measure divine powers by our weakness. | 246.a |
+| How anything can be understood in divine matters. | 6.b |
+| In divine effects nothing is to be treated according to the opinion of the human mind. | 166.a |
+| One must not doubt divine things: all the works of the world testify. | 164.a |
+| To what extent it is permitted to follow common sense in divine matters. | 163.b |
+| The divinity is to be honored equally, without distinction in the three persons. | 17.b |
+| How teachers are to be supported by their hearers. | 198 and 199.a |
+| Which doctrine is to be judged true or false. | 165.a and 174.b |
+| Let us use divine teachings for the knowledge of divine things. | 162.b |
+| The Lord of glory was crucified. | 48.a, 49.a and 50.a |
+
+## E
+
+| Entry | Source folio |
+|---|---|
+| The Church stands against those who oppose her. | 182.a |
+| The good do not depart from the Church. | In the same place |
+| The Church is guardian of the faith. | 175.a |
+| In the Church are charity and gentleness, not ferocity, etc. | 182.a |
+| The Church ought willingly to forgive those corrected. | 207.b |
+| Why the Church possesses gold. | 182.b |
+| The Church has suffered ten persecutions; whether she will suffer more. | 180.a |
+| The Church is the repository of apostolic doctrine. | 175.a |
+| The Church is a house built from diverse souls. | 176.a |
+| The Church consists of two. | In the same place |
+| The Church is from Christ's side. | In the same place |
+| The Church has power both to bind and to loose. | 207.a |
+| The Church is fortified by aid from heaven and earth. | 179.a |
+| The Church is not to be deserted because of persecutions. | 203 |
+| One must not depart from the Church because of tares. | 180.b |
+| The Church is not built upon Peter alone. | 177.b and 205 |
+| The Church in one and another. | 175.a |
+| The Church is the mother of the living. | 176.a |
+| The Church never departs from Christ. | 175.b and 176.b |
+| The Church remits all sins. | 207.a |
+| The Church is increased in power and riches, etc. | 179.b |
+| The Church contains chaff and wheat. | 180.b |
+| Who the Church are. | 175.b and 176.b |
+| When orders were established in the Church. | 201.b |
+| The Church is in the bishop, and the bishop in the Church. | 186.a and 195.a |
+
+[^subject-index-pa265]
+
+| Entry | Source folio |
+|---|---|
+| Who are to be rejected from the Church. | 151.b |
+| What is to be thought of the disobedient in the Church. | 187.a |
+| How the Church has always remained from the world's beginning. | 151.b |
+| In the Church there ought to flourish the inward affections of mercy. | 207.b |
+| The Church has been strengthened not by resisting but by enduring. | 180.a |
+| The Church always remains immovable. | 175.b |
+| In the Church there are always good and evil persons. | 180 and 181.a |
+| The Church grows under persecution. | 179.b and 180.a |
+| The Church is built upon Peter's confession, not upon Peter himself. | 178.b and 179.a |
+| The Church is Noah's little ship. | 180.b |
+| Where the Church is, there also is the Spirit, and conversely. | 176.b |
+| Where the Church is. | In the same place and 177.a |
+| The Church is one. | 175.b |
+| Those in the Church dwell with one accord and in harmony. | 181.b |
+| Which churches are apostolic and true. | 174.b |
+| The Church's authority. | 177.a |
+| No one can either hand over or take the Church's goods. | 182.b |
+| What those who seize the Church's goods are like. | 192.b |
+| When the Church's head is diseased, all the members languish. | 191.b |
+| Whether the Church's keys were entrusted to Peter alone. | 178.b and 205.b |
+| The Church's confession concerning the Father and Son. | 20.b |
+| What the Church's immovable foundation is. | 177.b, 178, 179.a, 205.b and 206 |
+| What things ought to keep us in the Church's bosom. | 177.a |
+| A church may not dismiss its bishop or separate itself from him. | 200.a |
+| Our churches are offspring of the apostolic churches. | 174.b |
+| The Church's origin. | 176.a |
+| The Church's people are from Jacob, not Esau. | 181.a |
+| The Church's propagation. | 174.b |
+| The Church's propagation among all nations. | 179 |
+| What is distinctive of the Church. | 179.b |
+| Who the Church's treasures are. | 192.b |
+| The Church's way is straight; men's ways are erroneous. | 176.a |
+| The Church's one faith everywhere on earth. | 175.a and 176.a |
+| It is impossible for the Church to be purified completely in this life. | 180 |
+| Who cannot be received into the Church. | 192.b |
+| The use of ecclesiastical goods. | 182.b |
+| What the election of believers is like. | 121.a |
+| The elephant's battle with the dragon. | 77.b |
+| How great episcopal honor is. | 196.a |
+| How great the episcopal burden is. | 202.b |
+| Two bishops in each church. | 84.a |
+| A bishop's disposition toward diseased members. | 193.a and 207.b |
+| The etymology of bishop. | 190.a |
+| The distinction between bishop and presbyter. | 201.a and 202.a |
+| The difference between bishop and king. | 201.a |
+| A bishop's glory is care for the poor. | 191.a and 197.a |
+| What a bishop's work is like. | 201.a |
+| With what reverence bishops are to be respected and heard. | 186.b |
+| A bishop's life should correspond to his doctrine. | 186.b, 191.b and 192.a |
+| Nothing is more pitiable than a criminal bishop. | 186.b and 201.b |
+| One who has no peace with the bishop is not in the Church. | 186.a and 195.a |
+| What is monstrous in a bishop. | 192.a |
+| All orders are in the bishop. | 201.b |
+| The duties of bishops. | 188, 189, 190 and 200 |
+| What the life of bishops ought to be like. | 190.b, 191 and 192 |
+| How dangerous the faults of bishops are. | 186.b |
+| Everyone's eyes are directed toward the bishop. | 201.a |
+| A bishop who ordains after receiving money: whether he is under anathema. | 197.a |
+| A bishop cannot be judged by a layman in a cause of faith. | 187.b |
+| A bishop who despises a smaller church and aspires to a greater should lose both. | 199.b and 200.a |
+| Why a bishop is appointed in the Church. | 191.a |
+| A bishop cannot be ordained by himself. | 187.b |
+| Bishop is the name of a burden, not an honor. | 190.a |
+| One who desires to preside rather than to benefit is not a bishop. | 189.b and 190.a |
+| A bishop should not pass from his own church to another. | 199.b and 200 |
+| A bishop is to be elected in the people's presence. | 187 |
+| How the bishop of the first see is to be styled. | 206.a |
+| With what doctrine a bishop ought to be endowed. | 191.a |
+| What bishop signifies. | 201 and 202.a |
+| How a bishop can leave his own church and pass to another. | 199.b |
+| How a bishop ought to be regarded. | 201.b |
+| A bishop is a superintendent. | 201.a |
+| A bishop ought to be both learned and innocent. | 190.b |
+| A bishop teaches both by words and by deeds. | 191.a and 192.a |
+| Eve brought forth death, Mary the destroyer of death. | 31.b |
+| The antithesis of Eve and Mary. | 127.b |
+| The distinction between Gospel and Law. | 131.b and 132.a |
+| The fourfold Gospel of one Spirit. | 170.a |
+| The Eucharist becomes Christ's body and blood when the Word is added. | 249.a |
+| Euripides's doubt concerning God's providence. | 9.b |
+| Why Eusebius was invited to Alexandria. | 200.b |
+| What exomologesis is. | 141.b |
+| The power of exorcists. | 214.b |
+
+## F
+
+| Entry | Source folio |
+|---|---|
+| The fates lead the willing and drag the unwilling. | 111.b |
+| By faith we proceed to the assembly of the saints. | 227.a [reading uncertain] |
+| By faith alone we are acceptable to God. | 241.b |
+| To whom judgement in a cause of faith ought to belong. | 195.a and 202.a |
+| What the praise of Christians is in faith. | 67.a |
+| How the doctrine of faith is to be handed down. | 189.b |
+
+[^subject-index-pa265-ia1]
+
+| Entry | Source folio |
+|---|---|
+| Curiosity yields to faith. | 163.b |
+| It belongs to faith to grow, not to diminish. | 247.a |
+| The force and power of faith. | 243, 244, 245 |
+| Through faith we partake of the divine nature. | 246.a |
+| One who boasts of faith while neglecting works. | 248.a |
+| To trust oneself belongs not to faith but to faithlessness. | 240.b |
+| Catholic faith, being perfect, admits no addition. | 165.b |
+| What the faith of Christ is. | 238.a |
+| Faith is a gift, not a reward. | 239.b |
+| Faith is the price by which the divine mysteries are bought. | 245.a |
+| Faith, not the Law, gathers the Church. | 237.a |
+| Faith is both given and preserved by God. | 108.a |
+| Faith obtains what the Law commands. | 137.a |
+| Faith is to be sought in God's books. | 165.a |
+| Faith has the eyes of Lynceus. | 246.b |
+| Faith is not from our choice. | 166.a |
+| Faith is to believe what you do not see. | 107.a |
+| Faith is not from merits, but merits from faith. | 236.a |
+| Faith easily apprehends all God's works. | 246.a |
+| Faith is richer than treasures and stronger than powers. | 244.b |
+| To whom faith cannot be reckoned for righteousness. | 247.b |
+| What sound faith is. | 243.b |
+| Faith is without danger. | 236.a |
+| Faith is without uncertainty. | 236.a |
+| Reverent faith exists where there is natural ignorance. | 6.b |
+| Faith ALONE justifies. | 235 and following |
+| Faith alone resolves questions and hesitations. | 164.b |
+| Those dedicated in faith remain immovable. | 243.b |
+| Faith has force when nothing from the Law has been added to it. | 236.b |
+| Faith grows and increases under the cross. | 244.b |
+| What true faith is. | 236.b |
+| How great a confidence in Christ is to be conceived. | 246.b |
+| How the generation of the Son of God from the Father is to be understood. | 20.a and 21.a |
+| The generation of the Son of God from the Father is not to be disputed, but believed, and why. | 21.b |
+| With what veneration and wonder the incarnation of the Son of God is to be received. | 27.b |
+| The Son's generation is inexplicable in words and beyond every measure of time. | 22.a |
+| Why the sons of the righteous are born sinners and not righteous. | 126 |
+| The Son's unity with the Father. | 23.a |
+| That the Son of God became man is great, wonderful and full of amazement. | 26.a |
+| The whole nature of things testifies that the Son is of the same nature as the Father. | 20.b |
+| Why the Son of God came into the world. | 133.a |
+| How deeply the Son of God humbled himself. | 26.b and 37.a |
+| Why the Son of God is called the Word. | 20.a |
+| How the Son of God became also the Son of Man. | 32.b |
+| How the Son proceeds invisibly from the Father. | 21.a |
+| How the Son is in the Father and the Father in the Son. | 20.b, 21.a and 40.b |
+| Whether Mary's Son is to be adored in the flesh. | 44.b and 45 |
+| The Son is not created, but begotten by the Father. | 22.a |
+| Perfect and secure happiness belongs not to this life, but to the future life. | 223.b |
+| Why Felix was transferred to Ephesus. | 200.b |
+| To whom the increase of fruits is to be ascribed. | 76 and 77.a |
+| What the poets' three Furies signify. | 222.b |
+| Knowledge of future things belongs to God alone. | 117.a |
+
+## G
+
+| Entry | Source folio |
+|---|---|
+| How Gabriel foretells future things. | 81.a |
+| The Galatians are called back by Paul. | 148.b |
+| How great an honor God has shown the human race. | 27.b |
+| How the human race, laboring under a threefold disease, is healed. | 61.a |
+| To what extent the nations knew the creation and governance of the world. | 75.b |
+| The mortal race would long ago have perished had God's long-suffering not been so great. | 143.a |
+| What just boasting is, and whence it comes. | 235.b, 241.a |
+| What perfect and secure boasting is. | 227.a and 241.b |
+| Why God's grace is not given according to merits, nor even to everyone. | 118.a |
+| Both the ungodly and the justified need God's grace. | 238.b |
+| What God's grace does in us. | 108.a, 110.a |
+| Grace not only washes away sins but also grants merits. | 226.b |
+| Grace exceeds every merit. | 247.a |
+| Grace erases all evil merit by an unowed benefit. | 240.b |
+| The grace of the Holy Spirit is not to be sold for a price. | 196.b |
+| Examples and witnesses of God's grace. | 246.b |
+| The threefold operation of grace in man. | 111.a |
+| God gives unowed grace in place of deserved punishment. | 239.a, 241.a |
+| How we receive grace for grace. | 238.a |
+| What we have freely received, we ought freely to give. | 196.b and 197.a |
+| What the aim of spiritual government is. | 206.b |
+
+## H
+
+| Entry | Source folio |
+|---|---|
+| The imprudence of heretics concerning Christ's reproaches. | 48.b |
+| Scripture becomes clearer through the attacks of heretics. | 171.a |
+| How the vain talk of heretics is to be cut off. | 188.b |
+| Only the Hebrews and Chaldeans attained wisdom. | 19.b |
+| The Hebrews fleeing Egypt. | 239.b |
+| The Hebrews' rule for reading Scripture. | 192.a |
+| What Hermes Trismegistus thought concerning God and his Son, the Logos. | 24.a |
+| What Hermes thought concerning the Trinity and the Holy Spirit. | 25.a |
+| Jerome confesses the concupiscence of his flesh. | 223.a |
+| What Hippocrates's disciples were compelled to swear. | 186.a |
+| Sacred histories are always to be believed. | 163.b |
+| Man is something beastlike after the fall. | 100.a |
+
+[^subject-index-pa267]
+
+| Entry | Source folio |
+|---|---|
+| Why man was created with an upright body. | 149.a |
+| Why and for what purpose man was created. | 96 |
+| Why man alone was created upright. | 96.a |
+| Why man alone can speak. | In the same place |
+| Why man was created naked. | 96.b |
+| Why man strives toward what is forbidden. | 98.b |
+| Man is called soul and body together. | 94.a |
+| Man is both created and recreated by God alone. | 106.a, 109.a |
+| Man has the image of the Trinity in himself. | 95.a |
+| Man is more fragile than if he were made of glass. | 100.b |
+| Unhappy man. | 124.b |
+| Man is condemned in Adam and saved in Christ. | 127 and 128.a |
+| Man is justified by God's grace alone, through faith, without works. | 235 and following |
+| Man is born to the world and reborn to God. | 126.a |
+| Let unjust and lying man be silent before the works of the just and truthful God. | 7.a |
+| Let man not doubt that he will live, since God died for him. | 53.b |
+| Man does not precede by his own will, but God by his grace. | 108.b |
+| Every man is defiled in father and mother. | 124.a and 127.b |
+| Every man is begotten, and is condemned; but no one is freed unless regenerated. | 128.a |
+| How great a mercy man needs. | 125.b |
+| What man can attain by his own powers. | 102.b |
+| How deservedly man fell into death. | 123.a |
+| How man went astray. | In the same place |
+| How man, by willing evil, lost the ability to will good. | 105.b |
+| Why man, excelling all other things, was created later. | 78 |
+| Man was created by a preceding counsel of the Trinity. | 97 |
+| Man living according to himself is like the devil. | 96.b |
+| Man can do nothing without God. | 108.b |
+| Man is attacked by three enemies. | 101.a and 224.b |
+| Let man consider seven things in his own being. | 101.b |
+| Man fell of his own accord, but cannot rise of his own accord. | 105 |
+| The whole man, with all his choice and powers, is corrupted. | 106.a |
+| What remedy is set before man defiled by threefold uncleanness. | 149.a |
+| To govern man is the art of arts and science of sciences. | 204.a |
+| What chiefly destroys man. | 98.b |
+| Plato and the Sibyl also testify that man was created in God's image. | 97.a |
+| All men are related by blood. | 96.b |
+| Two men, the old and the new. | 98.b |
+| How men would have been born before the fall. | 125.b [reading uncertain] |
+| All men are bound by the sentence pronounced upon the first parents. | 99.b, 101.a and 120.b |
+| The stain in man precedes his life. | 124.b [reading uncertain] |
+| Men are endangered in two ways: by hoping and by despairing. | 159.b |
+| Who are the men in the middle between the godly and the ungodly. | 135.b |
+| Why all things were subjected to man. | 96.a |
+| Man's conversion is God's work. | 108.b |
+| God did not take away all honor and preeminence from man after the fall. | 77 |
+| How animals obey and serve man. | 79.a |
+| Man's generation and regeneration. | 235.a |
+| Sinning is common to men. | 223.a |
+| How merciful God mitigated fallen man's punishment. | 101.a |
+| Man's threefold misery. | In the same place and 61.b |
+| Man's malice compared with God's clemency is like a spark compared with the sea. | 146.b |
+| All man's actions are in God's bosom. | 3.a |
+| A most beautiful antithesis of man sinning and Christ redeeming. | 63.a |
+| Whether the creation of man or of angels is more excellent. | 97.b |
+| How great man's excellence is. | 79, 97 |
+| Man's three times. | 99.b |
+| What man's perfection is. | 104.b, 223.b |
+| Whence man's perfection comes. | 102.b |
+| Nothing belongs to man as his own except evil. | 102.a |
+| How man's renewal takes place. | 111.a |
+| What man's true confidence is. | 105.b |
+| What man's true wisdom is. | 104.a and 222.b |
+| Man's miserable life and condition. | 89.a, 99, 100 and 125.b |
+| Man's life is like the letter Y. | 98.a |
+| Different men are moved to believe in different ways. | 245.b |
+| All men have a similar entrance into life and a similar departure. | 100.b |
+| Men's life is midway between the life of angels and of beasts. | 99.b |
+| Great honor ought to be attended by greater care. | 186.b |
+| What the diversity of hours in the Gospel signifies. | 142.b [reading uncertain] |
+| The threefold misery of the human race. | 61.b [reading uncertain] |
+| Humanity is the highest bond of men among themselves. | 96.b |
+| How great an honor God has shown the human race. | 27.b |
+
+## I
+
+| Entry | Source folio |
+|---|---|
+| The communication of attributes in Christ's death and passion. | 47 and following |
+| Jesus is saving even by his very name. | 128.b [reading uncertain] |
+| Jesus is superior to all kinds of sins. | 244.a [reading uncertain] |
+| It is better to be ignorant in divine matters than to investigate curiously. | 164.a [reading uncertain] |
+| A pious confession of ignorance is better than a rash profession of knowledge. | 7.b [reading uncertain] |
+| A good emperor is within the Church, not above the Church. | 186.b [reading uncertain] |
+| What a harsh voice the impenitent will one day hear. | 158.b |
+
+[^subject-index-pa267-ia1]
+
+| Entry | Source folio |
+|---|---|
+| Heavier punishment follows the impenitent. | 157.b |
+| Impenitence is sin against the Holy Spirit. | 230.b and 231.a |
+| The dangers and evils of impenitence. | 157 and 158 |
+| With what veneration and wonder the incarnation of the Son of God is to be received. | 27.b |
+| In Christ's incarnation the Trinity and unity are discerned. | 28.a |
+| Three wonderful things are joined in the incarnation of the Son of God. | In the same place |
+| Why infants die. | 125.a |
+| Why infants are tormented by various pains. | 125.b |
+| Infants are to be baptized. | 215 and 216 |
+| Whether the Baptism of infants is valid. | 216.b |
+| Understanding is the reward of faith. | 107.a |
+| Human understanding does not comprehend God. | 7.b |
+| Josephus, writer of the history of the Maccabees. | 227.b |
+| Judas did not become a traitor because Christ foreknew and the prophets foretold it. | 115 and 116.a |
+| How Judas could have obtained pardon. | 146.b |
+| How often penitent Jews obtained pardon. | 148.a |
+| Let us give thanks for God's manifest judgements, and not murmur at his hidden ones. | 7.b |
+| God's judgement, by which he condemns the ungodly and justifies the ungodly, is hidden from us. | 114.a |
+| When canon law was written. | 252.b |
+| Why the righteous do not beget righteous persons but sinners. | 216.b and 217.a |
+| When we are righteous. | 107.b, 222.b and 236.b |
+| God's righteousness alone frees us, not ours. | 239.a |
+| God's righteousness condemns those turned away and saves those converted. | 157.a |
+| Man's righteousness is God's pardon. | 222.a and 240.b |
+| Man's highest righteousness. | 222.b |
+| Our righteousness before God. | 149.a |
+| Our righteousness makes men not godly but proud. | 237.b |
+| To whom righteousness cannot be reckoned. | 247.b |
+| The distinction between Christ's righteousness and Moses's. | 236.a |
+| Righteousness is the discipline of human life. | 144.a |
+| One who accuses himself begins to be righteous. | 221.a |
+| How the righteous and the unrighteous fall. | 145.b |
+| Who is rightly called a righteous man. | 156.b |
+| The righteous man passes no day without fear. | 144.a |
+| How the righteous man falling seven times in a day remains righteous. | 157.b |
+
+## L
+
+| Entry | Source folio |
+|---|---|
+| The thief on the cross was justified by faith alone. | 241 and 242.a |
+| How great the thief's faith was. | 244.b |
+| In the Law are figures; in the Gospel, truth. | 134.b |
+| One who wishes to be justified by the Law loses grace. | 136 |
+| Who makes evil use of the Law. | In the same place |
+| Who is not judged by the Law. | 137.b |
+| One who believes in Christ confirms the Law, and conversely. | 135.a |
+| Who confirms or destroys the Law. | 137.a |
+| One who believes in Christ preserves the Law. | 136.a |
+| The author of the Law. | 132.b and 133.a |
+| The distinction between the Law and Gospel, or grace. | 132.b, 133.a and 134.b |
+| Christ is the fulfiller of the Law, not its destroyer. | 127.b |
+| Who the doers of the Law are. | 137.b |
+| The form of the Law depicted in Moses. | 135.a |
+| The righteousness of the Law is before the world, not before God. | 136.a and 137.a |
+| The office of the Law. | 133.b, 134.a and 137.a |
+| The severity of the Law. | 137.a |
+| The use of the Law. | 132, 134.a, 138 and 139.a |
+| God's gentleness and patience toward sinners. | 142.b and 144 |
+| Whence the Levites were supported. | 197.b and 198.b |
+| Why the tribe of Levi received no portion of land in the division. | 197.b |
+| Why the Law was given. | 131 and 132.b |
+| Why the Law was necessary. | 138.b |
+| Why the Law was first given in Moses's time. | 132.a |
+| The Law is compared to a millstone. | 133.b |
+| The Law is compared to the pool's five porches in the Gospel. | 136.b |
+| By condemning, the Law sends one to God who justifies. | 137.a |
+| The Law shows sins; grace takes them away. | 131.b |
+| The Law commands; faith obtains. | 137.a |
+| The Law is the letter that kills. | 134.a |
+| Whether Moses's Law was given only to the Jewish people. | 131.a |
+| The Law does not give the inheritance, but faith does. | 135.b |
+| The Law does not justify. | 135.b and 136 |
+| The Law is a schoolmaster unto Christ. | 134 |
+| By forbidding, the Law causes greater desire. | 134.a |
+| The Law does not forbid, but urges, belief in Christ. | 134.b |
+| When the Law is a destruction. | 134.b |
+| When the Law is the ministry of death. | 138.a |
+| To what extent we are free and to what extent slaves. | 213.b |
+| Free choice has no power without God's grace. | 104.b |
+| Defenders of free choice destroy God's aid. | In the same place |
+| Defenders of free choice cannot believe in Christ. | 106.b |
+| Defenders of free choice are ungrateful for grace. | 106.b |
+| Free choice has no power in saving. | 107.b |
+| Defenders of free choice resist the Holy Spirit. | 106.a |
+| There is no freedom of choice in man. | 104 |
+| Threefold freedom. | 111.a |
+| Man became a sinner by freedom of choice. | 106.b and 120.a |
+| We are neither created nor saved by free choice. | 107.a |
+| With free choice corrupted, the whole man is corrupted. | 106.a |
+| Free choice capable of salvation. | 110.a |
+| Free choice is compared to a beast of burden. | 109.a |
+| Before sin we had free choice to do good; now, however, not at all. | 104 |
+| For what free choice avails. | 107.a |
+| Free choice is not taken away because it is helped. | 109.a |
+| Free choice is not made void but established through grace. | 110.b |
+
+[^subject-index-pa268]
+
+| Entry | Source folio |
+|---|---|
+| Free choice is not taken away by God's foreknowledge, as Cicero thought. | 119.a |
+| Free choice was lost through the fall. | 106 |
+| What free choice is, and whence it is named. | 103.a |
+| Who destroys free choice. | 104.b |
+| Free choice is nothing. | 106.a |
+| How free choice is healed. | In the same place |
+| What free choice does in justification. | 109.b |
+| Free choice exists only in evil things, not likewise in good things. | 105, 106 and 109.a |
+| Lust is not a natural good but an accidental evil. | 122.b |
+| Whence lust comes. | In the same place |
+| Secular books are not altogether to be forbidden. | 195 |
+| Philosophers also were not wholly ignorant of the Logos. | 27.a |
+| What Logos signifies. | 22.a and 27.a |
+| By how many and what names the Logos is called in Scripture. | 26.a |
+| Why the washing of feet took place. | 190.a |
+| Why one who has been washed needs the washing of feet. | 213.b, 225.b, 227.a |
+| Luther's discussion and opinion concerning the soul's origin. | 90 |
+
+## M
+
+| Entry | Source folio |
+|---|---|
+| The Magi clearly show that Christ is God. | 34.a |
+| What the Magi's gifts signify. | 34.b |
+| The practice of evil, strengthened by time, receives a remedy with difficulty. | 228.b |
+| Manna is a figure of Christ's pardon and grace. | 71.b |
+| Manasseh turned to the Lord and was received. | 146.b and 148.a |
+| The two greatest enticements of the Manichaeans. | 167.b |
+| With what wonder the Virgin Mary's childbirth ought to be considered. | 26.b |
+| The origin of the Son of God is not to be limited to the Virgin Mary's childbirth. | 40.b |
+| Melchizedek prefigured the Lord's Supper. | 252.a |
+| Who the hirelings who flee are. | 193.a |
+| Our merits are the Lord's mercy. | 240.a and 245.a |
+| Whence our merits come, and what they are. | 109.b |
+| A minister of the Word should not pass from his church to another. | 199.b and 200 |
+| How ministers sent by God are to be recognized. | 198.b |
+| Who the ministers are who feign faith and are not subject to faith. | 290.b |
+| Let ministers flee ambition and vainglory. | 191.a |
+| Ministers are compelled to connive at many things. | 99.a |
+| Ministers ought not to be curators or guardians. | 187.b |
+| Let ministers fear no threats, ambushes or dangers. | 203 |
+| Ministers pleasing men offend God, and conversely. | 188.b |
+| Let ministers not cease rebuking, even if they see no fruit. | 192.b |
+| Ministers need the prayers of the godly more than others do. | 204.a |
+| How ministers ought to teach. | 191.a |
+| How ministers remit sins. | 206.a |
+| How ministers ought to take account of persons. | 193.b and 194.a |
+| Proud ministers serve not Christ but Antichrist. | 204.a |
+| Let ministers neither add anything to the Word nor take anything away. | 184.a |
+| Dominion is forbidden to ministers; service is enjoined. | 204.a |
+| Much hatred arises against ministers from reproving. | 193.b |
+| How heavy a burden is laid upon ministers. | 202.b |
+| The avarice and luxury of ministers are censured. | 198.b [reading uncertain] |
+| The authority, honor, dignity, etc., of ministers. | 186 and 187.a |
+| What ministers' dominion ought to be like. | 204.b [reading uncertain] |
+| The gentleness of ministers. | 193.b [reading uncertain] |
+| The treasury and wealth of ministers. | 190.a [reading uncertain] |
+| The office of ministers. | 187.a, 188, 189 and 190.a |
+| What ministers' freedom from care ought to be like. | 191 |
+| What the life of ministers ought to be like. | 190.b, 191 and 192 |
+| God's gift is equal through unequal ministers. | 196.a |
+| One who does not support ministers from his fruits is an unbeliever. | 198.b [reading uncertain] |
+| God's great mercy lightens our great misery. | 118.b |
+| God's mercy is greater than our misery. | 5.a |
+| How great God's mercy is. | 147.a [reading uncertain] |
+| God's mercy precedes his judgements. | 6.b |
+| God's mercy is compared to oil. | 146.a |
+| Mercy is gratuitous, and his wrath is not unjust. | 240.b |
+| The mercy of the infinite is not bounded. | 151.b |
+| The time of mercy. | 151 |
+| How death was taken away. | 60.a |
+| How death was conquered. | 62.b |
+| Death is no longer death, but sleep. | 142.a [reading uncertain] |
+| The death of the Son of God alone, and of no other man, is saving. | 66.a |
+| All our hope is in the Lord's death. | 47 |
+| Nothing is more certain than death, nothing more uncertain than the hour of death. | 100.b |
+| Those who again associate with sin make Christ's death of no effect. | 247.b |
+| Three dead persons raised by Christ: three kinds of sinners. | 229.b |
+| Moses cannot free from sin. | 135.a |
+| Moses does not lead into the land of promise, but Joshua does. | 135.a and 136.b |
+| How often Moses appeased the Lord for the Jews. | 148.a |
+| Why Moses was glorified in vain and was in vain a prophet. | 136.b [reading uncertain] |
+| The opinion that the world and elements are governed by no providence is refuted. | 117.a |
+| Divine mysteries are not to be curiously investigated. | 189.a |
+| To whom divine mysteries are not to be set forth. | 190.a [reading uncertain] |
+
+## N
+
+| Entry | Source folio |
+|---|---|
+| Why Nebuchadnezzar was received when Pharaoh was rejected. | 114.b |
+
+[^subject-index-pa268-ia1]
+
+| Entry | Source folio |
+|---|---|
+| Two nativities are to be observed. | 124.a |
+| How and to what extent an inferior nature ought to think about a superior one. | 6.a |
+| The nature of things testifies that the Son of God is of the same nature as the Father. | 20.b |
+| The whole nature of things proclaims that it has a most excellent creator. | 9.a |
+| It is impossible for human nature thoroughly to investigate God's works. | 7.a |
+| What natural evil is. | 122.b |
+| Novatian is refuted. | 147.a |
+| Why the New Testament's mercy is more abundant. | 144.a |
+
+## O
+
+| Entry | Source folio |
+|---|---|
+| God performs all good works in us. | 110.b |
+| Let works not put the teacher's speech to shame. | 191.a |
+| Works without faith. | 235.a |
+| One must teach no less by works than by words. | 190.b, 191.a |
+| While the causes of many divine works remain hidden, only their effects are shown. | 7.a |
+| Men's own opinions are to cease in divine matters. | 162.b |
+| No work merits forgiveness of sins as a debt. | 135.a |
+| Prayer is hindered in two ways. | 149.a |
+| Orpheus's opinion concerning the Son of God. | 24.a |
+
+## P
+
+| Entry | Source folio |
+|---|---|
+| Christ gave the disciples bread to eat, not to preserve. | 255.b |
+| In the bread and wine of the Eucharist are Christ's true flesh and blood. | 249, 250 |
+| The three Fates. | 59.b |
+| With what wonder the Virgin's childbirth ought to be considered. | 26.b |
+| Whether a little child is to be baptized before the eighth day. | 216.a |
+| The old and new Passover. | 250.b |
+| Christ's passion. | 46 |
+| The fruit of Christ's passion and death. | 59.b and following, through folio 64 |
+| The pastor's judgement is always to be feared. | 195.a |
+| Father, Son and Holy Spirit cohere inseparably with one another. | 14.a |
+| The Father is God, the Son is God, the Holy Spirit is God, yet there are not three Gods but one. | In the same place |
+| How Father and Son are spoken of relatively. | 15 |
+| How the Father is greater than the Son. | 15.b |
+| Fixed forms and rules in Scripture for speaking of the Father and Son. | 16.b |
+| How the Fathers and ecclesiastical doctors are to be read. | 168.b and 169 |
+| What the homeland of the godly is. | 172.b |
+| The names Father and Son signify relation. | 15.a |
+| God's patience and gentleness toward sinners. | 142.b and 143 |
+| Why Christ showed his mercy to Paul, the greatest sinner. | 145.b |
+| Paul, an immense example of God's mercy. | 151.a and 222.a |
+| By what right Paul awaits the crown of righteousness. | 109.b |
+| We sin from two causes. | 219.b |
+| The custom of sinners. | 229.a |
+| One must not sin knowingly. | 159.b |
+| Sinning is not so great an evil as remaining in sins. | 143.a |
+| Sinning is never beyond the human condition. | 222.a |
+| Let one be reluctant to sin, but not reluctant to repent. | 146.a |
+| Sins separate us from God. | 221.b |
+| Sins are twofold, bodily and spiritual. | 219.a |
+| How sins of the flesh and of the mind differ. | 219.b |
+| Two things cause all sins: desire and fear. | In the same place |
+| Sins belong to the soul, not the flesh. | 91 |
+| Sins are threefold. | 125.a |
+| Sins are to be confessed, not concealed. | 141.a, 154.a |
+| Let us believe that all sins can be forgiven us. | 149.b |
+| Who imagines that his sins are not forgiven. | In the same place |
+| Sins are to be confessed immediately. | 153.a |
+| Sins are to be watched for, and the heads of those appearing are to be cut off immediately. | In the same place |
+| Slight sins are not to be despised. | 153.b and 154 |
+| One unwilling to correct slight sins is a blasphemer against the Holy Spirit. | 154.a, 16.a [reading uncertain] |
+| Let those ashamed uncover and confess their sins and wounds. | 145.b |
+| How destructive it is to conceal sins. | 157.b |
+| Small sins are great negligence. | 158.a |
+| Sins are not to be despised. | 158.a |
+| God alone remits sins. | 160.b |
+| How sins are remitted. | 207.a |
+| How sins are taken away in Baptism. | 213.b and 214 |
+| Entrance into sin is easy; departure is most difficult. | 229.a |
+| The habit of sin is reached by a fourfold progression. | In the same place |
+| What confession of sin is, and why it ought to take place. | 141.b |
+| Confession of sin is a profession of ceasing from it. | In the same place |
+| What the beginning of sin is. | 122.b and 123 |
+| The nature of sin. | 229.a |
+| The propagation of sin. | 124 and 125.a |
+| Why vengeance for sin is delayed. | 157.b |
+| We are conceived and born in sins. | 123.b and 124 |
+| One must cease from sins after confession of sin. | 159.a |
+| Wherever there is the will to sin, GOD is not there. | 222.a |
+| Whether a sinner can be a bishop. | 196.a |
+| From sin, which we cannot lack, its reign must be taken away. | 228.a |
+| How one rules over sin. | 228.b |
+| Three things concur in original sin. | 125.a |
+
+[^subject-index-pa269]
+
+| Entry | Source folio |
+|---|---|
+| Let the sinner fear more if he has not been punished immediately. | 143.a |
+| Let no sinner despair. | 146, 147, 148, 149, 150 |
+| Who is a sinner scarcely worthy of pardon. | 229.a |
+| Sinners through ignorance, and sinners against conscience. | 220.a |
+| Why great sinners are often called to the ministry. | 188.a |
+| Let sinners not abuse God's gentleness. | 143 |
+| How long sinners are sustained by God's patience. | 158.b |
+| Confession of sins pertains to God's praise. | 147.b |
+| Confession of sins is the beginning of righteousness. | 156.b |
+| Forgiveness of all sins takes place when the Spirit regenerates. | 127.b |
+| Forgiveness of sins through the sacraments belongs properly to the Holy Spirit. | 211.b |
+| The daily washing of sins. | 226.b |
+| Sin drives away angels. | 86.a |
+| Sin compared with the LORD'S mercy is a spider's web. | 144.a |
+| Whether sin derives its origin from soul or flesh. | 92.b |
+| Whether sin is from the will or from nature. | 123.b |
+| How sin and iniquity differ from ungodliness. | 219.b |
+| How sin lying dormant in little children revives. | 124.b |
+| Mortal sin in little children. | In the same place |
+| How sin remitted in Baptism remains in mortal flesh. | 126.b |
+| Sin loses its reign in this life and perishes in the next. | 224.a |
+| What sin against the Holy Spirit is. | 230.b |
+| Sin is neither in God nor from God. | 121.a [reading uncertain] |
+| How neglected sin grows. | 229 |
+| Sin comes not from imitation of conduct but from conception through seed. | 123.b |
+| Sin not reigning. | 225.a |
+| No sin overcomes God's mercy. | 146.b |
+| Every sin grows cheap through habit. | 158.a |
+| By what things sin becomes known. | 154.b |
+| How sin dwells in the flesh. | 128.b |
+| How sin is remitted in Baptism. | 126.b, 127.a |
+| How sin passes into infants. | 125.a |
+| What sin is. | 122.b, 219 |
+| Whence original sin comes. | 123, 124, 127.b |
+| Original sin is contracted through the flesh. | 91.b |
+| We derive only original sin from Adam, but from Christ we obtain forgiveness of all sins. | 124.b, 127 |
+| How destructive and grievous original sin is. | 125, 126.a |
+| Those who deny original sin in infants accuse God. | 125.b |
+| Original sin is derived through the generation of the flesh. | 127.b |
+| We derive original sin as a hereditary thing. | 129.a |
+| Original sin is grave, but personal sin graver. | 126.a |
+| Sin has no root and does not remain to the end. | 123.b [reading uncertain] |
+| Sin alone is without God. | 122.b [reading uncertain] |
+| Whence sin comes in the flesh. | 123.b |
+| Every sin is fulfilled in three ways. | 219 |
+| One who defends sin adds sin to sin. | 229.b |
+| Reigning sin excludes from God's kingdom. | 221.a |
+| What one does who denies that he has sin. | 220.b |
+| The pelican is an image of Christ. | 64.b [reading uncertain] |
+| The distinction of the persons of the Trinity. | 13.a |
+| The persons of the Trinity are neither diverse nor confused. | 13.b |
+| The persons of the Trinity work inseparably. | 14.a |
+| One and equal adoration and glorification of the persons of the Trinity. | 17.a |
+| The offices and benefits of the persons of the Trinity toward men. | 14.a |
+| The works of one person are also the works of another. | 14.a |
+| Three persons are proved by testimonies of Scripture. | 12.b [reading uncertain] |
+| The persons of the Trinity are distinguished; the deity is not divided. | 12.a |
+| The difference of persons in the Trinity. | 13.a |
+| Passions of the mind can be governed, but not cut off. | 227.b |
+| All imitators of Christ are named rocks. | 206.b |
+| Why rocks were split while Christ hung upon the cross. | 56.a [reading uncertain] |
+| What Peter's key is. | 206.b |
+| The dignity of Peter's confession. | 205.b |
+| Peter's faith is the Church's foundation against all heresies. | 178, 205.b, 206 |
+| Peter's fall is the consolation of the godly. | 150.b, 151.b, 227.a |
+| Peter is named from the rock, not the rock from Peter. | 206.a |
+| Peter believing could not perish in the sea; but fearing, he began to sink. | 243.b |
+| Why Peter was transferred from Antioch to Rome. | 200.b |
+| Why Peter was asked three times by the LORD, Do you love me? | 203.a |
+| Why Pharaoh was rejected and Nebuchadnezzar received. | 114.b |
+| Philosophers and Gentiles were not altogether ignorant of the mystery of the Trinity. | 23.b |
+| It is proper to the GODLY to glory only in GOD. | 109.b |
+| Explanation of the MYSTERY of the pool. | 214.b and 216.b |
+| What Plato's assertion concerning GOD is like. | 10.b |
+| What Plato thought concerning the Logos, or Son of God. | 23.b [reading uncertain] |
+| Plato's opinion or sayings concerning the mystery of the Trinity. | 24.b and 25.b |
+
+[^subject-index-pa269-ia1]
+
+| Entry | Source folio |
+|---|---|
+| To what extent Plato knew the creation of the world. | 75.b |
+| Plato's opinion concerning providence. | 119.a |
+| Let the congregation not reprove preachers. | 194.b |
+| The people have power to elect priests and reject them. | 187 |
+| Plotinus, agreeing with Christ, affirms that sparrows are God's concern. | 9.b |
+| Plotinus's opinion concerning the Holy Spirit. | 24.b |
+| The luxury and dominion of pontiffs are most sharply reproved. | 204.a |
+| What repentance signifies among the Greeks. | 141.b |
+| What repentance is. | In the same place and 142.a |
+| Who repents well. | In the same place |
+| The etymology of repentance. | In the same place |
+| What it is to repent. | 141.b, 142.a |
+| God not only commands repentance but also helps, etc. | In the same place |
+| Repentance ought not to be unsealed by repeating the offense. | In the same place |
+| Repentance is not to be delayed. | 143.b, 152.b, 153 and 154.a |
+| Repentance is a washing instituted for daily transgressions. | 144.a |
+| Repentance is the harbor of salvation in this frailty. | In the same place |
+| Repentance is difficult in this life. | 144.b |
+| Repentance is not without grace, nor grace without repentance. | In the same place |
+| How and when repentance is to be practiced. | In the same place and 145 |
+| Repentance is applied to the baptized, since Baptism is not to be repeated. | 144.a, 145.a |
+| Repentance is continually necessary. | 145.a |
+| The LORD and his Church receive penitents. | 146.b |
+| What the sole hope of penitents is. | 147.a |
+| Pardon is never to be denied to penitents. | 147, 148 and 150.a, 152.b |
+| No repentance is too late. | 151 |
+| Misplaced repentance. | 154.a |
+| Heaven and angels rejoice at a person's repentance. | 155.b |
+| Even late repentance is acceptable to God. | 156.a |
+| By repentance life and death are joined. | 157.b |
+| Who is deprived of repentance. | 159.a |
+| What false repentance is. | 159 |
+| Public and daily repentance. | In the same place |
+| What vain repentance is. | 159.b, 160.a |
+| Repentance does not wash away sins, but GOD'S mercy does. | 160 |
+| One who repents has the gift of the Holy Spirit. | 160.b |
+| Those who delay repentance are not worthy to receive consolation at death. | 154.a |
+| The disadvantages of those delaying repentance. | 154.a |
+| No one can repent unless God has preceded him. | 160.b |
+| It is proved by examples that no repentance is too late. | 151.b |
+| Examples of repentance. | 148, 150.b, 151.a |
+| The fruit, force and efficacy of repentance. | 155.b, 156, 157.a, 158.a |
+| Faith is the foundation of repentance. | 160 |
+| The remedy of repentance is necessary for bodily and spiritual offenses. | 219.a |
+| How great the medicine of repentance is. | 158.a |
+| God's mercy never spurns the penitent. | 156.b |
+| Let penitents beware of relapsing into former offenses. | 159 |
+| Every sin is remissible to the penitent. | 207.a |
+| Whatever is forgiven the penitent is as though it had never been. | 157.a |
+| The distinction between the penitent and the impenitent. | 153.a |
+| What is to be hoped concerning those repenting at the last hour. | 153 |
+| One must repent in this life, for after it there is no place for repentance. | 151.b, 155 |
+| Poets and sophists too drank from the prophets' fountain. | 169.b |
+| Poets' fables concerning man's creation. | 97.a |
+| Let the people not reprove preachers. | 194.b |
+| What it is to be predestined. | 112.a |
+| Why all predestined things are foreknown by God, yet not all foreknown things are predestined. | 112.b |
+| Those who are not predestined cannot be saved. | 120.b |
+| For what the wicked are predestined. | 121.a |
+| The predestined cannot perish. | 120.b |
+| Man was not predestined to evil by God, but was made good. | 118.a |
+| The secrets of predestination are not to be curiously investigated. | 113, 114 |
+| Hidden examples of predestination. | In the same place |
+| Let the mystery of predestination drive no one to despair. | 114.a |
+| The abyss of predestination can be acclaimed in wonder, but cannot be demonstrated by disputation. | 114.b |
+| The cause of predestination can be hidden, but cannot be unjust. | 118.a |
+| What is exhibited under the name of predestination. | 121.a |
+| What the cause of predestination in the saints is. | In the same place |
+| The counsel of predestination is hidden, but not unjust. | In the same place |
+| The cause of predestination in the saints. | 120.b |
+| In God's predestination the counsel is hidden, but the gift is not concealed. | 120.a |
+| What God has always had in predestination. | 121.a |
+| How predestination differs from foreknowledge and purpose. | 112.a |
+| In what predestination differs from grace. | 112.b |
+| What God's predestination is, and how it takes place concerning the godly and ungodly. | In the same place |
+| God predestines good things; he foreknows good and evil things. | 113.a |
+| God's predestination is always in good. | In the same place |
+
+[^subject-index-pt1]
+
+| Entry | Source folio |
+|---|---|
+| The predestination of the saints is election in Christ. | 114.b |
+| Predestination makes sons of God from sons of the devil, not conversely. | 120 |
+| Predestination is a cause of standing, not of falling. | In the same place |
+| How foreknowledge differs from predestination. | 112.a |
+| Foreknowledge in GOD is not an accident but essence. | 112.b |
+| GOD'S foreknowledge is not the cause of sins. | 115 and 116.a |
+| God's foreknowledge does not take away the will's power. | [No reference printed] |
+| Predestination flows from foreknowledge, not conversely. | 116.a |
+| In God's foreknowledge there is no respect of persons. | 120.a |
+| The degrees of God's foreknowledge. | 112.a |
+| God foreknows all things, but does not predestine all things. | 112.b and 116.a |
+| God has always foreknown the number of those to be saved and condemned. | 120.a |
+| None can be preachers unless Christ is present with them. | 186.a |
+| Who are called presbyters. | 201.a |
+| Primacy on earth is not to be desired. | 206.a |
+| One must hold firmly to God's promises. | 245.a |
+| How profane writings are to be read and used. | 195.a |
+| By the prophets' testimony Christ received credence for his divinity. | 27.a |
+| Whether the prophets' predictions imposed on Judas and the Jews a necessity of betraying and crucifying Christ. | 115.a |
+| God's providence is inscrutable to us. | 113.a |
+| Two ungodly opinions concerning providence. | 114.a |
+| Nothing is done without God's providence; many things without his will. | 116.b, 117.a |
+| GOD has providence over all things. | In the same place |
+| Why some deny GOD'S providence. | In the same place |
+| GOD exercises providence over all things, even the smallest. | 119.a |
+| The book of Psalms is to be preferred to all others. | 171.b |
+| Pythagoras's opinion concerning one GOD. | 19.b, 20.a |
+
+## R
+
+| Entry | Source folio |
+|---|---|
+| How the CHURCH'S revenues are to be divided into four parts. | 199.a |
+| Spiritual regeneration, like fleshly generation, is one. | 210.a |
+| How God's kingdom is granted, promised, shown and commanded. | 112.b |
+| Rules to be observed in PREACHING. | 189.b, 191.b |
+| Prosperity is more dangerous than adversity. | 229.b |
+| CHRIST'S RESURRECTION is the FAITH of Christians. | 67.a |
+| One must not doubt CHRIST'S RESURRECTION. | In the same place |
+| Christians alone believe that CHRIST has risen. | In the same place |
+| Christ's resurrection was prefigured in Adam. | 67.a |
+| The fruit of Christ's resurrection. | 67 |
+| Those who do not put off the old man do not believe Christ's resurrection. | 248.a |
+
+## S
+
+| Entry | Source folio |
+|---|---|
+| Sabellians and Arians are refuted. | 14.a |
+| What Sabellians and Arians must concede in order to agree with us. | 23.b |
+| A priest ought not to participate in civil causes. | 198.a |
+| A true priest can be killed, but cannot be conquered. | 188.a and 203.a |
+| What priestly authority and power are. | 184.a [reading uncertain] |
+| Let priests exact no price from those to be baptized and those communing. | 196.b, 197.a |
+| Let priests flee avarice. | 196.b |
+| Priests will answer more gravely than others at the judgement. | 202.b |
+| All Christians are priests. | 201.a |
+| Priests are to be honored, not provoked. | 204.a |
+| How priests are many and few. | 190.a |
+| What sort of priests are to be elected, and how. | 187.a, 188.a |
+| Whether priests may possess earthly goods. | 198.a |
+| One must not speak ill of God's priests. | 203.b |
+| What the weapons of priests are. | In the same place |
+| The dignity of the priesthood. | 187 |
+| Consultation among priests ought to take place in a cause of faith. | 198.a |
+| The wickedness of priests does no harm to the sacraments. | In the same place |
+| How great a wrath the enemies of priests incur. | 204.b |
+| The disgrace of all priests: they pursue their own interests. | 196.a, 197.a |
+| Whether the marriage of priests is lawful. | 204.b |
+| What the freedom from care of priests ought to be like. | 191 |
+| The life of priests differs greatly from the people's life. | 191.b |
+| Sacraments from better persons are not better, nor from unworthy persons useless. | 213.a |
+| The sacraments flow from Christ's side. | 209.a |
+| The true use of the sacrament is under both kinds. | 251 and 252 |
+| The wickedness of priests detracts nothing from the sacraments. | 195.a and 196.a |
+| The dignity of the sacraments does not depend on the dignity of ministers. | In the same place |
+| Why the sacrament was instituted under two kinds. | 252.b |
+| A sacrament consists of two things. | 250.a |
+| The sacrament is to be received by faith. | 250.b |
+| A sacrament comes about when the WORD is added to the element. | 212.b [reading uncertain] |
+| It is sacrilege to commune under one kind only. | 252.a |
+
+[^subject-index-pt2]
+
+| Entry | Source folio |
+|---|---|
+| The good of our salvation is from God, not from us. | 235.a |
+| How much our salvation concerned the Lord. | 244 |
+| All the saints obtain salvation through Christ. | 240 |
+| Let the saints not despair because of their infirmity. | 225.b, 227, 237.a and 245.b |
+| Who the holy and blessed are. | 222.a |
+| The saints do not understand all their offenses. | 222.b |
+| How the saints are sinners and not sinners. | 221.b |
+| The saints are never secure. | 224.b |
+| The saints are chosen vessels, but fragile. | 224.a |
+| The saints can be without crime, but not without sin. | 223 and 224.a |
+| The saints must beware lest they become reprobate. | 228.b |
+| The Lord's Prayer is necessary for all the saints. | 223.b, 224, 225 and 226 |
+| What the saints must do in the infirmity of the flesh. | 225, 226 and 227.a |
+| How the saints must fight against infirmities. | 227.b and 228 |
+| All the saints are sinners. | 222.a and following |
+| How the saints fall and rise again. | 145.b |
+| Why the saints' children are not born holy. | 126, 216.b and 217 |
+| Why not only the good but also the evil works of the saints were written down. | 227.b |
+| The complaints of all the saints. | 128.b |
+| How great the infirmity of the saints is. | 145.b |
+| The saints' harbor is confession of sins. | 146.a |
+| The saints' sins are set forth for resurrection, not for ruin. | 150.b and 151.a |
+| Sin not reigning in the saints. | 221.b |
+| The saints' rest is in Christ's wounds alone. | 247.a |
+| The saints' one hope in infirmities. | 226.b |
+| How one can be called and be holy while still a sinner. | 220.b and 221 |
+| Christ's blood saves, not that of an ordinary man. | 56 |
+| In Christ's blood are all hope and certainty of confidence. | 245.b |
+| Human wisdom judges God's wisdom foolishness, and conversely. | 170.a |
+| Satan is conquered through faith alone. | 243.a |
+| When Satan fell. | 82.b |
+| How Satan is expelled in Baptism. | 214.b |
+| Jacob's ladder. | 144.b |
+| Criminal and ungodly persons are not long-lived even in this life. | 118.a |
+| When scholastic theology arose. | 252.b |
+| How the writings of the Fathers and doctors are to be read. | 168.b and 169 |
+| The difference between canonical writers and interpreters. | 169.a |
+| Why Scripture recounts not only the saints' good works but also their evil works. | 227.b |
+| Why Scripture calls those holy whose sins it nevertheless describes. | 221.a |
+| Scripture agrees with itself. | 168.b |
+| Divine Scripture is a memorial of Christ. | 170.a |
+| Scripture is a guide to the way of life. | 166.a |
+| Whether certain things not said by Scripture and synods are to be brought forward. | 165.b |
+| Scripture teaches very many things in few words. | 171.a |
+| Scripture becomes clearer through the attacks of heretics. | 172.a |
+| Scripture is teacher; we are pupils. | 172.b |
+| Scripture is compared to the sea. | 171.a |
+| In Scripture it is better not to know something than to err. | 164.b |
+| What Scripture has not determined, let us reserve to God. | 164.a and 165.a |
+| How Scripture speaks concerning Christ. | 38.a |
+| How Scripture is to be read. | 164, 165.b, 166, 167 and 168 |
+| Scripture knows neither flattery nor pretense. | 170.a |
+| Nothing in Scripture, not even a word, is placed rashly. | 170.a |
+| How Scripture can appear harmonious to us. | 172.a |
+| Scripture is above all councils. | 172.b |
+| Scripture alone makes the sense holy and venerable. | 169.b |
+| All Scripture without Christ is tasteless and foolish. | 167.a |
+| In Holy Scripture nothing is idle or superfluous. | 166.a |
+| Whether the authors of Scripture wrote according to art. | 171.a |
+| The authority of Scripture. | 170.b, 171.b and 172 |
+| Fixed forms and rules in Scripture for speaking of the Father and Son. | 16.b |
+| Whence understanding of Scripture is to be sought. | 166.b |
+| Which two kinds of men are to be praised and which three blamed in reading Scripture. | 167.b |
+| Three kinds of error in reading Scripture. | In the same place |
+| Knowledge of Scripture is preferred to all philosophy. | 172.b |
+| How Scripture's manner of speech is to be understood. | 119.a |
+| One who overturns the smallest particle of Scripture is wholly corrupted. | 163.a |
+| Scripture consists not in reading but in understanding. | 166.b |
+| The fourfold understanding of Scripture. | 167.b |
+| The depth of Scripture. | 171.b |
+| The Scriptures are perfect, but we are imperfect. | 172.a |
+| The Scriptures are letters sent from our homeland. | 172.b |
+| The richness of Scripture. | 171.b |
+| The usefulness of Scripture. | 170.b, 171 and 172.a |
+| In treating Scripture, what reading, meditation, prayer and contemplation are, and what their use is. | 168.a |
+| One wishing to understand the Scriptures should consider three things. | 168.b |
+| The authority of canonical Scriptures and of the Fathers is not the same. | 169.b |
+| Whence exposition of the Scriptures is to be sought. | 169.a |
+| To rest upon divine Scriptures is to build upon a strong rock, and conversely. | 161.a |
+| All things necessary for salvation are contained in the Scriptures. | 165 |
+| No one ought to be secure in this life. | 228.a |
+
+[^subject-index-pt3]
+
+| Entry | Source folio |
+|---|---|
+| The senses are horses, the soul the charioteer. | 94.b |
+| Every sense outside Scripture is not holy. | 163.b |
+| We have little understanding for discussing God's judgements. | 7.b |
+| Christ's word, not the priest's, consecrates the sacrament. | 250.a |
+| God's word is infallible. | 249.b |
+| Speech is subject to the thing, not the thing to speech. | 166.b |
+| The preaching of Christ needs no pomp or adornment of speech. | 167.a |
+| Seth is a figure of Christ's resurrection, Abel of his death. | 67.b |
+| The Sibyl concerning the fall of the first parents. | 123.a |
+| The Sibyl's verses concerning God's image in man. | 97.a |
+| The Sibyls' prophecies concerning Christ's passion: the blows, crown of thorns, gall, vinegar, torn veil and darkness; and also concerning the resurrection. | 64.b and 65 |
+| FAITH ALONE JUSTIFIES. | 241, 242 and 243.a |
+| A trace of the Trinity in the sun. | 19 |
+| The increase of fruits is not to be ascribed to the soil or the stars. | 76 and 77.a |
+| Sophocles's opinion concerning God. | 20.a |
+| What vain hope is. | 160.a |
+| What the breath of life is. | 87.b |
+| Why the Spirit of miracles is not given to everyone. | 70.a |
+| What the spirit's nourishment is. | 166.a |
+| The procession of the Holy Spirit from the Father and Son. | 69.a |
+| A pious confession concerning the Holy Spirit's divinity. | 68.b and 69.b |
+| A full and clear description of the Holy Spirit's gifts and offices. | 70.b and 71 |
+| How the Holy Spirit's procession and the Son's nativity differ. | 69.a |
+| The Holy Spirit's certain presence in Baptism. | 212.a |
+| The office and power of the Holy Spirit. | 207.a |
+| Various appellations and operations of the Holy Spirit. | 73.b |
+| When the Holy Spirit returned to heaven, where the dove's body remained. | 72.b and 83.b |
+| When we understand the Holy Spirit by spirit in Scripture. | 73.b |
+| One who receives the Holy Spirit has power both to bind and to loose. | 207.a |
+| Spirit is spoken of substantially in six ways in the Scriptures. | 73.a |
+| Whether the Holy Spirit was given before Christ's glorification. | 70.b |
+| The Holy Spirit washes away sins through the water of Baptism, not the water itself by itself. | 211.b, 212 and 213.a |
+| Why the Holy Spirit assumed the form of a dove. | 72.b and 181.b |
+| Why the Holy Spirit appeared in tongues of fire. | 73.a |
+| The Holy Spirit was given on the same day as the Law. | 70.a |
+| The Holy Spirit is consubstantial with the Father and Son. | 69.a |
+| Why the Holy Spirit is nowhere called less than the Father. | 69.a |
+| The Holy Spirit is teacher of heavenly doctrine. | 69.b and 72.a |
+| What the Holy Spirit is like. | 70 |
+| To whom the Holy Spirit is given, and for what purpose. | 69.b, 70, 71 and 72 |
+| For what purpose the Holy Spirit appeared in a dove and in fire. | 73.a |
+| Where the Holy Spirit is, there also are Father and Son. | 69.b, 71.a and 72.a |
+| Three living spirits were created by God. | 88.a |
+| The Stoics' opinion concerning providence. | 119.a |
+| Great elevation ought to have great caution. | 186.b |
+| Every substance which is not God is a creature, and that which is not a creature is God. | 2.a |
+| All desire to be successors; few to be imitators. | 192.a |
+| Pride is the beginning of sin. | 124.a |
+| Pride is the beginning of an evil will. | In the same place |
+| Supernatural things are to be apprehended by faith alone. | 246.a |
+| The Creed was composed by the twelve apostles. | 206.b |
+
+## T
+
+| Entry | Source folio |
+|---|---|
+| Why the earth moved while Christ hung upon the cross. | 64.a [reading uncertain] |
+| How faithful the earth is. | 78.a [reading uncertain] |
+| There is no comparison of earthly things with God. | 164.a [reading uncertain] |
+| Why the New Testament's mercy is more abundant. | 144.a |
+| The distinction between the Old and New Testaments. | 39.b [reading uncertain] |
+| In the Old Testament was the blood of sheep; in the New, the Lord's blood. | 249.a |
+| Why treasure is not to be stored up in this life. | 96.b and 101.a |
+| How long we must fear. | 144.a [reading uncertain] |
+| The passage through the Red Sea was a figure of Baptism. | 215.a |
+| The fruit of tribulations. | 144.a [reading uncertain] |
+| In the Trinity there are equal eternity, greatness and power. | 16.b |
+| In the Trinity there are one nature and three persons. | 12.a |
+| In the Trinity there is no division or separation. | 21.b and 22.b |
+| In the Trinity the persons are distinguished, not the deity separated. | 13.a |
+| We confess the Trinity in unity, and unity in Trinity. | 12.a |
+| An indication of the Trinity is expressed even in creatures: in fire, sun, tree, water, etc.; likewise in the arts. | 18.b, 19.a, 22.a; 19.b |
+| A pious confession of the Trinity and unity. | 17.a |
+| A true confession of the Trinity in one substance. | 21.a |
+| The poverty of human speech in the mystery of the Trinity. | 11.b |
+| The mystery of the Trinity is to be embraced, not investigated by reason. | 11.b |
+| If we wish to know the mystery of the Trinity, let us first learn to know ourselves. | 11.a |
+| The mystery of the Trinity is grasped by faith, not by the mind. | 11.b |
+| The mystery of the Trinity is more to be believed than explained. | In the same place |
+| The mystery of the Trinity was not altogether unknown even to philosophers and Gentiles. | 23.b |
+| A pious explanation of the Trinity. | 12.a [reading uncertain] |
+| The number of the persons of the Trinity neither merges into confusion nor is reduced to singularity. | 22.b |
+| One deity of the Trinity, and three properties of persons. | 18.b [reading uncertain] |
+
+[^subject-index-pt4]
+
+| Entry | Source folio |
+|---|---|
+| When one person of the Trinity is named, the others are also understood. | 15.a |
+| Scripture proves a threefold number of persons in one substance. | 12.b, 17.a |
+
+## V
+
+| Entry | Source folio |
+|---|---|
+| All things in this life are vain, fleeting and perishable. | 98 and 99 |
+| Vessels of mercy and vessels of wrath. | 241.a |
+| How willing is present in us. | 110.a |
+| When forgiveness of sins is given, license to sin again is not given. | 241.b |
+| Let the hearer of God's Word be like ruminating animals. | 167.b |
+| Who is the best reader of God's Word. | 166.b |
+| The operations of God's Word. | 170.a |
+| One must speak of God in the words of God. | 162.b and 166.b |
+| Resting upon God's Word, let us indulge nothing from our own choice. | 162 |
+| One must not depart from God's Word. | 162 |
+| Nothing is to be added to or taken away from God's Word. | 163.a |
+| One must rest in God's Word. | 168.a |
+| To hear God's Word willingly is a sign of the soul's health. | 167.a |
+| How God's Word is to be interpreted. | 166.b |
+| One must turn to God's Word in every question. | 162.b |
+| God's Word ought to be received simply, not called into question. | 188.b |
+| No word after the word of Moses, the prophets, Christ and the apostles. | 165.a |
+| What a word spoken against the Holy Spirit is. | 230.b and 231.a |
+| Every creature is ignorant of how the Word became flesh. | 27.a |
+| The spoken word strikes the ears, but the Spirit teaches within. | 72.b |
+| When truth wavers, one must turn to God's Word. | [No reference printed] |
+| The narration of truth ought to be brief and pure. | 189.b |
+| How great the force of truth is. | 179.b |
+| The most certain testimony of truth is taken from the apostolic writings. | 168.a |
+| What was handed down earlier is true; what came later is false. | In the same place |
+| Christ's power is perfected in infirmity. | 245.a |
+| Virtue holds the middle among vices. | 155.a |
+| Virtue without the worship of the true God is sin. | 102.b |
+| Why life assumed death. | 40.b |
+| This vain life is to be despised, and one must hasten to the other, true life, etc. | 98.a |
+| This life is a shadow of life. | 98.b |
+| Life begins and ends with weeping. | 110.b |
+| How vain, perishable and fleeting all things of this life are. | 98, 99 |
+| Why God made this life short. | 100.b |
+| One who believes that vices are dead rather than suppressed errs greatly. | 144.b |
+| Vice is inborn in men. | 229.b |
+| Why vengeance for sin is delayed. | 157.b |
+| The greatness of vengeance is to be known from the greatness of God's forbearance. | 5.b |
+| Christ is compared to Ulysses. | 62.a [reading uncertain] |
+| One deity is adored in the Trinity. | 13.b |
+| A pious confession of unity and Trinity. | 17.a |
+| One Father, one Son, one Holy Spirit. | 13.b |
+| The wonderful nature of flying creatures and bees. | 79.b |
+| What the animal will is. | 103.a |
+| What good and evil will are. | 103.b |
+| God's will precedes in every holy work. | 103.b |
+| Man's will is prior toward evil, but God's toward good. | 106.b |
+| The will is not free except in evil things. | 105 and 106 |
+| Our will has only as much power as God wishes it to have. | 107.b |
+| A completed will to do something is reckoned as the deed done. | 220.a |
+| What the sensual will is. | 103.a |
+| The will is a slave of sin. | 105.a |
+| The will of God's Spirit directs the wills of others. | 107.a |
+| The threefold will in man. | 103.a |
+| No one has a just will before grace. | 105.a |
+| The necessity of having sin followed the corrupted will. | 106.b |
+| God is creator of good wills and orderer of evil wills. | 107.b |
+| God is not author but orderer of evil wills. | 116.a |
+| From Christ's wounds we can draw what we lack. | 247.a |
+| How greatly meditation on Christ's wounds benefits. | 246.b |
+
+## X
+
+| Entry | Source folio |
+|---|---|
+| Why hospices were built. | 197.a |
+
+## Y
+
+| Entry | Source folio |
+|---|---|
+| Man's life is like the letter Y. | 98.a |
+
+## Z
+
+| Entry | Source folio |
+|---|---|
+| Zechariah, killed in the temple, furnishes an example of faith. | 203.a |
+| Zeno's opinion concerning providence. | 119.a |
+
+**END.**[^subject-index-pt5]
+
+<!-- RESUME: Translation reaches final FINIS. PT6 inspected: blank apart from show-through. Complete outstanding source/citation audits and proof validation; no next body passage. -->
 
 
 
@@ -24210,3 +26137,49 @@ For it is known to God the Judge alone with what mind each person approaches. Th
 [^xxiv-q9-augjudge]: PA257-IA1. No separate margin printed. Final suscepti rendered person received; compressed judicial phrasing remains for further collation. Tapered compositor layout rendered as prose.
 
 [^xxiv-end]: PA257-IA1. Printed Greek TELOS translated END. This closes the main loci text; following indexes and supplementary matter still require inventory and translation.
+
+[^index-loci-start]: PA259–PA261. Entire original index of loci and questions retained separately from the generated English contents. Folio references point to the Latin source, not English pagination. PA258 and PA258-IA1 visually rechecked: blank except show-through. Blue underlining and numbers in scans are witness annotations, not new translated prose.
+
+[^index-loci-ii7]: PA259. Printed et confundendum retained literally as and what is to be confounded; the expected negative is not silently supplied. Compare the full locus question when collating.
+
+[^index-loci-vfolio]: PA259. Folio numeral provisionally read63 beneath blue annotation; verify against body start during index audit.
+
+[^index-loci-vii1]: PA259-IA1. Acts reference appears17; compare Acts17:27. Reference retained as an index citation.
+
+[^index-loci-xxi-join]: PA260-IA1–PA261. Full entry joined across pages. Number2 supplied from the question sequence where marginal marking is unclear; no entry omitted.
+
+[^subject-index-start]: PA261 lower portion and PA261-IA1, compared also with duplicate capture PA262-IA1. Latin alphabetical order retained in English; source folio references are not English page numbers. Both columns and all repeated entries retained. Blue marks obscure several reference numerals: readings for apostolic authority/doctrine, flying creatures, Noah's ark, and the second folio in the departed-souls entry remain provisional pending body concordance; this index is not yet reference-verified. PA261-IA1 and PA262-IA1 are visually duplicate captures of the same Affections–Ark page, with the same Arcana catchword; translated once. PA262 opens Arcana and ends Christi, so resumes next.
+
+[^subject-index-pa262]: PA262. All entries retained, including contrary headings about Baptism outside the Church. Carnis infirmitas triplici reference is not legible and explicitly flagged. Some blue-obscured folio numerals remain provisional. Correct index sequence is PA262 (ends Christi) → PA263-IA1 (Christi through Cicero; ends Claves) → PA263 (Claves through Creatures). PA262-IA1 duplicates earlier A-page, not a missing Christ-page.
+
+[^subject-index-pa263-ia1]: PA263-IA1 read before PA263 by Christi/Claves catchwords. All entries retained; sack of mercy translates source saccus, not silently altered. Several small reference numerals, including Christ in heaven/on earth, descent/ascent and Christ alone as teacher, remain provisional for body concordance. No external historical claims in the index independently authenticated.
+
+[^subject-index-pa263]: PA263 compared with cleaner duplicate PA264: original printed references restored where blue annotations had obscured them (including 136.a,162.b,252.a,256.b,253.b,25.a/26.a,75.b). The references are preserved even when apparently erroneous; blue additions are not silently substituted. PA264 repeats this entire page and is not translated twice. All entries translated in printed order, with both sides of baptism/communion claims retained. Comparison references are source folios. A few blue-obscured numerals remain provisional; no source-reference completeness claim. Saving conversion duplici ratione rendered twofold manner. Page follows PA263-IA1 by Claves catchword.
+
+[^subject-index-pa264-ia1]: PA264 is a duplicate of PA263; cleaner PA264 allowed restoration of several original printed folios in T299. PA264-IA1 continues Creaturis–Deus, translated in full. The God-containing-all clause and some blue-obscured numerals are explicitly provisional; compare base image and body passages before final index validation. Catchword Dei retained in ledger, not as an extra entry.
+
+[^subject-index-pa265]: PA265. All entries retained. Deus non donat peccata sed differt renders donat in its remission sense; the implicit object of defers is supplied in brackets and needs closer collation; no silent doctrinal correction. Several blue-obscured reference numerals remain provisional. Repeated Church entries remain separate, and source grammatical plural preserved in Who the Church are.
+
+[^subject-index-pa265-ia1]: PA265-IA1 compared with cleaner duplicate PA266-IA1; original printed references restored where obscured, including151.b,192.b,187.b,199.b,9.b,200.b,141.b,111.b,202.a and67.a. These are retained even if erroneous; later blue annotations are not substituted. PA266 duplicates PA265; PA266-IA1 duplicates PA265-IA1. All entries retained through opening F. Blue ink obscures several final F references and episcopal references: explicitly marked provisional rather than guessed with certainty. Source question concerning paid ordination retained as a question. Original references need a final concordance pass.
+
+[^subject-index-pa267]: PA267. All entries retained in source order. Printed references preserved, including apparent anomalous227.a for perfect boasting; not silently harmonized. PA266 and PA266-IA1 confirmed duplicate captures of PA265 and PA265-IA1. Historical Hermes, Felix and Hippocrates claims remain source index claims, not independently authenticated.
+
+[^subject-index-pa267-ia1]: PA267-IA1. Both columns translated; all short and repeated entries retained. Blue-obscured references in the final I entries and several H entries are explicitly provisional. Source references are not harmonized to modern pagination. The living according to oneself/devil comparison retained without softening.
+
+[^subject-index-pa268]: PA268. Both columns and all apparently conflicting free-choice entries retained. Printed reference127.b for Christ fulfilling Law retained without silent correction. Canon-law and Josephus historical assertions remain source claims. Blue-obscured numerals need final source-reference audit.
+
+[^subject-index-pa268-ia1]: PA268-IA1. All entries preserved, including printed290.b and99.a, which appear anomalous but are not silently corrected. Blue-obscured references explicitly provisional where unresolved. Death/Son-of-God and Moses-glorified wording retained closely; modern doctrinal paraphrase not substituted. Next catchword Nativitas.
+
+[^subject-index-pa269]: PA269. Complete two-column index translation with all repeated entries. Folio16.a beside154.a for slight-sin correction remains uncertain and is flagged. Small sins/great negligence follows the printed compressed entry. Sin lacking/reigning distinction retained. References still require final concordance.
+
+[^subject-index-pa269-ia1]: PA269-IA1. All entries retained, including distinctions between original/personal sin and sin/remitted/reigning. Reference numerals obscured by blue ink explicitly provisional where uncertain. Pelican and Platonic historical items retained as source claims. Next catchword Plato leads to PT1, to be verified.
+
+[^subject-index-pt1]: PT1. All entries retained, including repeated penitence and predestination headings. Literal unsealing metaphor in repentance/repetition preserved. Source historical Plotinus and poetic claims not independently authenticated. Reference readings still require final concordance.
+
+[^subject-index-pt2]: PT2. Full entries retained; foreknowledge/will-power line has no visible reference and is explicitly marked. Printed Iudae et Iudaeis is rendered Judas and the Jews; Iudae is the dative of Iudas in this construction. A few blue-obscured references remain provisional. Sacramental and priestly assertions are the index text, not editorial conclusions.
+
+[^subject-index-pt3]: PT3. Complete entries retained. The enlarged PT3 scan reads Sanctorum spes una in infirmitatibus: the saints’ one hope in infirmities. The initial draft’s misreading vana has been corrected. Scripture ubertas rendered richness. Historical scholastic-theology dating and all source references remain to be checked selectively; index translation is not citation authentication.
+
+[^subject-index-pt4]: PT4. Full entries translated; several T references obscured by annotations explicitly provisional. Spirit substantialiter retained as substantially, not silently interpreted. Source claim that twelve apostles composed Creed retained as historical index claim, unverified. All examples in Trinity/creatures entry preserved.
+
+[^subject-index-pt5]: PT5. Entire closing index page through FINIS translated, including all letter headings and short/repeated entries. Truth-wavering entry has no printed reference; marked explicitly. Latin V includes English U/W entries in source order. Ulysses numeral provisional. Translation coverage now reaches end of supplied textual witness, but physical completeness, unresolved readings/citations and final documents remain under review.

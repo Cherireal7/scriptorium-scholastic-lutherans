@@ -50,7 +50,7 @@ with tempfile.TemporaryDirectory(prefix='musculus-preview-') as work:
         source=build/('house-proof.'+ext)
         (review/(stem+'.'+ext)).write_bytes(source.read_bytes())
     record={'manuscript_sha256':hashlib.sha256(master.read_bytes()).hexdigest(),
-            'proof_status':'INCOMPLETE working preview through PA153-IA1; unresolved readings disclosed',
+            'proof_status':'Complete-volume draft through final FINIS; verification unfinished; unresolved readings disclosed',
             'layout':'Royal; Palatino 11; IM FELL English titles; mirrored margins; recto sections; live running heads; expanded TOC',
             'pdf_pages':len(text.split('\f'))-1,
             'outputs':{ext:hashlib.sha256((review/(stem+'.'+ext)).read_bytes()).hexdigest() for ext in ['pdf','docx']}}

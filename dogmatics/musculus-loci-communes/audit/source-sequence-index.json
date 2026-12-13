@@ -1,0 +1,32 @@
+{
+  "ordered_subject_index_images": [
+    "PA261",
+    "PA261-IA1",
+    "PA262",
+    "PA263-IA1",
+    "PA263",
+    "PA264-IA1",
+    "PA265",
+    "PA265-IA1",
+    "PA267",
+    "PA267-IA1",
+    "PA268",
+    "PA268-IA1",
+    "PA269",
+    "PA269-IA1",
+    "PT1",
+    "PT2",
+    "PT3",
+    "PT4",
+    "PT5"
+  ],
+  "duplicates": {
+    "PA262-IA1": "PA261-IA1",
+    "PA264": "PA263",
+    "PA266": "PA265",
+    "PA266-IA1": "PA265-IA1"
+  },
+  "blank_final_image": "PT6",
+  "method": "Visual comparison and catchwords; cleaner duplicate captures used to recover references obscured by blue ink. Original loci/question index PA259\u2013PA261 upper precedes subject index.",
+  "reference_concordance_complete": false
+}

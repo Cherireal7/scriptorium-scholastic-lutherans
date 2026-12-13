@@ -1,7 +1,7 @@
 {
-  "master_sha256": "fcf7ce9cd68a51c5310063d4c58da5c9e8d5e397b1ef64b6db706004e1cb8e89",
-  "word_count_including_notes_and_anchors": 406373,
-  "footnote_definitions": 2577,
+  "master_sha256": "c9ae6f7d29626072b6f4ebc82c9b6240a0ebe2daf7fa45ccbb00ed1d6c2e1b8a",
+  "word_count_including_notes_and_anchors": 430153,
+  "footnote_definitions": 2600,
   "duplicate_definitions": [],
   "undefined_notes": [],
   "unused_notes": [],
@@ -12,8 +12,9 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "PA258, post-text matter and indexes. XXIV QIX complete6/5; main loci text reaches printed END."
+    "Translation reaches final FINIS. PT6 inspected: blank apart from show-through. Complete outstanding source/citation audits and proof validation; no next body passage."
   ],
+  "draft_translation_reaches_final_finis": true,
   "translation_complete": false,
   "physical_scan_completeness_verified": false,
   "whole_volume_ocr_comparison_complete": false,

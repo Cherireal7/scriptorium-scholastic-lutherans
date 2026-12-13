@@ -1,17 +1,17 @@
 # Andreas Musculus — 1563 Loci communes theologici, Volume I
 
-## Current checkpoint — 2026-12-12
+## Current checkpoint — 2026-12-13
 
-**INCOMPLETE translation. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
+**Complete-volume draft through final FINIS; verification unfinished. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
 
 - Author: **Andreas Musculus**, established by existing project records and visually rechecked title PP1 (*per Andream Musculum D.*). Not Wolfgang Musculus.
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **f6f49c1**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **13b2826**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all twenty-four main loci reach the printed END at PA257-IA1 (T294). Both original indexes remain to translate. XVI QIIII count discrepancy and other whole-source audit items remain open.
-- **Exact next untranslated point: PA258, post-text matter and indexes.**
+- Latest translation: all twenty-four main loci and both original indexes drafted through final FINIS at PT5 (T313/P383); PT6 inspected and blank apart from show-through. XVI QIIII count discrepancy and other whole-source audit items remain open.
+- **Exact next untranslated point: Translation reaches final FINIS. PT6 inspected: blank. Complete outstanding source/citation audits and proof validation; no next body passage.**
 
 ## Source acquisition and limitations
 
@@ -24,7 +24,7 @@ Important visual findings requiring repair/mapping before a complete source clai
 - PA70-IA1/PA71: Basil Homily on Faith has a textual discontinuity (*Et quem-* with catchword *admodum*, then *nibus de seipso*). Base and enlarged images agree. Translation marks the gap; compare another witness to distinguish printing omission from image/sequence defect.
 
 - PA117–PA119 sequence resolved by enlarged scan comparison: PA118-IA1 duplicates PA117-IA1, and PA118-IA2 duplicates PA118. Translate PA117 → PA117-IA1 → PA118 → PA118-IA3 → PA119. Catchwords actualis / tionis / Quod confirm joins. Audit: `audit/source-sequence-PA117-119.json`. No text omitted; repeated captures translated once.
-- PA261-IA1 and PA262-IA1 visibly repeat the A-index page, although byte hashes differ. Determine proper index sequence using catchwords; a simple checksum duplicate test is insufficient.
+- PA261-IA1 and PA262-IA1 visibly repeat the A-index page, although byte hashes differ. Index sequence and further duplicates resolved; see audit/source-sequence-index.json. A simple checksum duplicate test is insufficient.
 - PA125 is printed **124**, repeating the previous recto numeral; PA124 → PA124-IA1 → PA125 → PA125-IA1 is textually continuous.
 - PA257 is printed **357**, an apparent foliation error. PA257-IA1 concludes Lord’s Supper Question IX and has ΤΕΛΟΣ. PA258 and PA258-IA1 are blank apart from show-through. PA259 begins the original index of loci/questions. PA261 contains its conclusion and begins the subject/word index. PT1 continues the P-index; PT6 is blank apart from show-through.
 - The title promises **two indexes**. Both must be translated and retained, not replaced by the English generated TOC.
@@ -964,3 +964,108 @@ Seven excerpts and four margins added from PA257 (printed357). QVII28/24; QVIII3
 ## T294 — Main loci body reaches END
 
 XXIV QuestionIX complete, six excerpts/five margins, including printed TELOS. Main loci body now translated through PA257-IA1. This does not complete the volume: following indexes/supplementary matter, outstanding source audits and final PDF/DOCX remain. Resume PA258.
+
+## T295 — Original loci/question index complete
+
+PA258 and PA258-IA1 blank sides rechecked. PA259–PA261 first index translated in full: 24 titles and 171 numbered questions, all subordinate clauses and original folio references retained. Body-through-END bulk push verified13b2826. Subject/word index remains, starting lower PA261.
+
+## T296 — Subject index A begun; duplicate mapped
+
+111 rows translated, PA261 lower and PA261-IA1. PA262-IA1 visually confirmed duplicate of PA261-IA1 (Affections–Ark, catchword Arcana). Read once, then PA262 Arcana–Christi. Several obscured source references remain provisional and disclosed in index note.
+
+## T297 — Subject index PA262
+
+84 entries translated. PA262. All entries retained, including contrary headings about Baptism outside the Church. Carnis infirmitas triplici reference is not legible and explicitly flagged. Some blue-obscured folio numerals remain provisional. Correct index sequence is PA262 (ends Christi) → PA263-IA1 (Christi through Cicero; ends Claves) → PA263 (Claves through Creatures). PA262-IA1 duplicates earlier A-page, not a missing Christ-page.
+Resume PA263-IA1, Christi incarnationis; then PA263 Claves (catchwords govern sequence).
+
+## T298 — Subject index PA263-IA1
+
+81 entries translated. PA263-IA1 read before PA263 by Christi/Claves catchwords. All entries retained; sack of mercy translates source saccus, not silently altered. Several small reference numerals, including Christ in heaven/on earth, descent/ascent and Christ alone as teacher, remain provisional for body concordance. No external historical claims in the index independently authenticated.
+Resume PA263, Claves quomodo ministris datae.
+
+## T299 — Subject index PA263
+
+79 entries translated. PA263. All entries translated in printed order, with both sides of baptism/communion claims retained. Comparison references are source folios. A few blue-obscured numerals remain provisional; no source-reference completeness claim. Saving conversion duplici ratione rendered twofold manner. Page follows PA263-IA1 by Claves catchword.
+Resume PA264, in Creaturis (confirm next image catchword).
+
+## T300 — Subject index PA264-IA1
+
+86 entries translated. PA264 is a duplicate of PA263; cleaner PA264 allowed restoration of several original printed folios in T299. PA264-IA1 continues Creaturis–Deus, translated in full. The God-containing-all clause and some blue-obscured numerals are explicitly provisional; compare base image and body passages before final index validation. Catchword Dei retained in ledger, not as an extra entry.
+Resume PA265, Dei/Deus continuation; verify catchword.
+
+## T301 — Subject index PA265
+
+87 entries translated. PA265. All entries retained. Deus non donat peccata sed differt is provisionally literal and needs closer collation; no silent doctrinal correction. Several blue-obscured reference numerals remain provisional. Repeated Church entries remain separate, and source grammatical plural preserved in Who the Church are.
+Resume PA265-IA1, ex Ecclesia continuation.
+
+## T302 — Subject index PA265-IA1
+
+89 entries translated. PA265-IA1. All entries retained through opening F. Blue ink obscures several final F references and episcopal references: explicitly marked provisional rather than guessed with certainty. Source question concerning paid ordination retained as a question. Original references need a final concordance pass.
+Resume PA267, Fidei continuation; PA266 and PA266-IA1 are duplicates.
+
+## Additional index sequence audit
+
+PA264 duplicates PA263; PA266 duplicates PA265; PA266-IA1 duplicates PA265-IA1. Cleaner duplicates allowed restoration of original printed folio references, distinct from blue corrections. Resume PA267 Fidei. Working1195-page proof built before these reference corrections; refresh before delivery.
+
+## T303 — Subject index PA267
+
+86 entries translated. PA267. All entries retained in source order. Printed references preserved, including apparent anomalous227.a for perfect boasting; not silently harmonized. PA266 and PA266-IA1 confirmed duplicate captures of PA265 and PA265-IA1. Historical Hermes, Felix and Hippocrates claims remain source index claims, not independently authenticated.
+Resume PA267-IA1, Homo continuation.
+
+## T304 — Subject index PA267-IA1
+
+80 entries translated. PA267-IA1. Both columns translated; all short and repeated entries retained. Blue-obscured references in the final I entries and several H entries are explicitly provisional. Source references are not harmonized to modern pagination. The living according to oneself/devil comparison retained without softening.
+Resume PA268, Impoenitentes continuation.
+
+## T305 — Subject index PA268
+
+91 entries translated. PA268. Both columns and all apparently conflicting free-choice entries retained. Printed reference127.b for Christ fulfilling Law retained without silent correction. Canon-law and Josephus historical assertions remain source claims. Blue-obscured numerals need final source-reference audit.
+Resume PA268-IA1, Liberum arbitrium non tollitur praescientia Dei.
+
+## T306 — Subject index PA268-IA1
+
+81 entries translated. PA268-IA1. All entries preserved, including printed290.b and99.a, which appear anomalous but are not silently corrected. Blue-obscured references explicitly provisional where unresolved. Death/Son-of-God and Moses-glorified wording retained closely; modern doctrinal paraphrase not substituted. Next catchword Nativitas.
+Resume PA269, Nativitas continuation.
+
+## T307 — Subject index PA269
+
+79 entries translated. PA269. Complete two-column index translation with all repeated entries. Folio16.a beside154.a for slight-sin correction remains uncertain and is flagged. Small sins/great negligence follows the printed compressed entry. Sin lacking/reigning distinction retained. References still require final concordance.
+Resume PA269-IA1, Peccator continuation.
+
+## T308 — Subject index PA269-IA1
+
+76 entries translated. PA269-IA1. All entries retained, including distinctions between original/personal sin and sin/remitted/reigning. Reference numerals obscured by blue ink explicitly provisional where uncertain. Pelican and Platonic historical items retained as source claims. Next catchword Plato leads to PT1, to be verified.
+Resume PT1, Plato continuation.
+
+## T309 — Subject index PT1
+
+77 entries translated. PT1. All entries retained, including repeated penitence and predestination headings. Literal unsealing metaphor in repentance/repetition preserved. Source historical Plotinus and poetic claims not independently authenticated. Reference readings still require final concordance.
+Resume PT2, Praescientia continuation.
+
+## T310 — Subject index PT2
+
+71 entries translated. PT2. Full entries retained; foreknowledge/will-power line has no visible reference and is explicitly marked. Judah/Jews wording reflects printed Iudae et Iudaeis, not silently replaced by Judas. A few blue-obscured references remain provisional. Sacramental and priestly assertions are the index text, not editorial conclusions.
+Resume PT3, Salutis continuation.
+
+## T311 — Subject index PT3
+
+81 entries translated. PT3. Complete entries retained. Printed saints hope vain in infirmities is translated literally and flagged for body collation rather than silently altered. Scripture ubertas rendered richness. Historical scholastic-theology dating and all source references remain to be checked selectively; index translation is not citation authentication.
+Resume PT4, Sensus continuation.
+
+## T312 — Subject index PT4
+
+78 entries translated. PT4. Full entries translated; several T references obscured by annotations explicitly provisional. Spirit substantialiter retained as substantially, not silently interpreted. Source claim that twelve apostles composed Creed retained as historical index claim, unverified. All examples in Trinity/creatures entry preserved.
+Resume PT5, Trinitatis continuation.
+
+## T313 — Subject index PT5
+
+66 entries translated. PT5. Entire closing index page through FINIS translated, including all letter headings and short/repeated entries. Truth-wavering entry has no printed reference; marked explicitly. Latin V includes English U/W entries in source order. Ulysses numeral provisional. Translation coverage now reaches end of supplied textual witness, but physical completeness, unresolved readings/citations and final documents remain under review.
+Resume Translation reaches final FINIS. PT6 inspected: blank. Complete outstanding source/citation audits and proof validation; no next body passage.
+
+## Post-draft corrections — 13 December 2026
+
+Corrected index death-of-Christ syntax, Iudae (Judas, dative), and visually rechecked PT3 spes una (one hope, not vain hope). Earlier tranche logs record initial draft readings and are superseded by these corrections. Whole-volume verification remains open.
+
+## Complete-volume working proof — 13 December 2026
+
+Rebuilt WORK-IN-PROGRESS PDF and DOCX through T313 and post-draft corrections: 1,243 PDF pages; manuscript SHA256 c9ae6f7d29626072b6f4ebc82c9b6240a0ebe2daf7fa45ccbb00ed1d6c2e1b8a. Mechanical validation: 2,600 notes, no duplicate, undefined or unused note IDs; 22 epigram and 120 body verse lines. Both original indexes included. This is not a finished edition; source gaps, count reconciliation, reference concordance and final visual proofing remain open.

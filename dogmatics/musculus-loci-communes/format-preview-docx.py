@@ -72,15 +72,15 @@ def main(path):
            para('Volume I · Georg Baumann, Erfurt, 1563',size=22),
            para('The Scholastic Lutherans',size=24,before=500),
            para('WORK IN PROGRESS · INCOMPLETE',size=24,before=500),
-           para('Preview through source PA153-IA1 · 11 December 2026',size=20),pagebreak(),
+           para('Complete-volume draft · Verification in progress · 13 December 2026',size=20),pagebreak(),
            para('Copyright © 2026 The Scholastic Lutherans translation team',size=19,before=1000,italic=True),
            para('Translated from the 1563 Latin edition, BSB witness BNBBAAAAcAAJ. Translation prepared with Astra.',size=19,italic=True),
            para('CC BY-NC-SA 4.0. The sixteenth-century source is in the public domain.',size=19,italic=True),boundary(front=True)]
     body.extend(front)
     body.append(para('About This Working Preview',style='Heading1'))
-    body.append(para('This is an incomplete working translation, not the finished volume. It includes the translated preliminary matter, Loci I–XIV, and Locus XV through the current stopping point within Question VIII. It ends at source-image identifier PA153-IA1. The remaining text and original indexes have not yet been translated.'))
+    body.append(para('This is a complete-volume draft, not a finished critical or reading edition. It contains the preliminary matter, all twenty-four main loci through their printed END, and both original indexes through the final FINIS. Source completeness, unresolved readings, historical citations and final typography remain under review. Disclosed gaps and uncertainties must not be taken as verified text.'))
     body.append(para('The translation preserves repetitions, quotations, marginal notes and numbered arguments. Editorial footnotes disclose uncertain readings and historical citations. An earlier source discontinuity in the Basil passage at PA70-IA1/PA71 remains unresolved. Whole-volume source comparison and final publication verification are not complete.'))
-    body.append(para('Coverage is 316 of 554 downloaded source-image identifiers, approximately 57 percent. This is a source-sequence measure, not a count of unique physical leaves or English printed pages. This preview contains all currently translated text and notes.'))
+    body.append(para('The original index retains its source folio references; these do not refer to English pagination. Some source numerals obscured by annotations remain provisional. Duplicate captures and out-of-order index images are tracked in the progress ledger. This preview is not a claim of completed physical-source or citation verification.'))
     body.append(boundary(start=1))
     body.append(para('Table of Contents',style='TOCHeading'))
     toc=para();field(toc,'TOC \\o "1-1" \\h \\z', 'Update this field in Word or LibreOffice to display page numbers.');body.append(toc)
@@ -133,8 +133,11 @@ def main(path):
         if not rows: continue
         labels=[''.join(t.text or '' for t in cell.iter(w('t')))
                 for cell in rows[0].findall(w('tc'))]
-        if labels!=['Disputation','Subject','Original page']: continue
-        widths=[1600,4000,1255]
+        if labels==['Entry','Source folio']:
+            widths=[5200,1655]
+        elif labels==['Disputation','Subject','Original page']:
+            widths=[1600,4000,1255]
+        else: continue
         tp=table.find(w('tblPr'))
         if tp is None: tp=add(table,'tblPr')
         prop(tp,'tblW',w=sum(widths),type='dxa')

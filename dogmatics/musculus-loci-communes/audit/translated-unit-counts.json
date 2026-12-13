@@ -1620,6 +1620,103 @@
       "actual_extracts": 6,
       "expected_marginal_notes": 5,
       "actual_marginal_notes": 5
+    },
+    {
+      "unit": "Original-loci-index",
+      "expected_titles": 24,
+      "actual_titles": 24,
+      "actual_numbered_questions": 171,
+      "status": "complete; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-A-opening",
+      "actual_rows": 111,
+      "status": "translated; folio reference collation pending"
+    },
+    {
+      "unit": "Subject-index-PA262",
+      "actual_rows": 84,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA263-IA1",
+      "actual_rows": 81,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA263",
+      "actual_rows": 79,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA264-IA1",
+      "actual_rows": 86,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA265",
+      "actual_rows": 87,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA265-IA1",
+      "actual_rows": 89,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA267",
+      "actual_rows": 86,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA267-IA1",
+      "actual_rows": 80,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA268",
+      "actual_rows": 91,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA268-IA1",
+      "actual_rows": 81,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA269",
+      "actual_rows": 79,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PA269-IA1",
+      "actual_rows": 76,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PT1",
+      "actual_rows": 77,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PT2",
+      "actual_rows": 71,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PT3",
+      "actual_rows": 81,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PT4",
+      "actual_rows": 78,
+      "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "Subject-index-PT5",
+      "actual_rows": 66,
+      "status": "translated; source-reference audit pending"
     }
   ]
 }
