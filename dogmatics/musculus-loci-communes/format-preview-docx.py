@@ -172,6 +172,14 @@ def main(path):
                     prop(pp,'jc',val='left')
                     prop(pp,'ind',left=0,right=0,firstLine=0,hanging=0)
 
+    # Keep the closing Z table with FINIS, so END is not stranded alone.
+    tables=list(body.iter(w('tbl')))
+    if tables:
+        for p in tables[-1].iter(w('p')):
+            pp=p.find(w('pPr'))
+            if pp is None: pp=add(p,'pPr')
+            prop(pp,'keepNext')
+
     styles=E.fromstring(data['word/styles.xml'])
     default=styles.find('./'+w('docDefaults')+'/'+w('rPrDefault')+'/'+w('rPr'))
     prop(default,'rFonts',ascii='Palatino',hAnsi='Palatino',eastAsia='Palatino',cs='Palatino')

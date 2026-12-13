@@ -1,5 +1,5 @@
 {
-  "manuscript_sha256": "32891017ad8cbf51045d58e9cff59005b55e9bff847c09c470b30b26a934bce4",
+  "manuscript_sha256": "0bbafa0f2be2abedfa2e0f9a2683163d8471ecc770989ac8aaf8dba9ba47cc33",
   "build_matches_manuscript": true,
   "source_paragraphs": 12627,
   "all_source_paragraphs_preserved_in_order": true,
@@ -9,6 +9,10 @@
   "all_notes_preserved_at_corresponding_references": true,
   "pdf_pages": 1244,
   "major_sections": 31,
+  "pdf_long_paragraphs_checked": 9357,
+  "pdf_missing_normalized_paragraphs": [],
+  "pdf_note_text_occurrences_checked": 2614,
+  "pdf_missing_normalized_notes": [],
   "all_major_sections_recto": true,
   "toc_page_numbers_match_bookmarks": true,
   "toc_link_destinations_match_bookmarks": true,

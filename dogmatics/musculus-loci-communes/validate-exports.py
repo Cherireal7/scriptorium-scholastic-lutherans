@@ -3,7 +3,7 @@
 Requires PyMuPDF. Run after build-preview.py with the same manuscript.
 """
 from pathlib import Path
-import collections, hashlib, json, re, zipfile
+import collections, hashlib, json, re, zipfile, unicodedata
 import xml.etree.ElementTree as E
 import pymupdf
 ROOT=Path(__file__).resolve().parent
@@ -48,6 +48,27 @@ for i,page in enumerate(pdf):
                     outside.append({'page':i+1,'text':span['text'],'bbox':span['bbox']})
                 if '\ufffd' in span['text']: replacement.append(i+1)
 unembedded=[name for xref,name in fonts.items() if not pdf.extract_font(xref)[3]]
+# Compare normalized textual content in the PDF itself, independently of DOCX.
+# Superscript note markers and running furniture are excluded by house sizes.
+# Split table rows require removing repeated column headings at page boundaries.
+def normalized(text):
+    return ''.join(c for c in unicodedata.normalize('NFKC',text).lower() if c.isalnum())
+body_parts=[];note_parts=[];index_parts=[]
+index_start=next(x[2] for x in major if x[1]=='Original Subject Index')
+for page_number,page in enumerate(pdf,1):
+    for block in page.get_text('dict')['blocks']:
+        for line in block.get('lines',[]):
+            for span in line['spans']:
+                if span['size']>=10.5:
+                    body_parts.append(span['text'])
+                    if page_number>=index_start and span['bbox'][0]<300 and span['text'] not in ['Entry','Source folio']:
+                        index_parts.append(span['text'])
+                if 9.4<span['size']<9.6:note_parts.append(span['text'])
+body_text=normalized(' '.join(body_parts));index_text=normalized(' '.join(index_parts))
+note_text=normalized(' '.join(note_parts))
+long_paragraphs=[text for text in src if len(text.strip())>=30]
+pdf_missing_paragraphs=[text for text in long_paragraphs if normalized(text) not in body_text and normalized(text) not in index_text]
+pdf_missing_notes=[note_id for note_id in sr if normalized(''.join(a[note_id])) not in note_text]
 manifest=json.loads((B/'proof-manifest.json').read_text())
 record={
  'manuscript_sha256':digest(ROOT/'review/musculus-loci-vol-i-1563.md'),
@@ -56,6 +77,8 @@ record={
  'missing_paragraphs':missing,'source_note_occurrences':len(sr),'export_note_occurrences':len(fr),
  'all_notes_preserved_at_corresponding_references':notes_equal,
  'pdf_pages':len(pdf),'major_sections':len(major),
+ 'pdf_long_paragraphs_checked':len(long_paragraphs),'pdf_missing_normalized_paragraphs':pdf_missing_paragraphs,
+ 'pdf_note_text_occurrences_checked':len(sr),'pdf_missing_normalized_notes':pdf_missing_notes,
  'all_major_sections_recto':all(x[2]%2==1 for x in major),
  'toc_page_numbers_match_bookmarks':toc_numbers==expected,
  'toc_link_destinations_match_bookmarks':[l['page']+1 for l in toc_links]==[x[2] for x in major],
@@ -67,3 +90,5 @@ print(json.dumps(record,indent=2,ensure_ascii=False))
 assert not missing and notes_equal and record['build_matches_manuscript']
 assert record['all_major_sections_recto'] and record['toc_page_numbers_match_bookmarks'] and record['toc_link_destinations_match_bookmarks']
 assert not trim and not unembedded and not outside and not replacement
+
+assert not pdf_missing_paragraphs and not pdf_missing_notes

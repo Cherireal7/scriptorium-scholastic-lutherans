@@ -235,13 +235,13 @@ V. God takes care of human affairs; he sustains, nourishes, and preserves all th
 
 ## I. God
 
-**Exodus 3.** “They shall say to me, What is his name? what shall I say unto them? And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you.”[^i-exodus]
+**Exodus 3.** “If they say to me, What is his name? what shall I say unto them? The Lord said unto Moses, I AM THAT I AM. He said: Thus shalt thou say unto the children of Israel, He who is hath sent me unto you.”[^i-exodus]
 
-**Isaiah 41.** “I the LORD, the first, and with the last; I am he.”
+**Isaiah 41.** “I am the Lord, the first and the last.”
 
 **Isaiah 42.** “I am the LORD: that is my name: and my glory will I not give to another.”
 
-**Isaiah 43.** “Ye are my witnesses, saith the LORD, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me. I, even I, am the LORD; and beside me there is no saviour. I have declared, and have saved, and I have shewed, when there was no strange god among you.”
+**Isaiah 43.** “Truly ye are my witnesses, saith the Lord, and my servant whom I have chosen: that ye may know and believe me, and understand that I am he: before me there was no God formed, neither shall there be after me. I, even I, am the LORD; and beside me there is no saviour. I have announced, and have saved, and have made it heard; and there was no strange god among you.”
 
 **Isaiah 44.** “I am the first, and I am the last; and beside me there is no God.”
 
@@ -249,7 +249,7 @@ V. God takes care of human affairs; he sustains, nourishes, and preserves all th
 
 **Malachi 3.** “For I am the LORD, I change not.”
 
-**Revelation 1.** “I am Alpha and Omega, the beginning and the ending, saith the Lord, which is, and which was, and which is to come, the Almighty.”[^i-catena-1]
+**Revelation 1.** “I am Alpha and Omega, the beginning and the ending, saith the Lord God, which is, and which was, and which is to come, the Almighty.”[^i-catena-1]
 
 ## Question I. What Is God?
 
@@ -305,27 +305,27 @@ For God is of a simple nature, not a conjoined and composite one, to which nothi
 
 **1 Chronicles 28.** “For the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts.”
 
-**Psalm 33.** “The LORD looketh from heaven; he beholdeth all the sons of men. From the place of his habitation he looketh upon all the inhabitants of the earth. He fashioneth their hearts alike; he considereth all their works.”
+**Psalm 33.** “The LORD looketh from heaven; he beholdeth all the sons of men. From his firm dwelling place he looketh upon all the inhabitants of the earth. For he hath fashioned their hearts alike; he considereth all their works.”
 
 **Psalm 43.** “Shall not God search this out? for he knoweth the secrets of the heart.”
 
 **Psalm 43.** “He that planted the ear, shall he not hear? he that formed the eye, shall he not see? He that chastiseth the heathen, shall not he correct? he that teacheth man knowledge”; “The LORD knoweth the thoughts of man, that they are vanity.”
 
-**Psalm 94.** “He that planted the ear, shall he not hear? he that formed the eye, shall he not see?”
+**Psalm 94.** “He that made the ear, how shall he not hear? He that fashioned the eye, how shall he not see?”
 
-**Psalm 131.** “Whither shall I go from thy spirit? or whither shall I flee from thy presence? If I ascend up into heaven, thou art there: if I make my bed in hell, behold, thou art there. If I take the wings of the morning, and dwell in the uttermost parts of the sea; even there shall thy hand lead me, and thy right hand shall hold me.”
+**Psalm 131.** “Whither shall I go from thy spirit? or whither shall I flee from thy presence? If I ascend up into heaven, thou art there: if I descend into hell, thou art present. If I take the wings of the morning, and dwell in the uttermost parts of the sea; even there shall thy hand lead me, and thy right hand shall hold me.”
 
 **Psalm 149.** See the whole psalm.[^ii-psalm-numbers]
 
-**Job 34.** “For his eyes are upon the ways of man, and he seeth all his goings. There is no darkness, nor shadow of death, where the workers of iniquity may hide themselves.”
+**Job 34.** “His eyes are upon man, and he beholdeth all their steps. There is no darkness, nor shadow of death, where the workers of iniquity may hide themselves.”
 
-**Proverbs 14.** “The eyes of the LORD are in every place, beholding the evil and the good.”
+**Proverbs 14.** “In every place the eyes of the Lord behold the good and the evil.”
 
 **Ecclesiasticus 39.** “The works of all flesh are before him, and nothing is hidden from his eyes.”
 
 **Ecclesiasticus 23.** “Surely the eyes of men are his fear; nor does he understand that the eyes of the Lord are infinitely more piercing than the sun, beholding all the ways of men and the very depth itself.”[^ii-sirach]
 
-**Isaiah 29.** “Woe unto them that seek deep to hide their counsel from the LORD, and their works are in the dark, and they say, Who seeth us? and who knoweth us?”
+**Isaiah 29.** “Woe to you who are deep of heart, that ye may hide counsel from the Lord; whose works are in darkness, and they say, Who seeth us? and who knoweth us?”
 
 <!-- source: BNBBAAAAcAAJ, PA2-IA1, opening catena -->
 
@@ -339,7 +339,7 @@ For God is of a simple nature, not a conjoined and composite one, to which nothi
 
 *Answer.*
 
-### Hilary, On the Trinity, Book [numeral unclear][^ii-hilary-number]
+### Hilary, On the Trinity, Book 2[^ii-hilary-number]
 
 *Margin: God is in himself and from himself; containing all things, he is not contained.*
 
@@ -459,15 +459,15 @@ God is in every place, universally containing all things and ordering them all, 
 
 <!-- source: BNBBAAAAcAAJ, PA4, lower portion -->
 
-**Exodus 28.** “When he crieth unto me, that I will hear; for I am gracious.”
+**Exodus 28.** “If he crieth unto me, I will hear; for I am merciful.”
 
-**Exodus 34.** “The LORD, The LORD God, merciful and gracious, long-suffering, and abundant in goodness and truth, keeping mercy for thousands, forgiving iniquity and transgression and sin.”
+**Exodus 34.** “Sovereign Lord, God merciful and clement, patient and of great compassion, and true, who keepest mercy for thousands, who takest away iniquity and crimes and sins.”
 
-**2 Samuel 24.** “And David said unto Gad, I am in a great strait: let us fall now into the hand of the LORD; for his mercies are great: and let me not fall into the hand of man.”
+**2 Samuel 24.** “And David said unto Gad, I am exceedingly distressed: let us fall, I pray, into the hand of the LORD; for his mercies are great: and let me not fall into the hand of man.”
 
-**2 Chronicles 30.** “For the LORD your God is gracious and merciful, and will not turn away his face from you, if ye return unto him.”
+**2 Chronicles 30.** “For the Lord our God is gracious and clement, and will not turn away his face from us, if ye return unto him.”
 
-**Isaiah 49.** “But Zion said, The LORD hath forsaken me, and my Lord hath forgotten me. Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee.”
+**Isaiah 49.** “But Zion said, The LORD hath forsaken me, and my Lord hath forgotten me. Can a mother consign her infant to oblivion, so that she should not have compassion on the son of her womb? But though she should forget, yet I will not forget thee.”
 
 **Wisdom 11.** “Thou hast mercy upon all, O Lord, and hatest none of the things which thou hast made.”
 
@@ -479,17 +479,17 @@ God is in every place, universally containing all things and ordering them all, 
 
 <!-- source: BNBBAAAAcAAJ, PA4-IA1 -->
 
-**Jeremiah 3.** “Return, thou backsliding Israel, saith the LORD; and I will not cause mine anger to fall upon you: for I am merciful, saith the LORD, and I will not keep anger for ever. Only acknowledge thine iniquity.”
+**Jeremiah 3.** “Return, thou rebellious Israel, saith the Lord; I will not turn my countenance against you, for I am kind, saith the Lord, nor will I retain anger for ever, provided thou acknowledgest thine iniquity.”
 
 **Jeremiah 24.** “I will grant you mercies, and will have mercy upon you.”[^iii-jeremiah]
 
 **Jeremiah 36.** “Take a roll of a book, and write in it all the evils which I purpose to do, if perchance they may hear, and each may turn from his most evil way, and I will be gracious toward their iniquity and sin.”[^iii-jeremiah]
 
-**Habakkuk 3.** “In wrath remember mercy.”
+**Habakkuk 3.** “When thou art angry, thou wilt remember mercy.”
 
-**Joel 2.** “Turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil.”
+**Joel 2.** “Turn unto the Lord our God: for he is kind and merciful, patient and of great compassion, and disposed to relent concerning evil.”
 
-**Micah 7.** “Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy. He will turn again, he will have compassion upon us; he will subdue our iniquities; and thou wilt cast all their sins into the depths of the sea.”
+**Micah 7.** “Who is like unto thee, O God, who takest away iniquity and passest over the crime of the remnant of his heritage? He will not retain his anger for ever, because he delighteth in goodness. He will return and have mercy upon us; he will subdue our iniquities, and will cast all their sins into the depth of the sea.”
 
 **Wisdom 11.** “But thou hast mercy upon all, as one who canst do all things, and overlookest the sins of men, that they may repent. For thou lovest whatsoever things exist, and hatest none of the things created by thee; for thou wouldest not have brought forth anything hated by thee. Or how would that have endured which thou hadst not willed, or which thou hadst not called, etc.?”[^iii-apocrypha]
 
@@ -497,25 +497,25 @@ God is in every place, universally containing all things and ordering them all, 
 
 **Psalm 8.** “What is man, that thou art mindful of him? and the son of man, that thou visitest him?”
 
-**Psalm 32.** “The earth is full of the goodness of the LORD.”
+**Psalm 32.** “The earth is full of the mercy of the Lord.”
 
-**Psalm 33.** “O taste and see that the LORD is good: blessed is the man that trusteth in him.”
+**Psalm 33.** “Taste and see that the Lord is sweet: blessed is the man who hopeth in him.”
 
-**Psalm 39.** “Let thy lovingkindness and thy truth continually preserve me.”
+**Psalm 39.** “Thy mercy and thy truth have always sustained me.”
 
 **Psalm 85.** “Thy mercy is great toward us, according as we have hoped in thee.”
 
 **Psalm 85.** “God loveth mercy and truth.”
 
-**Psalm 85.** “For thou, Lord, art good, and ready to forgive; and plenteous in mercy unto all them that call upon thee.”
+**Psalm 85.** “For thou, Lord, art sweet and gentle, and of great mercy toward all who call upon thee.”
 
-**Psalm 85.** “But thou, O Lord, art a God full of compassion, and gracious, longsuffering, and plenteous in mercy and truth.”
+**Psalm 85.** “And thou, Lord God, art compassionate and merciful, patient and of great mercy, and true.”
 
-**Psalm 102.** “The LORD is merciful and gracious, slow to anger, and plenteous in mercy.”[^iii-psalms]
+**Psalm 102.** “The Lord is compassionate and merciful, longsuffering and exceedingly merciful.”[^iii-psalms]
 
 **Romans 5.** “But where sin abounded, grace did much more abound.”
 
-**1 Timothy 1.** “This is a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief. Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him.”[^iii-scripture]
+**1 Timothy 1.** “The saying is sure, and worthy that we embrace it in every way, that Christ Jesus came into the world to save sinners, of whom I am the foremost. But for this reason I obtained mercy, that in me first Jesus Christ might show all clemency, to set forth an example for those who would believe in him.”[^iii-scripture]
 
 ## Question. Is God Merciful, Clement, Patient, etc.?
 
@@ -595,9 +595,9 @@ From the greatness of indulgence, consider the greatness of vengeance. For God i
 
 <!-- source: BNBBAAAAcAAJ, PA5-IA1, lower portion -->
 
-**Exodus 15.** “Who is like unto thee, O LORD, among the gods? who is like thee, glorious in holiness, fearful in praises, doing wonders?”[^iv-scripture]
+**Exodus 15.** “Who is like unto thee among the mighty, O Lord? Who is like unto thee? Magnificent in holiness, fearful in holiness, terrible and praiseworthy, doing wonders.”[^iv-scripture]
 
-**Numbers 23.** “God is not a man, that he should lie; neither the son of man, that he should repent: hath he said, and shall he not do it? or hath he spoken, and shall he not make it good?”
+**Numbers 23.** “God is not as a man, that he should lie, nor as the son of man, that he should be changed. Hath he therefore said, and will he not do? Hath he spoken, and will he not fulfil?”
 
 **Esther 13.** “O Lord, almighty King, all things are placed under thy dominion, and there is none who can resist thy will, if thou hast decreed to save Israel. Thou hast made heaven and earth, and whatsoever is contained within the compass of heaven. Thou art Lord of all, and there is none who can resist thy majesty.”
 
@@ -605,13 +605,13 @@ From the greatness of indulgence, consider the greatness of vengeance. For God i
 
 **Ecclesiasticus 3.** “Seek not things greater than thyself, and search not into things stronger than thyself; but think always upon those things which God hath commanded thee, and be not curious concerning his many works. For it is not necessary for thee to see with thine eyes those things which are hidden.”[^iv-apocrypha]
 
-**Ecclesiastes 8.** “Then I beheld all the work of God, that a man cannot find out the work that is done under the sun: because though a man labour to seek it out, yet he shall not find it.”[^iv-scripture]
+**Ecclesiastes 8.** “I understood that man cannot find a reason for all the works of God which are done under the sun; and the more he laboureth in seeking, the less he will find.”[^iv-scripture]
 
 <!-- source: BNBBAAAAcAAJ, PA6 -->
 
-**Job 5.** “He taketh the wise in their own craftiness: and the counsel of the froward is carried headlong.”
+**Job 5.** “He taketh the wise in their own craftiness, and easily scattereth the counsel of the perverse.”
 
-**Job 9.** “Which doeth great things past finding out; yea, and wonders without number.”
+**Job 9.** “He doeth great and incomprehensible things, and wonders without number.”
 
 **Job 36.** “Behold, God is exalted in his strength, and none among the lawgivers is like unto him. Who can search out his ways? or who dare say to him, Thou hast wrought iniquity? Remember that thou knowest not his work. Behold, God is great, surpassing our knowledge.”[^iv-job]
 
@@ -619,15 +619,15 @@ From the greatness of indulgence, consider the greatness of vengeance. For God i
 
 **Psalm 32.** “The Lord scattereth the counsels of the nations, and rejecteth the thoughts of the peoples, and rejecteth the counsels of princes. But the counsels of the Lord remain for ever, and the thoughts of his heart from generation to generation.”[^iv-psalms]
 
-**Psalm 36.** “Thy righteousness is like the great mountains; thy judgments are a great deep.”
+**Psalm 36.** “Thy righteousness is like the mountains of God, and thy judgments like a great deep.”
 
-**Isaiah 40.** “Who hath directed the Spirit of the LORD, or being his counsellor hath taught him? With whom took he counsel, and who instructed him, and taught him in the path of judgment, and taught him knowledge, and shewed to him the way of understanding?”
+**Isaiah 40.** “Who hath helped the Spirit of the Lord? Or who hath been his counsellor and shown him? With whom hath he taken counsel? Or who hath instructed him, and taught him the knowledge of judgment, and trained him in knowledge, and shown him the way of prudence?”
 
 **Isaiah 55.** “For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD. For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.”
 
 **Jeremiah 32.** “Most strong, great and mighty, the Lord of hosts is thy name; great in counsel and incomprehensible in thought, whose eyes are open upon all the ways of the sons of Adam, that thou mayest render to each according to his ways and according to the fruit of his devices.”[^iv-jeremiah]
 
-**Romans 11.** “O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out! For who hath known the mind of the Lord? or who hath been his counsellor? Or who hath first given to him, and it shall be recompensed unto him again? For of him, and through him, and to him, are all things.”[^iv-scripture]
+**Romans 11.** “O the depth of the riches, wisdom, and thoughts of God! how unsearchable are his judgments, and his ways past finding out! For who hath known the mind of the Lord? or who hath been his counsellor? Or who hath first given to him, and it shall be recompensed unto him again? For of him, and through him, and to him, are all things.”[^iv-scripture]
 
 ## Question. Is God Unsearchable, Incomprehensible, Mighty and True, etc.?
 
@@ -777,7 +777,7 @@ Because he is able also to perform whatsoever he has promised, there is therefor
 
 **Exodus 16.** See the chapter.
 
-**Deuteronomy 8.** “And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every word that proceedeth out of the mouth of the LORD doth man live. Thy raiment waxed not old upon thee, neither did thy foot swell, etc.”
+**Deuteronomy 8.** “He afflicted thee with want, and gave thee manna for food, which thou and thy fathers knew not, to show thee that man liveth not by bread alone, but by every word that proceedeth from the mouth of God. Thy garment with which thou wast covered hath in no wise failed through age, and thy foot hath not been worn away, etc.”
 
 **Leviticus 25.** “And if ye shall say, What shall we eat the seventh year? behold, we shall not sow, nor gather in our increase: Then I will command my blessing upon you in the sixth year, and it shall bring forth fruit for three years.”
 
@@ -795,7 +795,7 @@ Because he is able also to perform whatsoever he has promised, there is therefor
 
 **Numbers 11.** See the chapter.
 
-**Psalm 56.** “Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?”
+**Psalm 56.** “Thou hast numbered my flights; put my tears into thy little bottle, into thy reckoning.”
 
 **Psalm 104.** “These wait all upon thee; that thou mayest give them their meat in due season. That thou givest them they gather: thou openest thine hand, they are filled with good. Thou hidest thy face, they are troubled, etc.”
 
@@ -803,7 +803,7 @@ Because he is able also to perform whatsoever he has promised, there is therefor
 
 **Psalm 127.** See the Psalm, etc.
 
-**Psalm 54.** “Cast thy burden upon the LORD, and he shall sustain thee.”
+**Psalm 54.** “Cast thy care upon the Lord, and he will nourish thee.”
 
 **Psalm 145.** “The eyes of all wait upon thee; and thou givest them their meat in due season. Thou openest thine hand, and satisfiest the desire of every living thing.”
 
@@ -813,13 +813,13 @@ Because he is able also to perform whatsoever he has promised, there is therefor
 
 **1 Peter 5.** “Casting all your care upon him; for he careth for you.”
 
-**Acts 17.** “God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things; and hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed,
+**Acts 17.** “God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life and breath in all things; and hath made of one blood the whole human race for to dwell on all the face of the earth, and hath determined the times before appointed,
 
 <!-- source: BNBBAAAAcAAJ, PA8-IA1; quotation continues -->
 
-and the bounds of their habitation; that they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: for in him we live, and move, and have our being.”
+and hath determined the bounds of their habitation; that they should seek God, if haply they might feel after him, and find him, though he be not far from every one of us: for through him we live, and move, and are.”
 
-**2 Corinthians 9.** “Now he that ministereth seed to the sower both minister bread for your food, and multiply your seed sown.”[^v-scripture]
+**2 Corinthians 9.** “Now may he who supplieth seed to the sower also supply bread for food, and multiply your sowing.”[^v-scripture]
 
 ## Question. Does God Take Care of Human Affairs?
 
@@ -21533,9 +21533,9 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^catalogue-dates]: The chronology and ruler associations are translated as printed, including apparent historical errors (such as the dates 325 for Gregory Nazianzen and Basil). They are part of Musculus’s catalogue, not independently verified dates supplied by this edition. “Valentinus” renders the printed *Valentino*, distinct from *Valentiniano* in Hilary’s entry.
 
-[^i-exodus]: Exodus 3:13–14, beginning within verse 13. The source has “the Lord said” and, in the final clause, “He who is hath sent me”; the KJV has “God said” and “I AM hath sent me.” The latter Latin wording (*qui est*) is relevant to the question of what God is.
+[^i-exodus]: Exodus 3:13–14, beginning within verse13. The body follows the source’s “the Lord said” and “He who is hath sent me,” against the KJV’s “God said” and “I AM hath sent me.” The Latin qui est is relevant to the question of what God is. Earlier KJV substitutions have been corrected by renewed comparison with PA1.
 
-[^i-catena-1]: The quotations correspond respectively to Isaiah 41:4; 42:8 (partial); 43:10–12 (through “among you”); 44:6 (partial); 45:5 and 7 (partial); Malachi 3:6 (partial); Revelation 1:8. Source chapter references are preserved. Isaiah 41 has “I am the first and the last” in Musculus’s Latin; Revelation has “the Lord God,” where the KJV has “the Lord.” The Isaiah 45 entry joins separated clauses, marked here by separate quotation marks. The quoted ranges were compared with the repository’s KJV text.
+[^i-catena-1]: The quotations correspond respectively to Isaiah 41:4; 42:8 (partial); 43:10–12 (through “among you”); 44:6 (partial); 45:5 and 7 (partial); Malachi 3:6 (partial); Revelation 1:8. Source chapter references are preserved. Isaiah41 has “I am the first and the last,” Isaiah43 begins “Truly” and says “made it heard,” and Revelation has “the Lord God.” These source forms are retained in the body; they differ from the KJV. The Isaiah 45 entry joins separated clauses, marked here by separate quotation marks. The quoted ranges were compared with the repository’s KJV text.
 
 [^i-hilary-unity]: Musculus’s attribution and title are retained. A close Latin parallel occurs in *De fide orthodoxa contra Arianos* 6, printed among works associated with Ambrose in PL 17, col. 560 ([Latin text](https://catholiclibrary.org/library/view?chunk.id=00003305&docId=Fathers-OR%2FPL.017.html)). Its wording and sentence arrangement differ in places. This locates a parallel; it does not authenticate Hilary’s authorship or identify Musculus’s intermediary edition.
 
@@ -21549,13 +21549,13 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^ded-10]: The print repeats *in illis* (“in those”) in the second clause, where the contrast requires Augustine’s own writings. The translation makes the intended referent explicit. The printed wording is retained here for transparency; exact external collation remains pending.
 
-[^ii-psalm-numbers]: Musculus’s printed numbers are retained. The first Psalm 43 extract corresponds to KJV Psalm 44:21. The second, also printed 43, is Psalm 94:9–11, with the final question of verse 10 absent from the source; verse 9 is then repeated under the printed heading Psalm 94. The extract headed Psalm 131 corresponds to KJV Psalm 139:7–10. The bare reference to Psalm 149 is retained without conjecturally substituting another psalm. Such irregularities must not be mistaken for additional quoted texts or silently corrected references.
+[^ii-psalm-numbers]: Musculus’s printed numbers are retained. The first Psalm 43 extract corresponds to KJV Psalm 44:21. The second, also printed 43, is Psalm 94:9–11, with the final question of verse 10 absent from the source; verse 9 is then repeated under the printed heading Psalm 94. The extract headed Psalm 131 corresponds to KJV Psalm 139:7–10. The bare reference to Psalm149 is retained without conjecturally substituting another psalm. In Psalm33 the source’s firm dwelling and past-tense fashioning of hearts are retained; in the second ear/eye excerpt its different verbs are preserved; Psalm131 says “descend into hell,” rather than the KJV’s “make my bed in hell.” Such irregularities must not be mistaken for additional quoted texts or silently corrected references.
 
 [^ii-sirach]: These two extracts are translated from Musculus’s Latin according to the house treatment of the Apocrypha. The second includes his “infinitely more piercing” wording rather than the familiar “ten thousand times brighter” form. Precise verse identification and comparison with the source edition remain pending.
 
-[^ii-catena]: The remaining quotations correspond to 1 Chronicles 28:9 (partial), Psalm 33:13–15, Job 34:21–22, Proverbs 15:3 (printed 14), Isaiah 29:15, Jeremiah 16:17 and 23:23–24, and Hebrews 4:13 (ending before “with whom we have to do”). KJV wording was compared with the local text. The Latin Proverbs entry puts “good” before “evil,” whereas KJV reverses that order.
+[^ii-catena]: The remaining quotations correspond to 1 Chronicles 28:9 (partial), Psalm 33:13–15, Job 34:21–22, Proverbs 15:3 (printed 14), Isaiah 29:15, Jeremiah 16:17 and 23:23–24, and Hebrews 4:13 (ending before “with whom we have to do”). KJV wording was compared with the local text. The source’s Proverbs order, “good” before “evil,” is retained. The source also has eyes “upon man” in Job, and “deep of heart” in Isaiah; those forms are retained rather than replaced with the differing KJV expressions.
 
-[^ii-hilary-number]: The small printed book numeral is unclear in the acquired image; it has not been silently inferred from a later edition. The passage is located in *On the Trinity* II.6 ([Latin text](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/2)). Musculus reads *Caeterum ipse in se est*, *continens*, and *Cum sensu*, where that text has *Caeterum ejus esse in sese est*, *obtinens*, and *Curre sensu*. The printed numeral still requires confirmation; the body follows Musculus’s wording. The question itself is unnumbered in its heading; its placement under section II is preserved without supplying a printed “II” that is not there.
+[^ii-hilary-number]: A renewed enlarged comparison of PA2-IA1 reads the printed numeral as 2; the earlier uncertainty is withdrawn. The passage is located in *On the Trinity* II.6 ([Latin text](https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/2)). Musculus reads *Caeterum ipse in se est*, *continens*, and *Cum sensu*, where that text has *Caeterum ejus esse in sese est*, *obtinens*, and *Curre sensu*. The body follows Musculus’s wording. The question itself is unnumbered in its heading; its placement under section II is preserved without supplying a printed “II” that is not there.
 
 [^ii-hilary-jeremiah]: The first sentence is translated as Hilary’s extract gives it, retaining its affirmative “I am … not,” rather than silently substituting the interrogative form of Jeremiah 23:23. The following paragraph quotes Jeremiah 23:24.
 
@@ -21573,9 +21573,9 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^iii-jeremiah]: The printed “24” is preserved. The short mercy saying is related to Jeremiah 42:12 but differs from the KJV’s “that he may have mercy upon you,” and has therefore been translated directly rather than changed to that wording. The Jeremiah 36 entry combines and abbreviates verses 2–3; the source’s continuous wording is retained rather than filling it out with omitted biblical text.
 
-[^iii-psalms]: Printed numbers are retained. The entries correspond to KJV Psalms 8:4; 33:5 (last clause); 34:8; 40:11 (last clause); 86:5; 86:15; and 103:8. The first of the four entries headed “85” combines wording resembling Psalms 86:13 and 33:22 and says “toward us”; it is translated directly. “God loveth mercy and truth” follows the Latin Psalter’s Psalm 83:12, whose wording differs from KJV Psalm 84:11. These two entries have not been silently conformed to unrelated KJV clauses. Psalm 39’s Latin is a past assertion (“thy mercy and truth have always sustained me”), while the KJV excerpt used here is a petition.
+[^iii-psalms]: Printed numbers are retained. The entries correspond to KJV Psalms 8:4; 33:5 (last clause); 34:8; 40:11 (last clause); 86:5; 86:15; and 103:8. The first of the four entries headed “85” combines wording resembling Psalms 86:13 and 33:22 and says “toward us”; it is translated directly. “God loveth mercy and truth” follows the Latin Psalter’s Psalm 83:12, whose wording differs from KJV Psalm 84:11. These two entries have not been silently conformed to unrelated KJV clauses. Psalm 39’s Latin is a past assertion (“thy mercy and truth have always sustained me”), retained here rather than replaced with the KJV petition. Other source distinctions, including “sweet,” “gentle,” and “mercy,” are likewise retained.
 
-[^iii-scripture]: Compared with the repository KJV text: Exodus 22:27 (partial; printed chapter appears to read 28), 34:6–7 (partial); 2 Samuel 24:14; 2 Chronicles 30:9 (last clause); Isaiah 49:14–15; Jeremiah 3:12–13 (partial); Habakkuk 3:2 (last clause); Joel 2:13 (partial); Micah 7:18–19; Nehemiah 9:17 (last clause, printed “2 Esdras”); Romans 5:20 (last clause); 1 Timothy 1:15–16 (ending before “to life everlasting,” absent from the source). In Joel the source says “our God,” where KJV has “your God”; in Micah it ends with third-person “he will cast,” where KJV has “thou wilt cast.” The excerpt boundaries are retained. The Exodus 34 opening *Dominator Domine* and the source’s *misericors* in Exodus 22 differ from the KJV forms supplied in the body.
+[^iii-scripture]: Compared with the repository KJV text: Exodus 22:27 (partial; printed chapter appears to read 28), 34:6–7 (partial); 2 Samuel 24:14; 2 Chronicles 30:9 (last clause); Isaiah 49:14–15; Jeremiah 3:12–13 (partial); Habakkuk 3:2 (last clause); Joel 2:13 (partial); Micah 7:18–19; Nehemiah 9:17 (last clause, printed “2 Esdras”); Romans 5:20 (last clause); 1 Timothy 1:15–16 (ending before “to life everlasting,” absent from the source). In Joel the source says “our God,” where KJV has “your God”; in Micah it ends with third-person “he will cast,” where KJV has “thou wilt cast.” The excerpt boundaries are retained. The body now follows the printed Latin throughout this catena, including the Exodus 34 vocative *Dominator Domine*, the source’s *misericors* in Exodus 22, and the “our”/“us” pronouns in 2 Chronicles. Habakkuk’s future statement and 1 Timothy’s *clementiam*, “clemency,” are also retained rather than normalized to the KJV.
 
 [^iii-meditations]: The source attribution is retained; this *Meditations* collection circulated under Augustine’s name and must not be assumed to be an authenticated work of Augustine. The extract combines biblical language, including Romans 8:3 and 2 Corinthians 5:21, in direct address to God. The source’s “thy righteousness” and “through sin” are translated without substituting complete biblical verses. Exact collection and chapter collation remains pending.
 
@@ -21585,7 +21585,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^iii-patristic-checks]: All eleven extracts in this question and their ten marginal notes are retained, including the unglossed Psalm maxim. Printed author headings, chapter numbers, and sermon numbers remain as source claims. Full external collation of the Jerome, Ambrose, Chrysostom, and Bernard extracts remains outstanding; this translation’s scan comparison must not be read as authentication of every historical attribution.
 
-[^iv-scripture]: The canonical catena was compared with the repository KJV: Exodus 15:11; Numbers 23:19; Ecclesiastes 8:17 (ending before its last clause); Job 5:13 and 9:10; Proverbs 21:30; Psalms 33:10–11 and 36:6 (first two clauses); Isaiah 40:13–14 and 55:8–9; Jeremiah 32:18–19 (selected clauses); Romans 11:33–36 (ending before the doxology). Source labels and excerpt boundaries are retained. Exodus repeats “in holiness” and adds “terrible”; Numbers has “be changed” where KJV has “repent”; Ecclesiastes says that the more a man labours, the less he finds; Romans has “thoughts” where KJV has “knowledge.” These Latin differences are disclosed rather than silently treated as exact verbal equivalents of the KJV.
+[^iv-scripture]: The canonical catena was compared with the repository KJV: Exodus 15:11; Numbers 23:19; Ecclesiastes 8:17 (ending before its last clause); Job 5:13 and 9:10; Proverbs 21:30; Psalms 33:10–11 and 36:6 (first two clauses); Isaiah 40:13–14 and 55:8–9; Jeremiah 32:18–19 (selected clauses); Romans 11:33–36 (ending before the doxology). Source labels and excerpt boundaries are retained. Exodus repeats “in holiness” and adds “terrible”; Numbers has “be changed” where KJV has “repent”; Ecclesiastes says that the more a man labours, the less he finds; Romans has “thoughts” where KJV has “knowledge.” These Latin differences are retained in the body. The fresh scan comparison also restores Job5’s “easily scattereth,” Psalm36’s “mountains of God,” and Isaiah40’s “helped” and repeated knowledge clauses; familiar KJV wording is not used to replace the printed text.
 
 [^iv-apocrypha]: Translated from Musculus’s Latin. Esther 13 is the Latin addition containing Mordecai’s prayer, verses 9–11 in the traditional appended numbering; Wisdom is 16:13; Ecclesiasticus is the admonition beginning at 3:21 in common English numbering. The source’s exact boundaries and wording have been retained. Full collation of the differing Latin/Greek verse divisions remains open.
 
@@ -21613,7 +21613,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^v-deuteronomy]: The printed second “Deuteronomy 10” refers to selected wording of Deuteronomy 11:13–14. “With all your soul” and the final “oil” are absent from Musculus’s excerpt and have not been supplied. The brief Deuteronomy 9 entry is a summary reference to Moses’ forty-day fast, not a full biblical quotation.
 
-[^v-scripture]: Compared with the repository KJV: Genesis 16:13–14 and 48:15–16; Deuteronomy 8:3–4 and 10:18; Leviticus 25:20–21; 1 Kings 17:2–9 and 19:5–8; Job 38:41; Deuteronomy 11:13–14; Psalms 56:8, 104:27–29 (partial), 37:25, 55:22 (first clause), and 145:15–16; Matthew 5:45 (latter portion), 6:26 (without its final question), and 6:28 (lilies only); 1 Peter 5:7; Acts 17:24–28 (ending before the poets); 2 Corinthians 9:10 (ending before the fruits of righteousness). Printed Psalm 36 corresponds to KJV 37; printed 54 to KJV 55. Reference-only entries and the source’s “etc.” are retained. Source “my flights” and “thy reckoning” in Psalm 56 are represented by KJV “my wanderings” and “thy book”; Acts has “through him” where KJV has “in him.” The quotation of Matthew 25:34 in the Chrysostom extract also follows the KJV.
+[^v-scripture]: Compared with the repository KJV: Genesis 16:13–14 and 48:15–16; Deuteronomy 8:3–4 and 10:18; Leviticus 25:20–21; 1 Kings 17:2–9 and 19:5–8; Job 38:41; Deuteronomy 11:13–14; Psalms 56:8, 104:27–29 (partial), 37:25, 55:22 (first clause), and 145:15–16; Matthew 5:45 (latter portion), 6:26 (without its final question), and 6:28 (lilies only); 1 Peter 5:7; Acts 17:24–28 (ending before the poets); 2 Corinthians 9:10 (ending before the fruits of righteousness). Printed Psalm 36 corresponds to KJV 37; printed 54 to KJV 55. Reference-only entries and the source’s “etc.” are retained. Source “my flights” and “thy reckoning” in Psalm56 are retained directly, as are Acts17’s “through him,” “seek God,” and *halitum per omnia*, “breath in all things.” Deuteronomy8 follows the shorter printed wording without adding the KJV’s repeated clause about man living. Psalm54 retains “nourish.” The quotation of Matthew 25:34 in the Chrysostom extract also follows the KJV.
 
 [^v-aristotle]: These are Ambrose’s and Athenagoras’s historical presentations of Aristotle’s position, not independently verified statements of Aristotle’s own text. Both Ambrose excerpts, including the comparison with the poets’ partition of dominion, are retained without harmonizing their claims.
 
@@ -25728,7 +25728,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^xxiii-q2-fulgpredest]: PA240-IA1. Both unowed justification and adoption retained;no causal qualifications supplied.
 
-[^xxiii-q2-fulgvessels]: PA240-IA1–PA241. Full body-text join preserved. The catchword esse does not match the following page opening ac sic;the continuous argument is translated without inserting a conjectural clause. Exact Latin collation remains open.
+[^xxiii-q2-fulgvessels]: PA240-IA1–PA241. Compared with Fulgentius, To Monimus I.26, [PL65,173D–174A](https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf#page=88). The parallel confirms the direct transition from quos damnat to ac sic appareat; the mismatched catchword esse is therefore not evidence of a missing clause at this join. Musculus subsequently passes from quod mali sunt to Vasa itaque misericordiae, omitting the intervening explanation in the parallel. The translation follows his printed excerpt and does not import that explanation.
 
 [^xxiii-q2-maxfaith]: PA241. Historical Maxentius attribution and Little Book of Faith title retained;compare Acts4:12. Exact work section remains open.
 

@@ -1,5 +1,5 @@
 {
-  "manuscript_sha256": "32891017ad8cbf51045d58e9cff59005b55e9bff847c09c470b30b26a934bce4",
+  "manuscript_sha256": "0bbafa0f2be2abedfa2e0f9a2683163d8471ecc770989ac8aaf8dba9ba47cc33",
   "listed_images": 554,
   "duplicate_captures": 6,
   "blank_images": [
@@ -90,7 +90,9 @@
       "classification": "explicitly_referenced",
       "duplicate_of": null,
       "source_anchors": 1,
-      "note_ids": [],
+      "note_ids": [
+        "i-exodus"
+      ],
       "tranches": [
         "T2"
       ]
@@ -119,7 +121,9 @@
       "classification": "explicitly_referenced",
       "duplicate_of": null,
       "source_anchors": 1,
-      "note_ids": [],
+      "note_ids": [
+        "ii-hilary-number"
+      ],
       "tranches": []
     },
     {

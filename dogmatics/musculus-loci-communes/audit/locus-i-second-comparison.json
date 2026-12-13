@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-14",
+  "source": "BNBBAAAAcAAJ, PA1 through PA10 upper portion",
+  "method": "Fresh visual comparison of enlarged scans with English manuscript, including catenae, excerpts and marginal notes. Source-specific Scripture wording restored; uncertain attributions remain disclosed.",
+  "sections": [
+    {
+      "question": "I",
+      "excerpt_headings": 6,
+      "marginal_notes": 6
+    },
+    {
+      "question": "II",
+      "excerpt_headings": 18,
+      "marginal_notes": 17
+    },
+    {
+      "question": "III",
+      "excerpt_headings": 11,
+      "marginal_notes": 10
+    },
+    {
+      "question": "IIII",
+      "excerpt_headings": 21,
+      "marginal_notes": 20
+    },
+    {
+      "question": "V",
+      "excerpt_headings": 23,
+      "marginal_notes": 18
+    }
+  ],
+  "manuscript_sha256": "0bbafa0f2be2abedfa2e0f9a2683163d8471ecc770989ac8aaf8dba9ba47cc33",
+  "next": "Locus II outline, PA10 lower portion; this report does not certify a fresh second pass of later loci."
+}
