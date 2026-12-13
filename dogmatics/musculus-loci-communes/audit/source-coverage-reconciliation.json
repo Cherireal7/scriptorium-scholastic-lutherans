@@ -1,0 +1,8200 @@
+{
+  "manuscript_sha256": "32891017ad8cbf51045d58e9cff59005b55e9bff847c09c470b30b26a934bce4",
+  "listed_images": 554,
+  "duplicate_captures": 6,
+  "blank_images": [
+    "PA258",
+    "PA258-IA1",
+    "PT6"
+  ],
+  "canonical_textual_images": 545,
+  "unaccounted": [],
+  "qualification": "Reconciles saved evidence; does not substitute a second line-by-line comparison. PA260 falls inside the original loci index PA259–PA261, independently reread in A2. PA208 is covered by T244. Basil PA70-IA1/PA71 physical discontinuity remains disclosed.",
+  "images": [
+    {
+      "image": "PP1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T1"
+      ]
+    },
+    {
+      "image": "PP2",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T1"
+      ]
+    },
+    {
+      "image": "PP3",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T0"
+      ]
+    },
+    {
+      "image": "PP4",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PP5",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PP6",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PP7",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T0"
+      ]
+    },
+    {
+      "image": "PP8",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T1"
+      ]
+    },
+    {
+      "image": "PA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T2"
+      ]
+    },
+    {
+      "image": "PA1-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA2",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "image": "PA2-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA3",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA3-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA4",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T3",
+        "T4"
+      ]
+    },
+    {
+      "image": "PA4-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA5",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA5-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T4",
+        "T5"
+      ]
+    },
+    {
+      "image": "PA6",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA6-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA7",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA7-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T5"
+      ]
+    },
+    {
+      "image": "PA8",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T6"
+      ]
+    },
+    {
+      "image": "PA8-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA9",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA9-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA10",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "ii-outline"
+      ],
+      "tranches": [
+        "T6",
+        "T7"
+      ]
+    },
+    {
+      "image": "PA10-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-outline"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA11",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA11-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T7",
+        "T8"
+      ]
+    },
+    {
+      "image": "PA12",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA12-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA13",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA13-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA14",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA14-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "ii-q3-cyril"
+      ],
+      "tranches": [
+        "T8",
+        "T9"
+      ]
+    },
+    {
+      "image": "PA15",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q3-cyril"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA15-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T9",
+        "T10"
+      ]
+    },
+    {
+      "image": "PA16",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA16-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q7-fide"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA17",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA17-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "ii-q7-epiphanius"
+      ],
+      "tranches": [
+        "T10",
+        "T11"
+      ]
+    },
+    {
+      "image": "PA18",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q7-epiphanius",
+        "ii-q7-cyprian",
+        "ii-q7-fide",
+        "ii-q7-orosius",
+        "ii-q7-gregory"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA18-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-outline",
+        "ii-q7-victor",
+        "ii-q8-attributions"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA19",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q8-attributions",
+        "ii-q8-cyril"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA19-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q8-theopho",
+        "ii-q8-justin",
+        "ii-q8-poets"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA20",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "ii-q8-poets",
+        "ii-q9-basil",
+        "ii-q9-hilary6"
+      ],
+      "tranches": [
+        "T11",
+        "T12"
+      ]
+    },
+    {
+      "image": "PA20-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "ii-q9-hilary9",
+        "ii-q9-cyril10",
+        "ii-q9-cyril12",
+        "ii-q9-cyril-thes1"
+      ],
+      "tranches": [
+        "T12",
+        "T13"
+      ]
+    },
+    {
+      "image": "PA21",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "ii-q9-cyril-thes1",
+        "ii-q9-ambrose",
+        "ii-q9-rufinus"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA21-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q9-rufinus",
+        "ii-q9-rufinus2",
+        "ii-q9-gregory-orat",
+        "ii-q9-rays"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA22",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q9-rays",
+        "ii-q9-gregory-time",
+        "ii-q9-ignatius"
+      ],
+      "tranches": [
+        "T13"
+      ]
+    },
+    {
+      "image": "PA22-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q10-hilary4",
+        "ii-q10-hilary-psalm",
+        "ii-q10-basil"
+      ],
+      "tranches": [
+        "T14"
+      ]
+    },
+    {
+      "image": "PA23",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q10-basil-repeat",
+        "ii-q10-epiphanius",
+        "ii-q10-lactantius",
+        "ii-q10-gregory"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA23-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "ii-q10-gregory",
+        "ii-q10-augustine",
+        "ii-q11-porphyry1"
+      ],
+      "tranches": [
+        "T14",
+        "T15"
+      ]
+    },
+    {
+      "image": "PA24",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q11-porphyry1",
+        "ii-q11-orpheus",
+        "ii-q11-hermes-word"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA24-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q11-hermes-word",
+        "ii-q11-plato3",
+        "ii-q11-plato9",
+        "ii-q11-plotinus"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA25",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ii-q11-plato-king",
+        "ii-q11-hermes-spirit"
+      ],
+      "tranches": [
+        "T15"
+      ]
+    },
+    {
+      "image": "PA25-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-catena-genesis"
+      ],
+      "tranches": [
+        "T16"
+      ]
+    },
+    {
+      "image": "PA26",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-catena-esdras",
+        "iii-catena-john",
+        "iii-catena-romans"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA26-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-catena-paul",
+        "iii-q1-origen",
+        "iii-q1-hilary",
+        "iii-q1-final-attributions"
+      ],
+      "tranches": [
+        "T16",
+        "T17"
+      ]
+    },
+    {
+      "image": "PA27",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q1-hilary",
+        "iii-q1-lactantius9",
+        "iii-q1-lactantius-unheaded",
+        "iii-q1-chrys-hebrews",
+        "iii-q1-chrys-reversal"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA27-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q1-chrys-matthew",
+        "iii-q1-conception-date",
+        "iii-q1-chrys-john",
+        "iii-q1-aug-incarnation",
+        "iii-q1-aug-seasonal"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA28",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q1-aug-seasonal",
+        "iii-q1-gregory",
+        "iii-q1-bernard-three",
+        "iii-q1-bernard-repeat"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA28-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q1-bernard-repeat",
+        "iii-q1-bernard-grass",
+        "iii-q1-bernard-anointing",
+        "iii-q1-final-attributions"
+      ],
+      "tranches": [
+        "T17"
+      ]
+    },
+    {
+      "image": "PA29",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q2-tertullian",
+        "iii-q2-irenaeus-obedience"
+      ],
+      "tranches": [
+        "T18"
+      ]
+    },
+    {
+      "image": "PA29-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q2-origen-luke",
+        "iii-q2-origen-divers",
+        "iii-q2-hilary",
+        "iii-q2-epiphanius",
+        "iii-q2-chrys-matthew"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA30",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q2-chrys-matthew",
+        "iii-q2-rufinus",
+        "iii-q2-ambrose"
+      ],
+      "tranches": [
+        "T18"
+      ]
+    },
+    {
+      "image": "PA30-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q2-innocence64",
+        "iii-q2-aug-unspecified",
+        "iii-q2-sermon11",
+        "iii-q2-ps118",
+        "iii-q2-ps102"
+      ],
+      "tranches": [
+        "T19"
+      ]
+    },
+    {
+      "image": "PA31",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q2-ps102",
+        "iii-q2-gregory-naz",
+        "iii-q2-cyril6",
+        "iii-q2-cyril-right"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA31-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q2-cyril-right",
+        "iii-q2-eusebius",
+        "iii-q2-justin-trinity",
+        "iii-q2-justin-dialogue",
+        "iii-q2-aug15",
+        "iii-q3-tert-birth"
+      ],
+      "tranches": [
+        "T19",
+        "T20"
+      ]
+    },
+    {
+      "image": "PA32",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-tert-birth",
+        "iii-q3-tert-angels",
+        "iii-q3-tert-sin",
+        "iii-q3-tert-own",
+        "iii-q3-tert-new"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA32-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q3-tert-new",
+        "iii-q3-tert-seed",
+        "iii-q3-irenaeus",
+        "iii-q3-origen",
+        "iii-q3-hilary3"
+      ],
+      "tranches": [
+        "T20",
+        "T21"
+      ]
+    },
+    {
+      "image": "PA33",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-hilary3",
+        "iii-q3-hilary9",
+        "iii-q3-hilary10-one",
+        "iii-q3-hilary-matt16"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA33-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-hilary-matt16",
+        "iii-q3-hilary10-fashion",
+        "iii-q3-epiph20",
+        "iii-q3-epiph30",
+        "iii-q3-epiph-blood",
+        "iii-q3-epiph-magi"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA34",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q3-epiph-magi",
+        "iii-q3-epiph77",
+        "iii-q3-epiph7",
+        "iii-q3-ancoratus"
+      ],
+      "tranches": [
+        "T21",
+        "T22"
+      ]
+    },
+    {
+      "image": "PA34-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-ancoratus",
+        "iii-q3-chrys-john10",
+        "iii-q3-jerome-marcella",
+        "iii-q3-jerome-faith",
+        "iii-q3-ambrose-gifts"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA35",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q3-ambrose-gifts",
+        "iii-q3-innocence117",
+        "iii-q3-aug-book3",
+        "iii-q3-aug-apostle14",
+        "iii-q3-aug-season147",
+        "iii-q3-eccles-dogm2",
+        "iii-q3-ps85"
+      ],
+      "tranches": [
+        "T22",
+        "T23"
+      ]
+    },
+    {
+      "image": "PA35-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-ps85",
+        "iii-q3-cyril49",
+        "iii-q3-greg-theol1",
+        "iii-q3-greg-mind",
+        "iii-q3-greg-faith"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA36",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q3-greg-faith",
+        "iii-q3-greg-faith-virgin",
+        "iii-q3-leo-flavian",
+        "iii-q3-damascene",
+        "iii-q3-bernard5"
+      ],
+      "tranches": [
+        "T23",
+        "T24"
+      ]
+    },
+    {
+      "image": "PA36-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-bernard5",
+        "iii-q3-cyril-trin1",
+        "iii-q3-cyril-price"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA37",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q3-cyril-visible",
+        "iii-q3-cyril-humbled",
+        "iii-q3-cyril-thanks",
+        "iii-q3-cyril6-dialogue"
+      ],
+      "tranches": [
+        "T24",
+        "T25"
+      ]
+    },
+    {
+      "image": "PA37-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-cyril6-dialogue",
+        "iii-q3-cyril-separation",
+        "iii-q3-cyril-glory"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA38",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-cyril-name",
+        "iii-q3-cyril-mean",
+        "iii-q3-cyril-touch",
+        "iii-q3-cyril-confession",
+        "iii-q3-cyril-mary"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA38-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-cyril-mary",
+        "iii-q3-cyril-emptied",
+        "iii-q3-cyril-letter8",
+        "iii-q3-cyril-birth"
+      ],
+      "tranches": [
+        "T25"
+      ]
+    },
+    {
+      "image": "PA39",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-letter10",
+        "iii-q3-anathemas",
+        "iii-q3-letter29"
+      ],
+      "tranches": [
+        "T25",
+        "T26"
+      ]
+    },
+    {
+      "image": "PA39-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q3-letter29",
+        "iii-q3-cyril-hom1",
+        "iii-q3-cyril-hom4",
+        "iii-q3-cyril-hom7",
+        "iii-q3-justin-sun"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA40",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q3-justin-sun",
+        "iii-q3-justin-temple",
+        "iii-q3-ephesus-toledo",
+        "iii-q3-ignatius"
+      ],
+      "tranches": [
+        "T26",
+        "T27"
+      ]
+    },
+    {
+      "image": "PA40-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-ignatius",
+        "iii-q3-athenagoras",
+        "iii-q3-tract26",
+        "iii-q3-tract40",
+        "iii-q3-creed3",
+        "iii-q3-felician12",
+        "iii-q3-final-pointers"
+      ],
+      "tranches": [
+        "T27"
+      ]
+    },
+    {
+      "image": "PA41",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q3-final-pointers",
+        "iii-q4-origen",
+        "iii-q4-cyprian",
+        "iii-q4-chrysostom",
+        "iii-q4-conception",
+        "iii-q4-augustine"
+      ],
+      "tranches": [
+        "T27"
+      ]
+    },
+    {
+      "image": "PA41-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q4-trinity1",
+        "iii-q4-maximinus",
+        "iii-q4-faith-peter-births",
+        "iii-q4-gregory1",
+        "iii-q4-gregory2",
+        "iii-q4-gregory3"
+      ],
+      "tranches": [
+        "T28"
+      ]
+    },
+    {
+      "image": "PA42",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q4-gregory3",
+        "iii-q4-cyril",
+        "iii-q4-bernard1",
+        "iii-q4-bernard2",
+        "iii-q4-maxentius1",
+        "iii-q4-maxentius2",
+        "iii-q4-damascene1",
+        "iii-q4-damascene2"
+      ],
+      "tranches": [
+        "T28"
+      ]
+    },
+    {
+      "image": "PA42-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q4-damascene2",
+        "iii-q4-damascene3",
+        "iii-q4-damascene4",
+        "iii-q5-hilary",
+        "iii-q5-lactantius",
+        "iii-q5-epiphanius1"
+      ],
+      "tranches": [
+        "T28",
+        "T29"
+      ]
+    },
+    {
+      "image": "PA43",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q5-epiphanius1",
+        "iii-q5-epiphanius2",
+        "iii-q5-chrysostom",
+        "iii-q5-ambrose",
+        "iii-q5-ps134"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA43-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q5-ps134",
+        "iii-q5-ps85",
+        "iii-q5-confessions",
+        "iii-q5-augustine-conception",
+        "iii-q5-cyril",
+        "iii-q5-bernard",
+        "iii-q5-fulgentius-thrasamund"
+      ],
+      "tranches": [
+        "T29",
+        "T30"
+      ]
+    },
+    {
+      "image": "PA44",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q5-fulgentius-thrasamund",
+        "iii-q5-fulgentius-donatus",
+        "iii-q6-augustine",
+        "iii-q6-damascene"
+      ],
+      "tranches": [
+        "T30"
+      ]
+    },
+    {
+      "image": "PA44-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iii-q6-damascene",
+        "iii-q6-julian6",
+        "iii-q6-rightfaith1",
+        "iii-q6-rightfaith2"
+      ],
+      "tranches": [
+        "T30",
+        "T31"
+      ]
+    },
+    {
+      "image": "PA45",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q6-rightfaith2",
+        "iii-q6-samaritan",
+        "iii-q6-one-adoration",
+        "iii-q6-athanasius",
+        "iii-q6-letter10"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA45-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iii-q6-athanasius",
+        "iii-q6-apology1",
+        "iii-q6-apology2",
+        "iii-q6-adoration26"
+      ],
+      "tranches": [
+        "T31"
+      ]
+    },
+    {
+      "image": "PA46",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-catena-gen3",
+        "iv-catena-gen49",
+        "iv-catena-ps19",
+        "iv-catena-ps22"
+      ],
+      "tranches": [
+        "T31",
+        "T32"
+      ]
+    },
+    {
+      "image": "PA46-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-catena-ps22",
+        "iv-catena-ps-numbering",
+        "iv-catena-wisdom",
+        "iv-catena-isaiah",
+        "iv-catena-jeremiah",
+        "iv-catena-daniel",
+        "iv-catena-hosea",
+        "iv-catena-matthew",
+        "iv-catena-nt"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA47",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "iv-catena-nt",
+        "iv-q1-tertullian1",
+        "iv-q1-tertullian2",
+        "iv-q1-irenaeus1",
+        "iv-q1-irenaeus2"
+      ],
+      "tranches": [
+        "T32",
+        "T33"
+      ]
+    },
+    {
+      "image": "PA47-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-irenaeus2",
+        "iv-q1-origen35",
+        "iv-q1-hilary53",
+        "iv-q1-hilary53b",
+        "iv-q1-hilary-unity"
+      ],
+      "tranches": [
+        "T33",
+        "T34"
+      ]
+    },
+    {
+      "image": "PA48",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-hilary-unity",
+        "iv-q1-hilary-trinity3",
+        "iv-q1-hilary-trinity3b"
+      ],
+      "tranches": [
+        "T34"
+      ]
+    },
+    {
+      "image": "PA48-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-hilary-trinity5",
+        "iv-q1-hilary-trinity6",
+        "iv-q1-hilary-trinity10",
+        "iv-q1-hilary-trinity10b",
+        "iv-q1-hilary-trinity10c"
+      ],
+      "tranches": [
+        "T34",
+        "T35"
+      ]
+    },
+    {
+      "image": "PA49",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-hilary-trinity10c",
+        "iv-q1-epiphanius24",
+        "iv-q1-epiphanius69a",
+        "iv-q1-epiphanius69b"
+      ],
+      "tranches": [
+        "T35"
+      ]
+    },
+    {
+      "image": "PA49-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-epiphanius69b",
+        "iv-q1-epiphanius69c",
+        "iv-q1-epiphanius69d",
+        "iv-q1-epiphanius76a",
+        "iv-q1-epiphanius76b"
+      ],
+      "tranches": [
+        "T35",
+        "T36"
+      ]
+    },
+    {
+      "image": "PA50",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-epiphanius76b",
+        "iv-q1-epiphanius77a",
+        "iv-q1-epiphanius77b",
+        "iv-q1-epiphanius77c"
+      ],
+      "tranches": [
+        "T36",
+        "T37"
+      ]
+    },
+    {
+      "image": "PA50-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-epiphanius77c",
+        "iv-q1-epiphanius80"
+      ],
+      "tranches": [
+        "T37"
+      ]
+    },
+    {
+      "image": "PA51",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-epiphanius80",
+        "iv-q1-epiphanius-ancoratus1",
+        "iv-q1-epiphanius-ancoratus2",
+        "iv-q1-epiphanius-ancoratus3"
+      ],
+      "tranches": [
+        "T37",
+        "T38"
+      ]
+    },
+    {
+      "image": "PA51-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-epiphanius-ancoratus3",
+        "iv-q1-epiphanius-ancoratus4",
+        "iv-q1-rufinus17",
+        "iv-q1-rufinus21"
+      ],
+      "tranches": [
+        "T38",
+        "T39"
+      ]
+    },
+    {
+      "image": "PA52",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-rufinus21",
+        "iv-q1-jerome-hedibia8a",
+        "iv-q1-jerome-hedibia8b",
+        "iv-q1-jerome-explanation",
+        "iv-q1-ambrose-faith2a",
+        "iv-q1-ambrose-incarnation1",
+        "iv-q1-ambrose-incarnation6"
+      ],
+      "tranches": [
+        "T39"
+      ]
+    },
+    {
+      "image": "PA52-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-ambrose-incarnation6",
+        "iv-q1-ambrose-faith2b",
+        "iv-q1-ambrose-faith2c",
+        "iv-q1-ambrose-incarnation2",
+        "iv-q1-augustine174",
+        "iv-q1-augustine-hom35",
+        "iv-q1-augustine-ps70"
+      ],
+      "tranches": [
+        "T39",
+        "T40"
+      ]
+    },
+    {
+      "image": "PA53",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-augustine-ps70",
+        "iv-q1-augustine-absit",
+        "iv-q1-augustine-ps129",
+        "iv-q1-augustine-ps130"
+      ],
+      "tranches": [
+        "T40",
+        "T41"
+      ]
+    },
+    {
+      "image": "PA53-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-augustine-ps130",
+        "iv-q1-augustine-ps148",
+        "iv-q1-augustine-faith13",
+        "iv-q1-bernard14",
+        "iv-q1-fulgentius-thrasamund3a",
+        "iv-q1-fulgentius-thrasamund3b"
+      ],
+      "tranches": [
+        "T41",
+        "T42"
+      ]
+    },
+    {
+      "image": "PA54",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-fulgentius-thrasamund3b",
+        "iv-q1-maxentius-faith",
+        "iv-q1-proclus1",
+        "iv-q1-proclus2",
+        "iv-q1-leo-flavian1",
+        "iv-q1-leo-flavian2"
+      ],
+      "tranches": [
+        "T42",
+        "T43"
+      ]
+    },
+    {
+      "image": "PA54-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-leo-flavian2",
+        "iv-q1-cyril-inc27a",
+        "iv-q1-cyril-inc27b",
+        "iv-q1-cyril-inc28",
+        "iv-q1-ephesus"
+      ],
+      "tranches": [
+        "T43"
+      ]
+    },
+    {
+      "image": "PA55",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-ephesus",
+        "iv-q1-ignatius2a",
+        "iv-q1-ignatius2b",
+        "iv-q1-ignatius7",
+        "iv-q1-cyril-trinity1",
+        "iv-q1-cyril-trinity4a",
+        "iv-q1-cyril-trinity4b",
+        "iv-q1-cyril-trinity5"
+      ],
+      "tranches": [
+        "T43",
+        "T44"
+      ]
+    },
+    {
+      "image": "PA55-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "iv-q1-cyril-trinity5b",
+        "iv-q1-cyril-trinity5c",
+        "iv-q1-cyril-trinity6",
+        "iv-q1-cyril-rightfaith1"
+      ],
+      "tranches": [
+        "T45",
+        "T46"
+      ]
+    },
+    {
+      "image": "PA56",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-rightfaith1",
+        "iv-q1-cyril-rightfaith2",
+        "iv-q1-cyril-queens1",
+        "iv-q1-cyril-queens2",
+        "iv-q1-cyril-queens3",
+        "iv-q1-cyril-queens4"
+      ],
+      "tranches": [
+        "T46"
+      ]
+    },
+    {
+      "image": "PA56-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-queens4",
+        "iv-q1-cyril-queens5",
+        "iv-q1-cyril-queens6",
+        "iv-q1-cyril-queens7",
+        "iv-q1-cyril-queens8",
+        "iv-q1-cyril-queens9",
+        "iv-q1-cyril-queens10"
+      ],
+      "tranches": [
+        "T46",
+        "T47"
+      ]
+    },
+    {
+      "image": "PA57",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-queens11",
+        "iv-q1-cyril-queens12",
+        "iv-q1-cyril-letter1a",
+        "iv-q1-cyril-letter1b",
+        "iv-q1-cyril-letter1c"
+      ],
+      "tranches": [
+        "T48"
+      ]
+    },
+    {
+      "image": "PA57-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-letter10a",
+        "iv-q1-cyril-letter10b",
+        "iv-q1-cyril-homily1a",
+        "iv-q1-cyril-homily1b",
+        "iv-q1-cyril-homily8"
+      ],
+      "tranches": [
+        "T49"
+      ]
+    },
+    {
+      "image": "PA58",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-homily8",
+        "iv-q1-cyril-declaration11",
+        "iv-q1-cyril-apology1",
+        "iv-q1-cyril-apology-athanasius"
+      ],
+      "tranches": [
+        "T49",
+        "T50"
+      ]
+    },
+    {
+      "image": "PA58-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-apology-athanasius",
+        "iv-q1-cyril-enoplius1",
+        "iv-q1-cyril-enoplius2",
+        "iv-q1-cyril-incarnation7",
+        "iv-q1-cyril-homily8b"
+      ],
+      "tranches": [
+        "T50",
+        "T51"
+      ]
+    },
+    {
+      "image": "PA59",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-homily8b",
+        "iv-q1-cyril-creed",
+        "iv-q1-cyril-trinity5d",
+        "iv-q1-cyril-trinity3b",
+        "iv-q1-cyril-rightfaith3"
+      ],
+      "tranches": [
+        "T51"
+      ]
+    },
+    {
+      "image": "PA59-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q1-cyril-rightfaith3",
+        "iv-q1-cyril-declaration3",
+        "iv-q1-cyril-apology2",
+        "iv-q2-origen-various8"
+      ],
+      "tranches": [
+        "T51",
+        "T52"
+      ]
+    },
+    {
+      "image": "PA60",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q2-origen-job",
+        "iv-q2-lactantius4-25",
+        "iv-q2-basil-last",
+        "iv-q2-ambrose-passion",
+        "iv-q2-ambrose-matthew28",
+        "iv-q2-ambrose-easter4",
+        "iv-q2-ambrose-cross55"
+      ],
+      "tranches": [
+        "T52"
+      ]
+    },
+    {
+      "image": "PA60-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q2-ambrose-cross55",
+        "iv-q2-cyril-john8-17a",
+        "iv-q2-cyril-john8-17b"
+      ],
+      "tranches": [
+        "T52",
+        "T53"
+      ]
+    },
+    {
+      "image": "PA61",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q2-cyril-john8-17b",
+        "iv-q2-bernard-epiphany1",
+        "iv-q2-bernard-temple11",
+        "iv-q2-bernard-sentences1",
+        "iv-q2-bernard-sentences2"
+      ],
+      "tranches": [
+        "T53",
+        "T54"
+      ]
+    },
+    {
+      "image": "PA61-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q2-bernard-sentences2",
+        "iv-q2-bernard-song22",
+        "iv-q2-jerome32",
+        "iv-q3-origen-various8",
+        "iv-q3-jerome-matthew",
+        "iv-q3-ambrose-luke",
+        "iv-q3-ambrose-faith3"
+      ],
+      "tranches": [
+        "T54"
+      ]
+    },
+    {
+      "image": "PA62",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q3-ambrose-faith2-3",
+        "iv-q3-ambrose-faith2-4a",
+        "iv-q3-ambrose-faith2-4b",
+        "iv-q3-ambrose-cross55a"
+      ],
+      "tranches": [
+        "T55"
+      ]
+    },
+    {
+      "image": "PA62-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "iv-q3-ambrose-cross55a",
+        "iv-q3-ambrose-cross55b",
+        "iv-q3-ambrose-cross56",
+        "iv-q3-aug-medit7a",
+        "iv-q3-aug-temp114"
+      ],
+      "tranches": [
+        "T55",
+        "T56"
+      ]
+    },
+    {
+      "image": "PA63",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "iv-q3-aug-temp114",
+        "iv-q3-aug-temp112",
+        "iv-q3-aug-questions55",
+        "iv-q3-aug-medit7b",
+        "iv-q3-bernard-passion"
+      ],
+      "tranches": [
+        "T56",
+        "T57"
+      ]
+    },
+    {
+      "image": "PA63-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "iv-q3-bernard-passion",
+        "iv-q3-bernard-supper1",
+        "iv-q3-bernard-supper2",
+        "iv-q3-bernard-song61",
+        "iv-q3-bernard-house34",
+        "iv-q3-bernard-song-composite"
+      ],
+      "tranches": [
+        "T57"
+      ]
+    },
+    {
+      "image": "PA64",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "iv-q3-bernard-song-composite",
+        "iv-q3-bernard-song62",
+        "iv-q3-bernard-fast1",
+        "iv-q3-bernard-pentecost2",
+        "iv-q3-bernard-song22",
+        "iv-q3-aug-creed2-6",
+        "iv-q4-apollo"
+      ],
+      "tranches": [
+        "T57",
+        "T58"
+      ]
+    },
+    {
+      "image": "PA64-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "iv-q4-apollo",
+        "iv-q4-sibyl-blows",
+        "iv-q4-sibyl-crown",
+        "iv-q4-sibyl-gall",
+        "iv-q4-sibyl-judaea",
+        "iv-q4-sibyl-veil"
+      ],
+      "tranches": [
+        "T58"
+      ]
+    },
+    {
+      "image": "PA65",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "iv-q4-sibyl-resurrection",
+        "iv-q4-augustine16"
+      ],
+      "tranches": [
+        "T58"
+      ]
+    },
+    {
+      "image": "PA65-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "v-catena-ps8",
+        "v-catena-psalms",
+        "v-catena-isaiah",
+        "v-catena-hosea",
+        "v-catena-matthew13",
+        "v-catena-john20",
+        "v-catena-boundaries"
+      ],
+      "tranches": [
+        "T59"
+      ]
+    },
+    {
+      "image": "PA66",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "v-catena-john20",
+        "v-catena-romans",
+        "v-catena-peter",
+        "v-catena-boundaries",
+        "v-q1-hilary10"
+      ],
+      "tranches": [
+        "T59",
+        "T60"
+      ]
+    },
+    {
+      "image": "PA66-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "v-q1-cyprian-ascension",
+        "v-q1-cyprian-creed1",
+        "v-q1-cyprian-creed2",
+        "v-q1-aug-matt55",
+        "v-q1-aug-felician",
+        "v-q1-aug-john102",
+        "v-q1-aug-orosius14",
+        "v-q1-cyril-john8-15"
+      ],
+      "tranches": [
+        "T60"
+      ]
+    },
+    {
+      "image": "PA67",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "v-q2-aug-ps101",
+        "v-q2-aug-ps120",
+        "v-q2-aug-faustus16-29",
+        "v-q2-aug-temp146",
+        "v-q3-aug-spirit16",
+        "v-q3-aug-temp150a"
+      ],
+      "tranches": [
+        "T61"
+      ]
+    },
+    {
+      "image": "PA67-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "v-q3-aug-temp176",
+        "v-q3-bernard-six",
+        "v-q3-bernard-ascension5",
+        "v-q3-aug-city15-18",
+        "vi-outline"
+      ],
+      "tranches": [
+        "T62"
+      ]
+    },
+    {
+      "image": "PA68",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-catena-genesis",
+        "vi-catena-histories",
+        "vi-catena-psalms",
+        "vi-catena-eccles",
+        "vi-catena-wisdom",
+        "vi-catena-isaiah",
+        "vi-catena-prophets",
+        "vi-catena-gospels",
+        "vi-catena-acts",
+        "vi-catena-romans"
+      ],
+      "tranches": [
+        "T63"
+      ]
+    },
+    {
+      "image": "PA68-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-catena-romans",
+        "vi-catena-epistles",
+        "vi-q1-epiphanius"
+      ],
+      "tranches": [
+        "T63",
+        "T64"
+      ]
+    },
+    {
+      "image": "PA69",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q1-epiphanius",
+        "vi-q1-trinity2",
+        "vi-q1-orosius10",
+        "vi-q1-faith-creed9",
+        "vi-q1-faith-peter11",
+        "vi-q1-cyril11",
+        "vi-q1-cyril9"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA69-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q1-cyril9",
+        "vi-q1-gregory",
+        "vi-q2-tertullian",
+        "vi-q2-basil",
+        "vi-q2-clerics"
+      ],
+      "tranches": [
+        "T64"
+      ]
+    },
+    {
+      "image": "PA70",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q2-ambrose1",
+        "vi-q2-john32",
+        "vi-q2-john32-vessel",
+        "vi-q2-john74",
+        "vi-q2-questions93",
+        "vi-q2-miracles",
+        "vi-q2-received-poured",
+        "vi-q2-faustus15",
+        "vi-q2-cyril2"
+      ],
+      "tranches": [
+        "T65",
+        "T66"
+      ]
+    },
+    {
+      "image": "PA70-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q2-cyril2",
+        "vi-q2-cyril6",
+        "vi-q3-basil-gap",
+        "vi-q3-basil-faith"
+      ],
+      "tranches": [
+        "T66"
+      ]
+    },
+    {
+      "image": "PA71",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q3-basil-gap",
+        "vi-q3-basil-faith",
+        "vi-q3-basil-rays",
+        "vi-q3-basil15"
+      ],
+      "tranches": [
+        "T66"
+      ]
+    },
+    {
+      "image": "PA71-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q3-cyprian-letter",
+        "vi-q3-romans8",
+        "vi-q3-seal",
+        "vi-q3-meditations9",
+        "vi-q3-simplician-variants",
+        "vi-q3-simplician"
+      ],
+      "tranches": [
+        "T67"
+      ]
+    },
+    {
+      "image": "PA72",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q3-simplician",
+        "vi-q3-cyril-shield",
+        "vi-q3-bernard74",
+        "vi-q3-fulgentius-monimus",
+        "vi-q3-cyril-trinity7",
+        "vi-q3-cyril-withus"
+      ],
+      "tranches": [
+        "T67",
+        "T68"
+      ]
+    },
+    {
+      "image": "PA72-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q3-cyril-withus",
+        "vi-q3-augustine-teacher",
+        "vi-q3-augustine-tree",
+        "vi-q4-tertullian",
+        "vi-q4-chrysostom"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA73",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "vi-q4-true-life18",
+        "vi-q4-trinity2",
+        "vi-q4-gregory",
+        "vi-q5-six-senses"
+      ],
+      "tranches": [
+        "T68",
+        "T69"
+      ]
+    },
+    {
+      "image": "PA73-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA74",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T69",
+        "T70"
+      ]
+    },
+    {
+      "image": "PA74-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q1-origen"
+      ],
+      "tranches": [
+        "T70",
+        "T71"
+      ]
+    },
+    {
+      "image": "PA75",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q1-origen"
+      ],
+      "tranches": [
+        "T71",
+        "T72"
+      ]
+    },
+    {
+      "image": "PA75-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q2-chrysostom"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA76",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q2-chrysostom",
+        "vii-q3-homily5"
+      ],
+      "tranches": [
+        "T72",
+        "T73"
+      ]
+    },
+    {
+      "image": "PA76-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q3-homily5"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA77",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T73",
+        "T74"
+      ]
+    },
+    {
+      "image": "PA77-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q4-ambrose"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA78",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q4-ambrose"
+      ],
+      "tranches": [
+        "T74",
+        "T75"
+      ]
+    },
+    {
+      "image": "PA78-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA79",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q5-nous",
+        "vii-q5-gregory-song"
+      ],
+      "tranches": [
+        "T75"
+      ]
+    },
+    {
+      "image": "PA79-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "vii-q5-gregory-song"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA80",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T75",
+        "T76"
+      ]
+    },
+    {
+      "image": "PA80-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q1-hilary"
+      ],
+      "tranches": [
+        "T76",
+        "T77"
+      ]
+    },
+    {
+      "image": "PA81",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q1-hilary"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA81-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q1-basil-repeat"
+      ],
+      "tranches": [
+        "T77"
+      ]
+    },
+    {
+      "image": "PA82",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q1-basil-repeat",
+        "viii-q1-chrysostom-names"
+      ],
+      "tranches": [
+        "T78"
+      ]
+    },
+    {
+      "image": "PA82-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q1-gregory-names"
+      ],
+      "tranches": [
+        "T79"
+      ]
+    },
+    {
+      "image": "PA83",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q1-gregory-names"
+      ],
+      "tranches": [
+        "T79",
+        "T80"
+      ]
+    },
+    {
+      "image": "PA83-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q2-flesh-matter"
+      ],
+      "tranches": [
+        "T80"
+      ]
+    },
+    {
+      "image": "PA84",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T81"
+      ]
+    },
+    {
+      "image": "PA84-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q3-brethren"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA85",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q3-brethren"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA85-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q3-athenagoras"
+      ],
+      "tranches": [
+        "T81",
+        "T82"
+      ]
+    },
+    {
+      "image": "PA86",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T82",
+        "T83"
+      ]
+    },
+    {
+      "image": "PA86-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "viii-q5-michael-fellowship"
+      ],
+      "tranches": [
+        "T83"
+      ]
+    },
+    {
+      "image": "PA87",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T84"
+      ]
+    },
+    {
+      "image": "PA87-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA88",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ix-q2-jerome"
+      ],
+      "tranches": [
+        "T84",
+        "T85"
+      ]
+    },
+    {
+      "image": "PA88-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ix-q2-jerome",
+        "ix-q2-origin16"
+      ],
+      "tranches": [
+        "T85",
+        "T86"
+      ]
+    },
+    {
+      "image": "PA89",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ix-q2-origin15",
+        "ix-q2-origin16"
+      ],
+      "tranches": [
+        "T86",
+        "T87"
+      ]
+    },
+    {
+      "image": "PA89-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T87",
+        "T88"
+      ]
+    },
+    {
+      "image": "PA90",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "ix-q2-luther-fac"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA90-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA91",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T88"
+      ]
+    },
+    {
+      "image": "PA91-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T89"
+      ]
+    },
+    {
+      "image": "PA92",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T89",
+        "T90"
+      ]
+    },
+    {
+      "image": "PA92-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T90",
+        "T91"
+      ]
+    },
+    {
+      "image": "PA93",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T91",
+        "T92"
+      ]
+    },
+    {
+      "image": "PA93-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T92",
+        "T93"
+      ]
+    },
+    {
+      "image": "PA94",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA94-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T93",
+        "T94"
+      ]
+    },
+    {
+      "image": "PA95",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T94",
+        "T95"
+      ]
+    },
+    {
+      "image": "PA95-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA96",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T95",
+        "T96"
+      ]
+    },
+    {
+      "image": "PA96-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [
+        "x-q1-bernard"
+      ],
+      "tranches": [
+        "T96",
+        "T97"
+      ]
+    },
+    {
+      "image": "PA97",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA97-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA98",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 2,
+      "note_ids": [],
+      "tranches": [
+        "T97",
+        "T98",
+        "T99"
+      ]
+    },
+    {
+      "image": "PA98-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T99",
+        "T100"
+      ]
+    },
+    {
+      "image": "PA99",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T100",
+        "T101"
+      ]
+    },
+    {
+      "image": "PA99-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "x-q5-chrysostom19"
+      ],
+      "tranches": [
+        "T101"
+      ]
+    },
+    {
+      "image": "PA100",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "x-q5-chrysostom19"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA100-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T101",
+        "T102",
+        "T103"
+      ]
+    },
+    {
+      "image": "PA101",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T103"
+      ]
+    },
+    {
+      "image": "PA101-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T104"
+      ]
+    },
+    {
+      "image": "PA102",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T105"
+      ]
+    },
+    {
+      "image": "PA102-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-proverbs19",
+        "xi-romans7-first",
+        "xi-romans7-last"
+      ],
+      "tranches": [
+        "T106"
+      ]
+    },
+    {
+      "image": "PA103",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-romans7-first",
+        "xi-romans7-last"
+      ],
+      "tranches": [
+        "T106",
+        "T107",
+        "T108"
+      ]
+    },
+    {
+      "image": "PA103-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q2-city14"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA104",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q2-city14"
+      ],
+      "tranches": [
+        "T108",
+        "T109"
+      ]
+    },
+    {
+      "image": "PA104-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q3-grace12"
+      ],
+      "tranches": [
+        "T110",
+        "T111"
+      ]
+    },
+    {
+      "image": "PA105",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q3-grace12",
+        "xi-q3-twoletters25"
+      ],
+      "tranches": [
+        "T111",
+        "T112"
+      ]
+    },
+    {
+      "image": "PA105-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q3-twoletters25",
+        "xi-q3-pelagians3-whole"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA106",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q3-pelagians3-whole"
+      ],
+      "tranches": [
+        "T112",
+        "T113"
+      ]
+    },
+    {
+      "image": "PA106-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T113",
+        "T114"
+      ]
+    },
+    {
+      "image": "PA107",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T115"
+      ]
+    },
+    {
+      "image": "PA107-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T116",
+        "T117"
+      ]
+    },
+    {
+      "image": "PA108",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T117"
+      ]
+    },
+    {
+      "image": "PA108-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q4-hypo-beast"
+      ],
+      "tranches": [
+        "T118",
+        "T119"
+      ]
+    },
+    {
+      "image": "PA109",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q4-hypo-beast"
+      ],
+      "tranches": [
+        "T119",
+        "T120"
+      ]
+    },
+    {
+      "image": "PA109-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T120",
+        "T121"
+      ]
+    },
+    {
+      "image": "PA110",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xi-q4-fulgentius-david"
+      ],
+      "tranches": [
+        "T121"
+      ]
+    },
+    {
+      "image": "PA110-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T122",
+        "T123"
+      ]
+    },
+    {
+      "image": "PA111",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T123"
+      ]
+    },
+    {
+      "image": "PA111-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T123",
+        "T124"
+      ]
+    },
+    {
+      "image": "PA112",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T124",
+        "T125"
+      ]
+    },
+    {
+      "image": "PA112-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T125",
+        "T126"
+      ]
+    },
+    {
+      "image": "PA113",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q2-fulgentius-good"
+      ],
+      "tranches": [
+        "T126"
+      ]
+    },
+    {
+      "image": "PA113-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T127"
+      ]
+    },
+    {
+      "image": "PA114",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T128",
+        "T129"
+      ]
+    },
+    {
+      "image": "PA114-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T129",
+        "T130"
+      ]
+    },
+    {
+      "image": "PA115",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T130"
+      ]
+    },
+    {
+      "image": "PA115-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q4-freechoice33"
+      ],
+      "tranches": [
+        "T131"
+      ]
+    },
+    {
+      "image": "PA116",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q4-freechoice33"
+      ],
+      "tranches": [
+        "T131",
+        "T132"
+      ]
+    },
+    {
+      "image": "PA116-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q5-chrys-gen3"
+      ],
+      "tranches": [
+        "T133",
+        "T134"
+      ]
+    },
+    {
+      "image": "PA117",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q5-chrys-gen3"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA117-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q5-peter34"
+      ],
+      "tranches": [
+        "T134",
+        "T135"
+      ]
+    },
+    {
+      "image": "PA118",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q6-predestination14"
+      ],
+      "tranches": [
+        "T136"
+      ]
+    },
+    {
+      "image": "PA118-IA1",
+      "classification": "duplicate",
+      "duplicate_of": "PA117-IA1",
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q5-peter34",
+        "xii-q6-predestination14"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA118-IA2",
+      "classification": "duplicate",
+      "duplicate_of": "PA118",
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA118-IA3",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q6-predestination14"
+      ],
+      "tranches": [
+        "T136",
+        "T137",
+        "T138"
+      ]
+    },
+    {
+      "image": "PA119",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T138",
+        "T139"
+      ]
+    },
+    {
+      "image": "PA119-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T139"
+      ]
+    },
+    {
+      "image": "PA120",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T139",
+        "T140",
+        "T141"
+      ]
+    },
+    {
+      "image": "PA120-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q7-enchir99"
+      ],
+      "tranches": [
+        "T141",
+        "T142",
+        "T143"
+      ]
+    },
+    {
+      "image": "PA121",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xii-q7-enchir99"
+      ],
+      "tranches": [
+        "T143"
+      ]
+    },
+    {
+      "image": "PA121-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T144"
+      ]
+    },
+    {
+      "image": "PA122",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T144"
+      ]
+    },
+    {
+      "image": "PA122-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T145"
+      ]
+    },
+    {
+      "image": "PA123",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q2-ambrose-apology"
+      ],
+      "tranches": [
+        "T146"
+      ]
+    },
+    {
+      "image": "PA123-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q2-ambrose-apology"
+      ],
+      "tranches": [
+        "T146",
+        "T147"
+      ]
+    },
+    {
+      "image": "PA124",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T147"
+      ]
+    },
+    {
+      "image": "PA124-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T148"
+      ]
+    },
+    {
+      "image": "PA125",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q3-sermon14"
+      ],
+      "tranches": [
+        "T149"
+      ]
+    },
+    {
+      "image": "PA125-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T150"
+      ]
+    },
+    {
+      "image": "PA126",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q4-bernard-purification"
+      ],
+      "tranches": [
+        "T150"
+      ]
+    },
+    {
+      "image": "PA126-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q5-sermon14"
+      ],
+      "tranches": [
+        "T151",
+        "T152"
+      ]
+    },
+    {
+      "image": "PA127",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q7-tree"
+      ],
+      "tranches": [
+        "T151"
+      ]
+    },
+    {
+      "image": "PA127-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q7-tree"
+      ],
+      "tranches": [
+        "T152"
+      ]
+    },
+    {
+      "image": "PA128",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T153"
+      ]
+    },
+    {
+      "image": "PA128-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T153",
+        "T154"
+      ]
+    },
+    {
+      "image": "PA129",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiii-q8-marriage25"
+      ],
+      "tranches": [
+        "T154"
+      ]
+    },
+    {
+      "image": "PA129-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T155"
+      ]
+    },
+    {
+      "image": "PA130",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T155",
+        "T156"
+      ]
+    },
+    {
+      "image": "PA130-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T156",
+        "T157"
+      ]
+    },
+    {
+      "image": "PA131",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T157"
+      ]
+    },
+    {
+      "image": "PA131-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q1-law-aid"
+      ],
+      "tranches": [
+        "T157",
+        "T158"
+      ]
+    },
+    {
+      "image": "PA132",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [],
+      "tranches": [
+        "T158"
+      ]
+    },
+    {
+      "image": "PA132-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q1-cyril",
+        "xiv-q2-chrysostom",
+        "xiv-q2-jerome",
+        "xiv-q2-ambrose-letter",
+        "xiv-q2-ambrose-cor",
+        "xiv-q2-pelagius",
+        "xiv-q2-john3a",
+        "xiv-q2-john3b"
+      ],
+      "tranches": [
+        "T158",
+        "T159"
+      ]
+    },
+    {
+      "image": "PA133",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q2-john3c",
+        "xiv-q2-spirit",
+        "xiv-q2-cyril8",
+        "xiv-q2-cyril1",
+        "xiv-q2-cyril2",
+        "xiv-q2-bernard"
+      ],
+      "tranches": [
+        "T159",
+        "T160"
+      ]
+    },
+    {
+      "image": "PA133-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q3-irenaeus",
+        "xiv-q3-gal",
+        "xiv-q3-conscience",
+        "xiv-q3-millstone",
+        "xiv-q3-jacob"
+      ],
+      "tranches": [
+        "T160",
+        "T161"
+      ]
+    },
+    {
+      "image": "PA134",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q3-jacob",
+        "xiv-q3-grace",
+        "xiv-q3-spirit4",
+        "xiv-q3-spirit4b",
+        "xiv-q3-spirit4c",
+        "xiv-q3-questions66",
+        "xiv-q3-pelagius3",
+        "xiv-q3-hilary",
+        "xiv-q3-ps77",
+        "xiv-q3-perfection"
+      ],
+      "tranches": [
+        "T161"
+      ]
+    },
+    {
+      "image": "PA134-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q4-irenaeus",
+        "xiv-q4-epiphanius",
+        "xiv-q4-phil",
+        "xiv-q4-gal",
+        "xiv-q4-galb",
+        "xiv-q4-john"
+      ],
+      "tranches": [
+        "T161",
+        "T162"
+      ]
+    },
+    {
+      "image": "PA135",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q5-tertullian",
+        "xiv-q5-rom3",
+        "xiv-q5-rom4",
+        "xiv-q5-exodus",
+        "xiv-q5-numbers"
+      ],
+      "tranches": [
+        "T162",
+        "T163"
+      ]
+    },
+    {
+      "image": "PA135-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q5-epiphanius",
+        "xiv-q5-hilary",
+        "xiv-q5-romans4",
+        "xiv-q5-chrys-gal3",
+        "xiv-q5-chrys-gal5",
+        "xiv-q5-jerome2",
+        "xiv-q5-jerome2b",
+        "xiv-q5-jerome-syllogism"
+      ],
+      "tranches": [
+        "T163",
+        "T164"
+      ]
+    },
+    {
+      "image": "PA136",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q5-jerome-syllogism",
+        "xiv-q5-ambrose-gal2",
+        "xiv-q5-ambrose-gal3",
+        "xiv-q5-ambrose-rom2",
+        "xiv-q5-ambrose-letter71",
+        "xiv-q5-ambrose-oration",
+        "xiv-q5-ambrose-flight",
+        "xiv-q5-ambrose-gal3b",
+        "xiv-q5-ambrose-luke5"
+      ],
+      "tranches": [
+        "T164",
+        "T165"
+      ]
+    },
+    {
+      "image": "PA136-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q5-ambrose-luke5",
+        "xiv-q5-jacob-again",
+        "xiv-q5-ambrose-gal2b",
+        "xiv-q5-ambrose-gal5",
+        "xiv-q5-ps83",
+        "xiv-q5-simplicianus",
+        "xiv-q5-homily27"
+      ],
+      "tranches": [
+        "T165",
+        "T166"
+      ]
+    },
+    {
+      "image": "PA137",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q5-homily27",
+        "xiv-q5-pelagius34",
+        "xiv-q5-pelagius45",
+        "xiv-q5-pelagius45b",
+        "xiv-q5-spirit8",
+        "xiv-q5-spirit9",
+        "xiv-q5-spirit26",
+        "xiv-q5-bernard-magd",
+        "xiv-q6-chrysostom"
+      ],
+      "tranches": [
+        "T166",
+        "T167"
+      ]
+    },
+    {
+      "image": "PA137-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q6-epiphanius",
+        "xiv-q6-ambrose-gal1",
+        "xiv-q6-ambrose-preface",
+        "xiv-q6-ambrose-gal3",
+        "xiv-q6-ambrose-letter71",
+        "xiv-q6-ambrose-rom5"
+      ],
+      "tranches": [
+        "T168"
+      ]
+    },
+    {
+      "image": "PA138",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q6-ambrose-rom5",
+        "xiv-q6-flight3",
+        "xiv-q6-jacob4",
+        "xiv-q6-sermon6",
+        "xiv-q7-chrysostom"
+      ],
+      "tranches": [
+        "T168",
+        "T169"
+      ]
+    },
+    {
+      "image": "PA138-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q7-letter71",
+        "xiv-q7-luke7",
+        "xiv-q7-jacob4",
+        "xiv-q7-jacob6"
+      ],
+      "tranches": [
+        "T170"
+      ]
+    },
+    {
+      "image": "PA139",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xiv-q7-jacob6",
+        "xiv-q7-pelagius4",
+        "xiv-q7-letter200"
+      ],
+      "tranches": [
+        "T170"
+      ]
+    },
+    {
+      "image": "PA139-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-scripture-opening"
+      ],
+      "tranches": [
+        "T171"
+      ]
+    },
+    {
+      "image": "PA140",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-scripture-david",
+        "xv-scripture-manasseh",
+        "xv-scripture-prayer",
+        "xv-scripture-judith",
+        "xv-scripture-sirach"
+      ],
+      "tranches": [
+        "T171"
+      ]
+    },
+    {
+      "image": "PA140-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-scripture-sirach17",
+        "xv-scripture-isaiah",
+        "xv-scripture-jeremiah",
+        "xv-scripture-ezekiel9",
+        "xv-scripture-ezekiel18"
+      ],
+      "tranches": [
+        "T172"
+      ]
+    },
+    {
+      "image": "PA141",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-scripture-prophets-end",
+        "xv-scripture-gospels-pointers",
+        "xv-scripture-acts",
+        "xv-scripture-epistles",
+        "xv-scripture-close"
+      ],
+      "tranches": [
+        "T173"
+      ]
+    },
+    {
+      "image": "PA141-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q1-tertullian-marcion",
+        "xv-q1-tertullian-repentance",
+        "xv-q1-hilary118",
+        "xv-q1-hilary137",
+        "xv-q1-hilary137-again",
+        "xv-q1-hilary135",
+        "xv-q1-lactantius",
+        "xv-q1-chrysostom"
+      ],
+      "tranches": [
+        "T174"
+      ]
+    },
+    {
+      "image": "PA142",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q1-jerome",
+        "xv-q1-antioch",
+        "xv-q1-ambrose",
+        "xv-q1-soliloquies",
+        "xv-q1-dogmas",
+        "xv-q1-romans",
+        "xv-q1-gregory",
+        "xv-q1-fulgentius"
+      ],
+      "tranches": [
+        "T175"
+      ]
+    },
+    {
+      "image": "PA142-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q2-tertullian",
+        "xv-q2-hilary2",
+        "xv-q2-hilary2-again",
+        "xv-q2-feet",
+        "xv-q2-feet-again"
+      ],
+      "tranches": [
+        "T176"
+      ]
+    },
+    {
+      "image": "PA143",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q2-timothy",
+        "xv-q2-antioch3",
+        "xv-q2-antioch80",
+        "xv-q2-ambrose4",
+        "xv-q2-christian-life"
+      ],
+      "tranches": [
+        "T177"
+      ]
+    },
+    {
+      "image": "PA143-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q2-life-again",
+        "xv-q2-life-love",
+        "xv-q2-life3",
+        "xv-q2-questions102"
+      ],
+      "tranches": [
+        "T178"
+      ]
+    },
+    {
+      "image": "PA144",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q2-questions102",
+        "xv-q2-questions102-again",
+        "xv-q2-fulgentius",
+        "xv-q3-hilary",
+        "xv-q3-feet",
+        "xv-q3-lactantius"
+      ],
+      "tranches": [
+        "T178"
+      ]
+    },
+    {
+      "image": "PA144-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q3-tripartite",
+        "xv-q3-furia",
+        "xv-q3-song58",
+        "xv-q3-letter3",
+        "xv-q3-letter76",
+        "xv-q3-repentance2"
+      ],
+      "tranches": [
+        "T179"
+      ]
+    },
+    {
+      "image": "PA145",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q3-repentance2",
+        "xv-q3-david",
+        "xv-q3-luke15",
+        "xv-q3-truefalse5",
+        "xv-q3-truefalse8",
+        "xv-q3-homily43",
+        "xv-q3-invocation197",
+        "xv-q3-circumcision2"
+      ],
+      "tranches": [
+        "T179",
+        "T180"
+      ]
+    },
+    {
+      "image": "PA145-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q3-circumcision2",
+        "xv-q3-song17",
+        "xv-q3-psalm2",
+        "xv-q3-psalm3",
+        "xv-q3-habakkuk",
+        "xv-q3-meditations11"
+      ],
+      "tranches": [
+        "T180",
+        "T181"
+      ]
+    },
+    {
+      "image": "PA146",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q3-meditations11",
+        "xv-q3-gregory",
+        "xv-q4-tertullian",
+        "xv-q4-origen9"
+      ],
+      "tranches": [
+        "T181",
+        "T182"
+      ]
+    },
+    {
+      "image": "PA146-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-origen9",
+        "xv-q4-epiphanius59",
+        "xv-q4-genesis19",
+        "xv-q4-antioch40",
+        "xv-q4-repentance3",
+        "xv-q4-corinthians10",
+        "xv-q4-jerome33",
+        "xv-q4-ambrose5",
+        "xv-q4-invocation101",
+        "xv-q4-psalm94"
+      ],
+      "tranches": [
+        "T182",
+        "T183"
+      ]
+    },
+    {
+      "image": "PA147",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-psalm94",
+        "xv-q4-psalm129",
+        "xv-q4-john33",
+        "xv-q4-questions102"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA147-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-questions102",
+        "xv-q4-laurentius65",
+        "xv-q4-cyril17"
+      ],
+      "tranches": [
+        "T183",
+        "T184"
+      ]
+    },
+    {
+      "image": "PA148",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-cyril17",
+        "xv-q4-cyril17-again"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA148-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-cyril17-again",
+        "xv-q4-cyril26",
+        "xv-q4-magdalene"
+      ],
+      "tranches": [
+        "T184",
+        "T185"
+      ]
+    },
+    {
+      "image": "PA149",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-magdalene",
+        "xv-q4-allsaints1",
+        "xv-q4-allsaints-again",
+        "xv-q4-martin",
+        "xv-q4-house34",
+        "xv-q4-sentences"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA149-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-sentences",
+        "xv-q4-fulgentius7",
+        "xv-q4-fulgentius-depth",
+        "xv-q4-fulgentius-baptism",
+        "xv-q4-fulgentius-seek"
+      ],
+      "tranches": [
+        "T185",
+        "T186",
+        "T187"
+      ]
+    },
+    {
+      "image": "PA150",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-fulgentius-seek",
+        "xv-q4-fulgentius-abundance",
+        "xv-q4-fulgentius-samaritan",
+        "xv-q4-truefalse5-again",
+        "xv-q4-truefalse-daily",
+        "xv-q4-creed1-6"
+      ],
+      "tranches": [
+        "T187",
+        "T188",
+        "T189"
+      ]
+    },
+    {
+      "image": "PA150-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q4-creed1-6",
+        "xv-q4-questions102-end",
+        "xv-q5-basil",
+        "xv-q5-antioch77",
+        "xv-q5-psalm50"
+      ],
+      "tranches": [
+        "T187"
+      ]
+    },
+    {
+      "image": "PA151",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q5-gregory25",
+        "xv-q5-peterpaul3",
+        "xv-q5-peterpaul-again",
+        "xv-q5-conversion1",
+        "xv-q6-supper"
+      ],
+      "tranches": [
+        "T188"
+      ]
+    },
+    {
+      "image": "PA151-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q6-supper",
+        "xv-q6-passion",
+        "xv-q6-sabinianus",
+        "xv-q6-daughter",
+        "xv-q6-calling",
+        "xv-q6-fulgentius-time",
+        "xv-q6-fulgentius-limitation",
+        "xv-q6-fulgentius-late"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA152",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q6-fulgentius-late",
+        "xv-q6-fulgentius-vineyard",
+        "xv-q7-cyprian4",
+        "xv-q7-exhortation",
+        "xv-q7-exhortation-assurance",
+        "xv-q7-exhortation-sins",
+        "xv-q7-soliloquies17"
+      ],
+      "tranches": [
+        "T188",
+        "T189"
+      ]
+    },
+    {
+      "image": "PA152-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q7-homily40",
+        "xv-q7-homily40-again",
+        "xv-q7-celestine",
+        "xv-q8-origen37"
+      ],
+      "tranches": [
+        "T190"
+      ]
+    },
+    {
+      "image": "PA153",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q8-origen37",
+        "xv-q8-numbers10",
+        "xv-q8-baptism",
+        "xv-q8-matthew14",
+        "xv-q8-susanna",
+        "xv-q8-song55",
+        "xv-q8-psalm102"
+      ],
+      "tranches": [
+        "T190",
+        "T191"
+      ]
+    },
+    {
+      "image": "PA153-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q8-psalm102",
+        "xv-q8-john33",
+        "xv-q8-johnepistle1",
+        "xv-q8-innocence71",
+        "xv-q8-homily42",
+        "xv-q8-brothers71",
+        "xv-q8-brothers71-again"
+      ],
+      "tranches": [
+        "T191"
+      ]
+    },
+    {
+      "image": "PA154",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q8-brothers71-third",
+        "xv-q8-homily43",
+        "xv-q8-gregory-apology",
+        "xv-q8-gregory-again",
+        "xv-q8-house37",
+        "xv-q8-conversion1",
+        "xv-q8-skin"
+      ],
+      "tranches": [
+        "T192",
+        "T193"
+      ]
+    },
+    {
+      "image": "PA154-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q8-skin",
+        "xv-q9-lapsed5",
+        "xv-q9-novatian",
+        "xv-q9-demetrian",
+        "xv-q9-epiphanius59"
+      ],
+      "tranches": [
+        "T193"
+      ]
+    },
+    {
+      "image": "PA155",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q9-epiphanius-again",
+        "xv-q9-genesis19",
+        "xv-q9-matthew14",
+        "xv-q9-miserere1",
+        "xv-q9-psalm32"
+      ],
+      "tranches": [
+        "T194"
+      ]
+    },
+    {
+      "image": "PA155-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q9-psalm32",
+        "xv-q9-epiphany2",
+        "xv-q9-annunciation3",
+        "xv-q10-tertullian",
+        "xv-q10-tertullian-again"
+      ],
+      "tranches": [
+        "T194",
+        "T195"
+      ]
+    },
+    {
+      "image": "PA156",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q10-tertullian-again",
+        "xv-q10-irenaeus37",
+        "xv-q10-isaiah4",
+        "xv-q10-luke27",
+        "xv-q10-supper",
+        "xv-q10-supper-thief"
+      ],
+      "tranches": [
+        "T195"
+      ]
+    },
+    {
+      "image": "PA156-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q10-supper-confession",
+        "xv-q10-chrysostom",
+        "xv-q10-invocation72",
+        "xv-q10-homily41",
+        "xv-q10-psalm85",
+        "xv-q10-johnepistle4",
+        "xv-q10-questions30"
+      ],
+      "tranches": [
+        "T196"
+      ]
+    },
+    {
+      "image": "PA157",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q10-questions30",
+        "xv-q10-innocence240",
+        "xv-q10-house31",
+        "xv-q10-fulgentius",
+        "xv-q11-romans3",
+        "xv-q11-isaiah4",
+        "xv-q11-origen37"
+      ],
+      "tranches": [
+        "T196",
+        "T197"
+      ]
+    },
+    {
+      "image": "PA157-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q11-origen37",
+        "xv-q11-antioch40",
+        "xv-q11-thessalonians9",
+        "xv-q11-chrysostom",
+        "xv-q11-chrysostom-romans1",
+        "xv-q11-isaiah15",
+        "xv-q11-rusticus",
+        "xv-q11-rusticus-again",
+        "xv-q11-rusticus-seven",
+        "xv-q11-ambrose-field"
+      ],
+      "tranches": [
+        "T197",
+        "T198"
+      ]
+    },
+    {
+      "image": "PA158",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q11-ambrose-field",
+        "xv-q11-ambrose-nineveh",
+        "xv-q11-ambrose-exhortation",
+        "xv-q11-ambrose-letter25",
+        "xv-q11-truefalse5",
+        "xv-q11-soliloquies10",
+        "xv-q11-brethren71",
+        "xv-q11-homily28",
+        "xv-q11-lifechrist3",
+        "xv-q11-life-limit"
+      ],
+      "tranches": [
+        "T198"
+      ]
+    },
+    {
+      "image": "PA158-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q11-life-limit",
+        "xv-q11-life-amorites",
+        "xv-q11-bernard-psalm3",
+        "xv-q11-bernard-consideration",
+        "xv-q12-tertullian",
+        "xv-q12-hilary1"
+      ],
+      "tranches": [
+        "T199"
+      ]
+    },
+    {
+      "image": "PA159",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q12-hilary1",
+        "xv-q12-hilary137",
+        "xv-q12-hilary137-again",
+        "xv-q12-basil",
+        "xv-q12-ambrose-remedy",
+        "xv-q12-ambrose-public",
+        "xv-q12-canticles3"
+      ],
+      "tranches": [
+        "T199",
+        "T200"
+      ]
+    },
+    {
+      "image": "PA159-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q12-canticles3",
+        "xv-q12-john33",
+        "xv-q12-soliloquies",
+        "xv-q12-soliloquies9",
+        "xv-q12-questions126",
+        "xv-q12-questions126-again",
+        "xv-q12-gregory",
+        "xv-q12-paul1"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA160",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q12-paul1",
+        "xv-q12-bernard-psalm1",
+        "xv-q12-fulgentius7",
+        "xv-q13-antioch50",
+        "xv-q13-chrysostom3"
+      ],
+      "tranches": [
+        "T200",
+        "T201"
+      ]
+    },
+    {
+      "image": "PA160-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xv-q13-chrysostom3",
+        "xv-q13-jeremiah31",
+        "xv-q13-corinthians12",
+        "xv-q13-word",
+        "xv-q13-christ",
+        "xv-q13-truefalse2",
+        "xv-q13-peter31",
+        "xv-q13-psalm50"
+      ],
+      "tranches": [
+        "T201"
+      ]
+    },
+    {
+      "image": "PA161",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-scripture-lev10",
+        "xvi-scripture-num14",
+        "xvi-scripture-num16",
+        "xvi-scripture-deut12"
+      ],
+      "tranches": [
+        "T201"
+      ]
+    },
+    {
+      "image": "PA161-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-scripture-deut28",
+        "xvi-scripture-sam15",
+        "xvi-scripture-isa55",
+        "xvi-scripture-jer7",
+        "xvi-scripture-jer23",
+        "xvi-scripture-ps12",
+        "xvi-scripture-prov30",
+        "xvi-scripture-matt11",
+        "xvi-scripture-matt23",
+        "xvi-scripture-luke16",
+        "xvi-scripture-luke24",
+        "xvi-scripture-john5a",
+        "xvi-scripture-john5b",
+        "xvi-scripture-john5c",
+        "xvi-scripture-john8a",
+        "xvi-scripture-john8b",
+        "xvi-scripture-john12",
+        "xvi-scripture-acts17",
+        "xvi-scripture-rom1"
+      ],
+      "tranches": [
+        "T202",
+        "T203"
+      ]
+    },
+    {
+      "image": "PA162",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-scripture-acts17",
+        "xvi-scripture-rom1",
+        "xvi-scripture-rom10a",
+        "xvi-scripture-rom10b",
+        "xvi-scripture-rom15",
+        "xvi-scripture-cor1",
+        "xvi-scripture-tim3",
+        "xvi-scripture-heb4",
+        "xvi-scripture-james1",
+        "xvi-scripture-peter1",
+        "xvi-scripture-peter2",
+        "xvi-q1-tertullian",
+        "xvi-q1-irenaeus"
+      ],
+      "tranches": [
+        "T203"
+      ]
+    },
+    {
+      "image": "PA162-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q1-origen3",
+        "xvi-q1-hilary1",
+        "xvi-q1-hilary4",
+        "xvi-q1-hilary7",
+        "xvi-q1-hilary5",
+        "xvi-q1-cyprian",
+        "xvi-q1-cyprian-cont"
+      ],
+      "tranches": [
+        "T203"
+      ]
+    },
+    {
+      "image": "PA163",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q1-cyprian",
+        "xvi-q1-cyprian-cont",
+        "xvi-q1-cyprian8",
+        "xvi-q1-cyprian8-again",
+        "xvi-q1-titus1",
+        "xvi-q1-colossians7",
+        "xvi-q1-galatians1",
+        "xvi-q1-unfinished7",
+        "xvi-q1-ambrose31",
+        "xvi-q1-rebuke1"
+      ],
+      "tranches": [
+        "T204"
+      ]
+    },
+    {
+      "image": "PA163-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q1-cyril-queens",
+        "xvi-q1-city18",
+        "xvi-q1-justin",
+        "xvi-q2-resurrection",
+        "xvi-q2-utterance",
+        "xvi-q2-ignorance",
+        "xvi-q2-tertullian-repentance"
+      ],
+      "tranches": [
+        "T205",
+        "T206"
+      ]
+    },
+    {
+      "image": "PA164",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q2-tertullian-repentance",
+        "xvi-q2-origen5",
+        "xvi-q2-hilary3",
+        "xvi-q2-hilary1",
+        "xvi-q2-romans1",
+        "xvi-q2-romans1-again",
+        "xvi-q2-paradise2"
+      ],
+      "tranches": [
+        "T206"
+      ]
+    },
+    {
+      "image": "PA164-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q2-hexaemeron1-6",
+        "xvi-q2-john21",
+        "xvi-q2-justin-trinity",
+        "xvi-q3-jews",
+        "xvi-q3-marcion4",
+        "xvi-q3-porch"
+      ],
+      "tranches": [
+        "T207"
+      ]
+    },
+    {
+      "image": "PA165",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q3-porch",
+        "xvi-q3-order",
+        "xvi-q3-folio110",
+        "xvi-q3-apostles-knew",
+        "xvi-q3-wombs",
+        "xvi-q3-origen-isaiah7",
+        "xvi-q3-origen-lev5",
+        "xvi-q3-hilary-constantius"
+      ],
+      "tranches": [
+        "T207"
+      ]
+    },
+    {
+      "image": "PA165-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q3-chrys-matt41",
+        "xvi-q3-virgins3",
+        "xvi-q3-john49",
+        "xvi-q3-maxentius",
+        "xvi-q3-maxentius-synod",
+        "xvi-q4-exodus12"
+      ],
+      "tranches": [
+        "T208"
+      ]
+    },
+    {
+      "image": "PA166",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q4-exodus12",
+        "xvi-q4-lev9",
+        "xvi-q4-num27",
+        "xvi-q4-joshua8",
+        "xvi-q4-hilary3",
+        "xvi-q4-hilary4",
+        "xvi-q4-hilary4-account",
+        "xvi-q4-hilary5",
+        "xvi-q4-hilary8",
+        "xvi-q4-psalm65"
+      ],
+      "tranches": [
+        "T208",
+        "T209"
+      ]
+    },
+    {
+      "image": "PA166-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q4-psalm65",
+        "xvi-q4-psalm118",
+        "xvi-q4-constantius",
+        "xvi-q4-psalm125",
+        "xvi-q4-hilary4-causes",
+        "xvi-q4-hilary7",
+        "xvi-q4-hilary9",
+        "xvi-q4-hilary2",
+        "xvi-q4-hilary1-reader",
+        "xvi-q4-basil-spirit1",
+        "xvi-q4-genesis4"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA167",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q4-genesis4",
+        "xvi-q4-genesis15",
+        "xvi-q4-jerome-apology",
+        "xvi-q4-ambrosiaster-1cor1",
+        "xvi-q4-john9",
+        "xvi-q4-john29",
+        "xvi-q4-john40",
+        "xvi-q4-innocence27",
+        "xvi-q4-innocence193"
+      ],
+      "tranches": [
+        "T209",
+        "T210"
+      ]
+    },
+    {
+      "image": "PA167-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q4-innocence193",
+        "xvi-q4-morals1",
+        "xvi-q4-psalm95",
+        "xvi-q4-adimantus3",
+        "xvi-q4-usefulness3",
+        "xvi-q4-usefulness4",
+        "xvi-q4-usefulness11"
+      ],
+      "tranches": [
+        "T210",
+        "T211"
+      ]
+    },
+    {
+      "image": "PA168",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q4-usefulness11",
+        "xvi-q4-predestination1",
+        "xvi-q4-apostle14",
+        "xvi-q4-ladders1",
+        "xvi-q4-ladders2",
+        "xvi-q4-teaching",
+        "xvi-q4-montdieu"
+      ],
+      "tranches": [
+        "T211"
+      ]
+    },
+    {
+      "image": "PA168-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 1,
+      "note_ids": [
+        "xvi-q4-cyril8-2",
+        "xvi-q4-testament66",
+        "xvi-q5-origen25",
+        "xvi-q5-origen25-again",
+        "xvi-q5-basil-young",
+        "xvi-q5-theophilus"
+      ],
+      "tranches": [
+        "T212"
+      ]
+    },
+    {
+      "image": "PA169",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q5-perseverance20",
+        "xvi-q5-morals1-defect",
+        "xvi-q5-letter48",
+        "xvi-q5-letter86",
+        "xvi-q5-vincent",
+        "xvi-q5-vincent-again"
+      ],
+      "tranches": [
+        "T213"
+      ]
+    },
+    {
+      "image": "PA169-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q5-letter111",
+        "xvi-q5-letter112",
+        "xvi-q5-trinity3",
+        "xvi-q5-mirecius",
+        "xvi-q5-cresconius",
+        "xvi-q6-tertullian45"
+      ],
+      "tranches": [
+        "T213"
+      ]
+    },
+    {
+      "image": "PA170",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q6-irenaeus11",
+        "xvi-q6-jeremiah1",
+        "xvi-q6-tomb",
+        "xvi-q6-hilary3",
+        "xvi-q6-hilary-unbelief",
+        "xvi-q6-hilary135"
+      ],
+      "tranches": [
+        "T214"
+      ]
+    },
+    {
+      "image": "PA170-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q6-hilary135",
+        "xvi-q6-cyprian1-4",
+        "xvi-q6-galatians1",
+        "xvi-q6-genesis10",
+        "xvi-q6-genesis10-again",
+        "xvi-q6-genesis29"
+      ],
+      "tranches": [
+        "T214",
+        "T215"
+      ]
+    },
+    {
+      "image": "PA171",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q6-genesis29",
+        "xvi-q6-genesis36",
+        "xvi-q6-genesis47",
+        "xvi-q6-ambrose118",
+        "xvi-q6-ambrose63",
+        "xvi-q6-ambrose44"
+      ],
+      "tranches": [
+        "T215"
+      ]
+    },
+    {
+      "image": "PA171-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q6-merits22",
+        "xvi-q6-enchiridion4",
+        "xvi-q6-rebuke1",
+        "xvi-q6-usefulness5",
+        "xvi-q6-innocence67",
+        "xvi-q6-letter3",
+        "xvi-q6-genesis-literal2",
+        "xvi-q6-psalms-prologue"
+      ],
+      "tranches": [
+        "T216"
+      ]
+    },
+    {
+      "image": "PA172",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q6-psalms-prologue",
+        "xvi-q6-gerson-pope",
+        "xvi-q6-gerson-council",
+        "xvi-q6-innocence8",
+        "xvi-q6-gregory44",
+        "xvi-q6-tertullian17",
+        "xvi-q6-irenaeus-perfect",
+        "xvi-q6-irenaeus-melody",
+        "xvi-q6-cyril101",
+        "xvi-q6-cyril7"
+      ],
+      "tranches": [
+        "T216"
+      ]
+    },
+    {
+      "image": "PA172-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q6-cyril7",
+        "xvi-q6-maximinus1",
+        "xvi-q6-genesis20",
+        "xvi-q6-genesis20-again",
+        "xvi-q6-doctrine37",
+        "xvi-q6-wilderness56",
+        "xvi-q6-baptism2-3"
+      ],
+      "tranches": [
+        "T217"
+      ]
+    },
+    {
+      "image": "PA173",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvi-q7-origen19",
+        "xvi-q7-hilary5",
+        "xvii-outline"
+      ],
+      "tranches": [
+        "T217"
+      ]
+    },
+    {
+      "image": "PA173-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-outline",
+        "xvii-gen4",
+        "xvii-gen25",
+        "xvii-gen29",
+        "xvii-kings19",
+        "xvii-isa1",
+        "xvii-isa5"
+      ],
+      "tranches": [
+        "T218"
+      ]
+    },
+    {
+      "image": "PA174",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-isa10",
+        "xvii-isa46",
+        "xvii-isa49a",
+        "xvii-isa49b",
+        "xvii-isa55",
+        "xvii-isa60",
+        "xvii-ps12",
+        "xvii-ps63",
+        "xvii-ps65",
+        "xvii-ps74",
+        "xvii-ps79",
+        "xvii-ps80",
+        "xvii-ps83",
+        "xvii-ps84a",
+        "xvii-ps84b",
+        "xvii-ps85",
+        "xvii-ps87",
+        "xvii-matt8",
+        "xvii-matt16",
+        "xvii-john10",
+        "xvii-eph1",
+        "xvii-eph4",
+        "xvii-eph5a",
+        "xvii-eph5b",
+        "xvii-col1",
+        "xvii-tim3",
+        "xvii-tim2"
+      ],
+      "tranches": [
+        "T218"
+      ]
+    },
+    {
+      "image": "PA174-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q1-prescription-first",
+        "xvii-q1-prescription-unity"
+      ],
+      "tranches": [
+        "T219"
+      ]
+    },
+    {
+      "image": "PA175",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q1-prescription-knowledge",
+        "xvii-q1-marcion4",
+        "xvii-q1-repentance",
+        "xvii-q1-irenaeus-guard",
+        "xvii-q1-irenaeus-world",
+        "xvii-q1-irenaeus-repository"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA175-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q1-irenaeus-repository",
+        "xvii-q1-cyprian8",
+        "xvii-q1-cyprian-unity",
+        "xvii-q1-cyprian3",
+        "xvii-q1-epiphanius"
+      ],
+      "tranches": [
+        "T219"
+      ]
+    },
+    {
+      "image": "PA176",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q1-epiphanius-again",
+        "xvii-q1-epiphanius59",
+        "xvii-q1-chrysostom10",
+        "xvii-q1-ambrose3",
+        "xvii-q1-ambrose2",
+        "xvii-q1-john6",
+        "xvii-q1-questions45"
+      ],
+      "tranches": [
+        "T220"
+      ]
+    },
+    {
+      "image": "PA176-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q2-irenaeus40",
+        "xvii-q2-cyprian",
+        "xvii-q2-isaac5",
+        "xvii-q2-petilian2",
+        "xvii-q2-petilian3",
+        "xvii-q2-remove",
+        "xvii-q2-oracles",
+        "xvii-q2-headbody"
+      ],
+      "tranches": [
+        "T220"
+      ]
+    },
+    {
+      "image": "PA177",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q2-chapter10",
+        "xvii-q2-chapter11",
+        "xvii-q2-manichaeus5",
+        "xvii-q2-manichaeus-again",
+        "xvii-q2-manichaeus4"
+      ],
+      "tranches": [
+        "T221"
+      ]
+    },
+    {
+      "image": "PA177-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q2-bernard6",
+        "xvii-q3-origen1",
+        "xvii-q3-hilary2",
+        "xvii-q3-psalm126",
+        "xvii-q3-hilary6",
+        "xvii-q3-hilary-faith"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA178",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q3-hilary-faith",
+        "xvii-q3-hilary-revelation",
+        "xvii-q3-pentecost",
+        "xvii-q3-matthew55",
+        "xvii-q3-cyril4",
+        "xvii-q3-city18",
+        "xvii-q3-john124",
+        "xvii-q3-incarnation5"
+      ],
+      "tranches": [
+        "T221",
+        "T222"
+      ]
+    },
+    {
+      "image": "PA178-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q3-incarnation5",
+        "xvii-q3-ephesians2",
+        "xvii-q3-ambrose44",
+        "xvii-q3-reconsiderations21",
+        "xvii-q3-cyril-repeat1",
+        "xvii-q3-cyril-prelates"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA179",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q3-cyril-prelates",
+        "xvii-q3-bernard23",
+        "xvii-q3-bede1",
+        "xvii-q3-cyril-repeat2",
+        "xvii-q4-tertullian-nations"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA179-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q4-tertullian-nations",
+        "xvii-q4-tertullian-kingdom",
+        "xvii-q4-hilary7",
+        "xvii-q4-malchus"
+      ],
+      "tranches": [
+        "T222"
+      ]
+    },
+    {
+      "image": "PA180",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q4-theophilus",
+        "xvii-q4-innocence158",
+        "xvii-q4-struggle12",
+        "xvii-q4-city52",
+        "xvii-q5-ezekiel2",
+        "xvii-q5-joshua21"
+      ],
+      "tranches": [
+        "T223"
+      ]
+    },
+    {
+      "image": "PA180-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q5-joshua21",
+        "xvii-q5-cyprian3",
+        "xvii-q5-epiphanius61",
+        "xvii-q5-luciferians",
+        "xvii-q5-sermon21",
+        "xvii-q5-sermon21b"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA181",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q5-sermon21b",
+        "xvii-q5-john11a",
+        "xvii-q5-john11b",
+        "xvii-q5-john11c",
+        "xvii-q5-psalm119",
+        "xvii-q5-john6",
+        "xvii-q5-ignatius3"
+      ],
+      "tranches": [
+        "T223"
+      ]
+    },
+    {
+      "image": "PA181-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q6-cyprian",
+        "xvii-q6-elijah",
+        "xvii-q6-psalm128",
+        "xvii-q7-origen"
+      ],
+      "tranches": [
+        "T224"
+      ]
+    },
+    {
+      "image": "PA182",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q7-origen",
+        "xvii-q7-cyprian13",
+        "xvii-q7-cyprian13b",
+        "xvii-q7-unity",
+        "xvii-q7-unityb",
+        "xvii-q7-psalm92"
+      ],
+      "tranches": [
+        "T224"
+      ]
+    },
+    {
+      "image": "PA182-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xvii-q8-jerome28",
+        "xvii-q8-duties28a",
+        "xvii-q8-duties28b",
+        "xvii-q8-duties28c",
+        "xvii-q8-orations5",
+        "xvii-q8-emperor",
+        "xvii-q8-urban"
+      ],
+      "tranches": [
+        "T225"
+      ]
+    },
+    {
+      "image": "PA183",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-outline-first"
+      ],
+      "tranches": [
+        "T225"
+      ]
+    },
+    {
+      "image": "PA183-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-outline-first",
+        "xviii-outline-rest",
+        "xviii-sc-deut14",
+        "xviii-sc-deut19",
+        "xviii-sc-ex23",
+        "xviii-sc-ex34",
+        "xviii-sc-ex4",
+        "xviii-sc-is52",
+        "xviii-sc-is58",
+        "xviii-sc-jer5a"
+      ],
+      "tranches": [
+        "T226"
+      ]
+    },
+    {
+      "image": "PA184",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-sc-jer10",
+        "xviii-sc-jer15a",
+        "xviii-sc-jer15b",
+        "xviii-sc-jer20",
+        "xviii-sc-jer23",
+        "xviii-sc-jer48",
+        "xviii-sc-jer5b",
+        "xviii-sc-jer7",
+        "xviii-sc-mal2",
+        "xviii-sc-mal3",
+        "xviii-sc-matt2",
+        "xviii-sc-matt5",
+        "xviii-sc-matt7",
+        "xviii-sc-matt8",
+        "xviii-sc-nahum1",
+        "xviii-sc-prov29",
+        "xviii-sc-prov3",
+        "xviii-sc-ps105",
+        "xviii-sc-sir35",
+        "xviii-sc-sir7",
+        "xviii-sc-zech2"
+      ],
+      "tranches": [
+        "T226"
+      ]
+    },
+    {
+      "image": "PA184-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-sc-acts20-23",
+        "xviii-sc-cor3",
+        "xviii-sc-john4-20",
+        "xviii-sc-luke4-12",
+        "xviii-sc-matt9-28",
+        "xviii-sc-rom10-15"
+      ],
+      "tranches": [
+        "T227"
+      ]
+    },
+    {
+      "image": "PA185",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-sc-2cor2-6",
+        "xviii-sc-cor3",
+        "xviii-sc-cor4",
+        "xviii-sc-cor9-14",
+        "xviii-sc-eph4",
+        "xviii-sc-gal",
+        "xviii-sc-phil"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA185-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-sc-1tim",
+        "xviii-sc-2tim",
+        "xviii-sc-col3",
+        "xviii-sc-end",
+        "xviii-sc-heb13",
+        "xviii-sc-peter",
+        "xviii-sc-thess",
+        "xviii-sc-titus"
+      ],
+      "tranches": [
+        "T227"
+      ]
+    },
+    {
+      "image": "PA186",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q1-origen8",
+        "xviii-q1-cyprian111",
+        "xviii-q1-cyprian49",
+        "xviii-q1-dignity2",
+        "xviii-q1-dignity3"
+      ],
+      "tranches": [
+        "T228"
+      ]
+    },
+    {
+      "image": "PA186-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q1-dignity3",
+        "xviii-q1-dignity3b",
+        "xviii-q1-dignity3c",
+        "xviii-q1-ambrose521",
+        "xviii-q1-cyril813",
+        "xviii-q1-bernard12",
+        "xviii-q1-ignatius3"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA187",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q1-ignatius3",
+        "xviii-q1-ignatius3b",
+        "xviii-q1-ignatius7",
+        "xviii-q2-origen6",
+        "xviii-q2-ignatius7",
+        "xviii-q2-cyprian14a",
+        "xviii-q2-cyprian14b"
+      ],
+      "tranches": [
+        "T228",
+        "T229"
+      ]
+    },
+    {
+      "image": "PA187-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q2-cyprian14b",
+        "xviii-q2-cyprian14c",
+        "xviii-q2-novatian",
+        "xviii-q2-cyprian-repeat",
+        "xviii-q2-cyprian-provincial",
+        "xviii-q2-chrys-rom"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA188",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q2-chrys-rom",
+        "xviii-q2-oceanus",
+        "xviii-q2-bernard1",
+        "xviii-q2-bernard1b",
+        "xviii-q3-tertullian",
+        "xviii-q3-origenlev",
+        "xviii-q3-origenrom"
+      ],
+      "tranches": [
+        "T229"
+      ]
+    },
+    {
+      "image": "PA188-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q3-hilary8",
+        "xviii-q3-cyprian13a",
+        "xviii-q3-cyprian13b",
+        "xviii-q3-pompeius",
+        "xviii-q3-chrys-rom",
+        "xviii-q3-hannah5",
+        "xviii-q3-lazarus1"
+      ],
+      "tranches": [
+        "T230"
+      ]
+    },
+    {
+      "image": "PA189",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q3-lazarus1",
+        "xviii-q3-john323",
+        "xviii-q3-clerics",
+        "xviii-q3-ambrose521",
+        "xviii-q3-ambrose-treasury"
+      ],
+      "tranches": [
+        "T230"
+      ]
+    },
+    {
+      "image": "PA189-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q3-ambrose970",
+        "xviii-q3-orosius65",
+        "xviii-q3-degrees",
+        "xviii-q3-bernard59",
+        "xviii-q3-bernard78",
+        "xviii-q3-consideration1",
+        "xviii-q3-cyril247",
+        "xviii-q3-cyril327"
+      ],
+      "tranches": [
+        "T231"
+      ]
+    },
+    {
+      "image": "PA190",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q3-cyril327",
+        "xviii-q3-cyril521",
+        "xviii-q3-jeromelev",
+        "xviii-q3-city1919",
+        "xviii-q3-chrys-chair",
+        "xviii-q3-apostolic",
+        "xviii-q3-carthage4"
+      ],
+      "tranches": [
+        "T231"
+      ]
+    },
+    {
+      "image": "PA190-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q3-carthage6",
+        "xviii-q3-carthage4-hair",
+        "xviii-q4-origen10",
+        "xviii-q4-hilary8a",
+        "xviii-q4-hilary8b",
+        "xviii-q4-cyprian321",
+        "xviii-q4-chrysgen1"
+      ],
+      "tranches": [
+        "T232"
+      ]
+    },
+    {
+      "image": "PA191",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q4-chrysgen1",
+        "xviii-q4-luciferians",
+        "xviii-q4-fabiola",
+        "xviii-q4-titus1",
+        "xviii-q4-nepotian1",
+        "xviii-q4-nepotian2",
+        "xviii-q4-nepotian3",
+        "xviii-q4-nepotian4"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA191-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q4-nepotian4",
+        "xviii-q4-dignity4",
+        "xviii-q4-duties150",
+        "xviii-q4-ambrose16",
+        "xviii-q4-dignity15",
+        "xviii-q4-degrees1",
+        "xviii-q4-degrees2",
+        "xviii-q4-bernard59"
+      ],
+      "tranches": [
+        "T232",
+        "T233"
+      ]
+    },
+    {
+      "image": "PA192",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q4-bernard59",
+        "xviii-q4-bernard78",
+        "xviii-q4-consideration1",
+        "xviii-q4-cyril512a",
+        "xviii-q4-cyril512b",
+        "xviii-q4-gregory-apology",
+        "xviii-q4-gregory-apologyb"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA192-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q4-gregory-apologyb",
+        "xviii-q4-canon-gambling",
+        "xviii-q4-canon-interest",
+        "xviii-q5-cyprian13a",
+        "xviii-q5-cyprian13b",
+        "xviii-q5-lazarus1a",
+        "xviii-q5-lazarus1b"
+      ],
+      "tranches": [
+        "T233"
+      ]
+    },
+    {
+      "image": "PA193",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q5-ambrose228",
+        "xviii-q5-augustinejohn46",
+        "xviii-q5-ambrose83",
+        "xviii-q5-augustine64",
+        "xviii-q5-augustinegalatians",
+        "xviii-q5-bernard23"
+      ],
+      "tranches": [
+        "T234"
+      ]
+    },
+    {
+      "image": "PA193-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q5-bernard23",
+        "xviii-q5-bernard29",
+        "xviii-q5-cyril434",
+        "xviii-q5-gregorya",
+        "xviii-q5-gregoryb"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA194",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q5-gregoryb",
+        "xviii-q5-gregoryc",
+        "xviii-q5-gregoryd"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA194-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q5-gregoryd",
+        "xviii-q5-agde",
+        "xviii-q5-orleans",
+        "xviii-q6-chrysostomtimothy",
+        "xviii-q6-decretum61"
+      ],
+      "tranches": [
+        "T234"
+      ]
+    },
+    {
+      "image": "PA195",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q6-decretum71",
+        "xviii-q6-decretum113",
+        "xviii-q7-bede",
+        "xviii-q7-ambrose",
+        "xviii-q7-jerome",
+        "xviii-q7-clement"
+      ],
+      "tranches": [
+        "T235"
+      ]
+    },
+    {
+      "image": "PA195-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q8-decretuma",
+        "xviii-q8-decretumb",
+        "xviii-q8-decretumc",
+        "xviii-q8-decretumd"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA196",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q8-decretumd",
+        "xviii-q8-decretume",
+        "xviii-q8-petilian17",
+        "xviii-q8-cresconius36",
+        "xviii-q8-bernard66",
+        "xviii-q8-augustinejohn46"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA196-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q8-augustinejohn46",
+        "xviii-q9-jerome",
+        "xviii-q9-bernard23",
+        "xviii-q9-decretuma",
+        "xviii-q9-decretumb",
+        "xviii-q9-decretumc"
+      ],
+      "tranches": [
+        "T235",
+        "T236"
+      ]
+    },
+    {
+      "image": "PA197",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q9-decretumc",
+        "xviii-q9-decretumd",
+        "xviii-q9-chalcedon",
+        "xviii-q9-carthage",
+        "xviii-q10-epiphanius",
+        "xviii-q10-jerome",
+        "xviii-q10-justin"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA197-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q11-cyprian19",
+        "xviii-q11-ambrose631"
+      ],
+      "tranches": [
+        "T236"
+      ]
+    },
+    {
+      "image": "PA198",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q11-ambrose631b",
+        "xviii-q11-ambrose39",
+        "xviii-q12-origen16",
+        "xviii-q12-chrysostom15"
+      ],
+      "tranches": [
+        "T237"
+      ]
+    },
+    {
+      "image": "PA198-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q13-origen11",
+        "xviii-q13-epiphanius80",
+        "xviii-q13-chrysostom15",
+        "xviii-q13-jerome"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA199",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q13-jerome",
+        "xviii-q13-augustine220",
+        "xviii-q13-decretuma",
+        "xviii-q13-decretumb",
+        "xviii-q13-decretumc",
+        "xviii-q13-decretumd"
+      ],
+      "tranches": [
+        "T237"
+      ]
+    },
+    {
+      "image": "PA199-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q14-jerome",
+        "xviii-q14-decretuma",
+        "xviii-q14-decretumb",
+        "xviii-q14-decretumc",
+        "xviii-q14-decretumd",
+        "xviii-q14-decretume",
+        "xviii-q14-decretumf"
+      ],
+      "tranches": [
+        "T238"
+      ]
+    },
+    {
+      "image": "PA200",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q14-decretumf",
+        "xviii-q14-decretumg",
+        "xviii-q14-decretumh",
+        "xviii-q14-apostolica"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA200-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q14-apostolica",
+        "xviii-q14-apostolicb",
+        "xviii-q14-antherus",
+        "xviii-q14-leo54",
+        "xviii-q15-tertullian"
+      ],
+      "tranches": [
+        "T238",
+        "T239"
+      ]
+    },
+    {
+      "image": "PA201",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q15-tertullian",
+        "xviii-q15-origen16",
+        "xviii-q15-chrysostom11",
+        "xviii-q15-malachi1",
+        "xviii-q15-heliodorus",
+        "xviii-q15-jovinian1",
+        "xviii-q15-oceanus",
+        "xviii-q15-evagriusa",
+        "xviii-q15-evagriusb",
+        "xviii-q15-evagriusc"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA201-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q15-evagriusc",
+        "xviii-q15-dignity6",
+        "xviii-q15-dignity3a",
+        "xviii-q15-dignity3b",
+        "xviii-q15-ephesians4",
+        "xviii-q15-timothy3"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA202",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q15-timothy3",
+        "xviii-q15-ambrose531",
+        "xviii-q15-augustine126",
+        "xviii-q16-chrysostoma",
+        "xviii-q16-chrysostomb",
+        "xviii-q16-jerome",
+        "xviii-q16-ambrose78"
+      ],
+      "tranches": [
+        "T239",
+        "T240"
+      ]
+    },
+    {
+      "image": "PA202-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q16-ambrose78",
+        "xviii-q16-dignity1",
+        "xviii-q16-twelve",
+        "xviii-q16-homily24",
+        "xviii-q16-bernardadvent3",
+        "xviii-q16-ambrosesong30",
+        "xviii-q16-bernard79"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA203",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q16-bernard79",
+        "xviii-q17-cypriana",
+        "xviii-q17-cyprianb",
+        "xviii-q17-cyprianc",
+        "xviii-q17-ambrose522"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA203-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q17-ambrose522",
+        "xviii-q17-platina",
+        "xviii-q18-cyprian13",
+        "xviii-q18-jerome",
+        "xviii-q18-antherus"
+      ],
+      "tranches": [
+        "T240",
+        "T241"
+      ]
+    },
+    {
+      "image": "PA204",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q18-antherus",
+        "xviii-q18-fabian",
+        "xviii-q19-cyprian13",
+        "xviii-q19-bernard1",
+        "xviii-q19-bernard4",
+        "xviii-q19-gregorya"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA204-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xviii-q19-gregorya",
+        "xviii-q19-gregoryb",
+        "xviii-q19-bernard23",
+        "xviii-q20-ancyra"
+      ],
+      "tranches": [
+        "T241"
+      ]
+    },
+    {
+      "image": "PA205",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xix-scripture",
+        "xix-q1-origen1"
+      ],
+      "tranches": [
+        "T241",
+        "T242a",
+        "T242b"
+      ]
+    },
+    {
+      "image": "PA205-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xix-q1-origen1",
+        "xix-q1-origen2",
+        "xix-q1-cyprian",
+        "xix-q1-hilarym",
+        "xix-q1-hilaryt",
+        "xix-q1-ambrose"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA206",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xix-q1-augustine",
+        "xix-q1-chrysostom",
+        "xix-q1-carthage",
+        "xix-q1-milevis",
+        "xix-q2-origen",
+        "xix-q2-hilary"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA206-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xix-q2-hilary6",
+        "xix-q2-ambrose39",
+        "xix-q3-ambrose30",
+        "xix-q3-ambroseword",
+        "xix-q3-ambrosefaith",
+        "xix-q3-ambrosespirit",
+        "xix-q3-repentance"
+      ],
+      "tranches": [
+        "T242b",
+        "T243"
+      ]
+    },
+    {
+      "image": "PA207",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xix-q3-repentance",
+        "xix-q3-augquestions",
+        "xix-q3-augcombat",
+        "xix-q3-augworks",
+        "xix-q3-urban"
+      ],
+      "tranches": [
+        "T243"
+      ]
+    },
+    {
+      "image": "PA207-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xix-q4-ambrose",
+        "xix-q4-augcombat",
+        "xix-q4-augpeter"
+      ],
+      "tranches": [
+        "T243"
+      ]
+    },
+    {
+      "image": "PA208",
+      "classification": "tranche_record_only",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [],
+      "tranches": [
+        "T243",
+        "T244"
+      ]
+    },
+    {
+      "image": "PA208-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-scripture-exodus",
+        "xx-scripture-main",
+        "xx-scripture-acts",
+        "xx-scripture-labels",
+        "xx-scripture-peter"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA209",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q1-tertullian",
+        "xx-q1-jerome",
+        "xx-q1-augustine",
+        "xx-q1-cyril",
+        "xx-q1-justin1",
+        "xx-q1-justin2"
+      ],
+      "tranches": [
+        "T244"
+      ]
+    },
+    {
+      "image": "PA209-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q2-cyprian1",
+        "xx-q2-cyprian2",
+        "xx-q2-cypriansermon",
+        "xx-q2-feet",
+        "xx-q2-aug11",
+        "xx-q2-faithpeter"
+      ],
+      "tranches": [
+        "T244",
+        "T245"
+      ]
+    },
+    {
+      "image": "PA210",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q2-faithpeter",
+        "xx-q2-renatus",
+        "xx-q2-repentance",
+        "xx-q2-aug12",
+        "xx-q3-basil1",
+        "xx-q3-basil2"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA210-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q3-basil3",
+        "xx-q3-chrysostom",
+        "xx-q3-ambrose",
+        "xx-q3-augustine",
+        "xx-q3-gregory"
+      ],
+      "tranches": [
+        "T245"
+      ]
+    },
+    {
+      "image": "PA211",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q4-hilary1",
+        "xx-q4-hilary2",
+        "xx-q4-jerome",
+        "xx-q4-ambrose",
+        "xx-q5-pompey",
+        "xx-q5-sermon"
+      ],
+      "tranches": [
+        "T245",
+        "T246"
+      ]
+    },
+    {
+      "image": "PA211-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q5-sermon",
+        "xx-q5-letter",
+        "xx-q5-basil",
+        "xx-q5-chrysostom",
+        "xx-q5-jerome"
+      ],
+      "tranches": [
+        "T246",
+        "T247"
+      ]
+    },
+    {
+      "image": "PA212",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q5-jerome",
+        "xx-q5-ambrose1",
+        "xx-q5-ambrose2",
+        "xx-q5-questions49",
+        "xx-q5-presence",
+        "xx-q5-john80a"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA212-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q5-john80a",
+        "xx-q5-john80b",
+        "xx-q5-flood",
+        "xx-q5-creed",
+        "xx-q5-hom80",
+        "xx-q5-hom41",
+        "xx-q5-mysteries",
+        "xx-q5-cyrilpool"
+      ],
+      "tranches": [
+        "T247",
+        "T248"
+      ]
+    },
+    {
+      "image": "PA213",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q5-cyrilpool",
+        "xx-q5-cyriljulian",
+        "xx-q5-justin",
+        "xx-q6-cyprian1",
+        "xx-q6-cyprian2"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA213-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q6-aug11",
+        "xx-q6-aug5a",
+        "xx-q6-aug5b",
+        "xx-q6-aug5c",
+        "xx-q7-ambrose",
+        "xx-q7-aug41",
+        "xx-q7-merits39a"
+      ],
+      "tranches": [
+        "T248",
+        "T249"
+      ]
+    },
+    {
+      "image": "PA214",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q7-merits39a",
+        "xx-q7-merits39b",
+        "xx-q7-merits27",
+        "xx-q7-merits210",
+        "xx-q7-merits227",
+        "xx-q7-merits229",
+        "xx-q7-trinity"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA214-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q7-trinity",
+        "xx-q8-cyprian",
+        "xx-q8-ambrose2",
+        "xx-q8-ambrose4"
+      ],
+      "tranches": [
+        "T249",
+        "T250"
+      ]
+    },
+    {
+      "image": "PA215",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q8-ambrose4",
+        "xx-q8-augps86",
+        "xx-q8-aug11",
+        "xx-q8-aug12",
+        "xx-q8-merits15",
+        "xx-q8-hom10",
+        "xx-q8-cyril8",
+        "xx-q8-catechumen"
+      ],
+      "tranches": [
+        "T250",
+        "T251"
+      ]
+    },
+    {
+      "image": "PA215-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q8-catechumen",
+        "xx-q8-font",
+        "xx-q8-sheeppool",
+        "xx-q8-angel",
+        "xx-q9-fidus1"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA216",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q9-fidus1",
+        "xx-q9-fidus2",
+        "xx-q9-adam1",
+        "xx-q9-adam2",
+        "xx-q9-merits20",
+        "xx-q9-origin20",
+        "xx-q9-pointers"
+      ],
+      "tranches": [
+        "T251",
+        "T252"
+      ]
+    },
+    {
+      "image": "PA216-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q9-donatists24",
+        "xx-q10-merits17",
+        "xx-q10-sermon14a",
+        "xx-q10-sermon14b",
+        "xx-q10-sermon14c"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA217",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q10-merits312",
+        "xx-q11-onebaptism",
+        "xx-q11-faithpeter",
+        "xx-q12-basil",
+        "xx-q12-chrys"
+      ],
+      "tranches": [
+        "T252",
+        "T253"
+      ]
+    },
+    {
+      "image": "PA217-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xx-q12-chrys",
+        "xx-q12-ambrose1",
+        "xx-q12-ambrose2",
+        "xx-q12-creed"
+      ],
+      "tranches": [
+        "T253"
+      ]
+    },
+    {
+      "image": "PA218",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-script-gen4",
+        "xxi-script-ex34",
+        "xxi-script-num5",
+        "xxi-script-kings8",
+        "xxi-script-tob4"
+      ],
+      "tranches": [
+        "T253",
+        "T254"
+      ]
+    },
+    {
+      "image": "PA218-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-job4",
+        "xxi-job9",
+        "xxi-job12",
+        "xxi-psalms-first",
+        "xxi-psalm51",
+        "xxi-psalms-last",
+        "xxi-sirach",
+        "xxi-isa64"
+      ],
+      "tranches": [
+        "T254",
+        "T255"
+      ]
+    },
+    {
+      "image": "PA219",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-rom6",
+        "xxi-john1",
+        "xxi-john5",
+        "xxi-q1-tert"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA219-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q1-tert",
+        "xxi-q1-jeromepelag",
+        "xxi-q1-eph2",
+        "xxi-q1-eph2b",
+        "xxi-q1-ps79",
+        "xxi-q1-simp",
+        "xxi-q1-enchir81"
+      ],
+      "tranches": [
+        "T255",
+        "T256"
+      ]
+    },
+    {
+      "image": "PA220",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q1-enchir81",
+        "xxi-q1-bernard3",
+        "xxi-q1-demetrias",
+        "xxi-q1-decret6"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA220-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q1-decret6",
+        "xxi-q1-city149",
+        "xxi-q2-origen1",
+        "xxi-q2-origen2"
+      ],
+      "tranches": [
+        "T256",
+        "T257"
+      ]
+    },
+    {
+      "image": "PA221",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q2-origen2",
+        "xxi-q2-hilary",
+        "xxi-q2-gal5",
+        "xxi-q2-ps92",
+        "xxi-q2-jer13",
+        "xxi-q2-ambrose",
+        "xxi-q2-innocence46",
+        "xxi-q2-dogmas86"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA221-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q2-perfect1",
+        "xxi-q2-perfect2",
+        "xxi-q2-pelag32",
+        "xxi-q2-correction",
+        "xxi-q2-ps118",
+        "xxi-q2-bernardnat"
+      ],
+      "tranches": [
+        "T257"
+      ]
+    },
+    {
+      "image": "PA222",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q2-bernard23",
+        "xxi-q3-origen10",
+        "xxi-q3-cyprfast",
+        "xxi-q3-lact13",
+        "xxi-q3-lact13b"
+      ],
+      "tranches": [
+        "T257",
+        "T258"
+      ]
+    },
+    {
+      "image": "PA222-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q3-lact19",
+        "xxi-q3-basilconst",
+        "xxi-q3-basilrep",
+        "xxi-q3-jerome1",
+        "xxi-q3-jerome2",
+        "xxi-q3-rusticus"
+      ],
+      "tranches": [
+        "T258",
+        "T259"
+      ]
+    },
+    {
+      "image": "PA223",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q3-rusticus",
+        "xxi-q3-algasia8",
+        "xxi-q3-letter88",
+        "xxi-q3-theodosius",
+        "xxi-q3-pelag2",
+        "xxi-q3-eustoch1",
+        "xxi-q3-eustoch2",
+        "xxi-q3-david",
+        "xxi-q3-calling29"
+      ],
+      "tranches": [
+        "T259",
+        "T260"
+      ]
+    },
+    {
+      "image": "PA223-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q3-calling29",
+        "xxi-q3-conf89",
+        "xxi-q3-merits213",
+        "xxi-q3-merits214",
+        "xxi-q3-perfectcrime",
+        "xxi-q3-questions66",
+        "xxi-q3-perfectmediator"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA224",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q3-sermon5",
+        "xxi-q3-correct23",
+        "xxi-q3-sermon6",
+        "xxi-q3-ps118small",
+        "xxi-q3-perfectnature",
+        "xxi-q3-nature26"
+      ],
+      "tranches": [
+        "T260",
+        "T261"
+      ]
+    },
+    {
+      "image": "PA224-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q3-nature26",
+        "xxi-q3-enchir80",
+        "xxi-q3-advent1",
+        "xxi-q3-advent7",
+        "xxi-q3-vigil3",
+        "xxi-q3-antony"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA225",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q3-antony",
+        "xxi-q3-city2127",
+        "xxi-q3-milevis",
+        "xxi-q4-origen3"
+      ],
+      "tranches": [
+        "T261"
+      ]
+    },
+    {
+      "image": "PA225-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q4-basil13",
+        "xxi-q4-ambroseprayer",
+        "xxi-q4-ps102",
+        "xxi-q4-john56"
+      ],
+      "tranches": [
+        "T261",
+        "T262"
+      ]
+    },
+    {
+      "image": "PA226",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q4-john56",
+        "xxi-q4-ps42",
+        "xxi-q4-merits24",
+        "xxi-q4-merits313",
+        "xxi-q4-hilary1",
+        "xxi-q4-perfectarmor",
+        "xxi-q4-perfectfaith"
+      ],
+      "tranches": [
+        "T262"
+      ]
+    },
+    {
+      "image": "PA226-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q4-hom19",
+        "xxi-q4-pelag35",
+        "xxi-q4-pelag35b",
+        "xxi-q4-ps74",
+        "xxi-q4-epiphany",
+        "xxi-q4-peterpaul"
+      ],
+      "tranches": [
+        "T262",
+        "T263"
+      ]
+    },
+    {
+      "image": "PA227",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q4-peterpaul",
+        "xxi-q4-bernwords",
+        "xxi-q4-supper1",
+        "xxi-q4-supper2"
+      ],
+      "tranches": [
+        "T263",
+        "T264"
+      ]
+    },
+    {
+      "image": "PA227-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q4-supper2",
+        "xxi-q5-chrys29",
+        "xxi-q5-jerome2",
+        "xxi-q5-ps118"
+      ],
+      "tranches": [
+        "T264"
+      ]
+    },
+    {
+      "image": "PA228",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q5-ps118b",
+        "xxi-q5-john41",
+        "xxi-q5-innocence92",
+        "xxi-q5-conf1032",
+        "xxi-q5-ps75"
+      ],
+      "tranches": [
+        "T264",
+        "T265"
+      ]
+    },
+    {
+      "image": "PA228-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q5-ps50",
+        "xxi-q5-ps50b",
+        "xxi-q5-words5",
+        "xxi-q5-bern3",
+        "xxi-q5-book50",
+        "xxi-q6-basil1",
+        "xxi-q6-basil2"
+      ],
+      "tranches": [
+        "T265",
+        "T266"
+      ]
+    },
+    {
+      "image": "PA229",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q6-basil3",
+        "xxi-q6-antioch8",
+        "xxi-q6-gentiles1",
+        "xxi-q6-gentiles2",
+        "xxi-q6-contrition4",
+        "xxi-q6-questions1",
+        "xxi-q6-john41"
+      ],
+      "tranches": [
+        "T266",
+        "T267"
+      ]
+    },
+    {
+      "image": "PA229-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxi-q6-john41",
+        "xxi-q6-john49",
+        "xxi-q6-cyril723",
+        "xxi-q6-gregory2",
+        "xxi-q6-gregory2b",
+        "xxii-script-matt12"
+      ],
+      "tranches": [
+        "T267"
+      ]
+    },
+    {
+      "image": "PA230",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxii-script-matt12",
+        "xxii-script-mark13",
+        "xxii-script-rest"
+      ],
+      "tranches": [
+        "T267",
+        "T268"
+      ]
+    },
+    {
+      "image": "PA230-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxii-script-matt12",
+        "xxii-q1-romans",
+        "xxii-q1-donat19",
+        "xxii-q1-repent4",
+        "xxii-q1-repent4b",
+        "xxii-q2-romans",
+        "xxii-q2-romansb",
+        "xxii-q2-sermon11"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA231",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxii-q2-sermon11",
+        "xxiii-gen3"
+      ],
+      "tranches": [
+        "T268",
+        "T269"
+      ]
+    },
+    {
+      "image": "PA231-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-gen17",
+        "xxiii-gen49",
+        "xxiii-history",
+        "xxiii-ps21",
+        "xxiii-ps24to32"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA232",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-ps24to32",
+        "xxiii-ps33to146",
+        "xxiii-wisdom",
+        "xxiii-isa9to43"
+      ],
+      "tranches": [
+        "T269"
+      ]
+    },
+    {
+      "image": "PA232-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-isa44jer17",
+        "xxiii-synoptic",
+        "xxiii-john1to11"
+      ],
+      "tranches": [
+        "T269",
+        "T270"
+      ]
+    },
+    {
+      "image": "PA233",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-john12to20",
+        "xxiii-acts4to16",
+        "xxiii-rom3to5"
+      ],
+      "tranches": [
+        "T270"
+      ]
+    },
+    {
+      "image": "PA233-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-rom5to14",
+        "xxiii-cor",
+        "xxiii-gal"
+      ],
+      "tranches": [
+        "T270",
+        "T271"
+      ]
+    },
+    {
+      "image": "PA234",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-gal",
+        "xxiii-ephcol",
+        "xxiii-pastoralheb",
+        "xxiii-1john"
+      ],
+      "tranches": [
+        "T271"
+      ]
+    },
+    {
+      "image": "PA234-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q1-origen1",
+        "xxiii-q1-origen2",
+        "xxiii-q1-origen3",
+        "xxiii-q1-origen4",
+        "xxiii-q1-hilary13",
+        "xxiii-q1-ambrose"
+      ],
+      "tranches": [
+        "T271",
+        "T272"
+      ]
+    },
+    {
+      "image": "PA235",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q1-ambrose",
+        "xxiii-q1-augps31",
+        "xxiii-q2-tertullian",
+        "xxiii-q2-irenaeus22"
+      ],
+      "tranches": [
+        "T272"
+      ]
+    },
+    {
+      "image": "PA235-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-iren413",
+        "xxiii-q2-iren445",
+        "xxiii-q2-origen13",
+        "xxiii-q2-origen4a",
+        "xxiii-q2-origen4b",
+        "xxiii-q2-origen4c"
+      ],
+      "tranches": [
+        "T272",
+        "T273"
+      ]
+    },
+    {
+      "image": "PA236",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-origen4c",
+        "xxiii-q2-origen810",
+        "xxiii-q2-hilary6",
+        "xxiii-q2-hilary10a",
+        "xxiii-q2-hilary10b",
+        "xxiii-q2-hilary10c",
+        "xxiii-q2-hilary10d",
+        "xxiii-q2-hilarym5",
+        "xxiii-q2-hilarym9"
+      ],
+      "tranches": [
+        "T273"
+      ]
+    },
+    {
+      "image": "PA236-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-basil114",
+        "xxiii-q2-chrysgal3",
+        "xxiii-q2-chryseph1",
+        "xxiii-q2-chryseph2",
+        "xxiii-q2-chrysrom10",
+        "xxiii-q2-chrysgen46",
+        "xxiii-q2-chrysgen54",
+        "xxiii-q2-jerpel2",
+        "xxiii-q2-jerpel1"
+      ],
+      "tranches": [
+        "T273",
+        "T274"
+      ]
+    },
+    {
+      "image": "PA237",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-jerrom4",
+        "xxiii-q2-ambor5",
+        "xxiii-q2-ambjac2",
+        "xxiii-q2-ambrep110",
+        "xxiii-q2-ambtim2",
+        "xxiii-q2-ambduties",
+        "xxiii-q2-ambdeath12",
+        "xxiii-q2-ambrom9"
+      ],
+      "tranches": [
+        "T274"
+      ]
+    },
+    {
+      "image": "PA237-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-ambrom10",
+        "xxiii-q2-ambrom11",
+        "xxiii-q2-ambgalpref",
+        "xxiii-q2-augps58",
+        "xxiii-q2-augserm118",
+        "xxiii-q2-augserm118b",
+        "xxiii-q2-augserm24"
+      ],
+      "tranches": [
+        "T274",
+        "T275"
+      ]
+    },
+    {
+      "image": "PA238",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-innocence352",
+        "xxiii-q2-nature1",
+        "xxiii-q2-nature1b",
+        "xxiii-q2-nature2",
+        "xxiii-q2-john3"
+      ],
+      "tranches": [
+        "T275"
+      ]
+    },
+    {
+      "image": "PA238-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-newtest19",
+        "xxiii-q2-spirit17",
+        "xxiii-q2-free6",
+        "xxiii-q2-pelag3",
+        "xxiii-q2-ps30a",
+        "xxiii-q2-ps30b",
+        "xxiii-q2-ps34",
+        "xxiii-q2-ps55"
+      ],
+      "tranches": [
+        "T275",
+        "T276"
+      ]
+    },
+    {
+      "image": "PA239",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-ps55",
+        "xxiii-q2-ps70a",
+        "xxiii-q2-ps70serm2",
+        "xxiii-q2-ps18",
+        "xxiii-q2-ps70b",
+        "xxiii-q2-ps31pro",
+        "xxiii-q2-ps31pro2",
+        "xxiii-q2-gregez7"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA239-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-gregez7",
+        "xxiii-q2-cyr250",
+        "xxiii-q2-cyr426",
+        "xxiii-q2-cyr429",
+        "xxiii-q2-cyr428",
+        "xxiii-q2-cyr512"
+      ],
+      "tranches": [
+        "T276"
+      ]
+    },
+    {
+      "image": "PA240",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-bern3things",
+        "xxiii-q2-bernadv3",
+        "xxiii-q2-ign6",
+        "xxiii-q2-bernfrag3",
+        "xxiii-q2-bern61",
+        "xxiii-q2-bern23"
+      ],
+      "tranches": [
+        "T276",
+        "T277"
+      ]
+    },
+    {
+      "image": "PA240-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-bern23",
+        "xxiii-q2-bernnativity5",
+        "xxiii-q2-bern50",
+        "xxiii-q2-fulgmon1",
+        "xxiii-q2-fulgorder",
+        "xxiii-q2-fulgmercy",
+        "xxiii-q2-fulgpredest",
+        "xxiii-q2-fulgvessels"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA241",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q2-fulgvessels",
+        "xxiii-q2-maxfaith",
+        "xxiii-q2-ambjac16",
+        "xxiii-q2-aug31end",
+        "xxiii-q3-orig13"
+      ],
+      "tranches": [
+        "T277",
+        "T278"
+      ]
+    },
+    {
+      "image": "PA241-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q3-orig13",
+        "xxiii-q3-origwoman",
+        "xxiii-q3-origwarning",
+        "xxiii-q3-eus327",
+        "xxiii-q3-hilary",
+        "xxiii-q3-basilhum"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA242",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q3-basilhum",
+        "xxiii-q3-chrysfaith",
+        "xxiii-q3-chrysgal3",
+        "xxiii-q3-chryseph5",
+        "xxiii-q3-jerrom4",
+        "xxiii-q3-jerpurpose",
+        "xxiii-q3-jerabraham",
+        "xxiii-q3-jerrom5"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA242-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q3-jerrom5",
+        "xxiii-q3-ambtim",
+        "xxiii-q3-ambrom3",
+        "xxiii-q3-ambrom4",
+        "xxiii-q3-ambcor1",
+        "xxiii-q3-ambrom10",
+        "xxiii-q3-ambrom11",
+        "xxiii-q3-ambcor3",
+        "xxiii-q3-ambgalpref"
+      ],
+      "tranches": [
+        "T278"
+      ]
+    },
+    {
+      "image": "PA243",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q3-ambphil6",
+        "xxiii-q3-aug85",
+        "xxiii-q3-augrep8",
+        "xxiii-q3-berndavid",
+        "xxiii-q3-bern22",
+        "xxiii-q3-gloss",
+        "xxiii-q4-tertres",
+        "xxiii-q4-origjosh15"
+      ],
+      "tranches": [
+        "T278",
+        "T279"
+      ]
+    },
+    {
+      "image": "PA243-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-origjosh15",
+        "xxiii-q4-origluke1",
+        "xxiii-q4-origrom44",
+        "xxiii-q4-origsound",
+        "xxiii-q4-hiltr6",
+        "xxiii-q4-basil13",
+        "xxiii-q4-chrysrom5"
+      ],
+      "tranches": [
+        "T279"
+      ]
+    },
+    {
+      "image": "PA244",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-chryscanaan",
+        "xxiii-q4-chrysgal3",
+        "xxiii-q4-chrysthess9",
+        "xxiii-q4-chrysps50",
+        "xxiii-q4-chrysjohn9",
+        "xxiii-q4-chrysgold",
+        "xxiii-q4-ambjac16"
+      ],
+      "tranches": [
+        "T279",
+        "T280"
+      ]
+    },
+    {
+      "image": "PA244-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-ambjac16",
+        "xxiii-q4-amb45",
+        "xxiii-q4-ambmustard",
+        "xxiii-q4-ambtim",
+        "xxiii-q4-ambvirg3"
+      ],
+      "tranches": [
+        "T280"
+      ]
+    },
+    {
+      "image": "PA245",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-ambjoseph8",
+        "xxiii-q4-amb45b",
+        "xxiii-q4-augmanual22",
+        "xxiii-q4-augmanual23",
+        "xxiii-q4-augdogm28",
+        "xxiii-q4-aug88",
+        "xxiii-q4-aug130"
+      ],
+      "tranches": [
+        "T280",
+        "T281"
+      ]
+    },
+    {
+      "image": "PA245-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-aug130",
+        "xxiii-q4-augsimp12",
+        "xxiii-q4-augmed14"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA246",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-augmed14",
+        "xxiii-q4-cyr114",
+        "xxiii-q4-cyr315",
+        "xxiii-q4-cyrsupernatural",
+        "xxiii-q4-cyr514",
+        "xxiii-q4-cyr718",
+        "xxiii-q4-cyrtr5",
+        "xxiii-q4-berncirc3"
+      ],
+      "tranches": [
+        "T281",
+        "T282"
+      ]
+    },
+    {
+      "image": "PA246-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-berncirc3",
+        "xxiii-q4-bernpray4",
+        "xxiii-q4-bernmagi2",
+        "xxiii-q4-berneaster1",
+        "xxiii-q4-bernmercies3",
+        "xxiii-q4-bern62",
+        "xxiii-q4-bern20"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA247",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q4-bern20",
+        "xxiii-q4-bern61rest",
+        "xxiii-q4-bern61wounds",
+        "xxiii-q4-fulgmerit",
+        "xxiii-q4-fulgreward",
+        "xxiii-q5-orig44a"
+      ],
+      "tranches": [
+        "T282",
+        "T283"
+      ]
+    },
+    {
+      "image": "PA247-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q5-orig44a",
+        "xxiii-q5-orig44b",
+        "xxiii-q5-augperfect",
+        "xxiii-q5-orig44c",
+        "xxiii-q5-orig44d",
+        "xxiii-q5-orig44e"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA248",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiii-q5-orig44e",
+        "xxiii-q5-auglife6",
+        "xxiii-q5-auglife13",
+        "xxiii-q5-bern24"
+      ],
+      "tranches": [
+        "T283"
+      ]
+    },
+    {
+      "image": "PA248-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-outline",
+        "xxiv-scripture"
+      ],
+      "tranches": [
+        "T283",
+        "T284"
+      ]
+    },
+    {
+      "image": "PA249",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q1-heading",
+        "xxiv-q1-iren5",
+        "xxiv-q1-orig35",
+        "xxiv-q1-hilary",
+        "xxiv-q1-chryscor10",
+        "xxiv-q1-chryswords",
+        "xxiv-q1-chrysnew"
+      ],
+      "tranches": [
+        "T284"
+      ]
+    },
+    {
+      "image": "PA249-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q1-chrysant60",
+        "xxiv-q1-chrysmatt83",
+        "xxiv-q1-jerwhole",
+        "xxiv-q1-ambbread",
+        "xxiv-q1-ambinit9a"
+      ],
+      "tranches": [
+        "T284",
+        "T285"
+      ]
+    },
+    {
+      "image": "PA250",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q1-ambsac44a",
+        "xxiv-q1-ambsac44b",
+        "xxiv-q1-ambsac44c",
+        "xxiv-q1-ambsac61",
+        "xxiv-q1-ambinit9b",
+        "xxiv-q1-augflesh",
+        "xxiv-q1-augvisible",
+        "xxiv-q1-augprosper"
+      ],
+      "tranches": [
+        "T285"
+      ]
+    },
+    {
+      "image": "PA250-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q1-bern77",
+        "xxiv-q1-gregbody",
+        "xxiv-q1-gregdial4",
+        "xxiv-q1-cyrwords",
+        "xxiv-q1-cyr416",
+        "xxiv-q1-theoph",
+        "xxiv-q1-lyra",
+        "xxiv-q1-bede",
+        "xxiv-q1-cyrep10"
+      ],
+      "tranches": [
+        "T285",
+        "T286"
+      ]
+    },
+    {
+      "image": "PA251",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q2-tertcrown",
+        "xxiv-q2-tertannot",
+        "xxiv-q2-hilone",
+        "xxiv-q2-hilmedicine",
+        "xxiv-q2-cyp23a",
+        "xxiv-q2-cyp23b",
+        "xxiv-q2-cyp23c",
+        "xxiv-q2-cyp23d"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA251-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q2-cyp23d",
+        "xxiv-q2-cyp23e",
+        "xxiv-q2-cyp23f",
+        "xxiv-q2-cyp23g",
+        "xxiv-q2-cyp12",
+        "xxiv-q2-cypserm"
+      ],
+      "tranches": [
+        "T286"
+      ]
+    },
+    {
+      "image": "PA252",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q2-epiph55",
+        "xxiv-q2-jerpriests",
+        "xxiv-q2-aughost",
+        "xxiv-q2-gregdrink",
+        "xxiv-q2-gregrepeat",
+        "xxiv-q2-thomas",
+        "xxiv-q2-remig",
+        "xxiv-q2-gelas",
+        "xxiv-q2-ephesus",
+        "xxiv-q2-toledo3"
+      ],
+      "tranches": [
+        "T286",
+        "T287"
+      ]
+    },
+    {
+      "image": "PA252-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q2-toledo3",
+        "xxiv-q2-toledo4",
+        "xxiv-q2-canon",
+        "xxiv-q2-gloss",
+        "xxiv-q2-appendix"
+      ],
+      "tranches": [
+        "T287"
+      ]
+    },
+    {
+      "image": "PA253",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q3-justin1",
+        "xxiv-q3-justin2"
+      ],
+      "tranches": [
+        "T287",
+        "T288"
+      ]
+    },
+    {
+      "image": "PA253-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q4-hilary",
+        "xxiv-q4-jerome",
+        "xxiv-q4-ambrose",
+        "xxiv-q4-thomas",
+        "xxiv-q5-cypserm",
+        "xxiv-q5-basil13",
+        "xxiv-q5-chryscor11"
+      ],
+      "tranches": [
+        "T288",
+        "T289"
+      ]
+    },
+    {
+      "image": "PA254",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q5-chryscor11",
+        "xxiv-q5-chryseph3",
+        "xxiv-q5-chryscurtains",
+        "xxiv-q5-chrysmatt24",
+        "xxiv-q5-jertheoph",
+        "xxiv-q5-jerjov"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA254-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q6-iren434",
+        "xxiv-q6-chrysunion",
+        "xxiv-q6-chrysgrains",
+        "xxiv-q6-chrysfruit",
+        "xxiv-q6-chrysant60",
+        "xxiv-q6-ambsac61",
+        "xxiv-q6-cyr417"
+      ],
+      "tranches": [
+        "T289"
+      ]
+    },
+    {
+      "image": "PA255",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q6-cyr1013",
+        "xxiv-q6-cyrwax2",
+        "xxiv-q6-cyr1126",
+        "xxiv-q7-tert",
+        "xxiv-q7-origgen10",
+        "xxiv-q7-origlev5"
+      ],
+      "tranches": [
+        "T289",
+        "T290"
+      ]
+    },
+    {
+      "image": "PA255-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q7-origlev5",
+        "xxiv-q7-hilary",
+        "xxiv-q7-cyppray6",
+        "xxiv-q7-cypdaily",
+        "xxiv-q7-chrysfruit",
+        "xxiv-q7-chrystim5",
+        "xxiv-q7-jerapol",
+        "xxiv-q7-jerep29",
+        "xxiv-q7-ambmustard"
+      ],
+      "tranches": [
+        "T290"
+      ]
+    },
+    {
+      "image": "PA256",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q7-ambrep",
+        "xxiv-q7-ambblood",
+        "xxiv-q7-ambsac46",
+        "xxiv-q7-ambdaily",
+        "xxiv-q7-ambjob",
+        "xxiv-q7-augdog53"
+      ],
+      "tranches": [
+        "T290",
+        "T291"
+      ]
+    },
+    {
+      "image": "PA256-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q7-aug118",
+        "xxiv-q7-augmedicine",
+        "xxiv-q7-augmanna",
+        "xxiv-q7-augfast",
+        "xxiv-q7-augannual",
+        "xxiv-q7-augnocompel",
+        "xxiv-q7-cyr337"
+      ],
+      "tranches": [
+        "T291",
+        "T292"
+      ]
+    },
+    {
+      "image": "PA257",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q7-platina",
+        "xxiv-q7-apostcanon",
+        "xxiv-q7-antioch",
+        "xxiv-q7-agde",
+        "xxiv-q8-chrystim",
+        "xxiv-q8-chrysmatt51",
+        "xxiv-q8-chrysmatt83"
+      ],
+      "tranches": [
+        "T292",
+        "T293"
+      ]
+    },
+    {
+      "image": "PA257-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "xxiv-q9-chrys51",
+        "xxiv-q9-chrysruler",
+        "xxiv-q9-chrysdisciples",
+        "xxiv-q9-chryslife",
+        "xxiv-q9-aug102",
+        "xxiv-q9-augjudge",
+        "xxiv-end"
+      ],
+      "tranches": [
+        "T293",
+        "T294"
+      ]
+    },
+    {
+      "image": "PA258",
+      "classification": "blank",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "index-loci-start"
+      ],
+      "tranches": [
+        "T294",
+        "T295"
+      ]
+    },
+    {
+      "image": "PA258-IA1",
+      "classification": "blank",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "index-loci-start"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA259",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "index-loci-start",
+        "index-loci-ii7",
+        "index-loci-vfolio"
+      ],
+      "tranches": [
+        "T295"
+      ]
+    },
+    {
+      "image": "PA259-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "index-loci-vii1"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA260",
+      "classification": "range_reference_only",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [],
+      "tranches": []
+    },
+    {
+      "image": "PA260-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "index-loci-xxi-join"
+      ],
+      "tranches": []
+    },
+    {
+      "image": "PA261",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "index-loci-start",
+        "index-loci-xxi-join",
+        "subject-index-start"
+      ],
+      "tranches": [
+        "T295",
+        "T296"
+      ]
+    },
+    {
+      "image": "PA261-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-start"
+      ],
+      "tranches": [
+        "T296"
+      ]
+    },
+    {
+      "image": "PA262",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-start",
+        "subject-index-pa262"
+      ],
+      "tranches": [
+        "T296",
+        "T297"
+      ]
+    },
+    {
+      "image": "PA262-IA1",
+      "classification": "duplicate",
+      "duplicate_of": "PA261-IA1",
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-start",
+        "subject-index-pa262"
+      ],
+      "tranches": [
+        "T296",
+        "T297"
+      ]
+    },
+    {
+      "image": "PA263",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa262",
+        "subject-index-pa263-ia1",
+        "subject-index-pa263",
+        "subject-index-pa264-ia1"
+      ],
+      "tranches": [
+        "T297",
+        "T298",
+        "T299",
+        "T300"
+      ]
+    },
+    {
+      "image": "PA263-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa262",
+        "subject-index-pa263-ia1",
+        "subject-index-pa263"
+      ],
+      "tranches": [
+        "T297",
+        "T298",
+        "T299"
+      ]
+    },
+    {
+      "image": "PA264",
+      "classification": "duplicate",
+      "duplicate_of": "PA263",
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa263",
+        "subject-index-pa264-ia1"
+      ],
+      "tranches": [
+        "T299",
+        "T300"
+      ]
+    },
+    {
+      "image": "PA264-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa264-ia1"
+      ],
+      "tranches": [
+        "T300"
+      ]
+    },
+    {
+      "image": "PA265",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa265",
+        "subject-index-pa265-ia1",
+        "subject-index-pa267"
+      ],
+      "tranches": [
+        "T300",
+        "T301",
+        "T303"
+      ]
+    },
+    {
+      "image": "PA265-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa265-ia1",
+        "subject-index-pa267"
+      ],
+      "tranches": [
+        "T301",
+        "T302",
+        "T303"
+      ]
+    },
+    {
+      "image": "PA266",
+      "classification": "duplicate",
+      "duplicate_of": "PA265",
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa265-ia1",
+        "subject-index-pa267"
+      ],
+      "tranches": [
+        "T302",
+        "T303"
+      ]
+    },
+    {
+      "image": "PA266-IA1",
+      "classification": "duplicate",
+      "duplicate_of": "PA265-IA1",
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa265-ia1",
+        "subject-index-pa267"
+      ],
+      "tranches": [
+        "T303"
+      ]
+    },
+    {
+      "image": "PA267",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa267"
+      ],
+      "tranches": [
+        "T303"
+      ]
+    },
+    {
+      "image": "PA267-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa267-ia1"
+      ],
+      "tranches": [
+        "T303",
+        "T304"
+      ]
+    },
+    {
+      "image": "PA268",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa268"
+      ],
+      "tranches": [
+        "T304",
+        "T305"
+      ]
+    },
+    {
+      "image": "PA268-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa268-ia1"
+      ],
+      "tranches": [
+        "T305",
+        "T306"
+      ]
+    },
+    {
+      "image": "PA269",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa269"
+      ],
+      "tranches": [
+        "T306",
+        "T307"
+      ]
+    },
+    {
+      "image": "PA269-IA1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa269-ia1"
+      ],
+      "tranches": [
+        "T307",
+        "T308"
+      ]
+    },
+    {
+      "image": "PT1",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pa269-ia1",
+        "subject-index-pt1"
+      ],
+      "tranches": [
+        "T308",
+        "T309"
+      ]
+    },
+    {
+      "image": "PT2",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pt2"
+      ],
+      "tranches": [
+        "T309",
+        "T310"
+      ]
+    },
+    {
+      "image": "PT3",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pt3"
+      ],
+      "tranches": [
+        "T310",
+        "T311"
+      ]
+    },
+    {
+      "image": "PT4",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pt4"
+      ],
+      "tranches": [
+        "T311",
+        "T312"
+      ]
+    },
+    {
+      "image": "PT5",
+      "classification": "explicitly_referenced",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [
+        "subject-index-pt5"
+      ],
+      "tranches": [
+        "T312",
+        "T313"
+      ]
+    },
+    {
+      "image": "PT6",
+      "classification": "blank",
+      "duplicate_of": null,
+      "source_anchors": 0,
+      "note_ids": [],
+      "tranches": [
+        "T313"
+      ]
+    }
+  ]
+}

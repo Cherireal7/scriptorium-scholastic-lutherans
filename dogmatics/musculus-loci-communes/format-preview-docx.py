@@ -71,8 +71,8 @@ def main(path):
            para('Andreas Musculus',size=32),
            para('Volume I · Georg Baumann, Erfurt, 1563',size=22),
            para('The Scholastic Lutherans',size=24,before=500),
-           para('WORK IN PROGRESS · INCOMPLETE',size=24,before=500),
-           para('Complete-volume draft · Verification in progress · 13 December 2026',size=20),pagebreak(),
+           para('COMPLETE DRAFT · UNDER REVIEW',size=24,before=500),
+           para('Complete-volume draft · Verification in progress · 14 December 2026',size=20),pagebreak(),
            para('Copyright © 2026 The Scholastic Lutherans translation team',size=19,before=1000,italic=True),
            para('Translated from the 1563 Latin edition, BSB witness BNBBAAAAcAAJ. Translation prepared with Astra.',size=19,italic=True),
            para('CC BY-NC-SA 4.0. The sixteenth-century source is in the public domain.',size=19,italic=True),boundary(front=True)]
@@ -95,22 +95,18 @@ def main(path):
             first=False
             title=''.join(x.text or '' for x in el.iter(w('t')))
             if len(title)>65:
-                m=re.match(r'(Disputation [IVXL]+)[.:]\s*(.*)',title)
-                if m:
-                    short, subtitle=m.groups()
-                    labels={'IX':'Christ’s Two Natures','X':'Christ and the Lord’s Supper','XII':'The Fullness of the Godhead','XIII':'Christ’s Majesty and the Eucharist','XIV':'The Personal Union in Christ','XV':'Christ’s Person and the Lord’s Supper','XVI':'The Adoration of the Whole Christ','XXVI':'The Old and New Testaments','XXVIII':'The Ministry and Its Efficacy','XXXIV':'The Eucharist','XLVII':'Civil Magistrates and Political Affairs','L':'Principal Topics in Romans'}
-                    roman=short.split()[-1]
-                    if roman in labels: short+=' · '+labels[roman]
-                else:
-                    short={
-                        'Preface to the Collection of Disputations of Dr. Jakob Andreae':'Heerbrand’s Preface',
-                        'Eusebius Cleber\'s Disputation on the Personal Union of the Two Natures in Christ':'Cleber’s Disputation',
-                        'Theses Opposed to the Blasphemous Third Disputation of Eusebius Cleber, Pastor of the Church of St. Gallen in Switzerland':'Disputation XI. Against Cleber',
-                        'Dr. Jakob Andreae to the Studious Youth at the University of Tübingen':'Address to the Students of Tübingen',
-                    }.get(title.replace('’', chr(39)).replace('\xa0', ' '),title[:60].rsplit(' ',1)[0]+'…')
-                    if title.startswith('In Praise of the Most Reverend'): short='Poem in Praise of Andreae'
-                    if title.startswith('Disputation on Man Created'): short='Man Created in God’s Image'
-                    subtitle=title
+                titles = {
+                    'Locus III.': 'Locus III. Christ’s Incarnation',
+                    'Locus IIII.': 'Locus IIII. Christ’s Passion',
+                    'XXI.': 'XXI. Actual Sin after Baptism',
+                    'Index of the Loci,': 'Original Index of Loci and Questions',
+                    'Index of Things': 'Original Subject Index',
+                }
+                short = next((v for k,v in titles.items() if title.startswith(k)),
+                             title[:60].rsplit(' ',1)[0]+'…')
+                subtitle=title
+                source_runs=[copy.deepcopy(c) for c in el
+                             if c.tag not in [w('pPr'),w('bookmarkStart'),w('bookmarkEnd')]]
                 # Keep the source heading in full as an italic subtitle. Only
                 # its short title feeds STYLEREF and the contents field.
                 pp=el.find(w('pPr'))
@@ -118,13 +114,29 @@ def main(path):
                     if child is not pp and child.tag not in [w('bookmarkStart'),w('bookmarkEnd')]:el.remove(child)
                 add(add(el,'r'),'t').text=short
                 body.append(el)
-                sub=para(subtitle,italic=True)
+                sub=para()
+                # Preserve every original run, especially footnote references.
+                # Flattening the long heading to plain text loses index notes.
+                sub.extend(source_runs)
+                for run in sub.iter(w('r')):
+                    rp=run.find(w('rPr'))
+                    if rp is None:
+                        rp=E.Element(w('rPr'));run.insert(0,rp)
+                    prop(rp,'i')
                 prop(sub.find(w('pPr')),'jc',val='center')
                 prop(sub.find(w('pPr')),'keepNext')
                 body.append(sub)
                 continue
         body.append(el)
     body.append(section())
+
+    # Preserve verse lineation without stretching spaces at manual line breaks.
+    for p in body.iter(w('p')):
+        if any(br.get(w('type')) in [None, 'textWrapping'] for br in p.iter(w('br'))):
+            pp=p.find(w('pPr'))
+            if pp is None: pp=add(p,'pPr')
+            prop(pp,'jc',val='left')
+            prop(pp,'ind',firstLine=0)
 
     # The translated original index needs a wide subject column. Body-style
     # justification and first-line indents otherwise crowd adjacent cells.

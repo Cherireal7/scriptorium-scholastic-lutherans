@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-14",
+  "method": "All five original loci-index images visually reread; English body question-heading counts reconciled by locus with translated numbered index entries. Questions Treated in This Locus excluded. Not a fresh line-by-line body audit.",
+  "total_loci": 24,
+  "total_body_questions": 171,
+  "total_index_questions": 171,
+  "checks": [
+    {
+      "body_title": "Locus I. Of God",
+      "body_questions": 5,
+      "index_questions": 5,
+      "body_headings": [
+        "## Question I. What Is God?",
+        "## Question. Is God Everywhere, Hearing and Seeing All Things?",
+        "## Question. Is God Merciful, Clement, Patient, etc.?",
+        "## Question. Is God Unsearchable, Incomprehensible, Mighty and True, etc.?",
+        "## Question. Does God Take Care of Human Affairs?"
+      ],
+      "index_title": " I. On God \u2014 folio 1"
+    },
+    {
+      "body_title": "Locus II. God Triune and One",
+      "body_questions": 11,
+      "index_questions": 11,
+      "body_headings": [
+        "## Question I. Is the Mystery of Trinity and Unity to Be Adored by Faith, and Not Searched Out Too Curiously by Reason?",
+        "## Question II. What Is the Devout and Catholic Confession of Unity and Trinity, and the Explanation of the Same Mystery?",
+        "## Question III. Are the Outward Actions and Works of the Persons of the Trinity Inseparable?",
+        "## Question IIII. Are Father and Son Names of Relation?",
+        "## Question V. Are the Godhead, Majesty, Eternity, and Power of the Persons of the Trinity Equal?",
+        "## Question VI. Is the Adoration of the Persons of the Trinity Equal, One and the Same?",
+        "## Question VII. What Distinction of Persons in the Trinity Must Be Held and Maintained?",
+        "## Question VIII. Are Testimonies, Judgments, and Traces of the Trinity and Unity of God\u2019s Substance Expressed Even in Creatures?",
+        "## Question IX. How Cautiously, Reverently, and Without Curiosity Must the Ineffable Generation of the Son from the Father and the Procession of the Holy Spirit from Both Be Explained?",
+        "## Question X. In Confessing Unity and Trinity, Is There Cutting, Division, Extension, or Confusion\u2014or Rather a Secret and Imperceptible Communion and Distinction?",
+        "## Question XI. Was the Mystery of the Trinity Not Entirely Unknown Even to the Gentiles and Philosophers?"
+      ],
+      "index_title": " II. God Triune and One \u2014 folio 10"
+    },
+    {
+      "body_title": "Locus III. Christ\u2019s Incarnation and the Adorable Union of Both Natures in One Person",
+      "body_questions": 6,
+      "index_questions": 6,
+      "body_headings": [
+        "## Question I. With What Reverence Is the Incarnation of the Son of God to Be Considered, and What Is the Greatness and Excellence of This Benefit?",
+        "## Question II. Why Did the Son of God Will to Descend and Assume Flesh?",
+        "## Question III. What Is the Explanation of the Adorable Mystery of the Inseparable Union of Christ\u2019s Two Natures in One Person, and of the Communication of Attributes?",
+        "## Question IIII. What Rules Must Be Observed concerning the Union and the Communication of the Attributes of Christ\u2019s Natures?",
+        "## Question V. Is Christ, True and Perfect God and Man, Mediator between God and Man according to Both Natures? And so Forth.",
+        "## Question VI. Is Christ\u2019s Flesh, or His True Humanity Assumed by the Divinity and United to the Deity, to Be Adored?"
+      ],
+      "index_title": " III. Christ's Incarnation, and the Adorable Union of Both Natures in One Person \u2014 folio 25"
+    },
+    {
+      "body_title": "Locus IIII. Christ\u2019s Passion, and in It the Wonderful Communication of the Attributes of the Two Natures",
+      "body_questions": 4,
+      "index_questions": 4,
+      "body_headings": [
+        "## Question I. What Is the Communication of the Attributes of Christ\u2019s Natures in His Death and Passion, Which Is to Be Adored and by No Means Searched Out by Reason, according to Which the Son of God Is Truly Said to Have Suffered and Died in the Flesh Assumed, while Remaining Impassible and Immortal in the Divinity Which He Shares with God the Father?",
+        "## Question II. What Is the Use and Fruit of Christ\u2019s Passion and Death?",
+        "## Question III. How Great Is the Price of Redemption, and with What Veneration Should Meditation on the Passion Be Embraced?",
+        "## Question IIII. State the Oracles of the Sibyls and Apollo Concerning Christ\u2019s Passion and Nativity"
+      ],
+      "index_title": " IV. Christ's Passion, and in It the Wonderful Communication of the Attributes of the Two Natures \u2014 folio 46"
+    },
+    {
+      "body_title": "Locus V. Christ\u2019s Resurrection and Ascension",
+      "body_questions": 3,
+      "index_questions": 3,
+      "body_headings": [
+        "## Question I. What Is the Explanation of the Mystery of the Resurrection and Ascension of Christ, the Son of the Living God?",
+        "## Question II. With What Faith Is Christ\u2019s Resurrection to Be Embraced?",
+        "## Question III. What Is the Fruit and Significance of Christ\u2019s Resurrection?"
+      ],
+      "index_title": " V. Christ's Resurrection and Ascension \u2014 folio 65[^index-loci-vfolio]"
+    },
+    {
+      "body_title": "Locus VI. On the Holy Spirit",
+      "body_questions": 5,
+      "index_questions": 5,
+      "body_headings": [
+        "## Question I. Is the Holy Spirit\u2019s Divinity Equal, and Does He Proceed from the Father and the Son?",
+        "## Question II. What Is the Explanation of the Giving of the Holy Spirit?",
+        "## Question III. What Is the Holy Spirit\u2019s Working, Power, and Efficacy in the Saints, and How Great Is It?",
+        "## Question IIII. How and Why Did the Holy Spirit Appear in the Form of a Dove and in Tongues of Fire?",
+        "## Question V. In How Many Senses Is \u201cSpirit\u201d Used, and What Different Names Does It Have?"
+      ],
+      "index_title": " VI. On the Holy Spirit \u2014 folio 67"
+    },
+    {
+      "body_title": "VII. Of Creation",
+      "body_questions": 5,
+      "index_questions": 5,
+      "body_headings": [
+        "## Question I. What Is That Marvellous Wisdom by Which God Has Manifested Himself to Men in the Creation of the World, so That the Invisible May Be Known from Visible Things, Even so That He May Be Felt with the Hands? Acts 12, etc.",
+        "## Question II. What Is the Cause of the World\u2019s Creation, and How Far Should This Be Investigated?",
+        "## Question III. Must We Believe That God Still Creates Today and Governs Created Things, and Therefore That from Every Creature We Must Return to the Creator and Glorify Him Alone in All His Works? Romans 1, etc.",
+        "## Question IIII. Were All Things Created for Man\u2019s Benefit and to Display God\u2019s Magnificence, Even Those Which Seem Evil, Harmful, and Useless?",
+        "## Question V. With What Reverence and Diligence Should the Creation of All Things, and Each Thing Separately, Be Considered, and How Greatly Does Man Surpass the Other Creatures?"
+      ],
+      "index_title": " VII. On Creation \u2014 folio 74"
+    },
+    {
+      "body_title": "VIII. Of Angels",
+      "body_questions": 6,
+      "index_questions": 6,
+      "body_headings": [
+        "## Question I. What Are Angels? Whence Do They Have Holiness? When Were They Created? Are All Equal in Dignity?",
+        "## Question II. How Do Angels Assume Human Bodies and Lay Them Aside Once Assumed?",
+        "## Question III. What Are the Offices of Angels toward Men?",
+        "## Question IIII. Are Angels Assigned as Guardians to Individual Godly Persons?",
+        "## Question V. What Kind of Life Ought to Be Lived in View of the Guardianship and Presence of Angels?",
+        "## Question VI. In What Things Do Angels Differ from Men?"
+      ],
+      "index_title": " VIII. On Angels \u2014 folio 80"
+    },
+    {
+      "body_title": "IX. On the Soul",
+      "body_questions": 7,
+      "index_questions": 7,
+      "body_headings": [
+        "## Question I. What Is the Soul, and What Is It Like?",
+        "## Question II. Whence Does the Soul Derive Its Origin?",
+        "## Question III. What kind of union is there between soul and body?",
+        "## Question IIII. Whence does the soul derive vices and defilement?",
+        "## Question V. Is the soul whole in each individual part of the body?",
+        "## Question VI. What are the soul\u2019s operations in the flesh?",
+        "## Question VII. What is the state of souls after departure from the body?"
+      ],
+      "index_title": " IX. On the Soul \u2014 folio 87"
+    },
+    {
+      "body_title": "X. On Man, His Life and Frailty",
+      "body_questions": 6,
+      "index_questions": 6,
+      "body_headings": [
+        "## Question I. Why was man created by God?",
+        "## Question II. Why was man created naked by God?",
+        "## Question III. What is man\u2019s creation like, and how far does he excel all other creatures?",
+        "## Question IIII. How great is the vanity of this life?",
+        "## Question V. How great are the brevity and calamity of this life?",
+        "## Question VI. By what wondrous mercy has God in great part mitigated the calamities of this life?"
+      ],
+      "index_title": " X. On Man, and on His Life and Frailty \u2014 folio 95"
+    },
+    {
+      "body_title": "XI. On Free Choice",
+      "body_questions": 5,
+      "index_questions": 5,
+      "body_headings": [
+        "## Question I. What is free choice?",
+        "## Question II. How many kinds of will are there in man?",
+        "## Question III. Does man have free choice to act well and badly, or only badly?",
+        "## Question IIII. If free choice exists only in evil things, whence comes the good will for good and godly action in the regenerate?",
+        "## Question V. By whom and how is wounded free choice healed?"
+      ],
+      "index_title": " XI. On Free Choice \u2014 folio 107"
+    },
+    {
+      "body_title": "XII. On Predestination",
+      "body_questions": 7,
+      "index_questions": 7,
+      "body_headings": [
+        "## Question I. What does it mean to be predestined, foreknown, and provided for?",
+        "## Question II. What is the difference between providence, foreknowledge, predestination, purpose, etc.?",
+        "## Question III. Are the secrets of predestination to be investigated too curiously?",
+        "## Question IIII. Is God's foreknowledge the cause of sin? And does it impose a fatal necessity?",
+        "## Question V. Does anything take place without God's foreknowledge?",
+        "## Question VI. Does God remain just, so that there is no iniquity with him in electing and rejecting, in condemning and saving?",
+        "## Question VII. What is the cause of election and reprobation? And can the elect perish, and conversely? Etc."
+      ],
+      "index_title": " XII. On Predestination \u2014 folio 111"
+    },
+    {
+      "body_title": "XIII. On Original Sin",
+      "body_questions": 8,
+      "index_questions": 8,
+      "body_headings": [
+        "## Question I. What Is Original Sin?",
+        "## Question II. Whence Comes Original Sin?",
+        "## Question III. What Is the Propagation of Original Sin Like?",
+        "## Question IIII. How Great Is Original Sin?",
+        "## Question V. Why Are Children Born of Regenerate and Holy Parents Not Holy, but Unclean and Needing to Be Washed by Baptism? Etc.",
+        "## Question VI. How Is Sin Remitted and Taken Away in Baptism?",
+        "## Question VII. How Are the Things Lost Through Adam Restored Through Christ, and the Evils Inflicted Through the Same Taken Away Through Christ? Etc.",
+        "## Question VIII. Of What Kind and How Great Are the Concupiscence and Struggle of the Flesh Against the Spirit Which Remain in the Saints After Baptism?"
+      ],
+      "index_title": " XIII. On Original Sin \u2014 folio 121"
+    },
+    {
+      "body_title": "XIIII. On the Law",
+      "body_questions": 7,
+      "index_questions": 7,
+      "body_headings": [
+        "## Question I. Why Was the Law Enacted? When and to Whom Was It Given?",
+        "## Question II. What is the distinction between Law and Gospel?",
+        "## Question III. What is the office of the law?",
+        "## Question IIII. Is the law opposed to faith and contrary to Christ, or rather a tutor leading to Christ? Etc.",
+        "## Question V. Is there righteousness before God in the law?",
+        "## Question VI. How, and by whom, are those subject to the curse of the law delivered?",
+        "## Question VII. Is the law good, given by the good God, even on this very account, that it reveals and aggravates sin and kills transgressors? Etc."
+      ],
+      "index_title": " XIV. On the Law \u2014 folio 129"
+    },
+    {
+      "body_title": "XV. On Repentance",
+      "body_questions": 13,
+      "index_questions": 13,
+      "body_headings": [
+        "## Question I. What is repentance? What does it mean to practise repentance?",
+        "## Question II. Does God await the conversion of the ungodly with his ineffable gentleness? Does he grant an interval and time for repentance? Does he call the wicked to repentance in various ways?",
+        "## Question III. Must one always repent of sins? Is continual repentance necessary even for the holiest?",
+        "## Question IIII. Is God's grace toward the penitent always greater than sin? Should one despair in sins, even in the gravest offences, or rather flee to God's grace? Should pardon be denied to the penitent?",
+        "## Question V. Are the Sins of the Saints Set Forth in Scripture as a Consolation to the Penitent against Despair, Provided That, Having Fallen with Them, We Also Rise Again?",
+        "## Question VI. Is Repentance at Any Time Too Late and Fruitless?",
+        "## Question VII. What Is to Be Hoped Concerning Those Who Defer Repentance until the Agony of Death?",
+        "## Question VIII. Must We Repent Even of the Smallest Offences? Is It Dangerous to Defer Repentance from Day to Day?",
+        "## Question IX. Is Pardon to Be Hoped for Only in This Life, or Also in the Other?",
+        "## Question X. What Are the Force, Efficacy, and Power of True Repentance?",
+        "## Question XI. What Evils and Dangers, and How Great, Follow Impenitence?",
+        "## Question XII. Do the Hope of Repentance and the Greatness of God's Grace Grant Any Licence to Sin? Is It Dangerous to Relapse into Former Offences against Conscience?",
+        "## Question XIII. Can Anyone Truly Practise Repentance by His Own Strength, without God's Help and Prevenient Mercy, So That Sins Are Therefore Forgiven Not through the Work and Worthiness of Repentance, but through God's Grace and Mercy Alone?"
+      ],
+      "index_title": " XV. On Repentance \u2014 folio 139"
+    },
+    {
+      "body_title": "XVI. On Holy Scripture",
+      "body_questions": 7,
+      "index_questions": 7,
+      "body_headings": [
+        "## Question I. Is It Permissible to Depart from God's Word? Is Anything to Be Added to or Taken Away from the Word? Is It Permissible to Discuss Divine Matters by Any Utterance Other Than the Divine?",
+        "## Question II. Should the Reason for God's Works Be Demanded and Sought Out? Should Things Not Revealed in the Word Be Investigated with Curiosity? Is It Better to Be Ignorant of Certain Things Than to Err by Seeking Them?",
+        "## Question III. Are All Things Necessary for Salvation Handed Down in the Apostolic Writings, So That Therefore Every New Doctrine Differing from the Apostolic Letters Must Be Condemned?",
+        "## Question IIII. Who Is the Best Reader and Interpreter of Scripture? And Where Is the Understanding of Scripture to Be Sought?",
+        "## Question V. How Are Interpreters of Scripture to Be Read? And in What Do Other Writings Differ from the Sacred Writings?",
+        "## Question VI. What Are the Distinctive Character and Authority of Holy Scripture? What Are Its Force, Efficacy, and Power?",
+        "## Question VII. Does Holy Scripture Become Clearer and Shine Forth More through the Attacks of Heretics?"
+      ],
+      "index_title": " XVI. On Holy Scripture \u2014 folio 161"
+    },
+    {
+      "body_title": "XVII. On the Church",
+      "body_questions": 8,
+      "index_questions": 8,
+      "body_headings": [
+        "## Question I. What Is the Church? Whence Does It Arise? Has the One Church Dispersed throughout the Whole World Preserved the Doctrine Handed Down by the Apostles?",
+        "## Question II. Where Is the Church to Be Sought?",
+        "## Question III. Is the Church Built upon an Immovable Foundation That Will Never Collapse: Peter's Confession?",
+        "## Question IIII. How Does the Church Spread, Even under the Greatest Persecution and Suppression?",
+        "## Question V. Whether good and evil people have always been together in the Church, to be separated only at the end of the world",
+        "## Question VI. Whether the Church is ever barren and without true members dwelling with one accord in one house",
+        "## Question VII. Who ought to be cast out of the Church? Who are those who separate themselves and depart from the Church?",
+        "## Question VIII. What use ought to be made of ecclesiastical goods? Whether they can be transferred to profane uses"
+      ],
+      "index_title": " XVII. On the Church \u2014 folio 173"
+    },
+    {
+      "body_title": "XVIII. On the Ministry of the Word",
+      "body_questions": 20,
+      "index_questions": 20,
+      "body_headings": [
+        "## Question I. What are the dignity, authority, and excellence of the office of bishops and ministers of the Word?",
+        "## Question II. How ought the election of bishops and ministers to take place, and what sort of people should be elected?",
+        "## Question III. What are the duties of bishops and ministers?",
+        "## Question IIII. With what doctrine, conduct, and life ought ministers to be endowed, so that they may edify by doctrine and life together?",
+        "## Question V. What ought ministers' dispositions toward their hearers to be in reproving and chastising? How ought they to correct? Etc.",
+        "## Question VI. How and to what extent must bishops and ministers be obeyed?",
+        "## Question VII. Is it lawful for ministers of the Word also to read secular literature?",
+        "## Question VIII. Can even wicked ministers teach and administer the sacraments?",
+        "## Question IX. Ought ministers of the Word to dispense freely what they have received freely, and to flee avarice as a plague?",
+        "## Question X. Ought bishops and ministers to care for the poor?",
+        "## Question XI. Are judicial and civil affairs forbidden to bishops and ministers, and only matters of faith permitted? Etc.",
+        "## Question XII. Is it lawful for ministers to possess earthly property?",
+        "## Question XIII. Ought ministers of the Word to be supported by their hearers?",
+        "## Question XIIII. Is it lawful for a bishop to pass from one church to another?",
+        "## Question XV. What is the difference between a bishop, king, presbyter, deacon, and layman? Etc.",
+        "## Question XVI. How great are the episcopal office and burden, on account of which ministers greatly need the Church's prayers?",
+        "## Question XVII. Can bishops and ministers abandon their churches because of persecution or for another reason? Etc.",
+        "## Question XVIII. How great a wrath do those incur who speak evil of ministers or persecute them?",
+        "## Question XIX. Is domination forbidden to ministers and service enjoined?",
+        "## Question XX. Is the marriage of priests lawful?"
+      ],
+      "index_title": " XVIII. On the Ministry of the Word \u2014 folio 183"
+    },
+    {
+      "body_title": "XIX. On the Power of the Keys",
+      "body_questions": 4,
+      "index_questions": 4,
+      "body_headings": [
+        "## Question I. Was the power of the keys given by Christ to Peter alone, or also to the other apostles and their successors?",
+        "## Question II. Is the foundation of the Church immovable, to remain forever against the gates of hell?",
+        "## Question III. What power of binding and loosing was given to the apostles, and of what kind is it?",
+        "## Question IIII. Ought the Church to be more inclined to loose than to bind?"
+      ],
+      "index_title": " XIX. On the Power of the Keys \u2014 folio 205"
+    },
+    {
+      "body_title": "XX. On Baptism",
+      "body_questions": 12,
+      "index_questions": 12,
+      "body_headings": [
+        "## Question I. What is baptism? From where does it flow? What were its rites in the ancient Church?",
+        "## Question II. Is there only one baptism in the one Church? Can it be repeated?",
+        "## Question III. What is the significance of baptism and of the triple immersion?",
+        "## Question IIII. Why are we baptized in one name, not in many names?",
+        "## Question V. How is uncleanness washed away in baptism? By whose virtue, generation, and power: water's, or rather that of the Word and the Holy Spirit?",
+        "## Question VI. Does the dignity of baptism depend upon the dignity or unworthiness of the one baptizing?",
+        "## Question VII. How, and to what extent, is sin taken away in baptism?",
+        "## Question VIII. What are the force, power, and efficacy of baptism?",
+        "## Question IX. Do infants have need of baptism? Are infants to be baptized?",
+        "## Question X. Why is a holy person not born of one who is baptized and holy?",
+        "## Question XI. Is one baptized by a heretic to be baptized again?",
+        "## Question XII. Ought the whole of life to be a time for remembering and meditating on baptism?"
+      ],
+      "index_title": " XX. On Baptism \u2014 folio 208"
+    },
+    {
+      "body_title": "XXI. Actual Sin and the Remnants of Sin in the Saints after Baptism",
+      "body_questions": 6,
+      "index_questions": 6,
+      "body_headings": [
+        "## Question I. What is sin? In how many ways is it committed? Who is called a sinner, ungodly, and unrighteous? What difference is there between sin and crime, and between sins of the mind and of the flesh, etc.?",
+        "## Question II. Who are and who are called the devil's sinners, and God's holy sinners, in whom sin does not condemn but is condemned, etc.?",
+        "## Question III. Are all the saints sinners, and subject throughout their whole life to the gravest infirmities and remnants of sin? Is any of God's elect without sin in this life, etc.?",
+        "## Question IIII. Where must the saints take refuge while the remnants of sin remain, so that sinning and having sinned may not harm them, etc.?",
+        "## Question V",
+        "## Question VI"
+      ],
+      "index_title": " XXI. Actual Sin and the Remnants of Sin in the Saints after Baptism \u2014 folio 218"
+    },
+    {
+      "body_title": "XXII. Sin against the Holy Spirit",
+      "body_questions": 2,
+      "index_questions": 2,
+      "body_headings": [
+        "## Question I",
+        "## Question II"
+      ],
+      "index_title": " XXII. On Sin against the Holy Spirit \u2014 folio 230"
+    },
+    {
+      "body_title": "XXIII. Justification by Faith, without Works of the Law",
+      "body_questions": 5,
+      "index_questions": 5,
+      "body_headings": [
+        "## Question I",
+        "## Question II",
+        "## Question III",
+        "## Question IV",
+        "## Question V"
+      ],
+      "index_title": " XXIII. On Justification by Faith, without Works of the Law \u2014 folio 231"
+    },
+    {
+      "body_title": "XXIV. The Lord's Supper",
+      "body_questions": 9,
+      "index_questions": 9,
+      "body_headings": [
+        "## Question I",
+        "## Question II",
+        "## Question III",
+        "## Question IV",
+        "## Question V",
+        "## Question VI",
+        "## Question VII",
+        "## Question VIII",
+        "## Question IX"
+      ],
+      "index_title": " XXIV. The Lord's Supper \u2014 folio 248"
+    }
+  ]
+}

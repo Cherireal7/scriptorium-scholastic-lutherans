@@ -1,6 +1,6 @@
 # Andreas Musculus — 1563 Loci communes theologici, Volume I
 
-## Current checkpoint — 2026-12-13
+## Current checkpoint — 2026-12-14
 
 **Complete-volume draft through final FINIS; verification unfinished. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
 
@@ -8,9 +8,9 @@
 - Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
 - Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
 - Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **13b2826**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
+- Latest verified protected-branch push: **57dcf44**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
 - Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all twenty-four main loci and both original indexes drafted through final FINIS at PT5 (T313/P383); PT6 inspected and blank apart from show-through. XVI QIIII count discrepancy and other whole-source audit items remain open.
+- Latest translation: all twenty-four main loci and both original indexes drafted through final FINIS at PT5 (T313/P383); PT6 inspected and blank apart from show-through. XVI QIIII count discrepancy resolved by second scan comparison (42 excerpts/44 margins); other whole-source audit items remain open.
 - **Exact next untranslated point: Translation reaches final FINIS. PT6 inspected: blank. Complete outstanding source/citation audits and proof validation; no next body passage.**
 
 ## Source acquisition and limitations
@@ -56,12 +56,13 @@ See master footnotes and `audit/citations.csv`. Consequential readings checked s
 
 ## Remaining work and build gate
 
-1. Continue manageable translation tranches, retaining all catenae, numbered arguments/questions, quotations, marginalia, and both original indexes.
-2. Produce source transcription/OCR with page anchors and compare every translated unit against enlarged images; map physical-sequence anomalies and ensure no omitted leaves.
-3. Resolve consequential author/citation/source-wording questions; disclose unlocated historical references. Exhaustive external bibliography must not indefinitely postpone completion.
-4. Use `shared/translation-pipeline.md`, `shared/formatting-standard.md`, `shared/terms.yaml`. KJV policy in pipeline supersedes stale ESV registry line. User’s **Astra** model-credit instruction supersedes obsolete Opus trailer instruction. No changes to historical credits in other books.
-5. At completion adapt Andreae’s `build-proof.py`, `format-proof-docx.py`, `prepare-reading-edition.py`, `validate-reading-edition.py` read-only as references. House trim 6.14 × 9.21 inches; Palatino Linotype 11pt (or approved Crimson); IM Fell titles; red headings; recto major sections; actual page-numbered TOC; functional notes; embedded PDF fonts; editable DOCX.
-6. Deliver one clearly named final PDF/DOCX pair after full contents, notes, pagination, fonts and rendered-page validation. No partial export is a finished volume.
+1. Translation reaches final FINIS: there is no remaining body passage or index to draft. Continue the audit, not fresh translation of completed sections.
+2. All 554 identifiers are accounted for in `audit/source-coverage-reconciliation.json`: 545 canonical text images, six duplicate captures, three blank images. This evidence reconciliation is not a new second visual comparison of all pages. The Basil discontinuity remains explicitly disclosed.
+3. Continue the subject-index reference audit. Original obscured/anomalous folio numbers must not be silently harmonized. Resolve consequential readings and disclose remaining historical citation uncertainty without open-ended bibliography work.
+4. Use `shared/translation-pipeline.md`, `shared/formatting-standard.md`, `shared/terms.yaml`. User fidelity and Astra credit instructions govern. Leave other books untouched.
+5. Rebuild with `build-preview.py`; then run `validate-progress.py`, `audit-source-coverage.py`, and `validate-exports.py` (PyMuPDF required; temporary audit venv: `/tmp/musculus-audit-venv`). The export validator checks every source paragraph and every note occurrence against the pre-format Pandoc file, recto major sections, TOC numbers/links, trim, embedding and page bounds. These checks do not certify translation fidelity.
+6. Last audited mechanical proof before later corrections: 1,244 pages, all 12,627 source paragraphs and 2,614 note occurrences retained. Visual review of 37 pages including all major openers found stretched verse spacing; formatter fixed, rebuild required. Final END fell alone on last page: improve closing layout if practical.
+7. Deliver one clearly named final PDF/DOCX pair after the remaining audit and final rendered review. Preserve explicit source/citation limitations in the reader-facing edition; do not call the work a critical edition or claim every historical attribution authenticated.
 
 ## Scope boundaries and next book
 
@@ -1069,3 +1070,31 @@ Corrected index death-of-Christ syntax, Iudae (Judas, dative), and visually rech
 ## Complete-volume working proof — 13 December 2026
 
 Rebuilt WORK-IN-PROGRESS PDF and DOCX through T313 and post-draft corrections: 1,243 PDF pages; manuscript SHA256 c9ae6f7d29626072b6f4ebc82c9b6240a0ebe2daf7fa45ccbb00ed1d6c2e1b8a. Mechanical validation: 2,600 notes, no duplicate, undefined or unused note IDs; 22 epigram and 120 body verse lines. Both original indexes included. This is not a finished edition; source gaps, count reconciliation, reference concordance and final visual proofing remain open.
+
+PDF font inspection: every listed font embedded (Palatino, IM FELL English, and one HiraMaruPro fallback). Fallback character and visual pagination review remain pending. XVI QIIII recount confirms 43 third-level headings including Answer, hence 42 excerpts, and 44 marginal notes; source-by-source reconciliation still needed before closing the inherited discrepancy. PA168-IA1 final two QIIII excerpts rechecked against enlarged scan.
+
+## A1 — Scripture Question IV reconciliation, 14 December 2026
+
+Second visual comparison PA165-IA1–PA168-IA1 confirms 42 excerpts and 44 margins, all retained. Inherited 43/45 expectation withdrawn; see audit/locus-xvi-q4-reconciliation.json. Corrected the misleading Hilary III note: English follows non imprudentiae, while the print separates non in prudentiae. Historical attribution checks remain distinct from this scan/coverage audit.
+
+## A2 — Original loci index and Basil discontinuity, 14 December 2026
+
+Reread PA259–PA261 enlarged images and reconciled every numbered index entry with the English body: 24 loci, 171 questions on each side. The apparent extra question was the non-question heading Questions Treated in This Locus. Corrected index V folio63 to65. See audit/whole-volume-question-concordance.json.
+
+Basil Homily on Faith §3 Greek supplies the sun comparison absent at PA70-IA1/PA71. Independently translated it in the existing gap note, explicitly as a parallel rather than recovered Musculus Latin; supplemented the broken recipient as [all]. Defect origin remains unestablished; disclosed and retained, not invented or silently repaired.
+
+## A3 — Preliminary matter and Eucharistic citations, 14 December 2026
+
+Second visual comparison of all PP1–PP8 completed; 22 epigram lines, full five-page dedication and complete catalogue retained. Evidence: audit/preliminary-second-comparison.json. Checked Justin First Apology65–67, Irenaeus IV.18.5 and Cyprian To Caecilius14–15,17 selectively; retained and disclosed source-specific variants rather than harmonizing them.
+
+Export audit found two dropped index heading notes caused by the long-title formatter. Corrected preservation of original runs in subtitles; rebuild and export integrity validation required. HiraMaru fallback in prior PDF is solely two arrow characters in an editorial note; all fonts embedded.
+
+## A4 — Export and source-evidence reconciliation, 14 December 2026
+
+Whole export comparison: all 12,627 Pandoc source paragraphs retained in order; all 2,614 footnote occurrences retain their corresponding texts. All 31 major sections start recto; printed TOC numbers and clickable destinations agree with bookmarks. Royal trim, embedded fonts and text bounds pass across 1,244 pages. See audit/export-integrity.json (hash-bound to that build). Visual inspection of 37 rendered pages includes every major opener, both TOC pages and closing index. Fixed excessive justification in manually broken verse passages; refresh proof after subsequent text changes.
+
+All 554 image identifiers accounted for by manuscript anchors, note references, tranche records, known duplicates or blanks: see audit/source-coverage-reconciliation.json. This does not retrospectively certify a fresh second reading of every line.
+
+Rechecked PA195/PA195-IA1: Etiam catchword matches the second word of An etiam in Question VIII; preceding excerpt ends completely. Revised note to avoid treating this mismatch alone as evidence of missing text. PA240-IA1/PA241 reread; external Fulgentius join collation pending.
+
+Subject index: restored the negative non in the God-containing-all entry on PA264-IA1, confirmed against folio2 verso and its margin. Confirmed Deus non donat peccata sed differt on PA265 against body and margin at folio143 recto; retained context-sensitive literal rendering and removed the provisional wording flag. Other obscured references remain disclosed. Removed two stale next-tranche statements from completed manuscript notes.

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "unit": "Locus XVI, Question IIII",
+  "method": "Second visual comparison of enlarged source images against the complete English question; separately headed excerpts counted excluding Responsio. Marginal notes counted where printed, including notes for cross-page excerpts.",
+  "pages": [
+    {
+      "page": "PA165-IA1",
+      "new_excerpts": 1,
+      "marginal_notes": 1
+    },
+    {
+      "page": "PA166",
+      "new_excerpts": 9,
+      "marginal_notes": 9
+    },
+    {
+      "page": "PA166-IA1",
+      "new_excerpts": 10,
+      "marginal_notes": 9
+    },
+    {
+      "page": "PA167",
+      "new_excerpts": 8,
+      "marginal_notes": 8
+    },
+    {
+      "page": "PA167-IA1",
+      "new_excerpts": 6,
+      "marginal_notes": 6
+    },
+    {
+      "page": "PA168",
+      "new_excerpts": 6,
+      "marginal_notes": 9
+    },
+    {
+      "page": "PA168-IA1",
+      "new_excerpts": 2,
+      "marginal_notes": 2
+    }
+  ],
+  "total_excerpts": 42,
+  "total_marginal_notes": 44,
+  "cross_page_notes": "Chrysostom Genesis Homily 4 begins PA166-IA1; its note is on PA167. True Innocence 193 begins PA167; its note is on PA167-IA1. Usefulness of Believing 11 has no marginal note. Ladders chapter 1 has four marginal notes.",
+  "resolution": "All 42 excerpts and 44 marginal notes present. Inherited 43/45 expectation superseded; no missing excerpt or margin found. Answer is a structural heading, not an excerpt.",
+  "textual_correction": "Hilary III.25 word division explicitly disclosed in note xvi-q4-hilary3."
+}

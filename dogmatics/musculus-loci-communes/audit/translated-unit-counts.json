@@ -1717,6 +1717,14 @@
       "unit": "Subject-index-PT5",
       "actual_rows": 66,
       "status": "translated; source-reference audit pending"
+    },
+    {
+      "unit": "LocusXVI-QIIII-complete-audited",
+      "expected_extracts": 42,
+      "actual_extracts": 42,
+      "expected_marginal_notes": 44,
+      "actual_marginal_notes": 44,
+      "evidence": "locus-xvi-q4-reconciliation.json"
     }
   ]
 }

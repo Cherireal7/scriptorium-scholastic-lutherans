@@ -1,4 +1,4 @@
-<!-- Working English translation. Base: Andreas Musculus, Loci communes theologici, Erfurt: Georg Baumann, 1563, volume I; Google Books BNBBAAAAcAAJ. INCOMPLETE. See ../HANDOFF.md and ../audit/progress.csv for exact coverage. -->
+<!-- Working English translation. Base: Andreas Musculus, Loci communes theologici, Erfurt: Georg Baumann, 1563, volume I; Google Books BNBBAAAAcAAJ. Complete-volume draft; audit in progress. See ../HANDOFF.md and ../audit/progress.csv for exact coverage. -->
 
 # Original Title Page
 
@@ -5249,7 +5249,7 @@ The Holy Spirit was indeed given to many before Christ was glorified, but not wi
 
 But just as giving heat is inseparable from fire, and shining from light, so sanctifying, giving life, goodness, and uprightness are inseparable from the Spirit. There, therefore, the Spirit stands, there in the blessed nature; he is not numbered with a multitude, but is beheld in the Trinity. He is proclaimed singly, not included in a multitude and company. For just as the Father is one and the Son one, so also the Holy Spirit is one. But the ministering spirits show us in each order a multitude difficult to number.
 
-Therefore do not seek among creatures that which is above creation; do not mingle him who sanctifies with those who are sanctified. This Spirit fills angels, fills archangels, sanctifies powers, and gives life to all things. He is distributed to all creation, and while different persons partake of him in different ways, he is not diminished at all by those who partake. For he bestows grace from himself upon all, yet is not consumed by being shared; rather, those who have received are filled, and he himself is by no means deficient. And just as [text discontinuous at the page boundary] … bestowing grace from himself [recipient unclear], he remains whole and undivided.[^vi-q3-basil-gap] He enlightens all to the understanding of God, inspires prophets, teaches lawgivers wisdom, perfects priests, makes kings strong, perfects the righteous, adorns the temperate, works gifts of healings, gives life to the dead, releases the bound, and adopts the estranged as sons.
+Therefore do not seek among creatures that which is above creation; do not mingle him who sanctifies with those who are sanctified. This Spirit fills angels, fills archangels, sanctifies powers, and gives life to all things. He is distributed to all creation, and while different persons partake of him in different ways, he is not diminished at all by those who partake. For he bestows grace from himself upon all, yet is not consumed by being shared; rather, those who have received are filled, and he himself is by no means deficient. And just as [text discontinuous at the page boundary] … bestowing grace from himself upon [all], he remains whole and undivided.[^vi-q3-basil-gap] He enlightens all to the understanding of God, inspires prophets, teaches lawgivers wisdom, perfects priests, makes kings strong, perfects the righteous, adorns the temperate, works gifts of healings, gives life to the dead, releases the bound, and adopts the estranged as sons.
 
 He works these things through birth from above. If he takes hold of a believing publican, he makes him an evangelist. If he is in a fisherman, he makes him a theologian. If he finds a persecutor repenting, he makes him an apostle of the Gentiles, a herald of the faith, a chosen vessel. Through him the weak become strong, the poor grow rich, and the unlearned in eloquence become wiser than the wise. Paul was weak, but through the Spirit’s presence the handkerchiefs from his body brought healing to those who received them. Peter himself also was marked by bodily weakness; but because of the indwelling grace of the Spirit, the shadow falling from his body drove away the diseases of the sick. Peter and John were poor, for they had neither silver nor gold; but they bestowed health far more excellent than all gold. For although that lame man had received gold from many, he was still a beggar; but when he received the benefit from Peter, he ceased to beg, leaping like a hart and praising God. John did not know the wisdom of the world, but through the Spirit’s power he spoke words which no wisdom can behold.[^vi-q3-basil-faith]
 
@@ -19615,7 +19615,7 @@ For it is known to God the Judge alone with what mind each person approaches. Th
 3. The greatness of the price of redemption, and with what veneration meditation on the passion is to be embraced.
 4. Oracles of the Sibyls and Apollo concerning Christ's passion and nativity.
 
-## Locus V. Christ's Resurrection and Ascension — folio 63[^index-loci-vfolio]
+## Locus V. Christ's Resurrection and Ascension — folio 65[^index-loci-vfolio]
 
 1. Explanation of the mystery of the resurrection and ascension of Christ, the only-begotten Son of God.
 2. With what faith Christ's resurrection is to be embraced.
@@ -20299,7 +20299,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 | God is just in helping and punishing, saving and condemning. | 117.a |
 | God, existing in all things, especially assists the innocent. | 8.a |
 | God is within, outside, above and below all things. | 1.b |
-| God contains all things in and from himself, by whom he is contained. | 2.b [wording uncertain] |
+| God, containing all things in and from himself, is not contained. | 2.b |
 | God is long-suffering so that we may be saved. | 4.b |
 | God is a most liberal giver. | 6.a |
 | God is better than nature. | 6.a |
@@ -20318,7 +20318,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 | God can neither be expressed in words nor comprehended in thought. | 1.b |
 | God does all things for our benefit. | 8.b |
 | God does not seek division in the raven's voice, but confession in the dove's groaning. | 153.b |
-| God does not forgive sins, but defers [punishment]. | 143.a [wording uncertain] |
+| God does not pardon sins, but defers them. | 143.a |
 | God wills no one to perish. | 143.b |
 | God does not compel the unwilling. | 119.b |
 | God works in us both to will and to accomplish. | 107.b, 108, 109 and 110 |
@@ -22572,7 +22572,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^vi-q2-cyril6]: PA70-IA1. The historical Book6/Chapter10 citation is retained, but this division has not been reconciled with the independent commentary. The argument explains John7:39; John20:22’s quoted words checked against the local KJV. The other allusions concern Luke1:15,35,41,67, 2Peter1:21 and Acts2. All objections and the repeated distinction between a prior giving and a new manner of giving are retained, without importing a further account of the Spirit’s operation.
 
-[^vi-q3-basil-gap]: PA70-IA1–PA71. Both the base and enlarged PA70-IA1 scans end the body with *Et quem-* and give *admodum* as catchword. PA71 begins *nibus de seipso gratiam exhibens integer manet et indivisus*. Thus the visible source does not supply a continuous sentence: the expected continuation after “And just as” and the beginning of the word ending *-nibus* are absent at this junction. The bracketed notice and uncertain recipient mark the discontinuity; no analogy or missing Latin has been invented. Determine from another witness whether this is a printing omission or a source-image/sequence defect before closing the physical-completeness audit. The complete comparison has not yet been recovered.
+[^vi-q3-basil-gap]: PA70-IA1–PA71. Both the base and enlarged PA70-IA1 scans end the body with *Et quem-* and give *admodum* as catchword. PA71 begins *nibus de seipso gratiam exhibens integer manet et indivisus*. Thus the visible source does not supply a continuous sentence: the expected continuation after “And just as” and the beginning of the word ending *-nibus* are absent at this junction. The bracketed notice and uncertain recipient mark the discontinuity; no analogy or missing Latin has been invented. Determine from another witness whether this is a printing omission or a source-image/sequence defect before closing the physical-completeness audit. The corresponding comparison is recovered in the Greek of [Basil, Homily on Faith §3, PG31,469](https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000007). Translated independently from that Greek: “And just as the sun, shining upon bodies and shared by them in different ways, is not diminished at all by those who share in it, so also the Spirit, furnishing his own grace to all, remains undiminished and indivisible.” This parallel establishes the missing sense and supports “all” for the broken recipient, but does not recover Musculus’s missing Latin wording. It is supplied here as a parallel, not silently inserted into the 1563 text. Whether the defect arose in printing or capture remains unresolved.
 
 [^vi-q3-basil-faith]: PA70-IA1–PA71. A parallel to the opening is located in [Basil, Homily on Faith, PG31,469](https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000005); exact collation of Musculus’s entire Latin selection remains outstanding, especially the page-boundary discontinuity recorded separately. Acts19:12,5:15,3:6–8, Isaiah35:6 and1Corinthians12:11 checked against the local KJV. The source’s “gold from many,” rather than an editorially substituted “alms,” and “leaping like a hart” are retained. *Absolvit* is rendered “perfects” in the catalogue of spiritual operations. *Quae nulla sapientia aspicere potest* is rendered literally as words “which no wisdom can behold,” with its reference to unaided wisdom left implicit.
 
@@ -24185,7 +24185,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^xvi-scripture-john12]: PA161-IA1. John 12:47–48. The source reads non crediderit, “does not believe”; this is retained rather than silently replaced by “does not keep” from another textual tradition.
 
-[^xvi-scripture-acts17]: PA161-IA1. Acts 17:11. The original printed excerpt begins with Qui, “who”; the English makes it a standalone sentence without adding content. The next Romans 1 entry begins at the bottom of this image and continues on PA162; it is reserved for the next tranche, not omitted.
+[^xvi-scripture-acts17]: PA161-IA1. Acts 17:11. The original printed excerpt begins with Qui, “who”; the English makes it a standalone sentence without adding content. The following Romans 1 entry begins at the bottom of this image and continues on PA162; it is retained in full within the printed excerpt boundaries.
 
 [^xvi-scripture-rom1]: PA161-IA1–PA162. Romans 1:16–18. The cross-page join and printed “More in the same place” are retained; no unquoted remainder is supplied.
 
@@ -24311,7 +24311,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^xvi-q4-joshua8]: PA166. *Iesum Nave* is the Latin title of the Book of Joshua (Jesus son of Nun) and is retained. The homily numeral is slightly blurred and is read as 8; exact homily location remains open.
 
-[^xvi-q4-hilary3]: PA166. Hilary, *On the Trinity* III, on 1 Corinthians 1:18–25. The phrase *non in prudentiae sensu* is rendered as printed; exact paragraph collation remains open.
+[^xvi-q4-hilary3]: PA166. Hilary, *On the Trinity* III, on 1 Corinthians 1:18–25. The print separates *non in prudentiae sensu*, whereas the [Latin parallel, III.25](https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/3), reads *non imprudentiae sensu*. The English follows the latter, “not in the sense of imprudence”; this is a disclosed correction of the printed word division, not a literal rendering of *in prudentiae*. The excerpt ends at *insinuet*; the continuation in Hilary is not imported.
 
 [^xvi-q4-hilary4]: PA166. Corresponds to the opening argument of *On the Trinity* IV. Exact paragraph collation remains open.
 
@@ -24718,7 +24718,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 [^xvii-q8-orations5]: PA182-IA1. Historical Orations Book 5 heading retained. The source specifies vessels and contrasts personal property with entrusted Church property. Exact modern work/section concordance remains open.
 [^xvii-q8-emperor]: PA182-IA1. Distinct second extract under the same historical heading. Exact independent collation remains open.
 [^xvii-q8-urban]: PA182-IA1. No marginal note accompanies this extract. Attribution to Pope Urban is the source's historical attribution and has not been authenticated. The scan appears to print praelia peccatorum, “battles of sins,” where context calls for pretia peccatorum, “prices of sins”; the latter is a provisional correction explicitly recorded here. Likewise quod adsit is apparently printed where the conventional deprecation quod absit is required; “which God forbid” records that contextual correction. Acts 5:1–11 supplies Ananias and Sapphira. “The aforesaid” refers to material outside Musculus's selected extract. Exact canonical/decretal source remains unresolved.
-[^xviii-outline-first]: PA183. First twelve outline items translated from the enlarged scan and checked against raw OCR. The outline continues on PA183-IA1; it is not complete here. Roman IIII retained.
+[^xviii-outline-first]: PA183. The outline begins with twelve items on PA183 and continues on PA183-IA1. Both portions are retained; the source uses the Roman form IIII.
 
 [^xviii-outline-rest]: PA183-IA1. Items XIII–XX complete the twenty-item outline. The distinctions among bishop, king, presbyter, deacon, and layman, and the final question on priestly marriage, are retained.
 [^xviii-sc-deut14]: PA183-IA1. Deuteronomy 14:27. Numbers 18, 35 and Deuteronomy 12 are reference-only entries in the source; their chapter texts are not omitted translation.
@@ -24885,7 +24885,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 [^xviii-q7-bede]: PA195. The source gives no book or chapter numeral. Scriptural examples correspond to Acts 7:22, Daniel 1:4/17, Acts 17:28, 1 Corinthians 15:33, and Titus 1:12. Exact Bedan concordance remains open.
 [^xviii-q7-ambrose]: PA195. The repeated “we read” is retained. The source's ne negligantur, “lest they be neglected,” is not silently altered to a more explanatory reading. Exact commentary subdivision remains open.
 [^xviii-q7-jerome]: PA195. All five named disciplines and the contrast with knowledge of godliness are preserved. Exact independent commentary section remains open.
-[^xviii-q7-clement]: PA195. The source explicitly calls the author Pope Clement and cites Decretum Distinction 37; both are retained as historical attribution, not certification of Clementine authorship. Exact canonical subdivision and underlying textual attribution remain open. The catchword Etiam does not match the opening of the following photographed page, which begins Question VIII (An etiam); no intervening text has been invented. Compare another witness before certifying this transition physically complete.
+[^xviii-q7-clement]: PA195. The source explicitly calls the author Pope Clement and cites Decretum Distinction 37; both are retained as historical attribution, not certification of Clementine authorship. Exact canonical subdivision and underlying textual attribution remain open. The catchword Etiam anticipates the second word of the following question, An etiam. The preceding excerpt ends with a complete sentence and Question VIII follows Question VII in sequence. This mismatch alone is not evidence of missing text; no intervening text has been supplied.
 [^xviii-q8-decretuma]: PA195-IA1. Full contrast between ministerial merit and Christ's word preserved, including the source's effecting of flesh and pouring forth of blood. Exact canon attribution and modern concordance remain open.
 [^xviii-q8-decretumb]: PA195-IA1. Judas's reception of the first Eucharist is the source's assertion and is retained. John 6:70 and 12:6 inform the quotation. Both rhetorical questions are preserved; exact canonical subdivision remains open.
 [^xviii-q8-decretumc]: PA195-IA1. The source expressly includes infant baptism and church consecration as well as the Eucharist; none is omitted or conflated. Exact canon subdivision remains open.
@@ -25976,11 +25976,11 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^xxiv-q2-cyp23d]: PA251–PA251-IA1. Complete page join and margin on continuation;compare Matthew5:19. All three great/weighty/pertaining clauses retained.
 
-[^xxiv-q2-cyp23e]: PA251-IA1. Separate brief excerpt retained.
+[^xxiv-q2-cyp23e]: PA251-IA1. Separate brief excerpt retained; located in [Cyprian, To Caecilius §15](https://www.newadvent.org/fathers/050662.htm).
 
-[^xxiv-q2-cyp23f]: PA251-IA1. The source conflates John15:14–15 and cites Isaiah through wording also in Matthew15:9;source forms retained. The unusual sacrifice which is Christ is explicit.
+[^xxiv-q2-cyp23f]: PA251-IA1. The source conflates John15:14–15 and cites Isaiah through wording also in Matthew15:9;source forms retained. Compared with [Cyprian, To Caecilius §14](https://www.newadvent.org/fathers/050662.htm), numbered Epistle 62 in that edition. The parallel concerns the sacrifice offered by Christ; the enlarged PA251-IA1 scan instead explicitly prints quod Christus est, also in the margin. The source’s sacrifice which is Christ is retained and the difference disclosed.
 
-[^xxiv-q2-cyp23g]: PA251-IA1. Compare1Corinthians11:26. Distinction between predecessors’ ignorance and present responsibility retained.
+[^xxiv-q2-cyp23g]: PA251-IA1. Compare 1 Corinthians 11:26 and [Cyprian, To Caecilius §17](https://www.newadvent.org/fathers/050662.htm). Distinction between predecessors’ ignorance and present responsibility retained.
 
 [^xxiv-q2-cyp12]: PA251-IA1. Historical I.Epistle2 retained. Not to the dying,but to the living rendered as printed,without supplying a restrictive only absent from this excerpt.
 
@@ -26014,9 +26014,9 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^xxiv-q2-appendix]: PA252-IA1. All five paragraphs retained. Relative figures400,136,and370 are those printed and must not be recalculated as if written in1563. The broad claims about eastern practice,Gratian,the Lombard,and origins of canon law/scholastic theology are the appendix’s historical assertions,not independently established conclusions. The [Constance session13 decree](https://www.documentacatholicaomnia.eu/03d/1414-1414%2C_Concilium_Constantiense%2C_Documenta_Omnia%2C_EN.pdf) is dated15June1415;136 years later would be1551,not1563. This suggests an inherited earlier chronology,but the appendix’s provenance remains unverified. No modern chronology silently inserted.
 
-[^xxiv-q3-justin1]: PA253. Historical ApologyII retained;the familiar Eucharistic description corresponds to First Apology65–66 in modern numbering. All three paragraphs retained,including admission conditions and nourishment transformation.
+[^xxiv-q3-justin1]: PA253. Historical Apology II retained; compared with [First Apology 65–66](https://www.newadvent.org/fathers/0126.htm). Musculus starts after the preliminary baptismal gathering, omits the explanation of Amen, and ends before Justin’s Gospel and Mithras discussion. These omitted portions are not imported. All three paragraphs retained,including admission conditions and nourishment transformation.
 
-[^xxiv-q3-justin2]: PA253. Corresponds to First Apology67 in modern numbering. Printed ad mutationem rendered change toward;likely imitation wording in fuller witnesses requires Latin collation. Printed incolis rendered residents,not silently substituted with prisoners. Full charitable collection and Sunday rationale retained.
+[^xxiv-q3-justin2]: PA253. Compared with [First Apology 67](https://www.newadvent.org/fathers/0126.htm). The parallel exhorts imitation and mentions prisoners, whereas the enlarged PA253 scan prints ad mutationem and incolis. The source-specific renderings change toward and residents are therefore retained; these are not silently harmonized. Printed incolis rendered residents,not silently substituted with prisoners. Full charitable collection and Sunday rationale retained.
 
 [^xxiv-q4-hilary]: PA253-IA1. Repeated excerpt retained;no marginal note printed. Historical attribution remains open.
 
@@ -26042,7 +26042,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^xxiv-q5-jerjov]: PA254. All two paragraphs retained,including lawful marriage and Roman practice. Compare1Samuel21:4–5;Exodus19:15;Romans14:5;1Corinthians11:28. Persius allusion and exact letter/apology concordance remain open. Tapered compositor layout is prose.
 
-[^xxiv-q6-iren434]: PA254-IA1. Printed IV.34 retained pending modern concordance. Invocation and earthly/heavenly distinction preserved;hope of resurrection qualifies incorruptibility.
+[^xxiv-q6-iren434]: PA254-IA1. Printed IV.34 retained; the bread/invocation and bodily-resurrection comparison is located in [Against Heresies IV.18.5](https://www.newadvent.org/fathers/0103418.htm). Invocation and earthly/heavenly distinction preserved;hope of resurrection qualifies incorruptibility.
 
 [^xxiv-q6-chrysunion]: PA254-IA1. Participation/reception/unity distinction retained.
 
@@ -26142,7 +26142,7 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^index-loci-ii7]: PA259. Printed et confundendum retained literally as and what is to be confounded; the expected negative is not silently supplied. Compare the full locus question when collating.
 
-[^index-loci-vfolio]: PA259. Folio numeral provisionally read63 beneath blue annotation; verify against body start during index audit.
+[^index-loci-vfolio]: PA259. Enlarged index recheck reads 65, not the provisional 63. The new locus begins on folio 65 verso, following the Sibylline verses on 65 recto. The index gives the folio number without distinguishing its two sides.
 
 [^index-loci-vii1]: PA259-IA1. Acts reference appears17; compare Acts17:27. Reference retained as an index citation.
 
@@ -26156,9 +26156,9 @@ A signifies the first side, B the other. But where the devout reader sees neithe
 
 [^subject-index-pa263]: PA263 compared with cleaner duplicate PA264: original printed references restored where blue annotations had obscured them (including 136.a,162.b,252.a,256.b,253.b,25.a/26.a,75.b). The references are preserved even when apparently erroneous; blue additions are not silently substituted. PA264 repeats this entire page and is not translated twice. All entries translated in printed order, with both sides of baptism/communion claims retained. Comparison references are source folios. A few blue-obscured numerals remain provisional; no source-reference completeness claim. Saving conversion duplici ratione rendered twofold manner. Page follows PA263-IA1 by Claves catchword.
 
-[^subject-index-pa264-ia1]: PA264 is a duplicate of PA263; cleaner PA264 allowed restoration of several original printed folios in T299. PA264-IA1 continues Creaturis–Deus, translated in full. The God-containing-all clause and some blue-obscured numerals are explicitly provisional; compare base image and body passages before final index validation. Catchword Dei retained in ledger, not as an extra entry.
+[^subject-index-pa264-ia1]: PA264 is a duplicate of PA263; cleaner PA264 allowed restoration of several original printed folios in T299. PA264-IA1 continues Creaturis–Deus, translated in full. The God-containing-all clause and some blue-obscured numerals are explicitly provisional; compare base image and body passages before final index validation. Catchword Dei retained in ledger, not as an extra entry. The God-containing-all entry has been rechecked against the enlarged index and folio2 verso: the abbreviated word is non, not quo. Its negative is restored in English; the source margin independently confirms it.
 
-[^subject-index-pa265]: PA265. All entries retained. Deus non donat peccata sed differt renders donat in its remission sense; the implicit object of defers is supplied in brackets and needs closer collation; no silent doctrinal correction. Several blue-obscured reference numerals remain provisional. Repeated Church entries remain separate, and source grammatical plural preserved in Who the Church are.
+[^subject-index-pa265]: PA265. All entries retained. Deus non donat peccata sed differt is confirmed by both the body and margin on folio143 recto, in the excerpt historically attributed to Augustine, On the Christian Life, chapter2. The context concerns patience toward sinners who have not yet repented; the compressed index assertion is retained, not rewritten as a universal denial of forgiveness. Several blue-obscured reference numerals remain provisional. Repeated Church entries remain separate, and source grammatical plural preserved in Who the Church are.
 
 [^subject-index-pa265-ia1]: PA265-IA1 compared with cleaner duplicate PA266-IA1; original printed references restored where obscured, including151.b,192.b,187.b,199.b,9.b,200.b,141.b,111.b,202.a and67.a. These are retained even if erroneous; later blue annotations are not substituted. PA266 duplicates PA265; PA266-IA1 duplicates PA265-IA1. All entries retained through opening F. Blue ink obscures several final F references and episcopal references: explicitly marked provisional rather than guessed with certainty. Source question concerning paid ordination retained as a question. Original references need a final concordance pass.
 
