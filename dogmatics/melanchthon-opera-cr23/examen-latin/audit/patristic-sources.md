@@ -22,4 +22,4 @@ T15-ambrosiaster links both occurrences to the identified commentary. The source
 
 ## Still open
 
-The other patristic attributions have not been certified by these checks. Printed textual doubts at cols.77, 84 and 98 and ink damage at cols.33 and 36 still need comparison with another printing or copy. Searches this round did not supply an inspected alternate image for them. A USTC record identifies a digitized Wittenberg 1570 edition (no.655092), but its page images have not been obtained or collated: https://www.ustc.ac.uk/editions/655092 . This is a research lead only.
+The other patristic attributions have not been certified by these checks. The formerly open textual doubts at cols.77, 84 and 98 and ink damage at cols.33 and 36 have since been compared with inspected pages of the Wittenberg 1570 printing; see alternate-edition-collation.md.

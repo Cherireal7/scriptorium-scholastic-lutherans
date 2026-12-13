@@ -97,3 +97,7 @@ Col.31: replaced the expanded KJV fragment and added “which thou hast shown me
 Cols.33 and 36: displayed the damaged passages again. Their supplied readings remain contextually supported, but the same scan cannot resolve the missing letters; T3-ink and T3-ink36 remain. No claim of another-copy confirmation is made.
 
 The KJV wording index has been regenerated after removing the expanded Jacob quotation: 186 marked occurrences, all with candidate wording matches. Unmarked paraphrases, printed references, attributions, outstanding source doubts and publication formatting remain separate work.
+
+## Targeted 1570 comparison and Greek spot checks, 14 December 2026
+
+All five targeted passages resolved or confirmed by the inspected 1570 pages documented in alternate-edition-collation.md. CR remains the base text; all adopted changes are noted. Greek spot checks inspected CR PDF pages 77–81, 84, 95, 97–98, 102, and IIIF 105–110. Restored the printed accusative λειτουργίαν in the ship example at col.65. These checks do not certify a complete Greek diacritic collation.

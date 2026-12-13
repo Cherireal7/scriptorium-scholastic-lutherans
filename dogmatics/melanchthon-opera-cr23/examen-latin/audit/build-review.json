@@ -1,8 +1,8 @@
 {
   "status": "review PDF; source and publication audit incomplete",
-  "master_sha256": "3d27cac6290806025438b8bc219d9ab46629fa35462c564c3f12a8b32723ffc1",
+  "master_sha256": "a03c3922d4562d516a6c4078a2b352eeb0d80440d0e14cacc9b002d406d94f76",
   "pdf": "review/Melanchthon-Examination-of-Candidates-for-Ordination-Review.pdf",
-  "pages": 155,
+  "pages": 156,
   "contents_entries": 26,
   "contents_pagination_converged": true,
   "master_unchanged": true,
@@ -17,103 +17,103 @@
     },
     {
       "title": "Examination of Candidates for Ordination",
-      "page": 9
+      "page": 10
     },
     {
       "title": "Of God",
-      "page": 11
+      "page": 12
     },
     {
       "title": "Of the Moral Law",
-      "page": 19
+      "page": 20
     },
     {
       "title": "Of Sin",
-      "page": 25
+      "page": 26
     },
     {
       "title": "Of Free Will",
-      "page": 29
+      "page": 30
     },
     {
       "title": "Of Justification",
-      "page": 32
+      "page": 33
     },
     {
       "title": "Of Good Works",
-      "page": 55
+      "page": 56
     },
     {
       "title": "Of the Sin of Blasphemy",
-      "page": 58
+      "page": 59
     },
     {
       "title": "Of the Church",
-      "page": 60
+      "page": 61
     },
     {
       "title": "Of Baptism",
-      "page": 65
+      "page": 66
     },
     {
       "title": "Errors of the Anabaptists",
-      "page": 69
+      "page": 70
     },
     {
       "title": "Of Repentance",
-      "page": 73
+      "page": 74
     },
     {
       "title": "Of Faith",
-      "page": 78
+      "page": 79
     },
     {
       "title": "I. Of Contrition",
-      "page": 83
-    },
-    {
-      "title": "II. Of Confession",
       "page": 84
     },
     {
+      "title": "II. Of Confession",
+      "page": 85
+    },
+    {
       "title": "III. Of Satisfactions",
-      "page": 87
+      "page": 88
     },
     {
       "title": "Of the Lord’s Supper",
-      "page": 95
+      "page": 96
     },
     {
       "title": "Of Invocation, Prayer, and Thanksgiving",
-      "page": 103
+      "page": 104
     },
     {
       "title": "Why Is the Church Subject to the Cross?",
-      "page": 114
+      "page": 115
     },
     {
       "title": "Topics of Consolation",
-      "page": 119
+      "page": 120
     },
     {
       "title": "Of Christian Liberty",
-      "page": 124
+      "page": 125
     },
     {
       "title": "Of the Civil Magistrate",
-      "page": 129
+      "page": 130
     },
     {
       "title": "Appendix I. Philip Melanchthon’s Response concerning the Controversies of Stancarus",
-      "page": 135
+      "page": 136
     },
     {
       "title": "Appendix II. The Words of Ambrose on the First Epistle to Timothy",
-      "page": 152
+      "page": 153
     },
     {
       "title": "Endnotes",
-      "page": 153
+      "page": 154
     }
   ]
 }

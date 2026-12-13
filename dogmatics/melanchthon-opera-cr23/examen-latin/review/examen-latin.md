@@ -16,6 +16,8 @@ He also describes the work’s inclusion in Melanchthon’s *Corpus doctrinae Ch
 
 Bindseil omits two items from the text reprinted here because he had already printed them in CR XXI: the treatise on marriage, and the definitions of ecclesiastical terms. His notices of both omissions are translated at their respective places below. Thus the present volume follows the contents of CR XXIII, columns 1–102; it does not silently supply the omitted works from another volume. The editor’s notice at the end of the contents also states that critical annotations were omitted at the publisher’s command, rather than by his own choice, so that more of Melanchthon’s works could be included in the volume. This limitation makes comparison with another printing particularly important where the text appears defective.
 
+A copy of the Wittenberg 1570 edition printed by Johann Krafft, digitized by PAN Biblioteka Kórnicka and available through the [Wielkopolska Digital Library](https://www.wbc.poznan.pl/publication/654888), has also been consulted for specific doubtful or damaged readings. The notes identify these comparisons; this does not constitute a complete collation of the two editions.
+
 The translation preserves the questions, arguments, objections, and numbered divisions. Scripture is rendered in King James wording where it agrees with the source’s sense; where Melanchthon paraphrases, combines passages, or gives different wording, his wording is translated. Printed references are retained, with notes identifying apparent errors and differing Psalm numbering. Greek is retained with an English rendering or gloss. Translator’s notes identify supplied readings and unresolved source difficulties rather than silently correcting them. The present document remains a review draft pending the full Scripture, Greek, and source-collation passes.
 
 ## Examination of Candidates for Ordination
@@ -1034,7 +1036,7 @@ He calleth all the Levitical sacrifices τυπικὰ, typical. And in these the
 
 The first name is the Lord’s Supper, **1 Cor. 11**, by which name the rite is most simply designated.
 
-II. Afterward in the Greek Church the name λειτουργία hath been used even unto these times. It simply signifieth the administration of a public benefit, as if one should say that a ship is fitted out and prepared as a λειτουργία, a public service. For it cometh from λήϊτον, that is, taken in war, not from λιτή, that is, prayer.[^T7-etymology] It is therefore not the name of a sacrifice, but of a ministry in which one serveth many by administering the Sacrament. For the use of the name λειτουργία for public duties is very well known, as all who are moderately learned in the Greek tongue know.
+II. Afterward in the Greek Church the name λειτουργία hath been used even unto these times. It simply signifieth the administration of a public benefit, as if one should say that a ship is fitted out and prepared as a λειτουργίαν, a public service. For it cometh from λήϊτον, that is, taken in war, not from λιτή, that is, prayer.[^T7-etymology] It is therefore not the name of a sacrifice, but of a ministry in which one serveth many by administering the Sacrament. For the use of the name λειτουργία for public duties is very well known, as all who are moderately learned in the Greek tongue know.
 
 III. The third name is σύναξις, from assembling, because God willeth that there should be orderly public assemblies of the Church, and preserveth them in his boundless goodness, and willeth this ceremony to be a bond of the public congregation.
 
@@ -1387,7 +1389,7 @@ The violation of civil laws is sin. **Romans 13:** It is necessary to obey, not 
 
 Therefore the violation of human traditions in the Church is also sin.
 
-I answer first to the major: Obedience is owed to the evangelical ministry insofar as it is the ministry of the Gospel, not in other doctrines or laws apart from the Gospel. For the evangelical ministry hath not the power of making other laws. Nor hath it prohibition.[^T9-prohibition] But the civil power hath two commands: first, to set forth the divine moral Law and execute punishments; the other, to add positive law, that is, determinations of circumstances, yet such as conflict not with the divine laws which pertain to us.
+I answer first to the major: Obedience is owed to the evangelical ministry insofar as it is the ministry of the Gospel, not in other doctrines or laws apart from the Gospel. For the evangelical ministry hath not the power of making other laws. Indeed, it is forbidden to do so.[^T9-prohibition] But the civil power hath two commands: first, to set forth the divine moral Law and execute punishments; the other, to add positive law, that is, determinations of circumstances, yet such as conflict not with the divine laws which pertain to us.
 
 The minor must also be answered. The cases are unlike: the violation of civil laws is sin because this hath been divinely ordained. For God willeth bodily life to be governed by the laws of magistrates, and that they should have power to make certain laws.
 
@@ -1655,9 +1657,9 @@ The End.
 
 [^T3-jacob]: The Latin abbreviates Genesis 32:10 to *Minor sum cunctis miserationibus tuis*, literally “I am less than all thy mercies.” The abbreviated source is translated without supplying the rest of the biblical verse.
 
-[^T3-ink]: Ink damage partly obscures several words in these four reasons, particularly “consolation,” the Law/Gospel contrast, and the beginning of the fourth reason. The translation supplies the readings supported by the surviving letters, syntax, and OCR; confirmation from another copy remains necessary.
+[^T3-ink]: Ink damage in the CR scan obscures parts of the second, third and fourth reasons, including “consolation,” the Law/Gospel contrast and the opening of the fourth reason. The supplied wording is confirmed by the clear text of the Wittenberg 1570 edition, sig. F1r (digital PDF page 89).
 
-[^T3-ink36]: Ink obscures part of “men” and “works” in this sentence. The supplied reading follows the surviving text and the corresponding contrast below; another copy should be consulted before publication.
+[^T3-ink36]: Ink damage in the CR scan obscures parts of “men” and “works.” The Wittenberg 1570 edition (digital PDF page 96) clearly reads *oportere homines mereri remissionem peccatorum propriis operibus*, confirming the translation.
 
 [^T4-romans]: The source reads “Whom he called, them he also elected” under Romans 8. This wording, which differs from the wording and sequence of Romans 8:30, is retained rather than silently corrected.
 
@@ -1683,13 +1685,13 @@ The End.
 
 [^T9-kings]: The print reads “1. Reg. 17,” using the older designation of 1 Samuel as the first book of Kings. The passage corresponds to 1 Samuel 17:46.
 
-[^T9-exile]: The print appears to read *auxilium Davidis*, “David’s help.” The context requires *exilium Davidis*, “David’s exile,” the reading adopted here. This emendation remains marked for comparison with the 1559 edition.
+[^T9-exile]: CR reads *auxilium Davidis*, “David’s help.” The adopted reading *exilium Davidis*, “David’s exile,” is confirmed by the Wittenberg 1570 edition, printed by Johann Krafft, sig. N3r (digital PDF page 205 in the Kórnik copy).
 
 [^T9-romans]: The print reads “Romanos 15.” The quotation corresponds to Romans 5:15. The printed reference is retained.
 
 [^T9-bethhoron]: The place-name *Bethoron* and the personal name *Ben Cosban Kochab* are retained from the source; the historical identification requires a separate commentary check.
 
-[^T9-prohibition]: The print reads *Nec habet prohibitionem*, literally “Nor hath it prohibition.” This compressed and possibly defective sentence is retained literally; the intended relation to the ministry’s authority requires comparison with another printing.
+[^T9-prohibition]: CR reads *Nec habet prohibitionem*, literally “Nor hath it prohibition.” The Wittenberg 1570 edition, sig. O4r (digital PDF page 223), reads *Imo habet prohibitionem*, “Indeed, it hath a prohibition.” The translation adopts this attested correction: the evangelical ministry is forbidden to make other laws apart from the Gospel.
 
 [^T10-sergius]: The print reads *Servius Proconsul*. “Sergius” is supplied for the proconsul named in Acts 13:7.
 
@@ -1697,7 +1699,7 @@ The End.
 
 [^T12-psalm47]: The print reads “Psal. 47.” The quotation corresponds to Psalm 45:11 in KJV numbering, Psalm 44:12 in Latin numbering. The source reference is retained.
 
-[^T12-reign]: The print reads “shall reign in the ministry of the Gospel, but immediately.” The translation supplies “not” before “in the ministry,” as required by the contrast with “immediately” and the preceding comparison of present and future vision. Comparison with another printing remains necessary.
+[^T12-reign]: CR omits *non* before *in ministerio Evangelii*. The Wittenberg 1570 edition (digital PDF page 323) reads *regnabit non ministerio Evangelii, sed immediate*, confirming the negative required by the contrast. The translation retains “not,” now supported by another printing rather than by conjecture alone.
 
 [^T13-verse]: Pindar, *Pythian* 4.139–140; compare the [Greek text in the Perseids CTS edition](https://cts.perseids.org/read/greekLit/tlg0033/tlg002/perseus-grc2/4.121-4.140). CR prints δίκης and ἐπίβδαν δ’ where that edition has δίκας and ἔπιβδαν. The CR wording is retained. The last noun denotes an outcome or reckoning.
 

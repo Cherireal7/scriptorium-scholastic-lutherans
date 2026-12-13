@@ -61,3 +61,7 @@ Identified both Vigilius quotations in Contra Eutychetem and the Ambrosiaster co
 Built review/Melanchthon-Examination-of-Candidates-for-Ordination-Review.pdf (155 pages, 26 contents entries). Added a volume-local wrapper around shared/build-mac.py: it derives print headings from the existing level-2/3 master, preserves Greek verse line breaks and printed Roman numerals, and writes assembled print Markdown only in review/build. Verified the authoritative translation SHA-256 remained unchanged. The contents page references converged on the PDF heading destinations.
 
 Visually checked title, contents, representative body, Greek verse and endnotes. Corrected heading splitting with break-inside: avoid; shortened the Stancarus running head. Measured predominant body font Palatino-Roman 11 pt. The PDF is explicitly a review draft: Chrome did not consistently honor right-page starts, continuous physical pagination is used, and a complete page-by-page proof plus final front-matter ordering/pagination remains required. No new source doubt was resolved in this build pass.
+
+## Targeted 1570 comparison and Greek spot checks, 14 December 2026
+
+All five targeted passages resolved or confirmed by the inspected 1570 pages documented in alternate-edition-collation.md. CR remains the base text; all adopted changes are noted. Greek spot checks inspected CR PDF pages 77–81, 84, 95, 97–98, 102, and IIIF 105–110. Restored the printed accusative λειτουργίαν in the ship example at col.65. These checks do not certify a complete Greek diacritic collation.
