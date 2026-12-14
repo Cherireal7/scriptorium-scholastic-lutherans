@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build editable DOCX and a paginated review PDF without changing the master.
+"""Build editable DOCX and a paginated English-edition PDF without changing the master.
 
 Requires pandoc, LibreOffice, and PyMuPDF. The existing local PDF-tools venv
 is used when PyMuPDF is not available to the invoking Python.
@@ -74,8 +74,8 @@ def make_front():
     for blocks in [
         [('Philip Melanchthon','FrontAuthor'),('Examination of Candidates\nfor Ordination','HalfTitle'),('English Translation of the Latin Examen','FrontItalic')],
         [('\u00a0','FrontText')],
-        [('Examination of Candidates\nfor Ordination','FullTitle'),('Whereby the ministry of the Gospel\nis committed unto them','FrontItalic'),('Philip Melanchthon','FrontAuthor'),('With the response concerning Stancarus\nand the appended passage on First Timothy','FrontText'),('Translated from Corpus Reformatorum XXIII,\nedited by H. E. Bindseil, Brunswick, 1855,\ncolumns 1–102, following the Wittenberg text of 1559','FrontText'),('The Scholastic Lutherans Translation Team','FrontText'),('REVIEW EDITION · 2026','FrontText')],
-        [('Copyright © 2026\nThe Scholastic Lutherans translation team','Copyright'),('The Latin examination was first published at Wittenberg in 1554. This English review rendering follows CR XXIII (1855), whose heading identifies the Wittenberg edition of 1559.','Copyright'),('Translated and checked against the digitized source images. Prepared with assistance from Astra.','Copyright'),('Review edition, 14 December 2026. Editorial checks remain in progress. This is not a final publication edition.','Copyright'),('Licensed under Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0).','Copyright')]
+        [('Examination of Candidates\nfor Ordination','FullTitle'),('Whereby the ministry of the Gospel\nis committed unto them','FrontItalic'),('Philip Melanchthon','FrontAuthor'),('With the response concerning Stancarus\nand the appended passage on First Timothy','FrontText'),('Translated from Corpus Reformatorum XXIII,\nedited by H. E. Bindseil, Brunswick, 1855,\ncolumns 1–102, following the Wittenberg text of 1559','FrontText'),('The Scholastic Lutherans Translation Team','FrontText'),('ENGLISH EDITION · 2026','FrontText')],
+        [('Copyright © 2026\nThe Scholastic Lutherans translation team','Copyright'),('The Latin examination was first published at Wittenberg in 1554. This English translation follows CR XXIII (1855), whose heading identifies the Wittenberg edition of 1559.','Copyright'),('Translated and checked against the digitized source images. Prepared with assistance from Astra.','Copyright'),('English edition, 2026. The scope of the source and the principles of translation are explained in the Translator’s Introduction.','Copyright'),('Licensed under Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International (CC BY-NC-SA 4.0).','Copyright')]
     ]:
         ps=[]
         for value,sid in blocks:
@@ -219,6 +219,14 @@ def make_docx(source,cfg,pages):
     files['word/_rels/document.xml.rels']=E.tostring(rels,encoding='utf-8',xml_declaration=True)
     E.register_namespace('',CT)
     files['[Content_Types].xml']=E.tostring(types,encoding='utf-8',xml_declaration=True)
+    # Document properties are set after conversion so Pandoc cannot add a duplicate title page.
+    core=E.fromstring(files['docProps/core.xml'])
+    dc='http://purl.org/dc/elements/1.1/'
+    for name,value in [('title','Examination of Candidates for Ordination'),('creator','Philip Melanchthon'),('subject','English translation of the Latin Examen, CR XXIII, columns 1–102'),('description','The Scholastic Lutherans Translation Team · English edition, 2026')]:
+        node=core.find('{'+dc+'}'+name)
+        if node is None:node=E.SubElement(core,'{'+dc+'}'+name)
+        node.text=value
+    files['docProps/core.xml']=E.tostring(core,encoding='utf-8',xml_declaration=True)
     out=VOLUME/'review'/(cfg['stem']+'.docx')
     with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
         for n,data in files.items():z.writestr(n,data)
@@ -327,8 +335,16 @@ def main():
     assert MASTER.read_bytes()==before,'Master changed during formatting; rebuild from current master.'
     offrecto=[{'title':t,'physical_page':p} for t,p in physical if p%2==0]
     if offrecto:raise RuntimeError('Non-recto section openers: '+str(offrecto))
-    report={'status':'review PDF and editable DOCX; editorial audit ongoing','master_sha256':hashlib.sha256(before).hexdigest(),'pdf':str(pdf.relative_to(VOLUME)),'docx':str(docx.relative_to(VOLUME)),'pages':len(d),'contents_entries':len(titles),'contents_pagination_converged':True,'master_unchanged':True,'recto_openers_verified':True,'front_matter_order':'half-title, blank, title, copyright, introduction, contents, body','arabic_page_one_physical_page':start,'trim_inches':[round(d[0].rect.width/72,3),round(d[0].rect.height/72,3)],'layout_limitations':['DOCX contents page numbers are generated for this build; rebuild after editing.','Running heads use section-specific shortened titles.'],'major_heading_pages':[{'title':t,'page':p,'printed_page':p-start+1} for t,p in physical]}
+    # PDF navigation labels track the printed Arabic sequence after the four front pages.
+    d.set_page_labels([{'startpage':0,'prefix':'','style':'r','firstpagenum':1},{'startpage':start-1,'prefix':'','style':'D','firstpagenum':1}])
+    labeled=BUILD/'labeled-output.pdf'
+    d.save(labeled);d.close();os.replace(labeled,pdf);d=fitz.open(pdf)
+    assert d.metadata.get('title')=='Examination of Candidates for Ordination'
+    assert d.metadata.get('author')=='Philip Melanchthon'
+    report={'status':'English edition PDF and editable DOCX; editorial pass completed for circulation','master_sha256':hashlib.sha256(before).hexdigest(),'pdf':str(pdf.relative_to(VOLUME)),'docx':str(docx.relative_to(VOLUME)),'pages':len(d),'contents_entries':len(titles),'contents_pagination_converged':True,'master_unchanged':True,'recto_openers_verified':True,'front_matter_order':'half-title, blank, title, copyright, introduction, contents, body','arabic_page_one_physical_page':start,'trim_inches':[round(d[0].rect.width/72,3),round(d[0].rect.height/72,3)],'layout_limitations':['DOCX contents page numbers are generated for this build; rebuild after editing.','Running heads use section-specific shortened titles.'],'major_heading_pages':[{'title':t,'page':p,'printed_page':p-start+1} for t,p in physical]}
     report['validation']=validate_output(pdf,docx,physical)
+    report['document_metadata']=d.metadata
+    report['pdf_page_labels']=d.get_page_labels()
     (VOLUME/'audit/build-review.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({'pdf':str(pdf),'docx':str(docx),'pages':len(d)}))
 

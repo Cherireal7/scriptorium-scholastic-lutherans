@@ -1,6 +1,6 @@
 {
   "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
-  "master_sha256": "5982c0f84410b963ec312c5e0471bdfa2722eb6d97252a0d64ee983a212a4e61",
+  "master_sha256": "7d580d38cde239cfdf2578fc250f8fa6111c1ff8f47fd17cdc2c3afadffdee34",
   "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
   "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
   "occurrence_count": 186,
@@ -8,7 +8,7 @@
   "occurrences": [
     {
       "column": 1,
-      "line": 39,
+      "line": 37,
       "quotation": "He that honoureth not the Son honoureth not the Father which hath sent him.",
       "candidate_references": [
         {
@@ -22,7 +22,7 @@
     },
     {
       "column": 1,
-      "line": 39,
+      "line": 37,
       "quotation": "He that believeth not is condemned already.",
       "candidate_references": [
         {
@@ -36,7 +36,7 @@
     },
     {
       "column": 1,
-      "line": 39,
+      "line": 37,
       "quotation": "He that believeth on the Son hath everlasting life: and he that believeth not the Son shall not see life; but the wrath of God abideth on him.",
       "candidate_references": [
         {
@@ -50,7 +50,7 @@
     },
     {
       "column": 2,
-      "line": 39,
+      "line": 37,
       "quotation": "If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him.",
       "candidate_references": [
         {
@@ -64,7 +64,7 @@
     },
     {
       "column": 4,
-      "line": 73,
+      "line": 71,
       "quotation": "I give unto them eternal life,",
       "candidate_references": [
         {
@@ -78,7 +78,7 @@
     },
     {
       "column": 4,
-      "line": 75,
+      "line": 73,
       "quotation": "No man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son, and he to whomsoever the Son will reveal him.",
       "candidate_references": [
         {
@@ -92,7 +92,7 @@
     },
     {
       "column": 5,
-      "line": 85,
+      "line": 83,
       "quotation": "And the Word was made flesh.",
       "candidate_references": [
         {
@@ -106,7 +106,7 @@
     },
     {
       "column": 5,
-      "line": 87,
+      "line": 85,
       "quotation": "Do not I fill heaven and earth? saith the LORD.",
       "candidate_references": [
         {
@@ -120,7 +120,7 @@
     },
     {
       "column": 7,
-      "line": 120,
+      "line": 118,
       "quotation": "All things were made by him.",
       "candidate_references": [
         {
@@ -134,7 +134,7 @@
     },
     {
       "column": 7,
-      "line": 120,
+      "line": 118,
       "quotation": "But thanks be to God, which giveth us the victory through our Lord Jesus Christ.",
       "candidate_references": [
         {
@@ -148,7 +148,7 @@
     },
     {
       "column": 9,
-      "line": 144,
+      "line": 142,
       "quotation": "That the righteousness of the law might be fulfilled in us.",
       "candidate_references": [
         {
@@ -162,7 +162,7 @@
     },
     {
       "column": 10,
-      "line": 156,
+      "line": 154,
       "quotation": "Whoremongers and adulterers God will judge.",
       "candidate_references": [
         {
@@ -176,7 +176,7 @@
     },
     {
       "column": 10,
-      "line": 185,
+      "line": 183,
       "quotation": "God is a consuming fire.",
       "candidate_references": [
         {
@@ -196,7 +196,7 @@
     },
     {
       "column": 10,
-      "line": 185,
+      "line": 183,
       "quotation": "By the law is the knowledge of sin.",
       "candidate_references": [
         {
@@ -210,7 +210,7 @@
     },
     {
       "column": 10,
-      "line": 185,
+      "line": 183,
       "quotation": "The law worketh wrath.",
       "candidate_references": [
         {
@@ -224,7 +224,7 @@
     },
     {
       "column": 11,
-      "line": 189,
+      "line": 187,
       "quotation": "Thy word is a lamp unto my feet.",
       "candidate_references": [
         {
@@ -238,7 +238,7 @@
     },
     {
       "column": 11,
-      "line": 191,
+      "line": 189,
       "quotation": "That the righteousness of the law might be fulfilled in us.",
       "candidate_references": [
         {
@@ -252,7 +252,7 @@
     },
     {
       "column": 11,
-      "line": 193,
+      "line": 191,
       "quotation": "I am not come to destroy, but to fulfil.",
       "candidate_references": [
         {
@@ -266,7 +266,7 @@
     },
     {
       "column": 11,
-      "line": 201,
+      "line": 199,
       "quotation": "I am not come to destroy,",
       "candidate_references": [
         {
@@ -280,7 +280,7 @@
     },
     {
       "column": 13,
-      "line": 235,
+      "line": 233,
       "quotation": "If ye live after the flesh, ye shall die: but if ye through the Spirit do mortify the deeds of the body, ye shall live.",
       "candidate_references": [
         {
@@ -294,7 +294,7 @@
     },
     {
       "column": 14,
-      "line": 235,
+      "line": 233,
       "quotation": "He that committeth sin is of the devil.",
       "candidate_references": [
         {
@@ -308,7 +308,7 @@
     },
     {
       "column": 14,
-      "line": 245,
+      "line": 243,
       "quotation": "As many as are led by the Spirit of God, they are the sons of God.",
       "candidate_references": [
         {
@@ -322,7 +322,7 @@
     },
     {
       "column": 14,
-      "line": 245,
+      "line": 243,
       "quotation": "If any man have not the Spirit of Christ, he is none of his.",
       "candidate_references": [
         {
@@ -336,7 +336,7 @@
     },
     {
       "column": 14,
-      "line": 245,
+      "line": 243,
       "quotation": "Without me ye can do nothing.",
       "candidate_references": [
         {
@@ -350,7 +350,7 @@
     },
     {
       "column": 15,
-      "line": 249,
+      "line": 247,
       "quotation": "Faith cometh by hearing, and hearing by the word of God,",
       "candidate_references": [
         {
@@ -364,7 +364,7 @@
     },
     {
       "column": 15,
-      "line": 251,
+      "line": 249,
       "quotation": "Ask, and ye shall receive.",
       "candidate_references": [
         {
@@ -378,7 +378,7 @@
     },
     {
       "column": 15,
-      "line": 251,
+      "line": 249,
       "quotation": "Turn thou me, and I shall be turned.",
       "candidate_references": [
         {
@@ -392,7 +392,7 @@
     },
     {
       "column": 15,
-      "line": 253,
+      "line": 251,
       "quotation": "All we like sheep have gone astray; we have turned every one to his own way;",
       "candidate_references": [
         {
@@ -406,7 +406,7 @@
     },
     {
       "column": 15,
-      "line": 253,
+      "line": 251,
       "quotation": "All flesh is grass.",
       "candidate_references": [
         {
@@ -420,7 +420,7 @@
     },
     {
       "column": 16,
-      "line": 253,
+      "line": 251,
       "quotation": "That every mouth may be stopped, and all the world may become guilty before God.",
       "candidate_references": [
         {
@@ -434,7 +434,7 @@
     },
     {
       "column": 16,
-      "line": 255,
+      "line": 253,
       "quotation": "Whosoever shall call upon the name of the Lord shall be saved.",
       "candidate_references": [
         {
@@ -448,7 +448,7 @@
     },
     {
       "column": 16,
-      "line": 255,
+      "line": 253,
       "quotation": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
       "candidate_references": [
         {
@@ -462,7 +462,7 @@
     },
     {
       "column": 16,
-      "line": 255,
+      "line": 253,
       "quotation": "Blessed are all they that put their trust in him.",
       "candidate_references": [
         {
@@ -476,7 +476,7 @@
     },
     {
       "column": 17,
-      "line": 269,
+      "line": 267,
       "quotation": "Whoremongers and adulterers God will judge.",
       "candidate_references": [
         {
@@ -490,7 +490,7 @@
     },
     {
       "column": 17,
-      "line": 271,
+      "line": 269,
       "quotation": "Thou shalt love thy neighbour as thyself.",
       "candidate_references": [
         {
@@ -534,7 +534,7 @@
     },
     {
       "column": 17,
-      "line": 275,
+      "line": 273,
       "quotation": "For we through the Spirit wait for the hope of righteousness by faith.",
       "candidate_references": [
         {
@@ -548,7 +548,7 @@
     },
     {
       "column": 17,
-      "line": 277,
+      "line": 275,
       "quotation": "He that doeth righteousness is righteous.",
       "candidate_references": [
         {
@@ -562,7 +562,7 @@
     },
     {
       "column": 17,
-      "line": 277,
+      "line": 275,
       "quotation": "I have done judgment and justice.",
       "candidate_references": [
         {
@@ -576,7 +576,7 @@
     },
     {
       "column": 17,
-      "line": 277,
+      "line": 275,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -590,7 +590,7 @@
     },
     {
       "column": 18,
-      "line": 283,
+      "line": 281,
       "quotation": "The law was given by Moses, but grace and truth came by Jesus Christ.",
       "candidate_references": [
         {
@@ -604,7 +604,7 @@
     },
     {
       "column": 19,
-      "line": 295,
+      "line": 293,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -618,7 +618,7 @@
     },
     {
       "column": 19,
-      "line": 301,
+      "line": 299,
       "quotation": "The devils also believe, and tremble.",
       "candidate_references": [
         {
@@ -632,7 +632,7 @@
     },
     {
       "column": 20,
-      "line": 301,
+      "line": 299,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -646,7 +646,7 @@
     },
     {
       "column": 20,
-      "line": 305,
+      "line": 303,
       "quotation": "Being justified by faith, we have peace,",
       "candidate_references": [
         {
@@ -660,7 +660,7 @@
     },
     {
       "column": 21,
-      "line": 309,
+      "line": 307,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -674,7 +674,7 @@
     },
     {
       "column": 21,
-      "line": 309,
+      "line": 307,
       "quotation": "That we might receive the promise of the Spirit through faith.",
       "candidate_references": [
         {
@@ -688,7 +688,7 @@
     },
     {
       "column": 21,
-      "line": 319,
+      "line": 317,
       "quotation": "The blood of Jesus Christ … cleanseth us from all sin.",
       "candidate_references": [
         {
@@ -702,7 +702,7 @@
     },
     {
       "column": 22,
-      "line": 327,
+      "line": 325,
       "quotation": "I will pour upon the house of David … the spirit of grace and of supplications,",
       "candidate_references": [
         {
@@ -716,7 +716,7 @@
     },
     {
       "column": 24,
-      "line": 366,
+      "line": 364,
       "quotation": "In thy sight shall no man living be justified.",
       "candidate_references": [
         {
@@ -730,7 +730,7 @@
     },
     {
       "column": 24,
-      "line": 366,
+      "line": 364,
       "quotation": "Blessed are they whose iniquities are forgiven, and whose sins are covered.",
       "candidate_references": [
         {
@@ -744,7 +744,7 @@
     },
     {
       "column": 25,
-      "line": 378,
+      "line": 376,
       "quotation": "The LORD also hath put away thy sin.",
       "candidate_references": [
         {
@@ -758,7 +758,7 @@
     },
     {
       "column": 25,
-      "line": 378,
+      "line": 376,
       "quotation": "Hear ye him.",
       "candidate_references": [
         {
@@ -778,7 +778,7 @@
     },
     {
       "column": 26,
-      "line": 386,
+      "line": 384,
       "quotation": "The LORD also hath put away thy sin.",
       "candidate_references": [
         {
@@ -792,7 +792,7 @@
     },
     {
       "column": 26,
-      "line": 390,
+      "line": 388,
       "quotation": "God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
       "candidate_references": [
         {
@@ -806,7 +806,7 @@
     },
     {
       "column": 27,
-      "line": 398,
+      "line": 396,
       "quotation": "Blessed are they whose iniquities are forgiven, and whose sins are covered.",
       "candidate_references": [
         {
@@ -820,7 +820,7 @@
     },
     {
       "column": 27,
-      "line": 406,
+      "line": 404,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -834,7 +834,7 @@
     },
     {
       "column": 30,
-      "line": 460,
+      "line": 458,
       "quotation": "Thy faith hath saved thee.",
       "candidate_references": [
         {
@@ -854,7 +854,7 @@
     },
     {
       "column": 31,
-      "line": 477,
+      "line": 475,
       "quotation": "Ye see then how that by works a man is justified, and not by faith only.",
       "candidate_references": [
         {
@@ -868,7 +868,7 @@
     },
     {
       "column": 31,
-      "line": 479,
+      "line": 477,
       "quotation": "The devils also believe, and tremble.",
       "candidate_references": [
         {
@@ -882,7 +882,7 @@
     },
     {
       "column": 32,
-      "line": 479,
+      "line": 477,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -896,7 +896,7 @@
     },
     {
       "column": 32,
-      "line": 479,
+      "line": 477,
       "quotation": "I will pour upon the house of David … the spirit of grace and of supplications.",
       "candidate_references": [
         {
@@ -910,7 +910,7 @@
     },
     {
       "column": 32,
-      "line": 489,
+      "line": 487,
       "quotation": "Save me for thy mercies’ sake.",
       "candidate_references": [
         {
@@ -930,7 +930,7 @@
     },
     {
       "column": 32,
-      "line": 489,
+      "line": 487,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -944,7 +944,7 @@
     },
     {
       "column": 33,
-      "line": 513,
+      "line": 511,
       "quotation": "Thy word is a lamp unto my feet.",
       "candidate_references": [
         {
@@ -958,7 +958,7 @@
     },
     {
       "column": 33,
-      "line": 513,
+      "line": 511,
       "quotation": "He that committeth sin is of the devil.",
       "candidate_references": [
         {
@@ -972,7 +972,7 @@
     },
     {
       "column": 34,
-      "line": 515,
+      "line": 513,
       "quotation": "Sanctify them through thy truth: thy word is truth.",
       "candidate_references": [
         {
@@ -986,7 +986,7 @@
     },
     {
       "column": 34,
-      "line": 515,
+      "line": 513,
       "quotation": "Deal with thy servant according unto thy mercy, and teach me thy statutes.",
       "candidate_references": [
         {
@@ -1000,7 +1000,7 @@
     },
     {
       "column": 36,
-      "line": 543,
+      "line": 541,
       "quotation": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
       "candidate_references": [
         {
@@ -1014,7 +1014,7 @@
     },
     {
       "column": 36,
-      "line": 561,
+      "line": 559,
       "quotation": "In thy sight shall no man living be justified.",
       "candidate_references": [
         {
@@ -1028,7 +1028,7 @@
     },
     {
       "column": 37,
-      "line": 581,
+      "line": 579,
       "quotation": "Tell it unto the church.",
       "candidate_references": [
         {
@@ -1042,7 +1042,7 @@
     },
     {
       "column": 37,
-      "line": 581,
+      "line": 579,
       "quotation": "Their sound went into all the earth,",
       "candidate_references": [
         {
@@ -1056,7 +1056,7 @@
     },
     {
       "column": 38,
-      "line": 599,
+      "line": 597,
       "quotation": "That there be no divisions among you.",
       "candidate_references": [
         {
@@ -1070,7 +1070,7 @@
     },
     {
       "column": 38,
-      "line": 605,
+      "line": 603,
       "quotation": "One thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life.",
       "candidate_references": [
         {
@@ -1084,7 +1084,7 @@
     },
     {
       "column": 38,
-      "line": 617,
+      "line": 615,
       "quotation": "Other foundation can no man lay than that is laid, which is Jesus Christ.",
       "candidate_references": [
         {
@@ -1098,7 +1098,7 @@
     },
     {
       "column": 38,
-      "line": 621,
+      "line": 619,
       "quotation": "The kingdom of God is not meat and drink; but righteousness, and peace, and joy in the Holy Ghost. For he that in these things serveth Christ is acceptable to God, and approved of men.",
       "candidate_references": [
         {
@@ -1112,7 +1112,7 @@
     },
     {
       "column": 38,
-      "line": 621,
+      "line": 619,
       "quotation": "Let no man therefore judge you in meat, or in drink,",
       "candidate_references": [
         {
@@ -1126,7 +1126,7 @@
     },
     {
       "column": 42,
-      "line": 677,
+      "line": 675,
       "quotation": "He that believeth and is baptized shall be saved.",
       "candidate_references": [
         {
@@ -1140,7 +1140,7 @@
     },
     {
       "column": 43,
-      "line": 683,
+      "line": 681,
       "quotation": "By their fruits ye shall know them.",
       "candidate_references": [
         {
@@ -1154,7 +1154,7 @@
     },
     {
       "column": 45,
-      "line": 721,
+      "line": 719,
       "quotation": "Faith cometh by hearing, and hearing by the word of God.",
       "candidate_references": [
         {
@@ -1168,7 +1168,7 @@
     },
     {
       "column": 45,
-      "line": 725,
+      "line": 723,
       "quotation": "The gospel … is the power of God unto salvation to every one that believeth,",
       "candidate_references": [
         {
@@ -1182,7 +1182,7 @@
     },
     {
       "column": 45,
-      "line": 725,
+      "line": 723,
       "quotation": "The word is nigh thee, even in thy mouth, and in thy heart.",
       "candidate_references": [
         {
@@ -1196,7 +1196,7 @@
     },
     {
       "column": 45,
-      "line": 725,
+      "line": 723,
       "quotation": "Faith cometh by hearing, and hearing by the word of God,",
       "candidate_references": [
         {
@@ -1210,7 +1210,7 @@
     },
     {
       "column": 45,
-      "line": 727,
+      "line": 725,
       "quotation": "If a man love me, he will keep my words: and my Father will love him, and we will come unto him, and make our abode with him.",
       "candidate_references": [
         {
@@ -1224,7 +1224,7 @@
     },
     {
       "column": 45,
-      "line": 731,
+      "line": 729,
       "quotation": "By their fruits ye shall know them,",
       "candidate_references": [
         {
@@ -1238,7 +1238,7 @@
     },
     {
       "column": 47,
-      "line": 773,
+      "line": 771,
       "quotation": "godly sorrow worketh repentance to salvation not to be repented of.",
       "candidate_references": [
         {
@@ -1252,7 +1252,7 @@
     },
     {
       "column": 47,
-      "line": 781,
+      "line": 779,
       "quotation": "Rend your heart.",
       "candidate_references": [
         {
@@ -1266,7 +1266,7 @@
     },
     {
       "column": 47,
-      "line": 783,
+      "line": 781,
       "quotation": "God is a consuming fire.",
       "candidate_references": [
         {
@@ -1286,7 +1286,7 @@
     },
     {
       "column": 48,
-      "line": 785,
+      "line": 783,
       "quotation": "It is good for me that I have been afflicted; that I might learn thy statutes.",
       "candidate_references": [
         {
@@ -1300,7 +1300,7 @@
     },
     {
       "column": 48,
-      "line": 793,
+      "line": 791,
       "quotation": "Who can understand his errors?",
       "candidate_references": [
         {
@@ -1314,7 +1314,7 @@
     },
     {
       "column": 48,
-      "line": 799,
+      "line": 797,
       "quotation": "Perfect love casteth out fear.",
       "candidate_references": [
         {
@@ -1328,7 +1328,7 @@
     },
     {
       "column": 49,
-      "line": 801,
+      "line": 799,
       "quotation": "As the hart panteth after the water brooks, so panteth my soul after thee, O God.",
       "candidate_references": [
         {
@@ -1342,7 +1342,7 @@
     },
     {
       "column": 49,
-      "line": 807,
+      "line": 805,
       "quotation": "There is no fear in love; but perfect love casteth out fear.",
       "candidate_references": [
         {
@@ -1356,7 +1356,7 @@
     },
     {
       "column": 50,
-      "line": 818,
+      "line": 816,
       "quotation": "God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
       "candidate_references": [
         {
@@ -1370,7 +1370,7 @@
     },
     {
       "column": 51,
-      "line": 828,
+      "line": 826,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -1384,7 +1384,7 @@
     },
     {
       "column": 51,
-      "line": 830,
+      "line": 828,
       "quotation": "That we might receive the promise of the Spirit through faith.",
       "candidate_references": [
         {
@@ -1398,7 +1398,7 @@
     },
     {
       "column": 51,
-      "line": 834,
+      "line": 832,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -1412,7 +1412,7 @@
     },
     {
       "column": 52,
-      "line": 834,
+      "line": 832,
       "quotation": "I will pour upon the house of David … the spirit of grace and of supplications.",
       "candidate_references": [
         {
@@ -1426,7 +1426,7 @@
     },
     {
       "column": 52,
-      "line": 834,
+      "line": 832,
       "quotation": "I am the vine, ye are the branches,",
       "candidate_references": [
         {
@@ -1440,7 +1440,7 @@
     },
     {
       "column": 52,
-      "line": 840,
+      "line": 838,
       "quotation": "I am the vine, ye are the branches.",
       "candidate_references": [
         {
@@ -1454,7 +1454,7 @@
     },
     {
       "column": 53,
-      "line": 848,
+      "line": 846,
       "quotation": "In thy sight shall no man living be justified.",
       "candidate_references": [
         {
@@ -1468,7 +1468,7 @@
     },
     {
       "column": 53,
-      "line": 848,
+      "line": 846,
       "quotation": "Except ye repent, ye shall all likewise perish.",
       "candidate_references": [
         {
@@ -1488,7 +1488,7 @@
     },
     {
       "column": 54,
-      "line": 856,
+      "line": 854,
       "quotation": "Godly sorrow worketh repentance to salvation.",
       "candidate_references": [
         {
@@ -1502,7 +1502,7 @@
     },
     {
       "column": 54,
-      "line": 860,
+      "line": 858,
       "quotation": "I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin.",
       "candidate_references": [
         {
@@ -1516,7 +1516,7 @@
     },
     {
       "column": 54,
-      "line": 862,
+      "line": 860,
       "quotation": "O Lord, righteousness belongeth unto thee, but unto us confusion of faces.",
       "candidate_references": [
         {
@@ -1530,7 +1530,7 @@
     },
     {
       "column": 54,
-      "line": 862,
+      "line": 860,
       "quotation": "I will bear the indignation of the LORD, because I have sinned against him.",
       "candidate_references": [
         {
@@ -1544,7 +1544,7 @@
     },
     {
       "column": 54,
-      "line": 866,
+      "line": 864,
       "quotation": "Confess your faults one to another",
       "candidate_references": [
         {
@@ -1558,7 +1558,7 @@
     },
     {
       "column": 54,
-      "line": 866,
+      "line": 864,
       "quotation": "First be reconciled to thy brother.",
       "candidate_references": [
         {
@@ -1572,7 +1572,7 @@
     },
     {
       "column": 55,
-      "line": 876,
+      "line": 874,
       "quotation": "Who can understand his errors?",
       "candidate_references": [
         {
@@ -1586,7 +1586,7 @@
     },
     {
       "column": 55,
-      "line": 876,
+      "line": 874,
       "quotation": "Whose soever sins ye remit, they are remitted unto them.",
       "candidate_references": [
         {
@@ -1600,7 +1600,7 @@
     },
     {
       "column": 57,
-      "line": 904,
+      "line": 902,
       "quotation": "Let him that stole steal no more.",
       "candidate_references": [
         {
@@ -1614,7 +1614,7 @@
     },
     {
       "column": 57,
-      "line": 918,
+      "line": 916,
       "quotation": "Being justified by faith, we have peace.",
       "candidate_references": [
         {
@@ -1628,7 +1628,7 @@
     },
     {
       "column": 58,
-      "line": 938,
+      "line": 936,
       "quotation": "It is good for me that I have been afflicted; that I might learn thy statutes.",
       "candidate_references": [
         {
@@ -1642,6 +1642,48 @@
     },
     {
       "column": 58,
+      "line": 936,
+      "quotation": "When we are judged, we are chastened of the Lord, that we should not be condemned with the world.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 11,
+          "first_verse": 32,
+          "last_verse": 32
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 59,
+      "line": 938,
+      "quotation": "I will bear the indignation of the LORD, because I have sinned against him.",
+      "candidate_references": [
+        {
+          "book_number": 33,
+          "chapter": 7,
+          "first_verse": 9,
+          "last_verse": 9
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 59,
+      "line": 938,
+      "quotation": "When I sit in darkness, the LORD shall be a light unto me.",
+      "candidate_references": [
+        {
+          "book_number": 33,
+          "chapter": 7,
+          "first_verse": 8,
+          "last_verse": 8
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 59,
       "line": 938,
       "quotation": "When we are judged, we are chastened of the Lord, that we should not be condemned with the world.",
       "candidate_references": [
@@ -1656,49 +1698,7 @@
     },
     {
       "column": 59,
-      "line": 940,
-      "quotation": "I will bear the indignation of the LORD, because I have sinned against him.",
-      "candidate_references": [
-        {
-          "book_number": 33,
-          "chapter": 7,
-          "first_verse": 9,
-          "last_verse": 9
-        }
-      ],
-      "status": "wording_match"
-    },
-    {
-      "column": 59,
-      "line": 940,
-      "quotation": "When I sit in darkness, the LORD shall be a light unto me.",
-      "candidate_references": [
-        {
-          "book_number": 33,
-          "chapter": 7,
-          "first_verse": 8,
-          "last_verse": 8
-        }
-      ],
-      "status": "wording_match"
-    },
-    {
-      "column": 59,
-      "line": 940,
-      "quotation": "When we are judged, we are chastened of the Lord, that we should not be condemned with the world.",
-      "candidate_references": [
-        {
-          "book_number": 46,
-          "chapter": 11,
-          "first_verse": 32,
-          "last_verse": 32
-        }
-      ],
-      "status": "wording_match"
-    },
-    {
-      "column": 59,
-      "line": 944,
+      "line": 942,
       "quotation": "It is of the LORD’S mercies that we are not consumed,",
       "candidate_references": [
         {
@@ -1712,7 +1712,7 @@
     },
     {
       "column": 59,
-      "line": 946,
+      "line": 944,
       "quotation": "I will not execute the fierceness of mine anger.",
       "candidate_references": [
         {
@@ -1726,7 +1726,7 @@
     },
     {
       "column": 59,
-      "line": 946,
+      "line": 944,
       "quotation": "O LORD, rebuke me not in thine anger.",
       "candidate_references": [
         {
@@ -1740,7 +1740,7 @@
     },
     {
       "column": 59,
-      "line": 946,
+      "line": 944,
       "quotation": "Deliver me from bloodguiltiness, O God, thou God of my salvation.",
       "candidate_references": [
         {
@@ -1754,7 +1754,7 @@
     },
     {
       "column": 59,
-      "line": 946,
+      "line": 944,
       "quotation": "The LORD hath chastened me sore: but he hath not given me over unto death.",
       "candidate_references": [
         {
@@ -1768,7 +1768,7 @@
     },
     {
       "column": 59,
-      "line": 946,
+      "line": 944,
       "quotation": "I shall not die, but live, and declare the works of the LORD.",
       "candidate_references": [
         {
@@ -1782,7 +1782,7 @@
     },
     {
       "column": 59,
-      "line": 946,
+      "line": 944,
       "quotation": "Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.",
       "candidate_references": [
         {
@@ -1796,7 +1796,7 @@
     },
     {
       "column": 62,
-      "line": 991,
+      "line": 989,
       "quotation": "Abide in me, and I in you.",
       "candidate_references": [
         {
@@ -1810,7 +1810,7 @@
     },
     {
       "column": 62,
-      "line": 995,
+      "line": 993,
       "quotation": "Faith cometh by hearing, and hearing by the word of God.",
       "candidate_references": [
         {
@@ -1824,7 +1824,7 @@
     },
     {
       "column": 63,
-      "line": 1001,
+      "line": 999,
       "quotation": "This do in remembrance of me.",
       "candidate_references": [
         {
@@ -1844,7 +1844,7 @@
     },
     {
       "column": 66,
-      "line": 1055,
+      "line": 1053,
       "quotation": "The true worshippers shall worship the Father in spirit and in truth.",
       "candidate_references": [
         {
@@ -1858,7 +1858,7 @@
     },
     {
       "column": 67,
-      "line": 1083,
+      "line": 1081,
       "quotation": "Thou shalt worship the Lord thy God, and him only shalt thou serve.",
       "candidate_references": [
         {
@@ -1878,7 +1878,7 @@
     },
     {
       "column": 68,
-      "line": 1093,
+      "line": 1091,
       "quotation": "Ye worship ye know not what: we know what we worship.",
       "candidate_references": [
         {
@@ -1892,7 +1892,7 @@
     },
     {
       "column": 68,
-      "line": 1095,
+      "line": 1093,
       "quotation": "Thou shalt worship the Lord thy God, and him only shalt thou serve.",
       "candidate_references": [
         {
@@ -1912,7 +1912,7 @@
     },
     {
       "column": 68,
-      "line": 1103,
+      "line": 1101,
       "quotation": "Hear ye him",
       "candidate_references": [
         {
@@ -1932,7 +1932,7 @@
     },
     {
       "column": 68,
-      "line": 1103,
+      "line": 1101,
       "quotation": "Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.",
       "candidate_references": [
         {
@@ -1946,7 +1946,7 @@
     },
     {
       "column": 69,
-      "line": 1106,
+      "line": 1104,
       "quotation": "This is my beloved Son,",
       "candidate_references": [
         {
@@ -1984,7 +1984,7 @@
     },
     {
       "column": 69,
-      "line": 1114,
+      "line": 1112,
       "quotation": "Call upon me in the day of trouble: I will deliver thee,",
       "candidate_references": [
         {
@@ -1998,7 +1998,7 @@
     },
     {
       "column": 69,
-      "line": 1114,
+      "line": 1112,
       "quotation": "Thou shalt not kill,",
       "candidate_references": [
         {
@@ -2030,7 +2030,7 @@
     },
     {
       "column": 70,
-      "line": 1118,
+      "line": 1116,
       "quotation": "Rend your heart … and turn unto the LORD your God: for he is gracious and merciful … and repenteth him of the evil.",
       "candidate_references": [
         {
@@ -2044,7 +2044,7 @@
     },
     {
       "column": 70,
-      "line": 1122,
+      "line": 1120,
       "quotation": "Though he slay me, yet will I trust in him.",
       "candidate_references": [
         {
@@ -2058,7 +2058,7 @@
     },
     {
       "column": 70,
-      "line": 1126,
+      "line": 1124,
       "quotation": "Whatsoever ye shall ask the Father in my name, he will give it you.",
       "candidate_references": [
         {
@@ -2072,7 +2072,7 @@
     },
     {
       "column": 71,
-      "line": 1132,
+      "line": 1130,
       "quotation": "Humble yourselves therefore under the mighty hand of God.",
       "candidate_references": [
         {
@@ -2086,7 +2086,7 @@
     },
     {
       "column": 71,
-      "line": 1134,
+      "line": 1132,
       "quotation": "I will not execute the fierceness of mine anger.",
       "candidate_references": [
         {
@@ -2100,7 +2100,7 @@
     },
     {
       "column": 71,
-      "line": 1134,
+      "line": 1132,
       "quotation": "If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?",
       "candidate_references": [
         {
@@ -2114,7 +2114,7 @@
     },
     {
       "column": 71,
-      "line": 1140,
+      "line": 1138,
       "quotation": "God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
       "candidate_references": [
         {
@@ -2128,7 +2128,7 @@
     },
     {
       "column": 71,
-      "line": 1142,
+      "line": 1140,
       "quotation": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
       "candidate_references": [
         {
@@ -2142,7 +2142,7 @@
     },
     {
       "column": 71,
-      "line": 1144,
+      "line": 1142,
       "quotation": "Though he slay me, yet will I trust in him.",
       "candidate_references": [
         {
@@ -2156,7 +2156,7 @@
     },
     {
       "column": 72,
-      "line": 1156,
+      "line": 1154,
       "quotation": "Call upon me in the day of trouble: I will deliver thee.",
       "candidate_references": [
         {
@@ -2170,7 +2170,7 @@
     },
     {
       "column": 72,
-      "line": 1166,
+      "line": 1164,
       "quotation": "Give us this day our daily bread,",
       "candidate_references": [
         {
@@ -2184,7 +2184,7 @@
     },
     {
       "column": 72,
-      "line": 1168,
+      "line": 1166,
       "quotation": "Whatsoever ye shall ask the Father in my name, he will give it you.",
       "candidate_references": [
         {
@@ -2198,7 +2198,7 @@
     },
     {
       "column": 74,
-      "line": 1194,
+      "line": 1192,
       "quotation": "Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me,",
       "candidate_references": [
         {
@@ -2212,7 +2212,7 @@
     },
     {
       "column": 77,
-      "line": 1248,
+      "line": 1246,
       "quotation": "It is good for me that I have been afflicted; that I might learn thy statutes.",
       "candidate_references": [
         {
@@ -2226,7 +2226,7 @@
     },
     {
       "column": 77,
-      "line": 1254,
+      "line": 1252,
       "quotation": "I will bear the indignation of the LORD, because I have sinned against him.",
       "candidate_references": [
         {
@@ -2240,7 +2240,7 @@
     },
     {
       "column": 77,
-      "line": 1254,
+      "line": 1252,
       "quotation": "When I sit in darkness, the LORD shall be a light unto me.",
       "candidate_references": [
         {
@@ -2254,7 +2254,7 @@
     },
     {
       "column": 77,
-      "line": 1254,
+      "line": 1252,
       "quotation": "When we are judged, we are chastened of the Lord, that we should not be condemned with the world.",
       "candidate_references": [
         {
@@ -2268,7 +2268,7 @@
     },
     {
       "column": 79,
-      "line": 1302,
+      "line": 1300,
       "quotation": "Humble yourselves therefore under the mighty hand of God.",
       "candidate_references": [
         {
@@ -2282,7 +2282,7 @@
     },
     {
       "column": 79,
-      "line": 1314,
+      "line": 1312,
       "quotation": "Though he slay me, yet will I trust in him.",
       "candidate_references": [
         {
@@ -2296,7 +2296,7 @@
     },
     {
       "column": 80,
-      "line": 1320,
+      "line": 1318,
       "quotation": "I am not better than my fathers.",
       "candidate_references": [
         {
@@ -2310,7 +2310,7 @@
     },
     {
       "column": 80,
-      "line": 1322,
+      "line": 1320,
       "quotation": "Come, ye blessed of my Father, inherit the kingdom prepared for you,",
       "candidate_references": [
         {
@@ -2324,7 +2324,7 @@
     },
     {
       "column": 80,
-      "line": 1328,
+      "line": 1326,
       "quotation": "I will not execute the fierceness of mine anger … for I am God, and not man.",
       "candidate_references": [
         {
@@ -2338,7 +2338,7 @@
     },
     {
       "column": 80,
-      "line": 1330,
+      "line": 1328,
       "quotation": "In wrath remember mercy.",
       "candidate_references": [
         {
@@ -2352,7 +2352,7 @@
     },
     {
       "column": 81,
-      "line": 1338,
+      "line": 1336,
       "quotation": "Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.",
       "candidate_references": [
         {
@@ -2366,7 +2366,7 @@
     },
     {
       "column": 82,
-      "line": 1352,
+      "line": 1350,
       "quotation": "If the Son therefore shall make you free, ye shall be free indeed.",
       "candidate_references": [
         {
@@ -2380,7 +2380,7 @@
     },
     {
       "column": 82,
-      "line": 1362,
+      "line": 1360,
       "quotation": "Grace and truth came by Jesus Christ",
       "candidate_references": [
         {
@@ -2394,7 +2394,7 @@
     },
     {
       "column": 85,
-      "line": 1410,
+      "line": 1408,
       "quotation": "By me kings reign, and princes decree justice.",
       "candidate_references": [
         {
@@ -2408,7 +2408,7 @@
     },
     {
       "column": 86,
-      "line": 1428,
+      "line": 1426,
       "quotation": "Be content with your wages,",
       "candidate_references": [
         {
@@ -2422,7 +2422,7 @@
     },
     {
       "column": 87,
-      "line": 1442,
+      "line": 1440,
       "quotation": "Except the LORD keep the city, the watchman waketh but in vain.",
       "candidate_references": [
         {
@@ -2436,7 +2436,7 @@
     },
     {
       "column": 88,
-      "line": 1456,
+      "line": 1454,
       "quotation": "Thou shalt not steal,",
       "candidate_references": [
         {
@@ -2462,7 +2462,7 @@
     },
     {
       "column": 88,
-      "line": 1456,
+      "line": 1454,
       "quotation": "Be content with your wages",
       "candidate_references": [
         {
@@ -2476,7 +2476,7 @@
     },
     {
       "column": 88,
-      "line": 1456,
+      "line": 1454,
       "quotation": "Do violence to no man, neither accuse any falsely.",
       "candidate_references": [
         {
@@ -2490,7 +2490,7 @@
     },
     {
       "column": 88,
-      "line": 1456,
+      "line": 1454,
       "quotation": "Exact no more than that which is appointed you.",
       "candidate_references": [
         {
@@ -2504,7 +2504,7 @@
     },
     {
       "column": 90,
-      "line": 1481,
+      "line": 1479,
       "quotation": "Verily, verily, I say unto you, Before Abraham was, I am.",
       "candidate_references": [
         {
@@ -2518,7 +2518,7 @@
     },
     {
       "column": 90,
-      "line": 1483,
+      "line": 1481,
       "quotation": "He was in the world, and the world was made by him, and the world knew him not.",
       "candidate_references": [
         {
@@ -2532,7 +2532,7 @@
     },
     {
       "column": 90,
-      "line": 1485,
+      "line": 1483,
       "quotation": "They shall look upon me whom they have pierced.",
       "candidate_references": [
         {
@@ -2546,7 +2546,7 @@
     },
     {
       "column": 94,
-      "line": 1543,
+      "line": 1541,
       "quotation": "God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
       "candidate_references": [
         {
@@ -2560,7 +2560,7 @@
     },
     {
       "column": 95,
-      "line": 1554,
+      "line": 1552,
       "quotation": "Thou art my Son, this day have I begotten thee.",
       "candidate_references": [
         {
@@ -2586,7 +2586,7 @@
     },
     {
       "column": 95,
-      "line": 1554,
+      "line": 1552,
       "quotation": "God, before whom my fathers Abraham and Isaac did walk, the God which fed me all my life long unto this day, the Angel which redeemed me from all evil, bless the lads.",
       "candidate_references": [
         {
@@ -2600,7 +2600,7 @@
     },
     {
       "column": 95,
-      "line": 1560,
+      "line": 1558,
       "quotation": "I know that my redeemer liveth.",
       "candidate_references": [
         {
@@ -2614,7 +2614,7 @@
     },
     {
       "column": 95,
-      "line": 1562,
+      "line": 1560,
       "quotation": "Ask of me, and I shall give thee the heathen for thine inheritance.",
       "candidate_references": [
         {
@@ -2628,7 +2628,7 @@
     },
     {
       "column": 95,
-      "line": 1566,
+      "line": 1564,
       "quotation": "He ever liveth to make intercession for them.",
       "candidate_references": [
         {
@@ -2642,7 +2642,7 @@
     },
     {
       "column": 96,
-      "line": 1572,
+      "line": 1570,
       "quotation": "Whatsoever ye shall ask the Father in my name, he will give it you.",
       "candidate_references": [
         {
@@ -2656,7 +2656,7 @@
     },
     {
       "column": 96,
-      "line": 1572,
+      "line": 1570,
       "quotation": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
       "candidate_references": [
         {
@@ -2670,7 +2670,7 @@
     },
     {
       "column": 96,
-      "line": 1578,
+      "line": 1576,
       "quotation": "Come unto me, all ye that labour and are heavy laden, and I will give you rest,",
       "candidate_references": [
         {
@@ -2684,7 +2684,7 @@
     },
     {
       "column": 96,
-      "line": 1580,
+      "line": 1578,
       "quotation": "Kiss the Son.",
       "candidate_references": [
         {
@@ -2698,7 +2698,7 @@
     },
     {
       "column": 97,
-      "line": 1590,
+      "line": 1588,
       "quotation": "She shall bring forth a son, and thou shalt call his name JESUS: for he shall save his people from their sins.",
       "candidate_references": [
         {
@@ -2712,7 +2712,7 @@
     },
     {
       "column": 97,
-      "line": 1594,
+      "line": 1592,
       "quotation": "The Father judgeth no man, but hath committed all judgment unto the Son.",
       "candidate_references": [
         {
@@ -2726,7 +2726,7 @@
     },
     {
       "column": 99,
-      "line": 1612,
+      "line": 1610,
       "quotation": "One mediator between God and men, the man Christ Jesus.",
       "candidate_references": [
         {
@@ -2740,7 +2740,7 @@
     },
     {
       "column": 100,
-      "line": 1620,
+      "line": 1618,
       "quotation": "Come unto me, all ye that labour and are heavy laden, and I will give you rest,",
       "candidate_references": [
         {
@@ -2754,7 +2754,7 @@
     },
     {
       "column": 101,
-      "line": 1640,
+      "line": 1638,
       "quotation": "For there is one God, and one mediator between God and men, the man Christ Jesus.",
       "candidate_references": [
         {

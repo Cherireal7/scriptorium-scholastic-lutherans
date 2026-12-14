@@ -1,9 +1,9 @@
 {
-  "status": "review PDF and editable DOCX; editorial audit ongoing",
-  "master_sha256": "5982c0f84410b963ec312c5e0471bdfa2722eb6d97252a0d64ee983a212a4e61",
-  "pdf": "review/Melanchthon-Examination-of-Candidates-for-Ordination-Review.pdf",
-  "docx": "review/Melanchthon-Examination-of-Candidates-for-Ordination-Review.docx",
-  "pages": 142,
+  "status": "English edition PDF and editable DOCX; editorial pass completed for circulation",
+  "master_sha256": "7d580d38cde239cfdf2578fc250f8fa6111c1ff8f47fd17cdc2c3afadffdee34",
+  "pdf": "review/Melanchthon-Examination-of-Candidates-for-Ordination.pdf",
+  "docx": "review/Melanchthon-Examination-of-Candidates-for-Ordination.docx",
+  "pages": 143,
   "contents_entries": 26,
   "contents_pagination_converged": true,
   "master_unchanged": true,
@@ -151,18 +151,18 @@
     }
   ],
   "validation": {
-    "normalized_alphabetic_characters_verified": 203675,
+    "normalized_alphabetic_characters_verified": 205768,
     "pdf_body_and_endnotes_match_source": true,
-    "text_bounds_checked_pages": 142,
+    "text_bounds_checked_pages": 143,
     "out_of_bounds_text": [],
     "margin_overflow": [],
     "contents_link_targets_verified": true,
     "missing_glyph_markers": [],
-    "internal_links": 123,
-    "external_links": 24,
+    "internal_links": 143,
+    "external_links": 43,
     "pdf_bookmarks": 140,
-    "docx_endnote_references": 48,
-    "docx_endnote_definitions": 48,
+    "docx_endnote_references": 58,
+    "docx_endnote_definitions": 58,
     "blank_physical_pages": [
       2,
       8,
@@ -244,5 +244,32 @@
         13.5
       ]
     ]
-  }
+  },
+  "document_metadata": {
+    "format": "PDF 1.7",
+    "title": "Examination of Candidates for Ordination",
+    "author": "Philip Melanchthon",
+    "subject": "English translation of the Latin Examen, CR XXIII, columns 1–102",
+    "keywords": "",
+    "creator": "Writer",
+    "producer": "LibreOffice 26.8.2.2 (AARCH64)",
+    "creationDate": "D:20261214094514+03'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "pdf_page_labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "r"
+    },
+    {
+      "startpage": 4,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    }
+  ]
 }

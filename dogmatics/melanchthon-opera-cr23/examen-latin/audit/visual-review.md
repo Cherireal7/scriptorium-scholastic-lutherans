@@ -1,10 +1,12 @@
 # Independent visual review of the formatted review edition
 
+This report documents the superseded 142-page review artifact. The current clean edition’s inspection is in editorial-final-visual.md.
+
 Reviewed 14 December 2026. This review concerns the rendered PDF layout; the separate Scripture, semantic, Greek and source reports document textual checks.
 
 ## Artifact and coverage
 
-Final artifact: `review/Melanchthon-Examination-of-Candidates-for-Ordination-Review.pdf`, **142 physical pages**.
+Final artifact: `review/archive/Melanchthon-Examination-of-Candidates-for-Ordination-Review.pdf`, **142 physical pages**.
 
 Final SHA-256: `9e6e99a8fcc13e792975da71220fb9b2c4b8449a341dbbf1eaf2c9c52946cadc`.
 

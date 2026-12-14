@@ -20,9 +20,9 @@ Source read: https://monumenta.ch/latein/text.php?tabelle=Ambrosiaster&rumpfid=A
 
 T15-ambrosiaster links both occurrences to the identified commentary. The source's name Ambrose and appendix title remain intact.
 
-## Still open
+## Initial pass boundary
 
-The other patristic attributions have not been certified by these checks. The formerly open textual doubts at cols.77, 84 and 98 and ink damage at cols.33 and 36 have since been compared with inspected pages of the Wittenberg 1570 printing; see alternate-edition-collation.md.
+The initial checks above did not certify the other patristic attributions. Later findings are recorded below. The formerly open textual doubts at cols.77, 84 and 98 and ink damage at cols.33 and 36 have since been compared with inspected pages of the Wittenberg 1570 printing; see alternate-edition-collation.md.
 
 ## Further identified passages, 14 December 2026
 
@@ -40,20 +40,22 @@ The following remaining authorial claims were reviewed as translations of the CR
 
 | Material | Disposition |
 |---|---|
-| Repeated Athanasius saying on the Spirit through the Word (cols.4,20,69) | Source wording retained; exact location not securely identified in this pass. Related passages must not be presented as exact identifications. |
-| Damascene on never forsaking assumed humanity, col.5 | Preserved; precise locus still open. |
+| Repeated Athanasius saying on the Spirit through the Word (cols.4,20,69) | Close source identified in Letters to Serapion I.31, PG 26:604A; T18-spirit labels the saying a condensation, not a verbatim quotation. |
+| Damascene on never forsaking assumed humanity, col.5 | Orthodox Faith III.27 and IV.1 provide exact doctrinal comparison loci; T18-damascene treats the maxim as a concise formulation, not verified verbatim wording. |
 | Justin on soul/body union, cols.6,93 | Work identified as Expositio rectae confessionis11, PG6:1225B–C in followup; Justin attribution is not authenticated. |
-| Cyril on sending and equality; priestly self-offering objection; Treasury12 | Treasury mediation argument identified with assertion32, PG75:504 in followup; other loci remain open. |
-| Augustine on awareness of faith, col.26, and Son acting through himself, col.97 | Preserved; exact wording/locus still open. De Trinitate XIII discusses awareness of faith but has not been treated as an exact match. |
-| Cyprian on remembrance of given/received gifts and remissa | Preserved; work and possible pseudonymous transmission still open. |
-| Origen on infant Baptism | Commentary on Romans V.9 is a research lead, not a fresh critical-text collation in this review. |
-| Bernard on believing one's own forgiveness, col.51 | Preserved; exact sermon location not verified. |
-| Chrysostom on confession, col.54 | Greek checked against CR; exact homily still open. |
+| Cyril on sending and equality; priestly self-offering objection; Treasury12 | Treasury mediation argument identified with assertion32, PG75:504 in followup. Priestly self-offering controversy compared with Defence of the Twelve Anathemas, anathema10 (T19-cyril); exact early Latin wording and the other sending/equality locus remain unestablished. |
+| Augustine on awareness of faith, col.26, and Son acting through himself, col.97 | Trinity XIII.1.3 identified as the basis of the faith paraphrase (T18-faith). For the col.97 maxim, the precise Augustine locus remains unresolved; Hilary Trinity IX.48 is a close verbal parallel (T18-son). |
+| Cyprian on remembrance of given/received gifts and remissa | Remissa verified in On the Lord’s Prayer10 and On Works and Almsgiving2; T7-missa distinguishes this lexical fact from the etymological claim. The remembrance saying’s precise locus remains unestablished and is noted in T19-cyprian; no conjectural reassignment. |
+| Origen on infant Baptism | Commentary on Romans V.9 in Rufinus’s Latin version directly checked against Lommatzsch VI (1836), p.397; T19-origen identifies it and explains “on Romans6.” |
+| Bernard on believing one's own forgiveness, col.51 | First Sermon for the Annunciation, section 3, PL 183:384A, verified in Latin; abbreviated admonition identified in T18-bernard. |
+| Chrysostom on confession, col.54 | Greek checked against CR; exact homily remains unestablished, explicitly noted in T19-confession. A finding-aid lead was not promoted to a verified source. |
 | Pseudo-Athanasian/Jerome doctrinal titles in the Stancarus response | Followup identifies De Trinitate III, PL62:257A and Pelagius Libellus fidei5, PL45:1717. Printed attributions retained with T17 notes; authorship of the pseudo-Athanasian collection is not settled. |
-| Lombard III, distinction19, and Augustine on mediation | Source argument retained; full Sentences/context check still open. |
-| Greek etymologies, Missa, and historical origins of penance | Author's historical/philological explanations, not editorial endorsements. |
-| Bethoron/Ben Cosban Kochab; Julian's temple episode; early heresiological anecdotes | Source claims retained; comprehensive historical commentary remains open. |
+| Lombard III, distinction19, and Augustine on mediation | Sentences III.19.7 (61), sections1–3, checked with Augustine Sermon293.7 and ConfessionsX.42.67–43.68; T19-lombard distinguishes source identification from Melanchthon’s polemical judgment. |
+| Greek etymologies, Missa, and historical origins of penance | Greek derivations compared with LSJ; Missa compared with Isidore Etymologies VI.19.4. T7 notes preserve and distinguish Melanchthon’s explanations. Origins of penance remain an authorial historical account. |
+| Bethoron/Ben Cosban Kochab; Julian's temple episode; early heresiological anecdotes | Bethoron episode compared with Eusebius Church History IV.6.2–3; T9-bethhoron distinguishes names and siege duration. Julian and other anecdotes remain source claims, without a new comprehensive historical commentary. |
 
-This register separates unfinished historical research from completed CR-to-English collation. It is not appropriate to claim that every patristic or historical assertion has been authenticated.
+This register separates the scope of the historical identifications from completed CR-to-English collation. It is not appropriate to claim that every patristic or historical assertion has been authenticated.
 
 For original-language followup evidence, transcription limits and the four T17 identifications, see patristic-followup.md.
+
+Final source and copy review evidence: editorial-sources-a.md, editorial-sources-b.md and editorial-copy-review.md. Reader notes preserve source attributions and distinguish exact locations, paraphrases, comparison passages and specifically unresolved attribution.

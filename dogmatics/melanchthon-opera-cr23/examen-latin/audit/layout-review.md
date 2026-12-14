@@ -1,4 +1,4 @@
-# Review-edition formatting and export verification
+# Formatting and export verification
 
 The volume-local build now produces an editable DOCX and a PDF from the same source through Pandoc and LibreOffice. The authoritative Markdown is never modified by the formatting script. Rebuild from the repository root:
 
@@ -28,7 +28,7 @@ A full extraction comparison confirms the complete sequence of normalized alphab
 
 Prototype pages inspected at full-page scale: title, contents, the “Of God” opener with Greek, an even body page in “Of the Moral Law,” and the beginning of the endnotes. This caught substituted fonts and over-justified wrapped contents entries; both were corrected. The embedded-font check now requires Palatino 11-point body and IM FELL English titles.
 
-The review label remains appropriate while source and editorial audits continue. The formatting checks do not independently certify the theological translation, historical claims, or every Greek diacritic. Recipient Word/LibreOffice versions and installed fonts can repaginate the editable DOCX; the PDF is the fixed review reference.
+The earlier review label was replaced by English-edition labeling after the final editorial pass requested by the user. The formatting checks do not independently certify the theological translation, historical claims, or every Greek diacritic. Recipient Word/LibreOffice versions and installed fonts can repaginate the editable DOCX; the PDF is the fixed review reference.
 
 ## Frozen-master build, 14 December 2026
 
@@ -39,3 +39,9 @@ The editable package contains 48 native endnote references and 48 matching defin
 A prototype contact-sheet pass covered all pages except 91–120; the final all-page visual pass is being recorded separately by the reviewing agent. Contact sheets exposed almost-empty continuation pages and overly spaced block quotations/Greek verse. The final build reduces paragraph spacing from 5 to 3 points and uses left alignment for block quotations and manual verse breaks, preserving 11-point body text. The complete all-page final visual audit is separate from these automated checks.
 
 The final visual reviewer found a standalone “Again:” stranded at the foot of physical page 21 before its Greek quotation. The DOCX assembler now applies `keepNext` to such standalone introductions. A rebuild left the count at 142 pages and passed all automated checks. Pixel comparisons across the entire PDF showed changes only on physical pages 21–23; all other 139 pages were identical. The reviewing agent was given enlarged renders of those three pages for the closing check. Final PDF SHA-256 after this correction: `9e6e99a8fcc13e792975da71220fb9b2c4b8449a341dbbf1eaf2c9c52946cadc`.
+
+## Final circulation build, 14 December 2026
+
+The current clean output stem omits `-Review`. It has 143 pages after the expanded final notes, with 26 linked contents entries, 140 PDF bookmarks, 143 internal links and 43 external links. All 205,768 normalized alphabetic characters pass the body/endnote coverage check; 58 occurrence-based native endnotes derive from 52 distinct note keys. Bounds, mirrored margins, fonts, folios, recto openers, links and DOCX package relationships pass.
+
+PDF/DOCX title and author metadata are populated. PDF page labels use preliminary roman labels for the first four pages and Arabic labels starting at the introduction, matching the printed Arabic sequence. The master remains unchanged by formatting. See current build-review.json and REVIEW-REPORT.md for hashes, and editorial-final-visual.md for the final rendered-page inspection. The 142-page findings above are retained as a record of the preceding review checkpoint.

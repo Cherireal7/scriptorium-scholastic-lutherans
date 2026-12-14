@@ -13,7 +13,7 @@ columns = [int(n) for n in re.findall(r'<!-- col\.(\d+) -->', text)]
 definitions = re.findall(r'^\[\^([^]]+)\]:', text, re.M)
 references = re.findall(r'\[\^([^]]+)\](?!:)', text)
 report = {
-    'status': 'complete translation; agent review completed; historical commentary and external scholarly review not certified',
+    'status': 'complete translation; editorial pass completed for circulation; source-critical limits documented',
     'master_sha256': hashlib.sha256(master.read_bytes()).hexdigest(),
     'word_count_including_notes': len(text.split()),
     'source_columns': columns,
@@ -29,7 +29,8 @@ report = {
     'review_records': ['image-check.md', 'greek-review.md', 'scripture-review.md',
                        'semantic-review-1-44.md', 'semantic-review-45-74.md',
                        'semantic-review-75-102.md', 'alternate-edition-collation.md',
-                       'patristic-sources.md'],
+                       'patristic-sources.md', 'editorial-copy-review.md',
+                       'editorial-sources-a.md', 'editorial-sources-b.md'],
 }
 (VOLUME / 'audit/structural-check.json').write_text(json.dumps(report, indent=2) + '\n')
 assert report['all_columns_once_in_order'], 'Column sequence failed'

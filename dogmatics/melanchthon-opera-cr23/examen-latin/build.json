@@ -1,8 +1,10 @@
 {
-  "stem": "Melanchthon-Examination-of-Candidates-for-Ordination-Review",
-  "title": "Philip Melanchthon — Examination of Candidates for Ordination — Review Draft",
+  "stem": "Melanchthon-Examination-of-Candidates-for-Ordination",
+  "title": "Philip Melanchthon — Examination of Candidates for Ordination",
   "front": "review/front.html",
-  "parts": ["review/build/print-source.md"],
+  "parts": [
+    "review/build/print-source.md"
+  ],
   "master": "review/build/assembled-print.md",
   "toc_depth": 1,
   "roman_as_printed": true,

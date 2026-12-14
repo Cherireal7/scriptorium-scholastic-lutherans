@@ -1,7 +1,7 @@
 {
-  "status": "complete translation; agent review completed; historical commentary and external scholarly review not certified",
-  "master_sha256": "5982c0f84410b963ec312c5e0471bdfa2722eb6d97252a0d64ee983a212a4e61",
-  "word_count_including_notes": 44246,
+  "status": "complete translation; editorial pass completed for circulation; source-critical limits documented",
+  "master_sha256": "7d580d38cde239cfdf2578fc250f8fa6111c1ff8f47fd17cdc2c3afadffdee34",
+  "word_count_including_notes": 44619,
   "source_columns": [
     1,
     2,
@@ -226,6 +226,9 @@
     "semantic-review-45-74.md",
     "semantic-review-75-102.md",
     "alternate-edition-collation.md",
-    "patristic-sources.md"
+    "patristic-sources.md",
+    "editorial-copy-review.md",
+    "editorial-sources-a.md",
+    "editorial-sources-b.md"
   ]
 }
