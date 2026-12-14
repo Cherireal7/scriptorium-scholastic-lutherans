@@ -9,3 +9,5 @@ Consequential citation: Clement Stromata VI.15 located in the primary text's Ant
 Limitations: no independent check of the original1561 copy, no claim to reproduce its separately described topic index or errata beyond matter printed in CR; odd publisher name Conradi Rrelii left explicit. This is the translator's second comparison, not yet an independent third-party review.
 
 Additional consequential check: Nicaea canon8 (https://www.newadvent.org/fathers/3801.htm) and the synodical letter preserved in Socrates Church History I.9 (https://www.newadvent.org/fathers/26011.htm) checked. They distinguish treatment of the Cathari and Meletius, now explained in EX-P-2. This targeted check supersedes the earlier statement that no independent comparison of that particular grouping had been made; the other historical limitations remain.
+
+Independent reviewer compared all four preliminary images and identified προσέταξεν (ordained), correcting the draft’s προέταξεν and removing “beforehand” from the English. The correction has been applied; see independent-preliminaries.md. Publisher name remains an explicitly uncertain transcription.

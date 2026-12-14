@@ -20,10 +20,17 @@ for n,s in parts.items():
  for note in ns:s=s.replace(note,'')
  bodies.append(s.strip())
 s='\n\n'.join(bodies)+'\n\n## Translator’s Notes\n\n'+'\n\n'.join(notes)+'\n'
+# Two assigned-chunk joins checked against PDF290–291 and328–329.
+old_join='These things concerning the terms must first be considered\n\n<!-- col.431 -->\n\nmust first be considered, and'
+assert s.count(old_join)==1,'Review430–431join against current inputs'
+s=s.replace(old_join,'These things concerning the terms <!-- col.431 --> must first be considered, and')
+old_join="the testimony concerning the Son's mission to\n\n<!-- col.507 -->\n\nChurch:"
+assert s.count(old_join)==1,'Review506–507join against current inputs'
+s=s.replace(old_join,"the testimony concerning the Son’s mission to <!-- col.507 --> the Church:")
 refs=re.findall(r'\[\^([^\]]+)\](?!:)',s);defs=re.findall(r'(?m)^\[\^([^\]]+)\]:',s)
 assert set(refs)==set(defs),f'Note mismatch: {set(refs)^set(defs)}'
 assert len(defs)==len(set(defs)),'Duplicate note definition'
 assert not re.search(r'TODO|TKTK',s),'Unresolved placeholder'
 master.write_text(s)
-(P/'audit/assembly-inputs.json').write_text(json.dumps({'stage':'assembly only: manual joins and semantic review still required','inputs':{n:hashlib.sha256((P/'work'/n).read_bytes()).hexdigest() for n in names},'body_columns':230,'notes':len(defs),'words_including_notes':len(s.split())},indent=2)+'\n')
-print(f'Assembled {len(s.split())} words and {len(defs)} notes. Review both chunk joins before building.')
+(P/'audit/assembly-inputs.json').write_text(json.dumps({'stage':'assembled with two source-checked chunk joins; semantic audit and export records remain separate','inputs':{n:hashlib.sha256((P/'work'/n).read_bytes()).hexdigest() for n in names},'body_columns':230,'notes':len(defs),'words_including_notes':len(s.split())},indent=2)+'\n')
+print(f'Assembled {len(s.split())} words and {len(defs)} notes. Both chunk joins reconciled from source-checked readings.')

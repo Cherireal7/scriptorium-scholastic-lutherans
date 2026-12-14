@@ -1,8 +1,14 @@
 {
-  "stem": "Melanchthon-Explanation-of-the-Nicene-Creed-1561-WORK-IN-PROGRESS",
+  "stem": "Melanchthon-Explanation-of-the-Nicene-Creed-1561-English",
   "title": "Explanation of the Nicene Creed",
   "short_heads": {
     "Johann Sturio’s Original Dedication": "Sturio’s Dedication",
-    "Bindseil’s Bibliographical Introduction": "Bibliographical Introduction"
+    "Bindseil’s Bibliographical Introduction": "Bibliographical Introduction",
+    "Answers to Arguments Opposed to the Doctrine of the Righteousness of Faith": "Answers concerning the Righteousness of Faith",
+    "Propositions concerning the Distinction of God's True Church, Which Must Be Separated from the Other Sects": "Propositions concerning the True Church",
+    "A General Admonition concerning Rewards and Punishments, or Promises and Threats": "Rewards and Punishments",
+    "Of the Fall of Our First Parents and of Original Sin": "The Fall and Original Sin",
+    "Of the Freedom of the Human Will, or of Free Choice": "The Freedom of the Human Will",
+    "On Free Choice, or on the Powers of the Human Will": "Free Choice and the Human Will"
   }
 }

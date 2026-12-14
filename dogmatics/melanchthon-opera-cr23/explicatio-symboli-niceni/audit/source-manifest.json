@@ -150,5 +150,20 @@
     "No new collation of the1561 original printing",
     "PDF has no usable text layer; cr23.txt OCR is a separate aid",
     "Bibliographical description of early supplementary leaves is not proof they are present inCR"
-  ]
+  ],
+  "recovered_column_494": {
+    "archive_item": "https://archive.org/details/philippimelantho23mela",
+    "image_url": "https://iiif.archive.org/iiif/philippimelantho23mela$311/full/2600,/0/default.jpg",
+    "local_image": "sources-original/alternate-311.jpg",
+    "sha256": "8c28d9a96fc6bd5251f58fb72a2782cd9af944e88684cfd27fac3c62502a3a67",
+    "printed_columns_on_image": [
+      493,
+      494
+    ],
+    "used_for": 494,
+    "title_image": "sources-original/alternate-5.jpg",
+    "title_sha256": "a499942c7ea86ca3331b5bcabbcf8211d238ae3c318e2736ee3b079f027fe069",
+    "edition_verified": "Corpus Reformatorum XXIII, Bindseil, Brunswick1855",
+    "reason": "Right-hand edge cropped in original PDF322; complete494 translated and compared twice from intact second scan."
+  }
 }

@@ -1,10 +1,10 @@
 {
   "status": "PDF and editable DOCX export mechanically verified; consult semantic audit and release record for editorial status",
-  "master_sha256": "bd42fe2748477a461557eedd55b74a51c07852c04bca6747186ab755eef21f02",
-  "pdf": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-WORK-IN-PROGRESS.pdf",
-  "docx": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-WORK-IN-PROGRESS.docx",
-  "pages": 19,
-  "contents_entries": 4,
+  "master_sha256": "940942fecd9a664abf79475ee6aaf7d80b88f1518c32629e0ae965a38e8c06d4",
+  "pdf": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-English.pdf",
+  "docx": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-English.docx",
+  "pages": 305,
+  "contents_entries": 26,
   "contents_pagination_converged": true,
   "master_unchanged": true,
   "recto_openers_verified": true,
@@ -30,40 +30,209 @@
       "printed_page": 5
     },
     {
-      "title": "Bindseil’s Bibliographical Introduction",
+      "title": "Explanation of the Nicene Creed",
       "page": 17,
       "printed_page": 13
     },
     {
+      "title": "Of Creation",
+      "page": 49,
+      "printed_page": 45
+    },
+    {
+      "title": "Of Contingency and the Cause of Sin",
+      "page": 57,
+      "printed_page": 53
+    },
+    {
+      "title": "Of the Creation of Man",
+      "page": 67,
+      "printed_page": 63
+    },
+    {
+      "title": "Of the Fall of Our First Parents and of Original Sin",
+      "page": 71,
+      "printed_page": 67
+    },
+    {
+      "title": "Of the Law",
+      "page": 81,
+      "printed_page": 77
+    },
+    {
+      "title": "Of the Law of Nature",
+      "page": 103,
+      "printed_page": 99
+    },
+    {
+      "title": "Of the Freedom of the Human Will, or of Free Choice",
+      "page": 107,
+      "printed_page": 103
+    },
+    {
+      "title": "Concerning the Gospel",
+      "page": 119,
+      "printed_page": 115
+    },
+    {
+      "title": "Concerning Justification",
+      "page": 129,
+      "printed_page": 125
+    },
+    {
+      "title": "Concerning New Obedience, or Good Works",
+      "page": 145,
+      "printed_page": 141
+    },
+    {
+      "title": "Answers to Arguments Opposed to the Doctrine of the Righteousness of Faith",
+      "page": 165,
+      "printed_page": 161
+    },
+    {
+      "title": "Propositions concerning the Distinction of God’s True Church, Which Must Be Separated from the Other Sects",
+      "page": 183,
+      "printed_page": 179
+    },
+    {
+      "title": "On the Appellations of the Son of God",
+      "page": 205,
+      "printed_page": 201
+    },
+    {
+      "title": "The Word “Image” Follows",
+      "page": 207,
+      "printed_page": 203
+    },
+    {
+      "title": "On the Holy Spirit",
+      "page": 215,
+      "printed_page": 211
+    },
+    {
+      "title": "On Creation",
+      "page": 225,
+      "printed_page": 221
+    },
+    {
+      "title": "On the Cause of Sin and on Contingency",
+      "page": 229,
+      "printed_page": 225
+    },
+    {
+      "title": "On Free Choice, or on the Powers of the Human Will",
+      "page": 237,
+      "printed_page": 233
+    },
+    {
+      "title": "On the Divine Law",
+      "page": 249,
+      "printed_page": 245
+    },
+    {
+      "title": "A General Admonition concerning Rewards and Punishments, or Promises and Threats",
+      "page": 283,
+      "printed_page": 279
+    },
+    {
+      "title": "On Sin",
+      "page": 289,
+      "printed_page": 285
+    },
+    {
+      "title": "Bindseil’s Bibliographical Introduction",
+      "page": 291,
+      "printed_page": 287
+    },
+    {
       "title": "Endnotes",
-      "page": 19,
-      "printed_page": 15
+      "page": 293,
+      "printed_page": 289
     }
   ],
   "validation": {
-    "normalized_alphanumeric_characters_verified": 21335,
+    "normalized_alphanumeric_characters_verified": 532512,
     "pdf_body_and_endnotes_match_source_except_separately_reviewed_hebrew": true,
     "comparison_includes_source_numbers_and_note_labels": true,
-    "hebrew_logical_docx_text_verified": [],
-    "hebrew_pdf_requires_visual_verification": [],
-    "text_bounds_checked_pages": 19,
+    "hebrew_logical_docx_text_verified": [
+      "יְהוָה",
+      "אֶל",
+      "שַׁדַּי",
+      "אֱלֹהִים",
+      "יְהוָה",
+      "יְהוָה",
+      "יְהוָה"
+    ],
+    "hebrew_pdf_requires_visual_verification": [
+      {
+        "page": 20,
+        "font": "ArialHebrew",
+        "extracted": "ְיְיהָוָוה"
+      },
+      {
+        "page": 21,
+        "font": "ArialHebrew",
+        "extracted": "ֶאל ַׁשַׁשַּדַּדי ֱאֱאֹלֹל"
+      },
+      {
+        "page": 21,
+        "font": "ArialHebrew",
+        "extracted": "ִהים"
+      },
+      {
+        "page": 30,
+        "font": "ArialHebrew",
+        "extracted": "ְיְיהָוָוה"
+      },
+      {
+        "page": 30,
+        "font": "ArialHebrew",
+        "extracted": "ְיְיהָוָוה"
+      },
+      {
+        "page": 52,
+        "font": "ArialHebrew",
+        "extracted": "ְיְיהָוָוה"
+      }
+    ],
+    "text_bounds_checked_pages": 305,
     "out_of_bounds_text": [],
     "margin_overflow": [],
     "contents_link_targets_verified": true,
     "missing_glyph_markers": [],
-    "internal_links": 20,
-    "external_links": 1,
-    "pdf_bookmarks": 5,
+    "internal_links": 379,
+    "external_links": 57,
+    "pdf_bookmarks": 157,
     "docx_body_and_endnotes_exact_unicode_verified": true,
-    "docx_endnote_references": 8,
-    "docx_endnote_definitions": 8,
+    "docx_endnote_references": 175,
+    "docx_endnote_definitions": 175,
     "blank_physical_pages": [
       2,
       8,
-      16
+      16,
+      48,
+      56,
+      66,
+      70,
+      80,
+      106,
+      118,
+      128,
+      144,
+      182,
+      214,
+      224,
+      236,
+      248,
+      282,
+      288
     ],
     "printed_folios_verified": true,
     "embedded_fonts_and_sizes": [
+      [
+        "ArialHebrew",
+        11.0
+      ],
       [
         "IM_FELL_English_Roman",
         22.0
@@ -128,78 +297,83 @@
     "embedded_font_programs": [
       {
         "name": "BAAAAA+Palatino-Roman",
-        "xref": 119,
+        "xref": 1382,
         "embedded_bytes": 8228
       },
       {
         "name": "CAAAAA+IM_FELL_English_Roman",
-        "xref": 84,
+        "xref": 1422,
         "embedded_bytes": 11996
       },
       {
         "name": "DAAAAA+Palatino-Italic",
-        "xref": 139,
-        "embedded_bytes": 26716
+        "xref": 1402,
+        "embedded_bytes": 28612
       },
       {
         "name": "EAAAAA+Palatino-Roman",
-        "xref": 109,
+        "xref": 1372,
         "embedded_bytes": 25960
       },
       {
         "name": "FAAAAA+IM_FELL_English_Roman",
-        "xref": 89,
+        "xref": 1427,
         "embedded_bytes": 11996
       },
       {
         "name": "GAAAAA+Palatino-Italic",
-        "xref": 129,
+        "xref": 1392,
         "embedded_bytes": 25632
       },
       {
         "name": "HAAAAA+Palatino-Roman",
-        "xref": 124,
-        "embedded_bytes": 50336
+        "xref": 1387,
+        "embedded_bytes": 56380
       },
       {
         "name": "IAAAAA+Palatino-Bold",
-        "xref": 154,
-        "embedded_bytes": 5816
+        "xref": 1417,
+        "embedded_bytes": 10156
       },
       {
-        "name": "JAAAAA+Palatino-Bold",
-        "xref": 149,
-        "embedded_bytes": 5648
+        "name": "JAAAAA+Palatino-Roman",
+        "xref": 1377,
+        "embedded_bytes": 45132
       },
       {
         "name": "KAAAAA+Palatino-Roman",
-        "xref": 114,
-        "embedded_bytes": 34296
+        "xref": 1357,
+        "embedded_bytes": 13996
       },
       {
         "name": "LAAAAA+Palatino-Roman",
-        "xref": 94,
-        "embedded_bytes": 10824
+        "xref": 1367,
+        "embedded_bytes": 29480
       },
       {
         "name": "MAAAAA+Palatino-Roman",
-        "xref": 104,
-        "embedded_bytes": 16788
+        "xref": 1362,
+        "embedded_bytes": 6048
       },
       {
-        "name": "NAAAAA+Palatino-Roman",
-        "xref": 99,
-        "embedded_bytes": 5236
+        "name": "NAAAAA+Palatino-Bold",
+        "xref": 1407,
+        "embedded_bytes": 10860
       },
       {
-        "name": "OAAAAA+Palatino-Bold",
-        "xref": 144,
-        "embedded_bytes": 5424
+        "name": "OAAAAA+ArialHebrew",
+        "xref": 1432,
+        "embedded_bytes": 1876
       },
       {
-        "name": "PAAAAA+Palatino-Italic",
-        "xref": 134,
-        "embedded_bytes": 12312
+        "name": "PAAAAA+Palatino-Bold",
+        "xref": 1412,
+        "embedded_bytes": 6560
+      },
+      {
+        "name": "QAAAAA+Palatino-Italic",
+        "xref": 1397,
+        "embedded_bytes": 32804
       }
     ]
   },
@@ -211,7 +385,7 @@
     "keywords": "",
     "creator": "Writer",
     "producer": "LibreOffice 26.8.2.2 (AARCH64)",
-    "creationDate": "D:20261214114221+03'00'",
+    "creationDate": "D:20261214125310+03'00'",
     "modDate": "",
     "trapped": "",
     "encryption": null

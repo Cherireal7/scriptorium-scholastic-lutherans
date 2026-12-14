@@ -18,9 +18,9 @@ Thus three hundred and eighteen bishops assembled. Among them were many who had 
 
 And a little later:
 
-> ἔγνωμεν γὰρ ὅτι ὁ θεὸς αὐτὰ προέταξεν οὕτως καὶ οὐδὲν ἄτερ γραφῆς λέγομεν.
+> ἔγνωμεν γὰρ ὅτι ὁ θεὸς αὐτὰ προσέταξεν οὕτως καὶ οὐδὲν ἄτερ γραφῆς λέγομεν.
 >
-> “For we knew that God had thus ordained these things beforehand, and we say nothing without Scripture.”
+> “For we knew that God had thus ordained these things, and we say nothing without Scripture.”
 
 Faith rests upon the revealed Word. Synods repeat and profess the opinions delivered in it, and show, by comparing several testimonies, how the prophetic and apostolic sayings are to be understood; and they are assisted by those testimonies which true and certain records establish to have come down from the apostles.
 

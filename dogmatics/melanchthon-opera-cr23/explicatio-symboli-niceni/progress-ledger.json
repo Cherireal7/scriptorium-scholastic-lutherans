@@ -1,57 +1,91 @@
 {
-  "work": "Explicatio Symboli Niceni,1561",
-  "source": "CR XXIII347\u2013584",
+  "work": "Philip Melanchthon, Explanation of the Nicene Creed (1561)",
+  "status": "completed",
+  "source": "Corpus Reformatorum XXIII, Bindseil, Brunswick1855",
+  "body_columns": [
+    355,
+    584
+  ],
+  "all_230_body_columns_translated_and_compared": true,
   "preliminaries": {
-    "paired_columns": [
-      347,
-      348,
+    "dedication": [
       349,
-      350,
-      351,
-      352,
-      353,
       354
     ],
+    "editorial_bibliography": [
+      347,
+      348
+    ],
     "translated": true,
-    "translator_second_comparison": true,
-    "independent_comparison": false
+    "two_translator_image_readings": true,
+    "independent_full_comparison": true
   },
-  "body": [
-    {
-      "input": "01-a.md",
-      "assigned": [
-        355,
-        430
-      ],
-      "last_anchor_present": 402,
-      "words": 22910,
-      "status": "active; anchor presence alone does not certify column completion or second comparison",
-      "second_comparison_confirmed_through": 386
+  "body_audit": {
+    "A": [
+      355,
+      430
+    ],
+    "B": [
+      431,
+      506
+    ],
+    "C": [
+      507,
+      584
+    ],
+    "two_image_readings_every_column": true,
+    "original_source_pdf_pages": [
+      253,
+      367
+    ],
+    "column494_from_same_edition_alternate_scan": true,
+    "independent_full_image_body_sample": [
+      253,
+      254,
+      255,
+      256,
+      291,
+      292,
+      329,
+      330
+    ],
+    "independent_join_contexts": [
+      290,
+      328
+    ],
+    "scope": "Complete translator/agent source comparison; independent preliminary review and body sample, not an independent human whole-book certification."
+  },
+  "source_images": {
+    "primary_pages_including_preliminaries": 119,
+    "additional_restoration_image": 1,
+    "additional_alternate_title_image": 1
+  },
+  "words_including_notes": 114571,
+  "notes": 175,
+  "pdf_pages": 305,
+  "master_sha256": "940942fecd9a664abf79475ee6aaf7d80b88f1518c32629e0ae965a38e8c06d4",
+  "deliverables": {
+    "pdf": {
+      "repository_path": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-English.pdf",
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-Explanation-of-the-Nicene-Creed-1561-English.pdf",
+      "bytes": 1362343,
+      "sha256": "d3f7ca8cff0925255e7920a2862442a0652e628809bff23c6d628455de493679"
     },
-    {
-      "input": "02-b.md",
-      "assigned": [
-        431,
-        506
-      ],
-      "last_anchor_present": 478,
-      "words": 23679,
-      "status": "active; anchor presence alone does not certify column completion or second comparison",
-      "second_comparison_confirmed_through": 454
-    },
-    {
-      "input": "03-c.md",
-      "assigned": [
-        507,
-        584
-      ],
-      "last_anchor_present": 548,
-      "words": 20290,
-      "status": "active; anchor presence alone does not certify column completion or second comparison",
-      "second_comparison_confirmed_through": 530
+    "docx": {
+      "repository_path": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-English.docx",
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-Explanation-of-the-Nicene-Creed-1561-English.docx",
+      "bytes": 266033,
+      "sha256": "e32b9424b809b456a262803f7c261142f55592a6e39e68a50f5f9c253d5e2e89"
     }
-  ],
-  "assembly": "pending full translation; owned chunks are source of truth until master assembled",
-  "publication": "pending",
-  "typesetting_test": "19-page preliminary-only proof passed; not a body draft or release"
+  },
+  "external_citation_checks": "Selective consequential checks completed; unresolved precise sources, attributions and historical claims disclosed. No exhaustive bibliography claim.",
+  "next_action": "STOP at user request after delivery. No next book authorized for this run. Flacius remains untouched.",
+  "telegram_delivery": {
+    "destination": "Saved Messages",
+    "confirmed": true,
+    "displayed_time": "12:57 PM",
+    "displayed_size": "1.3 MB",
+    "verification": "New document visible with double-check sent status, Show in Finder, and no pending/progress indicator; exact local filename and SHA256 checked before one send.",
+    "receipt": "audit/telegram-delivery.md"
+  }
 }

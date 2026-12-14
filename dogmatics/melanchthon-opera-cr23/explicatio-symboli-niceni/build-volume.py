@@ -153,7 +153,7 @@ def make_docx(source,cfg,pages):
         if sid=='ContentsTitle':add(rp,'b');add(rp,'color',val='B71C1C');replace_child(pp,'spacing',before=600,after=360)
         if sid=='ContentsEntry':
             replace_child(pp,'jc',val='left');replace_child(pp,'ind',left=0,firstLine=0)
-            add(pp,'tabs').append(el('tab',val='right',leader='dot',pos=6854));replace_child(pp,'spacing',after=100)
+            add(pp,'tabs').append(el('tab',val='right',leader='dot',pos=6854));replace_child(pp,'spacing',after=60)
         if sid=='Copyright':replace_child(pp,'spacing',after=260,line=276,lineRule='auto')
     # Distinct front-page spacing without blank paragraph stacks.
     replace_child(groups[0][1][0].find('w:pPr',NS),'spacing',before=2600,after=300)
@@ -175,7 +175,8 @@ def make_docx(source,cfg,pages):
         sect=el('sectPr')
         if i>=4:
             head=el('hdr');hp=add(head,'p');add(add(hp,'pPr'),'jc',val='center')
-            r=text(hp,cfg.get('short_heads',{}).get(title,title),font='Palatino',size=18);add(r.find('w:rPr',NS),'smallCaps')
+            short_heads={k.replace('’', "'"):v for k,v in cfg.get('short_heads',{}).items()}
+            r=text(hp,short_heads.get(title.replace('’', "'"),title),font='Palatino',size=18);add(r.find('w:rPr',NS),'smallCaps')
             hid=part(f'explicatio-header-{i}.xml',head,'header')
             add(sect,'headerReference',type='default').set('{'+R+'}id',hid)
             add(sect,'headerReference',type='first').set('{'+R+'}id',emptyid)

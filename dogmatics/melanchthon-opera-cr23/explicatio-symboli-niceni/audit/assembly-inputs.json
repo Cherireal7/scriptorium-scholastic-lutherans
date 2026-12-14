@@ -1,0 +1,14 @@
+{
+  "stage": "assembled with two source-checked chunk joins; semantic audit and export records remain separate",
+  "inputs": {
+    "00-introduction.md": "fb812e69a8cb495c4ed39aba8d2843b744b2f2cfad30998680b5cfc0a111ba77",
+    "00-preface.md": "ef35bdd419799077cfc02494749580ca2149972401b30f3211ad60758c8d7f35",
+    "01-a.md": "21fb18e4f409b36c3e0e3024d4a9711864b8a71e9fcda1c2c9178b989f87057c",
+    "02-b.md": "f86b86779fb15f1d85cc49e945c94c04bd4b95c60457d551441a424f8f764d98",
+    "03-c.md": "25faba36fe7e773b5bc9f80b599087340520c12208d3448c3bd965ed89f542c4",
+    "99-bibliography.md": "396076a467d5b5e255002f0922b715cd72c662e4f414fd7824fa91c60a0b1110"
+  },
+  "body_columns": 230,
+  "notes": 175,
+  "words_including_notes": 114571
+}
