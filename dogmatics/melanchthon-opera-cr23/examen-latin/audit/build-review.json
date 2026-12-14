@@ -1,119 +1,248 @@
 {
-  "status": "review PDF; source and publication audit incomplete",
-  "master_sha256": "a03c3922d4562d516a6c4078a2b352eeb0d80440d0e14cacc9b002d406d94f76",
+  "status": "review PDF and editable DOCX; editorial audit ongoing",
+  "master_sha256": "5982c0f84410b963ec312c5e0471bdfa2722eb6d97252a0d64ee983a212a4e61",
   "pdf": "review/Melanchthon-Examination-of-Candidates-for-Ordination-Review.pdf",
-  "pages": 156,
+  "docx": "review/Melanchthon-Examination-of-Candidates-for-Ordination-Review.docx",
+  "pages": 142,
   "contents_entries": 26,
   "contents_pagination_converged": true,
   "master_unchanged": true,
+  "recto_openers_verified": true,
+  "front_matter_order": "half-title, blank, title, copyright, introduction, contents, body",
+  "arabic_page_one_physical_page": 5,
+  "trim_inches": [
+    6.14,
+    9.21
+  ],
   "layout_limitations": [
-    "Chrome does not consistently enforce recto openers; final print layout needs another pass.",
-    "Review PDF uses continuous physical pagination; final front-matter pagination remains pending."
+    "DOCX contents page numbers are generated for this build; rebuild after editing.",
+    "Running heads use section-specific shortened titles."
   ],
   "major_heading_pages": [
     {
       "title": "Translator’s Introduction",
-      "page": 7
+      "page": 5,
+      "printed_page": 1
     },
     {
       "title": "Examination of Candidates for Ordination",
-      "page": 10
+      "page": 9,
+      "printed_page": 5
     },
     {
       "title": "Of God",
-      "page": 12
+      "page": 11,
+      "printed_page": 7
     },
     {
       "title": "Of the Moral Law",
-      "page": 20
+      "page": 19,
+      "printed_page": 15
     },
     {
       "title": "Of Sin",
-      "page": 26
+      "page": 25,
+      "printed_page": 21
     },
     {
       "title": "Of Free Will",
-      "page": 30
+      "page": 29,
+      "printed_page": 25
     },
     {
       "title": "Of Justification",
-      "page": 33
+      "page": 33,
+      "printed_page": 29
     },
     {
       "title": "Of Good Works",
-      "page": 56
+      "page": 51,
+      "printed_page": 47
     },
     {
       "title": "Of the Sin of Blasphemy",
-      "page": 59
+      "page": 55,
+      "printed_page": 51
     },
     {
       "title": "Of the Church",
-      "page": 61
+      "page": 57,
+      "printed_page": 53
     },
     {
       "title": "Of Baptism",
-      "page": 66
+      "page": 61,
+      "printed_page": 57
     },
     {
       "title": "Errors of the Anabaptists",
-      "page": 70
+      "page": 65,
+      "printed_page": 61
     },
     {
       "title": "Of Repentance",
-      "page": 74
+      "page": 69,
+      "printed_page": 65
     },
     {
       "title": "Of Faith",
-      "page": 79
+      "page": 73,
+      "printed_page": 69
     },
     {
       "title": "I. Of Contrition",
-      "page": 84
+      "page": 77,
+      "printed_page": 73
     },
     {
       "title": "II. Of Confession",
-      "page": 85
+      "page": 79,
+      "printed_page": 75
     },
     {
       "title": "III. Of Satisfactions",
-      "page": 88
+      "page": 83,
+      "printed_page": 79
     },
     {
       "title": "Of the Lord’s Supper",
-      "page": 96
+      "page": 91,
+      "printed_page": 87
     },
     {
       "title": "Of Invocation, Prayer, and Thanksgiving",
-      "page": 104
+      "page": 97,
+      "printed_page": 93
     },
     {
       "title": "Why Is the Church Subject to the Cross?",
-      "page": 115
+      "page": 107,
+      "printed_page": 103
     },
     {
       "title": "Topics of Consolation",
-      "page": 120
+      "page": 111,
+      "printed_page": 107
     },
     {
       "title": "Of Christian Liberty",
-      "page": 125
+      "page": 115,
+      "printed_page": 111
     },
     {
       "title": "Of the Civil Magistrate",
-      "page": 130
+      "page": 119,
+      "printed_page": 115
     },
     {
       "title": "Appendix I. Philip Melanchthon’s Response concerning the Controversies of Stancarus",
-      "page": 136
+      "page": 123,
+      "printed_page": 119
     },
     {
       "title": "Appendix II. The Words of Ambrose on the First Epistle to Timothy",
-      "page": 153
+      "page": 137,
+      "printed_page": 133
     },
     {
       "title": "Endnotes",
-      "page": 154
+      "page": 139,
+      "printed_page": 135
     }
-  ]
+  ],
+  "validation": {
+    "normalized_alphabetic_characters_verified": 203675,
+    "pdf_body_and_endnotes_match_source": true,
+    "text_bounds_checked_pages": 142,
+    "out_of_bounds_text": [],
+    "margin_overflow": [],
+    "contents_link_targets_verified": true,
+    "missing_glyph_markers": [],
+    "internal_links": 123,
+    "external_links": 24,
+    "pdf_bookmarks": 140,
+    "docx_endnote_references": 48,
+    "docx_endnote_definitions": 48,
+    "blank_physical_pages": [
+      2,
+      8,
+      18,
+      24,
+      28,
+      32,
+      54,
+      78,
+      82,
+      90,
+      106,
+      138
+    ],
+    "printed_folios_verified": true,
+    "embedded_fonts_and_sizes": [
+      [
+        "IM_FELL_English_Roman",
+        22.0
+      ],
+      [
+        "IM_FELL_English_Roman",
+        24.0
+      ],
+      [
+        "Palatino-Bold",
+        11.0
+      ],
+      [
+        "Palatino-Bold",
+        14.0
+      ],
+      [
+        "Palatino-Bold",
+        26.0
+      ],
+      [
+        "Palatino-BoldItalic",
+        11.0
+      ],
+      [
+        "Palatino-Italic",
+        9.0
+      ],
+      [
+        "Palatino-Italic",
+        9.5
+      ],
+      [
+        "Palatino-Italic",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        6.4
+      ],
+      [
+        "Palatino-Roman",
+        7.2
+      ],
+      [
+        "Palatino-Roman",
+        9.0
+      ],
+      [
+        "Palatino-Roman",
+        10.0
+      ],
+      [
+        "Palatino-Roman",
+        10.5
+      ],
+      [
+        "Palatino-Roman",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        13.5
+      ]
+    ]
+  }
 }

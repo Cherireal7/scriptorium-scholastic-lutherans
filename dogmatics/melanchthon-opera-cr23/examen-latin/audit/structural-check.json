@@ -1,6 +1,7 @@
 {
-  "status": "complete first translation draft; final audit pending",
-  "word_count_including_notes": 43815,
+  "status": "complete translation; agent review completed; historical commentary and external scholarly review not certified",
+  "master_sha256": "5982c0f84410b963ec312c5e0471bdfa2722eb6d97252a0d64ee983a212a4e61",
+  "word_count_including_notes": 44246,
   "source_columns": [
     1,
     2,
@@ -107,6 +108,7 @@
   ],
   "all_columns_once_in_order": true,
   "undefined_notes": [],
+  "unreferenced_notes": [],
   "duplicate_note_definitions": [],
   "awaiting_placeholders": false,
   "section_count": 26,
@@ -215,5 +217,15 @@
     100,
     101,
     102
+  ],
+  "review_records": [
+    "image-check.md",
+    "greek-review.md",
+    "scripture-review.md",
+    "semantic-review-1-44.md",
+    "semantic-review-45-74.md",
+    "semantic-review-75-102.md",
+    "alternate-edition-collation.md",
+    "patristic-sources.md"
   ]
 }

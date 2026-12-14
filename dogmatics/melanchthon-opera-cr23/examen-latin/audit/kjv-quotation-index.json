@@ -1,6 +1,6 @@
 {
   "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
-  "master_sha256": "a03c3922d4562d516a6c4078a2b352eeb0d80440d0e14cacc9b002d406d94f76",
+  "master_sha256": "5982c0f84410b963ec312c5e0471bdfa2722eb6d97252a0d64ee983a212a4e61",
   "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
   "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
   "occurrence_count": 186,

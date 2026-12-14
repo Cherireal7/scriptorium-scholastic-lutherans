@@ -1,31 +1,32 @@
 # Latin Examen — continuation state
 
 ## Current result
-Complete first translation draft of the Latin Examen as printed in CR XXIII, cols.1–102, including both appendices and the editor’s omission notices. Master: `review/examen-latin.md`, approximately 43,500 words including introduction and notes. All 102 column markers occur once in order. The early Greek/OCR gaps have been filled from scans. No awaiting-translation placeholders or undefined notes remain.
+Complete English translation of CR XXIII, cols.1–102, including both appendices and the editor’s omission notices. Master: `review/examen-latin.md`, approximately 44,000 words including introduction and notes. All 102 column markers occur once in order. No missing note definitions or translation placeholders.
 
-The user requested large autonomous batches while asleep. The translation was carried through to the end rather than stopping at a page boundary. Do not ask for permission to continue the already authorized review work.
+The user authorized autonomous translation, full audit/review and formatting. No permission is needed to continue review within this volume.
 
-## Scope
-Separate English volume of the Latin Examen. Bindseil’s prolegomena CXI–CXXVIII are summarized in the Translator’s Introduction. German Examen remains deferred. Marriage and Definitions are omitted by the CR editor as duplicates of CR XXI; his omission notices are translated, not silently filled from another volume. Other works in CR XXIII have not been started in this volume.
+## Scope and source
+Separate English volume of the Latin Examen; German and other works remain deferred. Bindseil’s prolegomena CXI–CXXVIII are summarized, not fully translated. Marriage and Definitions are explicitly omitted by the CR editor as duplicates in CR XXI; the omission notices are translated.
 
-## Source
-`../sources-original/cr23.pdf` is now complete: 30,265,291 bytes, 465 pages, validated with pdfinfo. OCR: `../sources-original/cr23.txt`. Full IIIF scans 87–119 plus earlier scans remain in `../sources-original/iiif/`. Local readable PDF renders are in `../sources-original/pdf-pages/`. Do not use the early absolute-coordinate crops of 120ff; use `N-read.png` or `N-full.png`. PDF one-based page N = IIIF N = BookReader n(N-1); body starts N76; first column = 2*(N-76)+1. Prolegomena N67–75.
+Base source: `../sources-original/cr23.pdf`, 30,265,291 bytes, 465 pages. OCR: cr23.txt. PDF one-based page N = IIIF N = BookReader n(N−1); body begins N76, first column 2*(N−76)+1. Readable images are in iiif/ and pdf-pages/. Do not use early absolute-coordinate crops of120ff. Prolegomena N67–75; publisher notice N21.
 
-## Completed checks
-- Source pages displayed/read for all text; opening cols.1–14 repaired against complete local scans.
-- Consecutive columns, footnote references/definitions, no translation placeholders: `audit/structural-check.json`.
-- Reproducible local KJV wording index: audit/check-kjv.py produces audit/kjv-quotation-index.json. All 186 explicit italic quotation occurrences have candidate wording matches; punctuation/case ignored, ellipses matched in order. This is NOT a complete Scripture/reference audit.
-- Second source reading completed for all cols.1–102. Corrected Isaiah 53:11 paraphrase at col.51, John 17:3 construction at col.82, and Shepherd paraphrase at col.94; preserved source deviations with notes.
-- Introduction summarizes the printed bibliography rather than claiming a fresh historical investigation.
+Alternate source: complete image-only Wittenberg 1570 Kórnik copy, `../sources-original/examen-1570-kornik.pdf`. Five targeted readings at cols.33,36,77,84,98 confirmed/corrected; see audit/alternate-edition-collation.md. This is a limited comparison, not full cross-edition collation.
 
-## Still required before a publication claim
-1. Second image-to-translation reading of all cols.1–102 is documented in audit/image-check.md. Translator self-checking is not an independent audit; independent review remains outstanding.
-2. Complete Greek letter/diacritic collation throughout. The col.10 poetic quotation is now identified as Pindar, Pythian 4.139–140; corrected ἐπίβδαν and its translation, retaining the CR variants (T13-verse).
-3. Five targeted doubtful/damaged passages (cols.33, 36, 77, 84, 98) now have inspected evidence from the Wittenberg 1570 printing. See audit/alternate-edition-collation.md. The prohibition sentence is corrected; David’s exile and the supplied negative are confirmed. This is not a complete cross-edition collation.
-5. Complete KJV/reference pass, including nonitalic paraphrases, combined quotations, Psalm numbering and printed errors. Local reference: shared/kjv.json.
-6. Patristic attribution checks have identified the two Vigilius passages (Contra Eutychetem IV.5 and V.15) and the Ambrosiaster commentary behind Appendix II and its shorter quotation. See audit/patristic-sources.md and notes T11/T15. Other attributions, historical names and Greek etymologies remain open; source claims must not be silently rewritten as modern facts.
-7. Publisher/apparatus notice verified on PDF page 21 (printed XIX–XX): critical notes omitted at the publisher’s command to accommodate more works. Introduction updated.
-8. A 156-page review PDF is built with front matter, contents, running heads, and endnotes. Rebuild with `python3 dogmatics/melanchthon-opera-cr23/examen-latin/build-review.py` from the repository root; this preserves the authoritative master. See audit/build-review.json. Visual spot checks covered title, contents, body, Greek verse and endnotes; body font verified as Palatino 11 pt. Final recto openers, front-matter pagination, comprehensive page review and DOCX remain pending. Do not label this review draft print-ready.
+## Review completed
+- Second source-image reading throughout cols.1–102: audit/image-check.md.
+- Additional semantic comparison throughout: audit/semantic-review-1-44.md, semantic-review-45-74.md, semantic-review-75-102.md. First/last ranges reviewed by separate agents; middle range by main translator. Corrections integrated, including grammatical subjects, exhortations, lexical distinctions and the Son as the person assuming humanity.
+- Retained Greek compared against scans, all 51 source pages inspected: audit/greek-review.md. Accent and case corrections integrated. This checks the CR text, not the ancient authors’ critical editions.
+- Scripture/reference review: audit/scripture-review.md. All 177 explicit bold chapter-reference occurrences, 186 marked quotation matches, and 101 grouped unmarked-allusion incipits reviewed; Judith 8 compared with Vulgate. Contextual candidates distinguished from mere wording matches. These counts overlap and are not unique-verse counts.
+- Reproducible checks: `python3 .../audit/check-structure.py` and `python3 .../audit/check-kjv.py`. Structural report includes master hash. KJV candidates are not themselves contextual certification.
+- Patristic/source notes identify Vigilius, Ambrosiaster, Athanasius, Irenaeus, Chrysostom and Augustine passages. Remaining attribution/historical research is explicitly inventoried in audit/patristic-sources.md and any followup report.
+
+## Formatting
+`python3 dogmatics/melanchthon-opera-cr23/examen-latin/build-review.py` from repo root now builds both editable DOCX and PDF via pandoc/LibreOffice, leaving master unchanged. Final checked output: 142 pages, with all-page visual inspection completed. Output stem: `review/Melanchthon-Examination-of-Candidates-for-Ordination-Review`. Consult audit/build-review.json for current page count, matching master hash and validations. The superseded 156-page Chrome prototype is not the current layout.
+
+House trim 6.14 × 9.21 in; Palatino 11 pt body; IM Fell English titles; mirrored margins; actual odd-page section openers; Arabic page 1 at introduction; contents follows introduction; native decimal endnotes. Automatic build checks cover source-text preservation, fonts, glyph markers, text bounds, folios, links and DOCX note definitions. Contents pagination is generated for the build; rebuild after editing DOCX/master. Section-specific running heads are used. See layout-review.md and visual-review.md for completed visual checks and limitations.
+
+## Remaining publication boundary
+This is a reviewed translation edition produced and checked by agents. It is not independently certified by a human Latin/Greek scholar or a historical editor. The remaining historical-attribution register must not be called resolved. Do not silently replace source claims with modern interpretations. Keep review-edition labeling until the appropriate final editorial decision.
 
 ## Workflow
-Use `shared/translation-pipeline.md`, `shared/formatting-standard.md`, `shared/editions.md`, `shared/terms.yaml`, and `TRANSLATOR-BRIEF.md`. Preserve the source’s theological distinctions. KJV when source agrees, source wording otherwise; printed references with explanatory notes. Required model credit, if used, names Astra. The separate memory `reference-scholastic-lutherans-workflow` was not located and has not been read. Detailed progress history is in `audit/image-check.md` and `audit/continuation-history.md`.
+Use shared/translation-pipeline.md, formatting-standard.md, editions.md, terms.yaml and TRANSLATOR-BRIEF.md. Faithful complete translation, early-modern theological register; KJV where Latin agrees and source wording otherwise. Printed references with explanatory notes. Necessary model credit names Astra. The separate memory reference-scholastic-lutherans-workflow was not located/read; the repository pipeline and volume brief are the working instructions. Detailed history in audit/continuation-history.md.

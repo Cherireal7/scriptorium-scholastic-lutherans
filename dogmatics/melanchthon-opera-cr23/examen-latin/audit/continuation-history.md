@@ -65,3 +65,9 @@ Visually checked title, contents, representative body, Greek verse and endnotes.
 ## Targeted 1570 comparison and Greek spot checks, 14 December 2026
 
 All five targeted passages resolved or confirmed by the inspected 1570 pages documented in alternate-edition-collation.md. CR remains the base text; all adopted changes are noted. Greek spot checks inspected CR PDF pages 77–81, 84, 95, 97–98, 102, and IIIF 105–110. Restored the printed accusative λειτουργίαν in the ship example at col.65. These checks do not certify a complete Greek diacritic collation.
+
+## Full-volume agent review and editable formatting, 14 December 2026
+
+Parallel Greek, Scripture/reference, semantic and formatting passes were completed or extended. Greek review inspected every source page and compared all retained spans. Semantic review covered cols.1–44,45–74,75–102 with scan confirmation of doubtful readings. Applied the grammatical/exhortative corrections at cols.16,18,44; pie/discipline/subject/bearing/evil-natures corrections at53,56,59,62,69; fate clarification75; and divine-person subject clarification97. Five Greek occurrence-level corrections applied. Added source-identification notes for Athanasius, Irenaeus, Chrysostom and Augustine; preserved differences between Melanchthon's quotations and the comparison works. All reviews remain agent work, not independent human scholarly certification.
+
+The formatter replaced the Chrome-only prototype with a reproducible DOCX/LibreOffice build, retaining the master as authoritative. See current build-review.json and layout-review.md for actual final page counts and checks. Unresolved external attribution/historical research remains explicitly inventoried in patristic-sources.md rather than silently declared complete.
