@@ -2,6 +2,14 @@
 
 This snapshot reconciles the programme list in README.md with newer per-work records and the separate Musculus continuation checkout. “No translation found” concerns this repository and these checkouts, not the history of English translations worldwide. Counts refer to work entries, not equal-sized volumes. The README’s queue is stale and should not be used to restart finished work.
 
+## Outstanding Musculus volume — omission corrected 14 December 2026
+
+**Andreas Musculus, Loci communes theologici, Volume II (Erfurt, Georg Baumann, 1563), remains untranslated.** Only Volume I is completed, as the 1,243-page English edition. The earlier list incorrectly omitted Volume II from outstanding work; completing Volume I did not complete the two-volume set.
+
+The second volume is catalogued as *Continens locos ad doctrinam operum pertinentes*, containing topics concerning the doctrine of works. Bibliographic references: [OCLC author/work catalogue](https://entities.oclc.org/worldcat/entity/E39PBJrrvb3pXTTfGjtXgDDKBP.html) and [PRDL record listing both 1563 volumes](https://www.prdl.org/recent_findings.php?limit=500&s=85500&sort=). The previously recorded [Google Books candidate](https://books.google.com/books?id=NNBBAAAAcAAJ) still requires direct title-page, contents and scan-completeness verification before translation. No Volume II translation or release was found in either repository checkout or the final translated-pdfs library on this check. The 1561 and 1573 *Precationes* are distinct prayer-book editions, not the two volumes of the *Loci*.
+
+This correction records pending work only. The user’s instruction to stop after the completed Melanchthon *Explicatio* remains in force; Volume II has not been started.
+
 ## Immediate queue: Melanchthon’s doctrinal works outside the Loci
 
 Source: *Corpus Reformatorum* XXIII, H. E. Bindseil, Brunswick, 1855, [the supplied scan](https://archive.org/details/corpusreformato03melagoog). The identifier’s “03” does not mean volume III. The source map is [CONTINUATION-PLAN.md](../dogmatics/melanchthon-opera-cr23/CONTINUATION-PLAN.md); CR numbers below are columns, not physical pages.
