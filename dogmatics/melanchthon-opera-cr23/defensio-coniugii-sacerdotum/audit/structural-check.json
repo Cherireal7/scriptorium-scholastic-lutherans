@@ -1,0 +1,46 @@
+{
+  "scope": "Structural integrity only; translation and source reviews are recorded separately.",
+  "master_sha256": "32c79f3bb12f64db1bfe428f393e7381c1915146ef07dde041492ee7c0f17ef2",
+  "words_including_introduction_and_notes": 9319,
+  "body_columns": [
+    673,
+    674,
+    675,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    682,
+    683,
+    684,
+    685,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692
+  ],
+  "body_columns_once_in_order": true,
+  "full_width_preface_page_pairs": [
+    "669–670",
+    "671–672"
+  ],
+  "preface_pairs_correct": true,
+  "distinct_note_definitions": 7,
+  "undefined_notes": [],
+  "unreferenced_notes": [],
+  "duplicate_notes": [],
+  "placeholder_found": false,
+  "headings": [
+    "Translator’s Introduction",
+    "The Complaint of Godly Souls unto God",
+    "Of the Marriage of Priests",
+    "Refutation",
+    "Translator’s Notes"
+  ],
+  "questions_and_subheads": 10
+}

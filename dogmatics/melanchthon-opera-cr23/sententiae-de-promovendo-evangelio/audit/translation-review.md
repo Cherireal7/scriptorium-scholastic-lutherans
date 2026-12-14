@@ -1,0 +1,11 @@
+# Translator’s source and Scripture review
+
+14 December 2026. Complete original preface and collection, CR XXIII755–760, translated by parent. First image reading: all four source pages452–455, with enlarged right-column crops453–455. After the complete2677-word draft was saved, all four full source images were reopened and compared with the English in a separate second reading. Bibliography452 was distinguished from the original material453–455.
+
+Every original paragraph and biblical heading is represented. The preface occupies the upper left755 then upper right756; the collection restarts below its full-width heading on lower left755 and lower right756. Normal column markers record first arrival in755/756; supplementary source-column comments identify the lower-page returns. Columns757–760 proceed normally. The publisher’s colophon is outside the authorial work and is explained in the introduction.
+
+All biblical extracts were compared against the local shared/kjv.json, with references identified in context; exact fragments use the agreed marked format, while differing Latin and paraphrases are translated directly. Significant wording differences, combined citations, numbering differences and printed errors are explained in30 notes. In particular: Deut6 misericors, Psalm8 praise/destroy, gates/princes inPsalm24, Psalm47 princes, Psalm119 printed for100, kings atPsalm102, fortes atIsa61, Psalm143 printed for148, WordofGod atCol3 and kingdomofheaven atMark10 remain faithful to the source. The second inspection confirmed PsalmCXVII beforeCXVIII, and the PsalmCXIX misreference.
+
+At756 the scan clearly prints Nam exaudit Deus eos ... nolunt, with no negative beforeexaudit. The apparently contradictory literal reading is retained and explicitly noted; no earlier witness has yet been collated, and no conjecture is silently adopted. Thessalonians is likewise retained despite the Philippians2:15 parallel. No Greek occurs in the original tract.
+
+No omitted paragraph, unresolved transcription placeholder or unmarked editorial emendation was found in the completed self-review. This is the translator’s self-review; a separate independent source/copy review and final build/visual checks remain required. Historical examples remain authorial claims, not newly authenticated events.

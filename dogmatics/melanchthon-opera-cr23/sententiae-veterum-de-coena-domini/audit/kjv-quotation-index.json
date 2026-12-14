@@ -1,0 +1,56 @@
+{
+  "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
+  "master_sha256": "078ea39c5510bef5275a09e8d292da77438f5a39ae746ee5aec074012b27aaa8",
+  "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
+  "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
+  "occurrence_count": 2,
+  "unmatched_count": 0,
+  "occurrences": [
+    {
+      "column": 749,
+      "line": 117,
+      "quotation": "This is my body,",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 26,
+          "first_verse": 26,
+          "last_verse": 26
+        },
+        {
+          "book_number": 41,
+          "chapter": 14,
+          "first_verse": 22,
+          "last_verse": 22
+        },
+        {
+          "book_number": 42,
+          "chapter": 22,
+          "first_verse": 19,
+          "last_verse": 19
+        },
+        {
+          "book_number": 46,
+          "chapter": 11,
+          "first_verse": 24,
+          "last_verse": 24
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 752,
+      "line": 129,
+      "quotation": "If ye will not believe, surely ye shall not be established.",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 7,
+          "first_verse": 9,
+          "last_verse": 9
+        }
+      ],
+      "status": "wording_match"
+    }
+  ]
+}

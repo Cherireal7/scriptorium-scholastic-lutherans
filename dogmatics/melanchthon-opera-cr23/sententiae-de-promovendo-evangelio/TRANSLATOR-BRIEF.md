@@ -1,0 +1,11 @@
+# Translation brief — Scripture Testimonies on Furthering the Gospel
+
+CR XXIII, original preface and body755–760. Bibliography753–754 summarized. All original prefatory matter included.
+
+Follow shared/translation-pipeline.md, formatting-standard.md, terms.yaml and editions.md. Source images govern; OCR is a finding aid. Translate every paragraph, argument, original heading and quotation without abbreviation. Before drafting read all assigned images, then perform a separate full image comparison after completing the draft. Record actual pages inspected and corrections in audit/translation-review.md. A separate reviewer will compare the complete draft with all source images.
+
+Use the same early-modern theological English as Examen/Catechesis: holy Spirit in prose, Holy Ghost in exact KJV quotations; communication of attributes, remission, justification, Law, Gospel, essence, person. Preserve source theology and printed biblical references; add notes for meaningful errors or discrepancies. KJV when Latin agrees in sense; otherwise translate the Latin. Use *“…”* only for verified exact KJV fragments; do not force paraphrases into KJV or mark patristic prose in this special format. Greek must be read from images letter by letter and retained with translation. Disclose conjectures and uncertain exact historical attributions; do not invent locators or silent corrections.
+
+Use ## for main original sections and ### for subordinate headings, do not invent numbering. Place <!-- col.N --> markers for all 755–760 body columns once in order, at actual boundaries. For original full-width preliminaries use <!-- cols.N–N --> pairs where applicable; do not split continuous prose artificially. Unique notes prefixed by the work slug abbreviation. One final master at review/sententiae-de-promovendo-evangelio.md; translator staging in work/translation.md. Start staging with ## Translator’s Introduction (source edition and limits), followed by original material. Leave finished book front matter to parent builder. Include an edition-specific scope paragraph and faithful principles, not workflow chatter. Credit Astra if needed, never other model names.
+
+All editing stays in this work’s folder. Shared source PDF and reference files are read-only. Do not touch other works, shared queue/status files, or git state. No external publication or messages.

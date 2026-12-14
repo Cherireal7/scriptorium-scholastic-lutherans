@@ -1,0 +1,86 @@
+{
+  "scope": "Ten explicitly marked KJV fragments, checked against specified local KJV verses, with Latin context compared to source images. Unmarked authorial quotations/paraphrases are not asserted to be exact KJV.",
+  "staging_sha256": "2e0766cad8264bb819e34103589540cdca9b00066006d698e9bcd4d06fbe82c6",
+  "occurrences": [
+    {
+      "quote": "Thy word is a lamp unto my feet.",
+      "book_number": 19,
+      "chapter": 119,
+      "first_verse": 105,
+      "last_verse": 105,
+      "wording_match": true
+    },
+    {
+      "quote": "With desire I have desired to eat this passover with you,",
+      "book_number": 42,
+      "chapter": 22,
+      "first_verse": 15,
+      "last_verse": 15,
+      "wording_match": true
+    },
+    {
+      "quote": "This do in remembrance of me.",
+      "book_number": 42,
+      "chapter": 22,
+      "first_verse": 19,
+      "last_verse": 19,
+      "wording_match": true
+    },
+    {
+      "quote": "Drink ye all of it.",
+      "book_number": 40,
+      "chapter": 26,
+      "first_verse": 27,
+      "last_verse": 27,
+      "wording_match": true
+    },
+    {
+      "quote": "The kingdom of God cometh not with observation.",
+      "book_number": 42,
+      "chapter": 17,
+      "first_verse": 20,
+      "last_verse": 20,
+      "wording_match": true
+    },
+    {
+      "quote": "It is not possible that the blood of bulls and of goats should take away sins.",
+      "book_number": 58,
+      "chapter": 10,
+      "first_verse": 4,
+      "last_verse": 4,
+      "wording_match": true
+    },
+    {
+      "quote": "The true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him. God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+      "book_number": 43,
+      "chapter": 4,
+      "first_verse": 23,
+      "last_verse": 24,
+      "wording_match": true
+    },
+    {
+      "quote": "Sacrifice and offering thou didst not desire.",
+      "book_number": 19,
+      "chapter": 40,
+      "first_verse": 6,
+      "last_verse": 6,
+      "wording_match": true
+    },
+    {
+      "quote": "The just shall live by his faith.",
+      "book_number": 35,
+      "chapter": 2,
+      "first_verse": 4,
+      "last_verse": 4,
+      "wording_match": true
+    },
+    {
+      "quote": "Behold the Lamb of God, which taketh away the sin of the world.",
+      "book_number": 43,
+      "chapter": 1,
+      "first_verse": 29,
+      "last_verse": 29,
+      "wording_match": true
+    }
+  ]
+}

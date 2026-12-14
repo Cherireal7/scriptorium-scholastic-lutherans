@@ -1,0 +1,60 @@
+{
+  "title": "On Repentance",
+  "author": "Philip Melanchthon",
+  "release_date": "2026-12-14",
+  "status": "Complete translation of the specified CR text; source, independent editorial and PDF visual reviews passed",
+  "source": {
+    "path": "../sources-original/cr23.pdf",
+    "sha256": "fb1fb8ab8de8ae22207117c5b845766ab7d91e450eef50bb6c1ceb4f2a7990be",
+    "edition": "Corpus Reformatorum XXIII, edited by H. E. Bindseil, Brunswick, 1855",
+    "pdf_pages_one_based_inclusive": [
+      397,
+      408
+    ],
+    "authorial_columns_inclusive": [
+      647,
+      666
+    ],
+    "scope": "Complete authorial text in CR XXIII, columns 647–666. The editorial bibliography at 643–646 is summarized separately. CR omits the Flacius reply and appended declamation; the introduction explicitly identifies these omissions, so this edition does not claim to reproduce those omitted works."
+  },
+  "counts": {
+    "words_including_introduction_and_notes": 8674,
+    "pdf_pages": 31,
+    "distinct_notes": 9,
+    "explicit_kjv_occurrences": 13,
+    "unmatched_explicit_kjv_occurrences": 0
+  },
+  "assets": {
+    "master": {
+      "path": "review/de-poenitentia.md",
+      "sha256": "232c17f8f2b375110fabaa17dca40846d46a50b3a932b2130650264161c630e9",
+      "bytes": 52304
+    },
+    "pdf": {
+      "path": "review/Melanchthon-On-Repentance.pdf",
+      "sha256": "2aa2ea4ee3d5617d4ca848d773156485d61d137a88ce1eb2284e6f0246df11e3",
+      "bytes": 225546,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-On-Repentance.pdf"
+    },
+    "docx": {
+      "path": "review/Melanchthon-On-Repentance.docx",
+      "sha256": "8ab0eea0562f377a3ed657eb318def294b576160de71a265a7647d3d14a44620",
+      "bytes": 33960,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-On-Repentance.docx"
+    }
+  },
+  "reviews": {
+    "translator_source_review": "translation-review.md",
+    "independent_source_editorial_review": "independent-review.md",
+    "structural_check": "structural-check.json",
+    "explicit_kjv_screen": "kjv-quotation-index.json",
+    "build_checks": "build-review.json",
+    "all_page_pdf_visual_review": "visual-review.md"
+  },
+  "limits": [
+    "Review applies to the identified CR edition and the exact hashed files.",
+    "Patristic and historical claims have not all been externally authenticated; textual uncertainties are disclosed in the edition.",
+    "DOCX package/endnote checks passed; visual review was of the PDF. Rebuild and recheck pagination after edits."
+  ],
+  "library_copy_verified": true
+}

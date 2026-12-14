@@ -1,0 +1,156 @@
+{
+  "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
+  "master_sha256": "f8911e2fc09a6f90ea897b77e0e1935a70b3c05352030b940d0242b45691c444",
+  "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
+  "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
+  "occurrence_count": 10,
+  "unmatched_count": 0,
+  "occurrences": [
+    {
+      "column": 695,
+      "line": 19,
+      "quotation": "Thy word is a lamp unto my feet.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 119,
+          "first_verse": 105,
+          "last_verse": 105
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 696,
+      "line": 25,
+      "quotation": "With desire I have desired to eat this passover with you,",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 22,
+          "first_verse": 15,
+          "last_verse": 15
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 696,
+      "line": 25,
+      "quotation": "This do in remembrance of me.",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 22,
+          "first_verse": 19,
+          "last_verse": 19
+        },
+        {
+          "book_number": 46,
+          "chapter": 11,
+          "first_verse": 24,
+          "last_verse": 24
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 697,
+      "line": 33,
+      "quotation": "Drink ye all of it.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 26,
+          "first_verse": 27,
+          "last_verse": 27
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 700,
+      "line": 77,
+      "quotation": "The kingdom of God cometh not with observation.",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 17,
+          "first_verse": 20,
+          "last_verse": 20
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 708,
+      "line": 153,
+      "quotation": "It is not possible that the blood of bulls and of goats should take away sins.",
+      "candidate_references": [
+        {
+          "book_number": 58,
+          "chapter": 10,
+          "first_verse": 4,
+          "last_verse": 4
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 709,
+      "line": 159,
+      "quotation": "The true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him. God is a Spirit: and they that worship him must worship him in spirit and in truth.",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 4,
+          "first_verse": 23,
+          "last_verse": 24
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 709,
+      "line": 159,
+      "quotation": "Sacrifice and offering thou didst not desire.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 40,
+          "first_verse": 6,
+          "last_verse": 6
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 710,
+      "line": 167,
+      "quotation": "The just shall live by his faith.",
+      "candidate_references": [
+        {
+          "book_number": 35,
+          "chapter": 2,
+          "first_verse": 4,
+          "last_verse": 4
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 714,
+      "line": 209,
+      "quotation": "Behold the Lamb of God, which taketh away the sin of the world.",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 1,
+          "first_verse": 29,
+          "last_verse": 29
+        }
+      ],
+      "status": "wording_match"
+    }
+  ]
+}

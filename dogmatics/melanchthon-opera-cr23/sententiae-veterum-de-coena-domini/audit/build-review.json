@@ -1,0 +1,147 @@
+{
+  "status": "English edition PDF and editable DOCX; formatting checks completed",
+  "master_sha256": "078ea39c5510bef5275a09e8d292da77438f5a39ae746ee5aec074012b27aaa8",
+  "pdf": "review/Melanchthon-Ancient-Testimonies-on-the-Lords-Supper.pdf",
+  "docx": "review/Melanchthon-Ancient-Testimonies-on-the-Lords-Supper.docx",
+  "pages": 29,
+  "contents_entries": 3,
+  "contents_pagination_converged": true,
+  "master_unchanged": true,
+  "recto_openers_verified": true,
+  "front_matter_order": "half-title, blank, title, copyright, introduction, contents, original text, endnotes",
+  "arabic_page_one_physical_page": 5,
+  "trim_inches": [
+    6.14,
+    9.21
+  ],
+  "layout_limitations": [
+    "DOCX contents page numbers are generated for this build; rebuild after editing.",
+    "Running heads use section-specific shortened titles."
+  ],
+  "major_heading_pages": [
+    {
+      "title": "Translator’s Introduction",
+      "page": 5,
+      "printed_page": 1
+    },
+    {
+      "title": "Testimonies of Certain Ancient Writers concerning the Lord’s Supper",
+      "page": 9,
+      "printed_page": 5
+    },
+    {
+      "title": "Endnotes",
+      "page": 29,
+      "printed_page": 25
+    }
+  ],
+  "validation": {
+    "normalized_alphabetic_characters_verified": 40996,
+    "pdf_body_and_endnotes_match_source": true,
+    "text_bounds_checked_pages": 29,
+    "out_of_bounds_text": [],
+    "margin_overflow": [],
+    "contents_link_targets_verified": true,
+    "missing_glyph_markers": [],
+    "internal_links": 21,
+    "external_links": 0,
+    "pdf_bookmarks": 15,
+    "docx_endnote_references": 9,
+    "docx_endnote_definitions": 9,
+    "blank_physical_pages": [
+      2,
+      8,
+      28
+    ],
+    "printed_folios_verified": true,
+    "embedded_fonts_and_sizes": [
+      [
+        "IM_FELL_English_Roman",
+        22.0
+      ],
+      [
+        "IM_FELL_English_Roman",
+        24.0
+      ],
+      [
+        "Palatino-Bold",
+        11.0
+      ],
+      [
+        "Palatino-Bold",
+        14.0
+      ],
+      [
+        "Palatino-Bold",
+        26.0
+      ],
+      [
+        "Palatino-Italic",
+        9.0
+      ],
+      [
+        "Palatino-Italic",
+        9.5
+      ],
+      [
+        "Palatino-Italic",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        6.4
+      ],
+      [
+        "Palatino-Roman",
+        7.2
+      ],
+      [
+        "Palatino-Roman",
+        9.0
+      ],
+      [
+        "Palatino-Roman",
+        10.0
+      ],
+      [
+        "Palatino-Roman",
+        10.5
+      ],
+      [
+        "Palatino-Roman",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        13.5
+      ]
+    ]
+  },
+  "document_metadata": {
+    "format": "PDF 1.7",
+    "title": "Testimonies of Ancient Writers concerning the Lord’s Supper",
+    "author": "Philip Melanchthon",
+    "subject": "English translation of Sententiae veterum aliquot scriptorum de Coena Domini, CR XXIII, columns 733–752",
+    "keywords": "",
+    "creator": "Writer",
+    "producer": "LibreOffice 26.8.2.2 (AARCH64)",
+    "creationDate": "D:20261214112554+03'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "pdf_page_labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "r"
+    },
+    {
+      "startpage": 4,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    }
+  ]
+}

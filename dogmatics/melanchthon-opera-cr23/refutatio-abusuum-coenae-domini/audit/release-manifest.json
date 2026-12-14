@@ -1,0 +1,60 @@
+{
+  "title": "A Refutation of Abuses of the Lord’s Supper",
+  "author": "Philip Melanchthon",
+  "release_date": "2026-12-14",
+  "status": "Complete translation of the specified CR text; source, independent editorial and PDF visual reviews passed",
+  "source": {
+    "path": "../sources-original/cr23.pdf",
+    "sha256": "fb1fb8ab8de8ae22207117c5b845766ab7d91e450eef50bb6c1ceb4f2a7990be",
+    "edition": "Corpus Reformatorum XXIII, edited by H. E. Bindseil, Brunswick, 1855",
+    "pdf_pages_one_based_inclusive": [
+      422,
+      438
+    ],
+    "authorial_columns_inclusive": [
+      695,
+      720
+    ],
+    "scope": "Complete authorial treatise at columns 695–720. Editorial bibliography at 693–694 and all five subsequent editorial notices at 721–726 are summarized and distinguished from the treatise."
+  },
+  "counts": {
+    "words_including_introduction_and_notes": 12244,
+    "pdf_pages": 39,
+    "distinct_notes": 8,
+    "explicit_kjv_occurrences": 10,
+    "unmatched_explicit_kjv_occurrences": 0
+  },
+  "assets": {
+    "master": {
+      "path": "review/refutatio-abusuum-coenae-domini.md",
+      "sha256": "f8911e2fc09a6f90ea897b77e0e1935a70b3c05352030b940d0242b45691c444",
+      "bytes": 73317
+    },
+    "pdf": {
+      "path": "review/Melanchthon-A-Refutation-of-Abuses-of-the-Lords-Supper.pdf",
+      "sha256": "2ec3f6310f57c7dfa4e25fb9eacb41b0b58f87bc4e4032639e02f4f7a9b5ae94",
+      "bytes": 292425,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-A-Refutation-of-Abuses-of-the-Lords-Supper.pdf"
+    },
+    "docx": {
+      "path": "review/Melanchthon-A-Refutation-of-Abuses-of-the-Lords-Supper.docx",
+      "sha256": "8fce16b7713cede2457eb48e538acb37e7c48127ac8d75ef482110435693d71a",
+      "bytes": 41394,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-A-Refutation-of-Abuses-of-the-Lords-Supper.docx"
+    }
+  },
+  "reviews": {
+    "translator_source_review": "translation-review.md",
+    "independent_source_editorial_review": "independent-review.md",
+    "structural_check": "structural-check.json",
+    "explicit_kjv_screen": "kjv-quotation-index.json",
+    "build_checks": "build-review.json",
+    "all_page_pdf_visual_review": "visual-review.md"
+  },
+  "limits": [
+    "Review applies to the identified CR edition and the exact hashed files.",
+    "Patristic and historical claims have not all been externally authenticated; textual uncertainties are disclosed in the edition.",
+    "DOCX package/endnote checks passed; visual review was of the PDF. Rebuild and recheck pagination after edits."
+  ],
+  "library_copy_verified": true
+}

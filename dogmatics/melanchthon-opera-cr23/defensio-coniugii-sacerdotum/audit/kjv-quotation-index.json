@@ -1,0 +1,268 @@
+{
+  "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
+  "master_sha256": "32c79f3bb12f64db1bfe428f393e7381c1915146ef07dde041492ee7c0f17ef2",
+  "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
+  "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
+  "occurrence_count": 18,
+  "unmatched_count": 0,
+  "occurrences": [
+    {
+      "column": 676,
+      "line": 63,
+      "quotation": "To avoid fornication, let every man have his own wife.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 7,
+          "first_verse": 2,
+          "last_verse": 2
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 676,
+      "line": 63,
+      "quotation": "All men cannot receive this saying.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 19,
+          "first_verse": 11,
+          "last_verse": 11
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 676,
+      "line": 63,
+      "quotation": "Male and female created he them.",
+      "candidate_references": [
+        {
+          "book_number": 1,
+          "chapter": 1,
+          "first_verse": 27,
+          "last_verse": 27
+        },
+        {
+          "book_number": 1,
+          "chapter": 5,
+          "first_verse": 2,
+          "last_verse": 2
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 677,
+      "line": 63,
+      "quotation": "To avoid fornication, let every man have his own wife.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 7,
+          "first_verse": 2,
+          "last_verse": 2
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 677,
+      "line": 63,
+      "quotation": "It is better to marry than to burn.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 7,
+          "first_verse": 9,
+          "last_verse": 9
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 679,
+      "line": 71,
+      "quotation": "If ye live after the flesh, ye shall die.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 8,
+          "first_verse": 13,
+          "last_verse": 13
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 680,
+      "line": 77,
+      "quotation": "It is better to marry than to burn.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 7,
+          "first_verse": 9,
+          "last_verse": 9
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 682,
+      "line": 87,
+      "quotation": "They that are in the flesh cannot please God.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 8,
+          "first_verse": 8,
+          "last_verse": 8
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 683,
+      "line": 101,
+      "quotation": "Whoremongers and adulterers God will judge.",
+      "candidate_references": [
+        {
+          "book_number": 58,
+          "chapter": 13,
+          "first_verse": 4,
+          "last_verse": 4
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 684,
+      "line": 107,
+      "quotation": "Unto the pure all things are pure.",
+      "candidate_references": [
+        {
+          "book_number": 56,
+          "chapter": 1,
+          "first_verse": 15,
+          "last_verse": 15
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 684,
+      "line": 111,
+      "quotation": "Be ye clean, that bear the vessels of the Lord.",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 52,
+          "first_verse": 11,
+          "last_verse": 11
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 685,
+      "line": 111,
+      "quotation": "Be ye clean, that bear the vessels of the Lord,",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 52,
+          "first_verse": 11,
+          "last_verse": 11
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 685,
+      "line": 113,
+      "quotation": "Of such is the kingdom of heaven.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 19,
+          "first_verse": 14,
+          "last_verse": 14
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 688,
+      "line": 129,
+      "quotation": "If they cannot contain, let them marry.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 7,
+          "first_verse": 9,
+          "last_verse": 9
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 688,
+      "line": 129,
+      "quotation": "I will therefore that the younger women marry.",
+      "candidate_references": [
+        {
+          "book_number": 54,
+          "chapter": 5,
+          "first_verse": 14,
+          "last_verse": 14
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 689,
+      "line": 138,
+      "quotation": "If our heart condemn us not, then have we confidence toward God.",
+      "candidate_references": [
+        {
+          "book_number": 62,
+          "chapter": 3,
+          "first_verse": 21,
+          "last_verse": 21
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 689,
+      "line": 138,
+      "quotation": "God heareth not sinners.",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 9,
+          "first_verse": 31,
+          "last_verse": 31
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 690,
+      "line": 144,
+      "quotation": "Flee from idolatry,",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 10,
+          "first_verse": 14,
+          "last_verse": 14
+        }
+      ],
+      "status": "wording_match"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "status": "English edition PDF and editable DOCX; formatting checks completed",
+  "master_sha256": "232c17f8f2b375110fabaa17dca40846d46a50b3a932b2130650264161c630e9",
+  "pdf": "review/Melanchthon-On-Repentance.pdf",
+  "docx": "review/Melanchthon-On-Repentance.docx",
+  "pages": 31,
+  "contents_entries": 6,
+  "contents_pagination_converged": true,
+  "master_unchanged": true,
+  "recto_openers_verified": true,
+  "front_matter_order": "half-title, blank, title, copyright, introduction, contents, original text, endnotes",
+  "arabic_page_one_physical_page": 5,
+  "trim_inches": [
+    6.14,
+    9.21
+  ],
+  "layout_limitations": [
+    "DOCX contents page numbers are generated for this build; rebuild after editing.",
+    "Running heads use section-specific shortened titles."
+  ],
+  "major_heading_pages": [
+    {
+      "title": "Translator’s Introduction",
+      "page": 5,
+      "printed_page": 1
+    },
+    {
+      "title": "On Repentance",
+      "page": 9,
+      "printed_page": 5
+    },
+    {
+      "title": "Of Contrition",
+      "page": 11,
+      "printed_page": 7
+    },
+    {
+      "title": "Of Confession",
+      "page": 17,
+      "printed_page": 13
+    },
+    {
+      "title": "Of Satisfaction",
+      "page": 21,
+      "printed_page": 17
+    },
+    {
+      "title": "Endnotes",
+      "page": 31,
+      "printed_page": 27
+    }
+  ],
+  "validation": {
+    "normalized_alphabetic_characters_verified": 41137,
+    "pdf_body_and_endnotes_match_source": true,
+    "text_bounds_checked_pages": 31,
+    "out_of_bounds_text": [],
+    "margin_overflow": [],
+    "contents_link_targets_verified": true,
+    "missing_glyph_markers": [],
+    "internal_links": 24,
+    "external_links": 0,
+    "pdf_bookmarks": 6,
+    "docx_endnote_references": 9,
+    "docx_endnote_definitions": 9,
+    "blank_physical_pages": [
+      2,
+      8,
+      16,
+      30
+    ],
+    "printed_folios_verified": true,
+    "embedded_fonts_and_sizes": [
+      [
+        "IM_FELL_English_Roman",
+        22.0
+      ],
+      [
+        "IM_FELL_English_Roman",
+        24.0
+      ],
+      [
+        "Palatino-Bold",
+        11.0
+      ],
+      [
+        "Palatino-Bold",
+        26.0
+      ],
+      [
+        "Palatino-Italic",
+        9.5
+      ],
+      [
+        "Palatino-Italic",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        6.4
+      ],
+      [
+        "Palatino-Roman",
+        7.2
+      ],
+      [
+        "Palatino-Roman",
+        9.0
+      ],
+      [
+        "Palatino-Roman",
+        10.0
+      ],
+      [
+        "Palatino-Roman",
+        10.5
+      ],
+      [
+        "Palatino-Roman",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        13.5
+      ]
+    ]
+  },
+  "document_metadata": {
+    "format": "PDF 1.7",
+    "title": "On Repentance",
+    "author": "Philip Melanchthon",
+    "subject": "English translation of Doctrina de poenitentia, CR XXIII, columns 647–666",
+    "keywords": "",
+    "creator": "Writer",
+    "producer": "LibreOffice 26.8.2.2 (AARCH64)",
+    "creationDate": "D:20261214111549+03'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "pdf_page_labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "r"
+    },
+    {
+      "startpage": 4,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    }
+  ]
+}

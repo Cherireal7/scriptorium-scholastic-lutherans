@@ -1,0 +1,380 @@
+{
+  "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
+  "master_sha256": "28f1a8f4ece7bcc65f42379861fb9c969214093db15e4c57b74daa8fd3eac014",
+  "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
+  "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
+  "occurrence_count": 23,
+  "unmatched_count": 0,
+  "occurrences": [
+    {
+      "column": 756,
+      "line": 19,
+      "quotation": "My mouth shall speak the praise of the LORD,",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 145,
+          "first_verse": 21,
+          "last_verse": 21
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 756,
+      "line": 29,
+      "quotation": "I am the LORD thy God.",
+      "candidate_references": [
+        {
+          "book_number": 2,
+          "chapter": 20,
+          "first_verse": 2,
+          "last_verse": 2
+        },
+        {
+          "book_number": 5,
+          "chapter": 5,
+          "first_verse": 6,
+          "last_verse": 6
+        },
+        {
+          "book_number": 19,
+          "chapter": 81,
+          "first_verse": 10,
+          "last_verse": 10
+        },
+        {
+          "book_number": 23,
+          "chapter": 43,
+          "first_verse": 3,
+          "last_verse": 3
+        },
+        {
+          "book_number": 23,
+          "chapter": 48,
+          "first_verse": 17,
+          "last_verse": 17
+        },
+        {
+          "book_number": 23,
+          "chapter": 51,
+          "first_verse": 15,
+          "last_verse": 15
+        },
+        {
+          "book_number": 28,
+          "chapter": 13,
+          "first_verse": 4,
+          "last_verse": 4
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 756,
+      "line": 29,
+      "quotation": "Thou shalt have no other gods before me.",
+      "candidate_references": [
+        {
+          "book_number": 2,
+          "chapter": 20,
+          "first_verse": 3,
+          "last_verse": 3
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 756,
+      "line": 33,
+      "quotation": "Thou shalt not take the name of the LORD thy God in vain; for the LORD will not hold him guiltless that taketh his name in vain.",
+      "candidate_references": [
+        {
+          "book_number": 2,
+          "chapter": 20,
+          "first_verse": 7,
+          "last_verse": 7
+        },
+        {
+          "book_number": 5,
+          "chapter": 5,
+          "first_verse": 11,
+          "last_verse": 11
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 757,
+      "line": 51,
+      "quotation": "Be wise now therefore, O ye kings: be instructed, ye judges of the earth. Serve the LORD with fear, and rejoice with trembling,",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 2,
+          "first_verse": 10,
+          "last_verse": 11
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 757,
+      "line": 59,
+      "quotation": "I will declare thy name unto my brethren: in the midst of the congregation will I praise thee,",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 22,
+          "first_verse": 22,
+          "last_verse": 22
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 757,
+      "line": 67,
+      "quotation": "I will give thee thanks in the great congregation: I will praise thee among much people.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 35,
+          "first_verse": 18,
+          "last_verse": 18
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 758,
+      "line": 79,
+      "quotation": "O Lord, open thou my lips; and my mouth shall shew forth thy praise.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 51,
+          "first_verse": 15,
+          "last_verse": 15
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 758,
+      "line": 83,
+      "quotation": "How amiable are thy tabernacles, O LORD of hosts! My soul longeth, yea, even fainteth for the courts of the LORD,",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 84,
+          "first_verse": 1,
+          "last_verse": 2
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 758,
+      "line": 87,
+      "quotation": "Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him,",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 100,
+          "first_verse": 4,
+          "last_verse": 4
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 758,
+      "line": 95,
+      "quotation": "I believed, therefore have I spoken,",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 116,
+          "first_verse": 10,
+          "last_verse": 10
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 758,
+      "line": 95,
+      "quotation": "I will offer to thee the sacrifice of thanksgiving,",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 116,
+          "first_verse": 17,
+          "last_verse": 17
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 758,
+      "line": 99,
+      "quotation": "Open to me the gates of righteousness: I will go into them, and I will praise the LORD.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 118,
+          "first_verse": 19,
+          "last_verse": 19
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 758,
+      "line": 103,
+      "quotation": "Blessed are the undefiled in the way, who walk in the law of the LORD.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 119,
+          "first_verse": 1,
+          "last_verse": 1
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 759,
+      "line": 125,
+      "quotation": "They shall speak of the glory of thy kingdom, and talk of thy power.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 145,
+          "first_verse": 11,
+          "last_verse": 11
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 759,
+      "line": 127,
+      "quotation": "My mouth shall speak the praise of the LORD.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 145,
+          "first_verse": 21,
+          "last_verse": 21
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 759,
+      "line": 143,
+      "quotation": "My sheep hear my voice,",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 10,
+          "first_verse": 27,
+          "last_verse": 27
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 759,
+      "line": 151,
+      "quotation": "He that is not with me is against me: and he that gathereth not with me scattereth.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 12,
+          "first_verse": 30,
+          "last_verse": 30
+        },
+        {
+          "book_number": 42,
+          "chapter": 11,
+          "first_verse": 23,
+          "last_verse": 23
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 759,
+      "line": 155,
+      "quotation": "Blessed are they that hear the word of God, and keep it.",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 11,
+          "first_verse": 28,
+          "last_verse": 28
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 760,
+      "line": 161,
+      "quotation": "With the heart man believeth unto righteousness; and with the mouth confession is made unto salvation.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 10,
+          "first_verse": 10,
+          "last_verse": 10
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 760,
+      "line": 165,
+      "quotation": "Whoso shall receive one such little child in my name receiveth me.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 18,
+          "first_verse": 5,
+          "last_verse": 5
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 760,
+      "line": 167,
+      "quotation": "But whoso shall offend one of these little ones which believe in me, it were better for him that a millstone were hanged about his neck, and that he were drowned in the depth of the sea.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 18,
+          "first_verse": 6,
+          "last_verse": 6
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 760,
+      "line": 179,
+      "quotation": "By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name.",
+      "candidate_references": [
+        {
+          "book_number": 58,
+          "chapter": 13,
+          "first_verse": 15,
+          "last_verse": 15
+        }
+      ],
+      "status": "wording_match"
+    }
+  ]
+}

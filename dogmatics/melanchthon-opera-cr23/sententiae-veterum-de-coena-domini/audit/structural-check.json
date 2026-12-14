@@ -1,0 +1,41 @@
+{
+  "scope": "Structural integrity only; translation and source reviews are recorded separately.",
+  "master_sha256": "078ea39c5510bef5275a09e8d292da77438f5a39ae746ee5aec074012b27aaa8",
+  "words_including_introduction_and_notes": 9114,
+  "body_columns": [
+    733,
+    734,
+    735,
+    736,
+    737,
+    738,
+    739,
+    740,
+    741,
+    742,
+    743,
+    744,
+    745,
+    746,
+    747,
+    748,
+    749,
+    750,
+    751,
+    752
+  ],
+  "body_columns_once_in_order": true,
+  "full_width_preface_page_pairs": [],
+  "preface_pairs_correct": true,
+  "distinct_note_definitions": 9,
+  "undefined_notes": [],
+  "unreferenced_notes": [],
+  "duplicate_notes": [],
+  "placeholder_found": false,
+  "headings": [
+    "Translator’s Introduction",
+    "Testimonies of Certain Ancient Writers concerning the Lord’s Supper",
+    "Translator’s Notes"
+  ],
+  "questions_and_subheads": 12
+}

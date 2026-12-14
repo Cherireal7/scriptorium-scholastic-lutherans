@@ -1,0 +1,154 @@
+{
+  "status": "English edition PDF and editable DOCX; formatting checks completed",
+  "master_sha256": "32c79f3bb12f64db1bfe428f393e7381c1915146ef07dde041492ee7c0f17ef2",
+  "pdf": "review/Melanchthon-A-Defence-of-the-Marriage-of-Priests.pdf",
+  "docx": "review/Melanchthon-A-Defence-of-the-Marriage-of-Priests.docx",
+  "pages": 33,
+  "contents_entries": 5,
+  "contents_pagination_converged": true,
+  "master_unchanged": true,
+  "recto_openers_verified": true,
+  "front_matter_order": "half-title, blank, title, copyright, introduction, contents, original text, endnotes",
+  "arabic_page_one_physical_page": 5,
+  "trim_inches": [
+    6.14,
+    9.21
+  ],
+  "layout_limitations": [
+    "DOCX contents page numbers are generated for this build; rebuild after editing.",
+    "Running heads use section-specific shortened titles."
+  ],
+  "major_heading_pages": [
+    {
+      "title": "Translator’s Introduction",
+      "page": 5,
+      "printed_page": 1
+    },
+    {
+      "title": "The Complaint of Godly Souls unto God",
+      "page": 9,
+      "printed_page": 5
+    },
+    {
+      "title": "Of the Marriage of Priests",
+      "page": 11,
+      "printed_page": 7
+    },
+    {
+      "title": "Refutation",
+      "page": 19,
+      "printed_page": 15
+    },
+    {
+      "title": "Endnotes",
+      "page": 33,
+      "printed_page": 29
+    }
+  ],
+  "validation": {
+    "normalized_alphabetic_characters_verified": 44015,
+    "pdf_body_and_endnotes_match_source": true,
+    "text_bounds_checked_pages": 33,
+    "out_of_bounds_text": [],
+    "margin_overflow": [],
+    "contents_link_targets_verified": true,
+    "missing_glyph_markers": [],
+    "internal_links": 19,
+    "external_links": 0,
+    "pdf_bookmarks": 15,
+    "docx_endnote_references": 7,
+    "docx_endnote_definitions": 7,
+    "blank_physical_pages": [
+      2,
+      8,
+      10,
+      32
+    ],
+    "printed_folios_verified": true,
+    "embedded_fonts_and_sizes": [
+      [
+        "IM_FELL_English_Roman",
+        22.0
+      ],
+      [
+        "IM_FELL_English_Roman",
+        24.0
+      ],
+      [
+        "Palatino-Bold",
+        14.0
+      ],
+      [
+        "Palatino-Bold",
+        26.0
+      ],
+      [
+        "Palatino-Italic",
+        9.0
+      ],
+      [
+        "Palatino-Italic",
+        9.5
+      ],
+      [
+        "Palatino-Italic",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        6.4
+      ],
+      [
+        "Palatino-Roman",
+        7.2
+      ],
+      [
+        "Palatino-Roman",
+        9.0
+      ],
+      [
+        "Palatino-Roman",
+        10.0
+      ],
+      [
+        "Palatino-Roman",
+        10.5
+      ],
+      [
+        "Palatino-Roman",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        13.5
+      ]
+    ]
+  },
+  "document_metadata": {
+    "format": "PDF 1.7",
+    "title": "A Defence of the Marriage of Priests",
+    "author": "Philip Melanchthon",
+    "subject": "English translation of Defensio coniugii sacerdotum, CR XXIII, columns 669–692, including the original poem",
+    "keywords": "",
+    "creator": "Writer",
+    "producer": "LibreOffice 26.8.2.2 (AARCH64)",
+    "creationDate": "D:20261214111846+03'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "pdf_page_labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "r"
+    },
+    {
+      "startpage": 4,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    }
+  ]
+}

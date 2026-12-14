@@ -1,0 +1,28 @@
+{
+  "scope": "Structural integrity only; translation and source reviews are recorded separately.",
+  "master_sha256": "28f1a8f4ece7bcc65f42379861fb9c969214093db15e4c57b74daa8fd3eac014",
+  "words_including_introduction_and_notes": 2677,
+  "body_columns": [
+    755,
+    756,
+    757,
+    758,
+    759,
+    760
+  ],
+  "body_columns_once_in_order": true,
+  "full_width_preface_page_pairs": [],
+  "preface_pairs_correct": true,
+  "distinct_note_definitions": 30,
+  "undefined_notes": [],
+  "unreferenced_notes": [],
+  "duplicate_notes": [],
+  "placeholder_found": false,
+  "headings": [
+    "Translator’s Introduction",
+    "Preface",
+    "Testimonies on Furthering the Gospel",
+    "Translator’s Notes"
+  ],
+  "questions_and_subheads": 34
+}

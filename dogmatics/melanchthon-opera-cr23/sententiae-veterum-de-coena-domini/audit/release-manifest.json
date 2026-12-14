@@ -1,0 +1,60 @@
+{
+  "title": "Testimonies of Ancient Writers concerning the Lord’s Supper",
+  "author": "Philip Melanchthon",
+  "release_date": "2026-12-14",
+  "status": "Complete translation of the specified CR text; source, independent editorial and PDF visual reviews passed",
+  "source": {
+    "path": "../sources-original/cr23.pdf",
+    "sha256": "fb1fb8ab8de8ae22207117c5b845766ab7d91e450eef50bb6c1ceb4f2a7990be",
+    "edition": "Corpus Reformatorum XXIII, edited by H. E. Bindseil, Brunswick, 1855",
+    "pdf_pages_one_based_inclusive": [
+      439,
+      451
+    ],
+    "authorial_columns_inclusive": [
+      733,
+      752
+    ],
+    "scope": "Complete collection and conclusion printed at columns 733–752, with editorial bibliography at 727–732 summarized. The introduction identifies CR’s omission of the original Myconius dedication. Additions from later editions are not inserted."
+  },
+  "counts": {
+    "words_including_introduction_and_notes": 9114,
+    "pdf_pages": 29,
+    "distinct_notes": 9,
+    "explicit_kjv_occurrences": 2,
+    "unmatched_explicit_kjv_occurrences": 0
+  },
+  "assets": {
+    "master": {
+      "path": "review/sententiae-veterum-de-coena-domini.md",
+      "sha256": "078ea39c5510bef5275a09e8d292da77438f5a39ae746ee5aec074012b27aaa8",
+      "bytes": 52843
+    },
+    "pdf": {
+      "path": "review/Melanchthon-Ancient-Testimonies-on-the-Lords-Supper.pdf",
+      "sha256": "bdaab8d88b23fa0a902e07d32959978209a8433aa1f33f0d0cf9513307fff57e",
+      "bytes": 263198,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-Ancient-Testimonies-on-the-Lords-Supper.pdf"
+    },
+    "docx": {
+      "path": "review/Melanchthon-Ancient-Testimonies-on-the-Lords-Supper.docx",
+      "sha256": "83231574ca47569ff3cf09229c0eecfb0960e2a5f45c407ef9420ef4479178da",
+      "bytes": 34562,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-Ancient-Testimonies-on-the-Lords-Supper.docx"
+    }
+  },
+  "reviews": {
+    "translator_source_review": "translation-review.md",
+    "independent_source_editorial_review": "independent-review.md",
+    "structural_check": "structural-check.json",
+    "explicit_kjv_screen": "kjv-quotation-index.json",
+    "build_checks": "build-review.json",
+    "all_page_pdf_visual_review": "visual-review.md"
+  },
+  "limits": [
+    "Review applies to the identified CR edition and the exact hashed files.",
+    "Patristic and historical claims have not all been externally authenticated; textual uncertainties are disclosed in the edition.",
+    "DOCX package/endnote checks passed; visual review was of the PDF. Rebuild and recheck pagination after edits."
+  ],
+  "library_copy_verified": true
+}

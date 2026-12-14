@@ -1,0 +1,60 @@
+{
+  "title": "A Defence of the Marriage of Priests",
+  "author": "Philip Melanchthon",
+  "release_date": "2026-12-14",
+  "status": "Complete translation of the specified CR text; source, independent editorial and PDF visual reviews passed",
+  "source": {
+    "path": "../sources-original/cr23.pdf",
+    "sha256": "fb1fb8ab8de8ae22207117c5b845766ab7d91e450eef50bb6c1ceb4f2a7990be",
+    "edition": "Corpus Reformatorum XXIII, edited by H. E. Bindseil, Brunswick, 1855",
+    "pdf_pages_one_based_inclusive": [
+      409,
+      421
+    ],
+    "authorial_columns_inclusive": [
+      669,
+      692
+    ],
+    "scope": "Complete original twenty-line introductory poem at columns 669–672 and all prose at 673–692. Editorial bibliography at 667–670 is summarized separately from the poem and authorial text."
+  },
+  "counts": {
+    "words_including_introduction_and_notes": 9319,
+    "pdf_pages": 33,
+    "distinct_notes": 7,
+    "explicit_kjv_occurrences": 18,
+    "unmatched_explicit_kjv_occurrences": 0
+  },
+  "assets": {
+    "master": {
+      "path": "review/defensio-coniugii-sacerdotum.md",
+      "sha256": "32c79f3bb12f64db1bfe428f393e7381c1915146ef07dde041492ee7c0f17ef2",
+      "bytes": 55781
+    },
+    "pdf": {
+      "path": "review/Melanchthon-A-Defence-of-the-Marriage-of-Priests.pdf",
+      "sha256": "44a19251656949b675a43434e6de0c9d3dd96c228d4b9ccd7bd3156fce2926b1",
+      "bytes": 254744,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-A-Defence-of-the-Marriage-of-Priests.pdf"
+    },
+    "docx": {
+      "path": "review/Melanchthon-A-Defence-of-the-Marriage-of-Priests.docx",
+      "sha256": "72329fa80d5bf57e7008b72e098733e71ae16c80a7a42d6658f2a1db43c14753",
+      "bytes": 36181,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-A-Defence-of-the-Marriage-of-Priests.docx"
+    }
+  },
+  "reviews": {
+    "translator_source_review": "translation-review.md",
+    "independent_source_editorial_review": "independent-review.md",
+    "structural_check": "structural-check.json",
+    "explicit_kjv_screen": "kjv-quotation-index.json",
+    "build_checks": "build-review.json",
+    "all_page_pdf_visual_review": "visual-review.md"
+  },
+  "limits": [
+    "Review applies to the identified CR edition and the exact hashed files.",
+    "Patristic and historical claims have not all been externally authenticated; textual uncertainties are disclosed in the edition.",
+    "DOCX package/endnote checks passed; visual review was of the PDF. Rebuild and recheck pagination after edits."
+  ],
+  "library_copy_verified": true
+}

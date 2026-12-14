@@ -1,0 +1,210 @@
+{
+  "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
+  "master_sha256": "232c17f8f2b375110fabaa17dca40846d46a50b3a932b2130650264161c630e9",
+  "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
+  "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
+  "occurrence_count": 13,
+  "unmatched_count": 0,
+  "occurrences": [
+    {
+      "column": 649,
+      "line": 32,
+      "quotation": "ye shall lothe yourselves in your own sight.",
+      "candidate_references": [
+        {
+          "book_number": 26,
+          "chapter": 20,
+          "first_verse": 43,
+          "last_verse": 43
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 651,
+      "line": 48,
+      "quotation": "being justified by faith, we have peace with God.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 5,
+          "first_verse": 1,
+          "last_verse": 1
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 652,
+      "line": 58,
+      "quotation": "I have sinned against the LORD.",
+      "candidate_references": [
+        {
+          "book_number": 2,
+          "chapter": 10,
+          "first_verse": 16,
+          "last_verse": 16
+        },
+        {
+          "book_number": 6,
+          "chapter": 7,
+          "first_verse": 20,
+          "last_verse": 20
+        },
+        {
+          "book_number": 10,
+          "chapter": 12,
+          "first_verse": 13,
+          "last_verse": 13
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 652,
+      "line": 58,
+      "quotation": "thou hast cast all my sins behind thy back.",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 38,
+          "first_verse": 17,
+          "last_verse": 17
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 655,
+      "line": 95,
+      "quotation": "Who can understand his errors?",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 19,
+          "first_verse": 12,
+          "last_verse": 12
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 656,
+      "line": 103,
+      "quotation": "Whose soever sins ye remit, they are remitted unto them,",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 20,
+          "first_verse": 23,
+          "last_verse": 23
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 659,
+      "line": 135,
+      "quotation": "the wrath of God abideth on him,",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 3,
+          "first_verse": 36,
+          "last_verse": 36
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 659,
+      "line": 137,
+      "quotation": "The sting of death is sin; and the strength of sin is the law.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 15,
+          "first_verse": 56,
+          "last_verse": 56
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 660,
+      "line": 156,
+      "quotation": "I will bear the indignation of the LORD, because I have sinned against him.",
+      "candidate_references": [
+        {
+          "book_number": 33,
+          "chapter": 7,
+          "first_verse": 9,
+          "last_verse": 9
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 663,
+      "line": 200,
+      "quotation": "except ye repent, ye shall all likewise perish.",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 13,
+          "first_verse": 3,
+          "last_verse": 3
+        },
+        {
+          "book_number": 42,
+          "chapter": 13,
+          "first_verse": 5,
+          "last_verse": 5
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 664,
+      "line": 211,
+      "quotation": "if we would judge ourselves, we should not be judged.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 11,
+          "first_verse": 31,
+          "last_verse": 31
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 664,
+      "line": 215,
+      "quotation": "the true worshippers shall worship the Father in spirit and in truth.",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 4,
+          "first_verse": 23,
+          "last_verse": 23
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 664,
+      "line": 219,
+      "quotation": "God heareth not sinners.",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 9,
+          "first_verse": 31,
+          "last_verse": 31
+        }
+      ],
+      "status": "wording_match"
+    }
+  ]
+}

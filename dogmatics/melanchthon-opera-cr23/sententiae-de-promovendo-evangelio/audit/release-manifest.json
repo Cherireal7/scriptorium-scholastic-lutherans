@@ -1,0 +1,60 @@
+{
+  "title": "Scripture Testimonies on Furthering the Gospel",
+  "author": "Philip Melanchthon",
+  "release_date": "2026-12-14",
+  "status": "Complete translation of the specified CR text; source, independent editorial and PDF visual reviews passed",
+  "source": {
+    "path": "../sources-original/cr23.pdf",
+    "sha256": "fb1fb8ab8de8ae22207117c5b845766ab7d91e450eef50bb6c1ceb4f2a7990be",
+    "edition": "Corpus Reformatorum XXIII, edited by H. E. Bindseil, Brunswick, 1855",
+    "pdf_pages_one_based_inclusive": [
+      452,
+      455
+    ],
+    "authorial_columns_inclusive": [
+      755,
+      760
+    ],
+    "scope": "Complete original preface, all thirty-four biblical headings and extracts, and the closing historical examples at columns 755–760. Editorial bibliography at 753–754 is summarized; the publisher’s colophon is outside the authorial text and is identified in the introduction."
+  },
+  "counts": {
+    "words_including_introduction_and_notes": 2677,
+    "pdf_pages": 18,
+    "distinct_notes": 30,
+    "explicit_kjv_occurrences": 23,
+    "unmatched_explicit_kjv_occurrences": 0
+  },
+  "assets": {
+    "master": {
+      "path": "review/sententiae-de-promovendo-evangelio.md",
+      "sha256": "28f1a8f4ece7bcc65f42379861fb9c969214093db15e4c57b74daa8fd3eac014",
+      "bytes": 16774
+    },
+    "pdf": {
+      "path": "review/Melanchthon-Scripture-Testimonies-on-Furthering-the-Gospel.pdf",
+      "sha256": "4753081fbf9765036ef3135c4607a86b99b8a389bf3279c92d895292ebe1893a",
+      "bytes": 208666,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-Scripture-Testimonies-on-Furthering-the-Gospel.pdf"
+    },
+    "docx": {
+      "path": "review/Melanchthon-Scripture-Testimonies-on-Furthering-the-Gospel.docx",
+      "sha256": "82ce845cb338dca253e7c28a412e001a74cf094a8fd7a915cefe8d693a70c44c",
+      "bytes": 23122,
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Melanchthon-Scripture-Testimonies-on-Furthering-the-Gospel.docx"
+    }
+  },
+  "reviews": {
+    "translator_source_review": "translation-review.md",
+    "independent_source_editorial_review": "independent-review.md",
+    "structural_check": "structural-check.json",
+    "explicit_kjv_screen": "kjv-quotation-index.json",
+    "build_checks": "build-review.json",
+    "all_page_pdf_visual_review": "visual-review.md"
+  },
+  "limits": [
+    "Review applies to the identified CR edition and the exact hashed files.",
+    "Patristic and historical claims have not all been externally authenticated; textual uncertainties are disclosed in the edition.",
+    "DOCX package/endnote checks passed; visual review was of the PDF. Rebuild and recheck pagination after edits."
+  ],
+  "library_copy_verified": true
+}
