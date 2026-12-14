@@ -1,6 +1,8 @@
 # Handoff — Melanchthon, doctrinal writings (Corpus Reformatorum vol. XXIII)
 
-Written 2026-12-12 for the Codex/Astra session. **Updated status:** the source PDF and OCR are acquired, and a complete first English draft of the Latin Examen (CR XXIII, cols.1–102, including appendices) is saved in `examen-latin/review/examen-latin.md`. See `examen-latin/HANDOFF.md` for the current review queue. The scope discussion below is the original project plan; subsequent decisions selected a separate Latin Examen volume, a summary of its prolegomena, and deferred the German text.
+Written 2026-12-12; current state updated 14 December 2026. The Latin Examen is complete, editorially reviewed and exported as a 143-page PDF plus editable DOCX; see examen-latin/HANDOFF.md. The user has now authorized continuing the other Melanchthon works. Catechesis puerilis is now also completely translated with its original prefaces, source-reviewed and formatted as a 106-page separate volume. See catechesis-puerilis/HANDOFF.md for its reviewed master and exports. Work IV (Enarratio Symboli Niceni) is owned by a separate active session; consult enarratio-symboli-niceni/HANDOFF.md and do not duplicate it.
+
+The verified current source map and work sequence are in CONTINUATION-PLAN.md. They supersede the provisional table below, including corrections to VI, IX, X and the final endpoint760 (not790). The German Examen remains deferred. Use the same separate-volume and summarized-editorial-prolegomena approach unless the user steers otherwise. Finished files also belong in /Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics; its work/melanchthon-opera-cr23 opens the live project. Open the output folder upon completion.
 
 ## The source
 

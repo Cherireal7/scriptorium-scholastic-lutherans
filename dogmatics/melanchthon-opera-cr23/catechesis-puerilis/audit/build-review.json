@@ -1,0 +1,217 @@
+{
+  "status": "English edition PDF and editable DOCX; formatting checks completed",
+  "master_sha256": "d817601a60bbc797d401d6c8dca90c91bbed2613258aab50efdc511b3693fd0b",
+  "pdf": "review/Melanchthon-A-Catechism-for-the-Young.pdf",
+  "docx": "review/Melanchthon-A-Catechism-for-the-Young.docx",
+  "pages": 106,
+  "contents_entries": 15,
+  "contents_pagination_converged": true,
+  "master_unchanged": true,
+  "recto_openers_verified": true,
+  "front_matter_order": "half-title, blank, title, copyright, introduction, contents, original prefaces, catechism",
+  "arabic_page_one_physical_page": 5,
+  "trim_inches": [
+    6.14,
+    9.21
+  ],
+  "layout_limitations": [
+    "DOCX contents page numbers are generated for this build; rebuild after editing.",
+    "Running heads use section-specific shortened titles."
+  ],
+  "major_heading_pages": [
+    {
+      "title": "Translator’s Introduction",
+      "page": 5,
+      "printed_page": 1
+    },
+    {
+      "title": "Johann Brenz’s Preface",
+      "page": 9,
+      "printed_page": 5
+    },
+    {
+      "title": "Philip Melanchthon’s Preface",
+      "page": 13,
+      "printed_page": 9
+    },
+    {
+      "title": "A Catechism for the Young",
+      "page": 15,
+      "printed_page": 11
+    },
+    {
+      "title": "The Decalogue",
+      "page": 17,
+      "printed_page": 13
+    },
+    {
+      "title": "Of the Gospel",
+      "page": 83,
+      "printed_page": 79
+    },
+    {
+      "title": "Of Justification",
+      "page": 85,
+      "printed_page": 81
+    },
+    {
+      "title": "Of Good Works",
+      "page": 87,
+      "printed_page": 83
+    },
+    {
+      "title": "Of the Sacraments",
+      "page": 91,
+      "printed_page": 87
+    },
+    {
+      "title": "Of Repentance",
+      "page": 95,
+      "printed_page": 91
+    },
+    {
+      "title": "Of Absolution",
+      "page": 97,
+      "printed_page": 93
+    },
+    {
+      "title": "Of Confession",
+      "page": 99,
+      "printed_page": 95
+    },
+    {
+      "title": "Of Satisfaction",
+      "page": 101,
+      "printed_page": 97
+    },
+    {
+      "title": "Of the Lord’s Supper",
+      "page": 103,
+      "printed_page": 99
+    },
+    {
+      "title": "Endnotes",
+      "page": 105,
+      "printed_page": 101
+    }
+  ],
+  "validation": {
+    "normalized_alphabetic_characters_verified": 170149,
+    "pdf_body_and_endnotes_match_source": true,
+    "text_bounds_checked_pages": 106,
+    "out_of_bounds_text": [],
+    "margin_overflow": [],
+    "contents_link_targets_verified": true,
+    "missing_glyph_markers": [],
+    "internal_links": 73,
+    "external_links": 8,
+    "pdf_bookmarks": 97,
+    "docx_endnote_references": 29,
+    "docx_endnote_definitions": 29,
+    "blank_physical_pages": [
+      2,
+      8,
+      12,
+      14,
+      16,
+      82,
+      84,
+      98,
+      100
+    ],
+    "printed_folios_verified": true,
+    "embedded_fonts_and_sizes": [
+      [
+        "IM_FELL_English_Roman",
+        22.0
+      ],
+      [
+        "IM_FELL_English_Roman",
+        24.0
+      ],
+      [
+        "Palatino-Bold",
+        8.1
+      ],
+      [
+        "Palatino-Bold",
+        11.0
+      ],
+      [
+        "Palatino-Bold",
+        14.0
+      ],
+      [
+        "Palatino-Bold",
+        26.0
+      ],
+      [
+        "Palatino-Italic",
+        9.0
+      ],
+      [
+        "Palatino-Italic",
+        9.5
+      ],
+      [
+        "Palatino-Italic",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        6.4
+      ],
+      [
+        "Palatino-Roman",
+        7.2
+      ],
+      [
+        "Palatino-Roman",
+        9.0
+      ],
+      [
+        "Palatino-Roman",
+        10.0
+      ],
+      [
+        "Palatino-Roman",
+        10.5
+      ],
+      [
+        "Palatino-Roman",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        13.5
+      ]
+    ]
+  },
+  "document_metadata": {
+    "format": "PDF 1.7",
+    "title": "A Catechism for the Young",
+    "author": "Philip Melanchthon",
+    "subject": "English translation of Catechesis puerilis, CR XXIII, columns 117–192, with prefaces at 113–116",
+    "keywords": "",
+    "creator": "Writer",
+    "producer": "LibreOffice 26.8.2.2 (AARCH64)",
+    "creationDate": "D:20261214104111+03'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "pdf_page_labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "r"
+    },
+    {
+      "startpage": 4,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    }
+  ]
+}

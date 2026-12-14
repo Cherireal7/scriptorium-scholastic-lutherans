@@ -1,0 +1,5 @@
+review/build/
+review/*.pdf
+review/*.docx
+__pycache__/
+audit/__pycache__/

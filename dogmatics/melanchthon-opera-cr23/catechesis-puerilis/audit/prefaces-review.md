@@ -1,0 +1,11 @@
+# Prefaces and edition introduction — source review
+
+Source: local CR XXIII PDF. Brenz and Melanchthon’s complete original prefaces occur on full-width PDF pages 132–133, printed as column pairs113–114 and115–116. Translation begins at the numbered editorial heading introducing Brenz, not at the preceding bibliographical conclusion. It includes both salutations and farewells, and the full editorial heading introducing Melanchthon. Both source pages were read and the complete translation compared again with their images. The Plato quotation and its surrounding Greek were enlarged separately in 133-preface-greek.png.
+
+The two original prefaces are translated in full, without conflating their voices. Brenz’s praise and Melanchthon’s account of unauthorized initial publication and later revision are both retained. The source’s long paragraphs are divided for readability without dropping their clauses. The continuous full-width page break is represented by paired-column markers; no arbitrary split between the two printed column numbers is invented.
+
+Greek retained and checked: κατηχήσεως; κατὰ τὴν ἀναλογίαν τῆς πίστεως; ἐφόδιον (three occurrences); τὸν τῆς παιδείας ἐπιμελητὴν; the full παντὸς γὰρ δὴ φυτοῦ quotation through τὸ πρόσφορον; and ἀμφοτέραις χερσὶν. English explanations accompany these forms. This is a collation of CR’s Greek, not a collation of Plato’s manuscript tradition. No conjectural Plato book/section citation is supplied.
+
+The preceding bibliographical survey (PDF 127–132) was inspected for the edition introduction: undated early issue, Wittenberg 1527, Brenz 1540, revised printings and the Wittenberg 1558 source; German versions and Alesius’s adaptation; distinction from Brunfels and the1571 Wittenberg compilation. The survey is summarized, as in the preceding Examen project. Its edition-by-edition format/signature catalogue and quotations of other title pages are not represented as fully translated authorial text. The original prefaces remain complete.
+
+The introduction makes no claim of complete collation across early editions or of external scholarly certification. Source scope: catechism117–192 and original prefaces 113–116. Source difficulties in other tranches are recorded separately.

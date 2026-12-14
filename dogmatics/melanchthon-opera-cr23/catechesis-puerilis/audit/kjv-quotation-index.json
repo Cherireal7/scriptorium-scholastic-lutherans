@@ -1,0 +1,784 @@
+{
+  "scope": "Explicit italic curly-quoted passages only. Case/punctuation ignored; ellipses matched in order within up to four verses in one chapter. Candidate references are not adjudicated citations. Latin fidelity, printed references, paraphrases and unmarked quotations require manual review.",
+  "master_sha256": "d817601a60bbc797d401d6c8dca90c91bbed2613258aab50efdc511b3693fd0b",
+  "kjv_sha256": "07b1321a92fb1af3b26a8963ee70e667a3572d03e872a32f38c2f5d5f0beba1e",
+  "book_numbering": "Canonical Protestant order: Genesis=1 through Revelation=66",
+  "occurrence_count": 51,
+  "unmatched_count": 0,
+  "occurrences": [
+    {
+      "column": 118,
+      "line": 63,
+      "quotation": "Thou shalt love the LORD thy God with all thine heart.",
+      "candidate_references": [
+        {
+          "book_number": 5,
+          "chapter": 6,
+          "first_verse": 5,
+          "last_verse": 5
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 119,
+      "line": 67,
+      "quotation": "Thou shalt love the LORD thy God with all thine heart.",
+      "candidate_references": [
+        {
+          "book_number": 5,
+          "chapter": 6,
+          "first_verse": 5,
+          "last_verse": 5
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 121,
+      "line": 101,
+      "quotation": "Be ye angry, and sin not.",
+      "candidate_references": [
+        {
+          "book_number": 49,
+          "chapter": 4,
+          "first_verse": 26,
+          "last_verse": 26
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 122,
+      "line": 113,
+      "quotation": "Except your righteousness shall exceed,",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 5,
+          "first_verse": 20,
+          "last_verse": 20
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 122,
+      "line": 113,
+      "quotation": "If thou wilt enter into life, keep the commandments.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 19,
+          "first_verse": 17,
+          "last_verse": 17
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 122,
+      "line": 117,
+      "quotation": "The son shall not bear the iniquity of the father.",
+      "candidate_references": [
+        {
+          "book_number": 26,
+          "chapter": 18,
+          "first_verse": 20,
+          "last_verse": 20
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 123,
+      "line": 117,
+      "quotation": "The son shall not bear the iniquity of the father,",
+      "candidate_references": [
+        {
+          "book_number": 26,
+          "chapter": 18,
+          "first_verse": 20,
+          "last_verse": 20
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 123,
+      "line": 121,
+      "quotation": "Showing mercy unto thousands of them that love me.",
+      "candidate_references": [
+        {
+          "book_number": 2,
+          "chapter": 20,
+          "first_verse": 6,
+          "last_verse": 6
+        },
+        {
+          "book_number": 5,
+          "chapter": 5,
+          "first_verse": 10,
+          "last_verse": 10
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 123,
+      "line": 125,
+      "quotation": "Great is your reward in heaven.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 5,
+          "first_verse": 12,
+          "last_verse": 12
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 124,
+      "line": 133,
+      "quotation": "Them that honor me I will honor.",
+      "candidate_references": [
+        {
+          "book_number": 9,
+          "chapter": 2,
+          "first_verse": 30,
+          "last_verse": 30
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 125,
+      "line": 143,
+      "quotation": "Call upon me in the day of trouble: I will deliver thee, and thou shalt glorify me.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 50,
+          "first_verse": 15,
+          "last_verse": 15
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 125,
+      "line": 143,
+      "quotation": "Give, and it shall be given unto you,",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 6,
+          "first_verse": 38,
+          "last_verse": 38
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 125,
+      "line": 143,
+      "quotation": "Give, and it shall be given unto you,",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 6,
+          "first_verse": 38,
+          "last_verse": 38
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 125,
+      "line": 143,
+      "quotation": "Give, and it shall be given unto you,",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 6,
+          "first_verse": 38,
+          "last_verse": 38
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 129,
+      "line": 196,
+      "quotation": "But I say unto you, Swear not at all,",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 5,
+          "first_verse": 34,
+          "last_verse": 34
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 130,
+      "line": 205,
+      "quotation": "Them that honor me I will honor.",
+      "candidate_references": [
+        {
+          "book_number": 9,
+          "chapter": 2,
+          "first_verse": 30,
+          "last_verse": 30
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 135,
+      "line": 277,
+      "quotation": "Flee from idolatry.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 10,
+          "first_verse": 14,
+          "last_verse": 14
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 139,
+      "line": 299,
+      "quotation": "And the second is LIKE UNTO IT, Thou shalt love thy neighbour as thyself.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 22,
+          "first_verse": 39,
+          "last_verse": 39
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 167,
+      "line": 527,
+      "quotation": "Thou shalt not steal,",
+      "candidate_references": [
+        {
+          "book_number": 2,
+          "chapter": 20,
+          "first_verse": 15,
+          "last_verse": 15
+        },
+        {
+          "book_number": 40,
+          "chapter": 19,
+          "first_verse": 18,
+          "last_verse": 18
+        },
+        {
+          "book_number": 45,
+          "chapter": 13,
+          "first_verse": 9,
+          "last_verse": 9
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 167,
+      "line": 535,
+      "quotation": "Lend, hoping for nothing again.",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 6,
+          "first_verse": 35,
+          "last_verse": 35
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 167,
+      "line": 535,
+      "quotation": "He that putteth not out his money to usury.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 15,
+          "first_verse": 5,
+          "last_verse": 5
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 169,
+      "line": 551,
+      "quotation": "Let him that stole steal no more.",
+      "candidate_references": [
+        {
+          "book_number": 49,
+          "chapter": 4,
+          "first_verse": 28,
+          "last_verse": 28
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 170,
+      "line": 573,
+      "quotation": "Kings shall be thy nursing fathers, and their queens thy nursing mothers.",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 49,
+          "first_verse": 23,
+          "last_verse": 23
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 173,
+      "line": 585,
+      "quotation": "Judge not, that ye be not judged.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 7,
+          "first_verse": 1,
+          "last_verse": 1
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 173,
+      "line": 587,
+      "quotation": "Judge not,",
+      "candidate_references": [
+        {
+          "book_number": 14,
+          "chapter": 19,
+          "first_verse": 6,
+          "last_verse": 6
+        },
+        {
+          "book_number": 23,
+          "chapter": 1,
+          "first_verse": 23,
+          "last_verse": 23
+        },
+        {
+          "book_number": 24,
+          "chapter": 5,
+          "first_verse": 28,
+          "last_verse": 28
+        },
+        {
+          "book_number": 40,
+          "chapter": 7,
+          "first_verse": 1,
+          "last_verse": 1
+        },
+        {
+          "book_number": 42,
+          "chapter": 6,
+          "first_verse": 37,
+          "last_verse": 37
+        },
+        {
+          "book_number": 43,
+          "chapter": 7,
+          "first_verse": 24,
+          "last_verse": 24
+        },
+        {
+          "book_number": 46,
+          "chapter": 4,
+          "first_verse": 3,
+          "last_verse": 3
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 176,
+      "line": 617,
+      "quotation": "By the law is the knowledge of sin.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 3,
+          "first_verse": 20,
+          "last_verse": 20
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 176,
+      "line": 617,
+      "quotation": "The law worketh wrath.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 4,
+          "first_verse": 15,
+          "last_verse": 15
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 177,
+      "line": 621,
+      "quotation": "I am not come to destroy, but to fulfil.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 5,
+          "first_verse": 17,
+          "last_verse": 17
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 177,
+      "line": 621,
+      "quotation": "This is my commandment, That ye love one another.",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 15,
+          "first_verse": 12,
+          "last_verse": 12
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 177,
+      "line": 621,
+      "quotation": "This is his commandment, That we should believe on the name of his Son Jesus Christ, and love one another.",
+      "candidate_references": [
+        {
+          "book_number": 62,
+          "chapter": 3,
+          "first_verse": 23,
+          "last_verse": 23
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 177,
+      "line": 627,
+      "quotation": "If thou wilt enter into life, keep the commandments.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 19,
+          "first_verse": 17,
+          "last_verse": 17
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 179,
+      "line": 638,
+      "quotation": "That we might receive the promise of the Spirit through faith.",
+      "candidate_references": [
+        {
+          "book_number": 48,
+          "chapter": 3,
+          "first_verse": 14,
+          "last_verse": 14
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 180,
+      "line": 650,
+      "quotation": "Except your righteousness shall exceed,",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 5,
+          "first_verse": 20,
+          "last_verse": 20
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 180,
+      "line": 650,
+      "quotation": "If thou wilt enter into life, keep the commandments.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 19,
+          "first_verse": 17,
+          "last_verse": 17
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 180,
+      "line": 650,
+      "quotation": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof,",
+      "candidate_references": [
+        {
+          "book_number": 55,
+          "chapter": 3,
+          "first_verse": 16,
+          "last_verse": 16
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 180,
+      "line": 654,
+      "quotation": "In thy sight shall no man living be justified.",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 143,
+          "first_verse": 2,
+          "last_verse": 2
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 181,
+      "line": 658,
+      "quotation": "Give, and it shall be given unto you,",
+      "candidate_references": [
+        {
+          "book_number": 42,
+          "chapter": 6,
+          "first_verse": 38,
+          "last_verse": 38
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 182,
+      "line": 664,
+      "quotation": "If ye live after the flesh, ye shall die: but if ye through the Spirit do mortify the deeds of the body, ye shall live.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 8,
+          "first_verse": 13,
+          "last_verse": 13
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 182,
+      "line": 666,
+      "quotation": "O wretched man that I am!",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 7,
+          "first_verse": 24,
+          "last_verse": 24
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 184,
+      "line": 685,
+      "quotation": "Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 3,
+          "first_verse": 5,
+          "last_verse": 5
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 185,
+      "line": 703,
+      "quotation": "Whose soever sins ye remit, they are remitted unto them,",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 20,
+          "first_verse": 23,
+          "last_verse": 23
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 186,
+      "line": 723,
+      "quotation": "Cease to do evil.",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 1,
+          "first_verse": 16,
+          "last_verse": 16
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 187,
+      "line": 726,
+      "quotation": "To him give all the prophets witness, that through his name whosoever believeth in him shall receive remission of sins.",
+      "candidate_references": [
+        {
+          "book_number": 44,
+          "chapter": 10,
+          "first_verse": 43,
+          "last_verse": 43
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 187,
+      "line": 728,
+      "quotation": "That we might receive the promise of the Spirit through faith.",
+      "candidate_references": [
+        {
+          "book_number": 48,
+          "chapter": 3,
+          "first_verse": 14,
+          "last_verse": 14
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 187,
+      "line": 728,
+      "quotation": "if ye live after the flesh, ye shall die.",
+      "candidate_references": [
+        {
+          "book_number": 45,
+          "chapter": 8,
+          "first_verse": 13,
+          "last_verse": 13
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 188,
+      "line": 734,
+      "quotation": "Whose soever sins ye remit,",
+      "candidate_references": [
+        {
+          "book_number": 43,
+          "chapter": 20,
+          "first_verse": 23,
+          "last_verse": 23
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 188,
+      "line": 740,
+      "quotation": "Who can understand his errors?",
+      "candidate_references": [
+        {
+          "book_number": 19,
+          "chapter": 19,
+          "first_verse": 12,
+          "last_verse": 12
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 188,
+      "line": 740,
+      "quotation": "Confessing their sins.",
+      "candidate_references": [
+        {
+          "book_number": 40,
+          "chapter": 3,
+          "first_verse": 6,
+          "last_verse": 6
+        },
+        {
+          "book_number": 41,
+          "chapter": 1,
+          "first_verse": 5,
+          "last_verse": 5
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 189,
+      "line": 748,
+      "quotation": "Though your sins be as scarlet, they shall be as white as snow.",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 1,
+          "first_verse": 18,
+          "last_verse": 18
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 189,
+      "line": 748,
+      "quotation": "If ye be willing and obedient, ye shall eat the good of the land.",
+      "candidate_references": [
+        {
+          "book_number": 23,
+          "chapter": 1,
+          "first_verse": 19,
+          "last_verse": 19
+        }
+      ],
+      "status": "wording_match"
+    },
+    {
+      "column": 192,
+      "line": 762,
+      "quotation": "Flee from idolatry.",
+      "candidate_references": [
+        {
+          "book_number": 46,
+          "chapter": 10,
+          "first_verse": 14,
+          "last_verse": 14
+        }
+      ],
+      "status": "wording_match"
+    }
+  ]
+}
