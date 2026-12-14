@@ -6,19 +6,19 @@ This snapshot reconciles the programme list in README.md with newer per-work rec
 
 Source: *Corpus Reformatorum* XXIII, H. E. Bindseil, Brunswick, 1855, [the supplied scan](https://archive.org/details/corpusreformato03melagoog). The identifier’s “03” does not mean volume III. The source map is [CONTINUATION-PLAN.md](../dogmatics/melanchthon-opera-cr23/CONTINUATION-PLAN.md); CR numbers below are columns, not physical pages.
 
-The Latin *Examen ordinandorum* is finished as a 143-page English edition. Nine further Latin works were on the continuation list. Catechesis was completed by its existing owner while this session translated Enarratio. Five shorter works were subsequently claimed by that continuation session. The table records completion and ownership separately; assignment does not mean completion.
+The Latin *Examen ordinandorum* is finished as a 143-page English edition. Nine further Latin works were on the continuation list. Catechesis was completed by its existing owner while this session translated Enarratio. Five shorter works were subsequently completed by that continuation session in commit1cf7614, as confirmed by their release handoffs. The table records completion and ownership separately.
 
 | Work | Source columns | Status |
 |---|---:|---|
 | *Catechesis puerilis* — A Catechism for the Young | Prefaces 113–116; body 117–192 | Completed during this session by its existing owner: 106-page English PDF/DOCX, commit b6cb3e9. Do not restart. |
 | *Enarratio Symboli Niceni* — Exposition of the Nicene Creed (1550), begun by Caspar Cruciger and continued by Philip Melanchthon |197–346 | Completed in this continuation: full translation and source comparisons, verified 207-page English PDF/DOCX; see its [HANDOFF.md](../dogmatics/melanchthon-opera-cr23/enarratio-symboli-niceni/HANDOFF.md). |
-| *Explicatio Symboli Niceni* — Explanation of the Nicene Creed (1561) | Original dedication 349–354; body 355–584 | No translation found. A distinct, later work, not a duplicate of the preceding exposition. |
+| *Explicatio Symboli Niceni* — Explanation of the Nicene Creed (1561) | Original dedication 349–354; body 355–584 | Active in this continuation; see explicatio-symboli-niceni/HANDOFF.md. A distinct later work, not a duplicate of the finished 1550 exposition. |
 | *De Ecclesia et de autoritate verbi Dei* — On the Church and the Authority of God’s Word |595–642 | No translation found. |
-| *Doctrina de poenitentia* — On Repentance |647–666 | Active in the separate Examen/Catechesis continuation session; not yet reported complete. |
-| *Defensio coniugii sacerdotum* — Defense of Clerical Marriage | Original poem 669–672; body 673–692 | Active in the separate continuation session; original poem included in its assigned scope. |
-| *Refutatio abusuum Coenae Domini* — Refutation of Abuses of the Lord’s Supper |695–720 | Active in the separate continuation session; not yet reported complete. The editorial notices 721–726 are not five additional untranslated treatises. |
-| *Sententiae veterum aliquot scriptorum de Coena Domini* — Testimonies of Ancient Writers concerning the Lord’s Supper |733–752 | Active in the separate continuation session; not yet reported complete. Use the actual text pagination, not the erroneous contents numbers. |
-| *Sententiae ex sacris Scripturis collectae… promovere Evangelium* — Scripture Testimonies That Promoting the Gospel Is a Principal Worship of God |755–760 | Active in the separate continuation session; not yet reported complete. Includes its original preface. |
+| *Doctrina de poenitentia* — On Repentance |647–666 | Completed by the separate continuation session:31-page PDF/DOCX; see de-poenitentia/HANDOFF.md. |
+| *Defensio coniugii sacerdotum* — Defense of Clerical Marriage | Original poem 669–672; body 673–692 | Completed by the separate continuation session:33-page PDF/DOCX, including the original poem; see defensio-coniugii-sacerdotum/HANDOFF.md. |
+| *Refutatio abusuum Coenae Domini* — Refutation of Abuses of the Lord’s Supper |695–720 | Completed by the separate continuation session:39-page PDF/DOCX. The editorial notices 721–726 are not five additional untranslated treatises. |
+| *Sententiae veterum aliquot scriptorum de Coena Domini* — Testimonies of Ancient Writers concerning the Lord’s Supper |733–752 | Completed by the separate continuation session:29-page PDF/DOCX. Use the actual text pagination, not the erroneous contents numbers. |
+| *Sententiae ex sacris Scripturis collectae… promovere Evangelium* — Scripture Testimonies That Promoting the Gospel Is a Principal Worship of God |755–760 | Completed by the separate continuation session:18-page PDF/DOCX, including its original preface. |
 
 The German *Examen* remains deferred under the established project decision. The final numbered text ends at 760, not 790. Original authorial prefaces and verses belong to the translation; the nineteenth-century editorial bibliographies must be clearly distinguished. Enarratio’s original preface is referred to CR **VII**, 575–579 by the printed source; the earlier plan’s “VI” is an error.
 
@@ -45,7 +45,7 @@ These entries need source-edition and scope verification before translation begi
 
 | Work | Recorded progress and next step |
 |---|---|
-| Flacius, *Catalogus Testium Veritatis* | Partial; latest passage vl0311–vl0318, continuing Beno’s Hildebrand narrative. README’s approximately 58% is an older estimate, not newly measured. Notes also record compressed earlier passages requiring fidelity review. |
+| Flacius, *Catalogus Testium Veritatis* | **Excluded from this continuation by the user on 14 December 2026; leave untouched.** Partial; latest passage vl0311–vl0318, continuing Beno’s Hildebrand narrative. README’s approximately 58% is an older estimate, not newly measured. Notes also record compressed earlier passages requiring fidelity review. |
 | Veltheim, *Institutiones Metaphysicae* | Through chapter VII §3; next tranche T50. HANDOFF estimates 27.6% OCR-body coverage. The tranche count is not a reliable percentage of the whole text. |
 | Sehling, *Kirchenordnungen* | Band I pilot partly translated. The remainder and later volumes remain; see its INDEX.md for the subprogramme. |
 

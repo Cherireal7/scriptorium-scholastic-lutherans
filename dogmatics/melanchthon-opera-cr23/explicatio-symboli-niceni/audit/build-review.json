@@ -1,0 +1,233 @@
+{
+  "status": "PDF and editable DOCX export mechanically verified; consult semantic audit and release record for editorial status",
+  "master_sha256": "bd42fe2748477a461557eedd55b74a51c07852c04bca6747186ab755eef21f02",
+  "pdf": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-WORK-IN-PROGRESS.pdf",
+  "docx": "review/Melanchthon-Explanation-of-the-Nicene-Creed-1561-WORK-IN-PROGRESS.docx",
+  "pages": 19,
+  "contents_entries": 4,
+  "contents_pagination_converged": true,
+  "master_unchanged": true,
+  "recto_openers_verified": true,
+  "front_matter_order": "half-title, blank, title, copyright, introduction, contents, body",
+  "arabic_page_one_physical_page": 5,
+  "trim_inches": [
+    6.14,
+    9.21
+  ],
+  "layout_limitations": [
+    "DOCX contents page numbers are generated for this build; rebuild after editing.",
+    "Running heads use section-specific shortened titles."
+  ],
+  "major_heading_pages": [
+    {
+      "title": "Translator’s Introduction",
+      "page": 5,
+      "printed_page": 1
+    },
+    {
+      "title": "Johann Sturio’s Original Dedication",
+      "page": 9,
+      "printed_page": 5
+    },
+    {
+      "title": "Bindseil’s Bibliographical Introduction",
+      "page": 17,
+      "printed_page": 13
+    },
+    {
+      "title": "Endnotes",
+      "page": 19,
+      "printed_page": 15
+    }
+  ],
+  "validation": {
+    "normalized_alphanumeric_characters_verified": 21335,
+    "pdf_body_and_endnotes_match_source_except_separately_reviewed_hebrew": true,
+    "comparison_includes_source_numbers_and_note_labels": true,
+    "hebrew_logical_docx_text_verified": [],
+    "hebrew_pdf_requires_visual_verification": [],
+    "text_bounds_checked_pages": 19,
+    "out_of_bounds_text": [],
+    "margin_overflow": [],
+    "contents_link_targets_verified": true,
+    "missing_glyph_markers": [],
+    "internal_links": 20,
+    "external_links": 1,
+    "pdf_bookmarks": 5,
+    "docx_body_and_endnotes_exact_unicode_verified": true,
+    "docx_endnote_references": 8,
+    "docx_endnote_definitions": 8,
+    "blank_physical_pages": [
+      2,
+      8,
+      16
+    ],
+    "printed_folios_verified": true,
+    "embedded_fonts_and_sizes": [
+      [
+        "IM_FELL_English_Roman",
+        22.0
+      ],
+      [
+        "IM_FELL_English_Roman",
+        24.0
+      ],
+      [
+        "Palatino-Bold",
+        11.0
+      ],
+      [
+        "Palatino-Bold",
+        14.0
+      ],
+      [
+        "Palatino-Bold",
+        26.0
+      ],
+      [
+        "Palatino-Italic",
+        9.0
+      ],
+      [
+        "Palatino-Italic",
+        9.5
+      ],
+      [
+        "Palatino-Italic",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        6.4
+      ],
+      [
+        "Palatino-Roman",
+        7.2
+      ],
+      [
+        "Palatino-Roman",
+        9.0
+      ],
+      [
+        "Palatino-Roman",
+        10.0
+      ],
+      [
+        "Palatino-Roman",
+        10.5
+      ],
+      [
+        "Palatino-Roman",
+        11.0
+      ],
+      [
+        "Palatino-Roman",
+        13.5
+      ]
+    ],
+    "embedded_font_programs": [
+      {
+        "name": "BAAAAA+Palatino-Roman",
+        "xref": 119,
+        "embedded_bytes": 8228
+      },
+      {
+        "name": "CAAAAA+IM_FELL_English_Roman",
+        "xref": 84,
+        "embedded_bytes": 11996
+      },
+      {
+        "name": "DAAAAA+Palatino-Italic",
+        "xref": 139,
+        "embedded_bytes": 26716
+      },
+      {
+        "name": "EAAAAA+Palatino-Roman",
+        "xref": 109,
+        "embedded_bytes": 25960
+      },
+      {
+        "name": "FAAAAA+IM_FELL_English_Roman",
+        "xref": 89,
+        "embedded_bytes": 11996
+      },
+      {
+        "name": "GAAAAA+Palatino-Italic",
+        "xref": 129,
+        "embedded_bytes": 25632
+      },
+      {
+        "name": "HAAAAA+Palatino-Roman",
+        "xref": 124,
+        "embedded_bytes": 50336
+      },
+      {
+        "name": "IAAAAA+Palatino-Bold",
+        "xref": 154,
+        "embedded_bytes": 5816
+      },
+      {
+        "name": "JAAAAA+Palatino-Bold",
+        "xref": 149,
+        "embedded_bytes": 5648
+      },
+      {
+        "name": "KAAAAA+Palatino-Roman",
+        "xref": 114,
+        "embedded_bytes": 34296
+      },
+      {
+        "name": "LAAAAA+Palatino-Roman",
+        "xref": 94,
+        "embedded_bytes": 10824
+      },
+      {
+        "name": "MAAAAA+Palatino-Roman",
+        "xref": 104,
+        "embedded_bytes": 16788
+      },
+      {
+        "name": "NAAAAA+Palatino-Roman",
+        "xref": 99,
+        "embedded_bytes": 5236
+      },
+      {
+        "name": "OAAAAA+Palatino-Bold",
+        "xref": 144,
+        "embedded_bytes": 5424
+      },
+      {
+        "name": "PAAAAA+Palatino-Italic",
+        "xref": 134,
+        "embedded_bytes": 12312
+      }
+    ]
+  },
+  "document_metadata": {
+    "format": "PDF 1.7",
+    "title": "Explanation of the Nicene Creed",
+    "author": "Philip Melanchthon",
+    "subject": "English translation of the Explicatio Symboli Niceni, CR XXIII, columns 355–584",
+    "keywords": "",
+    "creator": "Writer",
+    "producer": "LibreOffice 26.8.2.2 (AARCH64)",
+    "creationDate": "D:20261214114221+03'00'",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "pdf_page_labels": [
+    {
+      "startpage": 0,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "r"
+    },
+    {
+      "startpage": 4,
+      "prefix": "",
+      "firstpagenum": 1,
+      "style": "D"
+    }
+  ]
+}

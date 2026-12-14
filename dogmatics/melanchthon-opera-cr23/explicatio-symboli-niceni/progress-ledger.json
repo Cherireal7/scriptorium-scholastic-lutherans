@@ -1,0 +1,57 @@
+{
+  "work": "Explicatio Symboli Niceni,1561",
+  "source": "CR XXIII347\u2013584",
+  "preliminaries": {
+    "paired_columns": [
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354
+    ],
+    "translated": true,
+    "translator_second_comparison": true,
+    "independent_comparison": false
+  },
+  "body": [
+    {
+      "input": "01-a.md",
+      "assigned": [
+        355,
+        430
+      ],
+      "last_anchor_present": 402,
+      "words": 22910,
+      "status": "active; anchor presence alone does not certify column completion or second comparison",
+      "second_comparison_confirmed_through": 386
+    },
+    {
+      "input": "02-b.md",
+      "assigned": [
+        431,
+        506
+      ],
+      "last_anchor_present": 478,
+      "words": 23679,
+      "status": "active; anchor presence alone does not certify column completion or second comparison",
+      "second_comparison_confirmed_through": 454
+    },
+    {
+      "input": "03-c.md",
+      "assigned": [
+        507,
+        584
+      ],
+      "last_anchor_present": 548,
+      "words": 20290,
+      "status": "active; anchor presence alone does not certify column completion or second comparison",
+      "second_comparison_confirmed_through": 530
+    }
+  ],
+  "assembly": "pending full translation; owned chunks are source of truth until master assembled",
+  "publication": "pending",
+  "typesetting_test": "19-page preliminary-only proof passed; not a body draft or release"
+}
