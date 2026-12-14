@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-14",
+  "work": "Enarratio Symboli Niceni (1550)",
+  "authors": [
+    "Caspar Cruciger",
+    "Philip Melanchthon"
+  ],
+  "body": {
+    "columns": [
+      197,
+      346
+    ],
+    "total_columns": 150,
+    "translated_columns": 150,
+    "first_image_reading": "complete",
+    "second_image_reading": "complete",
+    "independent_full_image_comparison": "complete",
+    "remaining_columns": 0
+  },
+  "original_preface": {
+    "source": "CR VII (1840), no.4704, cols.575–579",
+    "complete_translation": true,
+    "independent_image_comparison": "complete"
+  },
+  "editorial_appendix": {
+    "source": "CR XXIII (1855), cols.193–196",
+    "complete_translation": true,
+    "independent_image_comparison": "complete"
+  },
+  "master": "review/enarratio-symboli-niceni.md",
+  "word_count_with_apparatus": 72974,
+  "endnotes": 106,
+  "pdf_pages": 207,
+  "final_visual_review": "PASS; final207-page PDF, actual coverage in audit/visual-review.md",
+  "external_citation_check": "selective consequential checks complete; remaining historical loci expressly disclosed",
+  "next_book": "Explicatio Symboli Niceni (1561), separate work; inspect current ownership before starting",
+  "protected_existing_work": [
+    "Andreae",
+    "Musculus",
+    "Selnecker",
+    "Examen ordinandorum",
+    "Catechesis puerilis"
+  ],
+  "bulk_push": "authorized; release ready for scoped bulk commit"
+}

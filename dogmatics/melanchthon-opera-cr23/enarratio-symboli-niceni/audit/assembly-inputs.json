@@ -1,0 +1,31 @@
+{
+  "inputs": [
+    {
+      "path": "work/00-introduction.md",
+      "sha256": "16e578141c7c490b5222e66f82addcb72cbfd4c87f555320a04eb59a90d7d843"
+    },
+    {
+      "path": "work/00-preface.md",
+      "sha256": "12886e867eb49f96ccbe08dc54165c2ac94397f2415d44536fdb9ce6d14d9b9c"
+    },
+    {
+      "path": "work/01-a.md",
+      "sha256": "26eee59d3a95267846fb1c763eaa20074c337ac5e044f6605192acd1682e7489"
+    },
+    {
+      "path": "work/02-b.md",
+      "sha256": "702086512cd7fd6cfbb2a6c8d7a30cee0158ded8f57466e8423a318538276c06"
+    },
+    {
+      "path": "work/03-c.md",
+      "sha256": "26cc1ec856b1ce72d7c2f09a0852df2e3b0cb9760b0ad728c995914b3996d9ae"
+    },
+    {
+      "path": "work/90-editorial-introduction.md",
+      "sha256": "fbb5e17631f82aa360898ed339c3499c833949009eec616ba9911baa6815a174"
+    }
+  ],
+  "master_sha256": "f19c569738454982ce8276e4411b7e6e14461d1b3af41ecc6616fd9a4eed6a6a",
+  "note_definitions_moved_to_end": 106,
+  "body_title_subtitle_split_without_loss": true
+}

@@ -1,0 +1,438 @@
+{
+  "scope": "Local evidence assets; sources-original is intentionally excluded from Git. CR VII downloaded as individual images, not a complete PDF.",
+  "cr23_url": "https://archive.org/details/corpusreformato03melagoog",
+  "cr7_url": "https://archive.org/details/corpusreformato20melagoog",
+  "cr7_iiif_pattern": "https://iiif.archive.org/iiif/corpusreformato20melagoog$LEAF/full/!2400,2400/0/default.jpg",
+  "files": [
+    {
+      "path": "sources-original/cr23.pdf",
+      "bytes": 30265291,
+      "sha256": "fb1fb8ab8de8ae22207117c5b845766ab7d91e450eef50bb6c1ceb4f2a7990be"
+    },
+    {
+      "path": "sources-original/cr23.txt",
+      "bytes": 1993597,
+      "sha256": "0d2b9a6eed972b322cbb6cc2676ece7325e86ef2149cf15392c27849d4c46573"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/cr7.txt",
+      "bytes": 2882070,
+      "sha256": "49a39e501c0ef663e96b62949d97c9c648444d16059bd7b60656dfe16d8876a1"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/cr7-scandata.xml",
+      "bytes": 201172,
+      "sha256": "1d39a98893bf232cacb6cf7688a3a9afc898c824d565ac8319e3d6021e1c5bf5"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/cr7-metadata.json",
+      "bytes": 102285,
+      "sha256": "aaf919099fe6337b18ef0b090a3dce480b85b38bdc7cd88500a13e72b1d64439"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/cr7-leaf-8.jpg",
+      "bytes": 93047,
+      "sha256": "b414b7cb0121ea0599d71c7bf169f9f46afe2b80191202edfc5bf449066ef8ea"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/cr7-leaf-311.jpg",
+      "bytes": 834070,
+      "sha256": "5c82fb012e07c11f08966c6b5e03781e8683a533457f5c748a3d8b1665fc8bc8"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/cr7-leaf-312.jpg",
+      "bytes": 880138,
+      "sha256": "a90e39194e9549dcc4b075a62373cf1e98f48c1f3a8423917cbe8de6f9c1a1ca"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/cr7-leaf-313.jpg",
+      "bytes": 796674,
+      "sha256": "b4f8baa40ce77465149af7c255a214d42997e65d1d2260dd7dc2aa3e16b8c3d0"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/172.png",
+      "bytes": 477962,
+      "sha256": "eec7970f8227b3489f0d35a8301ebb7bfc0089e67acccf1602f150cdf0d2b912"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/173.png",
+      "bytes": 574647,
+      "sha256": "2acdca17f360eab635da7a05e8ba321e08feadc267e380b93358b74b075b4e47"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/174.png",
+      "bytes": 578230,
+      "sha256": "ea58018e9aeff74822a86cc35d56a210e484ceb272f8a13f6e74914671d0002a"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/175.png",
+      "bytes": 887659,
+      "sha256": "f892a2fa0b096ecb70f2861cd4d272fab5642ec2b8e82247f39db6cd4a945949"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/176.png",
+      "bytes": 898318,
+      "sha256": "40acfdcc505593ad8991bb8b1f41635fccd1ce5bd58e6623e7de6203bb8b31b2"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/177.png",
+      "bytes": 912938,
+      "sha256": "b0f73726df737e4a3693ef4f64d68287d589a41264749a237345ec0670d81d13"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/178.png",
+      "bytes": 956926,
+      "sha256": "6625722fca84b9c20ff1b84ba1630177987df5451a54dff1f8c8e6ff824b3367"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/179.png",
+      "bytes": 954515,
+      "sha256": "fea9fef3f100c2bcf6ec150ccf4b82f4c1d568bd91e3ecf2e184fa74203443a0"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/180.png",
+      "bytes": 786873,
+      "sha256": "fd84903c4150a2c9b1941dc17eb75b21c56fa1ebb1982b04fe30d63ecd5500be"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/181.png",
+      "bytes": 925151,
+      "sha256": "eb25708c2cc8c741cd3cca0139b7ee98112b766b5c84a68082e2f7b1ac4682ae"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/182.png",
+      "bytes": 900113,
+      "sha256": "6265999440dd4b7d4ffbbd8fa803bb7e2f3b72a91e4d009aaf0746fe1160bd0b"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/183.png",
+      "bytes": 851476,
+      "sha256": "9f60494ba6eac75a7121ba06c20638b7791b763abfb1a6f38f8e944084d102d1"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/184.png",
+      "bytes": 860849,
+      "sha256": "4584e690cc9ce23c98d431f4cf5d366570c7fb657568c644746ed870b6ad2f1e"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/185.png",
+      "bytes": 917137,
+      "sha256": "32c0d9e05968d82b3a59d1e215360d95ea199dc5c0759fa255d379251c778c68"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/186.png",
+      "bytes": 812987,
+      "sha256": "f08c0d06ceb85eb869bbb2d709d7e6f3549eeac633435b4f6398429476b1706f"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/187.png",
+      "bytes": 873506,
+      "sha256": "d1955315e050951d163f9639ddf380aac598f51694a749b179ff2f767ea52527"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/188.png",
+      "bytes": 854402,
+      "sha256": "15b546bf5b18ce90071081b68f1f645ccfa00e12bcc88c412e9274369b9a09eb"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/189.png",
+      "bytes": 914483,
+      "sha256": "b28b41e752266398ddee34cf7e8378532345dae32d32208654c2e8a259e206b0"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/190.png",
+      "bytes": 867496,
+      "sha256": "13daba0c80925a65b59450f98df1f27197e18f6132a19797648b2ca8598a99ed"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/191.png",
+      "bytes": 805066,
+      "sha256": "1ae5b0706417649fa0e583e9828891b45c1a631ba617b44a005f99858534d83d"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/192.png",
+      "bytes": 910247,
+      "sha256": "ff0263a108c65bc4c87528b19c6df55390a88559c77b2da1fe1ac9ce5d9da277"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/193.png",
+      "bytes": 882227,
+      "sha256": "0706663242d3aa6231d7a612133c6de747a057a1354e8012f5864f3134c39311"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/194.png",
+      "bytes": 851229,
+      "sha256": "3e5a2d5145e008841d4254f82180e7683aab35b0515153a67c85e385e34c107a"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/195.png",
+      "bytes": 916693,
+      "sha256": "470eaa690c2bbfeac02f5a6af4f2553a2db08221cb1a524727bafbde11d83974"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/196.png",
+      "bytes": 739077,
+      "sha256": "7b52933ff844619a561cc905d5b3cf85b1107a60ae516b55d528d00438e4c72a"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/197.png",
+      "bytes": 803269,
+      "sha256": "eb17b6db2bdb68855f6f71c6f1283899dee0a5771201c6e591bd207d209d294b"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/198.png",
+      "bytes": 805933,
+      "sha256": "c8295637e94b4c424e5d9519dd6f6c86bef9ed922d16505474e2fab03011d132"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/199.png",
+      "bytes": 872472,
+      "sha256": "ab897dff4d1c2b80724d4ba2dd5c21c0154987174e0cbcf83fa8c90464f22855"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/200.png",
+      "bytes": 888528,
+      "sha256": "8844d9df8ad43e035d541b85a656ac0c7ab5add38f4f2529920f0b84147ce3a4"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/201.png",
+      "bytes": 801229,
+      "sha256": "711da3d83d4ac2e44ea36a1a8eac9fcbf1681c65f5ea0309db4c07d4577c1c67"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/202.png",
+      "bytes": 875715,
+      "sha256": "54cdfeb9b9370f5fc072360bc203707ed7e288efc24716d70bcef72777871d12"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/203.png",
+      "bytes": 907957,
+      "sha256": "52a6e5d7cf9363e8fc33df09bbeaa48dda3f83c1a4feaf6f1e15cd327729b2fa"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/204.png",
+      "bytes": 899200,
+      "sha256": "cf8da728ab715e5e62c832dc26e6e1853b4a559cbc218b613e6dceb0e9d03900"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/205.png",
+      "bytes": 878129,
+      "sha256": "6721d83d2d2f03e3a5d3f0e937a61084eca2d9bba89d1c53c101c41bc9b6480e"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/206.png",
+      "bytes": 956567,
+      "sha256": "43eb55cf0de4008cbe58c6307f69a7d582f609e104f53e85aa7feb55064b610f"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/207.png",
+      "bytes": 916814,
+      "sha256": "e19a0062bde8e49f160eb8198eb36d91d4fe3ade14144146d10f58ea979bd2a6"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/208.png",
+      "bytes": 922092,
+      "sha256": "7c964d5a76efbdd00ba4a44e3bcfde5c27fc4ee9107778d5d0424d946fa0932c"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/209.png",
+      "bytes": 907253,
+      "sha256": "b084aeb181ba5366aa8f9e19c819d934b52fe831a8d6b47f84add61df240e9c4"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/210.png",
+      "bytes": 865592,
+      "sha256": "a08520aafe8c81a2213f5c3a3a3c7d08fc658b5d0212330118bf1c2da3abe4f4"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/211.png",
+      "bytes": 865720,
+      "sha256": "de37f8c32d1f3df6853d5d13c1bb29ad6f2ad58528ffa6dd439b8f04c4b010bf"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/212.png",
+      "bytes": 833343,
+      "sha256": "229611e4b00dea285e82cdca8f004d174c1dc222ef9c86b2279966c947b7942d"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/213.png",
+      "bytes": 914680,
+      "sha256": "2cef94b0511d3ad7f5f312ac293b4702bd307dade80d2fd7fd3e9c2bb87619ea"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/214.png",
+      "bytes": 861232,
+      "sha256": "29169eb21ed2f263e1dd6d626cad90bb81273c10ec3f85240359d5657bb1a947"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/215.png",
+      "bytes": 834169,
+      "sha256": "654c555d1dbd491465983b728d721da68508486c7507ed6b1598101d0d8c55c4"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/216.png",
+      "bytes": 917004,
+      "sha256": "7273e8e479faea08e9a354a2f3093d825653c967f1dac79935b25dc629480d76"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/217.png",
+      "bytes": 811432,
+      "sha256": "ac60b9e57817f9d9cb28d45fe4749360ee48586c6c2be1962c49ed026148587c"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/218.png",
+      "bytes": 858084,
+      "sha256": "ee146bf3e958e8508645bc689d77777e50cebe5b9737aeb0843a98dcea12d0f3"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/219.png",
+      "bytes": 777591,
+      "sha256": "4a0787c6b01aca57bd3a6a22dfe7a1b6c2d8d039b99030fa8a12809c81a06e4e"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/220.png",
+      "bytes": 859901,
+      "sha256": "f123e28723228edbc588e699755bb24732a9d98725a558d99fdc9a88c6ea87e6"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/221.png",
+      "bytes": 861711,
+      "sha256": "156d19bed1a76c5bbd95ac899333044c51e4e2f0b1a90cc2937a6e23dbef3d0e"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/222.png",
+      "bytes": 793544,
+      "sha256": "12ce9ffc6590856fa609127028c8522d0ad478cef67b5446f60fa0986c100920"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/223.png",
+      "bytes": 874243,
+      "sha256": "77cbc573cfae4aa88221b65257f44172e5525968eab68de10caa6f83234444fe"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/224.png",
+      "bytes": 840319,
+      "sha256": "bde0399d9fe92e344ed556885da5210769a92903e6f6dddbab129286c464ddd5"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/225.png",
+      "bytes": 875213,
+      "sha256": "34a959d5998e0e90907c1a8c768f0263f9e996bd7584edffaa6d8a6574c37ce3"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/226.png",
+      "bytes": 826703,
+      "sha256": "24ccdc6705a300096337963b7479d5d3e2935bd63cf0c922af8ab711772512aa"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/227.png",
+      "bytes": 860171,
+      "sha256": "a4f34b6eff2be9c663519e163ae761b02ef23d4885be5a91f13f372618896cd7"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/228.png",
+      "bytes": 882055,
+      "sha256": "607f298f1dc37c900197cbe44f3ce2deafae3d570be808604f3a634d2dd6089f"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/229.png",
+      "bytes": 813283,
+      "sha256": "d3bdfb671500f508157e7a8bb4ee5619adc8c174db1c7ac1dd1f9a2da6aafe0b"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/230.png",
+      "bytes": 826295,
+      "sha256": "af075bee3ec9388c91bb1ac1f3fdde885c3404836842f0b8250f7481321f8167"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/231.png",
+      "bytes": 836705,
+      "sha256": "ee5cd56ecb01e39d0e67c9dde8a9f61a50f0da46768b3fe2267003c6eb0e87b8"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/232.png",
+      "bytes": 839804,
+      "sha256": "076c365e5e82520ae42f25d70f3f328a2eb2afbc58ac7c5cb775df09dccbf0cf"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/233.png",
+      "bytes": 845778,
+      "sha256": "2631c0be30efe0dd975120eb89fe70206f590262a591b29ffec43a8e07a168fc"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/234.png",
+      "bytes": 840547,
+      "sha256": "906d566f0040d3527eb093b95fb9f611c40d895d48c348ee5d220e379cfc146e"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/235.png",
+      "bytes": 804204,
+      "sha256": "693ff9376ac00b0b77e4428b41dc5a06d819cff1e3e79216030f244f79deca45"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/236.png",
+      "bytes": 821652,
+      "sha256": "f62781ccbe60bb723d3ba540ddb05d4e6b6d22fb0f080d69d2e5f125977ab7ab"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/237.png",
+      "bytes": 833949,
+      "sha256": "3b3780f797b3358b408c1d7b8007f23b9efd87b335bc20937d3788e9891071b6"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/238.png",
+      "bytes": 832458,
+      "sha256": "84d8f7c01e6740da1a12bba9ae68f14dcceb918dacbcf58241a65bd8dd9338ba"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/239.png",
+      "bytes": 830460,
+      "sha256": "edbb0c1b074327b182f543fa7113dfcf77a6dc81b542ba963d46adc548d6c6d9"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/240.png",
+      "bytes": 835677,
+      "sha256": "a5cb0aaef7b285e2b1462cd0669af74219275b01c1e1cce974e00a7b8f6b966b"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/241.png",
+      "bytes": 836752,
+      "sha256": "16db3f93acefd725ed299d566080dbabd9beb8045743d27168f6c47a9946eac3"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/242.png",
+      "bytes": 861925,
+      "sha256": "d2242a0c47262e690714f7f98a5a61b3975f9065620042106b0011504d89737d"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/243.png",
+      "bytes": 796579,
+      "sha256": "4ebec7848804b8cc460f23a35fe1a570a409e1915b68dd9f4e608abe4a589860"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/244.png",
+      "bytes": 818675,
+      "sha256": "6bf71620082a33a5a3adaba6f27af0b73399773249914a029eee45923824c46b"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/245.png",
+      "bytes": 853556,
+      "sha256": "8bc2b80c747a4b9d96d94156e95c020c3ce0e7892ef90aa5858b24c36be9a9ad"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/246.png",
+      "bytes": 833325,
+      "sha256": "3137974077a872620bd83a85dba34e1586a9f1fe62277fff1206631edf5aed1a"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/247.png",
+      "bytes": 848521,
+      "sha256": "a705cc71045ca0aa8414ff36d802d6ff2a26580c474b3349fe52c7a36441cc4e"
+    },
+    {
+      "path": "enarratio-symboli-niceni/sources-original/pdf-pages/248.png",
+      "bytes": 691707,
+      "sha256": "b9af4e9151eb3f499aa01a98c0a69579f21dddf6ea1d15b853aa875f7287754c"
+    }
+  ]
+}

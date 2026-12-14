@@ -1,0 +1,32 @@
+{
+  "work": "Cruciger–Melanchthon, Exposition of the Nicene Creed (1550)",
+  "date": "2026-12-14",
+  "status": "complete English reading edition; source comparisons and production verification complete, historical uncertainties disclosed",
+  "master_sha256": "f19c569738454982ce8276e4411b7e6e14461d1b3af41ecc6616fd9a4eed6a6a",
+  "pages": 207,
+  "words_including_apparatus": 72974,
+  "endnotes": 106,
+  "outputs": [
+    {
+      "type": "pdf",
+      "repository_path": "review/Cruciger-Melanchthon-Exposition-of-the-Nicene-Creed-1550-English.pdf",
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Cruciger-Melanchthon-Exposition-of-the-Nicene-Creed-1550-English.pdf",
+      "bytes": 947659,
+      "sha256": "e5f364ef790a81f27f62200921a0471b802a9df9cc1b713ea5d2c4504ffad191"
+    },
+    {
+      "type": "docx",
+      "repository_path": "review/Cruciger-Melanchthon-Exposition-of-the-Nicene-Creed-1550-English.docx",
+      "library_path": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/Cruciger-Melanchthon-Exposition-of-the-Nicene-Creed-1550-English.docx",
+      "bytes": 177680,
+      "sha256": "f471be8d94155dbb40b0b188b8b9d835dceda9f4aa2cef60f3fb541ea3f41d18"
+    }
+  ],
+  "build_script_sha256": "36467fa3456cc5d043ac88b1d2f623c14ecc50b56d20d113586410a1c41d7999",
+  "build_report_sha256": "796a2c0d7b841167b8e6daa6bc5113482283570dd17137711ca949a59a448a93",
+  "source_manifest": "source-manifest.json",
+  "source_comparison": "assembly-review.md",
+  "visual_review": "visual-review.md",
+  "output_policy": "PDF and DOCX are local regenerable artifacts excluded from Git under repository policy; master, build scripts and audits are versioned.",
+  "visual_review_sha256": "63917ad289bb218247feca7c148a9b299b6ca5f89bc4fd0aff5a0993546c5f39"
+}
