@@ -1,0 +1,92 @@
+[
+  {
+    "source": "PA65-IA1",
+    "old": "The right hand of the LORD is exalted: the right hand of the LORD doeth valiantly.",
+    "new": "The right hand of the LORD is exalted: the right hand of the LORD hath done valiantly.",
+    "reason": "Source fecit is perfect, not present."
+  },
+  {
+    "source": "PA65-IA1",
+    "old": "Thou hast ascended on high, thou hast led captivity captive: thou hast received gifts for men.",
+    "new": "Thou hast ascended on high, thou hast led captivity captive: thou hast received gifts among men.",
+    "reason": "Printed in hominibus, not KJV for men; preserve source wording."
+  },
+  {
+    "source": "PA66",
+    "old": "That ye might serve the living and true God; and wait for his Son from heaven, whom he raised from the dead, even Jesus, which delivered us from the wrath to come.",
+    "new": "That ye might serve the living and true God; and wait for his Son from heaven, whom he raised from the dead, even Jesus, who delivereth us from the wrath to come.",
+    "reason": "Source liberat is present."
+  },
+  {
+    "source": "PA66",
+    "old": "Not to all the people, but unto witnesses chosen before God, even to us, who did eat and drink with him after he rose from the dead.",
+    "new": "Not to all the people, but unto witnesses previously chosen by God, even to us, who did eat and drink with him after he rose from the dead.",
+    "reason": "Prius ab hoc delectis a Deo explicitly says previously selected by God."
+  },
+  {
+    "source": "PA68-IA1",
+    "old": "**2 Timothy 1.** For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+    "new": "**1 Timothy 1 [sic].** For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+    "reason": "Scan visibly labels 1. Thim. 1.; preserve historical source citation and flag discrepancy (actual quoted passage is 2 Timothy 1:7)."
+  },
+  {
+    "source": "PA74",
+    "old": "**Psalm 8.** When I consider thy heavens, the work of thy fingers, the moon and the stars, which thou hast ordained.",
+    "new": "**Psalm 8.** For I shall see thy heavens, the work of thy fingers, the moon and the stars, which thou hast founded.",
+    "reason": "Printed Quoniam videbo … quae tu fundasti has future videbo and founded, not KJV-normalized when I consider/ordained."
+  },
+  {
+    "source": "PA75",
+    "old": "*Margin: The divinity and providence of God are known from creatures.*",
+    "new": "*Margin: The power, divinity, and providence of God are known from creatures.*",
+    "reason": "Marginal source reads Dei virtus, divinitas, & providentia ex creaturis cognoscitur; virtus omitted in English."
+  },
+  {
+    "source": "PA78-IA1",
+    "old": "recognizing the Lord’s power in this superior element",
+    "new": "recognizing the Lord’s power in this latter element",
+    "reason": "Scan reads in Elemento hoc posteriori (the latter element, earth), not superiori."
+  },
+  {
+    "source": "PA80-IA1",
+    "old": "**Psalm 33.** The angel of the Lord is round about them that fear him, and delivers them.",
+    "new": "**Psalm 33.** The angel of the Lord is round about them that fear him, and shall deliver them.",
+    "reason": "Printed eripiet is future; preserve the source tense."
+  },
+  {
+    "source": "PA94",
+    "old": "*[Marginal note: How the soul, disturbed by various affections, performs its office less well, if it is offended by sloth.]*",
+    "new": "*[Marginal note: How the soul, disturbed by various affections, performs its office less well is shown by a comparison.]*",
+    "reason": "Enlarged marginal crop reads similitudine ostenditur, not a conditional about sloth. Main-body sleep/sloth on the next page remains unchanged."
+  },
+  {
+    "source": "PA97-IA1",
+    "old": "Concerning him the heavenly declaration was not without cause repeated:",
+    "new": "Concerning him the heavenly declaration resounded not without cause:",
+    "reason": "Source de quo non immerito coelestis sententia resultauit: resultavit means resounded, not that the declaration was repeated."
+  },
+  {
+    "source": "PA115",
+    "old": "he indeed knew that he was his Lord, and unaware that salvation was to come to the world in this way.",
+    "new": "he indeed knew that he was his Lord, but was unaware that salvation was to come to the world in this way.",
+    "reason": "Epiphanius: sed gnarus quidem suum Dominum esse, ignarus autem, quod salus mundo futura esset; restore autem contrast and missing English copula."
+  },
+  {
+    "source": "PA118",
+    "old": "But when he does it, he does it through mercy; when he does not, he does not do it through judgment.",
+    "new": "But when he does it, he does it through mercy; when he does not, it is through judgment that he refrains.",
+    "reason": "Enchiridion58: cum autem non facit, per iudicium non facit. Judgment explains refraining, not the denial that the action is done through judgment; clarify English scope of negation."
+  },
+  {
+    "source": "PA122",
+    "old": "**Job 13.** Nevertheless I will plead my ways in his sight, and he himself shall be my saviour.",
+    "new": "**Job 15 [sic].** Nevertheless I will plead my ways in his sight, and he himself shall be my saviour.",
+    "reason": "Enlarged crop of printed heading before Verumtamen vias meas reads15, matching subsequent Job15 type and differing from Wisdom13 below; previous note claimed13. Actual content Job13 must not silently normalize historical heading."
+  },
+  {
+    "source": "PA122",
+    "old": "The heading reads Job 13, not the OCR's 15. It combines the end of 13:15, the beginning of 13:16, and 13:23, omitting the intervening text. The previous entry is Job 14:4, with the source's explicit “unclean mass.”",
+    "new": "The enlarged heading appears to read Job 15, although the text combines the end of 13:15, the beginning of 13:16, and 13:23, omitting the intervening text. The historical heading is retained rather than silently normalized to the quoted chapter. The previous entry is Job 14:4, with the source's explicit “unclean mass.”",
+    "reason": "Replace overconfident former heading assertion with crop-based reading and transparent uncertainty."
+  }
+]

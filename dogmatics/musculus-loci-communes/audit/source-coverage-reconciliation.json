@@ -1,5 +1,5 @@
 {
-  "manuscript_sha256": "82581643d7a4ecedffbe7f47151bf70ec2e0287256a3544f77978a99eb634ace",
+  "manuscript_sha256": "ce6225514bc1cb8ccc2499ae048bf4320340953beb08b01f90a26133b64f0d65",
   "listed_images": 554,
   "duplicate_captures": 6,
   "blank_images": [
@@ -3809,6 +3809,7 @@
       "duplicate_of": null,
       "source_anchors": 1,
       "note_ids": [
+        "xv-scripture-close",
         "xv-q1-tertullian-marcion",
         "xv-q1-tertullian-repentance",
         "xv-q1-hilary118",
@@ -4165,7 +4166,8 @@
         "xv-q7-exhortation",
         "xv-q7-exhortation-assurance",
         "xv-q7-exhortation-sins",
-        "xv-q7-soliloquies17"
+        "xv-q7-soliloquies17",
+        "xv-q7-homily40"
       ],
       "tranches": [
         "T188",

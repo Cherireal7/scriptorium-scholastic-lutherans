@@ -1,0 +1,672 @@
+{
+  "range": "PA65–PA129-IA1",
+  "manuscript_sha256": "82581643d7a4ecedffbe7f47151bf70ec2e0287256a3544f77978a99eb634ace",
+  "method": "Direct enlarged-scan comparison against English; raw OCR is badly incomplete and not authoritative. Coverage is only the individually listed reviewed pages.",
+  "pages": [
+    {
+      "id": "PA65",
+      "status": "compared",
+      "detail": "Two excerpt headings and margins, Greek three-line passage plus Latin four-line rendering, and all seventeen Augustine verse lines retained; existing variant notes accurate."
+    },
+    {
+      "id": "PA65-IA1",
+      "status": "compared",
+      "detail": "Locus V heading, three-item outline and catena compared through John20 continuation; source wording corrections proposed."
+    },
+    {
+      "id": "PA66",
+      "status": "compared",
+      "detail": "Full catena and opening Hilary excerpt/margin compared. Source Romans4 exaltatus retained; 1Peter1 mislabel retained. Proposed source wording fixes in Thessalonians and Acts10."
+    },
+    {
+      "id": "PA66-IA1",
+      "status": "compared",
+      "detail": "All eight excerpts and eight margins checked; printed visible God and compressed hell/heaven predicates already disclosed and retained."
+    },
+    {
+      "id": "PA67",
+      "status": "compared",
+      "detail": "Four QII excerpts/margins and two opening QIII excerpts/margins retained. Pauline allusion source form retained."
+    },
+    {
+      "id": "PA67-IA1",
+      "status": "compared",
+      "detail": "Four closing QIII excerpts/margins and five-part Locus VI outline checked; all retained."
+    },
+    {
+      "id": "PA68",
+      "status": "compared",
+      "detail": "Compared all 54-entry catena content falling on this page directly with enlarged scan, including historical labels, source anomalies Ezekiel in vobis and Ecclesiasticus super me (already disclosed), reference-only entries, and concluding Acts/Romans clauses; final Romans clause continues next page."
+    },
+    {
+      "id": "PA68-IA1",
+      "status": "compared",
+      "detail": "Compared full concluding catena, QI heading and Epiphanius opening through non coniunctio against enlarged scan; body sequence complete, sole correction restores printed 1 Timothy heading rather than normalizing to 2 Timothy. Epiphanius anomalous comprehensibilis already disclosed."
+    },
+    {
+      "id": "PA69",
+      "status": "compared",
+      "detail": "Compared Epiphanius ending, Augustine six excerpts/headings and corresponding marginalia, Cyril two excerpts and incomplete final margin directly against scan. Existing notes appropriately disclose incomplete conditional, defective Son Christ/son reading and truncated margin; no omitted clause detected."
+    },
+    {
+      "id": "PA69-IA1",
+      "status": "compared",
+      "detail": "Compared complete Gregory passage and margin, including all predicate pairs and final six nouns, QII heading, Tertullian/Basil/Cyril excerpts and margins directly with scan. All present; existing notes flag awkward Gregory syntax and intermediary uncertainties."
+    },
+    {
+      "id": "PA70",
+      "status": "compared",
+      "detail": "Compared Ambrose, seven Augustine extracts including margins and historical headings, and opening Cyril Book2 sentence, directly against enlarged scan; no missing substantive clause or margin. Subsequent Cyril sentence continues next page."
+    },
+    {
+      "id": "PA70-IA1",
+      "status": "compared",
+      "detail": "Compared Cyril continuation and complete Book6 passage with its margin, QIII heading and opening Basil homily through Et quemadmodum directly against scan. All clauses and marginal question preserved; known page-boundary discontinuity left explicitly flagged."
+    },
+    {
+      "id": "PA71",
+      "status": "compared",
+      "detail": "Compared Basil homily continuation from broken initial nibus through Amen, plus rays comparison and chapter15 excerpt and two margins directly against scan. Every example, gift, and closing rhetorical question retained. Prior page-boundary lacuna is correctly disclosed, not fabricated."
+    },
+    {
+      "id": "PA71-IA1",
+      "status": "compared",
+      "detail": "Compared Cyprian entire excerpt, two Ambrose excerpts, Meditations9 and opening Simplicianus passage plus all five margins. Enlarged Cyprian crop confirms si dies (not fides), so existing English correct. Simplicianus attingit and fructum readings preserved with existing variant note."
+    },
+    {
+      "id": "PA72",
+      "status": "compared",
+      "detail": "Compared Simplicianus continuation, Cyril OnJohn45, Bernard74, Fulgentius Monimus1, Cyril Trinity7 and next excerpt opening, including four margins, directly against scan. Printed order, examples, predicates and source citation labels retained."
+    },
+    {
+      "id": "PA72-IA1",
+      "status": "compared",
+      "detail": "Compared Cyril ending with delayed margin, both Augustine teaching passages/margins, QIIII heading and Tertullian/Chrysostom excerpts/margins directly against scan. Numquid prima format remains honestly marked as contextual emendation supported by independent text in existing footnote; no unmarked supplementation found."
+    },
+    {
+      "id": "PA73",
+      "status": "compared",
+      "detail": "Compared Knowledge of TrueLife18, Trinity2.6 and Gregory penultimate homily with margins; QV heading and first three senses with historical Psalm labels. Existing syntactic/attribution uncertainties are disclosed, including super corpus sibi inseparabiliter unitum; no omission found."
+    },
+    {
+      "id": "PA73-IA1",
+      "status": "compared",
+      "detail": "Compared senses4–6, complete Simplicianus excerpt/margin and Gregory Theology5 catalogue/margin directly with scan. All names, operations and concluding argument preserved, including the already-disclosed anomalous printed verbs."
+    },
+    {
+      "id": "PA74",
+      "status": "compared",
+      "detail": "Compared full five-item LocusVII outline and Scripture catena Genesis through Psalm103 directly against scan, including all historical numbers and see-chapter pointers. Proposed restoring Psalm8 future videbo and founded; no missing entry."
+    },
+    {
+      "id": "PA74-IA1",
+      "status": "compared",
+      "detail": "Compared complete remainder of Creation catena (Ecclesiasticus through Hebrews), QI heading and Origen opening and margin directly against scan. Source-specific wording Acts17 per omnia/per ipsum and all truncations retained."
+    },
+    {
+      "id": "PA75",
+      "status": "compared",
+      "detail": "Compared Origen ending, Jerome two extracts, Ambrose two extracts, Augustine Trinity/FreeChoice/TrueReligion opening and all margins against scan. One omitted marginal noun (virtus, power) recorded for restoration."
+    },
+    {
+      "id": "PA75-IA1",
+      "status": "compared",
+      "detail": "Compared TrueReligion ending, WondersScripture, Epistle3, OnJohn, full M.L. disputation extract and QII/Chrysostom opening, with all five margins directly against scan. No dropped statements, examples or marginal distinctions."
+    },
+    {
+      "id": "PA76",
+      "status": "compared",
+      "detail": "Compared QII Chrysostom7 ending/Homily10, Augustine83Questions and Trinity3, QIII full heading, Chrysostom4 and Homily5 opening, including all five margins against scan. Text continuous and all clauses retained."
+    },
+    {
+      "id": "PA76-IA1",
+      "status": "compared",
+      "detail": "Compared entire Chrysostom Homily5 continuation, second excerpt, Homily6 and next excerpt opening directly against scan. All three margins and examples (sun/stars, farmers/beasts, six-hundred-times rhetoric) preserved."
+    },
+    {
+      "id": "PA77",
+      "status": "compared",
+      "detail": "Compared Chrysostom continuation and Homily12, WondersScripture1.1, OnJohn2.1, QIIII heading and Homily9 opening, with four margins, directly against scan. Boundary continuations align; no omission detected."
+    },
+    {
+      "id": "PA77-IA1",
+      "status": "compared",
+      "detail": "Compared Chrysostom9 continuation and two Homily7 extracts, Ambrose3.9 and subsequent animal examples through page boundary, including four marginalia. All creature lists and ancient natural-history claims faithfully retained; no omitted clause."
+    },
+    {
+      "id": "PA78",
+      "status": "compared",
+      "detail": "Compared Ambrose continuation, FreeChoice3.13, two Enchiridion extracts, QV heading and Homily8 opening against scan, including four margins. Ancient animal claims and anomalous bonum ordinatum preserved; all enumerated examples retained."
+    },
+    {
+      "id": "PA78-IA1",
+      "status": "compared",
+      "detail": "Compared Homily8 continuation, Homily9, Ambrose3.8 fertility passage, medicinal examples, Letter38, and all four margins directly against scan. Corrected posteriori mistranslated superior; all historical medical claims retained as source content."
+    },
+    {
+      "id": "PA79",
+      "status": "compared",
+      "detail": "Compared both Ambrose Letter38 excerpts (including nous), full Gregory aquatic passage and opening cicada passage with all four margins directly against scan. Creature examples, lists, and page-ending continuation retained without abridgment."
+    },
+    {
+      "id": "PA79-IA1",
+      "status": "compared",
+      "detail": "Compared complete Gregory song ending, peacock, birds/bees/spiders passages, Bernard and Anselm excerpts directly against scan. All four margins, rhetorical questions, Euclid comparison and concluding claims preserved."
+    },
+    {
+      "id": "PA80",
+      "status": "compared",
+      "detail": "Compared entire six-point Angels outline and all catena entries Genesis19 through Tobit5 against enlarged scan. Historical book/chapter labels and shortened quotations preserved, including Genesis28 leaning upon ladder and Elisha reference."
+    },
+    {
+      "id": "PA80-IA1",
+      "status": "compared",
+      "detail": "Compared remainder of Angels catena Tobit9 through Revelation12, QI/Origen and Hilary opening against enlarged scan. Historical anomalies Daniel10/Job23 retained; all four Daniel clauses and reference-only Revelation included. Proposed future eripiet restoration in Psalm33."
+    },
+    {
+      "id": "PA81",
+      "status": "compared",
+      "detail": "Compared Hilary conclusion, Lactantius passage, three complete Basil excerpts and opening ranks list against enlarged scan. Four margins and technical distinctions (essence/sanctification/free choice) retained; no omission found."
+    },
+    {
+      "id": "PA81-IA1",
+      "status": "compared",
+      "detail": "Compared Basil ranks continuation, seraphim/harmony passage, Psalms32/44 passages and repeated HolySpirit16 passage, including all five margins, directly against scan. Repetition intentionally preserved; numerical angels expression retained literally."
+    },
+    {
+      "id": "PA82",
+      "status": "compared",
+      "detail": "Compared Basil Eunomius3, both Epiphanius creation-time excerpts, MeasuresWeights list, Chrysostom names excerpt with Greek terms and five margins directly against scan. All twenty-two/seven count statements and weather/season list preserved."
+    },
+    {
+      "id": "PA82-IA1",
+      "status": "compared",
+      "detail": "Compared Chrysostom Hebrews1, Ambrose1, Orosius17 question/answer, Psalm13, TrueLife6, Genesis-fall, and Gregory opening with all six margins directly against scan. Printed nunc and praesentiae readings faithfully retained with source uncertainty apparatus."
+    },
+    {
+      "id": "PA83",
+      "status": "compared",
+      "detail": "Compared Gregory names continuation and Morals, two Bernard extracts, Athenagoras, QII and Tertullian first extract plus next opening against scan. Seven marginal notes retained; all examples and doctrinal contrast clauses present."
+    },
+    {
+      "id": "PA83-IA1",
+      "status": "compared",
+      "detail": "Compared complete Tertullian dove continuation, ResurrectionFlesh and FleshChrist matter passages, including two margins and all antithetical questions directly against scan. No omitted argument, quotation, or endpoint."
+    },
+    {
+      "id": "PA84",
+      "status": "compared",
+      "detail": "Compared QIII heading and four Origen extracts Numbers11/Leviticus9/Luke14/Genesis9 with all four margins directly against scan. All adapted Apocalypse quotations and the anomalous final vacabimus are retained rather than doctrinally harmonized."
+    },
+    {
+      "id": "PA84-IA1",
+      "status": "compared",
+      "detail": "Compared both Hilary excerpts, Cyprian prologue, Basil33/48, Soliloquies17, TrueLife6 and Sermon46 opening directly against scan. All eight margins, celestial/meteorological list and ministry lists retained."
+    },
+    {
+      "id": "PA85",
+      "status": "compared",
+      "detail": "Compared Sermon46 continuation, three Bernard passages, CyrilJulian4, JustinQ30 and Athenagoras opening against scan, including six margins. All source distinctions and the unusual increase/decrease statement faithfully retained."
+    },
+    {
+      "id": "PA85-IA1",
+      "status": "compared",
+      "detail": "Compared Athenagoras conclusion, QIIII heading and three full Origen excerpts with margins directly against scan. Cautionary marginal instruction, full vice list, dual angels claim, and schoolmaster analogy all preserved."
+    },
+    {
+      "id": "PA86",
+      "status": "compared",
+      "detail": "Compared Jerome and four Bernard QIIII excerpts, QV heading, Basil smoke/bees passage and two Bernard QV passages against scan. All eight margins and repeated statements preserved. Source lachrymosum retained rather than silently normalized."
+    },
+    {
+      "id": "PA86-IA1",
+      "status": "compared",
+      "detail": "Compared three Bernard QV passages, QVI heading, TrueLife6 and GregoryMorals2, including five margins directly against scan. Enlarged crop confirms vidente me (existing English correct); all hearing/touching/smelling questions retained."
+    },
+    {
+      "id": "PA87",
+      "status": "compared",
+      "detail": "Compared LocusIX seven-point outline, seven Scripture catena entries, QI heading and Basil opening/margin against scan. Historical Genesis3 label retained and flagged; no omitted entry or clause."
+    },
+    {
+      "id": "PA87-IA1",
+      "status": "compared",
+      "detail": "Compared two Chrysostom Genesis13 extracts and four SpiritSoul passages with all six margins directly against scan. Technical enumerations and distinctions sense/imagination/reason/intellect/intelligence retained without collapse."
+    },
+    {
+      "id": "PA88",
+      "status": "compared",
+      "detail": "Compared SpiritSoul34 names, MagnitudeSoul, Gregory3spirits, QII/Origen, Lactantius and Jerome opening with six margins directly against scan. Printed Gregory repeated phrase and Lactantius servare vocabulary preserved with apparatus; all alternatives retained."
+    },
+    {
+      "id": "PA88-IA1",
+      "status": "compared",
+      "detail": "Compared Jerome conclusion, AmbroseParadise11, SpiritSoul41/45/39, OriginSoul1.6/15 and opening16 with six margins against scan. All four origin alternatives, the Cyril attribution, and distinctions between creation/institution preserved."
+    },
+    {
+      "id": "PA89",
+      "status": "compared",
+      "detail": "Compared OriginSoul16 ending,18,19,4.6,4.11, Letter157, Questions23 opening and all seven margins directly against scan. Four-count wording and all actually printed clauses preserved; no missing fourth argument invented."
+    },
+    {
+      "id": "PA89-IA1",
+      "status": "compared",
+      "detail": "Compared full Questions23 continuation, prophet/Exodus quotations and body-house argument, Luther1546 heading, three-part syllogism and reply through corruptible, plus margin directly against scan. All argumentative steps and source dating retained."
+    },
+    {
+      "id": "PA90",
+      "status": "compared",
+      "detail": "Compared complete scan directly with English: corruptibility syllogism, extended Luther reply on Augustine and tradux, second argument and opening reply; fac nostrum uncertainty already explicitly footnoted; no new correction."
+    },
+    {
+      "id": "PA90-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly with English: Luther continuation on original sin, soul/body corruption, separability argument and blood/grain reply, private conclusion; all content and boundaries retained, no new correction."
+    },
+    {
+      "id": "PA91",
+      "status": "compared",
+      "detail": "Compared complete scan directly: final Luther arguments/replies, 1 Cor 15 and Psalm 50 wording, synecdoche and regenerated-parent objection/circumcision analogy; full sequence preserved."
+    },
+    {
+      "id": "PA91-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: QIII heading, Tertullian, Basil, De spiritu et anima 14/41 and all four marginalia; source attributions and doctrinal formulations faithfully retained."
+    },
+    {
+      "id": "PA92",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Bernard, QIIII, Jerome, Ambrose Noah/Isaac, Augustine Origin; five marginalia and unusual visible/impentitence readings are retained with existing notes; no new omission."
+    },
+    {
+      "id": "PA92-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Augustine continuation, Bernard 48, City of God 14.3/15 including both Virgil quotations and printed justice anomaly, QV and Hilary opening; all margins and headings retained."
+    },
+    {
+      "id": "PA93",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Hilary continuation, Augustine Origin 3 and Spirit/Soul 35 including printed divided reading already disclosed, QVI/Irenaeus and Cyprian opening; all marginalia retained."
+    },
+    {
+      "id": "PA93-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Cyprian continuation, City of God 21.3 and three Tertullian excerpts on flesh instrument/partner/salvation hinge; margins and crossing sentence preserved."
+    },
+    {
+      "id": "PA94",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Tertullian continuations and garbled printed extra words (already explicitly disclosed), Chrysostom Genesis 13/John 1 and margins; enlarged bottom margin yields correction similitudine ostenditur (shown by a comparison)."
+    },
+    {
+      "id": "PA94-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: John continuation/23, City of God repeated pain excerpt including printed non, Spirit/Soul 3, Jerome horse/tutor analogies, QVII/Chrysostom opening and all margins; no new correction."
+    },
+    {
+      "id": "PA95",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Chrysostom conclusion/repeated excerpt, Spirit/Soul 30, Bernard 107, all margins, new locus X heading and outline I–V; no new discrepancy."
+    },
+    {
+      "id": "PA95-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: outline VI and every Scripture testimony Genesis through Psalm 143, including repeated/misnumbered Genesis 2/9 and Psalm 130 labels retained with existing notes; no new discrepancy."
+    },
+    {
+      "id": "PA96",
+      "status": "compared",
+      "detail": "Compared complete scan directly: every remaining Scripture testimony Ecclesiastes through Jeremiah, QI/Irenaeus, two Lactantius excerpts, Bernard opening and margins. Printed tender dwelling and Ecclesiastes 13 anomalies retained; no new correction."
+    },
+    {
+      "id": "PA96-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Bernard continuation, QII/Lactantius, Chrysostom and Augustine, QIII/Lactantius opening, all five marginalia and headings; no new correction."
+    },
+    {
+      "id": "PA97",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Lactantius image/Gentile report, Greek and Latin Sibyl lines both retained, Prometheus paragraph, Basil 10 and Ambrose form/counsel opening; all margins preserved."
+    },
+    {
+      "id": "PA97-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: four Ambrose passages and margins, Augustine John 18 and Salutary Instructions 3; correction proposed for resultavit (resounded) versus repeated; remaining text faithfully rendered."
+    },
+    {
+      "id": "PA98",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Salutary Instructions conclusion, QIIII and three Origen excerpts, Lactantius Y-road opening; full sequence and margins retained."
+    },
+    {
+      "id": "PA98-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Y-road continuation with printed non already disclosed, Cyprian insoluble question, Chrysostom, four Ambrose passages, Augustine infant question opening and every marginalium; no new discrepancy."
+    },
+    {
+      "id": "PA99",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Augustine infants continuation, three Gregory Nazianzen passages with their margins, Augustine John 7 opening. No new discrepancy."
+    },
+    {
+      "id": "PA99-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Augustine continuation and margin, QV/Lactantius three times and Fates verse, Cyprian patience, Chrysostom 8 and 19 opening. Printed occat is explicitly disclosed by existing note."
+    },
+    {
+      "id": "PA100",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Chrysostom 19 continuation and next excerpt, Ambrose sermon 42/Good of Death 2, Augustine Meditations 21 and next opening; all margins retained."
+    },
+    {
+      "id": "PA100-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Meditations humors list, Augustine homily 28/Contrition 1, Jerome two excerpts, and five marginalia including clay versus glass distinction; no new discrepancy."
+    },
+    {
+      "id": "PA101",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Jerome closing paradox, five Bernard excerpts and all margins. Death/worms and birth imagery fully retained; no new discrepancy."
+    },
+    {
+      "id": "PA101-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Bernard seven/eight list with existing disclosure, Martin and Advent excerpts, QVI/Chrysostom full animal-help passage and all margins; no new discrepancy."
+    },
+    {
+      "id": "PA102",
+      "status": "compared",
+      "detail": "Compared complete scan directly: locus XI heading/outline I–V and every Genesis–Proverbs 20 testimony; Latin-specific formulations retained, no new omission."
+    },
+    {
+      "id": "PA102-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: every testimony Proverbs 21 through Romans 7, including John 1 tense, abbreviated John 12 and no replacement with conventional Bible wording; no new correction."
+    },
+    {
+      "id": "PA103",
+      "status": "compared",
+      "detail": "Compared complete scan directly: final catena, QI two definitions, QII threefold will opening. Enlarged Philippians crop confirms in nobis as already footnoted; no correction. Printed sine sui amoris likewise retained with disclosure."
+    },
+    {
+      "id": "PA103-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Calling Gentiles continuation/3, evil-good will and four passions excerpts, five margins. Enlarged nature/quality margin checked; no new discrepancy."
+    },
+    {
+      "id": "PA104",
+      "status": "compared",
+      "detail": "Compared complete scan directly: four-passions conclusion, QIII, two Origen excerpts, Chrysostom Advent, Jerome three Pelagian excerpts/Jeremiah 9, and all seven margins; no new discrepancy."
+    },
+    {
+      "id": "PA104-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Jeremiah 10/16/18, three Ctesiphon excerpts, Pelagian free-will excerpt, Augustine opening and all margins; no new discrepancy."
+    },
+    {
+      "id": "PA105",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Grace 12 conclusion/16, Rebuke 1, Prologue two excerpts, Spirit/Letter 3, three Two Letters excerpts and II.5 opening. Enlarged final heading confirms book 2; all margins preserved."
+    },
+    {
+      "id": "PA105-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: II.5 conclusion, Soliloquies 25, printed Bernard Nature/Grace, John 55, three anti-Pelagian excerpts through next-page boundary; no new correction."
+    },
+    {
+      "id": "PA106",
+      "status": "compared",
+      "detail": "Compared complete scan directly: whole-man corruption continuation, Catholic definition, Augustine sermons 6/10/11, Enchiridion 29, Innocence 121, Orange and eight marginalia; no new discrepancy."
+    },
+    {
+      "id": "PA106-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Perfection first/last excerpts, City of God 13, John 7 sheep/coin, sermon wounded nature, Psalm 98 illness analogy and six margins; no new discrepancy."
+    },
+    {
+      "id": "PA107",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Bernard, Maxentius, City of God 5.9, QIIII and Origen 20, all margins. Distinctions of power/will and drawn/compelled language retained."
+    },
+    {
+      "id": "PA107-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: two City of God excerpts, John 49, Cyprian, four Jerome entries, Ambrose opening, all nine margins; no new discrepancy."
+    },
+    {
+      "id": "PA108",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Ambrose conclusion, Calling Gentiles II.9, homily 14, Grace16, Rebuke3/8, Dogmas27 and six margins; no new discrepancy."
+    },
+    {
+      "id": "PA108-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Dogmas32, MeritsII.5, Deuteronomy15, John81, three anti-Pelagian excerpts and beast analogy opening; seven full margins retained, no new discrepancy."
+    },
+    {
+      "id": "PA109",
+      "status": "compared",
+      "detail": "Compared complete scan directly: beast/rider comparison, Augustine I.125, letters89/91, Psalm142 and Innocence22 opening; all six marginal notes preserved. No new discrepancy."
+    },
+    {
+      "id": "PA109-IA1",
+      "status": "compared",
+      "detail": "Compared complete scan directly: Innocence22 conclusion, Reply10 and Bernard Grace/FreeChoice quotations; existing iudicia note checked against enlarged source, retained as disclosed. No new discrepancy."
+    },
+    {
+      "id": "PA110",
+      "status": "compared",
+      "detail": "Compared full enlarged scan directly: Bernard continuation plus three excerpts; four Fulgentius excerpts; seven margins. Printed salvare preserved with existing editorial note; no new discrepancy."
+    },
+    {
+      "id": "PA110-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan directly: two Fulgentius excerpts and QuestionV Augustine Spirit30, PelagiansIII excerpts, half-dead man and innkeeper opening; all six margins retained. No new discrepancy."
+    },
+    {
+      "id": "PA111",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan: innkeeper conclusion, lost sheep, letter39 and three Bernard excerpts with five margins, including source order of three freedoms. No new discrepancy."
+    },
+    {
+      "id": "PA111-IA1",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan: LocusXII contentsI–VII and full opening scriptural catena through Romans8 page break. Historical chapters and clauses retained; no new discrepancy."
+    },
+    {
+      "id": "PA112",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan: catena conclusion, QuestionsI/II Origen, Jerome, Spirit5 and anti-Pelagian opening; full arguments and headings preserved. No new discrepancy."
+    },
+    {
+      "id": "PA112-IA1",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan: anti-Pelagian conclusion, Predestination10, Bernard and four Fulgentius passages with margins. All distinctions/negations retained. No new discrepancy."
+    },
+    {
+      "id": "PA113",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Fulgentius conclusion and final excerpt, QuestionIII Chrysostom twice, CallingGentilesI.7/II.8, all margins. Full infant-election argument retained. No new discrepancy."
+    },
+    {
+      "id": "PA113-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: CallingGentiles unspecifiedbook5, Nebuchadnezzar/Pharaoh, John26, PelagiansVI; four margins and all clauses retained. No new discrepancy."
+    },
+    {
+      "id": "PA114",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: seven Augustine excerpts with seven margins; curtailed two-godly-persons sentence and Confessions6 wording retained as source. No new discrepancy."
+    },
+    {
+      "id": "PA114-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Perseverance7/Ephesians continuation and Sermons7,11,20 with four margins; final sin-conviction wording and equality wording checked as printed. No new discrepancy."
+    },
+    {
+      "id": "PA115",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: sermon20 conclusion, QIIII and Origen/Cyril/Epiphanius passages, four margins. One grammatical/contrast correction proposed in Epiphanius ending."
+    },
+    {
+      "id": "PA115-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: JeromeIII, Reply13, John55, Innocence379 and FreeChoiceIII.3 with five margins. Source oddity future-memory retained with existing note. No new substantive discrepancy."
+    },
+    {
+      "id": "PA116",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: FreeChoiceIII continuation, two Fulgentius, Justin58 and Predestination2; all five margins and distinctions retained. No new discrepancy."
+    },
+    {
+      "id": "PA116-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Seneca five lines, QuestionV IrenaeusIII.41, OrigenGenesisIII, BasilPsalm49, EpiphaniusII.69 and Chrysostom opening; six margins. No new discrepancy."
+    },
+    {
+      "id": "PA117",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Chrysostom analogy conclusion/Fall, Jerome twice, Ambrose twice, FaithPeter33/34; all six margins, actualis boundary retained. No new discrepancy."
+    },
+    {
+      "id": "PA117-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: FaithPeter34 conclusion, timelessness, QuestionVI Tertullian/Epiphanius/Reply3/Questions36 and five margins. Existing Epiphanius accusative-participle uncertainty checked and accurately disclosed."
+    },
+    {
+      "id": "PA118",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Perseverance8, MeritsI.2, Enchiridion58, FreeChoiceIII.3, PredestinationGrace5/14 and five margins. Clarification proposed for Enchiridion negative scope; all text retained."
+    },
+    {
+      "id": "PA118-IA3",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Predestination14 conclusion, two Monimus quotations and CityV.9 opening; three margins. Printed greater-justice and doubled-negation anomalies retained and disclosed by existing notes."
+    },
+    {
+      "id": "PA118-IA1",
+      "status": "compared",
+      "detail": "Visually verified duplicate of PA117-IA1 from actualis opening through Questions36 and August catchword. Text audited in canonical PA117-IA1 and rightly translated once."
+    },
+    {
+      "id": "PA118-IA2",
+      "status": "compared",
+      "detail": "Visually verified duplicate of PA118 from Perseverance8 through Predestination14 and tionis catchword. Text audited in canonical PA118 and rightly translated once."
+    },
+    {
+      "id": "PA119",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: CityV.9 continuation and three Cyril/Alexander passages with all three margins. Philosophical argument complete; no new discrepancy."
+    },
+    {
+      "id": "PA119-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: CyrilIII conclusion, QVII CyrilJohnVIII.21 and two Chrysostom excerpts; all three margins, Hosea/Exodus/Romans quotations retained. No new discrepancy."
+    },
+    {
+      "id": "PA120",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: CallingGentilesII.8 (heading enlarged crop confirms8), unspecifiedbook5, II.9, AmbroseRomans9; four complete margins and universal-benefits argument retained. No new discrepancy."
+    },
+    {
+      "id": "PA120-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Replies4/12, FaithPeter35 and Enchiridion99 opening, three margins. All reversals/negative clauses and original-guilt language retained. No new discrepancy."
+    },
+    {
+      "id": "PA121",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Enchiridion99 conclusion, PredestinationGrace5, SaintsI.17 and four Fulgentius passages with six margins; source abrupt aut istum formulation retained. No new discrepancy."
+    },
+    {
+      "id": "PA121-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: LocusXIII outlineI–VIII, Genesis3/5/6 and Job4 opening. Entire Genesis narrative and outline retained. No new discrepancy."
+    },
+    {
+      "id": "PA122",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan including all Job, Wisdom, Ecclesiasticus, Psalms, both Esdras variants and NT catena. Proposed historical Job15 heading correction and revised note; separately confirmed printed Job54. All quoted passages retained."
+    },
+    {
+      "id": "PA122-IA1",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan: QI EpiphaniusI.3.36, Ambrose/Augustine definitions, PelagiansIV, Fulgentius and Thomas; six margins and source wording retained. No new discrepancy."
+    },
+    {
+      "id": "PA123",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan: QII Tertullian, Cyprian, Lactantius with separate Greek and Latin verse translations, Chrysostom, Jerome47 and Ambrose opening; six margins retained. Ambrose source missing-negative preserved with note."
+    },
+    {
+      "id": "PA123-IA1",
+      "status": "compared",
+      "detail": "Compared complete enlarged scan: Ambrose conclusion and next excerpt, NatureGrace3, John3, PelagiansII twice, Julian and Monimus opening; seven margins. No new discrepancy."
+    },
+    {
+      "id": "PA124",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Monimus continuation/two further excerpts, EpistleJohn4, QIII OrigenLeviticus12; all three margins, forty-day purification and two-birth argument retained. No new discrepancy."
+    },
+    {
+      "id": "PA124-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: AmbroseRomans7 and six Augustine passages with seven margins. Defective JulianII phrase checked against print and existing explicit uncertainty retained. No new discrepancy."
+    },
+    {
+      "id": "PA125",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: printed124 repeat confirmed; Sermon14, BaptismInfants, PelagiansV and two Bernard quotations with five margins. Source venerated-tree/last-conception/defective death wording all retained and disclosed. No new discrepancy."
+    },
+    {
+      "id": "PA125-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: QIIII TertullianDress, PelagiansIV, Questions127, BernardPurificationI; four margins and complete argument about infant suffering retained. No new discrepancy."
+    },
+    {
+      "id": "PA126",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Bernard conclusion, Pentecost and Nativity sermons, QV and three MarriageConcupiscence excerpts; five margins preserved. No new discrepancy."
+    },
+    {
+      "id": "PA126-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: two Sermon14 excerpts, QVI TwoLettersI.13/III.3 and three Julian excerpts/opening; six on-page margins preserved (next margin correctly attached to continued quotation). Erroneous running title noted. No new discrepancy."
+    },
+    {
+      "id": "PA127",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Julian conclusion, PredestinationGrace13, QVII IrenaeusIII.33, CyprianFootwashing, ChrysostomGenesis and tree opening with six margins. Printed conditionofgrace/voluntasnotatfault retained. No new discrepancy."
+    },
+    {
+      "id": "PA127-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: tree conclusion, EveMary, PelagiansIV antidote analogy, MeritsI.13/15 and FaithPeter; five margins retained. Source aseculo preserved with existing uncertainty. No new discrepancy."
+    },
+    {
+      "id": "PA128",
+      "status": "compared",
+      "detail": "Compared full enlarged scan and recropped Gregory passage: AugustineSermon14, GregoryOration, BernardWednesdayPentecost; all three margins. Gregory medicata/medicitate construction remains genuinely defective and explicitly flagged in the English; selective external search found thematic parallels but no secure exact source. No new discrepancy."
+    },
+    {
+      "id": "PA128-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: QVIII heading, two Cyprian excerpts, AmbroseRomans7 and three AugustineMerits excerpts; all six margins. No new discrepancy."
+    },
+    {
+      "id": "PA129",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: MarriageI.25, BaptismInfants tyrant, WordsApostle conflict, PelagiansV yoke and two further excerpts; all six margins and concluding lines preserved. No new discrepancy."
+    },
+    {
+      "id": "PA129-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: chapterXIIII heading, all seven numbered questions, all Scripture entries Genesis2 through Deuteronomy11:18 including final line before catchword. Source anomalies gardens and Exodus15 construction already disclosed. No new discrepancy."
+    }
+  ],
+  "complete": true,
+  "source_captures_compared": 132,
+  "canonical_translated_pages": 130,
+  "duplicate_captures": 2,
+  "remaining_historical_uncertainties": "Existing notes retained; scan fidelity is not an assertion that all historical author/title/chapter attributions have been externally authenticated. PA128 Gregory medicata/medicitate remains unresolved after selective search."
+}

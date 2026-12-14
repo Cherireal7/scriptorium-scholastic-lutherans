@@ -1,0 +1,1061 @@
+{
+  "scope": "Question headings apparently missing Answer in current whole-volume master; source heading regions only, not additional body audits.",
+  "complete": true,
+  "verified": [
+    {
+      "candidate_number": 1,
+      "page": "PA1",
+      "heading": "## Question I. What Is God?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 2,
+      "page": "PA2-IA1",
+      "heading": "## Question. Is God Everywhere, Hearing and Seeing All Things?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 3,
+      "page": "PA4-IA1",
+      "heading": "## Question. Is God Merciful, Clement, Patient, etc.?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 4,
+      "page": "PA6",
+      "heading": "## Question. Is God Unsearchable, Incomprehensible, Mighty and True, etc.?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 5,
+      "page": "PA8-IA1",
+      "heading": "## Question. Does God Take Care of Human Affairs?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 6,
+      "page": "PA11",
+      "heading": "## Question I. Is the Mystery of Trinity and Unity to Be Adored by Faith, and Not Searched Out Too Curiously by Reason?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 7,
+      "page": "PA11-IA1",
+      "heading": "## Question II. What Is the Devout and Catholic Confession of Unity and Trinity, and the Explanation of the Same Mystery?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 8,
+      "page": "PA14-IA1",
+      "heading": "## Question III. Are the Outward Actions and Works of the Persons of the Trinity Inseparable?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 9,
+      "page": "PA15",
+      "heading": "## Question IIII. Are Father and Son Names of Relation?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 10,
+      "page": "PA15-IA1",
+      "heading": "## Question V. Are the Godhead, Majesty, Eternity, and Power of the Persons of the Trinity Equal?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 11,
+      "page": "PA17",
+      "heading": "## Question VI. Is the Adoration of the Persons of the Trinity Equal, One and the Same?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 12,
+      "page": "PA17-IA1",
+      "heading": "## Question VII. What Distinction of Persons in the Trinity Must Be Held and Maintained?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 13,
+      "page": "PA18-IA1",
+      "heading": "## Question VIII. Are Testimonies, Judgments, and Traces of the Trinity and Unity of God\u2019s Substance Expressed Even in Creatures?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 14,
+      "page": "PA20",
+      "heading": "## Question IX. How Cautiously, Reverently, and Without Curiosity Must the Ineffable Generation of the Son from the Father and the Procession of the Holy Spirit from Both Be Explained?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 15,
+      "page": "PA22-IA1",
+      "heading": "## Question X. In Confessing Unity and Trinity, Is There Cutting, Division, Extension, or Confusion\u2014or Rather a Secret and Imperceptible Communion and Distinction?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 16,
+      "page": "PA23-IA1",
+      "heading": "## Question XI. Was the Mystery of the Trinity Not Entirely Unknown Even to the Gentiles and Philosophers?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing italic Answer label verified; no insertion required."
+    },
+    {
+      "candidate_number": 17,
+      "page": "PA26-IA1",
+      "heading": "## Question I. With What Reverence Is the Incarnation of the Son of God to Be Considered, and What Is the Greatness and Excellence of This Benefit?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing English Answer label verified, including placement after introductory or marginal material; no insertion required."
+    },
+    {
+      "candidate_number": 18,
+      "page": "PA29",
+      "heading": "## Question II. Why Did the Son of God Will to Descend and Assume Flesh?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing English Answer label verified, including placement after introductory or marginal material; no insertion required."
+    },
+    {
+      "candidate_number": 23,
+      "page": "PA47",
+      "heading": "## Question I. What Is the Communication of the Attributes of Christ\u2019s Natures in His Death and Passion, Which Is to Be Adored and by No Means Searched Out by Reason, according to Which the Son of God Is Truly Said to Have Suffered and Died in the Flesh Assumed, while Remaining Impassible and Immortal in the Divinity Which He Shares with God the Father?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing English Answer label verified, including placement after introductory or marginal material; no insertion required."
+    },
+    {
+      "candidate_number": 24,
+      "page": "PA59-IA1",
+      "heading": "## Question II. What Is the Use and Fruit of Christ\u2019s Passion and Death?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing English Answer label verified, including placement after introductory or marginal material; no insertion required."
+    },
+    {
+      "candidate_number": 25,
+      "page": "PA61-IA1",
+      "heading": "## Question III. How Great Is the Price of Redemption, and with What Veneration Should Meditation on the Passion Be Embraced?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing English Answer label verified, including placement after introductory or marginal material; no insertion required."
+    },
+    {
+      "candidate_number": 77,
+      "page": "PA127",
+      "heading": "## Question VII. How Are the Things Lost Through Adam Restored Through Christ, and the Evils Inflicted Through the Same Taken Away Through Christ? Etc.",
+      "printed_label": null,
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "No Responsio is printed between question VII and Irenaeus; no Answer should be invented."
+    },
+    {
+      "candidate_number": 86,
+      "page": "PA141-IA1",
+      "heading": "## Question I. What is repentance? What does it mean to practise repentance?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing English Answer label verified, including placement after introductory or marginal material; no insertion required."
+    },
+    {
+      "candidate_number": 134,
+      "page": "PA205",
+      "heading": "## Question I. Was the power of the keys given by Christ to Peter alone, or also to the other apostles and their successors?",
+      "printed_label": "Responsio",
+      "method": "Direct enlarged-scan heading-region reading",
+      "result": "Existing English Answer label verified, including placement after introductory or marginal material; no insertion required."
+    }
+  ],
+  "total_questions_in_inventory": 171,
+  "english_answers_in_inventory": 170,
+  "fresh_source_label_checks": 24,
+  "additional_insertions_required": 0,
+  "finding": "Initial narrow detector falsely flagged italic labels and labels after question continuations. All 24 candidates were visually inspected: 23 already retain the printed Responsio; PA127 XIII QVII has no printed Responsio and rightly has no Answer. No new insertion is proposed.",
+  "limitations": "This global pass newly verifies source heading regions of the 24 listed candidates only; the other question labels are text-inventoried here, not claimed as freshly image-verified by this supplemental pass. Full body audits separately verify their assigned ranges.",
+  "inventory": [
+    {
+      "heading": "## Question I. What Is God?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question. Is God Everywhere, Hearing and Seeing All Things?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question. Is God Merciful, Clement, Patient, etc.?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question. Is God Unsearchable, Incomprehensible, Mighty and True, etc.?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question. Does God Take Care of Human Affairs?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. Is the Mystery of Trinity and Unity to Be Adored by Faith, and Not Searched Out Too Curiously by Reason?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. What Is the Devout and Catholic Confession of Unity and Trinity, and the Explanation of the Same Mystery?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Are the Outward Actions and Works of the Persons of the Trinity Inseparable?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Are Father and Son Names of Relation?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Are the Godhead, Majesty, Eternity, and Power of the Persons of the Trinity Equal?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. Is the Adoration of the Persons of the Trinity Equal, One and the Same?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. What Distinction of Persons in the Trinity Must Be Held and Maintained?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VIII. Are Testimonies, Judgments, and Traces of the Trinity and Unity of God\u2019s Substance Expressed Even in Creatures?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IX. How Cautiously, Reverently, and Without Curiosity Must the Ineffable Generation of the Son from the Father and the Procession of the Holy Spirit from Both Be Explained?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question X. In Confessing Unity and Trinity, Is There Cutting, Division, Extension, or Confusion\u2014or Rather a Secret and Imperceptible Communion and Distinction?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XI. Was the Mystery of the Trinity Not Entirely Unknown Even to the Gentiles and Philosophers?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. With What Reverence Is the Incarnation of the Son of God to Be Considered, and What Is the Greatness and Excellence of This Benefit?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Why Did the Son of God Will to Descend and Assume Flesh?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What Is the Explanation of the Adorable Mystery of the Inseparable Union of Christ\u2019s Two Natures in One Person, and of the Communication of Attributes?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. What Rules Must Be Observed concerning the Union and the Communication of the Attributes of Christ\u2019s Natures?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Is Christ, True and Perfect God and Man, Mediator between God and Man according to Both Natures? And so Forth.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. Is Christ\u2019s Flesh, or His True Humanity Assumed by the Divinity and United to the Deity, to Be Adored?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What Is the Communication of the Attributes of Christ\u2019s Natures in His Death and Passion, Which Is to Be Adored and by No Means Searched Out by Reason, according to Which the Son of God Is Truly Said to Have Suffered and Died in the Flesh Assumed, while Remaining Impassible and Immortal in the Divinity Which He Shares with God the Father?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 233
+    },
+    {
+      "heading": "## Question II. What Is the Use and Fruit of Christ\u2019s Passion and Death?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. How Great Is the Price of Redemption, and with What Veneration Should Meditation on the Passion Be Embraced?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. State the Oracles of the Sibyls and Apollo Concerning Christ\u2019s Passion and Nativity",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What Is the Explanation of the Mystery of the Resurrection and Ascension of Christ, the Son of the Living God?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. With What Faith Is Christ\u2019s Resurrection to Be Embraced?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What Is the Fruit and Significance of Christ\u2019s Resurrection?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. Is the Holy Spirit\u2019s Divinity Equal, and Does He Proceed from the Father and the Son?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. What Is the Explanation of the Giving of the Holy Spirit?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What Is the Holy Spirit\u2019s Working, Power, and Efficacy in the Saints, and How Great Is It?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. How and Why Did the Holy Spirit Appear in the Form of a Dove and in Tongues of Fire?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. In How Many Senses Is \u201cSpirit\u201d Used, and What Different Names Does It Have?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What Is That Marvellous Wisdom by Which God Has Manifested Himself to Men in the Creation of the World, so That the Invisible May Be Known from Visible Things, Even so That He May Be Felt with the Hands? Acts 12, etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. What Is the Cause of the World\u2019s Creation, and How Far Should This Be Investigated?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Must We Believe That God Still Creates Today and Governs Created Things, and Therefore That from Every Creature We Must Return to the Creator and Glorify Him Alone in All His Works? Romans 1, etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Were All Things Created for Man\u2019s Benefit and to Display God\u2019s Magnificence, Even Those Which Seem Evil, Harmful, and Useless?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. With What Reverence and Diligence Should the Creation of All Things, and Each Thing Separately, Be Considered, and How Greatly Does Man Surpass the Other Creatures?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What Are Angels? Whence Do They Have Holiness? When Were They Created? Are All Equal in Dignity?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. How Do Angels Assume Human Bodies and Lay Them Aside Once Assumed?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What Are the Offices of Angels toward Men?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Are Angels Assigned as Guardians to Individual Godly Persons?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. What Kind of Life Ought to Be Lived in View of the Guardianship and Presence of Angels?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. In What Things Do Angels Differ from Men?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What Is the Soul, and What Is It Like?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Whence Does the Soul Derive Its Origin?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What kind of union is there between soul and body?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Whence does the soul derive vices and defilement?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Is the soul whole in each individual part of the body?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. What are the soul\u2019s operations in the flesh?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. What is the state of souls after departure from the body?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. Why was man created by God?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Why was man created naked by God?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What is man\u2019s creation like, and how far does he excel all other creatures?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. How great is the vanity of this life?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. How great are the brevity and calamity of this life?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. By what wondrous mercy has God in great part mitigated the calamities of this life?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What is free choice?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. How many kinds of will are there in man?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Does man have free choice to act well and badly, or only badly?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. If free choice exists only in evil things, whence comes the good will for good and godly action in the regenerate?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. By whom and how is wounded free choice healed?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What does it mean to be predestined, foreknown, and provided for?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. What is the difference between providence, foreknowledge, predestination, purpose, etc.?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Are the secrets of predestination to be investigated too curiously?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Is God's foreknowledge the cause of sin? And does it impose a fatal necessity?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Does anything take place without God's foreknowledge?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. Does God remain just, so that there is no iniquity with him in electing and rejecting, in condemning and saving?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. What is the cause of election and reprobation? And can the elect perish, and conversely? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What Is Original Sin?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Whence Comes Original Sin?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What Is the Propagation of Original Sin Like?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. How Great Is Original Sin?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Why Are Children Born of Regenerate and Holy Parents Not Holy, but Unclean and Needing to Be Washed by Baptism? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. How Is Sin Remitted and Taken Away in Baptism?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. How Are the Things Lost Through Adam Restored Through Christ, and the Evils Inflicted Through the Same Taken Away Through Christ? Etc.",
+      "english_answer_present": false,
+      "answer_offset_after_heading": null
+    },
+    {
+      "heading": "## Question VIII. Of What Kind and How Great Are the Concupiscence and Struggle of the Flesh Against the Spirit Which Remain in the Saints After Baptism?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. Why Was the Law Enacted? When and to Whom Was It Given?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. What is the distinction between Law and Gospel?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What is the office of the law?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Is the law opposed to faith and contrary to Christ, or rather a tutor leading to Christ? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Is there righteousness before God in the law?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. How, and by whom, are those subject to the curse of the law delivered?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. Is the law good, given by the good God, even on this very account, that it reveals and aggravates sin and kills transgressors? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What is repentance? What does it mean to practise repentance?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 139
+    },
+    {
+      "heading": "## Question II. Does God await the conversion of the ungodly with his ineffable gentleness? Does he grant an interval and time for repentance? Does he call the wicked to repentance in various ways?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Must one always repent of sins? Is continual repentance necessary even for the holiest?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Is God's grace toward the penitent always greater than sin? Should one despair in sins, even in the gravest offences, or rather flee to God's grace? Should pardon be denied to the penitent?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Are the Sins of the Saints Set Forth in Scripture as a Consolation to the Penitent against Despair, Provided That, Having Fallen with Them, We Also Rise Again?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. Is Repentance at Any Time Too Late and Fruitless?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. What Is to Be Hoped Concerning Those Who Defer Repentance until the Agony of Death?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VIII. Must We Repent Even of the Smallest Offences? Is It Dangerous to Defer Repentance from Day to Day?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IX. Is Pardon to Be Hoped for Only in This Life, or Also in the Other?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question X. What Are the Force, Efficacy, and Power of True Repentance?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XI. What Evils and Dangers, and How Great, Follow Impenitence?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XII. Do the Hope of Repentance and the Greatness of God's Grace Grant Any Licence to Sin? Is It Dangerous to Relapse into Former Offences against Conscience?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XIII. Can Anyone Truly Practise Repentance by His Own Strength, without God's Help and Prevenient Mercy, So That Sins Are Therefore Forgiven Not through the Work and Worthiness of Repentance, but through God's Grace and Mercy Alone?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. Is It Permissible to Depart from God's Word? Is Anything to Be Added to or Taken Away from the Word? Is It Permissible to Discuss Divine Matters by Any Utterance Other Than the Divine?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Should the Reason for God's Works Be Demanded and Sought Out? Should Things Not Revealed in the Word Be Investigated with Curiosity? Is It Better to Be Ignorant of Certain Things Than to Err by Seeking Them?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Are All Things Necessary for Salvation Handed Down in the Apostolic Writings, So That Therefore Every New Doctrine Differing from the Apostolic Letters Must Be Condemned?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Who Is the Best Reader and Interpreter of Scripture? And Where Is the Understanding of Scripture to Be Sought?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. How Are Interpreters of Scripture to Be Read? And in What Do Other Writings Differ from the Sacred Writings?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. What Are the Distinctive Character and Authority of Holy Scripture? What Are Its Force, Efficacy, and Power?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. Does Holy Scripture Become Clearer and Shine Forth More through the Attacks of Heretics?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What Is the Church? Whence Does It Arise? Has the One Church Dispersed throughout the Whole World Preserved the Doctrine Handed Down by the Apostles?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Where Is the Church to Be Sought?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Is the Church Built upon an Immovable Foundation That Will Never Collapse: Peter's Confession?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. How Does the Church Spread, Even under the Greatest Persecution and Suppression?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. Whether good and evil people have always been together in the Church, to be separated only at the end of the world",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. Whether the Church is ever barren and without true members dwelling with one accord in one house",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. Who ought to be cast out of the Church? Who are those who separate themselves and depart from the Church?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VIII. What use ought to be made of ecclesiastical goods? Whether they can be transferred to profane uses",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What are the dignity, authority, and excellence of the office of bishops and ministers of the Word?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. How ought the election of bishops and ministers to take place, and what sort of people should be elected?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What are the duties of bishops and ministers?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. With what doctrine, conduct, and life ought ministers to be endowed, so that they may edify by doctrine and life together?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. What ought ministers' dispositions toward their hearers to be in reproving and chastising? How ought they to correct? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. How and to what extent must bishops and ministers be obeyed?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. Is it lawful for ministers of the Word also to read secular literature?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VIII. Can even wicked ministers teach and administer the sacraments?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IX. Ought ministers of the Word to dispense freely what they have received freely, and to flee avarice as a plague?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question X. Ought bishops and ministers to care for the poor?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XI. Are judicial and civil affairs forbidden to bishops and ministers, and only matters of faith permitted? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XII. Is it lawful for ministers to possess earthly property?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XIII. Ought ministers of the Word to be supported by their hearers?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XIIII. Is it lawful for a bishop to pass from one church to another?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XV. What is the difference between a bishop, king, presbyter, deacon, and layman? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XVI. How great are the episcopal office and burden, on account of which ministers greatly need the Church's prayers?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XVII. Can bishops and ministers abandon their churches because of persecution or for another reason? Etc.",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XVIII. How great a wrath do those incur who speak evil of ministers or persecute them?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XIX. Is domination forbidden to ministers and service enjoined?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XX. Is the marriage of priests lawful?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. Was the power of the keys given by Christ to Peter alone, or also to the other apostles and their successors?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 148
+    },
+    {
+      "heading": "## Question II. Is the foundation of the Church immovable, to remain forever against the gates of hell?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What power of binding and loosing was given to the apostles, and of what kind is it?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Ought the Church to be more inclined to loose than to bind?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What is baptism? From where does it flow? What were its rites in the ancient Church?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Is there only one baptism in the one Church? Can it be repeated?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. What is the significance of baptism and of the triple immersion?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Why are we baptized in one name, not in many names?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V. How is uncleanness washed away in baptism? By whose virtue, generation, and power: water's, or rather that of the Word and the Holy Spirit?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VI. Does the dignity of baptism depend upon the dignity or unworthiness of the one baptizing?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VII. How, and to what extent, is sin taken away in baptism?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question VIII. What are the force, power, and efficacy of baptism?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IX. Do infants have need of baptism? Are infants to be baptized?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question X. Why is a holy person not born of one who is baptized and holy?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XI. Is one baptized by a heretic to be baptized again?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question XII. Ought the whole of life to be a time for remembering and meditating on baptism?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question I. What is sin? In how many ways is it committed? Who is called a sinner, ungodly, and unrighteous? What difference is there between sin and crime, and between sins of the mind and of the flesh, etc.?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question II. Who are and who are called the devil's sinners, and God's holy sinners, in whom sin does not condemn but is condemned, etc.?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question III. Are all the saints sinners, and subject throughout their whole life to the gravest infirmities and remnants of sin? Is any of God's elect without sin in this life, etc.?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question IIII. Where must the saints take refuge while the remnants of sin remain, so that sinning and having sinned may not harm them, etc.?",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 2
+    },
+    {
+      "heading": "## Question V",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 99
+    },
+    {
+      "heading": "## Question VI",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 80
+    },
+    {
+      "heading": "## Question I",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 65
+    },
+    {
+      "heading": "## Question II",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 103
+    },
+    {
+      "heading": "## Question I",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 89
+    },
+    {
+      "heading": "## Question II",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 127
+    },
+    {
+      "heading": "## Question III",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 129
+    },
+    {
+      "heading": "## Question IV",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 57
+    },
+    {
+      "heading": "## Question V",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 161
+    },
+    {
+      "heading": "## Question I",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 252
+    },
+    {
+      "heading": "## Question II",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 120
+    },
+    {
+      "heading": "## Question III",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 91
+    },
+    {
+      "heading": "## Question IV",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 72
+    },
+    {
+      "heading": "## Question V",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 120
+    },
+    {
+      "heading": "## Question VI",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 83
+    },
+    {
+      "heading": "## Question VII",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 37
+    },
+    {
+      "heading": "## Question VIII",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 112
+    },
+    {
+      "heading": "## Question IX",
+      "english_answer_present": true,
+      "answer_offset_after_heading": 58
+    }
+  ]
+}

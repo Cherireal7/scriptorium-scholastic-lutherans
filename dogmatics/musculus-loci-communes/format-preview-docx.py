@@ -59,7 +59,7 @@ def field(p, instr, placeholder=''):
     if placeholder: add(add(p,'r'),'t').text=placeholder
     add(add(p,'r'),'fldChar',fldCharType='end')
 
-def main(path):
+def main(path, reading_edition=False):
     with zipfile.ZipFile(path) as z: data={n:z.read(n) for n in z.namelist()}
     doc=E.fromstring(data['word/document.xml']); body=doc.find(w('body'))
     originals=[copy.deepcopy(x) for x in body if x.tag!=w('sectPr')]
@@ -71,16 +71,21 @@ def main(path):
            para('Andreas Musculus',size=32),
            para('Volume I · Georg Baumann, Erfurt, 1563',size=22),
            para('The Scholastic Lutherans',size=24,before=500),
-           para('COMPLETE DRAFT · UNDER REVIEW',size=24,before=500),
-           para('Complete-volume draft · Verification in progress · 14 December 2026',size=20),pagebreak(),
+           para('ENGLISH READING EDITION' if reading_edition else 'COMPLETE DRAFT · UNDER REVIEW',size=24,before=500),
+           para('2026' if reading_edition else 'Complete-volume draft · Verification in progress · 14 December 2026',size=20),pagebreak(),
            para('Copyright © 2026 The Scholastic Lutherans translation team',size=19,before=1000,italic=True),
            para('Translated from the 1563 Latin edition, BSB witness BNBBAAAAcAAJ. Translation prepared with Astra.',size=19,italic=True),
            para('CC BY-NC-SA 4.0. The sixteenth-century source is in the public domain.',size=19,italic=True),boundary(front=True)]
     body.extend(front)
-    body.append(para('About This Working Preview',style='Heading1'))
-    body.append(para('This is a complete-volume draft, not a finished critical or reading edition. It contains the preliminary matter, all twenty-four main loci through their printed END, and both original indexes through the final FINIS. Source completeness, unresolved readings, historical citations and final typography remain under review. Disclosed gaps and uncertainties must not be taken as verified text.'))
-    body.append(para('The translation preserves repetitions, quotations, marginal notes and numbered arguments. Editorial footnotes disclose uncertain readings and historical citations. An earlier source discontinuity in the Basil passage at PA70-IA1/PA71 remains unresolved. Whole-volume source comparison and final publication verification are not complete.'))
-    body.append(para('The original index retains its source folio references; these do not refer to English pagination. Some source numerals obscured by annotations remain provisional. Duplicate captures and out-of-order index images are tracked in the progress ledger. This preview is not a claim of completed physical-source or citation verification.'))
+    body.append(para('About This Edition' if reading_edition else 'About This Working Preview',style='Heading1'))
+    if reading_edition:
+        body.append(para('This English reading edition translates Andreas Musculus’s first volume of Theological Commonplaces, printed by Georg Baumann at Erfurt in 1563. It includes the preliminary matter, all twenty-four loci and 171 questions, and both original indexes through FINIS. The translation has been compared throughout with the supplied Bayerische Staatsbibliothek witness, Google Books BNBBAAAAcAAJ. Repetitions, quotations, marginal notes and numbered arguments are retained.'))
+        body.append(para('The printed witness governs the translation, including biblical wording that differs from familiar English versions. Editorial notes identify uncertain readings, apparent printing errors, supplied words and consequential variants. Historical citations have been checked selectively; the compiler’s attributions and chapter numbering are preserved and are not all independently authenticated. The discontinuity in the Basil passage at PA70-IA1/PA71 remains unresolved. Its note distinguishes a separately translated parallel from the missing Latin; this edition does not claim to reconstruct a complete physical exemplar.'))
+        body.append(para('The modern contents refer to English pagination. The two original indexes retain their source folio references, including anomalous numerals; obscured readings remain explicitly provisional. The original index references have not been exhaustively reconciled with the body. Duplicate scan captures have been translated once, with their sequence documented in the accompanying audit records. These disclosed limitations remain part of the edition.'))
+    else:
+        body.append(para('This is a complete-volume draft, not a finished critical or reading edition. It contains the preliminary matter, all twenty-four main loci through their printed END, and both original indexes through the final FINIS. Source completeness, unresolved readings, historical citations and final typography remain under review. Disclosed gaps and uncertainties must not be taken as verified text.'))
+        body.append(para('The translation preserves repetitions, quotations, marginal notes and numbered arguments. Editorial footnotes disclose uncertain readings and historical citations. An earlier source discontinuity in the Basil passage at PA70-IA1/PA71 remains unresolved. Whole-volume source comparison and final publication verification are not complete.'))
+        body.append(para('The original index retains its source folio references; these do not refer to English pagination. Some source numerals obscured by annotations remain provisional. Duplicate captures and out-of-order index images are tracked in the progress ledger. This preview is not a claim of completed physical-source or citation verification.'))
     body.append(boundary(start=1))
     body.append(para('Table of Contents',style='TOCHeading'))
     toc=para();field(toc,'TOC \\o "1-1" \\h \\z', 'Update this field in Word or LibreOffice to display page numbers.');body.append(toc)
@@ -162,6 +167,12 @@ def main(path):
         grid.clear()
         for width in widths: add(grid,'gridCol',w=width)
         for row in rows:
+            # An entry and its source references must stay on the same page.
+            # Every index row fits comfortably on a page by itself.
+            trp=row.find(w('trPr'))
+            if trp is None:
+                trp=E.Element(w('trPr'));row.insert(0,trp)
+            prop(trp,'cantSplit')
             for cell,width in zip(row.findall(w('tc')),widths):
                 cp=cell.find(w('tcPr'))
                 if cp is None: cp=add(cell,'tcPr')
@@ -247,4 +258,4 @@ def main(path):
     with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED) as z:
         for n,v in data.items():z.writestr(n,v)
     print('House DOCX formatted:',path)
-if __name__=='__main__':main(Path(sys.argv[1]))
+if __name__=='__main__':main(Path(sys.argv[1]), '--reading-edition' in sys.argv)

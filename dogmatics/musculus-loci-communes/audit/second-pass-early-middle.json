@@ -1,0 +1,97 @@
+{
+  "range": "PA37–PA44-IA1 plus PA31 special sentence",
+  "manuscript_sha256": "ee35004a6c4fed2751b9123fd677e727b2ffcf8975c97ba409ac963665f95fd7",
+  "method": "Direct enlarged-scan comparison against English; raw OCR is badly incomplete and not authoritative. Coverage is only the individually listed reviewed pages.",
+  "pages": [
+    {
+      "id": "PA37",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: three TrinityV excerpts and TrinityVI dialogue through split petram; all four margins and speaker labels preserved. Source antecarnem and polemical gratitude phrasing already disclosed. No new discrepancy."
+    },
+    {
+      "id": "PA37-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: dialogue completion, RightFaith separation and glory excerpts, following one-line opening; two margins. Printed double negative in humanity/divineglory retained and disclosed. No new discrepancy."
+    },
+    {
+      "id": "PA38",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: continuation plus five RightFaith excerpts (last continues); six margins. Complete text retained. No new discrepancy."
+    },
+    {
+      "id": "PA38-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan plus enlarged crops of verum and inenarrabili: RightFaith worship completion, emptiedWord, Letter8 and birth excerpt; three margins. Two lexical corrections required."
+    },
+    {
+      "id": "PA39",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Letter10 habitation, all five anathemas, Letter29 through continuation; all three margins. Hypostasis/substance terminology and printed numbering preserved. No new discrepancy."
+    },
+    {
+      "id": "PA39-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Letter29 conclusion, Homilies1/4/7, JustinTrinity opening; four margins. No new discrepancy."
+    },
+    {
+      "id": "PA40",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Justin sun conclusion and temple, Ephesus anathemas/Toledo pointer, two Ignatius excerpts (second continues); three margins. No new discrepancy."
+    },
+    {
+      "id": "PA40-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Ignatius completion, Athenagoras, JohnTractates26/40, CreedIII.7, Felician12 and two Council pointers; five margins. No new discrepancy."
+    },
+    {
+      "id": "PA41",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: council pointers, QIIII, Origen, Cyprian, two Chrysostom excerpts, FaithPeter18, Augustine; six margins. Printed sinecarnis and postquam source difficulties are already expressly disclosed. No new discrepancy."
+    },
+    {
+      "id": "PA41-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: TrinityI, MaximinusI, FaithPeter births, two Gregory excerpts plus third opening; five margins. No new discrepancy."
+    },
+    {
+      "id": "PA42",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Gregory conclusion, Cyril, two Bernard excerpts, two Maxentius excerpts, Damascene assumption and next opening; seven margins. Propterveritatem and inassumptibile printed wording retained with notes. No new discrepancy."
+    },
+    {
+      "id": "PA42-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan and Hilary crop confirming naturis: Damascene continuation plus two excerpts, QV heading, Hilary, LactantiusIV.25, Epiphanius opening; six margins. No new discrepancy."
+    },
+    {
+      "id": "PA43",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Epiphanius continuation and next excerpt, Chrysostom1Timothy, AmbroseTimothy, AugustinePsalm134 opening; four margins. No new discrepancy."
+    },
+    {
+      "id": "PA43-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan: Psalm134 completion, Psalm85, ConfessionsX.42, Augustineconception, CyrilJohnXI.27, BernardAnnunciationIII, Fulgentius opening; five margins. No new discrepancy."
+    },
+    {
+      "id": "PA44",
+      "status": "compared",
+      "detail": "Compared full enlarged scan plus nunc crop: FulgentiusThrasamund completion and Donatus, QVI, AugustineSermon and Damascene opening; three margins. Nunc/unus difference against external Fulgentius now proposed for faithful rendering and note."
+    },
+    {
+      "id": "PA44-IA1",
+      "status": "compared",
+      "detail": "Compared full enlarged scan plus unitatem and nec crops: Damascene completion, CyrilJulianVI, two RightFaith excerpts (last continues); four margins. Printed unitatem is now proposed as explicitly marked conjectural repair; Julian negative difficulty was already disclosed."
+    }
+  ],
+  "complete": true,
+  "canonical_translated_pages": 16,
+  "special_PA31_pending": false,
+  "special_sentence_reviews": [
+    {
+      "id": "PA31",
+      "status": "compared_special_sentence_only",
+      "detail": "Full page inspected for context; CyrilAgainstJulianVI sentence recropped and parsed. Finitefuture ostendemus and comparative conferendam huic permit a rhetorical question without invented missing words. Two correction entries (body and note). Direct intermediary remains unverified; no claim of whole-page audit here, since root owns that record."
+    }
+  ]
+}

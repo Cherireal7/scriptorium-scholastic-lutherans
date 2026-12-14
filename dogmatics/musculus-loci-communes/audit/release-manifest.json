@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "edition": "Andreas Musculus, Loci communes theologici, Volume I, Erfurt: Georg Baumann,1563",
+  "witness": "BNBBAAAAcAAJ",
+  "status": "Finished English reading edition with disclosed textual and historical limitations",
+  "release_verified": true,
+  "manuscript_sha256": "ce6225514bc1cb8ccc2499ae048bf4320340953beb08b01f90a26133b64f0d65",
+  "pdf_pages": 1243,
+  "outputs": {
+    "pdf": {
+      "path": "review/Musculus-Theological-Commonplaces-1563-Vol-I-English.pdf",
+      "sha256": "f401db634cb5690ef7774a77a55d7b076e84546b44e75d6717af42798bf48397"
+    },
+    "docx": {
+      "path": "review/Musculus-Theological-Commonplaces-1563-Vol-I-English.docx",
+      "sha256": "c3a9817393fc5e59d98a188957a7a26793116639438f80c1639d09ad60f2f351"
+    }
+  },
+  "canonical_text_images_compared": 545,
+  "listed_images_accounted_for": 554,
+  "loci": 24,
+  "questions": 171,
+  "source_paragraphs": 12630,
+  "footnote_occurrences": 2614,
+  "unique_footnotes": 2600,
+  "consequential_citation_review_complete": true,
+  "exhaustive_historical_authentication": false,
+  "physical_completeness_beyond_supplied_witness_verified": false,
+  "source_index_all_targets_reconciled": false,
+  "limitations": [
+    "Basil PA70-IA1/PA71 discontinuity: Greek parallel provided distinctly; missing Latin not invented.",
+    "Obscured or anomalous original-index references remain marked; target-body reconciliation not exhaustive.",
+    "Historical attributions and exact intermediary editions selectively checked; unresolved identifications disclosed."
+  ],
+  "verification_records": [
+    "second-pass-coverage.json",
+    "correction-integration.json",
+    "export-integrity.json",
+    "numbering-integrity.json",
+    "link-health.json",
+    "answer-label-verification.json",
+    "final-visual-review-body.json",
+    "final-visual-review-front-index.json"
+  ],
+  "scripts": {
+    "build-preview.py": "95d76d7510b816a6c1665ed4cab9e07b1f526a71bf40f0aca7d319874b39f8fa",
+    "format-preview-docx.py": "93946e988e2b651d85536fbccb9f49f1d297f75c1c5bfdf7c4de0f482f547cfc",
+    "validate-exports.py": "14272fa0fa03740a22ccaa13fa15f9266efa585d8bb21ed88d8026ae249c9e2c",
+    "validate-progress.py": "789c6e00fc8a06c1a042ef0a57dae0a437a02cd3118c9955f1408baddedb0dbf",
+    "audit-second-pass.py": "a54f822bb435af33b6b7df009ff5cc8021ea96948d52e59faaa46eadec0b7851"
+  }
+}

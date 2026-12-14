@@ -7,6 +7,7 @@ import json
 import os
 import subprocess
 import tempfile
+import sys
 import xml.etree.ElementTree as E
 from xml.sax.saxutils import escape
 
@@ -15,17 +16,27 @@ root=vol.parents[1]
 review=vol/'review'
 master=review/'musculus-loci-vol-i-1563.md'
 build=review/'build';build.mkdir(exist_ok=True)
-stem='Musculus-Loci-1563-Vol-I-WORK-IN-PROGRESS'
+reading_edition='--reading-edition' in sys.argv
+stem='Musculus-Theological-Commonplaces-1563-Vol-I-English' if reading_edition else 'Musculus-Loci-1563-Vol-I-WORK-IN-PROGRESS'
 docx=build/'house-proof.docx'
 master_bytes=master.read_bytes()
 master_hash=hashlib.sha256(master_bytes).hexdigest()
+if reading_edition:
+    audit=json.loads((vol/'audit/second-pass-coverage.json').read_text())
+    if not audit['all_canonical_text_images_have_comparison_evidence'] or audit['manuscript_sha256']!=master_hash:
+        raise RuntimeError('Reading edition requires complete, current source-comparison evidence')
 preview = re.sub(r'(?m)^# Notes\s*$', '', master_bytes.decode())
-preview = re.sub(r'(?m)^(\d+)\.$', lambda m: m[1] + r'\.', preview)
+# Source numerals are textual evidence, not automatically generated labels.
+# In particular, Word must not normalize IIII to IV or restart a sequence.
+# A blank line before each literal marker also preserves adjacent index items
+# as separate paragraphs when Pandoc no longer treats them as a list.
+literal_markers=re.findall(r'(?m)^(\d+|[IVXLCDM]+)\.(?=\s|$)',preview)
+preview = re.sub(r'(?m)^(\d+|[IVXLCDM]+)\.(?=\s|$)', lambda m: '\n'+m[1]+r'\.', preview)
 (build/'reading-edition.md').write_text(preview)
 subprocess.run(['pandoc',str(build/'reading-edition.md'),'-f','markdown+smart','-t','docx',
     '--reference-doc='+str(root/'shared/reference-custom.docx'),'-o',str(docx)],check=True)
 (build/'pandoc-source.docx').write_bytes(docx.read_bytes())
-subprocess.run(['python3',str(vol/'format-preview-docx.py'),str(docx)],check=True)
+subprocess.run(['python3',str(vol/'format-preview-docx.py'),str(docx)]+(['--reading-edition'] if reading_edition else []),check=True)
 soffice='/Applications/LibreOffice.app/Contents/MacOS/soffice'
 with tempfile.TemporaryDirectory(prefix='musculus-preview-') as work:
     temp=Path(work)
@@ -55,7 +66,9 @@ with tempfile.TemporaryDirectory(prefix='musculus-preview-') as work:
         source=build/('house-proof.'+ext)
         (review/(stem+'.'+ext)).write_bytes(source.read_bytes())
     record={'manuscript_sha256':master_hash,
-            'proof_status':'Complete-volume draft through final FINIS; verification unfinished; unresolved readings disclosed',
+            'proof_status':'English reading edition; source comparison complete; disclosed textual and historical limitations' if reading_edition else 'Complete-volume draft through final FINIS; verification unfinished; unresolved readings disclosed',
+            'output_stem':stem,
+            'literal_numbered_markers_preserved':len(literal_markers),
             'layout':'Royal; Palatino 11; IM FELL English titles; mirrored margins; recto sections; live running heads; expanded TOC',
             'pdf_pages':len(text.split('\f'))-1,
             'outputs':{ext:hashlib.sha256((review/(stem+'.'+ext)).read_bytes()).hexdigest() for ext in ['pdf','docx']}}

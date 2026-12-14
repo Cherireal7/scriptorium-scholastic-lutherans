@@ -1,0 +1,219 @@
+[
+  {
+    "source": "PA17",
+    "old": "For if a plural person had been introduced, insatiable men would have made gods, heaping up a great abundance of gods for themselves.",
+    "new": "For if a plural person had been introduced, men would have become insatiable, heaping up a great abundance of gods for themselves.",
+    "reason": "insaciabiles facti essent homines means men would have become insatiable; the old draft incorrectly supplied made gods. Enlarged scan verified.",
+    "applied": true
+  },
+  {
+    "source": "PA20-IA1",
+    "old": "Here God indicates by the things created by himself that they bring forth from their own substance fruit of the same nature",
+    "new": "But God has endowed the things created by himself with the capacity to bring forth from their own substance fruit of the same nature",
+    "reason": "Enlarged scan: Atqui Deus rebus a se creatis indidit, ut pariant. Indidit means endowed/implanted, not indicates.",
+    "applied": true
+  },
+  {
+    "source": "PA22-IA1",
+    "old": "“One God, of whom are all things, and one Lord, by whom are all things, and we in him.”",
+    "new": "“One God, of whom are all things, and one Lord, by whom are all things, and we unto him.”",
+    "reason": "Enlarged scan confirms nos in ipsum (accusative), rendered unto him consistently with the source-fidelity audit. KJV in him is not substituted.",
+    "applied": true
+  },
+  {
+    "source": "PA22-IA1",
+    "old": "It also ends the Pauline composite with *nos in ipsum*.",
+    "new": "It also ends the Pauline composite with *nos in ipsum*, “we unto him.”",
+    "reason": "Clarify the retained direction of the source phrase in the existing citation note.",
+    "applied": true
+  },
+  {
+    "source": "PA23-IA1",
+    "old": "this the Lord himself taught when he says: “I and my Father are one.”",
+    "new": "this the Lord himself taught when he says: “I and the Father are one.”",
+    "reason": "Enlarged scan has pater without meus; preserve source wording rather than the KJV addition.",
+    "applied": true
+  },
+  {
+    "source": "PA23-IA1",
+    "old": "John 10:30 uses the KJV wording while preserving the source’s complete quotation;",
+    "new": "John 10:30 is translated from the source’s *Ego et pater unum sumus*, without adding the KJV’s “my”;",
+    "reason": "Enlarged scan has pater without meus; preserve source wording rather than the KJV addition.",
+    "applied": true
+  },
+  {
+    "source": "PA25-IA1",
+    "old": "**Deuteronomy 18.** “The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken.”",
+    "new": "**Deuteronomy 18.** “The LORD thy God will raise up unto thee a Prophet from thy nation and from thy brethren, like unto me; him shalt thou hear.”",
+    "reason": "Enlarged scan compared. de Gente tua et de fratribus tuis; ipsum audies is singular.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**Psalm 72.** “Give the king thy judgments, O God, and thy righteousness unto the king’s son.”",
+    "new": "**Psalm 72.** “Give the king thy judgment, O God, and thy righteousness unto the king’s son.”",
+    "reason": "Enlarged scan compared. iudicium tuum singular.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**Psalm 132.** “The LORD hath sworn in truth unto David; he will not turn from it; Of the fruit of thy body will I set upon thy throne.”",
+    "new": "**Psalm 132.** “The LORD hath sworn truth unto David, and will not depart from it: Of the fruit of thy body will I set someone upon thy throne.”",
+    "reason": "Enlarged scan compared. iuravit Dominus David veritatem; aliquem solo tuo imponam expressly has someone.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**Isaiah 7.** “Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.”",
+    "new": "**Isaiah 7.** “Behold, a virgin shall conceive and bear a son, and his name shall be called Immanuel.”",
+    "reason": "Enlarged scan compared. vocabitur nomen eius is passive.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**Isaiah 9.** “For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder.”",
+    "new": "**Isaiah 9.** “For unto us a child is born, unto us a son is given: and the government hath been placed upon his shoulder.”",
+    "reason": "Enlarged scan compared. factus est principatus super humerum eius is perfect, not future.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**Zechariah 9.** “Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”",
+    "new": "**Zechariah 9.** “Behold, thy King shall come unto thee, just and a savior, himself poor and riding upon an ass, and upon a colt, the foal of an ass.”",
+    "reason": "Enlarged scan compared. veniet tibi iustus et salvator ipse pauper. Preserve salvator and pauper directly.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**Haggai 2.** “Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land; and I will shake all nations, and the desire of all nations shall come.”",
+    "new": "**Haggai 2.** “Yet once, it is a little while, and I will shake heaven and earth and the sea and the dry land; and I will shake all nations, and he who is desired by all nations shall come.”",
+    "reason": "Enlarged scan compared. desideratus cunctis Gentibus denotes the desired one; caelum is singular.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**Malachi 3.** “Behold, I will send my messenger, and he shall prepare the way before me: and the LORD, whom ye seek, shall suddenly come to his temple, even the messenger of the covenant, whom ye delight in.”",
+    "new": "**Malachi 3.** “Behold, I send my messenger, who shall make the way level before me; and suddenly the Lord, whom ye seek, shall come to his holy temple, and the messenger of the covenant, in whom ye delight.”",
+    "reason": "Enlarged scan compared. mitto legatum; complanabit; ad templum sanctum suum. Restore holy.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**John 1.** “The Word was made flesh, and dwelt among us, and we beheld his glory, the glory as of the only begotten of the Father, full of grace and truth.”",
+    "new": "**John 1.** “The Word was made flesh, and shall dwell among us, and we beheld his glory, glory as of the only-begotten from the Father, full of grace and truth.”",
+    "reason": "Enlarged scan compared. Enlarged scan confirms habitabit, future. Retain printed tense with disclosure rather than normalizing to KJV.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "**John 7.** “But when Christ cometh, no man knoweth whence he is.”",
+    "new": "**John 7.** “But when Christ cometh, no man shall know whence he is.”",
+    "reason": "Enlarged scan compared. nemo sciet future.",
+    "applied": true
+  },
+  {
+    "source": "PA26",
+    "old": "The source’s *habitabit* at John 1:14 appears future, whereas the received verse and KJV are past; the English uses the KJV past and records the printed difference here. The remaining canonical quotations on this leaf have been checked against the KJV without expanding their endings or replacing “etc.” with omitted material.",
+    "new": "The source prints *habitabit* at John 1:14, “shall dwell,” although the received verse and KJV have a past tense; the printed future is retained. John 7:27 likewise has the future *sciet*, “shall know.” The fresh scan comparison also retains Psalm 72’s singular “judgment”; Psalm 132’s *aliquem*, “someone”; Isaiah 7’s passive “shall be called” and Isaiah 9’s completed placement of government upon the shoulder; Zechariah 9’s “savior” and “poor”; Haggai 2’s personal *desideratus*, “he who is desired”; and Malachi 3’s “holy temple.” Excerpt endings and “etc.” remain as printed.",
+    "reason": "Enlarged scan compared. Update note to disclose source-specific translations instead of claiming KJV normalization.",
+    "applied": true
+  },
+  {
+    "source": "PA25-IA1",
+    "old": "[^iii-catena-genesis]: PA25-IA1. The catena is compared with the local KJV, preserving Musculus’s excerpt boundaries. Genesis 3:15 is explicitly paraphrased as the woman’s seed bruising the serpent’s head; Genesis 22:18 omits “of the earth.” Genesis 49:10 follows the Latin wording about the ruler’s thigh, one who is to be sent, and the expectation of the Gentiles, differing materially from the KJV’s Shiloh and gathering of the people; it is therefore translated directly. All reference-only entries are retained.",
+    "new": "[^iii-catena-genesis]: PA25-IA1. The catena is compared with the local KJV, preserving Musculus’s excerpt boundaries. Genesis 3:15 is explicitly paraphrased as the woman’s seed bruising the serpent’s head; Genesis 22:18 omits “of the earth.” Genesis 49:10 follows the Latin wording about the ruler’s thigh, one who is to be sent, and the expectation of the Gentiles, differing materially from the KJV’s Shiloh and gathering of the people; it is therefore translated directly. All reference-only entries are retained. Deuteronomy 18 preserves “from thy nation” and the singular “him shalt thou hear” (*de Gente tua; ipsum audies*).",
+    "reason": "Enlarged scan compared. Append source difference to existing catena note; apply scoped below.",
+    "applied": true
+  },
+  {
+    "source": "PA27",
+    "old": "He did wonders: we would have thought him a magician,",
+    "new": "He did wonders: we would have thought him great [so printed],",
+    "reason": "Enlarged crop reads magnum, not magum. Parallel Latin confirms magum; printed anomaly retained with disclosure.",
+    "applied": true
+  },
+  {
+    "source": "PA27",
+    "old": "*Margin: We believe Christ to be God not from works and miracles, but because all these things which he accomplished were foretold by the prophets.*",
+    "new": "*Margin: We believe Christ to be God not from works and miracles, but because all these things which he granted were foretold by the prophets.*",
+    "reason": "Margin reads concessit, granted, not accomplished.",
+    "applied": true
+  },
+  {
+    "source": "PA28-IA1",
+    "old": "because the great giver of gifts has come.",
+    "new": "because the great reckoner [so printed] has come.",
+    "reason": "Enlarged crop reads numerator, a counter/reckoner, not munerator. Parallel Bernard has munerator; source anomaly disclosed.",
+    "applied": true
+  },
+  {
+    "source": "PA28-IA1",
+    "old": "*Munerator* is rendered “giver of gifts.”",
+    "new": "The enlarged scan also reads *numerator*, “reckoner,” where that parallel has *munerator*, “giver of gifts.” The printed reading is retained with a warning; a transposition of letters is probable, but the Latin intermediary has not been established.",
+    "reason": "Correct prior note which silently attributed the parallel reading to the scan.",
+    "applied": true
+  },
+  {
+    "source": "PA27",
+    "old": "[^iii-q1-lactantius-unheaded]: PA27. The scan reads *creatura*, translated “creature,” where a parallel Latin text of Divine Institutes5.3 has *cruce*, “cross”; compare [the transmitted Lactantius passage](https://catholiclibrary.org/library/view?docId=%2FSynchronized-EN%2Fanf.000168.Lactantius.TheDivineInstitutes.html%3Bchunk.id%3D00000227). The source also has plural *illa praedicta sunt* where the parallel has singular. These consequential differences remain visible rather than silently emended. The invective is the historical author’s language, retained as part of the quotation.",
+    "new": "[^iii-q1-lactantius-unheaded]: PA27. The enlarged scan reads *magnum*, “great,” where the parallel Latin of *Divine Institutes* 5.3 has *magum*, “magician.” The probable printing error is retained and marked in the body. The scan also reads *creatura*, “creature,” where that parallel has *cruce*, “cross,” and plural *illa praedicta sunt* where the parallel is singular. Compare [Lactantius, Divine Institutes 5.3, Latin and English](https://catholiclibrary.org/library/view?docId=/Synchronized-EN/anf.000168.Lactantius.TheDivineInstitutes.html&chunk.id=00000227), whose Latin supplies the relevant passage at PL 6, column 561A. These consequential differences remain visible rather than silently emended. The invective is the historical author’s language, retained as part of the quotation.",
+    "reason": "New enlarged-scan and external Latin collation; repair invalid encoded semicolon URL using separate query parameter.",
+    "applied": true
+  },
+  {
+    "source": "PA30",
+    "old": "When he seized his flesh as bait, he might hold him fast, pierced with the hook of divinity, through the shedding of immaculate blood.",
+    "new": "Offering him his own flesh as bait, he might hold him fast within, pierced with the hook of divinity, through the shedding of immaculate blood.",
+    "reason": "Enlarged scan compared. cui ipse carnem suam velut escam tradens: Christ offers his flesh; draft wrongly substituted the devil seizing it. Restore intrinsecus as within.",
+    "applied": true
+  },
+  {
+    "source": "PA31-IA1",
+    "old": "From her was born he of whom we speak through so many Scriptures,",
+    "new": "From her was born he of whom we have shown so many Scriptures to speak,",
+    "reason": "Enlarged scan compared. de quo tot scripturas loqui docuimus: the Scriptures speak; we have demonstrated it.",
+    "applied": true
+  },
+  {
+    "source": "PA32",
+    "old": "What is that sign? “Behold, a virgin shall conceive, and bear a son.”",
+    "new": "What is that sign? “Behold, a virgin shall conceive in her womb, and bear a son.”",
+    "reason": "Enlarged scan compared. Restore in utero explicitly present in source quotation.",
+    "applied": true
+  },
+  {
+    "source": "PA30",
+    "old": "[^iii-q2-rufinus]: PA30. Although the source again heads this “Jerome, On Rufinus’s Creed,” the complete hook-and-bait analogy is located in [Rufinus’s Commentary on the Apostles’ Creed, section16](https://www.newadvent.org/fathers/2711.htm). The historical attribution is retained with this correction disclosed. The source’s restriction to those who mark the doorposts of faith, and its final image of food for others, are translated in full. Exact Latin intermediary collation remains open.",
+    "new": "[^iii-q2-rufinus]: PA30. Although the source again heads this “Jerome, On Rufinus’s Creed,” the complete hook-and-bait analogy is located in [Rufinus’s Commentary on the Apostles’ Creed, section16](https://www.newadvent.org/fathers/2711.htm). The historical attribution is retained with this correction disclosed. The source’s restriction to those who mark the doorposts of faith, and its final image of food for others, are translated in full. Exact Latin intermediary collation remains open. The phrase *cui ipse carnem suam velut escam tradens* makes Christ the giver of the bait. The following printed *insertus* is grammatically awkward; the description of the captive as “pierced” is provisional, and its exact syntactic relation remains unresolved.",
+    "reason": "Disclose unresolved participial agreement instead of concealing it behind the corrected agency.",
+    "applied": true
+  },
+  {
+    "source": "PA16-IA1",
+    "old": "as when he says, “For my Father is greater than I”;",
+    "new": "as when he says, “For the Father is greater than I”;",
+    "reason": "PA16v Quoniam pater maior me est has no meus.",
+    "applied": true
+  },
+  {
+    "source": "PA16-IA1",
+    "old": "For a little afterwards he says in consequence, “And hath given him authority to execute judgment also, because he is the Son of man.”",
+    "new": "For a little afterwards he says in consequence, “And hath given him authority to execute judgment, because he is the Son of man.”",
+    "reason": "PA16v lacks the KJV also.",
+    "applied": true
+  },
+  {
+    "source": "PA16-IA1",
+    "old": "and this: “The Son can do nothing of himself, but what he seeth the Father do.”[^ii-q5-rules]",
+    "new": "and this: “For the Son can do nothing of himself, but what he seeth the Father do.”[^ii-q5-rules]",
+    "reason": "PA16v Neque enim retains explanatory for.",
+    "applied": true
+  },
+  {
+    "source": "PA16-IA1",
+    "old": "The KJV forms are used where compatible with the abbreviated quotations; no omitted verse endings are supplied. The three categories",
+    "new": "The quotations follow the printed Latin; John 14:28 has no “my,” and John 5:27 has no “also.” No omitted verse endings are supplied. The three categories",
+    "reason": "Correct note to match source-fidelity collation.",
+    "applied": true
+  }
+]

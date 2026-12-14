@@ -1,0 +1,158 @@
+[
+  {
+    "source": "PA130, opening Deuteronomy excerpt",
+    "old": "I will give unto your land the early and the latter rain.",
+    "new": "he will give unto your land the early and the latter rain.",
+    "reason": "Enlarged scan clearly reads dabit, third-person future, not dabo. Preserve source person."
+  },
+  {
+    "source": "PA130-IA1, Romans5",
+    "old": "But sin is not imputed when there is no law.",
+    "new": "But sin is not imputed because there is no law.",
+    "reason": "Print reads quia non est lex, causal, not temporal."
+  },
+  {
+    "source": "PA131, final Jerome excerpt",
+    "old": "and, entering upon the lawful age, they are called true sons of God",
+    "new": "and, entering upon the lawful age, we are called true sons of God",
+    "reason": "Enlarged crop clearly reads nominamur; prior note claiming nominantur is incorrect."
+  },
+  {
+    "source": "PA131, editorial note xiv-q1-jerome",
+    "old": "The print has *credimus* (\u201cwe believe\u201d) and *nominantur* (\u201cthey are called\u201d), whereas the comparison text has *credidimus* and *nominamur*. The resulting shift of grammatical person is retained and disclosed.",
+    "new": "The print has *credimus* (\u201cwe believe\u201d), whereas the comparison text has *credidimus*. A fresh enlarged-scan check confirms *nominamur* (\u201cwe are called\u201d); the earlier reading *nominantur* and the claimed shift to third person have been withdrawn.",
+    "reason": "Correct accompanying misreading claim; diagnostic crop /tmp/pa131-nominantur.png."
+  },
+  {
+    "source": "PA133, Cyril On John Book 8",
+    "old": "But the Son came not to punish or condemn the world, but to save the world;",
+    "new": "But the Son came not to judge or condemn the world, but to save the world;",
+    "reason": "Enlarged scan reads non ut iudicaret, aut damnaret mundum; translate iudicare as judge, preserving distinction from condemning."
+  },
+  {
+    "source": "PA139, Ambrose On Jacob conclusion",
+    "old": "because he has made him harmless.",
+    "new": "because he knows him to be harmless.",
+    "reason": "Full scan and diagnostic enlarged crop read quia scit innoxium; scit is knows, not made. Crop /tmp/pa139-innoxium.png."
+  },
+  {
+    "source": "PA140, Ecclesiasticus 5 first quotation",
+    "old": "For the Lord is patient indeed, but he will not let you go.",
+    "new": "For the Lord is patient indeed, but he will not let you go unpunished.",
+    "reason": "Full scan reads sed impune te non dimittet. Draft omits impune, a consequential qualifier."
+  },
+  {
+    "source": "PA144, Cyprian Washing of Feet",
+    "old": "nor ought it to leave anything in life undiscussed",
+    "new": "nor ought it to leave anything in life unexamined",
+    "reason": "Indiscussum denotes unexamined in the passage about searching works and thoughts; undiscussed suggests conversation."
+  },
+  {
+    "source": "PA144-IA1, Ambrose Letter3",
+    "old": "to amend and correct an error and to repent of sin belongs to wisdom.",
+    "new": "to amend and correct an error and to repent of sin belongs to a wise man.",
+    "reason": "Scan reads emendare sapientis est, personal genitive sapientis, not abstract sapientiae."
+  },
+  {
+    "source": "PA156-IA1, margin at Augustine On True Invocation chapter72",
+    "old": "*[Marginal note: Those who do these things repent.]*",
+    "new": "*[Marginal note: Who practise true repentance.]*",
+    "reason": "Enlarged margin reads Poenitentiam veram qui agant, with nasal abbreviation on veram. The previous wording omitted true and introduced these things. Full page and /tmp/pa156ia1-margin.png examined."
+  },
+  {
+    "source": "PA158, Soliloquies chapter10",
+    "old": "For through confession that becomes venial which was criminal in its commission.",
+    "new": "For through admission that becomes venial which was criminal in its commission.",
+    "reason": "The enlarged scan body reads per concessionem, while the margin reads per confessionem. Admission renders concessio and preserves the lexical distinction; note amendment accompanies this."
+  },
+  {
+    "source": "PA158, editorial note xv-q11-soliloquies10",
+    "old": "\u201cVenial\u201d renders veniale and \u201ccriminal\u201d criminale; the marginal wording is retained. Independent location remains open.",
+    "new": "\u201cVenial\u201d renders veniale and \u201ccriminal\u201d criminale. The enlarged scan reads per concessionem (\u201cthrough admission\u201d) in the body and per confessionem (\u201cthrough confession\u201d) in the margin; both wordings are retained. Independent location remains open.",
+    "reason": "Disclose source body/margin lexical variation rather than silently assimilating the body to the margin."
+  },
+  {
+    "source": "PA160, second marginal note beside Fulgentius Letter7",
+    "old": "*[Marginal note: One must cease from sins, and must not despair that what we have done can be forgiven us.]*",
+    "new": "*[Marginal note: One must cease from sins, and must not despair that what we have done cannot be forgiven us (so the marginal print reads).]*",
+    "reason": "Full enlarged scan clearly has nec desperandum, nobis dimitti non posse, quae fecimus. The extra non reverses the intended point; preserve and disclose instead of silently deleting it."
+  },
+  {
+    "source": "PA160, editorial note xv-q12-fulgentius7",
+    "old": "The source contains two distinct marginal notes; both are retained. Historical Letter 7 designation retained.",
+    "new": "The source contains two distinct marginal notes; both are retained. The second margin prints the discordant non in nobis dimitti non posse (\u201ccannot be forgiven us\u201d), despite the body\u2019s assurance of forgiveness; the contradiction is flagged, not silently corrected. Historical Letter 7 designation retained.",
+    "reason": "Document the margin/body contradiction confirmed in enlarged scan."
+  },
+  {
+    "source": "PA175-IA1, Epiphanius rule of faith",
+    "old": "the mysteries of the dispensation, and the advent, the birth from a virgin",
+    "new": "the mysteries of the dispensation, and the advents, the birth from a virgin",
+    "reason": "Printed adventus is accusative plural in the series governed by praedicavit (contrast singular adventum later in the same extract). Preserve the number."
+  },
+  {
+    "source": "PA173, question heading",
+    "old": "## Question VII. Does Holy Scripture Become Clearer and Shine Forth More through the Attacks of Heretics?\n\n",
+    "new": "## Question VII. Does Holy Scripture Become Clearer and Shine Forth More through the Attacks of Heretics?\n\n**Answer.**\n\n",
+    "reason": "Full scan prints Responsio between question and first authority. Restore omitted source label."
+  },
+  {
+    "source": "PA174-IA1, question heading",
+    "old": "## Question I. What Is the Church? Whence Does It Arise? Has the One Church Dispersed throughout the Whole World Preserved the Doctrine Handed Down by the Apostles?\n\n",
+    "new": "## Question I. What Is the Church? Whence Does It Arise? Has the One Church Dispersed throughout the Whole World Preserved the Doctrine Handed Down by the Apostles?\n\n**Answer.**\n\n",
+    "reason": "Full scan prints Responsio between question and first authority. Restore omitted source label."
+  },
+  {
+    "source": "PA176-IA1, question heading",
+    "old": "## Question II. Where Is the Church to Be Sought?\n\n",
+    "new": "## Question II. Where Is the Church to Be Sought?\n\n**Answer.**\n\n",
+    "reason": "Full scan prints Responsio between question and first authority. Restore omitted source label."
+  },
+  {
+    "source": "PA184, Jeremiah 15:10",
+    "old": "yet everyone curses me.",
+    "new": "yet everyone despises me.",
+    "reason": "Enlarged source reads attamen universi me contemnunt, not maledicunt. Preserve the printed verb rather than the familiar Bible rendering."
+  },
+  {
+    "source": "PA184, Jeremiah 7",
+    "old": "rising daily and sending them",
+    "new": "rising early each day and sending them",
+    "reason": "Printed quotidie mane consurgendo includes mane, morning/early, omitted in the English."
+  },
+  {
+    "source": "PA189, Chrysostom on John, marginal summary",
+    "old": "*[Marginal note: Divine mysteries are not to be investigated curiously, but to be received with the greatest piety.]*",
+    "new": "*[Marginal note: Divine mysteries are not to be investigated, but to be received with the greatest piety.]*",
+    "reason": "Scan margin reads Divina mysteria non perscrutanda, sed summa pietate percipienda; no adverb qualifying investigation occurs in this margin. Body discussion of curiosity is retained in its own place."
+  },
+  {
+    "source": "PA189-IA1, Cyril Book 2 Chapter 47",
+    "old": "than expounded with a more profound account of matters.",
+    "new": "than expounded more carefully with a more profound account of matters.",
+    "reason": "Print has profundiori ratione diligentius expositam; restore omitted comparative adverb diligentius."
+  },
+  {
+    "source": "PA191-IA1, Augustine On the Twelve Degrees, second extract",
+    "old": "Therefore let teachers consider whether they may be subject to greater punishment",
+    "new": "Therefore let teachers take thought lest they be subject to greater punishment",
+    "reason": "Source cogitent, ne ampliori vindictae subiaceant is an admonition to avoid punishment, not a neutral indirect question. Retain ne."
+  },
+  {
+    "source": "PA193-IA1, Bernard Sermon 29",
+    "old": "than those who remained strong from the beginning.[^xviii-q5-bernard29]",
+    "new": "than those who remained brothers from the beginning.[^xviii-q5-bernard29]",
+    "reason": "Enlarged scan unequivocally reads fratres, not fortes. Preserve the witness reading rather than silently normalize the contrast with infirmity."
+  },
+  {
+    "source": "PA193-IA1, note xviii-q5-bernard29",
+    "old": "The repetition \u201cafter rebukes and through rebukes\u201d is deliberate in the source and retained. No material is supplied beyond this short extract.",
+    "new": "The repetition \u201cafter rebukes and through rebukes\u201d is deliberate in the source and retained. A fresh enlarged-scan check confirms fratres (\u201cbrothers\u201d) in the closing clause; the earlier rendering \u201cstrong\u201d silently assumed fortes and has been withdrawn. Whether fratres is a printing error requires independent collation.",
+    "reason": "Disclose consequential source anomaly without inventing a corrected Latin reading."
+  },
+  {
+    "source": "PA194, note xviii-q5-gregoryd",
+    "old": "The Latin vis-/ilem in the page-ending food clause is treated provisionally as a defective virilem, \u201cmanly,\u201d supported by the parallel; the defective printed reading is disclosed here.",
+    "new": "A fresh enlarged-scan check reads vi-/rilem, \u201cmanly,\u201d across an ordinary line break. The earlier claim that the print has a defective vis-/ilem has been withdrawn; the translation does not require an emendation here.",
+    "reason": "Visible crop confirms line-final vi and following rilem, not vis/ilem. Withdraw a spurious source-defect claim."
+  }
+]

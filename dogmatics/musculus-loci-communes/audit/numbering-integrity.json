@@ -1,0 +1,7 @@
+{
+  "manuscript_sha256": "ce6225514bc1cb8ccc2499ae048bf4320340953beb08b01f90a26133b64f0d65",
+  "literal_markers": 247,
+  "source_and_build_marker_sequences_identical": true,
+  "remaining_pandoc_automatic_ordered_lists": [],
+  "method": "Escape original leading Arabic and Roman numerals in the reading copy; retain each item as a separate paragraph; compare exact marker sequence and require zero automatic Pandoc lists. Export paragraph validation then checks literal labels in DOCX and PDF."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "EARLYTAIL-001",
+    "page": "PA47-IA1",
+    "type": "source_anomaly_disclosure",
+    "old": "[^iv-q1-hilary53]: PA47-IA1. The passage is identifiable in Hilary’s exposition of Psalm53; a Latin edition search located the same extended argument. Musculus’s *incongruentium*, rendered “incongruous,” differs from the parallel’s *ingruentium*, “assailing”; direct edition collation remains pending. The claims about penal office, sensation and divine impassibility are retained in full, without harmonizing them to an editorial account of Hilary’s theology. The opening *naturalis et aeternus sit* is likewise retained as printed.",
+    "new": "[^iv-q1-hilary53]: PA47-IA1. The passage is identifiable in Hilary’s exposition of Psalm53; a Latin edition search located the same extended argument. Musculus’s *incongruentium*, rendered “incongruous,” differs from the parallel’s *ingruentium*, “assailing”; direct edition collation remains pending. The claims about penal office, sensation and divine impassibility are retained in full, without harmonizing them to an editorial account of Hilary’s theology. The opening *naturalis et aeternus sit* is likewise retained as printed. The scan also prints nulla vi, “with no force,” within an already negative construction (non fuerit … qui … nulla vi … offenderet). The English “with any force” construes this as a continuing negation; that rendering is interpretive, and the anomalous Latin wording has not been resolved by collation.",
+    "rationale": "The enlarged scan confirms nulla vi; the current English normalizes the double-negative construction without disclosing it. Preserve an explicit record of the source wording and the interpretation rather than manufacture a corrected Latin text.",
+    "source": "sources-original/1563-vol1-PA47-IA1-large.png; enlarged Hilary crop",
+    "confidence": "high"
+  },
+  {
+    "id": "EARLYTAIL-002",
+    "page": "PA56",
+    "type": "quotation_word_order",
+    "old": "“For I determined not to know any thing among you, save Jesus Christ, and him crucified.” Therefore he who endured the cross for us, Jesus Christ, is God.[^iv-q1-cyril-queens2]",
+    "new": "“For I determined not to know any thing among you, save Christ Jesus, and him crucified.” Therefore he who endured the cross for us, Jesus Christ, is God.[^iv-q1-cyril-queens2]",
+    "rationale": "Printed quotation has Christum Iesum, whereas the following prose has Iesus Christus. Preserve both source orders rather than normalize the first to KJV.",
+    "source": "sources-original/1563-vol1-PA56-large.png",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-14",
+  "pdf": "review/Musculus-Theological-Commonplaces-1563-Vol-I-English.pdf",
+  "pdf_sha256": "f401db634cb5690ef7774a77a55d7b076e84546b44e75d6717af42798bf48397",
+  "physical_pdf_pages": 1243,
+  "status": "pass_for_assigned_visual_scope",
+  "method": "Freshly rendered and visually inspected all ten listed physical pages from the rebuilt PDF with pdftoppm at 130 dpi. pdftotext was used only to locate the changed pages, not substituted for visual inspection. This report supersedes the preceding build-specific review.",
+  "physical_pages_visually_inspected": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    1149,
+    1161,
+    1191,
+    1243
+  ],
+  "pages": [
+    {
+      "physical_page": 1,
+      "printed_page": null,
+      "subject": "Half title",
+      "status": "pass",
+      "findings": "Author, title, volume, Erfurt and 1563 legible and centered; ample margins; no clipping or unexpected running header.",
+      "render": "/tmp/musculus-final-front-index-v2/page-0001.png"
+    },
+    {
+      "physical_page": 3,
+      "printed_page": null,
+      "subject": "Main title",
+      "status": "pass",
+      "findings": "Full title, Andreas Musculus, volume/printer/place/year, Scholastic Lutherans, English Reading Edition and 2026 legible; deliberate title line break; no clipping.",
+      "render": "/tmp/musculus-final-front-index-v2/page-0003.png"
+    },
+    {
+      "physical_page": 4,
+      "printed_page": null,
+      "subject": "Copyright and credit",
+      "status": "pass",
+      "findings": "Copyright/licence and source-witness identification legible. Model credit reads Astra. No footer or running header intrudes.",
+      "render": "/tmp/musculus-final-front-index-v2/page-0004.png"
+    },
+    {
+      "physical_page": 5,
+      "printed_page": 1,
+      "subject": "About This Edition",
+      "status": "pass",
+      "findings": "All three paragraphs fit on one page. Basil discontinuity, separately translated parallel, selective historical citation authentication, provisional index numerals and lack of exhaustive index/body reconciliation are visibly stated. Heading/body/footer separated and unclipped.",
+      "render": "/tmp/musculus-final-front-index-v2/page-0005.png"
+    },
+    {
+      "physical_page": 7,
+      "printed_page": 3,
+      "subject": "Table of Contents first page",
+      "status": "pass",
+      "findings": "Expanded entries and dotted leaders readable; labels and page numbers fit; last Locus XXII entry does not collide with footer. Contents continue to physical page 8.",
+      "render": "/tmp/musculus-final-front-index-v2/page-0007.png"
+    },
+    {
+      "physical_page": 8,
+      "printed_page": 4,
+      "subject": "Table of Contents second page",
+      "status": "pass",
+      "findings": "Four remaining entries legible: Loci XXIII/XXIV and both original indexes. Updated index contents numbers 1145 and 1157 match visibly inspected opener folios. No phantom field prompt or clipping.",
+      "render": "/tmp/musculus-final-front-index-v2/page-0008.png"
+    },
+    {
+      "physical_page": 1149,
+      "printed_page": 1145,
+      "subject": "Original index of loci and questions opener",
+      "status": "pass",
+      "findings": "Two-line title, subtitle, literal Arabic question numbers and red locus headings are readable. Numbered entries use paragraph indentation rather than Word automatic lists; continuation lines align with the body margin and do not overlap. Footnote 2592 and footer are legible. This visual sample does not itself certify all 247 markers.",
+      "render": "/tmp/musculus-final-front-index-v2/page-1149.png"
+    },
+    {
+      "physical_page": 1161,
+      "printed_page": 1157,
+      "subject": "Original subject index opener",
+      "status": "pass",
+      "findings": "Title, subtitle, source A/B folio explanation, A heading, two-column table and footnote 2597 fit. Table reference column is distinct; long rows wrap legibly. Note discloses provisional numerals and incomplete exhaustive concordance.",
+      "render": "/tmp/musculus-final-front-index-v2/page-1161.png"
+    },
+    {
+      "physical_page": 1191,
+      "printed_page": 1187,
+      "subject": "Church foundation index entry",
+      "status": "pass",
+      "findings": "The entire row What the Church’s immovable foundation is and all references 177.b, 178, 179.a, 205.b and 206 remain together on this single page. Reference wraps stay within the same row; surrounding rows, table header, running header and footer are legible and unclipped.",
+      "render": "/tmp/musculus-final-front-index-v2/page-1191.png"
+    },
+    {
+      "physical_page": 1243,
+      "printed_page": 1239,
+      "subject": "Final page",
+      "status": "pass",
+      "findings": "Remaining V item, X/Y/Z headings and entries, END and footnote 2614 are visible and legible. Final disclosure retains Basil gap, provisional readings, unresolved historical citations and physical-witness limit. No stale claim that final documents remain under review; no clipped final lines or footer collision.",
+      "render": "/tmp/musculus-final-front-index-v2/page-1243.png"
+    }
+  ],
+  "additional_detail_renders": [],
+  "blockers": [],
+  "limitations": "This is a visual review of the ten listed final-PDF pages, not a claim to have visually reread all 1243 pages, verified every numbered marker, or independently authenticated historical citations. Full source comparison, export integrity, numbering checks and other visual samples are recorded separately. Master and build files were not modified.",
+  "supersedes_pdf_sha256": "3817a68d1154840912a3ce85be09819caf858653564ba2b9f102537e013283ee"
+}

@@ -1,0 +1,3369 @@
+{
+  "date_utc": "2026-12-14T06:34:55.269677+00:00",
+  "manuscript_sha256": "ce6225514bc1cb8ccc2499ae048bf4320340953beb08b01f90a26133b64f0d65",
+  "scope": "Unique external Markdown-link destinations in current master. Bare URLs in prose/parentheses are not included in this bounded assignment. Balanced parentheses retained in URL parsing.",
+  "unique_urls": 202,
+  "method": "GET with at most 2048 response bytes read, 14-second socket timeout, four workers, no more than two concurrent requests per host; redirects handled by urllib. Non-success statuses are reported without assuming blocks are dead links.",
+  "complete": true,
+  "results": [
+    {
+      "url": "https://atlas.perseus.tufts.edu/nodes/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.perseus-grc2%3A14.228/",
+      "http_status": 200,
+      "final_url": "https://atlas.perseus.tufts.edu/nodes/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.perseus-grc2%3A14.228/",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 7.59,
+      "manuscript_occurrences": [
+        {
+          "line": 21532,
+          "footnote": "ded-8"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00003305&docId=Fathers-OR%2FPL.017.html",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?chunk.id=00003305&docId=Fathers-OR%2FPL.017.html",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.65,
+      "manuscript_occurrences": [
+        {
+          "line": 21546,
+          "footnote": "i-hilary-unity"
+        }
+      ]
+    },
+    {
+      "url": "https://bibale.irht.cnrs.fr/FAMA.php/39227",
+      "http_status": 200,
+      "final_url": "https://bibale.irht.cnrs.fr/FAMA.php/39227",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.45,
+      "manuscript_occurrences": [
+        {
+          "line": 21548,
+          "footnote": "i-true-life"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/a122/",
+      "http_status": 200,
+      "final_url": "https://www.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/a122/",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.09,
+      "manuscript_occurrences": [
+        {
+          "line": 21548,
+          "footnote": "i-true-life"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_cognitione_verae_vitae",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_cognitione_verae_vitae",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.63,
+      "manuscript_occurrences": [
+        {
+          "line": 21548,
+          "footnote": "i-true-life"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tha.de/~harsch/Chronologia/Lspost05/Prosper/pro_sent.html",
+      "http_status": 206,
+      "final_url": "https://www.tha.de/~harsch/Chronologia/Lspost05/Prosper/pro_sent.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.7,
+      "manuscript_occurrences": [
+        {
+          "line": 21552,
+          "footnote": "i-innocence"
+        },
+        {
+          "line": 21845,
+          "footnote": "iii-q2-innocence64"
+        },
+        {
+          "line": 21920,
+          "footnote": "iii-q3-innocence117"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/2",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/2",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.32,
+      "manuscript_occurrences": [
+        {
+          "line": 21564,
+          "footnote": "ii-hilary-number"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0315-0367%2C_Hilarius_Pictaviensis%2C_Tractatus_Super_Psalmos%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0315-0367%2C_Hilarius_Pictaviensis%2C_Tractatus_Super_Psalmos%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.52,
+      "manuscript_occurrences": [
+        {
+          "line": 21568,
+          "footnote": "ii-hilary-difficult"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Liber_de_Filii_et_Patris_unitate",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Liber_de_Filii_et_Patris_unitate",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.91,
+      "manuscript_occurrences": [
+        {
+          "line": 21604,
+          "footnote": "iv-hilary-negation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.intratext.com/IXT/ENG0318/_PQ.HTM",
+      "classification": "transport_failure",
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "elapsed_seconds": 0.31,
+      "manuscript_occurrences": [
+        {
+          "line": 21628,
+          "footnote": "v-athenagoras"
+        }
+      ]
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_VII/Orations_of_Gregory_Nazianzen/Oration_28",
+      "http_status": 200,
+      "final_url": "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers%3A_Series_II/Volume_VII/Orations_of_Gregory_Nazianzen/Oration_28",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.96,
+      "manuscript_occurrences": [
+        {
+          "line": 21630,
+          "footnote": "v-gregory-knowing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/310231.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/310231.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.82,
+      "manuscript_occurrences": [
+        {
+          "line": 21656,
+          "footnote": "ii-q2-gregory-theology"
+        },
+        {
+          "line": 22630,
+          "footnote": "vi-q5-gregory-locus"
+        }
+      ]
+    },
+    {
+      "url": "https://bkv.unifr.ch/en/works/cpg-1764/compare/a-declaration-of-faith/1/elucidation-declaration-of-faith",
+      "http_status": 200,
+      "final_url": "https://bkv.unifr.ch/en/works/cpg-1764/compare/a-declaration-of-faith/1/elucidation-declaration-of-faith",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.76,
+      "manuscript_occurrences": [
+        {
+          "line": 21660,
+          "footnote": "ii-q2-eusebius"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_fide_%28Fulgentius_Ruspensis%29",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_fide_%28Fulgentius_Ruspensis%29",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.95,
+      "manuscript_occurrences": [
+        {
+          "line": 21682,
+          "footnote": "ii-q5-fide"
+        },
+        {
+          "line": 22243,
+          "footnote": "iv-q1-augustine-faith13"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/2711.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/2711.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.31,
+      "manuscript_occurrences": [
+        {
+          "line": 21733,
+          "footnote": "ii-q9-rufinus"
+        },
+        {
+          "line": 21840,
+          "footnote": "iii-q2-rufinus"
+        },
+        {
+          "line": 22204,
+          "footnote": "iv-q1-rufinus17"
+        },
+        {
+          "line": 22207,
+          "footnote": "iv-q1-rufinus21"
+        },
+        {
+          "line": 22481,
+          "footnote": "v-q1-cyprian-creed1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clerus.org/bibliaclerusonline/en/e4r.htm",
+      "http_status": 206,
+      "final_url": "https://www.clerus.org/bibliaclerusonline/en/e4r.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.47,
+      "manuscript_occurrences": [
+        {
+          "line": 21743,
+          "footnote": "ii-q9-ignatius"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3202038.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/3202038.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.79,
+      "manuscript_occurrences": [
+        {
+          "line": 21750,
+          "footnote": "ii-q10-basil"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/1701071.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/1701071.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.3,
+      "manuscript_occurrences": [
+        {
+          "line": 21760,
+          "footnote": "ii-q10-augustine"
+        }
+      ]
+    },
+    {
+      "url": "https://sacred-texts.com/gno/th3/th339.htm",
+      "http_status": 200,
+      "final_url": "https://sacred-texts.com/book/thrice-greatest-hermes-vol-3/ix-cyril-of-alexandria",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 3.85,
+      "manuscript_occurrences": [
+        {
+          "line": 21767,
+          "footnote": "ii-q11-hermes-word"
+        },
+        {
+          "line": 21777,
+          "footnote": "ii-q11-hermes-spirit"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?docId=/Synchronized-EN/anf.000168.Lactantius.TheDivineInstitutes.html&chunk.id=00000227",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?docId=/Synchronized-EN/anf.000168.Lactantius.TheDivineInstitutes.html&chunk.id=00000227",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.65,
+      "manuscript_occurrences": [
+        {
+          "line": 21797,
+          "footnote": "iii-q1-lactantius-unheaded"
+        }
+      ]
+    },
+    {
+      "url": "https://ancientlibrary.net/bernard-of-clairvaux-sermones-in-vigilia-nativitatis-domini/",
+      "http_status": 200,
+      "final_url": "https://ancientlibrary.net/bernard-of-clairvaux-sermones-in-vigilia-nativitatis-domini/",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.04,
+      "manuscript_occurrences": [
+        {
+          "line": 21821,
+          "footnote": "iii-q1-bernard-anointing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0103318.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0103318.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.31,
+      "manuscript_occurrences": [
+        {
+          "line": 21828,
+          "footnote": "iii-q2-irenaeus-obedience"
+        },
+        {
+          "line": 22143,
+          "footnote": "iv-q1-irenaeus1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/310238.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/310238.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.31,
+      "manuscript_occurrences": [
+        {
+          "line": 21855,
+          "footnote": "iii-q2-gregory-naz"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/1701015.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/1701015.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.8,
+      "manuscript_occurrences": [
+        {
+          "line": 21867,
+          "footnote": "iii-q2-aug15"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0315.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0315.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 21870,
+          "footnote": "iii-q3-tert-birth"
+        },
+        {
+          "line": 22769,
+          "footnote": "viii-q2-flesh-first"
+        },
+        {
+          "line": 22775,
+          "footnote": "viii-q2-flesh-matter"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/330203.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/330203.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.24,
+      "manuscript_occurrences": [
+        {
+          "line": 21887,
+          "footnote": "iii-q3-hilary3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/330209.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/330209.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.4,
+      "manuscript_occurrences": [
+        {
+          "line": 21889,
+          "footnote": "iii-q3-hilary9"
+        },
+        {
+          "line": 22059,
+          "footnote": "iii-q5-hilary"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/330210.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/330210.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.3,
+      "manuscript_occurrences": [
+        {
+          "line": 21895,
+          "footnote": "iii-q3-hilary10-fashion"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/240111.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/240111.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 21912,
+          "footnote": "iii-q3-chrys-john10"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3001059.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/3001059.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 21914,
+          "footnote": "iii-q3-jerome-marcella"
+        }
+      ]
+    },
+    {
+      "url": "https://epistolae.ctl.columbia.edu/letter/314.html",
+      "http_status": 206,
+      "final_url": "https://epistolae.ctl.columbia.edu/letter/314.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.2,
+      "manuscript_occurrences": [
+        {
+          "line": 21914,
+          "footnote": "iii-q3-jerome-marcella"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/310229.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/310229.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.5,
+      "manuscript_occurrences": [
+        {
+          "line": 21935,
+          "footnote": "iii-q3-greg-theol1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3604028.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/3604028.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.53,
+      "manuscript_occurrences": [
+        {
+          "line": 21943,
+          "footnote": "iii-q3-leo-flavian"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/33043.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/33043.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.56,
+      "manuscript_occurrences": [
+        {
+          "line": 21945,
+          "footnote": "iii-q3-damascene"
+        },
+        {
+          "line": 22050,
+          "footnote": "iii-q4-damascene1"
+        },
+        {
+          "line": 22090,
+          "footnote": "iii-q6-damascene"
+        }
+      ]
+    },
+    {
+      "url": "https://veteranovis.org/works/de-consideratione?sec=9775",
+      "http_status": 200,
+      "final_url": "https://veteranovis.org/works/de-consideratione?sec=9775",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.71,
+      "manuscript_occurrences": [
+        {
+          "line": 21948,
+          "footnote": "iii-q3-bernard5"
+        }
+      ]
+    },
+    {
+      "url": "https://sophiascriptura.com/fathers/cyril-alexandria-recta-fide-theodosium/14/",
+      "http_status": 200,
+      "final_url": "https://sophiascriptura.com/fathers/cyril-alexandria-recta-fide-theodosium/14/",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.11,
+      "manuscript_occurrences": [
+        {
+          "line": 21965,
+          "footnote": "iii-q3-cyril-glory"
+        },
+        {
+          "line": 22095,
+          "footnote": "iii-q6-rightfaith1"
+        },
+        {
+          "line": 22353,
+          "footnote": "iv-q1-cyril-rightfaith3"
+        }
+      ]
+    },
+    {
+      "url": "https://pages.uoregon.edu/sshoemak/324/texts/christology.htm",
+      "http_status": 206,
+      "final_url": "https://pages.uoregon.edu/sshoemak/324/texts/christology.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 3.87,
+      "manuscript_occurrences": [
+        {
+          "line": 21979,
+          "footnote": "iii-q3-cyril-letter8"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clerus.org/bibliaclerusonline/DE/erm.htm",
+      "http_status": 206,
+      "final_url": "https://www.clerus.org/bibliaclerusonline/DE/erm.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 4.89,
+      "manuscript_occurrences": [
+        {
+          "line": 21979,
+          "footnote": "iii-q3-cyril-letter8"
+        }
+      ]
+    },
+    {
+      "url": "https://www.fourthcentury.com/cyril-ep-17-third-letter-to-nestorius-with-12-anathemas-cpg-5317/",
+      "http_status": 206,
+      "final_url": "https://www.fourthcentury.com/cyril-ep-17-third-letter-to-nestorius-with-12-anathemas-cpg-5317/",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 4.21,
+      "manuscript_occurrences": [
+        {
+          "line": 21984,
+          "footnote": "iii-q3-letter10"
+        },
+        {
+          "line": 22105,
+          "footnote": "iii-q6-letter10"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0205.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0205.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.94,
+      "manuscript_occurrences": [
+        {
+          "line": 22005,
+          "footnote": "iii-q3-athenagoras"
+        },
+        {
+          "line": 22767,
+          "footnote": "viii-q1-athenagoras"
+        },
+        {
+          "line": 22811,
+          "footnote": "viii-q3-athenagoras"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/1701026.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/1701026.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.59,
+      "manuscript_occurrences": [
+        {
+          "line": 22007,
+          "footnote": "iii-q3-tract26"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/1701040.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/1701040.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.52,
+      "manuscript_occurrences": [
+        {
+          "line": 22009,
+          "footnote": "iii-q3-tract40"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli3.html",
+      "http_status": 206,
+      "final_url": "https://www.tha.de/~harsch/Chronologia/Lspost12/PetrusLombardus/pet_mli3.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.88,
+      "manuscript_occurrences": [
+        {
+          "line": 22023,
+          "footnote": "iii-q4-conception"
+        },
+        {
+          "line": 22050,
+          "footnote": "iii-q4-damascene1"
+        },
+        {
+          "line": 22077,
+          "footnote": "iii-q5-augustine-conception"
+        },
+        {
+          "line": 22088,
+          "footnote": "iii-q6-augustine"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3103a.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/3103a.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.35,
+      "manuscript_occurrences": [
+        {
+          "line": 22034,
+          "footnote": "iii-q4-gregory1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/230607.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/230607.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 22067,
+          "footnote": "iii-q5-chrysostom"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/1801135.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/1801135.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 22071,
+          "footnote": "iii-q5-ps134"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/1801086.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/1801086.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.81,
+      "manuscript_occurrences": [
+        {
+          "line": 22073,
+          "footnote": "iii-q5-ps85"
+        }
+      ]
+    },
+    {
+      "url": "https://bkv.unifr.ch/fr/works/cpl-251/versions/confessiones-pl/divisions/187",
+      "http_status": 200,
+      "final_url": "https://bkv.unifr.ch/fr/works/cpl-251/versions/confessiones-pl/divisions/187",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.51,
+      "manuscript_occurrences": [
+        {
+          "line": 22075,
+          "footnote": "iii-q5-confessions"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Libri_ad_Trasimundum",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Libri_ad_Trasimundum",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.5,
+      "manuscript_occurrences": [
+        {
+          "line": 22084,
+          "footnote": "iii-q5-fulgentius-thrasamund"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Epistolae_%28Fulgentius_Ruspensis%29",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Epistolae_%28Fulgentius_Ruspensis%29",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.22,
+      "manuscript_occurrences": [
+        {
+          "line": 22086,
+          "footnote": "iii-q5-fulgentius-donatus"
+        },
+        {
+          "line": 23895,
+          "footnote": "xv-q1-fulgentius"
+        },
+        {
+          "line": 23973,
+          "footnote": "xv-q4-fulgentius-seek"
+        },
+        {
+          "line": 23993,
+          "footnote": "xv-q6-fulgentius-time"
+        }
+      ]
+    },
+    {
+      "url": "https://douayrheims.org/vulgata/sapientia/2/",
+      "http_status": 200,
+      "final_url": "https://douayrheims.org/vulgata/sapientia/2/",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.07,
+      "manuscript_occurrences": [
+        {
+          "line": 22124,
+          "footnote": "iv-catena-wisdom"
+        }
+      ]
+    },
+    {
+      "url": "https://www.biblindex.org/en/bible/vulgata/jr-11",
+      "http_status": 403,
+      "final_url": "https://www.biblindex.org/en/bible/vulgata/jr-11",
+      "content_type": "text/html; charset=UTF-8",
+      "classification": "access_block_or_rate_limit",
+      "elapsed_seconds": 0.05,
+      "manuscript_occurrences": [
+        {
+          "line": 22128,
+          "footnote": "iv-catena-jeremiah"
+        }
+      ]
+    },
+    {
+      "url": "https://webfiles.acu.edu/users/goebeld/web/public_html/vulgata/oldtest/daniel/dan9.htm",
+      "http_status": 206,
+      "final_url": "https://webfiles.acu.edu/users/goebeld/web/public_html/vulgata/oldtest/daniel/dan9.htm",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.86,
+      "manuscript_occurrences": [
+        {
+          "line": 22130,
+          "footnote": "iv-catena-daniel"
+        }
+      ]
+    },
+    {
+      "url": "https://roger-pearse.com/tertullian/articles/evans_carn/evans_carn_03latin.htm",
+      "http_status": 206,
+      "final_url": "https://roger-pearse.com/tertullian/articles/evans_carn/evans_carn_03latin.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.76,
+      "manuscript_occurrences": [
+        {
+          "line": 22139,
+          "footnote": "iv-q1-tertullian1"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/9",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/9",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.81,
+      "manuscript_occurrences": [
+        {
+          "line": 22154,
+          "footnote": "iv-q1-hilary-unity"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/3",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/3",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.84,
+      "manuscript_occurrences": [
+        {
+          "line": 22156,
+          "footnote": "iv-q1-hilary-trinity3"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/5",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/5",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.04,
+      "manuscript_occurrences": [
+        {
+          "line": 22160,
+          "footnote": "iv-q1-hilary-trinity5"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/6",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/6",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.45,
+      "manuscript_occurrences": [
+        {
+          "line": 22162,
+          "footnote": "iv-q1-hilary-trinity6"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/10",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_(Hilarius)/10",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.19,
+      "manuscript_occurrences": [
+        {
+          "line": 22164,
+          "footnote": "iv-q1-hilary-trinity10"
+        },
+        {
+          "line": 22169,
+          "footnote": "iv-q1-hilary-trinity10c"
+        },
+        {
+          "line": 22477,
+          "footnote": "v-q1-hilary10"
+        }
+      ]
+    },
+    {
+      "url": "https://patrologia-lib.ru/patrolog/epiphan/panarion.htm",
+      "http_status": 200,
+      "final_url": "https://patrologia-lib.ru/patrolog/epiphan/panarion.htm",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.94,
+      "manuscript_occurrences": [
+        {
+          "line": 22171,
+          "footnote": "iv-q1-epiphanius24"
+        },
+        {
+          "line": 22178,
+          "footnote": "iv-q1-epiphanius69c"
+        },
+        {
+          "line": 22186,
+          "footnote": "iv-q1-epiphanius77a"
+        },
+        {
+          "line": 22191,
+          "footnote": "iv-q1-epiphanius77c"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ccel.org/ccel/pearse/morefathers/files/jerome_hedibia_2_trans.htm",
+      "http_status": 403,
+      "final_url": "https://www.ccel.org/ccel/pearse/morefathers/files/jerome_hedibia_2_trans.htm",
+      "content_type": "text/html",
+      "classification": "access_block_or_rate_limit",
+      "elapsed_seconds": 0.51,
+      "manuscript_occurrences": [
+        {
+          "line": 22209,
+          "footnote": "iv-q1-jerome-hedibia8a"
+        }
+      ]
+    },
+    {
+      "url": "https://reader.lombardpress.org/text/lombardsententia/pl-l3d15c1",
+      "http_status": 206,
+      "final_url": "https://reader.lombardpress.org/text/lombardsententia/pl-l3d15c1",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.95,
+      "manuscript_occurrences": [
+        {
+          "line": 22213,
+          "footnote": "iv-q1-jerome-explanation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/34042.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/34042.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.9,
+      "manuscript_occurrences": [
+        {
+          "line": 22215,
+          "footnote": "iv-q1-ambrose-faith2a"
+        },
+        {
+          "line": 22222,
+          "footnote": "iv-q1-ambrose-faith2b"
+        },
+        {
+          "line": 22399,
+          "footnote": "iv-q3-ambrose-faith2-3"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_incarnationis_Dominicae_sacramento",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_incarnationis_Dominicae_sacramento",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.67,
+      "manuscript_occurrences": [
+        {
+          "line": 22217,
+          "footnote": "iv-q1-ambrose-incarnation1"
+        },
+        {
+          "line": 22226,
+          "footnote": "iv-q1-ambrose-incarnation2"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/lettere/lettera_246_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/lettere/lettera_246_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.61,
+      "manuscript_occurrences": [
+        {
+          "line": 22228,
+          "footnote": "iv-q1-augustine174"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=4&links=1&rumpfid=Augustinus,+Sermones,+41,++315&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=4&links=1&rumpfid=Augustinus,+Sermones,+41,++315&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.68,
+      "manuscript_occurrences": [
+        {
+          "line": 22230,
+          "footnote": "iv-q1-augustine-hom35"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_089_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_089_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.41,
+      "manuscript_occurrences": [
+        {
+          "line": 22232,
+          "footnote": "iv-q1-augustine-ps70"
+        }
+      ]
+    },
+    {
+      "url": "https://reader.lombardpress.org/text/lombardsententia/pl-l3d21c1",
+      "http_status": 206,
+      "final_url": "https://reader.lombardpress.org/text/lombardsententia/pl-l3d21c1",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.72,
+      "manuscript_occurrences": [
+        {
+          "line": 22235,
+          "footnote": "iv-q1-augustine-absit"
+        }
+      ]
+    },
+    {
+      "url": "https://book.fwoar.co/Philosophy_Theology/02_Scholastic/Lombard/Lombard%20Bk.%203.pdf#page=56",
+      "http_status": 206,
+      "final_url": "https://book.fwoar.co/Philosophy_Theology/02_Scholastic/Lombard/Lombard%20Bk.%203.pdf#page=56",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.49,
+      "manuscript_occurrences": [
+        {
+          "line": 22235,
+          "footnote": "iv-q1-augustine-absit"
+        }
+      ]
+    },
+    {
+      "url": "https://reader.lombardpress.org/text/lombardsententia/pl-l3d21c2",
+      "http_status": 206,
+      "final_url": "https://reader.lombardpress.org/text/lombardsententia/pl-l3d21c2",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.66,
+      "manuscript_occurrences": [
+        {
+          "line": 22237,
+          "footnote": "iv-q1-augustine-ps129"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_188_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_188_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.41,
+      "manuscript_occurrences": [
+        {
+          "line": 22239,
+          "footnote": "iv-q1-augustine-ps130"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/text.php?domain=&hilite_id=&id=&inframe=1&lang=0&level=&links=1&rumpfid=Augustinus,+Enarrationes+in+Psalmos,+148&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/text.php?domain=&hilite_id=&id=&inframe=1&lang=0&level=&links=1&rumpfid=Augustinus,+Enarrationes+in+Psalmos,+148&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.63,
+      "manuscript_occurrences": [
+        {
+          "line": 22241,
+          "footnote": "iv-q1-augustine-ps148"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Sanctis._De_Diversis%2C_MLT.pdf#page=44",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Sanctis._De_Diversis%2C_MLT.pdf#page=44",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.51,
+      "manuscript_occurrences": [
+        {
+          "line": 22245,
+          "footnote": "iv-q1-bernard14"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf#page=136",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf#page=136",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.5,
+      "manuscript_occurrences": [
+        {
+          "line": 22247,
+          "footnote": "iv-q1-fulgentius-thrasamund3a"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/20vs/103_migne_gm/0412-0487%2C_Proclus%2C_Epistolae_ac_Fragmenta_%28MPG_65_0851_0890%29%2C_GM.pdf#page=19",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/20vs/103_migne_gm/0412-0487%2C_Proclus%2C_Epistolae_ac_Fragmenta_%28MPG_65_0851_0890%29%2C_GM.pdf#page=19",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.58,
+      "manuscript_occurrences": [
+        {
+          "line": 22253,
+          "footnote": "iv-q1-proclus1"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Epistolae_%28Leo_I%29/3",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Epistolae_%28Leo_I%29/3",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.09,
+      "manuscript_occurrences": [
+        {
+          "line": 22257,
+          "footnote": "iv-q1-leo-flavian1"
+        },
+        {
+          "line": 22259,
+          "footnote": "iv-q1-leo-flavian2"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Scholia_de_incarnatione_unigeniti",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Scholia_de_incarnatione_unigeniti",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.92,
+      "manuscript_occurrences": [
+        {
+          "line": 22261,
+          "footnote": "iv-q1-cyril-inc27a"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tertullian.org/fathers/cyril_scholia_incarnation_01_text.htm",
+      "http_status": 206,
+      "final_url": "https://www.tertullian.org/fathers/cyril_scholia_incarnation_01_text.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.45,
+      "manuscript_occurrences": [
+        {
+          "line": 22261,
+          "footnote": "iv-q1-cyril-inc27a"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3810.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/3810.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.12,
+      "manuscript_occurrences": [
+        {
+          "line": 22267,
+          "footnote": "iv-q1-ephesus"
+        }
+      ]
+    },
+    {
+      "url": "https://ccel.org/ccel/ignatius_antioch/epistles_of_ignatius/anf01.v.iv.ix.html",
+      "http_status": 403,
+      "final_url": "https://ccel.org/ccel/ignatius_antioch/epistles_of_ignatius/anf01.v.iv.ix.html",
+      "content_type": "text/html",
+      "classification": "access_block_or_rate_limit",
+      "elapsed_seconds": 1.4,
+      "manuscript_occurrences": [
+        {
+          "line": 22269,
+          "footnote": "iv-q1-ignatius2a"
+        }
+      ]
+    },
+    {
+      "url": "https://ccel.org/ccel/ignatius_antioch/epistles_of_ignatius/anf01.v.iv.x.html",
+      "http_status": 403,
+      "final_url": "https://ccel.org/ccel/ignatius_antioch/epistles_of_ignatius/anf01.v.iv.x.html",
+      "content_type": "text/html",
+      "classification": "access_block_or_rate_limit",
+      "elapsed_seconds": 0.95,
+      "manuscript_occurrences": [
+        {
+          "line": 22271,
+          "footnote": "iv-q1-ignatius2b"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000047&docId=Fathers-Synchronized-EN%2FIgnatius_of_Antioch__Epistulae_interpolatae_et_suppositiciae.en.html",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?chunk.id=00000047&docId=Fathers-Synchronized-EN%2FIgnatius_of_Antioch__Epistulae_interpolatae_et_suppositiciae.en.html",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.12,
+      "manuscript_occurrences": [
+        {
+          "line": 22273,
+          "footnote": "iv-q1-ignatius7"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0110.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0110.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.03,
+      "manuscript_occurrences": [
+        {
+          "line": 22273,
+          "footnote": "iv-q1-ignatius7"
+        }
+      ]
+    },
+    {
+      "url": "https://www.liturgies.net/saints/cyrilalexandria/nestorius3.htm",
+      "http_status": 206,
+      "final_url": "https://www.liturgies.net/saints/cyrilalexandria/nestorius3.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.29,
+      "manuscript_occurrences": [
+        {
+          "line": 22323,
+          "footnote": "iv-q1-cyril-letter10a"
+        }
+      ]
+    },
+    {
+      "url": "https://purifyapp.net/councils/ephesus/the-third-letter-of-cyril",
+      "http_status": 200,
+      "final_url": "https://purifyapp.net/councils/ephesus/the-third-letter-of-cyril",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.9,
+      "manuscript_occurrences": [
+        {
+          "line": 22325,
+          "footnote": "iv-q1-cyril-letter10b"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/28163.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/28163.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.56,
+      "manuscript_occurrences": [
+        {
+          "line": 22337,
+          "footnote": "iv-q1-cyril-apology-athanasius"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/07014.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/07014.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.46,
+      "manuscript_occurrences": [
+        {
+          "line": 22363,
+          "footnote": "iv-q2-lactantius4-25"
+        }
+      ]
+    },
+    {
+      "url": "https://documentacatholicaomnia.eu/02m/0370-0470%2C_Maximus_Taurinensis_Episcopus%2C_Homiliae_In_Quatuor_Classes_Distributae%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://documentacatholicaomnia.eu/02m/0370-0470%2C_Maximus_Taurinensis_Episcopus%2C_Homiliae_In_Quatuor_Classes_Distributae%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.32,
+      "manuscript_occurrences": [
+        {
+          "line": 22373,
+          "footnote": "iv-q2-ambrose-cross55"
+        }
+      ]
+    },
+    {
+      "url": "https://ancientlibrary.net/bernard-of-clairvaux-sermones-in-epiphania-domini/",
+      "http_status": 200,
+      "final_url": "https://ancientlibrary.net/bernard-of-clairvaux-sermones-in-epiphania-domini/",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.61,
+      "manuscript_occurrences": [
+        {
+          "line": 22379,
+          "footnote": "iv-q2-bernard-epiphany1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.deltacomweb.it/templari/bernardus-claraevallensis.de-laude-novae-militiae.pdf",
+      "http_status": 206,
+      "final_url": "https://www.deltacomweb.it/templari/bernardus-claraevallensis.de-laude-novae-militiae.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.79,
+      "manuscript_occurrences": [
+        {
+          "line": 22381,
+          "footnote": "iv-q2-bernard-temple11"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000061&docId=Synchronized-EN/npnf.000797.AmbroseOfMilan.ExpositionoftheChristianFaith.html",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?chunk.id=00000061&docId=Synchronized-EN/npnf.000797.AmbroseOfMilan.ExpositionoftheChristianFaith.html",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.93,
+      "manuscript_occurrences": [
+        {
+          "line": 22397,
+          "footnote": "iv-q3-ambrose-faith3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clerus.org/bibliaclerusonline/en/b14.htm",
+      "http_status": 206,
+      "final_url": "https://www.clerus.org/bibliaclerusonline/en/b14.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.1,
+      "manuscript_occurrences": [
+        {
+          "line": 22403,
+          "footnote": "iv-q3-ambrose-faith2-4b"
+        }
+      ]
+    },
+    {
+      "url": "https://legeverbum.com/en/r/latin-patristic/maximus-turin/45",
+      "http_status": 200,
+      "final_url": "https://legeverbum.com/en/r/latin-patristic/maximus-turin/45",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 3.84,
+      "manuscript_occurrences": [
+        {
+          "line": 22409,
+          "footnote": "iv-q3-ambrose-cross56"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Meditationum_%5BIncertus%5D%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Meditationum_%5BIncertus%5D%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.4,
+      "manuscript_occurrences": [
+        {
+          "line": 22411,
+          "footnote": "iv-q3-aug-medit7a"
+        },
+        {
+          "line": 22595,
+          "footnote": "vi-q3-meditations9"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++153&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++153&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.21,
+      "manuscript_occurrences": [
+        {
+          "line": 22413,
+          "footnote": "iv-q3-aug-temp114"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++156&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++156&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 3.8,
+      "manuscript_occurrences": [
+        {
+          "line": 22415,
+          "footnote": "iv-q3-aug-temp112"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Tempore._In_Feria_IV_Hebdomadae_Sanctae%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/1090-1153%2C_Bernardus_Claraevallensis_Abbas%2C_Sermones_De_Tempore._In_Feria_IV_Hebdomadae_Sanctae%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.8,
+      "manuscript_occurrences": [
+        {
+          "line": 22421,
+          "footnote": "iv-q3-bernard-passion"
+        },
+        {
+          "line": 23665,
+          "footnote": "xiii-q7-bernard"
+        }
+      ]
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Patrologiae_cursus_completus_183.pdf",
+      "http_status": 206,
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Patrologiae_cursus_completus_183.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.11,
+      "manuscript_occurrences": [
+        {
+          "line": 22423,
+          "footnote": "iv-q3-bernard-supper1"
+        },
+        {
+          "line": 22511,
+          "footnote": "v-q3-bernard-ascension5"
+        }
+      ]
+    },
+    {
+      "url": "https://dick.wursten.be/bernard_sermo61_Lat-Nl_holtes-rots-wonden-zijde-turbabor.html",
+      "http_status": 206,
+      "final_url": "https://dick.wursten.be/bernard_sermo61_Lat-Nl_holtes-rots-wonden-zijde-turbabor.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.55,
+      "manuscript_occurrences": [
+        {
+          "line": 22427,
+          "footnote": "iv-q3-bernard-song61"
+        }
+      ]
+    },
+    {
+      "url": "https://www.mercaba.es/germania/conciencia_de_bernardo.pdf",
+      "http_status": 206,
+      "final_url": "https://www.mercaba.es/germania/conciencia_de_bernardo.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.4,
+      "manuscript_occurrences": [
+        {
+          "line": 22429,
+          "footnote": "iv-q3-bernard-house34"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Lactantius%2C+Divinae+Institutiones%2C+4%2C+++13&tabelle=Lactantius",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Lactantius%2C+Divinae+Institutiones%2C+4%2C+++13&tabelle=Lactantius",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.3,
+      "manuscript_occurrences": [
+        {
+          "line": 22443,
+          "footnote": "iv-q4-apollo"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Lactantius%2C+Divinae+Institutiones%2C+4%2C+++18&tabelle=Lactantius",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/text.php?inframe=1&rumpfid=Lactantius%2C+Divinae+Institutiones%2C+4%2C+++18&tabelle=Lactantius",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.47,
+      "manuscript_occurrences": [
+        {
+          "line": 22445,
+          "footnote": "iv-q4-sibyl-blows"
+        }
+      ]
+    },
+    {
+      "url": "https://www.lateinlex.de/?call=Puc&permalink=Lact_inst_4_19",
+      "http_status": 200,
+      "final_url": "https://www.lateinlex.de/?call=Puc&permalink=Lact_inst_4_19",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.31,
+      "manuscript_occurrences": [
+        {
+          "line": 22453,
+          "footnote": "iv-q4-sibyl-veil"
+        }
+      ]
+    },
+    {
+      "url": "https://www.e-rara.ch/download/pdf/31178891.pdf",
+      "http_status": 206,
+      "final_url": "https://www.e-rara.ch/download/pdf/31178891.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.63,
+      "manuscript_occurrences": [
+        {
+          "line": 22479,
+          "footnote": "v-q1-cyprian-ascension"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/1701102.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/1701102.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.83,
+      "manuscript_occurrences": [
+        {
+          "line": 22489,
+          "footnote": "v-q1-aug-john102"
+        }
+      ]
+    },
+    {
+      "url": "https://ancientlibrary.net/augustine-enarrationes-in-psalmos-psalms-80150/22/",
+      "http_status": 200,
+      "final_url": "https://ancientlibrary.net/augustine-enarrationes-in-psalmos-psalms-80150/22/",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.28,
+      "manuscript_occurrences": [
+        {
+          "line": 22495,
+          "footnote": "v-q2-aug-ps101"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/a.php?inframe=1&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+120%2C+++6&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/a.php?inframe=1&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+120%2C+++6&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.56,
+      "manuscript_occurrences": [
+        {
+          "line": 22497,
+          "footnote": "v-q2-aug-ps120"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Contra_Faustum_Manichaeum/XVI",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Contra_Faustum_Manichaeum/XVI",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.76,
+      "manuscript_occurrences": [
+        {
+          "line": 22499,
+          "footnote": "v-q2-aug-faustus16-29"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/anregung.php?domain=&lang=1&s=159830&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/anregung.php?domain=&lang=1&s=159830&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.37,
+      "manuscript_occurrences": [
+        {
+          "line": 22501,
+          "footnote": "v-q2-aug-temp146"
+        }
+      ]
+    },
+    {
+      "url": "https://www.eleves.ens.fr/aumonerie/talatex/stAugustin/esprit_lettre/pdf/latin/latin.pdf",
+      "http_status": 206,
+      "final_url": "https://www.eleves.ens.fr/aumonerie/talatex/stAugustin/esprit_lettre/pdf/latin/latin.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.63,
+      "manuscript_occurrences": [
+        {
+          "line": 22503,
+          "footnote": "v-q3-aug-spirit16"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++164&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/text.php?inframe=1&rumpfid=Augustinus%2C+Sermones%2C+21%2C++164&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.58,
+      "manuscript_occurrences": [
+        {
+          "line": 22505,
+          "footnote": "v-q3-aug-temp150a"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/120115.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/120115.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.56,
+      "manuscript_occurrences": [
+        {
+          "line": 22513,
+          "footnote": "v-q3-aug-city15-18"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sacredbible.org/vulgate2009/VT-26_Ecclesiasticus.htm",
+      "http_status": 206,
+      "final_url": "https://www.sacredbible.org/vulgate2009/VT-26_Ecclesiasticus.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.01,
+      "manuscript_occurrences": [
+        {
+          "line": 22523,
+          "footnote": "vi-catena-eccles"
+        }
+      ]
+    },
+    {
+      "url": "https://ebible.org/pdf/latVUC/latVUC_WIS.pdf",
+      "http_status": 206,
+      "final_url": "https://ebible.org/pdf/latVUC/latVUC_WIS.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.35,
+      "manuscript_occurrences": [
+        {
+          "line": 22525,
+          "footnote": "vi-catena-wisdom"
+        }
+      ]
+    },
+    {
+      "url": "https://bkv.unifr.ch/de/works/cpl-329/versions/de-trinitate/divisions/23",
+      "http_status": 200,
+      "final_url": "https://bkv.unifr.ch/de/works/cpl-329/versions/de-trinitate/divisions/23",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.72,
+      "manuscript_occurrences": [
+        {
+          "line": 22541,
+          "footnote": "vi-q1-trinity2"
+        },
+        {
+          "line": 22621,
+          "footnote": "vi-q4-trinity2"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_fide_(Fulgentius_Ruspensis)",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_fide_(Fulgentius_Ruspensis)",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.36,
+      "manuscript_occurrences": [
+        {
+          "line": 22547,
+          "footnote": "vi-q1-faith-peter11"
+        },
+        {
+          "line": 23439,
+          "footnote": "xii-q5-peter33"
+        },
+        {
+          "line": 23659,
+          "footnote": "xiii-q7-faith-peter"
+        },
+        {
+          "line": 25089,
+          "footnote": "xx-q2-faithpeter"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/310241.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/310241.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.86,
+      "manuscript_occurrences": [
+        {
+          "line": 22553,
+          "footnote": "vi-q1-gregory"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tertullian.org/latin/de_virginibus_velandis.htm",
+      "http_status": 206,
+      "final_url": "https://www.tertullian.org/latin/de_virginibus_velandis.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.39,
+      "manuscript_occurrences": [
+        {
+          "line": 22555,
+          "footnote": "vi-q2-tertullian"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0200-0258%2C_Cyprianus_Carthaginensis%2C_De_Singularitate_Clericorum_%5BAdscriptus%5D%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0200-0258%2C_Cyprianus_Carthaginensis%2C_De_Singularitate_Clericorum_%5BAdscriptus%5D%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.45,
+      "manuscript_occurrences": [
+        {
+          "line": 22559,
+          "footnote": "vi-q2-clerics"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Spiritu_Sancto_Libri_Tres%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Spiritu_Sancto_Libri_Tres%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.4,
+      "manuscript_occurrences": [
+        {
+          "line": 22561,
+          "footnote": "vi-q2-ambrose1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=3&links=&rumpfid=Augustinus%2C+In+Ioannis+Evangelium+Tractatus+CXXIV%2C+++32&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=3&links=&rumpfid=Augustinus%2C+In+Ioannis+Evangelium+Tractatus+CXXIV%2C+++32&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.55,
+      "manuscript_occurrences": [
+        {
+          "line": 22563,
+          "footnote": "vi-q2-john32"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/commento_vsg/omelia_074_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/commento_vsg/omelia_074_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.01,
+      "manuscript_occurrences": [
+        {
+          "line": 22567,
+          "footnote": "vi-q2-john74"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/ottantatre_questioni/ottantatre_questioni_libro.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/ottantatre_questioni/ottantatre_questioni_libro.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.81,
+      "manuscript_occurrences": [
+        {
+          "line": 22571,
+          "footnote": "vi-q2-miracles"
+        },
+        {
+          "line": 22667,
+          "footnote": "vii-q2-questions"
+        }
+      ]
+    },
+    {
+      "url": "https://www.thelatinlibrary.com/augustine/trin15.shtml",
+      "http_status": 206,
+      "final_url": "https://www.thelatinlibrary.com/augustine/trin15.shtml",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 3.3,
+      "manuscript_occurrences": [
+        {
+          "line": 22573,
+          "footnote": "vi-q2-received-poured"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/contro_fausto/libro_15_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/contro_fausto/libro_15_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.96,
+      "manuscript_occurrences": [
+        {
+          "line": 22575,
+          "footnote": "vi-q2-faustus15"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000007",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000007",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.99,
+      "manuscript_occurrences": [
+        {
+          "line": 22581,
+          "footnote": "vi-q3-basil-gap"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000005",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000005",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 3.24,
+      "manuscript_occurrences": [
+        {
+          "line": 22583,
+          "footnote": "vi-q3-basil-faith"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3203.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/3203.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.81,
+      "manuscript_occurrences": [
+        {
+          "line": 22587,
+          "footnote": "vi-q3-basil15"
+        },
+        {
+          "line": 22726,
+          "footnote": "viii-q1-basil-nature"
+        },
+        {
+          "line": 25097,
+          "footnote": "xx-q3-basil1"
+        },
+        {
+          "line": 25101,
+          "footnote": "xx-q3-basil3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf",
+      "http_status": 403,
+      "final_url": "https://www.ccel.org/ccel/s/schaff/anf05/cache/anf05.pdf",
+      "content_type": "text/html",
+      "classification": "access_block_or_rate_limit",
+      "elapsed_seconds": 1.28,
+      "manuscript_occurrences": [
+        {
+          "line": 22589,
+          "footnote": "vi-q3-cyprian-letter"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?domain=&hilite_id=&id=&inframe=1&lang=1&level=4&links=1&rumpfid=Ambrosiaster%2C+In+Epistolas+Beati+Pauli%2C+01%2C++++8&tabelle=Ambrosiaster",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/text.php?domain=&hilite_id=&id=&inframe=1&lang=1&level=4&links=1&rumpfid=Ambrosiaster%2C+In+Epistolas+Beati+Pauli%2C+01%2C++++8&tabelle=Ambrosiaster",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.93,
+      "manuscript_occurrences": [
+        {
+          "line": 22591,
+          "footnote": "vi-q3-romans8"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?domain=&hide_apparatus=&inframe=1&lang=0&level=&links=1&rumpfid=Ambrosius%2C+De+Spiritu+Sancto%2C+1&tabelle=Ambrosius&translation_links=1",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/text.php?domain=&hide_apparatus=&inframe=1&lang=0&level=&links=1&rumpfid=Ambrosius%2C+De+Spiritu+Sancto%2C+1&tabelle=Ambrosius&translation_links=1",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.1,
+      "manuscript_occurrences": [
+        {
+          "line": 22593,
+          "footnote": "vi-q3-seal"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/questioni_simpliciano/questioni_simpliciano_2_libro.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/questioni_simpliciano/questioni_simpliciano_2_libro.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.72,
+      "manuscript_occurrences": [
+        {
+          "line": 22599,
+          "footnote": "vi-q3-simplician"
+        },
+        {
+          "line": 22626,
+          "footnote": "vi-q5-simplicianus"
+        }
+      ]
+    },
+    {
+      "url": "https://manipulus-project.wlu.ca/lemmata/Spiritus.html",
+      "http_status": 206,
+      "final_url": "https://manipulus-project.wlu.ca/lemmata/Spiritus.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.63,
+      "manuscript_occurrences": [
+        {
+          "line": 22603,
+          "footnote": "vi-q3-bernard74"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.59,
+      "manuscript_occurrences": [
+        {
+          "line": 22247,
+          "footnote": "iv-q1-fulgentius-thrasamund3a"
+        },
+        {
+          "line": 22605,
+          "footnote": "vi-q3-fulgentius-monimus"
+        },
+        {
+          "line": 25737,
+          "footnote": "xxiii-q2-fulgvessels"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/commento_lsg/omelia_03_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/commento_lsg/omelia_03_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.73,
+      "manuscript_occurrences": [
+        {
+          "line": 22611,
+          "footnote": "vi-q3-augustine-teacher"
+        },
+        {
+          "line": 22613,
+          "footnote": "vi-q3-augustine-tree"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tertullian.org/articles/evans_carn/evans_carn_03latin.htm",
+      "http_status": 206,
+      "final_url": "https://www.tertullian.org/articles/evans_carn/evans_carn_03latin.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.3,
+      "manuscript_occurrences": [
+        {
+          "line": 22615,
+          "footnote": "vi-q4-tertullian"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/a.php?apparat=&domain=&id=Gregorius+Magnus%2C+Homiliae+in+Evangelia%2C+2%2C+++30%2C+++4&inframe=1&lang=1&nummer=&s=37062&sectio=4&string=&tabelle=Gregorius_Magnus&target=",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/a.php?apparat=&domain=&id=Gregorius+Magnus%2C+Homiliae+in+Evangelia%2C+2%2C+++30%2C+++4&inframe=1&lang=1&nummer=&s=37062&sectio=4&string=&tabelle=Gregorius_Magnus&target=",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.22,
+      "manuscript_occurrences": [
+        {
+          "line": 22623,
+          "footnote": "vi-q4-gregory"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_Epistolae_Secunda_Classis%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_Epistolae_Secunda_Classis%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.61,
+      "manuscript_occurrences": [
+        {
+          "line": 23766,
+          "footnote": "xiv-q2-ambrose-letter"
+        }
+      ]
+    },
+    {
+      "url": "https://www.unifr.ch/tmf/fr/assets/public/files/courses/comonjohn/augustine-john-ch-01-tracts-01-07.pdf",
+      "http_status": 206,
+      "final_url": "https://www.unifr.ch/tmf/fr/assets/public/files/courses/comonjohn/augustine-john-ch-01-tracts-01-07.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.61,
+      "manuscript_occurrences": [
+        {
+          "line": 23769,
+          "footnote": "xiv-q2-john3a"
+        },
+        {
+          "line": 23772,
+          "footnote": "xiv-q2-john3c"
+        },
+        {
+          "line": 23799,
+          "footnote": "xiv-q4-john"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/spirito_lettera/spirito_lettera_libro.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.33,
+      "manuscript_occurrences": [
+        {
+          "line": 23332,
+          "footnote": "xii-q2-spirit5"
+        },
+        {
+          "line": 23747,
+          "footnote": "xiv-q1-spirit19"
+        },
+        {
+          "line": 23773,
+          "footnote": "xiv-q2-spirit"
+        },
+        {
+          "line": 23785,
+          "footnote": "xiv-q3-spirit4"
+        },
+        {
+          "line": 23836,
+          "footnote": "xiv-q5-spirit9"
+        }
+      ]
+    },
+    {
+      "url": "https://ora-et-labora.net/sanbernardosermonicanticolat.html",
+      "http_status": 206,
+      "final_url": "https://ora-et-labora.net/sanbernardosermonicanticolat.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.68,
+      "manuscript_occurrences": [
+        {
+          "line": 23777,
+          "footnote": "xiv-q2-bernard"
+        }
+      ]
+    },
+    {
+      "url": "https://www.earlychristianwritings.com/text/irenaeus-book3.html",
+      "http_status": 206,
+      "final_url": "https://www.earlychristianwritings.com/text/irenaeus-book3.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.93,
+      "manuscript_occurrences": [
+        {
+          "line": 23779,
+          "footnote": "xiv-q3-irenaeus"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Homiliae_%28Maximus%29/1",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Homiliae_%28Maximus%29/1",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.79,
+      "manuscript_occurrences": [
+        {
+          "line": 23782,
+          "footnote": "xiv-q3-millstone"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sermonindex.net/fathers/downloads/ambrose-of-milan-de-iacob-latin-greek.pdf",
+      "http_status": 206,
+      "final_url": "https://www.sermonindex.net/fathers/downloads/ambrose-of-milan-de-iacob-latin-greek.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.26,
+      "manuscript_occurrences": [
+        {
+          "line": 23783,
+          "footnote": "xiv-q3-jacob"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/grazia_libero_arbitrio/grazia_libero_arbitrio_libro.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.44,
+      "manuscript_occurrences": [
+        {
+          "line": 23234,
+          "footnote": "xi-q4-grace16-act"
+        },
+        {
+          "line": 23784,
+          "footnote": "xiv-q3-grace"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_De_Diversis_Quaestionibus_LXXXIII_Liber_Unus%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_De_Diversis_Quaestionibus_LXXXIII_Liber_Unus%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.41,
+      "manuscript_occurrences": [
+        {
+          "line": 23788,
+          "footnote": "xiv-q3-questions66"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/perfezione_giustizia/perfezione_giustizia_libro.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/perfezione_giustizia/perfezione_giustizia_libro.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.41,
+      "manuscript_occurrences": [
+        {
+          "line": 23687,
+          "footnote": "xiii-q8-necessity"
+        },
+        {
+          "line": 23792,
+          "footnote": "xiv-q3-perfection"
+        }
+      ]
+    },
+    {
+      "url": "https://www.earlychristianwritings.com/text/irenaeus-book4.html",
+      "http_status": 206,
+      "final_url": "https://www.earlychristianwritings.com/text/irenaeus-book4.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.07,
+      "manuscript_occurrences": [
+        {
+          "line": 23794,
+          "footnote": "xiv-q4-irenaeus"
+        }
+      ]
+    },
+    {
+      "url": "https://traianbadarau.ro/wp-content/uploads/2018/05/panarion-cf80ceb1cebdceaccf81ceb9cebfcebd-ceb5e1bcb4cf84cebfcf85cebd-cebaceb9ceb2cf8ecf84ceb9cebfcebd-cutia-cu-leacuri-sfc3a2ntul-epifanie-al-salami.pdf",
+      "http_status": 200,
+      "final_url": "https://traianbadarau.ro/wp-content/uploads/2018/05/panarion-cf80ceb1cebdceaccf81ceb9cebfcebd-ceb5e1bcb4cf84cebfcf85cebd-cebaceb9ceb2cf8ecf84ceb9cebfcebd-cutia-cu-leacuri-sfc3a2ntul-epifanie-al-salami.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.72,
+      "manuscript_occurrences": [
+        {
+          "line": 23795,
+          "footnote": "xiv-q4-epiphanius"
+        },
+        {
+          "line": 23807,
+          "footnote": "xiv-q5-epiphanius"
+        },
+        {
+          "line": 23841,
+          "footnote": "xiv-q6-epiphanius"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000007&docId=%2FSynchronized-EN%2FChrysostom.000338.TheCommentaryAndHomiliesOfStJohnChrysostomOnGalat.CommentaryonGalatians.html",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?chunk.id=00000007&docId=%2FSynchronized-EN%2FChrysostom.000338.TheCommentaryAndHomiliesOfStJohnChrysostomOnGalat.CommentaryonGalatians.html",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.63,
+      "manuscript_occurrences": [
+        {
+          "line": 23797,
+          "footnote": "xiv-q4-gal"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tertullian.org/latin/adversus_iudaeos.htm",
+      "http_status": 206,
+      "final_url": "https://www.tertullian.org/latin/adversus_iudaeos.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.68,
+      "manuscript_occurrences": [
+        {
+          "line": 23801,
+          "footnote": "xiv-q5-tertullian"
+        },
+        {
+          "line": 24686,
+          "footnote": "xvii-q4-tertullian-kingdom"
+        }
+      ]
+    },
+    {
+      "url": "https://www.e-rara.ch/download/pdf/2840389.pdf",
+      "http_status": 206,
+      "final_url": "https://www.e-rara.ch/download/pdf/2840389.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.44,
+      "manuscript_occurrences": [
+        {
+          "line": 23804,
+          "footnote": "xiv-q5-exodus"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clerus.org/bibliaclerusonline/IT/f4d.htm",
+      "http_status": 206,
+      "final_url": "https://www.clerus.org/bibliaclerusonline/IT/f4d.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.52,
+      "manuscript_occurrences": [
+        {
+          "line": 23808,
+          "footnote": "xiv-q5-hilary"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/03d/0345-0407%2C_Iohannes_Chrysostomus%2C_Homilies_on_Galatians%2C_EN.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/03d/0345-0407%2C_Iohannes_Chrysostomus%2C_Homilies_on_Galatians%2C_EN.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.41,
+      "manuscript_occurrences": [
+        {
+          "line": 23810,
+          "footnote": "xiv-q5-chrys-gal3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Commentariorum_In_Epistolam_Beati_Pauli_Ad_Galatas_Libri_Tres%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0347-0420%2C_Hieronymus%2C_Commentariorum_In_Epistolam_Beati_Pauli_Ad_Galatas_Libri_Tres%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.4,
+      "manuscript_occurrences": [
+        {
+          "line": 23735,
+          "footnote": "xiv-q1-jerome"
+        },
+        {
+          "line": 23814,
+          "footnote": "xiv-q5-jerome-syllogism"
+        }
+      ]
+    },
+    {
+      "url": "https://sophiascriptura.com/fathers/ambrosiaster-galatas/2-1/?hl=9",
+      "http_status": 200,
+      "final_url": "https://sophiascriptura.com/fathers/ambrosiaster-galatas/2-1/?hl=9",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 23816,
+          "footnote": "xiv-q5-ambrose-gal2"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_%28Ambrosius%29/3",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Epistolarum_classis_I_%28Ambrosius%29/3",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.23,
+      "manuscript_occurrences": [
+        {
+          "line": 23820,
+          "footnote": "xiv-q5-ambrose-oration"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Expositio_Evangelii_secundum_Lucam_%28Ambrosius%29/5",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Expositio_Evangelii_secundum_Lucam_%28Ambrosius%29/5",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.66,
+      "manuscript_occurrences": [
+        {
+          "line": 23823,
+          "footnote": "xiv-q5-ambrose-luke5"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Jocob_Et_Vita_Beata_Libri_Duo%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Jocob_Et_Vita_Beata_Libri_Duo%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.43,
+      "manuscript_occurrences": [
+        {
+          "line": 23825,
+          "footnote": "xiv-q5-jacob-again"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+083%2C++10&inframe=1&lang=0&not_first_frame=&nummer=&s=118140&sectio=10&string=&tabelle=Augustinus&target=",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Enarrationes+in+Psalmos%2C+083%2C++10&inframe=1&lang=0&not_first_frame=&nummer=&s=118140&sectio=10&string=&tabelle=Augustinus&target=",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.62,
+      "manuscript_occurrences": [
+        {
+          "line": 23828,
+          "footnote": "xiv-q5-ps83"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=4&links=&rumpfid=Augustinus%2C+Sermones%2C+40%2C++352&satz=&string=&tabelle=Augustinus",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=4&links=&rumpfid=Augustinus%2C+Sermones%2C+40%2C++352&satz=&string=&tabelle=Augustinus",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.6,
+      "manuscript_occurrences": [
+        {
+          "line": 23830,
+          "footnote": "xiv-q5-homily27"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Contra_Duas_Epistolas_Pelagianorum%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Contra_Duas_Epistolas_Pelagianorum%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.39,
+      "manuscript_occurrences": [
+        {
+          "line": 23832,
+          "footnote": "xiv-q5-pelagius34"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Epistolarum_classis_II_%28Ambrosius%29",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Epistolarum_classis_II_%28Ambrosius%29",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.7,
+      "manuscript_occurrences": [
+        {
+          "line": 23845,
+          "footnote": "xiv-q6-ambrose-letter71"
+        }
+      ]
+    },
+    {
+      "url": "https://dgojwuv42209h.cloudfront.net/autores/sanctus-ambrosius-mediolanensis/de-fuga-saeculi.pdf",
+      "http_status": 206,
+      "final_url": "https://dgojwuv42209h.cloudfront.net/autores/sanctus-ambrosius-mediolanensis/de-fuga-saeculi.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.13,
+      "manuscript_occurrences": [
+        {
+          "line": 23848,
+          "footnote": "xiv-q6-flight3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/discorsi/discorso_200_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/discorsi/discorso_200_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.44,
+      "manuscript_occurrences": [
+        {
+          "line": 23745,
+          "footnote": "xiv-q1-sermon6"
+        },
+        {
+          "line": 23850,
+          "footnote": "xiv-q6-sermon6"
+        }
+      ]
+    },
+    {
+      "url": "https://sophiascriptura.com/fathers/ambrose-iacob/1-1/?hl=5-6",
+      "http_status": 200,
+      "final_url": "https://sophiascriptura.com/fathers/ambrose-iacob/1-1/?hl=5-6",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.31,
+      "manuscript_occurrences": [
+        {
+          "line": 23856,
+          "footnote": "xiv-q7-jacob6"
+        }
+      ]
+    },
+    {
+      "url": "https://beta.perseus.tufts.edu/urn:cts:latinLit:stoa0275.stoa006.opp-lat1:2/",
+      "http_status": 206,
+      "final_url": "https://beta.perseus.tufts.edu/urn:cts:latinLit:stoa0275.stoa006.opp-lat1:2/",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.04,
+      "manuscript_occurrences": [
+        {
+          "line": 23879,
+          "footnote": "xv-q1-tertullian-marcion"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tertullian.org/latin/de_paenitentia.htm",
+      "http_status": 206,
+      "final_url": "https://www.tertullian.org/latin/de_paenitentia.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.78,
+      "manuscript_occurrences": [
+        {
+          "line": 23880,
+          "footnote": "xv-q1-tertullian-repentance"
+        },
+        {
+          "line": 24042,
+          "footnote": "xv-q10-tertullian"
+        },
+        {
+          "line": 24044,
+          "footnote": "xv-q10-tertullian-again"
+        },
+        {
+          "line": 24100,
+          "footnote": "xv-q12-tertullian"
+        },
+        {
+          "line": 24586,
+          "footnote": "xvii-q1-repentance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sophiascriptura.com/fathers/hilary-tractatus-psalmos/135-1/?hl=3",
+      "http_status": 200,
+      "final_url": "https://sophiascriptura.com/fathers/hilary-tractatus-psalmos/135-1/?hl=3",
+      "content_type": "text/html; charset=utf-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.69,
+      "manuscript_occurrences": [
+        {
+          "line": 23884,
+          "footnote": "xv-q1-hilary135"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/07016.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/07016.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.78,
+      "manuscript_occurrences": [
+        {
+          "line": 23885,
+          "footnote": "xv-q1-lactantius"
+        }
+      ]
+    },
+    {
+      "url": "https://tertullian.org/latin/de_paenitentia.htm",
+      "http_status": 206,
+      "final_url": "https://tertullian.org/latin/de_paenitentia.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.7,
+      "manuscript_occurrences": [
+        {
+          "line": 23897,
+          "footnote": "xv-q2-tertullian"
+        },
+        {
+          "line": 24262,
+          "footnote": "xvi-q2-tertullian-repentance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/a123/",
+      "http_status": 200,
+      "final_url": "https://www.gla.ac.uk/myglasgow/incunabula/a-zofauthorsa-j/a123/",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.57,
+      "manuscript_occurrences": [
+        {
+          "line": 23907,
+          "footnote": "xv-q2-christian-life"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/a.php?apparat=&domain=&id=Bernardus+Claraevallensis%2C+Sermones+in+Cantica+Canticorum%2C+++58%2C++10&inframe=1&lang=0&not_first_frame=&nummer=&s=2949&sectio=10&string=&tabelle=Bernardus_Claraevallensis&target=",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/a.php?apparat=&domain=&id=Bernardus+Claraevallensis%2C+Sermones+in+Cantica+Canticorum%2C+++58%2C++10&inframe=1&lang=0&not_first_frame=&nummer=&s=2949&sectio=10&string=&tabelle=Bernardus_Claraevallensis&target=",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.58,
+      "manuscript_occurrences": [
+        {
+          "line": 23921,
+          "footnote": "xv-q3-song58"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/02m/0390-0465%2C_Prosperus_Aquitanus%2C_Sententiae_Ex_Augustino_Delibatae%2C_MLT.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/02m/0390-0465%2C_Prosperus_Aquitanus%2C_Sententiae_Ex_Augustino_Delibatae%2C_MLT.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.4,
+      "manuscript_occurrences": [
+        {
+          "line": 23931,
+          "footnote": "xv-q3-invocation197"
+        }
+      ]
+    },
+    {
+      "url": "https://monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=3&links=&rumpfid=Bernardus+Claraevallensis%2C+Sermones+in+Cantica+Canticorum%2C+++17&satz=&string=&tabelle=Bernardus_Claraevallensis",
+      "http_status": 200,
+      "final_url": "https://monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=3&links=&rumpfid=Bernardus+Claraevallensis%2C+Sermones+in+Cantica+Canticorum%2C+++17&satz=&string=&tabelle=Bernardus_Claraevallensis",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.62,
+      "manuscript_occurrences": [
+        {
+          "line": 23934,
+          "footnote": "xv-q3-song17"
+        }
+      ]
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Liber_meditationu%28m%29_beati_Bernardi_%28IA_libermeditationu00pseu%29.pdf",
+      "http_status": 206,
+      "final_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Liber_meditationu%28m%29_beati_Bernardi_%28IA_libermeditationu00pseu%29.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.57,
+      "manuscript_occurrences": [
+        {
+          "line": 23938,
+          "footnote": "xv-q3-meditations11"
+        }
+      ]
+    },
+    {
+      "url": "https://www.e-rara.ch/download/pdf/2840398.pdf",
+      "http_status": 206,
+      "final_url": "https://www.e-rara.ch/download/pdf/2840398.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.47,
+      "manuscript_occurrences": [
+        {
+          "line": 23942,
+          "footnote": "xv-q4-origen9"
+        }
+      ]
+    },
+    {
+      "url": "https://www.thelatinlibrary.com/prosperus.sententiae.html",
+      "http_status": 206,
+      "final_url": "https://www.thelatinlibrary.com/prosperus.sententiae.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.93,
+      "manuscript_occurrences": [
+        {
+          "line": 23950,
+          "footnote": "xv-q4-invocation101"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_187_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_187_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.47,
+      "manuscript_occurrences": [
+        {
+          "line": 23953,
+          "footnote": "xv-q4-psalm129"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/commento_vsg/omelia_033_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/commento_vsg/omelia_033_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.31,
+      "manuscript_occurrences": [
+        {
+          "line": 23954,
+          "footnote": "xv-q4-john33"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_vera_et_falsa_poenitentia",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_vera_et_falsa_poenitentia",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.93,
+      "manuscript_occurrences": [
+        {
+          "line": 23976,
+          "footnote": "xv-q4-truefalse5-again"
+        }
+      ]
+    },
+    {
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000027&docId=%2FFathers-OR%2FPL.004.html",
+      "http_status": 200,
+      "final_url": "https://catholiclibrary.org/library/view?chunk.id=00000027&docId=%2FFathers-OR%2FPL.004.html",
+      "content_type": "text/html;charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.65,
+      "manuscript_occurrences": [
+        {
+          "line": 23998,
+          "footnote": "xv-q7-cyprian4"
+        }
+      ]
+    },
+    {
+      "url": "https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Sermones%2C+50%2C++393%2C+++1&inframe=1&lang=1&not_first_frame=&nummer=&s=155965&sectio=1&string=&tabelle=Augustinus&target=",
+      "http_status": 200,
+      "final_url": "https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+Sermones%2C+50%2C++393%2C+++1&inframe=1&lang=1&not_first_frame=&nummer=&s=155965&sectio=1&string=&tabelle=Augustinus&target=",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.55,
+      "manuscript_occurrences": [
+        {
+          "line": 23999,
+          "footnote": "xv-q7-exhortation"
+        },
+        {
+          "line": 24005,
+          "footnote": "xv-q7-homily40-again"
+        }
+      ]
+    },
+    {
+      "url": "https://librinostri.catholica.cz/download/Denzinger1913-r.pdf",
+      "http_status": 206,
+      "final_url": "https://librinostri.catholica.cz/download/Denzinger1913-r.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.59,
+      "manuscript_occurrences": [
+        {
+          "line": 24006,
+          "footnote": "xv-q7-celestine"
+        }
+      ]
+    },
+    {
+      "url": "https://austriaca.at/0xc1aa5572_0x003e8e32.pdf",
+      "http_status": 206,
+      "final_url": "https://austriaca.at/0xc1aa5572_0x003e8e32.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.68,
+      "manuscript_occurrences": [
+        {
+          "line": 24014,
+          "footnote": "xv-q8-psalm102"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/Sententiae_delibatae_ex_operibus_S._Augustini",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/Sententiae_delibatae_ex_operibus_S._Augustini",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.79,
+      "manuscript_occurrences": [
+        {
+          "line": 24017,
+          "footnote": "xv-q8-innocence71"
+        }
+      ]
+    },
+    {
+      "url": "https://www.augustinus.it/latino/discorsi/discorso_050_testo.htm",
+      "http_status": 206,
+      "final_url": "https://www.augustinus.it/latino/discorsi/discorso_050_testo.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.42,
+      "manuscript_occurrences": [
+        {
+          "line": 24023,
+          "footnote": "xv-q8-homily43"
+        }
+      ]
+    },
+    {
+      "url": "https://www.sermonindex.net/fathers/cyprian-of-carthage-de-lapsis-latin/",
+      "http_status": 206,
+      "final_url": "https://www.sermonindex.net/fathers/cyprian-of-carthage-de-lapsis-latin/",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.86,
+      "manuscript_occurrences": [
+        {
+          "line": 24030,
+          "footnote": "xv-q9-lapsed5"
+        }
+      ]
+    },
+    {
+      "url": "https://www.intratext.com/IXT/LAT0610/_P20.HTM",
+      "classification": "transport_failure",
+      "error_type": "URLError",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1147)>",
+      "elapsed_seconds": 0.27,
+      "manuscript_occurrences": [
+        {
+          "line": 24053,
+          "footnote": "xv-q10-invocation72"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/1",
+      "checked_at_utc": "2026-12-14T06:38:26.967388+00:00",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/1",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 2.02,
+      "manuscript_occurrences": [
+        {
+          "line": 24222,
+          "footnote": "xvi-q1-hilary1"
+        },
+        {
+          "line": 24268,
+          "footnote": "xvi-q2-hilary1"
+        }
+      ]
+    },
+    {
+      "url": "https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/3",
+      "http_status": 200,
+      "final_url": "https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/3",
+      "content_type": "text/html; charset=UTF-8",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.49,
+      "manuscript_occurrences": [
+        {
+          "line": 24320,
+          "footnote": "xvi-q4-hilary3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf#page=88",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/20vs/104_migne_pl/1815-1875%2C_Migne%2C_Patrologia_Latina_065_%28AD_1847%29_Universite_Catholique_Lille%2C_MLT.pdf#page=88",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.49,
+      "manuscript_occurrences": [
+        {
+          "line": 25737,
+          "footnote": "xxiii-q2-fulgvessels"
+        }
+      ]
+    },
+    {
+      "url": "https://greekdoc.com/DOCUMENTS/eusebius/eusebius/book-3.html",
+      "http_status": 206,
+      "final_url": "https://greekdoc.com/DOCUMENTS/eusebius/eusebius/book-3.html",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.19,
+      "manuscript_occurrences": [
+        {
+          "line": 25751,
+          "footnote": "xxiii-q3-eus327"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/23103.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/23103.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.9,
+      "manuscript_occurrences": [
+        {
+          "line": 25759,
+          "footnote": "xxiii-q3-chrysgal3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/230105.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/230105.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.81,
+      "manuscript_occurrences": [
+        {
+          "line": 25761,
+          "footnote": "xxiii-q3-chryseph5"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0103502.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0103502.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 1.28,
+      "manuscript_occurrences": [
+        {
+          "line": 25913,
+          "footnote": "xxiv-q1-iren5"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/3405.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/3405.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.9,
+      "manuscript_occurrences": [
+        {
+          "line": 25933,
+          "footnote": "xxiv-q1-ambinit9a"
+        },
+        {
+          "line": 25943,
+          "footnote": "xxiv-q1-ambinit9b"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0304.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0304.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 25067,
+          "footnote": "xx-q1-tertullian"
+        },
+        {
+          "line": 25969,
+          "footnote": "xxiv-q2-tertcrown"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/050662.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/050662.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 25985,
+          "footnote": "xxiv-q2-cyp23e"
+        },
+        {
+          "line": 25987,
+          "footnote": "xxiv-q2-cyp23f"
+        },
+        {
+          "line": 25989,
+          "footnote": "xxiv-q2-cyp23g"
+        }
+      ]
+    },
+    {
+      "url": "https://www.documentacatholicaomnia.eu/03d/1414-1414%2C_Concilium_Constantiense%2C_Documenta_Omnia%2C_EN.pdf",
+      "http_status": 206,
+      "final_url": "https://www.documentacatholicaomnia.eu/03d/1414-1414%2C_Concilium_Constantiense%2C_Documenta_Omnia%2C_EN.pdf",
+      "content_type": "application/pdf",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.41,
+      "manuscript_occurrences": [
+        {
+          "line": 26021,
+          "footnote": "xxiv-q2-appendix"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0126.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0126.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.29,
+      "manuscript_occurrences": [
+        {
+          "line": 24915,
+          "footnote": "xviii-q10-justin"
+        },
+        {
+          "line": 25075,
+          "footnote": "xx-q1-justin1"
+        },
+        {
+          "line": 25077,
+          "footnote": "xx-q1-justin2"
+        },
+        {
+          "line": 26023,
+          "footnote": "xxiv-q3-justin1"
+        },
+        {
+          "line": 26025,
+          "footnote": "xxiv-q3-justin2"
+        }
+      ]
+    },
+    {
+      "url": "https://www.newadvent.org/fathers/0103418.htm",
+      "http_status": 206,
+      "final_url": "https://www.newadvent.org/fathers/0103418.htm",
+      "content_type": "text/html",
+      "sample_bytes": 2048,
+      "classification": "reachable",
+      "elapsed_seconds": 0.31,
+      "manuscript_occurrences": [
+        {
+          "line": 26051,
+          "footnote": "xxiv-q6-iren434"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "reachable": 195,
+    "transport_failure": 2,
+    "access_block_or_rate_limit": 5
+  },
+  "locations_manuscript_sha256": "ce6225514bc1cb8ccc2499ae048bf4320340953beb08b01f90a26133b64f0d65",
+  "assessment": {
+    "http_404_or_410_count": 0,
+    "confirmed_dead_links": [],
+    "access_blocks": 5,
+    "tls_certificate_failures": 2,
+    "recommendation": "No replacements proposed: no HTTP 404 or 410 was returned. Retain these citations. HTTP 403 responses establish an access block, not that the cited resource is gone; the two IntraText failures are certificate-validation failures in this client. A successful HTTP response is not a fresh semantic verification of the cited passage and does not rule out soft-404 content.",
+    "scope_note": "202 distinct balanced Markdown destinations in final master. The original 201 destinations were requested once; only the newly added Hilary destination was requested during final reconciliation. No exhaustive bibliography research or manuscript edits were performed."
+  },
+  "reconciliation": {
+    "date_utc": "2026-12-14T06:38:26.967388+00:00",
+    "previous_manuscript_sha256": "8b461074a38395780a27ba25674eb6a5ecbf800f305c9ba7cd3c8ae4bf2ec546",
+    "retained_url_results": 201,
+    "new_urls_checked": [
+      "https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/1"
+    ],
+    "removed_urls": [],
+    "note": "Retained URL outcomes reused without redundant requests; manuscript occurrences recomputed against final master."
+  },
+  "total_manuscript_url_occurrences": 280
+}

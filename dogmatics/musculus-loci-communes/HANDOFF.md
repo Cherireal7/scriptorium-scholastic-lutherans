@@ -1,17 +1,27 @@
 # Andreas Musculus — 1563 Loci communes theologici, Volume I
 
-## Current checkpoint — 2026-12-14
+## Current release — 2026-12-14
 
-**Complete-volume draft through final FINIS; verification unfinished. No finished PDF or DOCX.** Continue without asking for permission. Do not confuse downloaded images, translated passages, scan comparison, citation collation, and finished proof validation.
+**Translation and whole-volume source comparison complete through final FINIS. Finished English reading edition verified; exact output hashes and disclosed limits are in `audit/release-manifest.json`.** Historical entries below are a chronological work log and do not supersede this status.
 
-- Author: **Andreas Musculus**, established by existing project records and visually rechecked title PP1 (*per Andream Musculum D.*). Not Wolfgang Musculus.
-- Edition: *Loci communes theologici. Ex Scriptura sacra, et ex Orthodoxis Ecclesiae Doctoribus collecti … Primus Tomus: Continens Locos ad doctrinam Fidei pertinentes*. Erfurt (*Erphordiae*): Georg Baumann, 1563.
-- Witness: Google Books `BNBBAAAAcAAJ`, Bayerische Staatsbibliothek copy. Base title image and enlarged preliminary images in `sources-original/`.
-- Existing work found: a 2026-12-06 dedication draft, PP3–PP7, in the same master. Preserved and substantially corrected; not restarted as a separate translation.
-- Latest verified protected-branch push: **ff65a89**, branch `musculus-continuation`; original master is not the current working branch. Continue in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`.
-- Single English master: `review/musculus-loci-vol-i-1563.md`.
-- Latest translation: all twenty-four main loci and both original indexes drafted through final FINIS at PT5 (T313/P383); PT6 inspected and blank apart from show-through. XVI QIIII count discrepancy resolved by second scan comparison (42 excerpts/44 margins); other whole-source audit items remain open.
-- **Exact next untranslated point: Translation reaches final FINIS. PT6 inspected: blank. Complete outstanding source/citation audits and proof validation; no next body passage.**
+- Author: **Andreas Musculus**, not Wolfgang Musculus. Title and project records agree.
+- Edition: *Loci communes theologici*, first volume, Erfurt: Georg Baumann, 1563; BSB witness **BNBBAAAAcAAJ**.
+- Active checkout: `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`, branch `musculus-continuation`; origin `Cherireal7/scriptorium-scholastic-lutherans`.
+- English master: `review/musculus-loci-vol-i-1563.md`.
+- Output pair: `review/Musculus-Theological-Commonplaces-1563-Vol-I-English.pdf` and `.docx`.
+- PDF: **1,243 pages**. All **24 loci, 171 questions, preliminary matter and both original indexes** retained. There is no next untranslated passage.
+- All **545 canonical text-bearing scan images** have recorded semantic comparison evidence; all **554 identifiers** accounted for, including six duplicate captures and three blanks. See `audit/second-pass-coverage.json` and its component reports.
+- **130 exact correction records** cover translation, marginal notes, source variants and editorial disclosures. A separate whitespace-only pass improves 1,200 editorial notes without changing their non-whitespace character sequence or URLs.
+- Export validation: all **12,630 source paragraphs**, **2,614 footnote occurrences**, 31 recto major sections, modern TOC numbers/links, Royal trim, embedded fonts and page bounds pass. The PDF itself was checked for all 9,357 long source paragraphs and every footnote occurrence. Index rows now stay together.
+- No further translation is required for this supplied volume. Do not restart Andreae or touch Selnecker.
+
+### Disclosed limits
+
+The Basil passage at PA70-IA1/PA71 has a genuine discontinuity in the supplied scans. The note distinguishes an independently translated Greek parallel from unrecovered Latin. Physical completeness beyond this witness is not certified. Obscured original-index references remain provisional, and those source folio references have not been exhaustively reconciled with the body; the modern English contents are verified. Historical attributions and exact intermediary editions are selectively checked, not universally authenticated. Apparent printing errors, contradictory negatives and conjectural grammatical repairs remain visible with explanatory notes.
+
+### Rebuild and validation
+
+Run `python3 audit-second-pass.py`, `python3 build-preview.py --reading-edition`, `/tmp/musculus-audit-venv/bin/python validate-exports.py`, `python3 audit-source-coverage.py`, and `python3 validate-progress.py`. The reading-edition build requires current complete source-comparison evidence. A rebuilt file requires fresh release hashes and validation; do not reuse an old release claim. Source scans remain local and must not be staged through the `sources-original` symlink. GitHub pushes remain bulk operations, as authorized by the editor.
 
 ## Source acquisition and limitations
 
@@ -19,7 +29,7 @@
 
 Inventory: PP1–PP8; PA1–PA269 with paired `-IA1` identifiers; additional PA118-IA2/IA3; PT1–PT6. Google identifiers are not consistently printed folio numbers or physical sequence.
 
-Important visual findings requiring repair/mapping before a complete source claim:
+Established source sequence and disclosed limitations:
 
 - PA70-IA1/PA71: Basil Homily on Faith has a textual discontinuity (*Et quem-* with catchword *admodum*, then *nibus de seipso*). Base and enlarged images agree. Translation marks the gap; compare another witness to distinguish printing omission from image/sequence defect.
 
@@ -54,26 +64,20 @@ See master footnotes and `audit/citations.csv`. Consequential readings checked s
 - Other patristic references remain open. Do not describe scan comparison as external-source verification. Preserve doubtful historical chronology in PP8 with explanatory note, not silent modernization.
 - Ambrose QI reads *factu ininterpretabilis*; retained as “inexplicable in deed,” with note rather than silent *fatu* emendation.
 
-## Remaining work and build gate
+## Release status and interpretation of historical checkpoints
 
-1. Translation reaches final FINIS: there is no remaining body passage or index to draft. Continue the audit, not fresh translation of completed sections.
-2. All 554 identifiers are accounted for in `audit/source-coverage-reconciliation.json`: 545 canonical text images, six duplicate captures, three blank images. This evidence reconciliation is not a new second visual comparison of all pages. The Basil discontinuity remains explicitly disclosed.
-3. Continue the subject-index reference audit. Original obscured/anomalous folio numbers must not be silently harmonized. Resolve consequential readings and disclose remaining historical citation uncertainty without open-ended bibliography work.
-4. Use `shared/translation-pipeline.md`, `shared/formatting-standard.md`, `shared/terms.yaml`. User fidelity and Astra credit instructions govern. Leave other books untouched.
-5. Rebuild with `build-preview.py`; then run `validate-progress.py`, `audit-source-coverage.py`, and `validate-exports.py` (PyMuPDF required; temporary audit venv: `/tmp/musculus-audit-venv`). The export validator checks every source paragraph and every note occurrence against the pre-format Pandoc file, recto major sections, TOC numbers/links, trim, embedding and page bounds. These checks do not certify translation fidelity.
-6. Last audited mechanical proof before later corrections: 1,244 pages, all 12,627 source paragraphs and 2,614 note occurrences retained. Visual review of 37 pages including all major openers found stretched verse spacing; formatter fixed, rebuild required. Final END fell alone on last page: improve closing layout if practical.
-7. Deliver one clearly named final PDF/DOCX pair after the remaining audit and final rendered review. Preserve explicit source/citation limitations in the reader-facing edition; do not call the work a critical edition or claim every historical attribution authenticated.
+The former translation and whole-volume audit gates are closed by the current release evidence above. Individual historical tranche entries and the A1–A7 audit entries below record the state at their own dates. Their old percentages, cursors and unfinished-proof statements are historical, not instructions to restart completed work. Exact remaining limitations are disclosed in the current status and in reader-facing notes. The release manifest and export-integrity report bind the deliverables to the final manuscript hash.
 
 ## Scope boundaries and next book
 
-Andreae finished at `ee67c7c`; do not restart or modify. Selnecker’s *Paedagogia Christiana* has existing Claude work; do not touch. No delegation authorized. Volume II of Musculus remains a separate unverified candidate `NNBBAAAAcAAJ`; do not mix it or the 1573 edition into Volume I. After Musculus, Melanchthon non-Loci works from https://archive.org/details/corpusreformato03melagoog ; identify title and contents before beginning. No Melanchthon translation started.
+Andreae finished at `ee67c7c`; do not restart or modify. Selnecker’s *Paedagogia Christiana* has existing Claude work; do not touch. Volume II of Musculus remains a separate unverified candidate `NNBBAAAAcAAJ`; do not mix it or the 1573 edition into Volume I. After Musculus, Melanchthon non-Loci works from https://archive.org/details/corpusreformato03melagoog ; identify title and contents before beginning. No Melanchthon translation started.
 
 ## T3 and extraction checkpoint
 
 - Question II is complete through the two Bernard excerpts on PA4; repeated material deliberately retained. Opening Hilary book numeral and difficult PA3 clause remain flagged, not silently reconstructed. Hilary opening located at De Trinitate II.6; wording variants recorded.
 - `audit/structure.csv` maps the **24** original index headings and their source folios (PA259–PA261). This is an index-based map, not a completed body audit. In particular it is not an assertion that every body opener matches the index’s numeral.
 - `prepare-source.py` acquires enlarged images and runs Tesseract with the local Latin model into `sources-original/ocr-raw/`; ordered raw text is `sources-original/volume-i-raw-ocr.txt`. OCR contains severe errors and omissions, especially decorated initials, Greek, narrow margins, and bleed-through; read enlarged images directly. The script does not certify any reading or source sequence.
-- `validate-progress.py` checks note links, epigram line count, resume-marker uniqueness, and source/OCR file inventory; `audit/checkpoint-status.json` reports actual counts. Its flags deliberately keep full translation, full source comparison, physical completeness, citation audit and final outputs false.
+- `validate-progress.py` checks note links, epigram line count, resume-marker uniqueness, and source/OCR file inventory; `audit/checkpoint-status.json` reports actual counts. Its current flags derive source-comparison and release status from hash-bound records; physical completeness beyond the supplied witness and exhaustive historical authentication remain explicitly unverified.
 - Do not claim all source/OCR comparisons are finished: only the translated range has been visually compared, with unresolved readings disclosed.
 
 ## Saved extraction results
@@ -1122,3 +1126,46 @@ Compared outline on PA10–PA10-IA1, catena PA10-IA1–PA11, and Question I PA11
 A7 continuation: Question II fresh scan comparison completed through its two council pointers on PA14-IA1. Evidence: audit/locus-ii-second-comparison.json. Two consequential unreported normalizations corrected: PA12-IA1 prints scriptum Christi (writing of Christ), so the contextual Spirit reading is now bracketed and explained; PA13 prints partibilis (divisible), contrary to Gregory Oration31.14's undivided. The probable missing negative prefix is preserved and flagged, with parallel linked in the existing note and citation ledger. Next fresh audit: Question III, PA14-IA1 middle onward. Later questions not certified by this entry.
 
 Proof14e rebuilt after A7 corrections: 1,244 pages; manuscript hash 82581643d7a4ecedffbe7f47151bf70ec2e0287256a3544f77978a99eb634ace. Export integrity validation passed, including complete DOCX paragraph/footnote correspondence and actual PDF long-paragraph/footnote checks. Latest working PDF and DOCX therefore include A7. A7 saved locally for the next bulk push; last verified remote commit remains c592861. Fresh sequential audit resumes at Locus II Question III, PA14-IA1 middle, not at the already completed beginning of the book.
+
+## A8 — Whole-volume second comparison and reading-edition release, 14 December 2026
+
+Completed all remaining source ranges, including every canonical subject-index page. The root and three parallel reviewers recorded actual page comparisons separately; `audit-second-pass.py` reconciles the reports and preserves which five pages reuse the already completed fresh XVI QIIII comparison. Inventory alone is not treated as semantic review. All proposed corrections were integrated by exact unique replacement and tracked in `audit/correction-integration.json`; root corrections, final citation comparison and whitespace-only note polish have their own records.
+
+Consequential repairs include omitted qualifiers, false OCR readings, pronouns and verb tenses, source-specific biblical wording, printed contradictions and index mistranslations. Lactantius magnum/magum, Bernard numerator/munerator and Hilary’s missing nisi were compared with external Latin parallels and disclosed rather than silently normalized. A difficult Cyril sentence is rendered by a documented provisional grammatical reading. The source’s missing Answer at XIII QVII is retained; the other 170 labels are present. Stale work-in-progress claims in editorial notes were removed.
+
+All 202 distinct final citation URLs were checked: 195 reachable, five access blocks and two certificate failures; no confirmed dead link. This is a link-health check, not authentication of every cited passage. Exact results and the final manuscript hash are in `audit/link-health.json`.
+
+Per-locus question reconciliation (all corresponding body pages separately covered in semantic comparison reports):
+
+| Locus | Body questions | Original index questions |
+| --- | ---: | ---: |
+| Locus I. Of God | 5 | 5 |
+| Locus II. God Triune and One | 11 | 11 |
+| Locus III. Christ’s Incarnation and the Adorable Union of Both Natures in One Person | 6 | 6 |
+| Locus IIII. Christ’s Passion, and in It the Wonderful Communication of the Attributes of the Two Natures | 4 | 4 |
+| Locus V. Christ’s Resurrection and Ascension | 3 | 3 |
+| Locus VI. On the Holy Spirit | 5 | 5 |
+| VII. Of Creation | 5 | 5 |
+| VIII. Of Angels | 6 | 6 |
+| IX. On the Soul | 7 | 7 |
+| X. On Man, His Life and Frailty | 6 | 6 |
+| XI. On Free Choice | 5 | 5 |
+| XII. On Predestination | 7 | 7 |
+| XIII. On Original Sin | 8 | 8 |
+| XIIII. On the Law | 7 | 7 |
+| XV. On Repentance | 13 | 13 |
+| XVI. On Holy Scripture | 7 | 7 |
+| XVII. On the Church | 8 | 8 |
+| XVIII. On the Ministry of the Word | 20 | 20 |
+| XIX. On the Power of the Keys | 4 | 4 |
+| XX. On Baptism | 12 | 12 |
+| XXI. Actual Sin and the Remnants of Sin in the Saints after Baptism | 6 | 6 |
+| XXII. Sin against the Holy Spirit | 2 | 2 |
+| XXIII. Justification by Faith, without Works of the Law | 5 | 5 |
+| XXIV. The Lord's Supper | 9 | 9 |
+
+All numbered sequences, quotations and marginal notes were included in the page-level comparisons. Unresolved readings remain explicit; no assertion of exhaustive external bibliography or complete physical exemplar is made.
+
+Final numbering correction: Pandoc/Word automatic Roman numbering had normalized a literal IIII to IV. The reading copy now escapes all247 original Arabic/Roman markers and retains each item as a separate paragraph. `audit/numbering-integrity.json` confirms the exact source/build marker sequence and zero automatic ordered lists. Rebuilt PDF:1,243 pages; all12,630 paragraphs and2,614 note occurrences pass export checks again.
+
+Release verified: final PDF SHA256 `f401db634cb5690ef7774a77a55d7b076e84546b44e75d6717af42798bf48397`; DOCX SHA256 `c3a9817393fc5e59d98a188957a7a26793116639438f80c1639d09ad60f2f351`. Final manuscript SHA256 `ce6225514bc1cb8ccc2499ae048bf4320340953beb08b01f90a26133b64f0d65`. All24 locus openers and selected critical body pages (36 pages), plus10 front/index pages, were freshly visually inspected on this final PDF. Both source and output verification are complete within the explicitly stated scope. Final files remain git-ignored under repository policy; the master, reproducible build scripts and audit evidence are tracked.

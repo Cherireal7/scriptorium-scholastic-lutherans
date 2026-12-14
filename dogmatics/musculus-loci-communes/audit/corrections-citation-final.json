@@ -1,0 +1,9 @@
+[
+  {
+    "source": "PA162-IA1",
+    "old": "[^xvi-q1-hilary1]: PA162-IA1. The source prints qui per se cognitus non est, an awkward negative formulation contradicting the apparent direction of the argument. The negative is retained literally and flagged; no missing word or corrected reading is supplied. The exact independent Latin parallel remains uncollated; the cause of the contradictory negative is unresolved.",
+    "new": "[^xvi-q1-hilary1]: PA162-IA1. The enlarged source scan prints *qui per se cognitus non est*, an awkward negative formulation contradicting the apparent direction of the argument. The negative is retained literally and flagged. The Latin of [Hilary, On the Trinity 1.18](https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/1) reads *qui nisi per se cognitus non est*, “who is not known except through himself.” Musculus’s printing lacks *nisi*, “except,” which explains the contradiction. The parallel identifies a probable omission, but the missing word is not silently supplied in the body; the precise intermediary and origin of the error remain unestablished.",
+    "reason": "Enlarged scan rechecked; external primary Latin Hilary On the Trinity I.18 directly collated via Wikisource. Missing nisi explains reversal.",
+    "applied": true
+  }
+]

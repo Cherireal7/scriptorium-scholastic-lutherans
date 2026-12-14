@@ -1,6 +1,6 @@
 {
-  "master_sha256": "82581643d7a4ecedffbe7f47151bf70ec2e0287256a3544f77978a99eb634ace",
-  "word_count_including_notes_and_anchors": 430777,
+  "master_sha256": "ce6225514bc1cb8ccc2499ae048bf4320340953beb08b01f90a26133b64f0d65",
+  "word_count_including_notes_and_anchors": 434629,
   "footnote_definitions": 2600,
   "duplicate_definitions": [],
   "undefined_notes": [],
@@ -12,12 +12,15 @@
   "raw_ocr_images": 554,
   "missing_raw_ocr_images": [],
   "resume_markers": [
-    "Translation reaches final FINIS. PT6 inspected: blank apart from show-through. Complete outstanding source/citation audits and proof validation; no next body passage."
+    "Translation and whole-volume source comparison complete through final FINIS; no next passage. See HANDOFF.md and the release manifest for verified outputs and disclosed limitations."
   ],
   "draft_translation_reaches_final_finis": true,
-  "translation_complete": false,
+  "translation_complete": true,
   "physical_scan_completeness_verified": false,
-  "whole_volume_ocr_comparison_complete": false,
+  "whole_volume_ocr_comparison_complete": true,
+  "consequential_citation_review_complete": true,
   "external_citation_audit_complete": false,
-  "finished_pdf_docx": false
+  "external_citation_scope": "Selective consequential checks completed where recorded; all historical attributions and exact intermediary editions are not authenticated.",
+  "source_limitations": "Basil PA70-IA1/PA71 discontinuity and obscured index locators explicitly disclosed; completeness is relative to the supplied witness.",
+  "finished_pdf_docx": true
 }

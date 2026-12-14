@@ -1,0 +1,222 @@
+[
+  {
+    "id": "RELEASE-NOTE-001",
+    "note": "ii-q2-ancoratus",
+    "type": "reader_facing_release_note",
+    "old": "[^ii-q2-ancoratus]: The rhetorical series is complete: *tria sancta, tria consancta, tria informa, tria conforma, tria operantia, tria cooperantia, tria in substantia extantia, tria coextantia in substantia inter se conversantia*. The unusual “without form” and “of like form” are retained. The phrase preceding the series appears to read *per ascensum auditus* (“through the ascent of hearing”); *assensum* (“assent”) would give a more natural meaning, but requires verification against a clearer witness and the cited work. The anomalous printed reading is not silently emended. The same enlarged page prints *scriptum Christi*, literally “the writing of Christ,” where the earlier draft silently read *spiritum Christi*. The body now brackets [Spirit] as a contextual conjecture; the printed form and unresolved status are disclosed here. Exact external collation of this excerpt remains outstanding.",
+    "new": "[^ii-q2-ancoratus]: The rhetorical series is complete: *tria sancta, tria consancta, tria informa, tria conforma, tria operantia, tria cooperantia, tria in substantia extantia, tria coextantia in substantia inter se conversantia*. The unusual “without form” and “of like form” are retained. The phrase preceding the series appears to read *per ascensum auditus* (“through the ascent of hearing”); *assensum* (“assent”) would give a more natural meaning, but requires verification against a clearer witness and the cited work. The anomalous printed reading is not silently emended. The same enlarged page prints *scriptum Christi*, literally “the writing of Christ.” The body brackets [Spirit], corresponding to conjectural *spiritum Christi*, as a contextual interpretation; the printed form and unresolved status are disclosed here. Exact external collation of this excerpt remains outstanding.",
+    "rationale": "Replace draft history with the actual printed reading, editorial conjecture and continuing uncertainty; preserve all disclosure.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-002",
+    "note": "ii-q2-gregory-theology",
+    "type": "reader_facing_release_note",
+    "old": "[^ii-q2-gregory-theology]: The printed theological book numbers are retained. The first passage’s argument about anarchy, polyarchy, and monarchy corresponds to Gregory’s Oration 29, section 2, despite the printed “Book 4.” The second corresponds to the unity discussion in Oration 31. These identifications do not establish Musculus’s intermediary numbering. The fresh enlarged-scan check of PA13 confirms *in distinctis partibilis est deitas*, “the Godhead is divisible in those who are distinct.” The print lacks the expected negative prefix. This conflicts with the surrounding argument and with [Oration31.14](https://www.newadvent.org/fathers/310231.htm), which says the Godhead is undivided. The body preserves and flags the probable printing error; it must not be taken as Gregory’s authenticated teaching. The earlier draft silently supplied “indivisible”; that normalization has been withdrawn. “Duality,” “triad,” generation, and sending forth are translated as the passage expresses them, including its express prohibition of temporal, bodily, or passible interpretation.",
+    "new": "[^ii-q2-gregory-theology]: The printed theological book numbers are retained. The first passage’s argument about anarchy, polyarchy, and monarchy corresponds to Gregory’s Oration 29, section 2, despite the printed “Book 4.” The second corresponds to the unity discussion in Oration 31. These identifications do not establish Musculus’s intermediary numbering. The enlarged PA13 scan confirms *in distinctis partibilis est deitas*, “the Godhead is divisible in those who are distinct.” The print lacks the expected negative prefix. This conflicts with the surrounding argument and with [Oration31.14](https://www.newadvent.org/fathers/310231.htm), which says the Godhead is undivided. The body preserves and flags the probable printing error; it must not be taken as Gregory’s authenticated teaching. “Duality,” “triad,” generation, and sending forth are translated as the passage expresses them, including its express prohibition of temporal, bodily, or passible interpretation.",
+    "rationale": "Remove revision history while keeping the consequential positive/negative contradiction, cited parallel and caution against attributing the error to Gregory.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-003",
+    "note": "iii-q3-letter10",
+    "type": "reader_facing_release_note",
+    "old": "[^iii-q3-letter10]: PA39. The newly inspected heading reads “In the Same Work, Letter10,” correcting the previous resume note’s anticipation of Letter8. The indwelling passage is located in [Cyril’s third letter to Nestorius](https://www.fourthcentury.com/cyril-ep-17-third-letter-to-nestorius-with-12-anathemas-cpg-5317/). The printed historical numbering remains unchanged. Colossians2:9 and John1:14 are incorporated into the author’s argument. Natural union and the soul/body comparison are retained.",
+    "new": "[^iii-q3-letter10]: PA39. The printed heading reads “In the Same Work, Letter10.” The indwelling passage is located in [Cyril’s third letter to Nestorius](https://www.fourthcentury.com/cyril-ep-17-third-letter-to-nestorius-with-12-anathemas-cpg-5317/). The printed historical numbering remains unchanged. Colossians2:9 and John1:14 are incorporated into the author’s argument. Natural union and the soul/body comparison are retained.",
+    "rationale": "Remove an internal resume-cursor correction; retain source heading and independent identification.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-004",
+    "note": "vi-q3-basil-gap",
+    "type": "reader_facing_release_note",
+    "old": "[^vi-q3-basil-gap]: PA70-IA1–PA71. Both the base and enlarged PA70-IA1 scans end the body with *Et quem-* and give *admodum* as catchword. PA71 begins *nibus de seipso gratiam exhibens integer manet et indivisus*. Thus the visible source does not supply a continuous sentence: the expected continuation after “And just as” and the beginning of the word ending *-nibus* are absent at this junction. The bracketed notice and uncertain recipient mark the discontinuity; no analogy or missing Latin has been invented. Determine from another witness whether this is a printing omission or a source-image/sequence defect before closing the physical-completeness audit. The corresponding comparison is recovered in the Greek of [Basil, Homily on Faith §3, PG31,469](https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000007). Translated independently from that Greek: “And just as the sun, shining upon bodies and shared by them in different ways, is not diminished at all by those who share in it, so also the Spirit, furnishing his own grace to all, remains undiminished and indivisible.” This parallel establishes the missing sense and supports “all” for the broken recipient, but does not recover Musculus’s missing Latin wording. It is supplied here as a parallel, not silently inserted into the 1563 text. Whether the defect arose in printing or capture remains unresolved.",
+    "new": "[^vi-q3-basil-gap]: PA70-IA1–PA71. Both the base and enlarged PA70-IA1 scans end the body with *Et quem-* and give *admodum* as catchword. PA71 begins *nibus de seipso gratiam exhibens integer manet et indivisus*. Thus the visible source does not supply a continuous sentence: the expected continuation after “And just as” and the beginning of the word ending *-nibus* are absent at this junction. The bracketed notice and uncertain recipient mark the discontinuity; no analogy or missing Latin has been invented. Physical completeness at this junction remains unverified; another exemplar would be needed to distinguish a printing omission from a source-image or sequence defect. The corresponding comparison is recovered in the Greek of [Basil, Homily on Faith §3, PG31,469](https://catholiclibrary.org/library/view?docId=/Fathers-Synchronized-EN/Basilius_Caesariensis__De_fide.en.html&chunk.id=00000007). Translated independently from that Greek: “And just as the sun, shining upon bodies and shared by them in different ways, is not diminished at all by those who share in it, so also the Spirit, furnishing his own grace to all, remains undiminished and indivisible.” This parallel establishes the missing sense and supports “all” for the broken recipient, but does not recover Musculus’s missing Latin wording. It is supplied here as a parallel, not silently inserted into the 1563 text. Whether the defect arose in printing or capture remains unresolved.",
+    "rationale": "Recast an instruction to future workers as an explicit lasting limitation. The missing Latin, separately translated Greek parallel and unknown cause remain fully disclosed.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-005",
+    "note": "vii-q5-anselm",
+    "type": "reader_facing_release_note",
+    "old": "[^vii-q5-anselm]: The historical heading “Anselm, On God’s Mercy” is retained. Exact work, location, and attribution remain unresolved; the heading alone does not authenticate the passage. Question V preserves thirteen extracts and thirteen marginal notes, completing the translated text of Locus VII. Locus VIII’s six outline items are also retained; its Scripture catena has not yet been translated.",
+    "new": "[^vii-q5-anselm]: The historical heading “Anselm, On God’s Mercy” is retained. Exact work, location, and attribution remain unresolved; the heading alone does not authenticate the passage. Question V preserves thirteen extracts and thirteen marginal notes, closing Locus VII.",
+    "rationale": "Remove the now-false claim that Locus VIII Scripture remains untranslated. Attribution uncertainty remains unchanged.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-006",
+    "note": "ix-q2-luther-circumcision",
+    "type": "reader_facing_release_note",
+    "old": "[^ix-q2-luther-circumcision]: The comparison is attributed to Augustine in the source without a work or chapter. Its exact Augustinian location has not been independently established in this tranche. The final exchange preserves the distinction between a parent’s justification and a child’s need of justification; no inference that the child inherits the parent’s justification has been supplied.",
+    "new": "[^ix-q2-luther-circumcision]: The comparison is attributed to Augustine in the source without a work or chapter. Its exact Augustinian location has not been independently established. The final exchange preserves the distinction between a parent’s justification and a child’s need of justification; no inference that the child inherits the parent’s justification has been supplied.",
+    "rationale": "Remove obsolete tranche scope while preserving the explicit unresolved historical identification or collation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-007",
+    "note": "ix-q4-bernard48",
+    "type": "reader_facing_release_note",
+    "old": "[^ix-q4-bernard48]: The source gives Sermon 48. The precise passage and its correspondence to other sermon numberings have not been independently collated in this tranche.",
+    "new": "[^ix-q4-bernard48]: The source gives Sermon 48. The precise passage and its correspondence to other sermon numberings have not been independently collated.",
+    "rationale": "Remove obsolete tranche scope while preserving the explicit unresolved historical identification or collation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-008",
+    "note": "x-q1-lactantius6",
+    "type": "reader_facing_release_note",
+    "old": "[^x-q1-lactantius6]: Located in Lactantius, *Divine Institutes* VI.1, whose book title is *On True Worship*. The statement about Anaxagoras is Lactantius’s report and is preserved; its ultimate classical source has not been separately established in this tranche.",
+    "new": "[^x-q1-lactantius6]: Located in Lactantius, *Divine Institutes* VI.1, whose book title is *On True Worship*. The statement about Anaxagoras is Lactantius’s report and is preserved; its ultimate classical source has not been separately established.",
+    "rationale": "Remove obsolete tranche scope while preserving the explicit unresolved historical identification or collation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-009",
+    "note": "xii-q4-justin58",
+    "type": "reader_facing_release_note",
+    "old": "[^xii-q4-justin58]: The source attributes the passage to Justin's *Questions to the Orthodox*, Question 58. The historical heading is retained; authorship and exact independent question numbering remain unresolved in this tranche. All repetitions of the contrast between foreknowledge and its object are preserved; the logical claim has not been harmonized with other extracts.",
+    "new": "[^xii-q4-justin58]: The source attributes the passage to Justin's *Questions to the Orthodox*, Question 58. The historical heading is retained; authorship and exact independent question numbering remain unresolved. All repetitions of the contrast between foreknowledge and its object are preserved; the logical claim has not been harmonized with other extracts.",
+    "rationale": "Remove obsolete tranche scope while preserving the explicit unresolved historical identification or collation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-010",
+    "note": "xi-proverbs19",
+    "type": "reader_facing_release_note",
+    "old": "[^xi-proverbs19]: Proverbs 19:21. The source prints “will” and “shall abide forever,” against KJV “counsel … shall stand”; both are retained. The following entry is Proverbs 20:24. This tranche covers only the first fourteen labelled Scripture entries; the catena continues on PA102-IA1.",
+    "new": "[^xi-proverbs19]: Proverbs 19:21. The source prints “will” and “shall abide forever,” against KJV “counsel … shall stand”; both are retained. The following entry is Proverbs 20:24. The catena continues on PA102-IA1.",
+    "rationale": "Remove the obsolete first-fourteen-entries checkpoint; retain the useful source-page continuation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-011",
+    "note": "xiv-q6-ambrose-letter71",
+    "type": "reader_facing_release_note",
+    "old": "[^xiv-q6-ambrose-letter71]: PA137-IA1. Located in [Ambrose's second-class letters](https://la.wikisource.org/wiki/Epistolarum_classis_II_%28Ambrosius%29), Letter73.10–11 in that numbering, where the comparison reads culpa non relaxatur and lex nocuisse. Musculus prints relegatur and apparently notuisse: “not banished” and the flagged “have become known” retain these readings. The forgiveness statement and the handwriting image, from Colossians2:14, are retained. The same letter11 also locates the earlier T165 extract, with comparison justificatur/per lavacrum against Musculus's glorificatur/post lavacrum.",
+    "new": "[^xiv-q6-ambrose-letter71]: PA137-IA1. Located in [Ambrose's second-class letters](https://la.wikisource.org/wiki/Epistolarum_classis_II_%28Ambrosius%29), Letter73.10–11 in that numbering, where the comparison reads culpa non relaxatur and lex nocuisse. Musculus prints relegatur and apparently notuisse: “not banished” and the flagged “have become known” retain these readings. The forgiveness statement and the handwriting image, from Colossians2:14, are retained. Section11 of the same letter also parallels the earlier excerpt reading glorificatur/post lavacrum, where the comparison has justificatur/per lavacrum.",
+    "rationale": "Remove the internal tranche identifier while retaining the consequential textual comparison.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-012",
+    "note": "xvi-q1-hilary1",
+    "type": "reader_facing_release_note",
+    "old": "[^xvi-q1-hilary1]: PA162-IA1. The source prints qui per se cognitus non est, an awkward negative formulation contradicting the apparent direction of the argument. The negative is retained literally and flagged; no missing word or corrected reading is supplied. Exact comparison remains necessary before final publication.",
+    "new": "[^xvi-q1-hilary1]: PA162-IA1. The source prints qui per se cognitus non est, an awkward negative formulation contradicting the apparent direction of the argument. The negative is retained literally and flagged; no missing word or corrected reading is supplied. The exact independent Latin parallel remains uncollated; the cause of the contradictory negative is unresolved.",
+    "rationale": "Replace an obsolete publication-gate instruction with the actual unresolved consequential limitation, without implying authentication or silently repairing the text.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-013",
+    "note": "xxiv-end",
+    "type": "reader_facing_release_note",
+    "old": "[^xxiv-end]: PA257-IA1. Printed Greek TELOS translated END. This closes the main loci text; following indexes and supplementary matter still require inventory and translation.",
+    "new": "[^xxiv-end]: PA257-IA1. Printed Greek TELOS translated END. This closes the main loci text. Both original indexes follow and are translated through their final FINIS.",
+    "rationale": "Remove the false claim that following indexes remain untranslated; completed index audits establish their coverage.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-014",
+    "note": "subject-index-start",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-start]: PA261 lower portion and PA261-IA1, compared also with duplicate capture PA262-IA1. Latin alphabetical order retained in English; source folio references are not English page numbers. Both columns and all repeated entries retained. Blue marks obscure several reference numerals: readings for apostolic authority/doctrine, flying creatures, Noah's ark, and the second folio in the departed-souls entry remain provisional pending body concordance; this index is not yet reference-verified. PA261-IA1 and PA262-IA1 are visually duplicate captures of the same Affections–Ark page, with the same Arcana catchword; translated once. PA262 opens Arcana and ends Christi, so resumes next.",
+    "new": "[^subject-index-start]: PA261 lower portion and PA261-IA1, compared also with duplicate capture PA262-IA1. Latin alphabetical order retained in English; source folio references are not English page numbers. Both columns and all repeated entries retained. Blue marks obscure several reference numerals: readings for apostolic authority/doctrine, flying creatures, Noah's ark, and the second folio in the departed-souls entry remain provisional. The index references have not been exhaustively reconciled with the body. PA261-IA1 and PA262-IA1 are visually duplicate captures of the same Affections–Ark page, with the same Arcana catchword; translated once. PA262 follows, opening Arcana and ending with the catchword Christi.",
+    "rationale": "Replace next-step language with permanent limitations and established source order; no exhaustive locator concordance is claimed.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-015",
+    "note": "subject-index-pa264-ia1",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pa264-ia1]: PA264 is a duplicate of PA263; cleaner PA264 allowed restoration of several original printed folios in T299. PA264-IA1 continues Creaturis–Deus, translated in full. The God-containing-all clause and some blue-obscured numerals are explicitly provisional; compare base image and body passages before final index validation. Catchword Dei retained in ledger, not as an extra entry. The God-containing-all entry has been rechecked against the enlarged index and folio2 verso: the abbreviated word is non, not quo. Its negative is restored in English; the source margin independently confirms it.",
+    "new": "[^subject-index-pa264-ia1]: PA264 is a duplicate of PA263; the cleaner PA264 capture allowed restoration of several original printed folio references. PA264-IA1 continues Creaturis–Deus, translated in full. Some blue-obscured numerals remain explicitly provisional; the index references have not been exhaustively reconciled with the body. Dei is a catchword rather than an additional index entry. The God-containing-all entry has been rechecked against the enlarged index and folio2 verso: the abbreviated word is non, not quo. Its negative is restored in English; the source margin independently confirms it.",
+    "rationale": "Remove internal tranche/ledger instructions and the stale claim that the God-containing-all clause is still provisional: the same note records its resolution. Keep all genuine numeral and concordance uncertainty.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-016",
+    "note": "subject-index-pa265-ia1",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pa265-ia1]: PA265-IA1 compared with cleaner duplicate PA266-IA1; original printed references restored where obscured, including151.b,192.b,187.b,199.b,9.b,200.b,141.b,111.b,202.a and67.a. These are retained even if erroneous; later blue annotations are not substituted. PA266 duplicates PA265; PA266-IA1 duplicates PA265-IA1. All entries retained through opening F. Blue ink obscures several final F references and episcopal references: explicitly marked provisional rather than guessed with certainty. Source question concerning paid ordination retained as a question. Original references need a final concordance pass.",
+    "new": "[^subject-index-pa265-ia1]: PA265-IA1 compared with cleaner duplicate PA266-IA1; original printed references restored where obscured, including151.b,192.b,187.b,199.b,9.b,200.b,141.b,111.b,202.a and67.a. These are retained even if erroneous; later blue annotations are not substituted. PA266 duplicates PA265; PA266-IA1 duplicates PA265-IA1. All entries retained through opening F. Blue ink obscures several final F references and episcopal references: explicitly marked provisional rather than guessed with certainty. Source question concerning paid ordination retained as a question. The original references have not been exhaustively reconciled with the body.",
+    "rationale": "Convert a future workflow instruction into an explicit continuing limitation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-017",
+    "note": "subject-index-pa268",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pa268]: PA268. Both columns and all apparently conflicting free-choice entries retained. Printed reference127.b for Christ fulfilling Law retained without silent correction. Canon-law and Josephus historical assertions remain source claims. Blue-obscured numerals need final source-reference audit.",
+    "new": "[^subject-index-pa268]: PA268. Both columns and all apparently conflicting free-choice entries retained. Printed reference127.b for Christ fulfilling Law retained without silent correction. Canon-law and Josephus historical assertions remain source claims. Blue-obscured numerals remain provisional where indicated; the references have not been exhaustively reconciled with the body.",
+    "rationale": "Disclose unresolved readings and unperformed exhaustive locator concordance without implying an unfinished translation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-018",
+    "note": "subject-index-pa269",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pa269]: PA269. Complete two-column index translation with all repeated entries. Folio16.a beside154.a for slight-sin correction remains uncertain and is flagged. Small sins/great negligence follows the printed compressed entry. Sin lacking/reigning distinction retained. References still require final concordance.",
+    "new": "[^subject-index-pa269]: PA269. Complete two-column index translation with all repeated entries. Folio16.a beside154.a for slight-sin correction remains uncertain and is flagged. Small sins/great negligence follows the printed compressed entry. Sin lacking/reigning distinction retained. The references have not been exhaustively reconciled with the body.",
+    "rationale": "Preserve the reference-validation limit as a factual disclosure rather than a future instruction.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-019",
+    "note": "subject-index-pa269-ia1",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pa269-ia1]: PA269-IA1. All entries retained, including distinctions between original/personal sin and sin/remitted/reigning. Reference numerals obscured by blue ink explicitly provisional where uncertain. Pelican and Platonic historical items retained as source claims. Next catchword Plato leads to PT1, to be verified.",
+    "new": "[^subject-index-pa269-ia1]: PA269-IA1. All entries retained, including distinctions between original/personal sin and sin/remitted/reigning. Reference numerals obscured by blue ink explicitly provisional where uncertain. Pelican and Platonic historical items retained as source claims. The catchword Plato links this page to PT1.",
+    "rationale": "The completed sequence and semantic comparisons established this join; remove the stale to-be-verified claim.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-020",
+    "note": "subject-index-pt1",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pt1]: PT1. All entries retained, including repeated penitence and predestination headings. Literal unsealing metaphor in repentance/repetition preserved. Source historical Plotinus and poetic claims not independently authenticated. Reference readings still require final concordance.",
+    "new": "[^subject-index-pt1]: PT1. All entries retained, including repeated penitence and predestination headings. Literal unsealing metaphor in repentance/repetition preserved. Source historical Plotinus and poetic claims not independently authenticated. The references have not been exhaustively reconciled with the body.",
+    "rationale": "Preserve the uncompleted exhaustive locator concordance as a lasting limitation.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-021",
+    "note": "subject-index-pt3",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pt3]: PT3. Complete entries retained. The enlarged PT3 scan reads Sanctorum spes una in infirmitatibus: the saints’ one hope in infirmities. The initial draft’s misreading vana has been corrected. Scripture ubertas rendered richness. Historical scholastic-theology dating and all source references remain to be checked selectively; index translation is not citation authentication.",
+    "new": "[^subject-index-pt3]: PT3. Complete entries retained. The enlarged PT3 scan reads Sanctorum spes una in infirmitatibus: the saints’ one hope in infirmities. Scripture ubertas rendered richness. The historical scholastic-theology dating has not been independently authenticated, and the source references have not been exhaustively reconciled with the body; translation of the index does not authenticate its historical claims.",
+    "rationale": "Remove draft history and future checking instructions; distinguish textual reading, historical authentication and locator concordance.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  },
+  {
+    "id": "RELEASE-NOTE-022",
+    "note": "subject-index-pt5",
+    "type": "reader_facing_release_note",
+    "old": "[^subject-index-pt5]: PT5. Entire closing index page through FINIS translated, including all letter headings and short/repeated entries. Truth-wavering entry has no printed reference; marked explicitly. Latin V includes English U/W entries in source order. Ulysses numeral provisional. Translation coverage now reaches end of supplied textual witness, but physical completeness, unresolved readings/citations and final documents remain under review.",
+    "new": "[^subject-index-pt5]: PT5. Entire closing index page through FINIS translated, including all letter headings and short/repeated entries. Truth-wavering entry has no printed reference; marked explicitly. Latin V includes English U/W entries in source order. Ulysses numeral provisional. The translation reaches the end of the supplied textual witness. The Basil discontinuity, provisional index readings and unresolved historical citations remain disclosed; physical completeness beyond that witness is not certified.",
+    "rationale": "Remove an obsolete final-document review status while retaining the physical-source, textual and historical limitations.",
+    "source": "Current master note; completed comparison reports in audit/second-pass-coverage.json and their named component reports. No new historical-source authentication is claimed.",
+    "confidence": "high"
+  }
+]

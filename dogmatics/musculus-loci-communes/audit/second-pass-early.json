@@ -1,0 +1,201 @@
+{
+  "scope": "PA14-IA1 Question III through PA36-IA1; remaining original tail delegated in separate reports",
+  "reviewed": [
+    {
+      "page": "PA15",
+      "method": "OCR-English line comparison; enlarged scan for degraded OCR or ambiguous reading"
+    },
+    {
+      "page": "PA15-IA1",
+      "method": "OCR-English line comparison; enlarged scan for degraded OCR or ambiguous reading"
+    },
+    {
+      "page": "PA16",
+      "method": "OCR-English comparison followed by complete enlarged-scan comparison with English, including headings, margins, Greek, and quotations"
+    },
+    {
+      "page": "PA16-IA1",
+      "method": "OCR-English comparison followed by complete enlarged-scan comparison with English, including headings, margins, Greek, and quotations"
+    },
+    {
+      "page": "PA17",
+      "method": "OCR-English line comparison; enlarged scan for degraded OCR or ambiguous reading"
+    },
+    {
+      "page": "PA17-IA1",
+      "method": "OCR-English comparison followed by complete enlarged-scan comparison with English, including headings, margins, Greek, and quotations"
+    },
+    {
+      "page": "PA18",
+      "method": "OCR-English comparison followed by complete enlarged-scan comparison with English, including headings, margins, Greek, and quotations"
+    },
+    {
+      "page": "PA18-IA1",
+      "method": "OCR-English comparison followed by complete enlarged-scan comparison with English, including headings, margins, Greek, and quotations"
+    },
+    {
+      "page": "PA19",
+      "method": "OCR-English line comparison; enlarged scan for degraded OCR or ambiguous reading"
+    },
+    {
+      "page": "PA19-IA1",
+      "method": "OCR-English line comparison; enlarged scan for degraded OCR or ambiguous reading"
+    },
+    {
+      "page": "PA20",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA20-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA21",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA21-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA22",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA22-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA23",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA23-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA24",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA24-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA25",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA25-IA1",
+      "method": "Complete enlarged-scan comparison with English; PA26 lower catena additionally cropped for tense checks; headings and all reference-only entries checked"
+    },
+    {
+      "page": "PA26",
+      "method": "Complete enlarged-scan comparison with English; PA26 lower catena additionally cropped for tense checks; headings and all reference-only entries checked"
+    },
+    {
+      "page": "PA26-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; PA27 and PA28-IA1 doubtful words additionally cropped and compared with external Latin parallels"
+    },
+    {
+      "page": "PA27",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; PA27 and PA28-IA1 doubtful words additionally cropped and compared with external Latin parallels"
+    },
+    {
+      "page": "PA27-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; PA27 and PA28-IA1 doubtful words additionally cropped and compared with external Latin parallels"
+    },
+    {
+      "page": "PA28",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; PA27 and PA28-IA1 doubtful words additionally cropped and compared with external Latin parallels"
+    },
+    {
+      "page": "PA28-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; PA27 and PA28-IA1 doubtful words additionally cropped and compared with external Latin parallels"
+    },
+    {
+      "page": "PA29",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; PA27 and PA28-IA1 doubtful words additionally cropped and compared with external Latin parallels"
+    },
+    {
+      "page": "PA29-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA30",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA30-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA31",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA31-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA32",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted"
+    },
+    {
+      "page": "PA14-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "Question III onward"
+    },
+    {
+      "page": "PA32-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA33",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA33-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA34",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA34-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA35",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA35-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA36",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    },
+    {
+      "page": "PA36-IA1",
+      "method": "Complete enlarged-scan comparison with English, including headings and margins; raw OCR consulted",
+      "scope": "whole page"
+    }
+  ],
+  "next": null,
+  "complete": true,
+  "delegated_tail": {
+    "PA37–PA44-IA1": "audit_middle; separate early-middle report",
+    "PA45–PA64-IA1": "audit_end; separate early-tail report"
+  }
+}

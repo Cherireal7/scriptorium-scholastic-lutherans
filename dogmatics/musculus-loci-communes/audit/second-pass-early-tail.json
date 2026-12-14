@@ -1,0 +1,256 @@
+{
+  "scope": "PA45 through PA64-IA1, delegated early tail",
+  "status": "complete_with_disclosed_uncertainties",
+  "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+  "source_master_sha256_at_start": "ee35004a6c4fed2751b9123fd677e727b2ffcf8975c97ba409ac963665f95fd7",
+  "pages": [
+    {
+      "id": "PA45",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Complete Cyril extracts and all margins compared. Two parts, unusual non duas naturas unum filium, and distinct worshipping humanity/worshipped deity retained; source variant notes adequate."
+    },
+    {
+      "id": "PA45-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Three full Cyril extracts and margins compared. Caput, nunc existens filius and difficult aequalitate/divisus wording already preserved and disclosed. No new correction."
+    },
+    {
+      "id": "PA46",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "All four locus questions, repeated heading and catena Genesis3 through Psalm22 opening compared. Source variants including Genesis49 and Psalm19 label retained."
+    },
+    {
+      "id": "PA46-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Entire catena Psalm22 continuation through Hebrews2 compared. All reference-only entries and source abbreviations retained. Isaiah/Daniel/Hosea and wrong printed chapter headings disclosed."
+    },
+    {
+      "id": "PA47",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Catena ending, QuestionI, two Tertullian extracts and Irenaeus opening compared. Repeated crucifixion, totum, venis, discubuit and literal source anomalies already preserved."
+    },
+    {
+      "id": "PA47-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Complete Irenaeus, Origen, two HilaryPsalm53 excerpts and Unity opening compared. EARLYTAIL-001 adds disclosure of printed nulla vi in already negative construction; body interpretive construal explicitly identified. No missing passage."
+    },
+    {
+      "id": "PA48",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Full Hilary Unity continuation and Trinity extracts compared. Per se/ex se, redimeret, creatae irregularity, confunduntur, aram and isolated O source variants retained with existing notes."
+    },
+    {
+      "id": "PA48-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Five Hilary extracts and margins compared. Printed ex nobis, repeated Jesus/Gentiles, and final incautae/ignorantis clause retained. No missing passage or new correction."
+    },
+    {
+      "id": "PA49",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Hilary ending and Epiphanius Heresies24/69 compared. Moses our life, suffering/impassibility distinctions and all margins preserved."
+    },
+    {
+      "id": "PA49-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Entire Heresy69 continuations and Heresy76 extracts compared. One spiritual union, divinity/soul movement and flesh-ascription preserved without doctrinal paraphrase. No new correction."
+    },
+    {
+      "id": "PA50",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Heresy76 ending and Heresy77 excerpts compared in full. All body signs, Thomas Lord and God, sun and vestment descriptions preserved."
+    },
+    {
+      "id": "PA50-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Full Heresy77 continuation and Heresy80 opening compared. Feminine passa vero in carne retained with existing explicit grammatical/theological disclosure; full garment analogy present."
+    },
+    {
+      "id": "PA51",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Heresy80 ending and Ancoratus extracts compared. Repeated union/divinity phrasing, heat, hardship, tamarisk and anomalous rhetorical question retained; margins present."
+    },
+    {
+      "id": "PA51-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Ancoratus continuation, union extract and Rufinus opening compared. Full garment analogy repeated as printed; no deduplication. Historical Jerome/Rufinus heading preserved."
+    },
+    {
+      "id": "PA52",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Rufinus continuation, Jerome/Hedibia, Explanation of Faith and Ambrose excerpts compared. Every marginal caption and Scripture boundary preserved. No new correction."
+    },
+    {
+      "id": "PA52-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Full Ambrose and Augustine extracts through Psalm70 carryover compared. Quasi, both natures, assumption/mingling distinction and repeated death/life antitheses preserved. No new correction."
+    },
+    {
+      "id": "PA53",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "All Augustine excerpts including complete Psalm129/130 parallel blocks compared. Repetition retained; garment illustration and four violence verbs present; no new correction."
+    },
+    {
+      "id": "PA53-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Psalm130 ending, Psalm148, Faith13, Bernard14 and Fulgentius compared. Bernard lacks lamb in this witness and translation does not import it. Essential birth formulations retained."
+    },
+    {
+      "id": "PA54",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Fulgentius ending, Maxentius, two Proclus extracts and Leo opening compared. Immortalitas printed in Leo is retained as immortality, with source-variant apparatus. All margins present."
+    },
+    {
+      "id": "PA54-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Leo ending, CyrilIncarnation27/28 and Ephesus opening compared. Corporeal suffering/impassibility distinctions, supplements and source boundary preserved. No new correction."
+    },
+    {
+      "id": "PA55",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Ephesus ending, three Ignatius and four Cyril excerpts compared. Printed rays, creature and part of creation preserved with existing apparatus. All margins retained."
+    },
+    {
+      "id": "PA55-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "CyrilTrinity5/6 complete dialogue and RightFaith opening compared. Dialogue speakers, embarrassment argument, corruption, elliptical final sentence preserved."
+    },
+    {
+      "id": "PA56",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Entire RightFaith/Queens sequence compared. EARLYTAIL-002 restores printed Christ Jesus order inside1Cor2:2; following prose Jesus Christ retained. All attributions/margins intact."
+    },
+    {
+      "id": "PA56-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Seven separately headed Queens extracts plus preceding carryover compared. Repetition, curse/blessing sequence, blood purification, flesh death and humiliation measure all retained. No additional correction."
+    },
+    {
+      "id": "PA57",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Queens ending and three CyrilLetter1 excerpts compared. Ransom, instrument/soul analogy and concluding historical polemic retained; no source passage skipped."
+    },
+    {
+      "id": "PA57-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Letter10, anathema, Homily1 pair and Homily8 opening compared. Every anaphoric God attribution, preaching in prison and soul/body predicates retained."
+    },
+    {
+      "id": "PA58",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Homily8 continuation, Declaration11 and Apology/Athanasius extracts compared. All humiliation actions, firstfruits supplement and nested attribution preserved."
+    },
+    {
+      "id": "PA58-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Athanasius ending, Enoplius pair, Incarnation7 and Homily8 opening compared. Soul desire/torment analogy and final submission statement preserved without harmonization; no new correction."
+    },
+    {
+      "id": "PA59",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Homily8, Creed, Trinity5/3 and RightFaith excerpts compared. Missing flesh noun marked supplement, all prophetic timing argument and margins retained."
+    },
+    {
+      "id": "PA59-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "RightFaith ending, Declaration3, Apology and QuestionII Origen complete compared. Repeated humana natura and lavacrum source readings preserved with existing notes."
+    },
+    {
+      "id": "PA60",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "OrigenJob, Lactantius, Basil and Ambrose excerpts compared. Basil swallowing antitheses and no-receipt of death retained; testament bequests complete."
+    },
+    {
+      "id": "PA60-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "AmbroseCross55 ending and CyrilJohn8.17 sequence compared. All sling/Tau/angel/two sticks/iron/tree/ark/ladder/Isaac figures retained."
+    },
+    {
+      "id": "PA61",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Cyril typology ending and Bernard extracts compared. Doorposts, rod/sea/rock/Marah/Amalek/serpent complete; threefold disease/remedy and redemption argument retained."
+    },
+    {
+      "id": "PA61-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Bernard ending, pelican, QuestionIII Origen/Jerome/Ambrose compared. Printed iustitiam/iustus retained against expected sorrow wording; full cross imagery and doxology present."
+    },
+    {
+      "id": "PA62",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Three AmbroseFaith extracts and Ulysses opening compared. Full repeated pro me catalogue, all consolation questions and elements/signs preserved."
+    },
+    {
+      "id": "PA62-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Ulysses ending, ship/mast extracts, Meditations7 and Sermon114 opening compared. All narrative clauses and first-person guilt sequence retained. No new correction."
+    },
+    {
+      "id": "PA63",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Sermon114 ending, Sermon112, Questions55, Meditations7 antitheses and Bernard opening compared. March equinox chronology preserved as historical claim; all paired accusations and counteracts retained."
+    },
+    {
+      "id": "PA63-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Six Bernard excerpts including Song61 and InteriorHouse34 compared. Nail-key supplement, angel/devil distinction, unceasing sins catalogue and indeficiens sapientia retained. No new correction."
+    },
+    {
+      "id": "PA64",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Bernard continuation and four separate extracts, AugustineCreed2.6 and QuestionIIII heading compared. Both Father/Son sending Spirit, commercial metaphor, repeated remedy wording, videntes discontinuity, twice Absit and final etc retained."
+    },
+    {
+      "id": "PA64-IA1",
+      "method": "Entire enlarged scans semantically compared with English body, quotations, headings and margins; unreadable or defective OCR does not control readings.",
+      "status": "complete",
+      "findings": "Six Greek verse blocks and their six separately printed Latin renderings, all introductions and margins compared with full scan and two enlarged crops. God/him, mouths/throats, stakes/cross, interrogative/Quod, past gave/future give, playing among mortal thoughts, and three-hour darkness preserved. Printed historical Chapter19 retained despite prior documented location discrepancy. No new correction."
+    }
+  ],
+  "corrections_file": "audit/corrections-early-tail.json",
+  "whole_assigned_range_complete": true,
+  "cursor": "PA45–PA64-IA1 complete:40 individual leaf faces semantically compared.",
+  "limitations": [
+    "Completion records source-to-English comparison, not independent authentication of every historical quotation. Existing consequential citation checks and unresolved citations remain in the master notes.",
+    "EARLYTAIL-001 explicitly discloses the interpretive construal of a printed double-negative Latin construction; no invented corrected source is supplied.",
+    "Recommendations are in corrections-early-tail.json; parent integrates the master."
+  ]
+}

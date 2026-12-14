@@ -1,0 +1,252 @@
+[
+  {
+    "id": "END-001",
+    "page": "PA217",
+    "type": "source_anomaly_disclosure",
+    "old": "[^xx-q10-merits312]: PA217. Printed Book III, Chapter 12; no new marginal note. The opening reference to that sanctification depends on the context of the original work, omitted by the compiler; no explanation is silently inserted into the extract.",
+    "new": "[^xx-q10-merits312]: PA217. Printed Book III, Chapter 12; no new marginal note. The opening reference to that sanctification depends on the context of the original work, omitted by the compiler; no explanation is silently inserted into the extract. The scan repeats quamlibet across adjacent lines (quamlibet, quamlibet); this apparent typographical repetition is represented once in the English.",
+    "rationale": "Enlarged scan shows a repeated word, presently silently collapsed. Disclose it rather than manufacture a second distinct meaning.",
+    "source": "sources-original/1563-vol1-PA217-large.png, opening excerpt lines 6–7",
+    "confidence": "high"
+  },
+  {
+    "id": "END-002",
+    "page": "PA218",
+    "type": "omitted_phrase",
+    "old": "**Exodus 34.** No one is innocent in your sight.[^xxi-script-ex34]",
+    "new": "**Exodus 34.** No one is innocent in himself in your sight.[^xxi-script-ex34]",
+    "rationale": "Printed Nullus apud te per se innocens est includes per se, absent from English. Restore the qualifier; it matters to the assertion about innocence.",
+    "source": "sources-original/1563-vol1-PA218-large.png, Exodus34 line",
+    "confidence": "high"
+  },
+  {
+    "id": "END-003",
+    "page": "PA224",
+    "type": "source_anomaly_silently_reversed",
+    "old": "With the law I wish what it wishes; therefore I agree with the law.",
+    "new": "With the law I wish; what it does not wish, I wish. Therefore I agree with the law.",
+    "rationale": "Printed volo cum lege, quod non vult, volo, ergo consentio legi contains a positive volo where a negative would be expected. The current English silently reverses the printed clause. Preserve anomalous text and disclose in footnote; external original concordance remains open.",
+    "source": "sources-original/1563-vol1-PA224-large.png, Donatists excerpt middle lines",
+    "confidence": "high"
+  },
+  {
+    "id": "END-004",
+    "page": "PA224",
+    "type": "source_anomaly_disclosure",
+    "old": "[^xxi-q3-correct23]: PA224. Printed chapter numeral provisionally read23. Repeated clauses are retained. The final quo rego is construed whereby I rule, in contrast with in quo regor, wherein I am ruled. Exact work/sermon concordance remains open.",
+    "new": "[^xxi-q3-correct23]: PA224. Printed chapter numeral provisionally read23. Repeated clauses are retained. The scan reads volo cum lege, quod non vult, volo, ergo consentio legi: With the law I wish; what it does not wish, I wish. Therefore I agree with the law. The apparent missing negative is not silently supplied. The final printed quod rego is construed whereby I rule, in contrast with in quod regor, wherein I am ruled; both relative constructions are irregular. Exact work/sermon concordance remains open.",
+    "rationale": "The scan has anomalous positive volo and printed quod/in quod, not quo/in quo. Note must accurately distinguish print from interpretation.",
+    "source": "sources-original/1563-vol1-PA224-large.png, Donatists excerpt",
+    "confidence": "high"
+  },
+  {
+    "id": "END-005",
+    "page": "PA230",
+    "type": "unmarked_editorial_supply",
+    "old": "and have tasted the good word of God and the powers of the age to come, if they fall away,",
+    "new": "and have tasted the good word of God and [the powers] of the age to come, if they fall away,",
+    "rationale": "Scan and enlarged crop print bonum Dei verbum, ac futuri seculi, si prolabantur, without a noun corresponding to powers. The English supplies the biblical word without marking it. Bracket this explicit editorial supply and disclose the source lacuna.",
+    "source": "sources-original/1563-vol1-PA230-large.png, Hebrews6",
+    "confidence": "high"
+  },
+  {
+    "id": "END-006",
+    "page": "PA230",
+    "type": "source_anomaly_disclosure",
+    "old": "[^xxii-script-rest]: PA230. Collection contains ten printed citation labels, all retained. Compared with local KJV: Luke12:10;John15:22,24 (separate verse portions);Acts7:51;13:46–47 (ending at the introductory command);Hebrews6:4–6;10:26–27;2Peter2:20–22;1John5:16. Excerpt boundaries and source wording retained. In1John the pronoun he remains as printed; no interpreter’s subject has been supplied.",
+    "new": "[^xxii-script-rest]: PA230. Collection contains ten printed citation labels, all retained. Compared with local KJV: Luke12:10;John15:22,24 (separate verse portions);Acts7:51;13:46–47 (ending at the introductory command);Hebrews6:4–6;10:26–27;2Peter2:20–22;1John5:16. Excerpt boundaries and source wording retained. In1John the pronoun he remains as printed; no interpreter’s subject has been supplied. In Hebrews6 the scan reads bonum Dei verbum, ac futuri seculi, omitting a noun before of the age to come. The bracketed words the powers are an editorial supply from Hebrews6:5, not words present in this printing.",
+    "rationale": "Document the unmarked canonical supplementation identified in END-005.",
+    "source": "sources-original/1563-vol1-PA230-large.png, Hebrews6",
+    "confidence": "high"
+  },
+  {
+    "id": "END-007",
+    "page": "PA231-IA1",
+    "type": "source_reading_normalized",
+    "old": "**Genesis 26.** For to you and to your seed I will give all these regions, fulfilling the oath which I swore to Abraham your father; and I will multiply your seed like the stars of heaven. And I will give all these regions to your descendants, and in your seed all the nations of the earth will be blessed.",
+    "new": "**Genesis 26.** For to you and to your seed I will give these regions opposite, fulfilling the oath which I swore to Abraham your father; and I will multiply your seed like the stars of heaven. And I will give all these regions to your descendants, and in your seed all the nations of the earth will be blessed.",
+    "rationale": "Enlarged crop confirms adversas regiones has in first promise, not universas. The second promise does print universas. English wrongly harmonized both to all. Preserve unusual first wording and disclose.",
+    "source": "sources-original/1563-vol1-PA231-IA1-large.png, Genesis26",
+    "confidence": "high"
+  },
+  {
+    "id": "END-008",
+    "page": "PA231-IA1",
+    "type": "source_anomaly_disclosure",
+    "old": "[^xxiii-gen49]: PA231-IA1. Genesis22:18;26:3–4;28:14;49:10. The last passage follows the Latin witness’s thigh, he who is to be sent, and expectation of the nations, rather than replacing them with KJV between his feet, Shiloh, and gathering of the people.",
+    "new": "[^xxiii-gen49]: PA231-IA1. Genesis22:18;26:3–4;28:14;49:10. The last passage follows the Latin witness’s thigh, he who is to be sent, and expectation of the nations, rather than replacing them with KJV between his feet, Shiloh, and gathering of the people. Genesis26 first prints adversas regiones has, these regions opposite; the second promise prints universas regiones has, all these regions. The unusual first adjective is retained rather than harmonized with the second.",
+    "rationale": "Disclose visible adversas/universas difference.",
+    "source": "sources-original/1563-vol1-PA231-IA1-large.png, Genesis26",
+    "confidence": "high"
+  },
+  {
+    "id": "END-009",
+    "page": "PA243-IA1",
+    "type": "mistranslation_reversal",
+    "old": "If it is possible to number the multitude of God's mercies and to measure God's greatness, let despair arise by comparison with the multitude and greatness of sins. But if these latter, as is probable, can both be subjected to measure and be numbered, whereas it is impossible to measure God's mercy and number his compassions, this is no time for despair, but for acknowledgment of mercy and the forgiveness of sins, whose remission has been set forth in Christ's blood.[^xxiii-q4-basil13]",
+    "new": "If it is possible to number the multitude of God's mercies and to measure God's greatness, let despair arise by comparison with the multitude and greatness of sins. But if these latter, as is probable, can both be subjected to measure and be numbered, whereas it is impossible to measure God's mercy and number his compassions, this is no time for despair, but for acknowledgment of mercy and the condemnation of sins, whose remission has been set forth in Christ's blood.[^xxiii-q4-basil13]",
+    "rationale": "Print agnitionis misericordiae ac condemnationis peccatorum means acknowledgment of mercy and condemnation of sins, not forgiveness. Same extract correctly translated in LocusXXI QIIII.",
+    "source": "sources-original/1563-vol1-PA243-IA1-large.png, Basil13 ending",
+    "confidence": "high"
+  },
+  {
+    "id": "END-010",
+    "page": "PA254-IA1",
+    "type": "mistranslation",
+    "old": "*[Marginal note: The eminence and splendor of the Lord's Supper are such that the angels do not dare to gaze quite freely.]*",
+    "new": "*[Marginal note: The eminence and splendor of the Lord's flesh are such that the angels do not dare to gaze quite freely.]*",
+    "rationale": "The marginal note reads Eminentia et splendor in carne Dominica, not coena Dominica. Flesh, not Supper, is the object whose splendor the angels behold.",
+    "source": "sources-original/1563-vol1-PA254-IA1-large.png, ChrysostomAntioch60 margin",
+    "confidence": "high"
+  },
+  {
+    "id": "END-011",
+    "page": "PA254-IA1",
+    "type": "unmarked_addition_from_parallel_passage",
+    "old": "“I am,” he says, “the living bread which came down from heaven.” But flesh did not come down from heaven; that is, he assumed flesh on earth from the Virgin. How, then, did bread come down from heaven, and living bread? Because our same Lord Jesus Christ is a participant in both divinity and body. And you, because you receive the bread, partake in that nourishment of his divine substance.[^xxiv-q6-ambsac61]",
+    "new": "“I am,” he says, “the living bread which came down from heaven.” But flesh did not come down from heaven; that is, he assumed flesh from the Virgin. How, then, did bread come down from heaven, and living bread? Because our same Lord Jesus Christ is a participant in both divinity and body. And you, because you receive the bread, partake in that nourishment of his divine substance.[^xxiv-q6-ambsac61]",
+    "rationale": "This recurrence prints hoc est, carnem assumpsit ex virgine. In terris occurs in the earlier PA250 passage, but is absent here; remove imported words on earth.",
+    "source": "sources-original/1563-vol1-PA254-IA1-large.png, AmbroseSacramentsVI1",
+    "confidence": "high"
+  },
+  {
+    "id": "END-012",
+    "page": "PA257-IA1",
+    "type": "mistranslation",
+    "old": "Therefore let no Judas, no Simon approach this table, of whom the latter perished through desire for money.[^xxiv-q9-chrys51]",
+    "new": "Therefore let no Judas, no Simon approach this table, both of whom perished through desire for money.[^xxiv-q9-chrys51]",
+    "rationale": "The print reads quorum uterque aeris cupiditate periit. Uterque means each/both, not the latter (alter). The warning embraces both Judas and Simon.",
+    "source": "sources-original/1563-vol1-PA257-IA1-large.png, ChrysostomMatthew24hom51",
+    "confidence": "high"
+  },
+  {
+    "id": "END-013",
+    "page": "PA263-IA1",
+    "type": "index_mistranslation_and_reference",
+    "old": "| Christ's name is to be made known to the kingdoms of the earth. | 170 |",
+    "new": "| Christ's name reigns everywhere on earth. | 179 |",
+    "rationale": "Enlarged source reads Christi nomen regnat ubivis terrarum, 179. The existing translation substitutes a different assertion and misreads179 as170.",
+    "source": "sources-original/1563-vol1-PA263-IA1-large.png, left column ninth item; enlarged crop inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-014",
+    "page": "PA264-IA1",
+    "type": "index_mistranslation",
+    "old": "| How innocent our earliest parents were as guardians of the tree. | 241.a |",
+    "new": "| Fault is more fruitful for us than innocence. | 241.a |",
+    "rationale": "Enlarged source unambiguously reads Culpa nobis fructuosior quam innocentia,241.a. Existing English describes something absent from the line. The corresponding body passage on PA241a concerns fruit obtained from fault/forgiveness.",
+    "source": "sources-original/1563-vol1-PA264-IA1-large.png, left column Culpa entry; enlarged crop inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-015",
+    "page": "PA265",
+    "type": "index_mistranslation",
+    "old": "| God does not seek division in the raven's voice, but confession in the dove's groaning. | 153.b |",
+    "new": "| God does not seek delay in the raven's voice, but confession in the dove's groaning. | 153.b |",
+    "rationale": "Source reads dilationem (delay), not divisionem. Enlarged crop confirms.",
+    "source": "sources-original/1563-vol1-PA265-large.png; enlarged crop inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-016",
+    "page": "PA265",
+    "type": "index_mistranslation",
+    "old": "| The Church stands against those who oppose her. | 182.a |",
+    "new": "| Against whom the Church stands. | 182.a |",
+    "rationale": "Source Ecclesia contra quos stet is an indirect question; English supplied those who oppose her without source warrant.",
+    "source": "sources-original/1563-vol1-PA265-large.png; enlarged crop inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-017",
+    "page": "PA265-IA1",
+    "type": "index_mistranslation",
+    "old": "| The Church's way is straight; men's ways are erroneous. | 176.a |",
+    "new": "| The Church's way is royal; men's ways are erroneous. | 176.a |",
+    "rationale": "Source via regia, not recta; enlarged crop confirms royal way.",
+    "source": "sources-original/1563-vol1-PA265-IA1-large.png; enlarged crop inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-018",
+    "page": "PA267",
+    "type": "index_mistranslation",
+    "old": "| It belongs to faith to grow, not to diminish. | 247.a |",
+    "new": "| The sign of true faith is not to sin. | 247.a |",
+    "rationale": "Enlarged source reads Fidei verae indicium, non delinquere. Existing wording about growth/diminution is not present. Confirmed against Origen passage PA247.",
+    "source": "sources-original/1563-vol1-PA267-large.png",
+    "confidence": "high"
+  },
+  {
+    "id": "END-019",
+    "page": "PA267",
+    "type": "index_mistranslation",
+    "old": "| Sacred histories are always to be believed. | 163.b |",
+    "new": "| Why sacred histories are always to be believed. | 163.b |",
+    "rationale": "Source Historiis sacris cur semper fides habenda includes cur, a question marker omitted in English.",
+    "source": "sources-original/1563-vol1-PA267-large.png",
+    "confidence": "high"
+  },
+  {
+    "id": "END-020",
+    "page": "PA268-IA1",
+    "type": "index_mistranslation",
+    "old": "| By how many and what names the Logos is called in Scripture. | 26.a |",
+    "new": "| By how many and what names the Logos is called in Scripture, and why. | 26.a |",
+    "rationale": "Source ends et quare, omitted in English.",
+    "source": "sources-original/1563-vol1-PA268-IA1-large.png; enlarged crops inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-021",
+    "page": "PA268-IA1",
+    "type": "index_mistranslation",
+    "old": "| The treasury and wealth of ministers. | 190.a [reading uncertain] |",
+    "new": "| The treasury and defense of ministers. | 190.a [reading uncertain] |",
+    "rationale": "Source Ministerorum aerarius et defensio has defense, not wealth; enlarged crop confirmed.",
+    "source": "sources-original/1563-vol1-PA268-IA1-large.png; enlarged crops inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-022",
+    "page": "PA268-IA1",
+    "type": "index_mistranslation",
+    "old": "| Why Moses was glorified in vain and was in vain a prophet. | 136.b [reading uncertain] |",
+    "new": "| Why Moses's face was glorified and his hand was leprous. | 136.b [reading uncertain] |",
+    "rationale": "Source Moysi cur vultus glorificatus, et manus leprosa. Enlarged crop resolves severe OCR-driven mistranslation; vain and prophet do not occur.",
+    "source": "sources-original/1563-vol1-PA268-IA1-large.png; enlarged crops inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-023",
+    "page": "PA268-IA1",
+    "type": "incorrect_editorial_note",
+    "old": "[^subject-index-pa268-ia1]: PA268-IA1. All entries preserved, including printed290.b and99.a, which appear anomalous but are not silently corrected. Blue-obscured references explicitly provisional where unresolved. Death/Son-of-God and Moses-glorified wording retained closely; modern doctrinal paraphrase not substituted. Next catchword Nativitas.",
+    "new": "[^subject-index-pa268-ia1]: PA268-IA1. All entries preserved, including printed290.b and99.a, which appear anomalous but are not silently corrected. Blue-obscured references explicitly provisional where unresolved. Death/Son-of-God wording is retained closely. The Moses entry has been corrected from the enlarged scan: his face was glorified and his hand was leprous (vultus glorificatus, et manus leprosa). Next catchword Nativitas.",
+    "rationale": "Correct editorial assurance that previously characterized a mistranslated Moses entry as close to print.",
+    "source": "sources-original/1563-vol1-PA268-IA1-large.png",
+    "confidence": "high"
+  },
+  {
+    "id": "END-024",
+    "page": "PT4",
+    "type": "source_variant",
+    "old": "| The senses are horses, the soul the charioteer. | 94.b |",
+    "new": "| The senses are horsemen, the soul the charioteer. | 94.b |",
+    "rationale": "Enlarged scan prints equites (horsemen), not equi (horses). Preserve index wording even though horses would fit the metaphor.",
+    "source": "sources-original/1563-vol1-PT4-large.png; enlarged first-row crop inspected",
+    "confidence": "high"
+  },
+  {
+    "id": "END-025",
+    "page": "PT4",
+    "type": "editorial_disclosure",
+    "old": "[^subject-index-pt4]: PT4. Full entries translated; several T references obscured by annotations explicitly provisional. Spirit substantialiter retained as substantially, not silently interpreted. Source claim that twelve apostles composed Creed retained as historical index claim, unverified. All examples in Trinity/creatures entry preserved.",
+    "new": "[^subject-index-pt4]: PT4. Full entries translated; several T references obscured by annotations explicitly provisional. The first entry prints equites, “horsemen,” rather than equi, “horses”; the unusual index wording is retained. Spirit substantialiter retained as substantially, not silently interpreted. Source claim that twelve apostles composed Creed retained as historical index claim, unverified. All examples in Trinity/creatures entry preserved.",
+    "rationale": "Disclose unusual printed equites instead of silently repairing the metaphor.",
+    "source": "sources-original/1563-vol1-PT4-large.png",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,887 @@
+{
+  "scope": "PA195–PA257-IA1 and subject index PA261 lower–PT5",
+  "status": "complete_with_disclosed_uncertainties",
+  "method": "Compare Latin raw OCR with full English, then inspect enlarged scans where OCR corrupt, for margins/headings/readings. A page is complete only after actual semantic comparison; inventory is not semantic verification.",
+  "source_master_sha256_at_start": "82581643d7a4ecedffbe7f47151bf70ec2e0287256a3544f77978a99eb634ace",
+  "pages": [
+    {
+      "id": "PA195",
+      "method": "OCR and enlarged scan compared against English",
+      "status": "complete",
+      "findings": "All six excerpts, six margins and Question VII retained. Ambrose ne negligantur and Clement whole final paragraph retained. Catchword mismatch already disclosed."
+    },
+    {
+      "id": "PA195-IA1",
+      "method": "OCR and enlarged scan compared against English",
+      "status": "complete",
+      "findings": "Question VIII opening four canonical excerpts with four margins retained; fourth continues PA196. Printed first Eucharist/Judas claim and adapted Isaiah quotation preserved."
+    },
+    {
+      "id": "PA196",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Continuation of Question VIII, canonical efficacy excerpts, Augustine Against Petilian and Cresconius, Bernard 66 and Augustine vine/thorns opening retained; corrupted vine syntax already disclosed."
+    },
+    {
+      "id": "PA196-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Vine/thorns continuation and Question IX avarice and baptism/ordination-fee canons retained; anomalous Laicis retained and disclosed."
+    },
+    {
+      "id": "PA197",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Four simony/ordination excerpts and Question X Epiphanius, Jerome, Justin retained with all margins and cross-page syntax."
+    },
+    {
+      "id": "PA197-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Question XI Cyprian clerical guardianship and Ambrose faith-judgment passage retained, including all three Cyprian paragraphs."
+    },
+    {
+      "id": "PA198",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Ambrose Ariminum/Nicaea continuation and civil litigation excerpt; Question XII Origen and Chrysostom livelihood passages retained."
+    },
+    {
+      "id": "PA198-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Question XIII Origen firstfruits, Epiphanius wages, Chrysostom support, Jerome opening retained with margins; irregular source clauses preserved."
+    },
+    {
+      "id": "PA199",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Jerome continuation, Augustine Sermon 220 four paragraphs and four revenue-distribution canons retained, including all margins and Gaudentius three-year restoration."
+    },
+    {
+      "id": "PA199-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Question XIIII and seven transfer-of-bishop excerpts with margins retained; final excerpt continues next leaf."
+    },
+    {
+      "id": "PA200",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Two long bishop/church marriage analogies, flight permission, priests migrating and apostolic canon opening retained. Positive obrepat clause rendered as printed."
+    },
+    {
+      "id": "PA200-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Apostolic canon continuation, cleric transfer canon, Antherus decree, Leo 54, Question XV and Tertullian opening retained; unusual historical examples preserved."
+    },
+    {
+      "id": "PA201",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Tertullian continuation; nine Origen/Chrysostom/Jerome excerpts and all margins retained, including Greek term and Alexandria ordination text."
+    },
+    {
+      "id": "PA201-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Jerome continuation, three priesthood-dignity excerpts, full two-paragraph Ephesians 4 church-order text and Timothy opening retained."
+    },
+    {
+      "id": "PA202",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Timothy continuation, Ambrose letter 5.31, Augustine Psalm 126, Question XVI two Chrysostom excerpts, Jerome and Ambrose opening retained."
+    },
+    {
+      "id": "PA202-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; scan used directly because OCR omits or corrupts lines.",
+      "status": "complete",
+      "findings": "Ambrose continuation; Dignity chapter 1 two paragraphs, Twelve Degrees, Augustine homily24, Bernard Advent3, printed Ambrose Song30 and Bernard79 opening retained."
+    },
+    {
+      "id": "PA203",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Bernard79 continuation, Question XVII, three Cyprian excerpts and Ambrose opening retained. Defective prohibente is explicitly disclosed in existing note."
+    },
+    {
+      "id": "PA203-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Ambrose persecution continuation, Platina Antherus, Question XVIII Cyprian, Jerome and repeated Antherus text retained."
+    },
+    {
+      "id": "PA204",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Antherus continuation, Fabian quotation, Question XIX Cyprian, two Bernard excerpts and full Nazianzen Apology retained; printed Ecclesiastes attribution preserved."
+    },
+    {
+      "id": "PA204-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Nazianzen short final extract, Bernard23 and full Question XX Council of Ancyra marriage canon retained."
+    },
+    {
+      "id": "PA205",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Locus XIX complete four-item outline, five Scripture quotations, three-part Question I and Origen opening retained."
+    },
+    {
+      "id": "PA205-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Origen continuation and second excerpt, Cyprian unity, two Hilary passages, Ambrose Incarnation retained with all margins."
+    },
+    {
+      "id": "PA206",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Augustine Peter/rock, Chrysostom primacy, Carthage and Milevis canons; Question II Origen and Hilary retained."
+    },
+    {
+      "id": "PA206-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Hilary6, Ambrose39; Question III Ambrose30, brief Word quotation, Faith3.6, Spirit3.19 and Repentance opening retained."
+    },
+    {
+      "id": "PA207",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Repentance continuation in three paragraphs, three Augustine excerpts and full Urban decree retained, including source’s complex conditional reasoning."
+    },
+    {
+      "id": "PA207-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Question IIII all three excerpts and margins retained; five Peter examples retained and end of locus complete."
+    },
+    {
+      "id": "PA208",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Complete twelve-item baptism outline retained with all subquestions and numbering."
+    },
+    {
+      "id": "PA208-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Full Scripture dossier compared line by line, including unusual Exodus23, Acts17 and displaced Romans/Galatians/Ephesians/Colossians labels; source order and adapted quotations preserved."
+    },
+    {
+      "id": "PA209",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Question I all six patristic excerpts retained, including Justin baptism and Eucharistic assembly sequence and final See more."
+    },
+    {
+      "id": "PA209-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Question II two Pompey excerpts, Christ Baptism, Washing Feet, John11 and Faith to Peter opening retained."
+    },
+    {
+      "id": "PA210",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Faith to Peter continuation; childhood baptism/historical miracle references, repentance and full John12 passage; Question III two Basil excerpts retained."
+    },
+    {
+      "id": "PA210-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Basil two aims, Chrysostom four judgments, Ambrose triple interrogation, Augustine immersion and Gregory customary diversity retained."
+    },
+    {
+      "id": "PA211",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Question IIII all four excerpts; Question V extended heading with generation retained, Pompey and Christ Baptism opening retained."
+    },
+    {
+      "id": "PA211-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Cyprian continuation and complete affusion letter, Basil and Chrysostom grace, Jerome two paragraphs continuing next page retained."
+    },
+    {
+      "id": "PA212",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Jerome continuation; two Ambrose sacramental excerpts, Questions49, Presence15 and John80 opening retained."
+    },
+    {
+      "id": "PA212-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "John80 continuation and second extract, Flood3, Creed1.6, Homilies80 and41, Mysteries2 and Cyril opening retained."
+    },
+    {
+      "id": "PA213",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Cyril pool continuation, Cyril Against Julian unusual final clause, Justin purification, Question VI two Cyprian excerpts retained."
+    },
+    {
+      "id": "PA213-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Four Augustine baptism-efficiency excerpts, Question VII Ambrose feet, Augustine John41 and merits opening retained; original fourfold order accurately maintained."
+    },
+    {
+      "id": "PA214",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Merits39 continuation and five further merits extracts, then Trinity14.17 opening retained; irregular fragment and numeral29 uncertainty already disclosed."
+    },
+    {
+      "id": "PA214-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Trinity continuation, Question VIII Cyprian two paragraphs and Ambrose pool/axe passages retained."
+    },
+    {
+      "id": "PA215",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Axe continuation; five Augustine excerpts, Cyril flood and catechumen opening retained; both Red Sea passages fully present."
+    },
+    {
+      "id": "PA215-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Catechumen continuation and three Cyril pool excerpts, then Question IX first Fidus excerpt retained."
+    },
+    {
+      "id": "PA216",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Fidus continuation and second excerpt, two Chrysostom Adam/Eve paragraphs, merits20, Origin20 and all six faith pointers retained."
+    },
+    {
+      "id": "PA216-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Donatists4.24 and Question X merits2.17 plus three sermon14 excerpts retained; wild olive and cleaned grain analogies intact."
+    },
+    {
+      "id": "PA217",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Merits3.12, Question XI both excerpts and further pointer, Question XII Basil and Chrysostom opening retained. END-001 discloses repeated quamlibet silently collapsed."
+    },
+    {
+      "id": "PA217-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins.",
+      "status": "complete",
+      "findings": "Chrysostom continuation, both Ambrose remembrance excerpts and final full Augustine Creed paragraph retained; end of baptism locus complete."
+    },
+    {
+      "id": "PA218",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Complete Locus XXI six-item outline and Scripture Genesis4, Exodus34, Numbers5, 3Kings8, Tobit4 retained. END-002 restores omitted per se qualifier in Exodus34."
+    },
+    {
+      "id": "PA218-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Entire Scripture dossier Job4–25, Psalms13–142, Proverbs20, Ecclesiasticus, Isaiah64, John8/13 and Romans pointer compared. Number anomalies preserved and Psalm33 reading uncertainty disclosed."
+    },
+    {
+      "id": "PA219",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Romans6/7/8 and 1John dossier, complete Question I and first three Tertullian paragraphs retained."
+    },
+    {
+      "id": "PA219-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Tertullian continuation, Jerome Pelagians1 and two Ephesians2 excerpts including Greek, Augustine Psalm79, Simplician1Q2 and Enchiridion81 opening retained."
+    },
+    {
+      "id": "PA220",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Enchiridion continuation, Bernard Peter/Paul3, both Jerome Demetrias paragraphs including Greek and entire thought classification; Decretum6 opening retained."
+    },
+    {
+      "id": "PA220-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Decretum continuation, City14.9 crime/sin distinction, Question II and both Origen Numbers10 excerpts retained; extended medical/philosophical analogy intact."
+    },
+    {
+      "id": "PA221",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Origen continuation through high-priest purification; Hilary118, Jerome Galatians5/Psalm92/Jeremiah13, Ambrose self-accusation, Augustine Innocence46 and Dogmas86 retained."
+    },
+    {
+      "id": "PA221-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Two Perfection extracts, Pelagians3.2, Donatists24, Psalm118 and BernardVigil3 retained. Consequential printed a divinitate correction already explicitly bracketed and sourced in existing footnote."
+    },
+    {
+      "id": "PA222",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Bernard23, Question III entire Origen10 passage, Cyprian Fasting and both Lactantius6.13 excerpts retained."
+    },
+    {
+      "id": "PA222-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Lactantius19, both Basil passages, two Jerome Pelagians1 excerpts and Rusticus two-paragraph opening retained; unusual wording preserved."
+    },
+    {
+      "id": "PA223",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Rusticus continuation, Alg asia8, Jerome88/Theodosius/Pelagians2 with Greek, two Eustochium excerpts, Ambrose David and Calling Gentiles opening retained."
+    },
+    {
+      "id": "PA223-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Calling Gentiles continuation; Augustine Confessions8.9, Merits2.13/14, Perfection crime/sin, Questions66 and Perfection mediator all retained."
+    },
+    {
+      "id": "PA224",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Sermon5, Donatists23, Sermon6, Psalm118, Perfection and Nature26 opening compared. END-003 flags/corrects silent reversal of positive volo in anomalous printed clause."
+    },
+    {
+      "id": "PA224-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Nature26 continuation, Enchiridion80, all three Bernard excerpts, Antony opening retained with every margin. Printed non omnia ... faciamus accurately retained and already disclosed."
+    },
+    {
+      "id": "PA225",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Antony continuation, City21.27, complete Milevis canon with all cited examples, Question IIII and OrigenPsalm36 retained."
+    },
+    {
+      "id": "PA225-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Basil13, full Ambrose preparatory prayer, Augustine Psalm102 and John56 opening retained; all margins present."
+    },
+    {
+      "id": "PA226",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "John56 continuation, Psalm42, Merits2.4/3.13, HilaryQ1 and both Perfection excerpts retained."
+    },
+    {
+      "id": "PA226-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Homily19, both Pelagians3.5 excerpts, Psalm74, BernardEpiphany and Peter/Paul opening retained. Printed es/est anomaly already explicitly disclosed in existing footnote."
+    },
+    {
+      "id": "PA227",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Peter/Paul continuation, BernardWords, both LordSupper excerpts retained in full; final paragraph crosses to verso."
+    },
+    {
+      "id": "PA227-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Supper continuation, complete Question V, ChrysostomGenesis29, JeromePelagians2 and AugustinePsalm118 retained."
+    },
+    {
+      "id": "PA228",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Second Psalm118 excerpt, John41, Innocence92, Confessions10.32 and Psalm75 retained with all margins; sin/consent distinctions intact."
+    },
+    {
+      "id": "PA228-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Both Psalm50 excerpts, Sermon5, Bernard3, Augustine50.7, complete Question VI and first two Basil excerpts retained."
+    },
+    {
+      "id": "PA229",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Basilfire analogy, ChrysostomAntioch8 and two Gentiles extracts, AugustineContrition4, Questions1 and John41 opening retained."
+    },
+    {
+      "id": "PA229-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "John41 continuation, whole two-paragraph John49 resurrection comparison, Cyril7.23 and both Gregory extracts retained; locus complete."
+    },
+    {
+      "id": "PA230",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "LocusXXII two-item outline and all ten Scripture citations compared. END-005/006 mark silent addition of powers absent from Hebrews6 printed wording; all other content retained."
+    },
+    {
+      "id": "PA230-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Questions I and II, four QI Augustine excerpts, two Romans QII excerpts and Sermon11 opening retained."
+    },
+    {
+      "id": "PA231",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Sermon11 conclusion and See more, complete five-item LocusXXIII outline, Genesis3/4/12 retained."
+    },
+    {
+      "id": "PA231-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Entire Scripture page Genesis15 through Psalm32 opening compared. END-007/008 restore unusual adversas regions in Genesis26 first promise; all other text retained, including displaced Psalm21 material."
+    },
+    {
+      "id": "PA232",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Psalm32 continuation and all Psalms33–146, Wisdom1, three Ecclesiasticus2 excerpts and Isaiah9/12/43 retained with exact excerpt bounds."
+    },
+    {
+      "id": "PA232-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "All Isaiah44–64, Jeremiah5/17, Synoptic references, John1–11 with inserted Hosea12/Joel2 retained. John1 omitted canonical phrase not supplied."
+    },
+    {
+      "id": "PA233",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "All John12–20, Acts4–16 and Romans3–5 quotations compared; source excerpt boundaries and omitted canonical phrases retained."
+    },
+    {
+      "id": "PA233-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "All Romans5–14, Corinthians and Galatians1–3 quotations retained, including truncated Romans5/11 wording."
+    },
+    {
+      "id": "PA234",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Remaining Galatians, Ephesians, Philippians, Colossians, Pastorals, Hebrews11 and 1John quotations retained. Heavenly witnesses and awkward testimony clause retained."
+    },
+    {
+      "id": "PA234-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Complete Question I, four Origen Job excerpts, Hilary13 and Ambrose opening retained. Existing bracketed rest reading and uncertainty about regem/requiem accurately disclosed."
+    },
+    {
+      "id": "PA235",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Ambrose continuation, complete two-paragraph Psalm31 extract, Question II, Tertullian and Irenaeus3.22 retained."
+    },
+    {
+      "id": "PA235-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Both Irenaeus4 excerpts, three-paragraph Origen13 and three Origen4 excerpts (last crosses next page) retained, including anomalous kindle his light."
+    },
+    {
+      "id": "PA236",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Origen4 continuation, Romans8.10 and all seven Hilary excerpts retained; negative non suscipit Christum preserved rather than harmonized."
+    },
+    {
+      "id": "PA236-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Basil114, six Chrysostom excerpts and both Jerome Pelagians extracts retained, including anomalous ex lege circumcision wording."
+    },
+    {
+      "id": "PA237",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "JeromeRomans4 and seven Ambrose extracts retained with each margin and original printed attribution."
+    },
+    {
+      "id": "PA237-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "AmbroseRomans10/11 and GalatiansPreface; AugustinePsalm58, both Sermon118 extracts and Sermon24 retained in full."
+    },
+    {
+      "id": "PA238",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Innocence352, Nature1 two extracts plus Nature2, complete John3 two-paragraph extract retained; repeated sentences intentionally retained."
+    },
+    {
+      "id": "PA238-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "NewTestament19, Spirit17, Grace6, Pelagians3, both Psalm30 excerpts, Psalm34 and Psalm55 opening retained."
+    },
+    {
+      "id": "PA239",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Psalm55 continuation including de fauce, both Psalm70 excerpts, Psalm18, another Psalm70, two Psalm31 extracts and Gregory opening retained."
+    },
+    {
+      "id": "PA239-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Gregory continuation, five Cyril extracts including entire cloud/tabernacle narrative and final royal-road sentence retained."
+    },
+    {
+      "id": "PA240",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Bernard three-things and Advent3, Ignatius6, BernardFragments3, Sermon61 and Song23 opening retained with all margins."
+    },
+    {
+      "id": "PA240-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Song23 continuation, Nativity5, Sermon50 and five Fulgentius extracts (last crosses next page) retained."
+    },
+    {
+      "id": "PA241",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Fulgentius continuation, Maxentius, AmbroseJacob1.6, complete AugustinePsalm31, Question III and Origen opening retained."
+    },
+    {
+      "id": "PA241-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Origenthief continuation, woman and warning extracts, Eusebius3.27, Hilary and BasilHumility opening retained; no omitted warnings after sola fide."
+    },
+    {
+      "id": "PA242",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Basil continuation; three Chrysostom extracts, three JeromeRomans4 extracts and Romans5 opening retained; law/tutor comparison complete."
+    },
+    {
+      "id": "PA242-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "JeromeRomans5 continuation and eight Ambrose extracts retained in full, including awkward abridged from law clause."
+    },
+    {
+      "id": "PA243",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Ambrose Philippians6, AugustinePsalm85/Repentance8, BernardDavid/22, GlossaJames and QIIII Tertullian plus OrigenJoshua15 opening all compared; adversum nationes preserved."
+    },
+    {
+      "id": "PA243-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "OrigenJoshua15 continuation, Luke1, Romans4.4 twice, HilaryTrinity6, Basil13 and ChrysostomRomans5 fully compared. END-009 corrects condemnationis peccatorum mistranslated forgiveness."
+    },
+    {
+      "id": "PA244",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Chrysostom Canaanite12, Galatians3, Thessalonians1.5/hom9, Psalm50hom2, John1hom9 twice and AmbroseJacob1.6 opening fully compared, including all margins."
+    },
+    {
+      "id": "PA244-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "AmbroseJacob1.6 continuation, Sermon45, MustardSeed1, Timothy2.2 and Virgins3 fully compared; margins retained."
+    },
+    {
+      "id": "PA245",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "AmbroseJoseph8/Sermon45, AugustineManual22/23/Dogmas28/Psalm88 and Psalm130 opening fully compared, including extended hen/hawk example."
+    },
+    {
+      "id": "PA245-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Psalm130 continuation, full Simplician1Q2 faith and Esau extracts, and Meditation14 opening fully compared."
+    },
+    {
+      "id": "PA246",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Meditation14 completion, CyrilJohn1.14/3.15/5.14/7.18 and Trinity5 plus BernardCircumcision3 opening fully compared."
+    },
+    {
+      "id": "PA246-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "BernardCircumcision3 continuation, Prayer4, Magi2, EasterOctave1, SevenMercies3, Sermon62 and Song20 opening fully compared."
+    },
+    {
+      "id": "PA247",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "BernardSong20 completion, Song61 twice, FulgentiusMonimus1 twice, QV heading and OrigenRomans4.4 opening fully compared."
+    },
+    {
+      "id": "PA247-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "OrigenRomans4.4 continuation and subsequent extracts, AugustinePerfection two paragraphs and resurrection passage opening fully compared."
+    },
+    {
+      "id": "PA248",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Origen resurrection continuation, AugustineChristianLife6/13 and BernardSong24 fully compared; full concluding paragraph retained."
+    },
+    {
+      "id": "PA248-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "LocusXXIV entire nine-item outline and three scriptural testimonies fully compared."
+    },
+    {
+      "id": "PA249",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "QI heading preserves substantia rather than presence; IrenaeusV, OrigenMatthew35, Hilary and three Chrysostom extracts fully compared with margins."
+    },
+    {
+      "id": "PA249-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "ChrysostomAntioch60 and Matthew26hom83, Jerome, Ambrose bread and Initiated9 fully compared. Source sensible/intelligible paradox retained; supplied word visibly bracketed."
+    },
+    {
+      "id": "PA250",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "All AmbroseSacramentsIV4 (three extracts), VI1 and Initiated9, Augustine flesh/visible-body and ProsperSentences passages fully compared with margins."
+    },
+    {
+      "id": "PA250-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Bernard77, Gregory twice, Cyril twice, Theophylact, Lyra, Bede and CyrilEpistle10 fully compared. Unusual fide sortitum non innatum preserved and disclosed."
+    },
+    {
+      "id": "PA251",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "QII heading, TertullianCrown/annotations, Hilary twice and CyprianII3 extracts through commandments opening fully compared."
+    },
+    {
+      "id": "PA251-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Cyprian commandments continuation and remaining II3 extracts, I2 and Supper sermon fully compared."
+    },
+    {
+      "id": "PA252",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Epiphanius55, Jerome, Augustine, Gregory twice, Thomas, Remigius, Gelasius, Ephesus and ToledoIII opening fully compared. Thomas source syntax already disclosed in note."
+    },
+    {
+      "id": "PA252-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "ToledoIII completion, ToledoIV, MassCanon, Gloss and full five-paragraph Appendix compared. All relative dates retained; existing Constance citation check and limits disclosed."
+    },
+    {
+      "id": "PA253",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "QIII heading and both complete JustinApology excerpts semantically compared, including ministrations, collections and Sunday rationale."
+    },
+    {
+      "id": "PA253-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "QIV heading and four excerpts, QV heading, CyprianSupper, BasilBaptismI3 and ChrysostomCor11 opening fully compared."
+    },
+    {
+      "id": "PA254",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "ChrysostomCor11 continuation/Ephesians2 three excerpts/Matthew7, JeromeTheophilus and full ApologyJovinian abstinence passage compared."
+    },
+    {
+      "id": "PA254-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "QVI heading, IrenaeusIV34, ChrysostomCor10 three extracts/Antioch60, AmbroseVI1 and CyrilJohnIV17 fully compared. END-010 corrects flesh margin; END-011 removes imported on earth."
+    },
+    {
+      "id": "PA255",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "CyrilJohnX13 twice/XI26, QVII heading, TertullianCrown, OrigenGenesis10 and Leviticus5 opening fully compared."
+    },
+    {
+      "id": "PA255-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "OrigenLeviticus continuation, Hilary, CyprianPrayer6 twice, ChrysostomCor10/Timothy1hom5, JeromeApology/Ep29 and AmbroseMustard1 fully compared."
+    },
+    {
+      "id": "PA256",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "AmbroseRepentanceII3, blood extract, SacramentsIV6/V4 plus Job example, AugustineDogmas53 fully compared, including Greek and all margins."
+    },
+    {
+      "id": "PA256-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "All six Augustine118 extracts and CyrilJohnIII37 fully compared. Original displaced manna margin retained; no silent relocation."
+    },
+    {
+      "id": "PA257",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "Platina, ApostolicCanon, Antioch, Agde, QVIII heading and three Chrysostom extracts fully compared. Printed page-number anomaly357, not257, belongs to source image."
+    },
+    {
+      "id": "PA257-IA1",
+      "method": "Entire enlarged scan semantically compared with English, including headings and margins; defective OCR replaced by direct scan reading.",
+      "status": "complete",
+      "findings": "QIX heading, four Chrysostom extracts, two AugustineQuestions102 passages and Greek TELOS fully compared. END-012 corrects uterque from latter to both."
+    },
+    {
+      "id": "PA261",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Subject-index title, instructions and first A entries fully compared; upper loci index reused from completed A2 audit."
+    },
+    {
+      "id": "PA261-IA1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Affectus–Arca fully semantically compared; blue-obscured numerals retained as provisional under existing notes."
+    },
+    {
+      "id": "PA262",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Arcana–Christi fully semantically compared; missing Carnis infirmitas reference remains explicitly unresolved."
+    },
+    {
+      "id": "PA263-IA1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Christi–Cicero fully compared; END-013 restores regnat ubivis terrarum and printed179. Other small reference ambiguities remain disclosed."
+    },
+    {
+      "id": "PA263",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Claves–Creaturis fully compared; previous clean-duplicate PA264 reference restorations explicitly reused. No new translation correction."
+    },
+    {
+      "id": "PA264-IA1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Creaturis–Deus fully compared; END-014 restores Culpa nobis fructuosior quam innocentia. God-containing-all negative already repaired correctly."
+    },
+    {
+      "id": "PA265",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Deus–Ecclesia fully compared; END-015 dilationem/END-016 contra quos restore literal source. Deus non donat retained with existing contextual explanation."
+    },
+    {
+      "id": "PA265-IA1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Ecclesia–F fully compared; END-017 regia correction. Prior cleaner-duplicate PA266-IA1 reference restorations reused; obscured F numerals unresolved."
+    },
+    {
+      "id": "PA267",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Fidei–Homo fully compared; END-018 restores true-faith sign, END-019 restores cur. Printed227.a retained as source anomaly."
+    },
+    {
+      "id": "PA267-IA1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Homo–Impoenitentes fully compared; all compressed/repeated entries retained. Blue-obscured H/I references still disclosed as provisional."
+    },
+    {
+      "id": "PA268",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Impoenitentes–Liberum fully compared. Printed127.b for Christ fulfilling the Law retained. All contrasting free-will claims preserved; no new correction."
+    },
+    {
+      "id": "PA268-IA1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Liberum–Nabuchodonosor fully compared. END-020–023 restore omitted why, defense of ministers, and Moses face/hand entry. Printed290.b and99.a retained as source anomalies; obscured references remain explicitly uncertain."
+    },
+    {
+      "id": "PA269",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Nativitates–Peccato originali fully compared. Compressed Peccata parva magnae sunt negligentiae already disclosed. Uncertain16.a retained; no additional correction."
+    },
+    {
+      "id": "PA269-IA1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Peccator–Plato fully compared. All entries retained; obscured references remain disclosed as uncertain. No additional correction."
+    },
+    {
+      "id": "PT1",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Plato–Praedestinatio fully compared, including repeated providence/predestination claims. No additional correction."
+    },
+    {
+      "id": "PT2",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Praedestinatio–Sacrilegium fully compared. Praescientia entry has no printed locator and this absence is explicitly preserved. No additional correction."
+    },
+    {
+      "id": "PT3",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Salutis–Securus fully compared. All resurrection, saints and satisfaction entries retained. No additional correction."
+    },
+    {
+      "id": "PT4",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns Sensus–Trinitatis fully compared. END-024–025 preserve and disclose printed equites rather than silently harmonizing to horses. Printed in artibus retained. Several obscured T locators remain provisional."
+    },
+    {
+      "id": "PT5",
+      "method": "Full semantic comparison of both enlarged scan columns against English index rows and visible source references; prior cleaner-duplicate findings reused where explicitly stated.",
+      "status": "complete",
+      "findings": "Both columns V–Z and FINIS fully compared. Zechariah203.a and Zeno119.a retained. Printed110.b for life/weeping and79.b for bird/bee preserved; Ulysses62.a remains provisional. Veritate vacillante has no printed reference, explicitly preserved. END corresponds to FINIS."
+    }
+  ],
+  "corrections_file": "audit/corrections-end.json",
+  "whole_assigned_range_complete": true,
+  "cursor": "Primary assigned range complete:126 body faces plus19 canonical subject-index faces. Next delegated scope PA45–PA64-IA1 is tracked separately.",
+  "limitations": [
+    "Complete means the assigned English was semantically compared with the enlarged source scans, not that every historical citation has been externally authenticated.",
+    "Obscured index references remain explicitly provisional; the index locator concordance has not been exhaustively verified.",
+    "Original loci/question index PA259–PA261 upper reused from parent A2 audit; duplicated index faces are identified by source-sequence-index.json.",
+    "Corrections are recommendations in audit/corrections-end.json; the parent integrates them into the master."
+  ]
+}

@@ -1,0 +1,887 @@
+{
+  "date": "2026-12-14",
+  "before_sha256": "9c1215cbcae8903a69f8e2e2b24ee0d35a447c0f2fbc8864fea2f7ac0726219e",
+  "after_sha256": "73299feee796b4efaf221919ccd8d8cd6a3b111d0590ce2fe63312bd79b27d2e",
+  "records": [
+    {
+      "report": "corrections-middle.json",
+      "index": 0,
+      "id": null,
+      "source": "PA65-IA1",
+      "old_sha256": "ded879055d54189846e0060ae7ecfdf9cf9eefd8421805beea0370adb424825c",
+      "new_sha256": "1570bc22deaf0b978077bca0683b6256ded06248d7db39b6dd3171af15505de3",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 1,
+      "id": null,
+      "source": "PA65-IA1",
+      "old_sha256": "6a38fd0478371d31e5becfb993f58442880667c35f8d8a0cd182a7594a4ffa68",
+      "new_sha256": "f5e01490572ac218deb2664405ec587a7c97b5b6ce4373266f9722ddf9ac66d9",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 2,
+      "id": null,
+      "source": "PA66",
+      "old_sha256": "a7e004b424d96adb145f4ed4e9b747adc692763612fe3a4224c512ad79479268",
+      "new_sha256": "beca8f9ea9f8d7f8be99aa61d41b5e4163013f183a1bd66d374ab090e26fce88",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 3,
+      "id": null,
+      "source": "PA66",
+      "old_sha256": "a287ab3e7db780a634e0dd978243cb06af42555e86f88e2a503b387c5ace0c24",
+      "new_sha256": "084897ad31c25a9ccb4f7da536598eb8fd107e3b318b4a7308efe6feb0da51ce",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 4,
+      "id": null,
+      "source": "PA68-IA1",
+      "old_sha256": "3ea947d74d674fc971779cd6ee8243e51e5b17762eeecef2b66d26b66bd144ee",
+      "new_sha256": "159e52457873effa2f1ce207f192a8c1de3364b21c2479dde589fbc4231af24d",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 5,
+      "id": null,
+      "source": "PA74",
+      "old_sha256": "cbfd84e034db178e5325fc9191cff96b4e1f392e95fffeae49b481bca6c537c2",
+      "new_sha256": "561d0322afc27330d6ccbb6e89c6b2bed7cc24953719ed9467bd26abfeb4beb6",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 6,
+      "id": null,
+      "source": "PA75",
+      "old_sha256": "cedaf52b26014ad6ce530faf4308c44fa2e334fe94ab305c43071733906ffe8d",
+      "new_sha256": "577b0d9c0ab84d784eede959189f64a98046e14423112cd48a079ddbc400e5bb",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 7,
+      "id": null,
+      "source": "PA78-IA1",
+      "old_sha256": "13f7cbe08a0d94d580edad3e8062152a1e3f36ba702e9a613d9ebf393eea4056",
+      "new_sha256": "f89b640dcea3322262c85dd1bd782bed2e80d41221cfbf837ef8e3bad9ea6e33",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 8,
+      "id": null,
+      "source": "PA80-IA1",
+      "old_sha256": "72cc78e225dc7cf60935609d26084b739652776a25aa438971c2a3e6d3b5a4dd",
+      "new_sha256": "57d32cf13c992d74f205e3be4633d2f256897270d78e1f55879a015830143d34",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 9,
+      "id": null,
+      "source": "PA94",
+      "old_sha256": "b63692bfef6b85fc7bdaf9198f57a599e888a38a138b6618ea2345445d637cfb",
+      "new_sha256": "977234d98e525e793b171a8fe1e5fe25cf6e6afdec62be8517d0d1a201cd184c",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 10,
+      "id": null,
+      "source": "PA97-IA1",
+      "old_sha256": "d2dbe511a24adcc1322696f345d934a3c05ca8e75dc0dd6d242b2ed38a504b44",
+      "new_sha256": "11d6938be95fc5362e9b7a4df22a0443ceca9167ac393755d6b5339456dec8c1",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 11,
+      "id": null,
+      "source": "PA115",
+      "old_sha256": "0fbc0979719f7ca9242847c608e948d1a12e425b081492162f2daeebecef56ed",
+      "new_sha256": "a3d233d3e7f7203f58a7df6f404d7ed9a4f364f3bd067dd2f3b8769f786841cd",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 12,
+      "id": null,
+      "source": "PA118",
+      "old_sha256": "15cef5bbcba862bdcebe9f8e4543ac5978cc82981f7c27cd11da730f0fc50dda",
+      "new_sha256": "e5da5a53267758ebf4206a4763c53b61df86c12099934afa271ef7149b33857f",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 13,
+      "id": null,
+      "source": "PA122",
+      "old_sha256": "20fbf3c4690bcef61caa1704cdf2f28dce710dc4016f57e6d3f3b267080ca8ce",
+      "new_sha256": "57b4bb67c48bc962d688f6a7197fb39b9dfbc296e03f05325063fc66310d045e",
+      "applied": true
+    },
+    {
+      "report": "corrections-middle.json",
+      "index": 14,
+      "id": null,
+      "source": "PA122",
+      "old_sha256": "0f855afc43d88f17e69288d569600fd5d928a72e2f8f8ffb58252c727c30b892",
+      "new_sha256": "16dee265c8519232487e56fc77cfdc1afb75703574631adc3c3bbcf4a3068b12",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 0,
+      "id": null,
+      "source": "PA130, opening Deuteronomy excerpt",
+      "old_sha256": "078a5899ef8540a97805e455ea949faf880931c7b3942f858f751e3acc74cd9b",
+      "new_sha256": "37e95b71522165b016ff882543acba4576d7a497de10e92c429f5d6de66f50e0",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 1,
+      "id": null,
+      "source": "PA130-IA1, Romans5",
+      "old_sha256": "eb36a9ca7b5e8d4bd5ebe8dc7c3ec949090500aadb22bee60dca5e0d90a6c1c2",
+      "new_sha256": "ab262d7a288f17fa50d85d1ef0f11a6ed4a084ee66eadcba8ca072c401e887a6",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 2,
+      "id": null,
+      "source": "PA131, final Jerome excerpt",
+      "old_sha256": "a7d377291a28bab01ecbb00752253d0ad37c4f61100d1d2c48964219fd1e0c19",
+      "new_sha256": "0865670ca2bdbb29302165130f6b76b75a109794978008abaf0f5b6442aa8040",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 3,
+      "id": null,
+      "source": "PA131, editorial note xiv-q1-jerome",
+      "old_sha256": "1a2987e55c53304f316408e12004a7637d99e10b68d15e771ca181490a3139e3",
+      "new_sha256": "29545dbcd98c1cb835abab9142b2090a69fefe4fa59acf408e6d5f97563510ad",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 4,
+      "id": null,
+      "source": "PA133, Cyril On John Book 8",
+      "old_sha256": "a7526fb2099712f0012e3d8c97d4de3990e647929f3f9076e060aec9fbc4ef71",
+      "new_sha256": "0aaa32d3191974ae92ecfcd7135695e863c70299a648b3d58a61775b634c8649",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 5,
+      "id": null,
+      "source": "PA139, Ambrose On Jacob conclusion",
+      "old_sha256": "89dca752c3c311f014cae4e49744265b22ffaf7b2c429ca2722d8f9301520397",
+      "new_sha256": "23937b8e7b8bd845e5768d68961ee251855a0329d7d2ca1c04b0960261afe69f",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 6,
+      "id": null,
+      "source": "PA140, Ecclesiasticus 5 first quotation",
+      "old_sha256": "2c29b8e8037eda9f627273bd5fceeb502c8b57a3cea164f04a74011a02ae3c8f",
+      "new_sha256": "47b8a3bf8f040b0656af9b4f68d721a3935551bf26842ed6be4a60ddb9103419",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 7,
+      "id": null,
+      "source": "PA144, Cyprian Washing of Feet",
+      "old_sha256": "575cb3f9979afe2baebd1312009302fe9f5b6cf8b883ca59cc6f678240082008",
+      "new_sha256": "d1d67069ef1fa92bd4b9c6d2d0688071c5ecd22b91863023f7df9c21c8ffa8ba",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 8,
+      "id": null,
+      "source": "PA144-IA1, Ambrose Letter3",
+      "old_sha256": "ed56b2e01c64936488e76dde1180d7a1eda4275a9eda527b6034e123240f8be5",
+      "new_sha256": "2593b1e091b9889d522d3161103662ccdd488b71e72c84e37ae04712e83ccad2",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 9,
+      "id": null,
+      "source": "PA156-IA1, margin at Augustine On True Invocation chapter72",
+      "old_sha256": "38e5174914055954074939aa31332b0306e77f2f280c06fbae6e33c32baae8cd",
+      "new_sha256": "d7a49f673a556cb05dda1f549c88fddcbe01ce4b8bf8e50ded0bdafc1eb98085",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 10,
+      "id": null,
+      "source": "PA158, Soliloquies chapter10",
+      "old_sha256": "e8fc0bdeb2a8e34c7229f2238127e1f54bbb5323624ca24735e478324daad17f",
+      "new_sha256": "52e90480184d2271ec681b21010b53bc8abc8e1dc2069647b91bf63ed6bef463",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 11,
+      "id": null,
+      "source": "PA158, editorial note xv-q11-soliloquies10",
+      "old_sha256": "e43a068d66e29871c440e2e05e7e9a7bea4032d8def52eb394740d7011a5352e",
+      "new_sha256": "f6ce620b6bfcfac9b6e8cc3069247578e5328f359c859249fc3ed9a8cde2b844",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 12,
+      "id": null,
+      "source": "PA160, second marginal note beside Fulgentius Letter7",
+      "old_sha256": "3745415b35dd5209fa87248f2d208d33998e1b4be48a889731c98f342f92be8b",
+      "new_sha256": "070d8a83f3758d3ff35cf52022f57d7f5a398e8e25ca13d7bb88f7058da80d4c",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 13,
+      "id": null,
+      "source": "PA160, editorial note xv-q12-fulgentius7",
+      "old_sha256": "16cc7d325ad68a53e9f40bd75f429a9fe0e4e59c8fff8681d3a0171ed7bf697e",
+      "new_sha256": "6058ec7ea7e2d1b9b555dca3fe8580785408a4f5d8f4bc0378e90ccb3a5c4280",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 14,
+      "id": null,
+      "source": "PA175-IA1, Epiphanius rule of faith",
+      "old_sha256": "238b57e8ff9ad8bf9f13570e73462f9d1a547137eec5b4301bf05165880276d3",
+      "new_sha256": "c08161c41b3bc2277805b36e82e4d41791cf84ea189d0196dcea0d50797319ca",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 15,
+      "id": null,
+      "source": "PA173, question heading",
+      "old_sha256": "868696046df8adf7bcb3516ce3e780e403ab39c2f1d6b0b8beda163517b85554",
+      "new_sha256": "cf8e9b7790609e5f11b7752edc70adac39f62898f5e1ea4fa5ca187c5b6e2d9a",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 16,
+      "id": null,
+      "source": "PA174-IA1, question heading",
+      "old_sha256": "e17c768f887e2195d5773cc3096120e3ae707eef6176d03d1773f637d2b7d7dc",
+      "new_sha256": "005be4f7437178208d6b9582623473d65b57060858696a8ca36c9c0f7b37bb77",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 17,
+      "id": null,
+      "source": "PA176-IA1, question heading",
+      "old_sha256": "45d35d335ea4f77fe87e14365fca687447f61f04fd49fb32b9d367950e5e7eff",
+      "new_sha256": "621075689521c6b7d4a9899b94d6fbe9663dbb1b348a3aea58eb335ba1c25241",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 18,
+      "id": null,
+      "source": "PA184, Jeremiah 15:10",
+      "old_sha256": "f99fea500d725b0b28c942940733a8a309df2a22db1f075effa0f21925873788",
+      "new_sha256": "c2cc5966554fda4b41bbea13c110a31f9052b953f4043ccdd7d134908e1a23a1",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 19,
+      "id": null,
+      "source": "PA184, Jeremiah 7",
+      "old_sha256": "dc28a38f3ad44af6279c9784023c44d8d106137fca620de3d9059f3c4f840ecf",
+      "new_sha256": "b396eecbe461007cea1675f3f4f777e51ebb6c6087bde942a12169c08b1c6c09",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 0,
+      "id": "END-001",
+      "source": "PA217",
+      "old_sha256": "fa272cbf5d53212f92cae0ab41c6cb5c2da179155175eb424638032ddd8096e4",
+      "new_sha256": "5865724a2a761058093e84b5cd888e4905727cda93e987c654aa4e179a03c2fb",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 1,
+      "id": "END-002",
+      "source": "PA218",
+      "old_sha256": "2c0b395baff8bfacb6b1ac12bc7cde9fbd800431b8131ff771757cfd621ba22a",
+      "new_sha256": "d0ecbf9bc874307328ce48575d1c237961b98015c25e168c47c781d1c89f276b",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 2,
+      "id": "END-003",
+      "source": "PA224",
+      "old_sha256": "516f4acf8d309d9169c54cd41a3ebe888bc9c934294519fe18a5d4cb05928e54",
+      "new_sha256": "e4d03ebd9e01928cddb0db363f7dbb56a29cb24d460df245675cf2cd148122d7",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 3,
+      "id": "END-004",
+      "source": "PA224",
+      "old_sha256": "1b2bba5a20084fa0e2887f38d71faf9636845af343b7c4c6872cd69071f30fb1",
+      "new_sha256": "3afb89d867aeaeca53da666983c2ab2b2f067249ff73b79aaceeb67f947adb6e",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 4,
+      "id": "END-005",
+      "source": "PA230",
+      "old_sha256": "bfce6f7eeb77aafd1ff00b6293a4548e3d04daf35aa3a9233da7a6b9cc7948b6",
+      "new_sha256": "0ffa8b9753c14606664b49841dc107dc353e2afea74ec54d1da4b2ef854798da",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 5,
+      "id": "END-006",
+      "source": "PA230",
+      "old_sha256": "08dbb07636bb258bef7f2b27bd13dd3172ae3aa15d5bb6fb05b109cb99c68a43",
+      "new_sha256": "ad252714243f2034721144a9078570c146ce981bdaa538ea15e6446bc8cd1613",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 6,
+      "id": "END-007",
+      "source": "PA231-IA1",
+      "old_sha256": "4c4518c78a004cd60bcddf8ef8997a7800bb037351327de2c1dc82ad8591e6ec",
+      "new_sha256": "a8f2be83a9e9cbb043bbe931dade52b51c8e31ded14b3f2bf6025f73e805abef",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 7,
+      "id": "END-008",
+      "source": "PA231-IA1",
+      "old_sha256": "7ffde785593ed99efb9d8ea2ad23544a62fb0aabc3ca32163e5f6f25a11aa585",
+      "new_sha256": "e18bf562c10e582482ecd18249b53738a52a5bd25019f2f39c1efef5c6278b7e",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 8,
+      "id": "END-009",
+      "source": "PA243-IA1",
+      "old_sha256": "164c46c808f93bfb57025820361a7d7020eb826b89c79f9e66b8500af16fe882",
+      "new_sha256": "94c9e966f84df475a73eccb6d5f66fa64ea443dc0d1841d9ef62d90fca2bfc2a",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 9,
+      "id": "END-010",
+      "source": "PA254-IA1",
+      "old_sha256": "68909bbd2a613c07b159a81439f612e8f5641ed294304cd0f0edd15882da767a",
+      "new_sha256": "41b520ab8cce15e0399a391813dc8a12e694468d5cbbb115616b07144a78628f",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 10,
+      "id": "END-011",
+      "source": "PA254-IA1",
+      "old_sha256": "35941ded4054555a30b1c2dd2acb37c9c8276463110f3cbe76328a3c36437359",
+      "new_sha256": "74951e15bcc40722253f069b67ded2c5bd03fd81a817fbe602caea629986373b",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 11,
+      "id": "END-012",
+      "source": "PA257-IA1",
+      "old_sha256": "6b64149b64e19cd3cbd5e3796b25361a1f9dc8ea98d08ad49a999be40939213a",
+      "new_sha256": "f79576092c80158dc9f4aed4d33451eb3d734493422f727fd8a17f7284cfed5e",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 12,
+      "id": "END-013",
+      "source": "PA263-IA1",
+      "old_sha256": "a14abadf0e4d9695e1e15052996a0ae56888c32288b821ce0a2573543966f82f",
+      "new_sha256": "b4cbf0199940861f9adc710826638b67bbbc34541d3dfcad1ffd41498edefded",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 13,
+      "id": "END-014",
+      "source": "PA264-IA1",
+      "old_sha256": "8321ca212fa27f689a72b45403b0281de9cd5e7a6a05e4ecd578ec267381bc8f",
+      "new_sha256": "9e8f8e8d776cc164b059d8c5eb562b64b972693a044d1348836bf0fd958f0f7f",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 14,
+      "id": "END-015",
+      "source": "PA265",
+      "old_sha256": "b97890255caf6714d2507ba9ef1754203966c971823ca1a10c0bd786303ef5a6",
+      "new_sha256": "ba03f5c5d15a58c39cea37bcc5f6b5b7b8aee1365fbc0c6f6749503b10ae2ace",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 15,
+      "id": "END-016",
+      "source": "PA265",
+      "old_sha256": "8040ac8b01b4838551e532e16bc6156410abccb540bcc67c09beee0f5ae6fb64",
+      "new_sha256": "e0604cbfeed7c78dffb31dc55b454c467031edcd2e7365b7d22180b7eb01327b",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 16,
+      "id": "END-017",
+      "source": "PA265-IA1",
+      "old_sha256": "cb8cc2b295a87e1ee2e91b0d45f709c9f6714f81f29f4274860c44bb778ec178",
+      "new_sha256": "4e4f8e02a94fee83039b4f42e80c7cf1f538934b44d87fe8a2f45e9a8764a0d3",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 17,
+      "id": "END-018",
+      "source": "PA267",
+      "old_sha256": "9dcad9ff6c18a6618223628a2906ade2c208f284a0afa718afc290a69ccb52f0",
+      "new_sha256": "a20792df8fe387703646fd1527c1d7a04422fc723b553431d1c1a5353c4e2d36",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 18,
+      "id": "END-019",
+      "source": "PA267",
+      "old_sha256": "2701dd8ee24f97e51cb1215abcd3b59b363bdf3c3b87bb2b1f143e1ef171f2ec",
+      "new_sha256": "fad07ddc872bcbf069d45a3fc7dbc7d97cfce68f10eadf78eefaa49950d87bd8",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 19,
+      "id": "END-020",
+      "source": "PA268-IA1",
+      "old_sha256": "f4c28ab8fb10ad3a17eac00132c0f2476bafbac98e77a5cdbefce74785135eb4",
+      "new_sha256": "9e538244c93b6c3f9ee6ff5af35c210b3b1a9dbf62f536ea37fcf2cd4267c873",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 20,
+      "id": "END-021",
+      "source": "PA268-IA1",
+      "old_sha256": "b18d5bee8923c9e9a9ea13742558b334e0808c7f57fc77ff736726291142ccfb",
+      "new_sha256": "ff74f897741244893913b06ecd5d96958c7249edb9cdae8978342ca636c21394",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 21,
+      "id": "END-022",
+      "source": "PA268-IA1",
+      "old_sha256": "938a1335c082dfa83cc3a303270f2c88feb3169dfa5a28684d1f47ff68d911c1",
+      "new_sha256": "557358947edd9e8f091c4b176d98c39115f2401df4987e437f952dade0b35e17",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 22,
+      "id": "END-023",
+      "source": "PA268-IA1",
+      "old_sha256": "0e89be5438e0c49287532cf1403e276dd049211f1b20f4b1f24e988639ad2c77",
+      "new_sha256": "5d9762904e8e30d11773c52ea73e13ccf66f8356f03eda0c89259fe3a490fb42",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 20,
+      "id": null,
+      "source": "PA189, Chrysostom on John, marginal summary",
+      "old_sha256": "8ed145162ddffd4eb1887ab01a6e0b67982441e081053fac040fa2f00328b48b",
+      "new_sha256": "721fc04e2b67d7fd3f2234dbef9ad9895330eb205cfd41aa57dfa0788eab3a10",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 21,
+      "id": null,
+      "source": "PA189-IA1, Cyril Book 2 Chapter 47",
+      "old_sha256": "54ee3c73517f8698001dd5d7cb14e4569910188d657ea8e592f3bc53de60447c",
+      "new_sha256": "e9f6f38c70c5e2577475acdf0fd8ba718d6ae3274ed1488ab2faea7dcfb9f653",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 22,
+      "id": null,
+      "source": "PA191-IA1, Augustine On the Twelve Degrees, second extract",
+      "old_sha256": "fc0b5060f29f727cff567c673b57227e0c54bc18edc7b8e3ee63e21bb0f73fa2",
+      "new_sha256": "dfc5c9411ea86e5f4dc712ab13247b47d31257ddcd3e415dc09a2d755a3c89fb",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 23,
+      "id": null,
+      "source": "PA193-IA1, Bernard Sermon 29",
+      "old_sha256": "442b3a56edf8e2d8ae606f9b6e81c8981580cde67084e29e41506c9dae8b72a3",
+      "new_sha256": "202199494808c33580d571a6ef90e24ab167161c456a24c0e97cf5c22060530e",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 24,
+      "id": null,
+      "source": "PA193-IA1, note xviii-q5-bernard29",
+      "old_sha256": "7c2f06d52c7dedf4fbc3af66436245005ea1517acbc780fc496c09e7caa1d6a6",
+      "new_sha256": "9cbe69072f69d5b94b4e79e8c2d6fa85d8e77ca83b7ee569d837cfc941c240a4",
+      "applied": true
+    },
+    {
+      "report": "corrections-later.json",
+      "index": 25,
+      "id": null,
+      "source": "PA194, note xviii-q5-gregoryd",
+      "old_sha256": "b739bc9d4372f7a0942bd0ec86a99eb1589107c3cc17d68feebd172c1fe84c30",
+      "new_sha256": "eb82f45fec64fb6411e8b733bfbf2f0c6f810c009a71c131a779048bbdc649f3",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 23,
+      "id": "END-024",
+      "source": "PT4",
+      "old_sha256": "b7a3afdebc112253188e50be04cc38588164ee181a69702d1e1b08900d2aaf34",
+      "new_sha256": "3f8d7bf60fe6dfc12ce9629c0276a5a4ccd2c71c733370f8fb4706f1b415d2f3",
+      "applied": true
+    },
+    {
+      "report": "corrections-end.json",
+      "index": 24,
+      "id": "END-025",
+      "source": "PT4",
+      "old_sha256": "2e36f0819ba8abf49b2f2fe05a0c13a077571a4f6c0335f3421b43b5d858163b",
+      "new_sha256": "00b0323f275d2e4ac78662ee58c2316d7107b685a941f9d2727d69f1d63787f4",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-tail.json",
+      "index": 0,
+      "id": "EARLYTAIL-001",
+      "source": "PA47-IA1",
+      "old_sha256": "b05bc5c3dabf5b71baab685cb3d9ef257b2a7ac1d29c16585614f6966549e358",
+      "new_sha256": "0622180d92b2603d6b2e484bebdd7dee626b1fb0e2c6398c7e04dbb407598089",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 0,
+      "id": null,
+      "source": "PA38-IA1",
+      "old_sha256": "0109859d7ff589f12e1f675c976521a21b9c39025b467feba25e34772b591891",
+      "new_sha256": "b5b0ba8dd646aaf3a8386840b16b11483a00f3bcde275a7c723e46d2c9516b3e",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 1,
+      "id": null,
+      "source": "PA38-IA1",
+      "old_sha256": "2e40245651a0711e63c64ed27cce53dd62fb8ec320eae122f2b3e5ba4ca819e0",
+      "new_sha256": "ab9f49de8bd765f3aaee5d193d8a36933d06f45ed5aed8c51b794cbc24173d77",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 2,
+      "id": null,
+      "source": "PA44",
+      "old_sha256": "bea14e70cd6afd64143313cc2e63e8f18905d49e84875fb2016e10398d963243",
+      "new_sha256": "fa5ba1d738f8c112812c14a532495be9ae883cfeaeebb5e48a457c21b8790284",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 3,
+      "id": null,
+      "source": "PA44",
+      "old_sha256": "d91b6dc8f7bd4a67e2620bd6b612210ada95595290a3fe25ae3614624554605a",
+      "new_sha256": "72c86a579035f19160c614d7dd2c1e549a52666c4a84eeb811decfa0c1062bc1",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 4,
+      "id": null,
+      "source": "PA44-IA1",
+      "old_sha256": "50d9475409699c398131cf8bbf61dea43c9e1424e92c68c998ff53473882aec9",
+      "new_sha256": "987ce703021af9a71c439c1a376cd3b3a66f5a07224c81d730b1c8ef44e02e13",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 5,
+      "id": null,
+      "source": "PA44-IA1",
+      "old_sha256": "da3405925bada3b0820258f8deecb002701409bd477f0fc495e18f38154a01cc",
+      "new_sha256": "be97b45384cbfc3b25be65417e2644590d750fed3b28dab735746865e745585f",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-tail.json",
+      "index": 1,
+      "id": "EARLYTAIL-002",
+      "source": "PA56",
+      "old_sha256": "ce678a3dc94767b2e052cf204bfb73acbc3ed588460877d28b2c0f5f1196c0a2",
+      "new_sha256": "21a700341d0f32c70257239110f4d7da7a7d03a61589cbebfce1d035ff77c80d",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 6,
+      "source": "PA31",
+      "old_sha256": "c3253776ec656fbf7d8a51c9cf53d572f49a78bb97439d3cb48b92d8cc0c225b",
+      "new_sha256": "8ea86f8145d98235b9173c3da6db56d5948e9475e385c61137f50878546ce566",
+      "applied": true
+    },
+    {
+      "report": "corrections-early-middle.json",
+      "index": 7,
+      "source": "PA31",
+      "old_sha256": "2f14413e731809a991b54d772bb4898ca29b3a71ca483e02aff501f610614609",
+      "new_sha256": "b93f22f93ef57a423e46229eb490f3fd661c72c1c5fa6e25ec41e612b78bfd13",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 0,
+      "id": "RELEASE-NOTE-001",
+      "source": "ii-q2-ancoratus",
+      "old_sha256": "e4e3989e40cdc277c0f9480fa2859fda841e238fb1f3fc24550e78bede40ac6d",
+      "new_sha256": "67f83186d691c86aee8261be17cd1944b44b154f3311d7af18147bb033edbe3a",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 1,
+      "id": "RELEASE-NOTE-002",
+      "source": "ii-q2-gregory-theology",
+      "old_sha256": "a0cd1eae53a427a14adcbc1cfcce11068fcf054d87131b37abca3ba74ddb6b10",
+      "new_sha256": "f3e5c608a3b6742488af246b6b4bb39aba0bc9ec1a12ab9068b7345a28dd501e",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 2,
+      "id": "RELEASE-NOTE-003",
+      "source": "iii-q3-letter10",
+      "old_sha256": "c0193d1bf73e57f4a8b93492e822d3fc9076d2f293426d35fd8bcf796a28b347",
+      "new_sha256": "a9c07acbac7644b1262ead0ed7052aca8f17507276500d304727e64fa61c3140",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 3,
+      "id": "RELEASE-NOTE-004",
+      "source": "vi-q3-basil-gap",
+      "old_sha256": "2e3b5da124842cb600f72257517eab6dab62c068914fa68d6d00c1f926668c67",
+      "new_sha256": "96f12ad5bf9ff236a5158c67c256d833bbe2051271736f0682f43f741a4a9265",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 4,
+      "id": "RELEASE-NOTE-005",
+      "source": "vii-q5-anselm",
+      "old_sha256": "713e655faf460e6e9d6c1e3ee6a189391d62b450914d3111fea12cb9313b980d",
+      "new_sha256": "322fd3ca2a7253c36526d4136f0a767568cf18da591293571b092034e8235f44",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 5,
+      "id": "RELEASE-NOTE-006",
+      "source": "ix-q2-luther-circumcision",
+      "old_sha256": "7ab0d982085a214956f63240b64f840d3ff25df9fd9d654ba587fa078854935e",
+      "new_sha256": "f5407dd6595ab13bd8007bc6e607d0c2f00f13bcb5b9ae6d2e667310cee36bb8",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 6,
+      "id": "RELEASE-NOTE-007",
+      "source": "ix-q4-bernard48",
+      "old_sha256": "e8a73a36a0e92a5c2c856d819a6a5100f4c0e201b59a2cd20e15366b1d6384a0",
+      "new_sha256": "783be5e6cd96e4fe0177ba5e88301b22e4662c1b4699f9d234c09a069bd5a6bc",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 7,
+      "id": "RELEASE-NOTE-008",
+      "source": "x-q1-lactantius6",
+      "old_sha256": "a09c9510d6f0ba6deff60261ec98e6d65093a8ad6af4c3b7f7c07c9f43bf6cac",
+      "new_sha256": "f829a3519c212ccf444e81571881e23586bf17e9c4276354a5c19452f5fb2d9f",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 8,
+      "id": "RELEASE-NOTE-009",
+      "source": "xii-q4-justin58",
+      "old_sha256": "54a5902bfd6c40c53cbbcf70f66b4dcee7ccb5b11460ca9d3d18773051330bac",
+      "new_sha256": "11261f6d5d779ea4a89a4ccbc1d0db9a304f1704b1feb4a4a691d6a1286f6817",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 9,
+      "id": "RELEASE-NOTE-010",
+      "source": "xi-proverbs19",
+      "old_sha256": "ec213286c3882f3c1c448bc33137825360830ae908722f236194338bf885b715",
+      "new_sha256": "7dd93f6cae5bedac2a1adb117f2ea27171fdd1c3415e4b41b745d5f6b13d5378",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 10,
+      "id": "RELEASE-NOTE-011",
+      "source": "xiv-q6-ambrose-letter71",
+      "old_sha256": "5c4f87aeeea86b3a04faac75d510dcb891a103cb67d48c1c9cee26f45802e304",
+      "new_sha256": "60bc32aab7fd3cad795678aa28656700d3b06cb9e52781918bfdb80c1e5eff92",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 11,
+      "id": "RELEASE-NOTE-012",
+      "source": "xvi-q1-hilary1",
+      "old_sha256": "c959c3b51e811dad368332c52abf98987dfd5a1b1c01ebe9fe2b01fec811dc04",
+      "new_sha256": "b4d65467a6fa977225d1abc8a93b2e98570c026d03245a8811a5212e44eac16a",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 12,
+      "id": "RELEASE-NOTE-013",
+      "source": "xxiv-end",
+      "old_sha256": "e60a626aad0be5acde61c657d6902058837ebd2f5e2536ab94575cd44f6dfb33",
+      "new_sha256": "ce463d6557159a0ebae2b269444f57a1c7f34e27e5100639251093571ac2dcb5",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 13,
+      "id": "RELEASE-NOTE-014",
+      "source": "subject-index-start",
+      "old_sha256": "207838346a4486afaf6436f1c9d5e2094c6bf176272a359d092c2d4dd03433bf",
+      "new_sha256": "dde7563e9f0b3de9e01e8e4111f0615d08e05abf42047614c5c9d70b711bd21d",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 14,
+      "id": "RELEASE-NOTE-015",
+      "source": "subject-index-pa264-ia1",
+      "old_sha256": "1e7ced935446fd9054b8c633ce9166e7344e6bacfd6881a200a4f6587f4338f6",
+      "new_sha256": "ef3840e6546747d607caa0c32bd20c54102da315e67c74cc9009f704cc1fd3e3",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 15,
+      "id": "RELEASE-NOTE-016",
+      "source": "subject-index-pa265-ia1",
+      "old_sha256": "5424518c692584525ef054644e4ee8ebac6d79a3384324746416624062dcbce9",
+      "new_sha256": "2a3519dc158c64cd15c0e362d668264d2e60fbd531a164e122c12df8eac8ce17",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 16,
+      "id": "RELEASE-NOTE-017",
+      "source": "subject-index-pa268",
+      "old_sha256": "3c0044c5730023b76be55064810e74f8e63cfd923b0fed1dcd5a25ad84b06fc5",
+      "new_sha256": "132760824cd682caada095884656f7a6f3486c720e1488f99c233d20048a01ce",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 17,
+      "id": "RELEASE-NOTE-018",
+      "source": "subject-index-pa269",
+      "old_sha256": "876fadd728a22fd53432592596da1a0997f9d00ebb95751a27d19f7ed5a6f60d",
+      "new_sha256": "df73ab54193fd7f8ace23ab480765a2b385445fcd4c9eab30b67d08f11a50678",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 18,
+      "id": "RELEASE-NOTE-019",
+      "source": "subject-index-pa269-ia1",
+      "old_sha256": "f98f034c047fd1f790dcb9397ab1fb24aafe6bd15eda7b937607de87a66bfd7e",
+      "new_sha256": "e796cea893efd6acd01302fd43a8a82d4d96d2d6c1ecbcb1514f514ee28b1bea",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 19,
+      "id": "RELEASE-NOTE-020",
+      "source": "subject-index-pt1",
+      "old_sha256": "be4ebe30c1383f3c4d6a8fbc6d9eb94ea8328dc5859ea34af062dce3d41107f9",
+      "new_sha256": "b830629f4586f248c8216a467597db37124691bc13fce18c4f58a048bb9c855a",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 20,
+      "id": "RELEASE-NOTE-021",
+      "source": "subject-index-pt3",
+      "old_sha256": "1c4af9d96d4f093ee2d23fc95a1bd720e2c8677b1a198003365e88ad81282d19",
+      "new_sha256": "6fed7c18760bf9ad5247106148cdc3ae55109f2d095bd0f80801133bd83aa7ba",
+      "applied": true
+    },
+    {
+      "report": "corrections-release-notes.json",
+      "index": 21,
+      "id": "RELEASE-NOTE-022",
+      "source": "subject-index-pt5",
+      "old_sha256": "192d5bb2257a16510e4460572035feb3b25b529aca04cf3e360d969b0d69b606",
+      "new_sha256": "cb90969a387115236bc9ff255f63165f80bac6941579a675812f2aa08f3787f3",
+      "applied": true
+    }
+  ]
+}

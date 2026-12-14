@@ -1,0 +1,650 @@
+{
+  "assigned_range": "PA130\u2013PA194-IA1",
+  "date": "2026-12-14",
+  "complete": true,
+  "method": "Line comparison of raw OCR and English; enlarged images visually read where OCR defective. Only individually listed pages are certified newly reviewed.",
+  "reviewed_pages": [
+    {
+      "page": "PA130",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA130-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA131",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA131-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA132",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA132-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA133",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA133-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA134",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA134-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA135",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA135-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA136",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA136-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA137",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA137-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA138",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA138-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA139",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA139-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA140",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA140-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA141",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA141-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA142",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA142-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA143",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA143-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA144",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA144-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA145",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA145-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA146",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA146-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA147",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA147-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA148",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA148-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA149",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA149-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA150",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA150-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA151",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA151-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA152",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA152-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA153",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA153-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA154",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA154-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA155",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA155-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA156",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA156-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA157",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA157-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA158",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA158-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA159",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA159-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA160",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA160-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA161",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA161-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA162",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA162-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA163",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA163-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA164",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA164-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA165",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA165-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA168-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA169",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA169-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA170",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA170-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA171",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA171-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA172",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA172-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA173",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA173-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA174",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA174-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA175",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA175-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA176",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA176-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA177",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA177-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA178",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA178-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA179",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA179-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA180",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA180-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA181",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA181-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA182",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA182-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA183",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA183-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA184",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA184-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA185",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA185-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA186",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA186-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA187",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA187-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA188",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA188-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA189",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA189-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA190",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA190-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA191",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA191-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA192",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA192-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA193",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA193-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA194",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    },
+    {
+      "page": "PA194-IA1",
+      "comparison": "OCR and full enlarged scan against English",
+      "status": "reviewed; see proposed corrections"
+    }
+  ],
+  "reused_prior_audits": [
+    {
+      "record": "audit/locus-xvi-q4-reconciliation.json",
+      "date": "2026-12-14",
+      "pages": [
+        "PA166",
+        "PA166-IA1",
+        "PA167",
+        "PA167-IA1",
+        "PA168"
+      ],
+      "scope": "Complete pages within Locus XVI Question IIII. Prior enlarged-image second visual comparison explicitly reused; not claimed as newly reread. Boundary pages PA165-IA1 and PA168-IA1 independently reread in full in this pass."
+    }
+  ],
+  "remaining_start": null,
+  "manuscript_at_start_sha256": "82581643d7a4ecedffbe7f47151bf70ec2e0287256a3544f77978a99eb634ace",
+  "completion_scope": "All PA130\u2013PA194-IA1 source pages semantically compared with English; five pages explicitly reuse the named prior audit; correction integration remains parent responsibility."
+}

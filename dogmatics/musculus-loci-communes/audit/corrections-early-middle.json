@@ -1,0 +1,50 @@
+[
+  {
+    "source": "PA38-IA1",
+    "old": "For we worship Emmanuel as God the Word.",
+    "new": "For we worship Emmanuel as true God.",
+    "reason": "The enlarged scan clearly reads Adoramus enim ut Deum verum Emanuelem; verum (true), not verbum (Word). Compare adjacent ipsum verbum on the next line. Crop /tmp/pa38v-verum.png."
+  },
+  {
+    "source": "PA38-IA1",
+    "old": "by the secret and inseparable concurrence of deity and humanity into unity.",
+    "new": "by the secret and ineffable concurrence of deity and humanity into unity.",
+    "reason": "The enlarged scan clearly reads arcano & inenarrabili divinitatis & humanitatis ad unitatem concursu. Inenarrabili is ineffable, not inseparable. Crop /tmp/pa38v-unity.png."
+  },
+  {
+    "source": "PA44",
+    "old": "And thus from both and in both Christ would be one, so that the fullness of deity would not consume the man assumed, but advance him,",
+    "new": "And thus, from both and in both, he would now be Christ, so that the fullness of deity would not consume the man assumed, but advance him,",
+    "reason": "Enlarged scan prints nunc Christus esset, not unus Christus esset as in external Fulgentius. Preserve the historical source wording now rather than silently substituting one. Crop /tmp/pa44-unus.png."
+  },
+  {
+    "source": "PA44",
+    "old": "[^iii-q5-fulgentius-thrasamund]: PA43-IA1–PA44. Located in [Fulgentius, To Thrasamund1.15](https://la.wikisource.org/wiki/Libri_ad_Trasimundum). The entire printed selection is retained, including *proveheret*, “advance,” rather than a substituted “protect.” The fuller source’s continuation after “deity” is not printed by Musculus and has not been imported. Minor word-order and inflection differences remain; this identifies the passage, not the exact 1563 intermediary.",
+    "new": "[^iii-q5-fulgentius-thrasamund]: PA43-IA1–PA44. Located in [Fulgentius, To Thrasamund1.15](https://la.wikisource.org/wiki/Libri_ad_Trasimundum). The entire printed selection is retained, including *proveheret*, “advance,” rather than a substituted “protect.” The fuller source’s continuation after “deity” is not printed by Musculus and has not been imported. Minor word-order and inflection differences remain; this identifies the passage, not the exact 1563 intermediary. The enlarged 1563 scan also prints *nunc Christus esset*, rendered “he would now be Christ”; the cited Fulgentius parallel reads *unus Christus esset*, “Christ would be one.” That variant is disclosed rather than silently substituted.",
+    "reason": "Disclose consequential nunc/unus variant verified against enlarged scan and the existing linked primary Latin text, Fulgentius ToThrasamundI.15 (https://la.wikisource.org/wiki/Libri_ad_Trasimundum)."
+  },
+  {
+    "source": "PA44-IA1",
+    "old": "Therefore we do not adore the flesh as bare flesh, but as united to the deity, into one hypostasis of God the Word, the two natures being introduced.",
+    "new": "Therefore we do not adore the flesh as bare flesh, but as [united] to the deity, into one hypostasis of God the Word, the two natures being introduced.",
+    "reason": "The enlarged scan prints ut unitatem, deitati, not ut unitam deitati. The sensible participial interpretation is a conjectural correction and should be visibly marked; note supplies exact printed reading. Crop /tmp/pa44v-unitatem.png."
+  },
+  {
+    "source": "PA44-IA1",
+    "old": "[^iii-q6-damascene]: PA44–PA44-IA1. Located in [John of Damascus, Orthodox Faith3.8](https://www.newadvent.org/fathers/33043.htm), with a close Latin parallel in Lombard, Sentences3, distinction9, linked above. The printed “which hypostasis was begotten” is also present in Lombard’s Latin, whereas the English Damascene parallel explains the hypostasis as having become the flesh’s hypostasis; the former is retained, not silently replaced. Musculus’s *inductis* differs from Lombard’s *reductis*, and his *carnis* from *carni*; the latter is understood as the deity’s union to flesh, with this grammatical difficulty disclosed. The coal/fire comparison in the fuller parallel is not printed here and is not imported.",
+    "new": "[^iii-q6-damascene]: PA44–PA44-IA1. Located in [John of Damascus, Orthodox Faith3.8](https://www.newadvent.org/fathers/33043.htm), with a close Latin parallel in Lombard, Sentences3, distinction9, linked above. The printed “which hypostasis was begotten” is also present in Lombard’s Latin, whereas the English Damascene parallel explains the hypostasis as having become the flesh’s hypostasis; the former is retained, not silently replaced. Musculus’s *inductis* differs from Lombard’s *reductis*, and his *carnis* from *carni*; the latter is understood as the deity’s union to flesh, with this grammatical difficulty disclosed. The coal/fire comparison in the fuller parallel is not printed here and is not imported. The scan further prints *ut unitatem, deitati*, an irregular construction, where the translation supplies “[united]” on the apparent sense of *unitam deitati*. This conjectural grammatical repair is marked explicitly; the printed reading has not been mistaken for *unitam*.",
+    "reason": "Disclose formerly silent conjectural repair unitatem to unitam; enlarged scan confirms unitatem."
+  },
+  {
+    "source": "PA31",
+    "old": "Now, showing the power of this nobility to be bestowed upon men, here, because we are partakers of the divine nature, we are filled with the Holy Spirit and acquire an intimacy of mind with God.",
+    "new": "Now, the excellence of what nobility shall we show to men as comparable to this: that we are partakers of the divine nature, are filled with the Holy Spirit, and acquire an intimacy of mind with God?",
+    "reason": "Direct enlarged scan and crop /tmp/pa31-cyril.png read Iam cuius nobilitatis virtutem hominibus ostendemus conferendam, huic quod participes sumus divinae naturae, sancto spiritu pleni sumus, mentalem cum Deo familiaritatem acquirimus. Parse as rhetorical question: cuius nobilitatis interrogative genitive, virtutem object of finite future ostendemus, conferendam ... huic comparison (conferre), quod apposition to huic. This supplies no Latin content and removes the broken participial English; provisional punctuation/interpretation disclosed in note."
+  },
+  {
+    "source": "PA31",
+    "old": "[^iii-q2-cyril6]: PA31. The margin reads *Iustus*, rendered “the righteous one.” The compressed transition *Iam cuius nobilitatis virtutem … huic quod* remains syntactically difficult; the translation preserves its sequence rather than supplying a reconstructed sentence. External Latin intermediary collation remains open.",
+    "new": "[^iii-q2-cyril6]: PA31. The margin reads *Iustus*, rendered “the righteous one.” The enlarged scan reads *Iam cuius nobilitatis virtutem hominibus ostendemus conferendam, huic quod participes sumus divinae naturae, sancto spiritu pleni sumus, mentalem cum Deo familiaritatem acquirimus*. The translation provisionally punctuates this as a rhetorical question: *cuius nobilitatis*, “of what nobility”; *ostendemus*, “shall we show”; *conferendam … huic*, “comparable to this”; and *quod* introducing what “this” consists in. This takes *conferre* in its comparative sense instead of “bestow,” and *huic* as a dative, not “here.” No missing Latin words are supplied. The historical punctuation is compressed, and direct Greek/Latin intermediary collation remains open; this intelligible grammatical rendering is not asserted as a settled reconstruction.",
+    "reason": "Explain exact source text and provisional rhetorical/comparative parse transparently, replacing obsolete note that claimed the previous broken sentence preserved the Latin syntax."
+  }
+]
