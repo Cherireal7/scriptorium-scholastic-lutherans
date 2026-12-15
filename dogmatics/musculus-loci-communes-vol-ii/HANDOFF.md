@@ -2,17 +2,19 @@
 
 ## Current state — 15 December 2026
 
-**Complete preliminary matter and Loci I–VI integrated and source-compared. The volume remains incomplete.** No finished Volume II PDF or DOCX exists.
+**Complete preliminary matter and Loci I–XIX integrated and source-compared. The volume remains incomplete.** No finished Volume II PDF or DOCX exists.
 
 The user authorized this volume on 15 December with “lets get on it,” superseding the earlier stop after the completed Melanchthon work for this volume only. Do not reopen Volume I, Andreae, Melanchthon's completed works, Selnecker, or Flacius.
 
-Canonical translation: **`review/musculus-loci-vol-ii-1563.md`**. The machine-readable ledger is `progress.json`. Local `work/` files are ignored staging fragments; the original eight fragments and Loci III–VI are integrated, while later completed chapters remain staged. Their hashes are recorded in `audit/assembly.json`. Continue the canonical master; do not overwrite newer work from those fragments. A new finish-all run is active: agents own Loci III–VIII, IX–XV and XVI–XX; the parent owns XXVIII–XXIX and both indexes. Loci XXI–XXVII will be assigned next. See progress.json; do not duplicate active work.
+Canonical translation: **`review/musculus-loci-vol-ii-1563.md`**. The machine-readable ledger is `progress.json`. Local `work/` files are ignored staging fragments. Preliminary matter and I–XIX are now integrated; assembly hashes are in `audit/assembly*.json`. Never overwrite the canonical text from an older stage. The user has authorized finishing the entire Volume II; continue across checkpoints without seeking further permission.
 
-## Exact continuation
+## Exact continuation and active assignments
 
-The canonical master now includes complete preliminaries and Loci I–VI, ending PA47-IA1, *Deus malis non tentatur.* **Next contiguous locus: VII, PA48**, actively assigned to the translation agent; do not duplicate it. Audited later chapters IX–XI, XVI–XVIII, XXVIII–XXIX are staged locally. Other assigned chapters and both original indexes continue in parallel.
+The contiguous master ends with XIX, PA112, *addit potius peccatum quam minuat*. **Next: XX, Riches and Avarice, PA112-IA1**. Three agents are actively working on nonoverlapping ranges: XX; XXI–XXIII; XXIV–XXVII. The XX agent will then complete the whole-volume physical sequence audit. Do not duplicate those assignments.
 
-A missing physical folio50 verso in the primary scan has been recovered from the same-edition Regensburg copy: `sources-original/alternate-bsb11059676/00110.jpg`. Primary PA50-IA1 duplicates49v; it must not be translated twice. The replacement begins *stiones inire* and joins PA50's *quae-*; it ends *unus-quisque* into51r. The primary file remains intact. Clean index surfaces431–458 from that copy also recover references obscured by blue annotations.
+XXVIII–XXIX are complete in staging, with separate full comparisons in their audit reports. Both original indexes are fully drafted through FINIS. The first is fully compared; the second has been compared against every primary surface and the clean same-edition Regensburg copy, with final explanatory notes being reconciled against main-text passages. The parent is assembling the finished chapters and preparing the house-format build. These later stages are not included in contiguous coverage counts.
+
+A missing physical folio50 verso in the primary scan has been recovered and fully translated from the same-edition Regensburg copy: `sources-original/alternate-bsb11059676/00110.jpg`. Primary PA50-IA1 duplicates49v; it is not translated twice. The replacement begins *stiones inire* and joins PA50's *quae-*; it ends *unus-quisque* into51r. The primary capture remains intact; the canonical anchor keeps PA50-IA1 with an explicit replacement note. Clean index surfaces431–455 recover references obscured by blue annotations. Alternate456 repeats454; primaryPT22–PT24 are blank.
 
 ## Verified source and acquisition
 
@@ -33,11 +35,11 @@ Andreas Musculus (1514–1581), *Locorum communium theologicorum ... Tomus secun
 | I. On Good Works, PA1–PA18 | All 7 outline items, all 48 labelled Scripture entries including 12 chapter pointers, all 7 questions, **191 extracts and 187 marginal annotations**. | audit/goodworks-a.md, goodworks-b.md, goodworks-c.md |
 | II. On Invocation, PA18-IA1–PA33-IA1 | All 17 outline items, full Scripture collection (105 labelled reference/ibid. entries plus unlabelled continuations), all 17 questions, **138 extracts and 135 marginal annotations**. | audit/invocation-a.md, invocation-b.md, invocation-c.md, invocation-d.md |
 
-Additional completed loci III–VI preserve 20 questions, 90 extracts and 86 marginal annotations, plus every outline and Scripture entry. Their separate reports are `audit/locus-03.md` through `audit/locus-06.md` and assembly hashes are in `audit/assembly-loci-03-06.json`.
+Additional completed loci III–XIX preserve all outlines, Scripture collections, questions, extracts and marginal notes. Separate full-comparison reports are `audit/locus-03.md` through `audit/locus-19.md`; assembly hashes are recorded for each integration batch.
 
-Integrated total: **44 questions, 419 extracts, 408 original marginal annotations**; **61,801 words including notes**, **495 note definitions and 497 references**. Repeated note references are intentional.
+Integrated total: **121 questions, 963 extracts, 922 original marginal annotations**; **135,341 words including notes**, **1,071 note definitions and 1,087 references**. Repeated note references are intentional.
 
-**104 of 462 source identifiers traversed (22.51%); 358 remain** in the contiguous master. Later completed stages are not counted in that percentage. This is an image-sequence measure, not publication readiness.
+**235 of 462 source identifiers traversed (50.87%); 227 remain** in the contiguous master. Later completed stages are not counted in that percentage. This is an image-sequence measure, not publication readiness.
 
 ## Audit status and limitations
 
@@ -49,7 +51,7 @@ See `audit/OPEN-ISSUES.md` and the tranche reports. Identification of every hist
 
 ## Remaining work and verification
 
-Translate the remaining loci VII–XXIX and both indexes; complete the source-order/completeness audit and whole-volume comparison records; consolidate consequential citation checks; then prepare and verify the complete house-format PDF and editable DOCX, including contents, footnotes, pagination and fonts. No final export or whole-volume completion is claimed now.
+Complete the active remaining translations XX–XXVII and integrate the already drafted final chapters and indexes; complete the source-order/completeness audit and whole-volume comparison records; consolidate consequential citation checks; then prepare and verify the complete house-format PDF and editable DOCX, including contents, footnotes, pagination and fonts. No final export or whole-volume completion is claimed now.
 
 Run `python3 validate-progress.py` after updating the canonical master and ledger. `acquire-source.py` resumes image acquisition; `prepare-source.py` generates missing raw Latin OCR using the trained data beside the existing Volume I source directory. Reacquisition/OCR is unnecessary for the present local copy.
 

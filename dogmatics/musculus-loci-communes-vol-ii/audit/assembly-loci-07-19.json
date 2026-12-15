@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-15",
+  "stages": [
+    {
+      "stage": "work/locus-07.md",
+      "sha256": "afdc6d91440adb5f9507cd0eeaac5d901157643a487ece111be1faec0375c27b",
+      "comparison": "audit/locus-07.md"
+    },
+    {
+      "stage": "work/locus-08.md",
+      "sha256": "6499d1569f7ce1579f3f024751478f617711b25b1b4aa09f0ee5497d09ec2548",
+      "comparison": "audit/locus-08.md"
+    },
+    {
+      "stage": "work/locus-09.md",
+      "sha256": "cbf942a9f5da04d5707fd6903baf503d26f4335af974da18bed7792e6b34b5c6",
+      "comparison": "audit/locus-09.md"
+    },
+    {
+      "stage": "work/locus-10.md",
+      "sha256": "c7ec6f60e7e00c281159da583db484baca1b5783d1368ef7947e54f8bab6e7ad",
+      "comparison": "audit/locus-10.md"
+    },
+    {
+      "stage": "work/locus-11.md",
+      "sha256": "01e967bab493b6d11cee5c0841c5f3e4dbb53bcf18a9abeee6cb3ac39bc881a6",
+      "comparison": "audit/locus-11.md"
+    },
+    {
+      "stage": "work/locus-12.md",
+      "sha256": "789647eea2acd8a803d7d32a96b2f6567b55d20234caf4d929e908031779c5f8",
+      "comparison": "audit/locus-12.md"
+    },
+    {
+      "stage": "work/locus-13.md",
+      "sha256": "fa1c39f5c0b16b1e0a48301d99a343f2be8c7f54cc01ccbdbc01ca4f4b5ffc71",
+      "comparison": "audit/locus-13.md"
+    },
+    {
+      "stage": "work/locus-14.md",
+      "sha256": "8ce60aa2a051c52a4ee44aa3316f21d2370a2826968ecf181349e2884d230015",
+      "comparison": "audit/locus-14.md"
+    },
+    {
+      "stage": "work/locus-15.md",
+      "sha256": "ab3690818bd57c635633eb068040a227347f5709bf6d868970520325f9b203b4",
+      "comparison": "audit/locus-15.md"
+    },
+    {
+      "stage": "work/locus-16.md",
+      "sha256": "82b520c482741940483a9b73ee5091a2c2de7ab4391b8bcabb89f10289ebf4dd",
+      "comparison": "audit/locus-16.md"
+    },
+    {
+      "stage": "work/locus-17.md",
+      "sha256": "a5e8058b58ae9f8c3c014333f929d647a95b33a01cdf7cea076bd02fa2cfce6d",
+      "comparison": "audit/locus-17.md"
+    },
+    {
+      "stage": "work/locus-18.md",
+      "sha256": "b0f9d574e39242bc487b46a1a817d1c289d9a9c6c365ba3c278ee6fc1cc5234a",
+      "comparison": "audit/locus-18.md"
+    },
+    {
+      "stage": "work/locus-19.md",
+      "sha256": "c1013df4b0eef080db433e0dc727c5e4a0cbf08c9fb4ccf883885a42c91ee46d",
+      "comparison": "audit/locus-19.md"
+    }
+  ],
+  "master_sha256": "8166f9e1c172f3cb7767c04beed601a81bb608d0d2c61ef707c320195f2a9ba6"
+}

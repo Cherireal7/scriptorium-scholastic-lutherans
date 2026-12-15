@@ -1,0 +1,13 @@
+# Locus XIII — Fasting: coverage and comparison
+
+Translator and comparator: Astra. Completed 15 December 2026.
+
+Coverage: PA80-IA1, PA81, PA81-IA1, PA82, PA82-IA1, PA83, PA83-IA1, and the upper portion of PA84, ending with Cyril's pilot comparison immediately before XIV. Eight image portions; eight source anchors. Complete title and five-part outline; 29 Scripture entries, including bare chapter directions; five questions; 38 extracts (4, 14, 9, 4, 7); 38 marginal comments; 39 footnotes including the Scripture note. No Greek occurs in this locus.
+
+All eight image portions were read directly before and during drafting. After the complete draft was saved, its full English body and notes were reread and all eight source images reopened for a separate complete comparison. This was a textual comparison of every extract, heading, scriptural item, and margin, not a structural-only check. Enlarged crops resolved small numerals and several anomalous words. Root independently confirmed temporaliter, lanciarum, fatuam, and vaginauit. Footnote references and definitions match without unused or unresolved identifiers.
+
+The comparison retained the printed 1 Kings 32 (the passage is 1 Samuel 31:13); the irregular Ezra phrase iuxta fluuium aliqua; the independent four-day marginal reference beside Jerome's two-or-three-day body; and the adverse margin beside Cyril's praise of disciplined abstinence. Sermon numbers 17 and 171 and Ambrose 396 remain as printed. Source attributions and older numbering are represented, not silently modernized. Epiphanius's incomplete initial connection is retained.
+
+Consequential comparisons: Augustine On John 17.4 at Monumenta has temperanter, whereas Musculus clearly prints tem-/poraliter; the latter remains “temporally [So printed.].” Jerome Against Jovinian 2.12 at Latin Wikisource has latrinarum and famam, whereas this print clearly has lanciarum and fatuam. The English provisionally renders the former “dishes [Reading uncertain.]” and preserves “foolish,” supplying [reputation] in explicit brackets from the parallel. Both exact readings and the clearer primary parallel are disclosed in note 34. Cyril's final vaginauit is visibly printed; [sailed?] is an explicitly conjectural translation of probable navigauit, not a claim that the scan has navigauit. No independent Latin witness for this final conjecture was established. These limitations remain visible in the translation.
+
+Primary parallels consulted are linked in notes 4 and 34. This is selective checking of consequential passages, not an exhaustive bibliographic or attribution audit. OCR was an auxiliary aid and did not override the images. No substantive content, repeated passage, or printed margin was intentionally omitted.
