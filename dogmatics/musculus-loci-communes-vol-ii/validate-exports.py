@@ -13,7 +13,18 @@ def xml(stem,part):
     with zipfile.ZipFile(B/(stem+'.docx')) as z:
         return E.fromstring(z.read('word/'+part+'.xml'))
 def paragraphs(node):
-    return [''.join(t.text or '' for t in p.iter(W+'t')) for p in node.iter(W+'p')]
+    result=[]
+    for p in node.iter(W+'p'):
+        parts=[]
+        for r in p.iter(W+'r'):
+            style=r.find('./'+W+'rPr/'+W+'rStyle')
+            text=''.join(t.text or '' for t in r.iter(W+'t'))
+            if style is not None and style.get(W+'val')=='HouseFootnoteSeparator':
+                assert text==',\u2009',repr(text)
+                continue
+            parts.append(text)
+        result.append(''.join(parts))
+    return result
 def digest(path): return hashlib.sha256(path.read_bytes()).hexdigest()
 source=xml('pandoc-source','document'); final=xml('house-proof','document')
 src=[s for s in paragraphs(source) if s.strip()]

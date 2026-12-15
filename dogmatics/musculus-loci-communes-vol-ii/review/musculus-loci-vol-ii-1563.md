@@ -2,13 +2,13 @@
 lang: en-US
 ---
 
-<!-- INCOMPLETE TRANSLATION: see HANDOFF.md for audited coverage and exact continuation. -->
+<!-- COMPLETE TRANSLATION: see HANDOFF.md and audit/ for comparison evidence, export verification and disclosed limitations. -->
 
-**Working English translation — Volume II remains incomplete.**
+**Complete English translation — Volume II, Erfurt 1563.**
 
 Translated from Andreas Musculus’s *Locorum communium theologicorum ... Tomus secundus*, Erfurt, Georg Baumann, 1563. Translation and editorial comparison: Astra, for the Scholastic Lutherans. The source is Google Books NNBBAAAAcAAJ, corresponding to Munich MDZ bsb10330036. Original attributions, variant biblical wording and defective printed readings are retained, with consequential discrepancies explained in notes. This is a translation of Musculus’s compilation, not a critical edition of every quoted author.
 
-The original title, dedication, author catalogue and translated loci follow. Current coverage and unresolved source matters are documented in `HANDOFF.md` and `audit/`. Final publication front matter, contents, pagination and PDF/DOCX production await completion of the whole volume.
+The original title, dedication, author catalogue, all twenty-nine loci and both original indexes follow. Source comparisons and unresolved historical references are documented in `HANDOFF.md` and `audit/`. The final PDF and DOCX add house-format front matter, contents and English pagination; the original indexes retain source folio references.
 
 <!-- source: PP1 -->
 <!-- PP3 repeats the title printed on PP1. PP2 and PP4 are blank versos with show-through, not additional printed texts. -->
@@ -8613,8 +8613,6988 @@ Therefore every sin, unless I am mistaken, is contempt of God, and every contemp
 
 I say plainly to you: God hates all sins—lying, perjury, theft, and the rest. If anyone is caught in these, he cannot lift up his eyes, but we regard him as accursed. If anyone is proud, he does much worse than adultery, and yet we speak with him. He who is a fornicator can say something: My flesh conquered me; my youth overcame me. I do not say that he is permitted to do this, or that he ought to excuse himself, since God hates this also; but I speak by comparison of the evil. Whoever has committed another sin—for example, if he has committed theft—can excuse himself. For what does he say? I committed theft because I was cold, because I was dying of hunger, because I was sick. What will the proud man be able to say? Therefore pride is a greater evil because it has no excuse. The other vices harm those who commit them; but pride harms more than all. This, therefore, I say, lest ye think that pride is not a sin.
 
-<!-- Editorial footnotes and original marginal annotations -->
 
+
+<!-- source: PA145-IA1 -->
+
+# XXIII. Temptation, Persecution, the Cross and Affliction of the Saints, Patience
+
+I. God tries his own in one way, Satan in another.
+
+II. Why God permits the elect to be afflicted by Satan and evil men. How great are the good things which the cross works in the godly. How salutary are the end and effect of temptation.
+
+III. In his immeasurable goodness, God permits Satan nothing against his elect except what he knows will benefit the saints.
+
+IIII. How the saints ought to prepare themselves for temptations and for the coming of evils. How they ought to conduct themselves in adversity and prosperity.
+
+<!-- source: PA146 -->
+
+V. God's saints ought to fear prosperity more than adversity. The cross and affliction are more salutary for the godly than peace and tranquillity. Evils and adversity are more to be desired than prosperity.
+
+VI. Why it goes well with the ungodly in this life, and ill with the good.
+
+VII. The wind carries off chaff, not wheat. Gold is purified in the fire, not consumed.
+
+VIII. He who refuses to bear the cross is alien to faith and Christ. With what fortitude and constancy evils must be endured.
+
+IX. Great evils must be undertaken with greater fortitude. For the more laborious the struggles, the more glorious the victory.
+
+X. Why God sometimes keeps the saints longer under the cross and permits them to be afflicted. When God delays help in temptation, we must not depart from God; for he does not forsake his own forever, but turns mourning into joy.
+
+XI. Whether in persecution one ought to flee, or rather to stand and, by persevering, ask help from God.
+
+XII. The patience and fortitude of the godly are from God alone. Satan is frustrated by patience. All evils are conquered by patience.
+
+XIII. The cross always follows the confession of faith. Entrance into the kingdom of heaven is open only through bitter things. None of the saints has been crowned without a struggle.
+
+XIIII. Under the cross God is very near us and fights for us.
+
+<!-- source: PA146-IA1 -->
+
+XV. Under the cross we must imitate the serpent's prudence.
+
+XVI. We must not rush of our own accord into evils and tribulations.
+
+XVII. Why God sometimes delays punishment among the saints and does not immediately punish those who sin.
+
+XVIII. Which tribulation and temptation among all afflictions is the greatest, harmful, and damnable.
+
+XIX. In temptation we must run to God alone and seek help from no other source.
+
+XX. Judgments are reserved and heaped up for the ungodly while they are not punished in this life.
+
+XXI. God forgives the saints their sin, but not always the punishment of sin in this life.
+
+XXII. Why the saints sometimes rush into common evils with the ungodly, and with what distinction they bear the cross.
+
+**Temptation, persecution, the cross and affliction of the saints, patience.**
+
+Genesis 3. Thou shalt lie in wait for his heel.
+
+Genesis 15. Know beforehand that thy seed shall be a stranger in a land not its own, and they shall subject them to slavery and afflict them four hundred years. Nevertheless I shall judge the nation which they shall have served, and after this they shall come out with great substance.
+
+Leviticus 26. Because of their fathers' sins and their own, they shall be afflicted until they confess their iniquities.
+
+Leviticus 26. I shall bring them into a hostile land until their uncircumcised mind blushes.
+
+Joshua 24. If ye forsake the Lord and serve strange gods, he shall turn and afflict us.[^v2-xxiii-n31]
+
+Tobit 3. When thou hast been angry, thou wilt show mercy, and in the time of tribulation thou wilt forgive the sins of those who call upon thee.
+
+Tobit 3. But everyone who worships thee holds this for certain: that his life, if it has been under trial, shall be crowned; but if it has been in tribulation, it shall be delivered; and if it has been in corruption, it shall be permitted to come to thy mercy. For thou dost not delight in our destructions, because after the tempest thou makest a calm, and after tears and weeping thou pourest in rejoicing.
+
+Tobit 12. And because thou wast acceptable to God, it was necessary that temptation should prove thee.
+
+Tobit 13. For thou scourgest and savest, leadest down to the lower regions and bringest back.
+
+Jeremiah 31. Thou hast chastised me, Lord, and I have been instructed like an untamed young bull; for after thou hadst converted me, I repented.
+
+Judith 8. Our fathers were tried, that we might be proved whether they truly worshipped their God.[^v2-xxiii-n31] We ought to remember how our father Abraham was tried, and, proved through many tribulations,
+
+<!-- source: PA147 -->
+
+became God's friend. Thus Isaac, thus Jacob, thus Moses, and all who pleased God passed through many tribulations faithful. More in the same place.
+
+Isaiah 26. Lord, in anguish they sought thee; in the tribulation of murmuring, thy instruction was theirs.[^v2-xxiii-n01]
+
+Job 5. Blessed is the man who is corrected by the Lord. Therefore reject not the Lord's rebuke, because he wounds and heals, strikes and his hands shall make whole.
+
+Proverbs 17. As silver is tried in the fire and gold in the furnace, so the Lord tries hearts.
+
+Wisdom 3. Although they suffered torments before men, their hope is full of immortality; afflicted in a few things, they shall be well disposed in many, because God tried them and found them worthy of himself. He proved them like gold in a furnace and received them as a whole burnt offering, and in due time regard shall be had for them.
+
+Ecclesiasticus 2. See the chapter.
+
+Ecclesiasticus 27. The furnace proves the potter's vessels, and the trial of tribulation proves righteous men.
+
+Ecclesiasticus 34. He who has not been tried, what does he know? A man experienced in many things will consider many things, and he who has learned much will declare understanding; he who is inexperienced knows few things, but he who has been in many things multiplies shrewdness; he who has not been tried, what things does he know?
+
+Psalm 33. The Lord is near those who are troubled in heart, and he will save the humble in spirit. Many are the tribulations of the righteous, and out of them all the Lord will deliver them. The Lord keeps all their bones; not one of them shall be broken.
+
+Psalm 70. How many tribulations, many and evil, hast thou shown me; and turning, thou hast quickened me, and from the abysses of the earth thou hast brought me back again.
+
+Psalm 124. They who sow in tears shall reap in rejoicing. Going, they went and wept, casting their seed; but coming, they shall come with rejoicing, bearing their sheaves.[^v2-xxiii-n02]
+
+Matthew 10. He who does not take his cross and follow me is not worthy of me.
+
+John 16. They shall make you strangers to the synagogues; but the time is coming when everyone who kills you will think that he is offering worship to God.
+
+John 16. Amen, I say unto you, ye shall weep and lament, but the world on the contrary shall rejoice; ye shall be afflicted with sorrow, but your sorrow shall be turned into joy. More in the same place.
+
+John 16. In the world ye shall have affliction; but be of good courage, I have overcome the world.
+
+Acts 14. And that through many afflictions ye must enter into the kingdom of God.
+
+Romans 5. We glory in afflictions, knowing that affliction produces patience; patience, proof; and proof, hope.
+
+Romans 8. For I reckon that the afflictions of the present time are not equal to the glory which shall be revealed toward us.
+
+Romans 8. Who shall separate us from the love of God? Shall affliction? Shall anguish? Etc. See the rest to the end of the chapter.
+
+Romans 12. Rejoicing in hope, patient in affliction.
+
+1 Corinthians 4. For I think that God has exhibited us who are the last apostles as men condemned to death, because we have been made a spectacle to the world and to angels and men. See more in the same place.
+
+1 Corinthians 10. God is faithful, who will not permit you to be tried above what ye are able, but with the trial will also make an outcome, that ye may be able to bear it.
+
+2 Corinthians 1. Blessed be God and the Father of our Lord Jesus Christ, who is the Father of mercies and God of all consolation, consoling us in all our affliction, that we may be able to console those who are in any affliction through the consolation with which we ourselves are consoled by God, because as Christ's afflictions abound in us, so through Christ our consolation also abounds. See more in the same place.
+
+2 Corinthians 4. In all things we are pressed, but not driven into straits; we labor, but are not destitute; we suffer persecution, but are not forsaken in it; we are cast down, but do not perish, always carrying about the mortification of the Lord Jesus in the body, that the life of Jesus also may be manifested in our body. For we who live are always delivered unto death for Jesus' sake, that the life of Jesus also may be manifested in our mortal flesh.
+
+2 Corinthians 4. Although our outward man is corrupted, yet the inward man is renewed day by day; for the momentary lightness of our affliction wonderfully produces for us a weight of glory above measure, eternal, while we look not at the things which are seen, but at those which are not seen. For the things which are seen are temporal, but those which are not seen are eternal.
+
+<!-- source: PA147-IA1 -->
+
+Hebrews 12. See the chapter.
+
+2 Peter 2. The Lord knows how to snatch the godly from temptation, but to reserve the unrighteous for punishment on the day of judgment.
+
+James 1. Count it all joy, my brethren, whenever ye fall into various temptations, knowing this, that the testing of your faith produces patience.
+
+## Question I. God tries his own in one way, Satan in another.
+
+**Answer.**
+
+**Ambrose, On Abraham, book 1, chapter 8.**[^v2-xxiii-m01]
+
+God tries in one way, the devil in another. The devil tries in order to overthrow; God tries in order to crown; indeed, he tries those who are approved before him. Hence David also says: Prove me, God, and try me. He first proved holy Abraham and then tried him, lest, if he tried him before he had proved him, he should burden him.
+
+**Justin Martyr, Letter to Zenas.**[^v2-xxiii-m02][^v2-xxiii-n03]
+
+Worldly sorrow works death in those whom it occupies; but that which saddens according to God's will produces understanding of life.
+
+**Augustine, On John, tractate 43.**[^v2-xxiii-m03]
+
+Therefore we understand that there are two temptations: one which deceives, the other which proves. According to that which deceives, God tempts no one. According to that which proves, the Lord your God tries you, that he may know whether ye love him. But here again another question arises: How does he try in order to know, from whom nothing can be hidden even before he tries? Therefore God is not ignorant; but “that he may know” is said, which means that he may make you know.
+
+## Question II. Why does God permit the elect to be afflicted by Satan and evil men? How great are the good things which the cross works in the godly? How salutary are the end and effect of temptation?
+
+**Answer.**
+
+**Tertullian, On Flight in Persecution.**[^v2-xxiii-m04]
+
+The question now concerns persecution. Concerning this, I would meanwhile say that nothing takes place without God's will, considering that it is especially worthy of God and, so to speak, necessary for the proving, namely, of his servants, or their rejection. For what is the outcome of persecution? What other effect is there than the approval and rejection of faith, by which the Lord has indeed examined his own? Persecution is this name, judgment, through which one is judged either approved or rejected. Moreover, judgment belongs to God alone.
+
+**The same.**[^v2-xxiii-m05]
+
+This is that winnowing shovel which even now cleanses the Lord's altar, namely the Church, winnowing the confused heap of the faithful and separating the wheat of martyrs and the chaff of deniers.[^v2-xxiii-n04] These are also the ladders which Jacob dreams, showing to some an ascent into the higher things, to others a descent into the lower. Thus he wishes persecution to be understood also as a contest.
+
+<!-- source: PA148 -->
+
+By whom is the contest proclaimed except by him who sets forth the crown and rewards? Thou readest the proclamation of this contest in the Apocalypse, with what rewards he invites to victory, especially those who have properly conquered in persecution, struggling victoriously in truth not against flesh and blood, but against spiritual wickedness. Thus thou wilt recognize that the judgment of the contest belongs to the same master of the games who invites to the reward.
+
+**The same.**[^v2-xxiii-m06]
+
+Everything which takes place in persecution is the glory of God, who approves and rejects, sets up and casts down. But what pertains to God's glory will certainly come about from his will. Yet when is God more believed than when he is more feared, than in the time of persecution? The Church is struck with awe. Then faith also is more diligent in readiness, and more disciplined in fasts, stations, prayers, and humility, in mutual diligence and love, in holiness and sobriety. For there is leisure for nothing except fear and hope. Thus even from this very thing it is shown to us that persecution cannot be ascribed to the devil, since it makes God's servants better. If, because iniquity is not from God but from the devil, and persecution consists of iniquity—for what is more unjust than that all the followers of truth, ministers of the true God, should be treated like the most guilty?—persecution therefore seems to come from the devil, by whom the iniquity of which persecution consists is committed: we ought to know that, insofar as neither persecution can exist without the devil's iniquity nor the proving of faith without persecution, the iniquity necessary for the proving of faith supplies persecution with a ministry, not its warrant. For God's will concerning the proving of faith, which is the reason for persecution, precedes; but the devil's iniquity follows as the instrument of persecution, which is the means of proving.
+
+**The same.**[^v2-xxiii-m07]
+
+For otherwise also, insofar as iniquity is the rival of righteousness, so far it is material for testimony to that of which it is the rival, so that righteousness may be perfected in iniquity, as strength is perfected in weakness. For God has chosen the weak things of the world to confound the strong, and its foolish things to confound the wise. Thus iniquity also is employed, that righteousness may be proved by confounding iniquity. Therefore what belongs to ministry is not a matter of decision, but of service—for the decision belongs to the Lord: persecution, because of the proving of faith; but the ministry is the devil's iniquity, because of the preparation of persecution. Thus we believe that it comes about through the devil, perhaps, but not from the devil.
+
+**Origen, On Exodus, homily 3, chapter 6.**[^v2-xxiii-m08]
+
+Therefore let no one be so unlearned in divine discipline as to think divine scourges destruction, or to believe the Lord's blows a penal death. Behold, Pharaoh, most hardened, nevertheless makes progress when beaten. Before the blows he does not know the Lord; beaten, he asks that the Lord be entreated for him. There is progress in punishments: to recognize this very thing, that thou hast deserved punishment.
+
+**The same, homily 8, chapter 20.**[^v2-xxiii-m09]
+
+Therefore this jealous God, if he seeks and desires thy soul to cleave to him, if he preserves thee from sin, if he corrects, if he chastises, if he is indignant, if he is angry and exercises a kind of jealousy toward thee, recognize that thou hast hope
+
+<!-- source: PA148-IA1 -->
+
+of salvation. But if, chastised, thou dost not repent, corrected, thou art not amended, beaten, thou despisest it, know that, if thou hast advanced so far in sinning, his jealousy departs from thee, and that is said to thee which is said through the prophet Ezekiel to Jerusalem: Therefore my jealousy shall depart from thee, and I shall no longer be angry with thee. See the mercy and loving-kindness of the good God: when he wishes to show mercy, he says that he is indignant and angry. As he says through Jeremiah: Thou shalt be chastised with pain and the scourge, Jerusalem, lest my soul depart from thee. If thou understandest these things, it is the voice of God showing mercy when he is angry and jealous, when he applies pains and blows. For he scourges every son whom he receives.
+
+**The same.**[^v2-xxiii-m10]
+
+I wish that, while I am in this world, the Lord would visit my sins and repay me here, so that there Abraham may also say of me, as he said of poor Lazarus to the rich man: Remember, son, that thou receivedst good things in thy life, and Lazarus likewise evil things; but now he rests, and thou art tormented. Therefore, when we are corrected, when we are chastised by the Lord, we ought not to be ungrateful, but to understand that we are corrected in the present world for this reason: that we may obtain rest in the future. As the apostle also says: But when we are chastised, we are corrected by the Lord, lest we be condemned with this world.
+
+**Origen, On Numbers, homily 9.**[^v2-xxiii-m11]
+
+And the glory of the Lord appeared. However great Moses and Aaron are in the merit of their life, with whatever virtues of mind they abound, nevertheless God's glory could not have appeared to them unless they were placed in persecutions, in tribulations, in dangers, and already almost in death itself. Therefore do not think that God's glory can appear to thee while thou sleepest and art idle. Or did not the apostle Paul also obtain God's glory in these things? Does he not recount, beyond all the others, that he was in tribulations, in necessities, in prisons, was stoned three times, suffered shipwrecks, dangers of the sea, dangers of rivers, dangers of robbers, dangers from false brethren?[^v2-xxiii-n05] The more these abound, the more they bestow God's glory upon those who have borne them patiently.
+
+**Origen, On Romans, book 6.**[^v2-xxiii-m12]
+
+For nothing is given by the good God, although it is sorrowful, although full of pain, which is not nevertheless inflicted for the furtherance of healing and with a view to health, so that the authority of severity may separate from sin the soul which the enticement and sweetness of sin had separated from God.
+
+**Lactantius, On Righteousness, book 5, chapter 23.**[^v2-xxiii-m13]
+
+Hence it ought to seem strange to no one if we are often chastised by God for our offenses. Indeed, when we are vexed and oppressed, then especially we give thanks to the most indulgent Father, who does not permit our corruption to proceed further, but rather amends it with plagues and blows. From this we understand that we are a care to God, who is angry with us because we sin.
+
+**Hilary, On Psalm 119.**[^v2-xxiii-m14]
+
+Every suffering is good, all tribulations are good, through which God's ordinances are known, that he may amend sinners by humility, restrain offenders by severity, and teach the ignorant by instruction.
+
+<!-- source: PA149 -->
+
+**Cyprian, Letters, book 4, letter 6.**[^v2-xxiii-m15]
+
+The Lord wished us to rejoice and exult in persecutions, because when persecutions take place, then the crowns of faith are given, then God's soldiers are proved, then the heavens lie open to martyrs. For we did not enlist in the warfare in such a way that we ought to think only of peace and shrink from and refuse warfare, since the Lord himself went first in that warfare, the master of humility and endurance and suffering, so that he first did what he taught should be done, and first suffered for us what he exhorts us to suffer.
+
+**Chrysostom, On Genesis, chapter 18, homily 40.**[^v2-xxiii-m16]
+
+For the God of all, taking care of us, does not leave us always remaining in adversity, lest our weakness be exposed, but swiftly brings help himself, strengthening our eagerness and stirring up the mind; nor does he leave us always in prosperity, lest we become more negligent and desert to the side of vices. For human nature, when much succeeds prosperously for it, forgets its nobility and does not remain within its bounds. Therefore, like a most merciful father, he sometimes indulges us and sometimes chastises, that by various ways he may care for our soul's salvation.
+
+For a physician also, when he treats a sick man, neither always keeps him hungry nor always permits him to enjoy a plentiful table, lest voracity, producing fever, increase the disease, but hunger make him weaker. Rather, estimating within himself how great are the sick man's powers, and diligently employing his art, he brings all his resources into use. Similarly the merciful God also, knowing what is expedient for each, sometimes grants us to enjoy prosperity, but sometimes surrounds us with temptations for the sake of exercise.
+
+**The same.**[^v2-xxiii-m17]
+
+Nor do we care for our own affairs as he cares for our salvation. He does and tries all things to lead us to virtue and snatch us from the devil's hands. And when he sees that prosperity profits us nothing, then, like a good physician who, when he observes that those whose care he bears become heavier through surfeiting, restores them to health through hunger, so also the excellent physician of our souls permits us to be tried for a little while, that we may feel how much harm we have received from prosperity. And when he knows that remedies will benefit us, then with swift assistance he grants that we be freed from temptations, so that he may abundantly declare the care of his providence.
+
+**Chrysostom, On Peace and Endurance, homily 4.**[^v2-xxiii-m18]
+
+Likewise let us also look not at the present tribulation or pain, but at the benefit arising from it, the fruit born from it. Let us await the threshing floor, the sheaves. For if we are watchful, we shall gather much fruit from this time and shall be able to fill the storehouses of our mind. If we are watchful, we shall not only suffer nothing grievous from this tribulation, but shall also obtain innumerable good things. But if we are sluggish, remissness destroys us.
+
+<!-- source: PA149-IA1 -->
+
+**The same, homily 62.**[^v2-xxiii-m19]
+
+As a body worn by labors and exhausted by troubles does not wish to have leisure for love or indulge the belly, but to rest and lie quietly, so also a soul overwhelmed by very many evils hastens toward rest and a quiet state.
+
+**Jerome, To a Sick Friend.**[^v2-xxiii-m20][^v2-xxiii-n06]
+
+Virtue cast into idleness without a struggle is an imperfect and languid good. For its vigor lies enervated and weak; its mind lies sick; its brightness lies obscured. Therefore the strongest soldier must always stand in the battle line and seek an opportunity by which virtue, exercised, may shine forth. For wounds are ornaments to the lover of battles. Therefore, to despise labors and to know virtue, there is need of the use of experience, namely the nourisher of the powers to be chosen.[^v2-xxiii-n07] For a body is solid, and the mass of its members robust, which frequent use has exercised. Indeed, farmers' strength becomes muscular through frequent work; their hands become worn, while among briers and thistles, with body bent, fruit is sought through sweat.
+
+The art of navigation, whose vessel the storm has often twisted, while it makes for harbor amid dangers learns to cross the waves and fight with the tempest. An army torn by wounds has strength to beat off weapons and seeks victories among wounds, in order to please its own king. Runners' limbs are agile, and practice as master has taught and instructed this. Why say more? No one fails, by the accession of temptations, to ascend to more perfect parts and, as victor, seize the reward.
+
+Therefore, while we first sustain small and moderate things, it is necessary that we learn to endure greater things, even the greatest. For it is a mark of our warfare to set a shining step through difficult things, to be carried through hard things, and with hard strength endure the harsh correction of miseries. For us the way to heaven lies through rough things, through narrow places, through hard windings and places; he who was unwilling to be tried did not hold to that way.
+
+**The same.**[^v2-xxiii-m21]
+
+Let us believe that we are led and ruled by the Lord as pupils are ruled by their teachers. They heap up and impose the most labor upon those whom they see surpassing the rest in quick intelligence. We also adjust the burden to the measure of strength for animals subject to our dominion; we impose heavier things on the stronger, and small things on the slight, so that practice, that nourisher of virtue, may raise up their greatest vigor and advance their strength. In this way our beginnings are beaten with lighter blows, that from these they may prepare strength accustomed to heavier ones, namely out of love for divine virtue.
+
+**The same.**[^v2-xxiii-m22]
+
+When I recount the ordinances of the law and the songs of the prophets, my hearing also receives distinguished sayings of worldly authority, stolen, unless I am mistaken, from the divine law, which must be inserted among the legal precepts. For it does no harm to use other men's things insofar as they are ours. This is the first saying: Fire, he says, proves gold, and misery good men. And elsewhere: Nothing, he says, seems more unhappy than the man to whom nothing ever
+
+<!-- source: PA150 -->
+
+adverse has happened. He has not been permitted to try himself, when everything flowed for him according to his wish. And elsewhere: I judge thee miserable, he says, because thou hast not been miserable; thou hast passed through life without an adversary. No one knows what thou couldst do, not even thou thyself; for experience of oneself is necessary for self-knowledge. No one learns what he can do unless tried. And elsewhere: To be happy for a long time and to pass through life without sickness of mind is to be ignorant of the other part of the nature of things. Therefore let us bear the arising miseries with a happy mind: through them unknown things are learned, happiness is born, and virtue also is exercised and purified—whether because we ought to suffer, or because we are already held captive.
+
+Unless the flame adds brightness to gold, it suffers the baseness of dark dross. Thus he who has not been exercised by trials of miseries lies ignorant of the parts of happiness and of his own virtue. Rightly Solomon testifies with this saying: He who has not been tried in anything does not know what he is like. Therefore bless the Lord in the time of tribulation, whom thou praisedst in the time of health. Use the songs of the prophetic voice: I shall bless, he says, the Lord at all times; his praise shall always be in my mouth.
+
+**Gregory, On Ezekiel.**[^v2-xxiii-m23]
+
+God mingles scourges with his gifts, so that everything which delighted us in the world may become bitter to us, and that fire may arise in the mind which always disturbs and rouses us toward heavenly desire, and bites us delightfully, torments us sweetly, saddens us joyfully.
+
+**Gregory, Morals, book 13.**[^v2-xxiii-m24]
+
+It is brought about by God's secret counsel that the life of the elect is disturbed in the time of this pilgrimage. For the present life is the road by which we make for our fatherland, and therefore here we are worn down by frequent disturbance through a hidden judgment, lest we love the road in place of the fatherland.
+
+**Ambrose, On Repentance, book 1, chapter 4.**[^v2-xxiii-m25]
+
+I shall not act according to the anger of my fury. Does it not appear that the Lord Jesus is indignant with us when we sin for this reason: that he may convert us by the fury of his indignation? Therefore his indignation is not an execution of vengeance, but rather an operation of absolution. For thus he said: If, converted, thou groanest, thou shalt be saved. He awaits our groans, but temporal ones, that he may remit perpetual ones. He awaits our tears, that he may pour forth his loving-kindness. Thus in the Gospel, having compassion upon the tears of the widowed mother, he raised her son. He awaits our conversion, that we may return to the very grace which, if no fall crept upon us, would remain in us. But because by our sins we incur offense, he is indignant that we may be humbled; we are humbled that we may be more worthy of mercy than punishment. Jeremiah certainly teaches thee, saying: Because the Lord will not reject forever; for when he has humbled, he says, he will have mercy according to the multitude of his mercy, because he has not humbled with his whole heart, nor rejected the sons of men.
+
+<!-- source: PA150-IA1 -->
+
+**Augustine, On Psalm 55.**[^v2-xxiii-m26]
+
+Every temptation is a proving, and the effect of every proving has its fruit. For a man is often unknown even to himself; he does not know what he can or cannot bear, and sometimes presumes that he can bear what he cannot, and sometimes despairs of being able to bear what he can. Temptation comes as an interrogation, and the man is discovered by himself, who was hidden even from himself, but was not hidden from his Maker.
+
+**Augustine, On Psalm 73.**[^v2-xxiii-m27]
+
+For God does this which a man also often does. Sometimes an angry man takes up a rod lying in the midst, perhaps some branch of any kind; with it he beats his son, and then throws the branch into the fire, and preserves the inheritance for the son. Thus God sometimes instructs the good through the evil, and through the temporal power of those who are to be condemned exercises the discipline of those who are to be delivered.
+
+**Augustine, On Psalm 60.**[^v2-xxiii-m28]
+
+Our life in this pilgrimage cannot be without sin, without temptation, because our progress takes place through our temptation. Nor does anyone become known to himself unless tried; nor can he be crowned unless he has conquered; nor can he conquer unless he has struggled; nor can he struggle unless he has had an enemy and temptations.
+
+**Augustine, Sermon to Lippus.**[^v2-xxiii-m29][^v2-xxiii-n08]
+
+Hence it is to be inferred, when God corrects thee with immense persecutions, that he has also appointed thee within the number of his elect. For without tribulations of this kind we cannot possibly attain to him. For all who desire to return to Paradise must pass through fire and water, whether it be the apostle Peter, to whom the keys of the kingdom of heaven were given, or Paul, the vessel of election, or John, to whom heavenly secrets were revealed. It is necessary that all should say: Through many tribulations we must enter into the kingdom of God.
+
+**Augustine, Questions on the Old and New Testament, question 99.**[^v2-xxiii-m30][^v2-xxiii-n09]
+
+The righteous are proved for this purpose: that they may make progress. Therefore in temptation we ought to be of strong mind, knowing that this contributes not to our diminution, but to our increase, if only we bear it with an even mind through Christ our Lord.
+
+**Augustine, On Psalm 9.**[^v2-xxiii-m31]
+
+All torments inflicted bodily either exercise those converted to God, or admonish them to be converted, or prepare the hardened for the just final condemnation. And thus all things are referred to the government of divine providence which fools think happen as though by chance and at random, and without any divine administration.
+
+**Augustine, Questions on the Old and New Testament, question 118.**[^v2-xxiii-m32]
+
+For how much temptation profits God's servants and harms the devil, we see in Job. For when he thinks that he harms them, he advances them; and when he persecutes one, he provokes many to virtue. For many, seeing this man protected by God's help, become his imitators. For, wishing to make a gain, he loses.
+
+<!-- source: PA151 -->
+
+**Augustine, On True Innocence, chapter 23.**[^v2-xxiii-m33][^v2-xxiii-n10]
+
+By God's just judgment power is often given to sinners who persecute his saints, so that those who are helped and led by God's Spirit may become more illustrious through the exercises of labors.
+
+**The same, chapter 32.**[^v2-xxiii-m34]
+
+All who wish to live godly in Christ must suffer reproaches from the ungodly and those unlike them, and be despised as foolish and mad men who lose present good things and promise themselves that invisible things will benefit them. But this contempt and derision will be turned back upon the ungodly, when both their abundance has passed into want and their pride into confusion.
+
+**The same, chapter 204.**[^v2-xxiii-m35]
+
+Men are refined by tribulations for this purpose: that the vessels of election may be emptied of wickedness and filled with grace.
+
+**The same, chapter 231.**[^v2-xxiii-m36]
+
+When God permits it to happen that we are vexed by some tribulation, then he is merciful. For, exercising faith and delaying in his work, he does not deny help, but stirs desire.
+
+**Augustine, On Psalm 78.**[^v2-xxiii-m37]
+
+But by these words it is sufficiently shown that these tribulations happen to men, even to the faithful, because of sins, although from this the glory of martyrs flourishes through the merit of patience and the measure of discipline piously sustained in the Lord's scourge. This the Maccabees testify amid the most cruel torments, this the three men amid harmful flames, this the holy prophets in captivity. For although they bear paternal correction most bravely and most piously, they do not nevertheless remain silent that these things happen through the deserts of sins. For their voice is also in the Psalms: Correcting, the Lord has corrected me, and has not delivered me unto death.
+
+**Augustine, On Psalm 93.**[^v2-xxiii-m38]
+
+We see men do this in their sons: sometimes they permit their sons, already despaired of, to live however they wish. Those who have hope they scourge; but those whom they see to be utterly without hope and untamed, they let do what they wish. Now the man whom he allows to do what he wishes, he does not wish to admit to his inheritance; but he scourges the son for whom he preserves that inheritance. But when God scourges a son, he heals him beneath the hand of the scourging Father. For he who scourges instructs for the inheritance. He does not repel from the inheritance his son whom he chastises, but scourges him for this reason: that he may receive him.
+
+**The same.**[^v2-xxiii-m39]
+
+God is good. If God ceased and did not mingle bitter things with the world's felicities, we would forget him. But where the straits of troubles make waves for the soul, that faith which was sleeping there is aroused. For it was calm when Christ slept on the sea. While he slept, a tempest arose, and they began to be in danger. Therefore in
+
+<!-- source: PA151-IA1 -->
+
+the Christian heart there will also be tranquillity and peace, but so long as our faith keeps watch. But if our faith sleeps, we are in danger.
+
+**Augustine, On Psalm 102.**[^v2-xxiii-m40]
+
+What thou sufferest, on account of which thou lamentest, is medicine, not punishment; it is chastisement, not condemnation. Do not reject the scourge if thou dost not wish to be rejected from the inheritance. Do not regard what punishment thou hast in the scourge, but what place in the testament. As a father has mercy on his children, so the Lord has had mercy upon those who fear him.
+
+**Augustine, On Psalm 88.**[^v2-xxiii-m41]
+
+I shall visit their iniquities with the rod and their offenses with scourges. Therefore there is not only the mercy of him who calls, but also of him who beats and scourges. Let the paternal hand therefore be upon thee, and if thou art a good son, do not reject thy father's discipline. For what son is there to whom his father does not give discipline? Let him give discipline, provided he does not take away mercy. Let him beat the rebellious, provided nevertheless he gives back the inheritance. If thou hast well recognized thy father's promises, fear not to be scourged, but to be disinherited. For whom God loves he corrects, and he scourges every son whom he receives. Does a sinful son disdain to be scourged, when he sees the Only-begotten scourged without sin?
+
+**The same.**[^v2-xxiii-m42]
+
+For no one can say that he is without sin, because if he says it, he will lie. For if we say that we have no sin, we deceive ourselves, and the truth is not in us. Therefore each one is necessarily scourged for his sins, but if he is a Christian, God's mercy is not scattered from him. Certainly if thou hast gone into such great iniquities that thou repellest from thee the rod of him who beats—if thou repellest the hand of him who scourges and art indignant at God's discipline, fleest from the father who beats and art unwilling to endure him as a father who beats because he does not spare sins—thou hast alienated thyself from the inheritance; he has not cast thee away. For if thou remainedst scourged, thou wouldst not remain disinherited.
+
+**Augustine, On Psalm 139.**[^v2-xxiii-m43]
+
+Know, brethren, that all this misery of the human race, in which the world groans, is medicinal pain, not a penal sentence.
+
+**Augustine, On John, tractate 13, on chapter 3.**[^v2-xxiii-m44]
+
+But the journey of this world is troublesome, full of temptations, lest in prosperous things it exalt thee, lest in adverse things it break thee. He who gave thee the happiness of this world gave it for thy consolation, not for corruption. Again, he who scourges thee in this world does it for amendment, not for condemnation. Bear the Father instructing, lest thou feel the Judge punishing.
+
+**Augustine, Questions on the Old and New Testament, question 99.**[^v2-xxiii-m45]
+
+Therefore temptation is twofold; for sometimes we are tried as faithful, sometimes as mistrustful, so that the temptation of the faithful is human; for we are troubled by men because of faith. For they try us,
+
+<!-- source: PA152 -->
+
+whether they can lead us away from faith. But men are tried because of mistrust, so that, straitened and penitent, they may return to the way, as happened also to the Jews. For when they mistrusted God's providence, they were tried by serpents, that, corrected by pain, they might be amended. For God tries in this manner in order to correct men of this kind. There is also another temptation, by which Abraham and Job, and also Tobias, God's servants, were tried: that Abraham, through the tribulation of offering his only and most beloved son, might have a richer fruit of righteousness unto eternal glory; but Job, through the loss of all his substance, might be increased in riches, enriched in heaven and on earth. Tobias, having suffered blindness of his eyes, thus advanced so that for the present he became glorious by receiving his eyes again, and perpetual brightness was preserved for him in the future. For the righteous are proved for this purpose: that they may make progress.
+
+**Augustine, On True Innocence.**[^v2-xxiii-m46]
+
+Let a man not complain when he suffers some adversities in those things which he justly possesses. For through the bitterness of lower things he is taught to love better things, lest a traveler making for his fatherland love a lodging in place of home.
+
+**The same.**[^v2-xxiii-m47]
+
+When God corrects the human race and troubles it with the scourges of pious chastisement, he exercises discipline before judgment, and often loves the man whom he scourges, unwilling to find one whom he may condemn. But he scourges the righteous and the unrighteous together, because there is no one who can boast that he has a clean heart, or that he is clean from sin. Thus even the crowns of the righteous come from the grace of his mercy.
+
+**The same.**[^v2-xxiii-m48]
+
+The labor of the godly is exercise, not condemnation. For we ought not to be disturbed when some saint suffers grievous and unworthy things, if the things which the Righteous One of the righteous and the Holy One of the holy suffered are not unknown to us, whose suffering surpasses all sufferings. For there is no comparison of any creature whatever with the Author of the universe.
+
+**Cyril, On John, book 12, chapter 35.**[^v2-xxiii-m49]
+
+Great and perpetual labors also bring perpetual glory. For as tribulation does not cease in this life, so in the future life, which is eternal, glory will never end.
+
+**Bernard, On the Song of Songs, sermon 34.**[^v2-xxiii-m50]
+
+Therefore, when thou seest thyself humbled, hold that as a sign for good, altogether an argument of approaching grace. For as the heart is exalted before a fall, so it is humbled before exaltation. Indeed thou readest both: namely, that God both resists the proud and gives grace to the humble.
+
+**Augustine, The City of God, book 1, chapter 8.**[^v2-xxiii-m51]
+
+God's patience invites the evil to repentance, as God's scourge instructs the good in patience. Likewise God's mercy embraces the good to cherish
+
+<!-- source: PA152-IA1 -->
+
+them, as God's severity corrects the evil to punish them. For it has pleased divine providence to prepare for the future good things for the righteous which the unrighteous will not enjoy, and evil things for the ungodly with which the godly will not be tormented. But he wished these temporal good and evil things to be common to both, so that good things should not be desired too eagerly, which the evil also are seen to possess, nor evil things shamefully avoided, with which the good also are often afflicted. But it makes a very great difference what use is made of the things which are called prosperous or adverse. For the good man is neither exalted by temporal good things nor broken by evil things. But the evil man is punished by unhappiness of this kind for this reason: that he is corrupted by their happiness.
+
+**The same.**[^v2-xxiii-m52]
+
+For if he now punished every sin with manifest punishment, nothing would be thought to be reserved for the final judgment. Again, if God now punished no sin, it would be believed that there is no divine providence. Similarly in prosperous things, if God did not grant them to some who ask with most evident largesse, we would say that these things do not pertain to him. Likewise, if he gave them to all who ask, we would judge that he should be served only for such rewards, and such service would make us not godly, but rather covetous and avaricious.
+
+## Question III. In his immeasurable goodness, God permits Satan nothing against his elect except what he knows will benefit the saints.
+
+**Answer.**
+
+**Tertullian, On Flight in Persecution.**[^v2-xxiii-m53]
+
+Nothing will be permitted to Satan against the servants of the living God unless the Lord has permitted it, either to destroy him through the faith of the elect, victorious over temptation, or to expose as having been his men those who have deserted to him. Thou hast Job as an example, against whom the devil could launch no temptation unless he had received power from God, not even against his substance, unless the Lord had said: Behold, all things which are his I give into thy hand, but do not stretch out thy hand against him himself. Indeed, he did not stretch it out until, when he asked this also, the Lord had said: Behold, I deliver him to thee; only preserve his soul. Thus he also asked for the capacity of tempting the apostles, not having it except by permission. For the Lord says to Peter in the Gospel: Behold, Satan has asked to sift you as wheat; but I have prayed for thee, that thy faith may not fail—that is, that so much should not be permitted to the devil that faith would be endangered. By this it is shown that both are with God, both the shaking of faith and its protection, since both are sought from him: shaking by the devil, protection by the Son. And certainly, since the Son of God has in his own power the protection of faith which he asks from the Father—from whom nevertheless he receives power in heaven and on earth—how is it that the devil should have the shaking of faith in his own hand? But in the appointed prayer, when we say to the Father:
+
+<!-- source: PA153 -->
+
+Lead us not into temptation—and what greater temptation is there than persecution?—we confess that it comes from him from whom we pray for exemption from it. For this is what follows:
+
+But deliver us from the evil one—that is, do not lead us into temptation by permitting us to the evil one. For then we are rescued from the devil's hands, when we are not delivered to him for temptation. Not even against the herd of swine did the legion of devils have power unless it had obtained it from God, so far is it from having power against God's sheep. I could say that even the bristles of the swine were then numbered with God, much more the hairs of the saints. Perhaps the devil now appears to have his own power against those who do not belong to God, once reckoned by God among the nations as a drop from a bucket, as dust of a threshing floor, and as spittle, and thereby exposed to the devil as, in a manner, vacant possession.[^v2-xxiii-n11]
+
+**The same.**[^v2-xxiii-m54]
+
+But against God's household nothing is permitted to him from his own power. When it is permitted—that is, for what causes—the examples recorded in the Scriptures demonstrate. For either, for the sake of proving, the right of tempting is granted to him, whether challenged or challenging, as in the foregoing examples; or, for the sake of rejection, the sinner is delivered to him as to an executioner for punishment, as Saul: And the Spirit of the Lord departed from Saul, he says, and an evil spirit from the Lord disturbed him and choked him. Or for the sake of cohabitation, as the apostle relates that there was given to him a stake, an angel of Satan, to buffet him. Nor is this kind permitted to the devil except for humbling the saints through vexation of the flesh, so that at the same time strength also—namely, of endurance—may be perfected in weakness.[^v2-xxiii-n12]
+
+**The same.**[^v2-xxiii-m55]
+
+For when we are burned by the heat of persecution, then we are proved concerning the tenor of faith.
+
+**Origen, On Job.**[^v2-xxiii-m56][^v2-xxiii-n13]
+
+O thy goodness, King! O thy power and thy eternal magnificence! How great a consolation thou bestowest upon those who have fled to thee and hoped from thee with constant confidence: that the adversary should have power neither over men nor beasts, neither animate nor inanimate things, unless he has been permitted by thee. But it is not permitted except where God has known it to serve the manifestation of faith, the approval of constancy, and the recompense of glorious reward. Knowing these things, let us earnestly and devoutly flee to God; most urgently and most sincerely let us invoke God in prayers, that he may turn the evil one's snares away from us, rescue us from his cruel assaults, and not permit us to be tried beyond what we can bear.
+
+**Cyprian, On the Lord's Prayer, sermon 6.**[^v2-xxiii-m57]
+
+The Lord also necessarily admonishes us of this, that we should say in prayer: And suffer us not to be led into temptation. In this part it is
+
+<!-- source: PA153-IA1 -->
+
+shown that the adversary can do nothing against us unless God has first permitted it, so that all fear, devotion, and observance may be turned to God, since in our temptations nothing is permitted to the evil one unless power is granted from there.
+
+**Ambrose, On Duties, book 1, chapter 15.**[^v2-xxiii-m58]
+
+A third kind of question remains, of this sort: Why do sinners abound in resources and riches, feast continually, without sorrow, without mourning, while the righteous are in want and are afflicted by the loss either of spouses or of children? That parable of the Gospel ought to satisfy them: that the rich man was clothed in fine linen and purple and provided sumptuous feasts daily; but a poor man full of sores gathered remnants from his table. But after the death of both, the poor man was in Abraham's bosom, having rest, the rich man in punishments.
+
+**Augustine, On Psalm 3, exposition 2.**[^v2-xxiii-m59]
+
+Therefore let your charity attend, lest perchance ye say: The devil did these things to me. Refer thy scourge altogether to thy God, because neither does the devil do anything to thee unless he who has power from above permits it, either for punishment or for discipline: for punishment to the ungodly, for discipline to sons. But he scourges every son whom he receives. Do not hope that thou wilt be without a scourge, unless perhaps thou thinkest of being disinherited.
+
+**Augustine, On Psalm 90.**[^v2-xxiii-m60]
+
+Do thou likewise, if thou wishest to enter through the door, when the devil secretly tempts, when he asks for a man that he may harm him in something through bodily troubles, through fevers, through illnesses, through some labors of the body, as Job suffered. He did not see the devil, but he understood God's power. He knew that the devil could do nothing against him unless permitted by him whose power is supreme. He gave all glory to God; he gave no power to the devil. For even when the devil took away everything, he said this: The Lord gave, the Lord took away. For the devil would have taken away nothing unless the Lord had permitted it. But the Lord permitted it for this purpose: that the man should be proved, the devil conquered.
+
+**Augustine, On Psalm 103.**[^v2-xxiii-m61]
+
+Do not be deceived. The Lord thy God knows thee, and knows thee in such a way that he has thy hairs numbered. What, then, dost thou fear? Perhaps he is going to try thy flesh. It is the scourge of thy Lord, not the power of thy tempter. He wishes to harm the salvation which is promised, but he is not permitted. But that he may not be permitted, have Christ as head; repel the dragon's head.
+
+**Augustine, On Psalm 41.**[^v2-xxiii-m62]
+
+Only so far is the devil admitted to tempt as it benefits thee: that thou mayest be exercised, that thou mayest be proved, that thou who didst not know thyself mayest be discovered by thyself.
+
+<!-- source: PA154 -->
+
+## Question IIII. How ought the saints to prepare themselves for temptations and for the coming of evils? How ought they to conduct themselves in adversity and prosperity?
+
+**Answer.**
+
+**Origen, On Luke, homily 26.**[^v2-xxiii-m63]
+
+In this way also the tempest does not make the building stand upon sand, but upon earth; when it has arisen, it does not overthrow that which has been founded upon earth. But that which wavers upon sand it immediately proves not to have been well founded.[^v2-xxiii-n14]
+
+Therefore, before the tempest arises, before the blasts of winds rise up, before rivers swell, while all things are still silent, let us turn all our diligence to the foundations of buildings. Let us build our house with the various and most firm stones of God's precepts, so that when persecution has raged against Christians and a harsh whirlwind has arisen, we may show that we have a building upon the rock, Christ Jesus.
+
+Therefore let us pray to the Lord that we may be a building which no tempest will overthrow, founded upon the rock through our Lord Jesus Christ.
+
+**Gregory Nazianzen, Oration.**[^v2-xxiii-m64]
+
+Indeed it belongs to prudent men, and those who are rendered more instructed by adversities and purified like gold by fire, to say: It is good for me that thou hast humbled me, as though humility brought it about that the ordinance should be known. And it happens to them, as also to Peter, that through pains they draw nearer to God and through tribulations render their Benefactor more familiar. For God is present to the afflicted soul, and necessity turns it toward him who can give, in such a way that through the abundance of the gift it also obtains this: to understand what must be despised. Therefore, brethren, at all times, in all adversities, let us look upward and hold forth good hope, so that when we prosper we by no means cast away fear, nor when we contend with adversities lose heart. Let us remember the tempest in tranquillity and the pilot in the tempest; nor let us curse afflictions, nor imitate evil servants who flatter the Lord when he does good but shrink from him when he corrects. For sometimes pain is better than health, admonition than remissness, visitation than neglect, and severity than indulgence. I shall say it briefly: let us neither collapse because of calamities nor be proud because of prosperity.
+
+**Augustine, On True Innocence.**[^v2-xxiii-m65]
+
+In the tranquillity of peace the teaching of wisdom must be grasped, which is recognized with difficulty amid the whirlwinds of tribulations. Nor are
+
+<!-- source: PA154-IA1 -->
+
+defenses easily found in adversity which have not been sought in peace.
+
+**Augustine, On Psalm 34.**[^v2-xxiii-m66]
+
+We are admonished in all our tribulation not to consider how we may answer enemies, but how by praying we may propitiate God, and especially that we may not be conquered by temptation. Then, that those also who persecute us may be converted to the soundness of righteousness. There is no greater, no better business in tribulation than to withdraw from the noise which is outside and go into the inner recesses of the mind, there to invoke God, where no one sees the man groaning and him who helps, to close the door of that chamber against all that trouble of ours from outside, and to humble oneself in confession of sin, to magnify and praise God, both correcting and caring for us.
+
+## Question V. God's saints ought to fear prosperity more than adversity. The cross and affliction are more salutary for the godly than peace and tranquillity. Evils and adversity are more to be desired than prosperity.
+
+**Answer.**
+
+**Origen, On Exodus, homily 8, chapter 20.**[^v2-xxiii-m67]
+
+This is terrible, this is the extremity: when we are already corrected for sins, when we are no longer corrected as offenders.[^v2-xxiii-n15] For then, when we have exceeded the measure of sinning, the jealous God turns his jealousy away from us, as he said above: For my jealousy shall be taken away from thee, and I shall no longer be angry with thee.
+
+**Origen, On Psalm 37, homily 1.**[^v2-xxiii-m68]
+
+While I am in this life, repay me my sins, because thou scourgest every son whom thou receivest. I pray thee, scourge me also, and do not reserve me with those who are not scourged, who are not in the labors of men and shall not be scourged with men—that is, who are utterly forsaken by thee, whose amendment and correction thou dost not seek.
+
+**The same.**[^v2-xxiii-m69]
+
+But I desire to be purified through all afflictions, only that I may not be reserved for eternal punishments and torments. If it pleases thee to inflict losses, I endure them. If it pleases thee that all my resources perish, let them perish, only let not my soul perish before thee. If through the death of dear ones and relatives thou wishest me to be purified, let them also die, that they too may be freed from bonds of this kind; let children be taken away while they are still boys and, placed in tender years, have not yet been stained with the heavier filth of sins. Therefore I am prepared to be amended and beaten with all scourges, and I refuse none of these things, only that I may escape the punishments of eternal fire.
+
+<!-- source: PA155 -->
+
+**Hilary, On Psalm 118.**[^v2-xxiii-m70]
+
+Peace is dangerous to idle faith, and snares are easy for untroubled watches. But frauds do not quickly capture a man exercised in wars, and there is need of a glorious struggle, that the crown of victory may be borne away.
+
+**Cyprian, Against Demetrianus, tractate 1.**[^v2-xxiii-m71]
+
+He feels punishment from the world's adversities whose joy and glory are wholly in the world. He mourns and weeps if it goes ill with him in the world, for whom it cannot go well after the world, whose whole fruit of living is taken here, whose whole consolation is ended here, whose fleeting and brief life reckons some sweetness of pleasures here, since when it has departed from here, punishment alone remains for his pain.
+
+But those have no pain from the incursion of present evils who have confidence in future good things. Indeed, we are neither dismayed by adversities nor broken, nor do we grieve, nor do we murmur in any loss of possessions or illness of the body. Living more in spirit than in flesh, by firmness of mind we conquer infirmity of body; through the very things which torment and weary us, we know and trust that we are proved and strengthened.
+
+**Cyprian, Letters, book 1, letter 4.**[^v2-xxiii-m72]
+
+It makes no difference to us either by whom or when we are killed, since we are to receive from the Lord the reward of death and blood. The condition of those must be wept for and lamented whom the devil so blinds that, not considering the eternal punishments of hell, they endeavor already to imitate the advent of the approaching Antichrist.
+
+**Chrysostom, On Philippians, chapter 3, sermon 13.**[^v2-xxiii-m73]
+
+There is nothing so unsuitable and alien to a Christian as to seek rest and recreation and to be too much attached to the present life. It is alien to our profession and warfare. Thy Lord was crucified, and dost thou seek rest? Thy Lord was fastened to the cross, and dost thou indulge in delights?
+
+**Chrysostom, On Matthew, chapter 4, homily 13.**[^v2-xxiii-m74]
+
+For whom the Lord loves he corrects. Therefore, when we enjoy prosperity while living in wickedness, then especially ought we to grieve. For we must indeed always fear when sinning, but especially when we suffer nothing sorrowful. For when he exacts punishments from each of us in parts, he makes his very displeasure lighter for us. But when by patience he seems to overlook our offenses, he reserves us, remaining in evils, for the greatest punishment. For since tribulation is not lacking to the righteous, much more must it be awaited by sinners.
+
+**Ambrose, On Psalm 118.**[^v2-xxiii-m75]
+
+Unexercised faith quickly grows languid, and when idle it is tried by frequent troubles. A cunning assailant breaks through remiss watches; but external deceit instructs the man accustomed to war, and the palm of a glorious victory advances him. Therefore peace is material for the corruption of faith.
+
+<!-- source: PA155-IA1 -->
+
+**Ambrose, On Luke, book 4, chapter 43.**[^v2-xxiii-m76]
+
+Therefore let us not fear temptations, but rather glory in temptations, saying: When we are weak, then we are strong, for then the crown of righteousness is woven.
+
+**Ambrose, On Duties, book 1, chapter 16.**[^v2-xxiii-m77]
+
+Why dost thou demand the crown too hastily, before thou conquerest? Why wipe off the dust? Why dost thou desire to rest? Why art thou eager to feast before the stadium is dismissed? The people still watch, the athletes are still in the arena, and dost thou already seek leisure?[^v2-xxiii-n16]
+
+**The same.**[^v2-xxiii-m78]
+
+Therefore those who have set their pursuits upon delights, luxury, plunder, gain, and honors are spectators rather than fighters. They have the gain of labor; they do not have the fruit of virtue. They cherish leisure; by craft and wickedness they heap up piles of riches, but they shall pay, though late, the penalty of their wickedness. Their rest is in hell, but thine in heaven. Their house is in the sepulcher, but thine in Paradise.
+
+**Ambrose, On Isaac.**[^v2-xxiii-m79]
+
+There are many who seek Christ in leisure and do not find him; and there are those who seek him in persecution and quickly find him. He is present in the dangers of his faithful ones.
+
+**Augustine, On Psalm 74.**[^v2-xxiii-m80]
+
+The whole human life upon earth is temptation. Nor should the prosperous life be chosen, as though only adversity were to be avoided; rather, both must be guarded against: the former lest it corrupt, the latter lest it break, so that for each man, in whatever state of affairs he lives in this life, there may be no refuge except God, nor any joy except in his promises. For this life, abounding in happiness of whatever kind, deceives many, but God deceives no one.
+
+**Augustine, On Psalm 85.**[^v2-xxiii-m81]
+
+Therefore whatever prosperous thing comes, brethren, is more to be feared. The things which ye think prosperous are rather temptations. An inheritance comes, abundance of possessions comes, the overflowing fullness of I know not what happiness abounds. These are temptations; beware lest they corrupt you.
+
+**Augustine, On Psalm 91.**[^v2-xxiii-m82]
+
+Therefore let our desire grow. We are Christians only for the sake of the future world. Let no one hope for present good things, let no one promise himself the happiness of the world because he is a Christian; but let him use present happiness as he can, how he can, when he can, as much as he can. When it is present, let him give thanks to God consoling him; let him be grateful everywhere, ungrateful nowhere. Let him be grateful to the Father consoling and caressing him, and grateful to the Father amending and scourging him and giving discipline. For he always loves, whether he caresses or threatens; and let him say what ye heard in the Psalm: It is good to confess unto the Lord and to sing unto thy name, Most High.
+
+<!-- source: PA156 -->
+
+**Augustine, On Psalm 93.**[^v2-xxiii-m83]
+
+Nevertheless let him not be of a vain and childish understanding, so as to say: My father loves my brother more, whom he permits to do whatever he wishes; if I move against my father's command, I find scourges. Rejoice thou beneath scourges, because the inheritance is preserved for thee, because the Lord will not reject his people. He amends for a time; he does not condemn forever. But those he spares for a time, he condemns forever. Choose for thyself: dost thou wish temporal labor or everlasting punishment, temporal happiness or everlasting life? What does God threaten? Everlasting punishment. What does God promise? Everlasting rest. That in which God scourges the good is temporal; that in which he spares the evil is temporal. For the Lord will not reject his people.
+
+**Augustine, On True Innocence.**[^v2-xxiii-m84]
+
+The sorrow of one suffering unjust things is better than the gladness of one doing unjust things.
+
+**The same.**[^v2-xxiii-m85]
+
+In the present life temporal delights are sweet and temporal tribulations bitter. But who would not drink the cup of tribulation, fearing the fire of hell? And who would not despise the sweetness of the world, longing for the good things of eternal life?
+
+**The same.**[^v2-xxiii-m86]
+
+The sufferings of this time are not worthy of the glory to come, which shall be revealed in us. Let the world rage and roar, thunder with tongues, flash with weapons: whatever it has done, how much will it be beside that which we are to receive? I weigh what I suffer against what I hope for; this indeed I feel, that I hope for, and nevertheless what is hoped for is incomparably greater than what is taken away. Whatever it is that rages against Christ's name, if it can be overcome, it is bearable; if it cannot, it profits for obtaining the reward sooner, and the faithful man, with the end of temporal evil, passes into the reception of eternal good.
+
+**Cyril, On John, book 6, chapter 20.**[^v2-xxiii-m87]
+
+Just as friendship with this world is hostile to God, and he who wishes to be a friend of this world is constituted God's enemy, so, conversely, enmity with this world is friendly to God, and he who wishes to be an enemy of this world becomes God's friend. For those whom the world casts out as abortions, Christ receives as most beloved sons.
+
+**Bernard, On the Song of Songs, sermon 42.**[^v2-xxiii-m88][^v2-xxiii-n30]
+
+God is more angry when he is not angry. I wish thee to be angry with me, Father of mercies, namely with that anger by which thou correctest the wanderer, not that by which thou thrustest him off the way. That kindly punishment of thine spares us; dreadful overlooking nourishes us. For not when I am ignorant, but when I feel thee angry, then especially I trust thee to be propitious. For when thou hast been angry, thou wilt remember mercy.
+
+<!-- source: PA156-IA1 -->
+
+## Question VI. Why does it go well with the ungodly in this life, and ill with the good?
+
+**Answer.**
+
+**Chrysostom, On John, chapter 5, homily 37.**[^v2-xxiii-m89]
+
+For what reason, thou sayest, are not all punished? For we see many, and indeed most wicked men, wantoning in good bodily health and prosperous fortune. Let us therefore be unwilling to admire them, but rather lament them. For that they suffer no adversity in this life is an argument of greater punishment in the future. Paul also signified this in these words: While we are judged by the Lord, we are corrected, so that we may not be condemned with this world. For here is correction, there punishment.
+
+**Ambrose, On Duties, book 1, chapter 16.**[^v2-xxiii-m90]
+
+But perhaps thou wilt say: Why do the ungodly rejoice? Why do they live luxuriously? Why do they themselves not also labor with me? Because those who have not enrolled for the crown are not held to the labor of the contest; those who have not descended into the stadium do not pour oil over themselves or smear themselves with dust. Injury awaits those for whom glory remains. The perfumed are accustomed to watch, not to fight, not to endure sun, heats, dust, and showers.
+
+**The same.**[^v2-xxiii-m91]
+
+Therefore those who have set their pursuits upon delights, luxury, plunder, gain, and honors are spectators rather than fighters. They have the gain of labor; they do not have the fruit of virtue. They cherish leisure; by craft and wickedness they heap up piles of riches, but they shall pay, though late, the penalty of their wickedness. Their rest is in hell, but thine in heaven. Their house is in the sepulcher, but thine in Paradise.
+
+**Augustine, Sermon on Patience.**[^v2-xxiii-m92]
+
+Do not be indignant, brethren, if the evil flourish in the world and ye suffer adversity. For it does not belong to the Christian religion to be exalted in temporal things, but rather to be cast down. For the evil have nothing in heaven, and ye ought to have nothing on earth; but in hope of that good toward which ye strive, whatever happens on the way, ye ought to rejoice.
+
+## Question VII. The wind carries off chaff, not wheat. Gold is purified in the fire, not consumed.
+
+**Answer.**
+
+**Tertullian, On Flight in Persecution.**[^v2-xxiii-m93]
+
+This is that winnowing shovel which even now cleanses the Lord's altar, namely the Church, winnowing the confused heap of the faithful and separating the wheat of martyrs and the chaff of deniers. For these are the ladders which Jacob dreams, showing to some an
+
+<!-- source: PA157 -->
+
+ascent into the higher things, to others a descent into the lower. Thus persecution can also be understood as a contest. By whom is the contest proclaimed except by him who sets forth the crown and rewards? Thou readest the proclamation of this contest in the Apocalypse, with what rewards he invites to victory, especially those who have properly conquered in persecution, struggling victoriously in truth not against flesh and blood, but against spiritual wickedness. Thus thou wilt recognize that the judgment of the contest belongs to the same master of the games who invites to the reward.
+
+**Origen, On Luke, homily 26.**[^v2-xxiii-m94]
+
+I judge that temptations are understood by the wind, which, when the heap of believers is confused, demonstrate that some are chaff, others wheat. For when thy soul has been overcome by some temptation, the temptation has not changed thee into chaff; but since thou wast chaff, namely light and unbelieving, the temptation showed thee to be what thou wast in hiding. But conversely, when thou bravely bearest trials, the temptation does not make thee faithful and patient, but brings into the open the virtue of patience and fortitude which was in thee and was hidden. For the Lord says: I afflicted thee and visited thee with want, that the things which were in thy heart might become manifest.
+
+**Cyprian, On Mortality, sermon 4.**[^v2-xxiii-m95]
+
+Unless a battle has preceded, there can be no victory; when there has been victory in the encounter of battle, then a crown also is given to the victors. For a pilot is recognized in the tempest, a soldier proved in the battle line. Boasting is delicate when there is no danger; conflict in adversity is the proving of truth. A tree founded upon a deep root is not moved when winds press upon it; and a ship made solid by strong joints is struck by waves and is not pierced; and when the threshing floor threshes the crops, the wind disregards the strong and robust grains, while empty chaff is carried off by the bearing blast.
+
+**Chrysostom, On Patience and Endurance, homily 4.**[^v2-xxiii-m96]
+
+And just as gold, although immersed in waters, displays its own appearance, or, if it falls into the melting furnace, appears again more splendid: mud or hay, if it falls into water, the latter withers and the former dissolves; or if it falls into fire, the former is baked and the latter burned. So certainly also the righteous man and the sinner: the former, whether he enjoys respite, remains more splendid, like gold immersed in water, or falls into temptation, will become more splendid, like gold tried by fire. But the sinner, whether he obtains respite, is dissolved and withers, like hay and mud lingering in water, or sustains temptation, is burned and destroyed, like mud and hay by fire.
+
+**Cyril, On John, book 7, chapter 10.**[^v2-xxiii-m97]
+
+The souls of the righteous are in God's hand, and the torment of malice will not touch them. And no one shall snatch them from my hand—that is, from my power—says the Lord. For those whom Christ has once admitted by predestining them, no force of diabolical temptation, no savagery of human persecution, can take away from his lot and side.
+
+<!-- source: PA157-IA1 -->
+
+**Augustine, On the Barbarian Time, chapter 3.**[^v2-xxiii-m98][^v2-xxiii-n17]
+
+If thou art gold, why dost thou fear chaff? Why dost thou fear fire? Ye will indeed be together in the furnace, but the fire turns the chaff into ashes and takes away thy impurities. If thou art wheat, why dost thou fear the threshing instrument? Thou wilt not appear as thou wast before in the ear unless the instrument, by crushing, has separated the chaff from thee. If thou art oil, why dost thou fear the pressure of the press? Thy appearance will not be disclosed unless the weight of the stone has also separated the lees from thee, etc.
+
+**Augustine, The City of God, book 1, chapter 8.**[^v2-xxiii-m99]
+
+As under one fire gold shines and chaff smokes, and under the same threshing instrument straw is broken and grain purified, nor are lees confused with oil because they are pressed out by the same weight of the press: so one and the same force rushing upon men proves, purifies, and refines the good, condemns, devastates, and destroys the evil. Hence in the same affliction the evil curse and blaspheme God, but the good pray and praise. So great a difference is made not by what things, but by what sort of man each one is who suffers. For, agitated by an equal movement, filth exhales horribly and ointment gives forth a sweet fragrance.
+
+## Question VIII. He who refuses to bear the cross is alien to faith and Christ. With what fortitude and constancy must evils be endured?
+
+**Answer.**
+
+**Cyprian, Letters, book 1, letter 5.**[^v2-xxiii-m100]
+
+But we exhort you by our common faith, by the true and simple love of our heart toward you, that ye who have conquered the adversary in this first encounter may hold your glory with brave and persevering virtue. We are still in the world, still stationed in the battle line; daily we fight for our life. Effort must be made that after these beginnings we also come to increase, and that what ye have already begun to be through happy first lessons may be completed in you. It is little to have been able to obtain something; it is more to be able to preserve what has been obtained. As also faith itself and saving birth quicken, not when received, but when guarded. Nor does attainment at once, but consummation, preserve a man for God.
+
+**The same.**[^v2-xxiii-m101]
+
+We must persevere in the confined and narrow journey of praise and glory. And although quiet, humility, and the tranquillity of good conduct befit all Christians, according to the Lord's voice, who regards no one except the humble and quiet man who holds his words, nevertheless confessors ought the more to observe and fulfill this, ye who have been made an example to the other brethren, according to whose conduct the life and acts of all ought to be stirred.
+
+**The same, book 4, letter 6.**[^v2-xxiii-m102]
+
+If we could escape death, we would deservedly fear to die. But
+
+<!-- source: PA158 -->
+
+since a mortal must die, let us embrace the occasion coming from the divine promise and favor, and let us undergo the end of death with the reward of immortality; nor let us fear to be killed, since it is certain that when we are killed we are crowned. Nor, most beloved brethren, let anyone, when he has seen our people driven to flight by fear of persecution and scattered, be troubled because he does not see the brotherhood assembled or hear the bishops teaching.
+
+**The same.**[^v2-xxiii-m103]
+
+But how grave is the case of a Christian man, a servant unwilling to suffer, when the Lord suffered first, and we unwilling to suffer for our sins, when he, having no sin of his own, suffered for us! The Son of God suffered that he might make us sons of God, and does a son of man not wish to suffer, that he may persevere in being a son of God? If we labor under the world's hatred, Christ first sustained the world's hatred. If in this world we endure reproaches, if flight, if torments, the Maker and Lord of the world experienced heavier things.
+
+**Chrysostom, On 2 Corinthians, chapter 1.**[^v2-xxiii-m104]
+
+Therefore let us not be dismayed in mind in temptations. For no one who leads a delicate life shares with Christ, none, I say, of those who live softly and dissolutely. But he who dwells in afflictions and temptations, who enters by the narrow way, he at last stands near him, since he himself also entered by this way, as he also says: The Son of man has nowhere to lay his head. Therefore do not grieve when thou art afflicted, considering first with whom thou hast fellowship; then, how thou art purified through temptations; finally, how much gain thou makest. For nothing else is troublesome than to have God offended. If this is absent, neither affliction nor snares nor any other thing can bring trouble to a mind rightly wise. But as, if thou immersest a small spark in deep water, thou wilt immediately extinguish it, so any great dejection of mind, if it falls upon a good conscience, perishes and easily vanishes.
+
+**Chrysostom, On Philippians, chapter 3, sermon 13.**[^v2-xxiii-m105]
+
+There is nothing so unsuitable and alien to a Christian as to seek rest and recreation and to be too much attached to the present life; it is alien to our profession and warfare. Thy Lord was crucified, and dost thou seek rest? Thy Lord was fastened to the cross, and dost thou indulge in delights?
+
+**Ambrose, On Psalm 118.**[^v2-xxiii-m106]
+
+For certainly, since the judgment has been defined that all who wish to live godly in Christ Jesus suffer persecutions, he who does not suffer persecutions seems to be disowned, because he is not of a pious intention in Christ. For battles pursue the devotion of faith. If struggles are lacking, I fear that he who has ceased to struggle may seem to be absent.
+
+**Ambrose, On the Psalm “Blessed Are the Undefiled,” etc.**[^v2-xxiii-m107]
+
+This is magnificent: if, subjected to reproaches, thou praisest God's judgment; if, vexed by illness, thou exultest in God's judgment; if want does not hold thee back from praising God's righteousness.
+
+<!-- source: PA158-IA1 -->
+
+**Ambrose, On Luke, book 4, chapter 4.**[^v2-xxiii-m108]
+
+Therefore let us not fear temptations, but rather glory in temptations, saying: When we are weak, then we are strong, for then the crown of righteousness is woven.
+
+**Ambrose, On Psalm 118, sermon 20.**[^v2-xxiii-m109]
+
+If thou avoidest the persecutor, thou castest away Christ. He who permits himself to be tried that he may conquer—where the devil has seen him, there he prepares snares, there he brings up the engines of temptations, there he weaves deceits, that, if he can, he may shut him out. But where the devil fights, there Christ stands by; where the devil besieges, there Christ is enclosed, there he defends the enclosures of spiritual walls. Therefore he who flees the persecutor also refuses the defender.
+
+**Augustine, On Patience, chapter 2.**[^v2-xxiii-m110][^v2-xxiii-n29]
+
+The impatient, while unwilling to suffer evils, do not bring it about that they are rescued from evils, but that they suffer graver evils. But the patient, who prefer to bear evils without committing them rather than commit them by not bearing them, both make lighter the things which they suffer through patience, and escape those by which they would not be overwhelmed through impatience. But they lose eternal and great good things, while they do not yield to temporal and brief evils.
+
+**The same, chapter 3.**[^v2-xxiii-m111]
+
+Let us consider, most beloved, how many hard things men sustain in labors for things which they love viciously; and the more they think themselves made happier by these things, the more unhappily they covet them. How many most dangerous and troublesome things are most patiently endured for false riches, how many for vain honors, how many for playful affections! We see men covetous of money and glory, that they may attain the things desired and not lack those obtained, endure suns, showers, ice, waves, and most stormy tempests, the rough and uncertain things of wars, the blows of monstrous wounds and horrible injuries, not through unavoidable necessity, but through culpable will.
+
+**The same, chapter 7.**[^v2-xxiii-m112]
+
+Nevertheless, when men wonderfully endure many horrible things for lusts or even crimes, and finally for this temporal life and safety, they sufficiently admonish themselves how much must be endured for a good life, that it may afterward also be eternal, and secure in true happiness without any limit of time and without any loss of its usefulness. More in the same place.
+
+## Question IX. Great evils must be undertaken with greater fortitude. For the more laborious the struggles, the more glorious the victory.
+
+**Answer.**
+
+**Tertullian, Against the Gentiles, chapter 45.**[^v2-xxiii-m113]
+
+But victory is to obtain that for which thou hast struggled. That victory has both the glory of pleasing God and the spoil of living forever. But certainly we are overcome when we obtain it; therefore we conquer when we are killed. Finally, we escape when we are led away.
+
+<!-- source: PA159 -->
+
+Though ye now call us “faggot-men” and “half-as men,” because, bound to the stake of half a board, we are burned within a circuit of branches: this is the garb of our victory; this is our palm-embroidered garment; on such a chariot we triumph.[^v2-xxiii-n18] Deservedly, therefore, we do not please the conquered. For on this account we are reckoned desperate and ruined. But this desperation and ruin among you, in the cause of glory and fame, raise the standard of virtue. Mucius willingly left his right hand upon an altar: O sublimity of mind! Empedocles gave his whole self to the Etnean fires of the Catanians: O vigor of mind! A certain foundress of Carthage gave herself to a pyre as a second marriage: O praise of chastity![^v2-xxiii-n19] Regulus, lest he alone should live in exchange for many enemies, suffers torments throughout his body: O brave man, and victor in captivity! Anaxarchus, when he was being pounded to death with a pestle for barley, said: Pound, pound the bag of Anaxarchus, for thou dost not pound Anaxarchus: O magnanimity of the philosopher, who even jested about such an end of his!
+
+I pass over those who bargained for praise by their own sword or some other milder kind of death. For behold, contests of torments also are crowned by you. An Attic harlot, when the executioner was already weary, finally spat her chewed tongue into the face of the raging tyrant, that she might spit out her voice also, lest she be able to confess the conspirators, even if, conquered, she had wished to. Zeno of Elea, consulted by Dionysius as to what philosophy supplied, when he had answered “contempt of death,” subjected to the tyrant's unendurable scourges, sealed his opinion even unto death. Certainly the scourges of the Spartans, made more bitter beneath the eyes even of exhorting relatives, confer as much honor upon the house as they have shed blood. O glory permitted because human, to which neither ruined presumption nor desperate persuasion is imputed! In contempt of death and of every manner of cruelty, the mind is permitted to suffer as much for country, empire, and friendship as it is not permitted for God. And nevertheless for all those ye cast statues, inscribe images, and carve titles; ye supply, namely, eternity as far as ye can through monuments, and in a manner resurrection for the dead themselves. He who hopes for this true resurrection from God, if he suffers for God, is mad!
+
+**Tertullian, To Scapula.**[^v2-xxiii-m114]
+
+When Arrius Antoninus was pursuing persecution insistently in Asia, all the Christians of that city offered themselves in a body before his tribunals. When he had ordered a few to be led away, he said to the rest in Greek: O wretched men, if ye wish to die, ye have cliffs and nooses. That is: O miserable men, if it pleases you to perish, do ye lack cliffs or ropes?[^v2-xxiii-n20]
+
+**Tertullian, Against the Gentiles, chapter 2.**[^v2-xxiii-m115]
+
+And yet we find that even inquiry against us is forbidden. For Pliny the Younger, when he governed a province, having condemned certain Christians and driven others from their rank, but nevertheless troubled by their very multitude as to what he should do with the rest, then consulted the emperor Trajan, alleging that apart from their obstinacy in not sacrificing, he had discovered nothing else concerning their rites than assemblies before dawn for singing to
+
+<!-- source: PA159-IA1 -->
+
+Christ and God and for binding themselves to discipline, forbidding homicide, adultery, fraud, faithlessness, and other crimes. Then Trajan wrote back that people of this kind should indeed not be sought out, but that those presented ought to be punished. O judgment confused by necessity! He denies that they should be sought as though innocent, and orders that they should be punished as though guilty. He spares and rages, overlooks and punishes. Why dost thou ensnare thyself by thine own judgment? If thou condemnest, why dost thou not also seek? If thou dost not seek, why dost thou not also acquit?
+
+**Tertullian, On Flight in Persecution.**[^v2-xxiii-m116]
+
+For the more frequent the persecutions which threaten, the more care must be taken to examine how faith ought to receive them.
+
+**Tertullian, To Scapula.**[^v2-xxiii-m117]
+
+We indeed neither dread nor greatly fear those things which we suffer from the ignorant, since we have come to this sect having accepted its condition, so as to enter these battles even having bargained away our souls: desiring to obtain the things which God promises, and fearing to suffer the things which he threatens for a contrary life. Indeed we contend with all your cruelty, even breaking forth of our own accord, and rejoice more when condemned than when acquitted.
+
+**Origen, On Exodus, homily 3.**[^v2-xxiii-m118]
+
+The more constantly and strongly we stand, the weaker and more powerless Pharaoh will be. But if we begin to be either weak or doubtful, he will become stronger and more constant against us, and that will truly be fulfilled in us of which Moses gave the figure. For when he raised his hands, he conquered Amalek; but if, as though weary, he lowered them and let down his weak arms, Amalek grew strong. Therefore let us also raise our arms in the power of Christ's cross and lift up holy hands in prayer in every place without anger and disputation, that we may obtain the Lord's help. For the apostle James also exhorts this same thing, saying: But resist the devil, and he will flee from you. Therefore let us act with all faith, so that Satan may not only flee from us, but also be crushed beneath our feet. Thus Pharaoh also was submerged in the sea and extinguished in the depth of the abyss. But if we depart from the Egypt of vices, we shall escape the waves of the world as upon solid ground through Jesus Christ our Lord.
+
+**Basil, On Holy Baptism.**[^v2-xxiii-m119]
+
+When thou art despoiled of anything, do not litigate; when thou art hated, love; when thou sufferest persecution, endure; when thou hearest blasphemy, console; die to sin; be crucified with Christ. Transfer all thy love to the Lord. But these things are difficult! Yet what good thing in the world is easy? Who, sleeping, has erected a trophy? Who, indulging in delights and yielding to the measures of songs, has been crowned with crowns of fortitude? No one has carried off the prize without running. Labors generate glory; labors offer crowns. Through many tribulations we must enter the kingdoms of heaven, which
+
+<!-- source: PA160 -->
+
+I also perceive. But blessedness in the kingdom of heaven receives these tribulations; pain and the sorrow of hell await the labors of sin.
+
+**Ambrose, On Psalm 118, sermon 20.**[^v2-xxiii-m120]
+
+But there is not one persecutor; he has many ministers. Yet let him not terrify thee, for through many tribulations we must enter the kingdom. If there are many persecutions, there are many provings; where there are many crowns, there are many struggles. Therefore it profits thee that there are many persecutors, so that amid many persecutions thou mayest more easily find how thou mayest be crowned.
+
+**Ambrose, On Luke, book 4, chapter 4.**[^v2-xxiii-m121]
+
+No one can be crowned unless he has conquered; no one can conquer unless he has first struggled. The fruit of the crown itself is also greater where the labor is greater. For confined and narrow is the way which leads to life, but broad and spacious that which leads to death. Therefore we ought never to fear temptation, for it is the cause of victory, the material of triumphs.
+
+**Ambrose, On Duties, book 1, chapter 15.**[^v2-xxiii-m122]
+
+No one can receive the reward unless he has struggled lawfully. Nor is victory glorious except where the struggles have been laborious.
+
+**Augustine, On True Innocence, chapter 99.**[^v2-xxiii-m123]
+
+Let present evils be endured until the promised blessedness comes; let the unfaithful be borne by the faithful. In this time the cause of the righteous is better: the more sharply they are hindered, the more gloriously they are crowned.
+
+## Question X. Why does God sometimes keep the saints longer under the cross and permit them to be afflicted? Why does God delay help in temptation? We must not depart from God; for he does not forsake his own forever, but turns mourning into joy.
+
+**Answer.**
+
+**Chrysostom, On Genesis, chapter 20, homily 45.**[^v2-xxiii-m124]
+
+Therefore, beloved, let us also have the same patience as that righteous man, and let us never be fainthearted, but be lifted up by good hope, knowing that neither the difficulty of things nor any human thing can be an obstacle to us, if God's grace ever wishes to declare its liberality. For whenever he nods, all things yield and obey him, difficult things become easy, and impossible things possible. Only let us preserve firm faith in him; looking to the greatness of his power, let us become superior to all human things.
+
+**Chrysostom, On Peace and Endurance, homily 4.**[^v2-xxiii-m125]
+
+For God can dissolve all things by grace this very day; but until he sees us purified, until he sees conversion accomplished and repentance firm and unshaken, he does not dissolve the tribulation.
+
+<!-- source: PA160-IA1 -->
+
+For the goldsmith does not take gold out of the melting furnace until he has seen it well purified; thus also God does not remove this cloud until he has thoroughly amended us. For he who permits temptation himself knows also the time for dissolving temptation. And as the harpist neither stretches a string so that he does not allow it to break, nor loosens it beyond measure lest he harm the concord of harmony, so God also acts: he places our soul neither in continual respite nor in long tribulation, doing both according to his wisdom.[^v2-xxiii-n21] For he does not permit us to possess continual respite, lest we become more sluggish; nor, again, does he permit us to be in continual tribulation, lest we sink down or despair. Therefore let us leave to him the time for ending adversity; but let us only live in holiness.
+
+**Augustine, On Psalm 33.**[^v2-xxiii-m126]
+
+The righteous cried out, and the Lord heard them, and rescued them from all their tribulations. But I cried out, and he did not rescue me. Either I am not righteous, or I do not do what he commands me, or perhaps he does not see me. Do not fear; only do what he commands. Even if he does not rescue thee bodily, he will rescue thee spiritually. For he who took the three boys from the fire—did he take the Maccabees from the flame? Did not the former sing hymns in the fires, the latter breathe their last in the fires? Is not the God of the three boys himself also the God of the Maccabees? He rescued those and did not rescue these? Nay, he rescued both. But he rescued the three boys in such a way that the carnal might be confounded. But the Maccabees he rescued in this way for this reason: that those who persecuted might go into greater punishments when they thought that they had overwhelmed God's martyrs.
+
+**Bernard, On the Psalm “He Who Dwells,” etc., sermon 5.**[^v2-xxiii-m127]
+
+For I wish you to be forewarned of this: that no one upon earth will live without temptation, so that he from whom some temptation is perhaps removed may securely await another—or perhaps not securely, but rather fearfully—and thus ask to be delivered from it, and never dare promise himself perfect freedom or rest in the body of this death. In this matter we must consider so kindly a dispensation of divine loving-kindness toward us, that he allows us to be occupied longer by certain temptations lest perhaps more dangerous ones arise, but frees us more quickly from others, so that we may be exercised in others which he foresees will be more useful to us.
+
+**Bernard, On the Degrees of Humility.**[^v2-xxiii-m128]
+
+As a physician uses not only ointment but fire and iron, with which he cuts and burns everything superfluous which has grown in a wound that must be preserved, lest it hinder the health proceeding from the ointment: so God, the physician of souls, provides temptations of this kind for the soul, sends tribulations by which, afflicted and humbled, it may turn joy into mourning.
+
+**Hilary, On Psalm 125.**[^v2-xxiii-m129]
+
+Tribulations indeed come, but they will not remain; persecutions come, but they will not persist. Many wish to reduce the freedom of our faith to captivity, but of our confession, which in
+
+<!-- source: PA161 -->
+
+Christ we possess, no one is master. For the sinner's rod is not left over our lot. For the Lord is round about his people forever, lest, conquered and wearied by the rule of the rod, we stretch out our hands to iniquity. But when the rod has fallen, it will be taken away; and when the sinner has pressed upon us, he will not be left. Whatever we suffer from God's adversaries is brief, and it has the reward of victory, although it does not have the labor of a long battle. The Lord is present, even if some force presses upon us.
+
+## Question XI. Whether in persecution one ought to flee, or rather to persevere and, by persisting, ask help from God.
+
+**Answer.**
+
+**Tertullian, On Flight in Persecution.**[^v2-xxiii-m130]
+
+Do ye not know that God is Lord of all? And if God wishes it, then thou wilt suffer persecution; but if he is unwilling, the nations will be silent. Believe it certainly, if indeed thou believest in that God without whose will not even a sparrow worth one as falls to the earth. But we, I think, are superior to many sparrows. Therefore, if it is established from whom persecution comes, we can now introduce thy counsel and determine from this very point already treated that one must not flee in persecution. For if persecution comes from God, what comes from God must by no means be fled. As thou weighest a twofold reason: because what comes from God ought neither to be avoided nor can be escaped. It ought not to be avoided, because it is good. For everything which has seemed good to God must necessarily be good.
+
+**The same.**[^v2-xxiii-m131]
+
+Therefore those who think that one must flee either reproach God with evil, if they flee persecution as an evil—for no one avoids good—or think themselves stronger than God, who suppose that they can escape if God has wished something of this kind to happen. But I flee, he says, as far as my part is concerned, lest I perish if I deny. It is his part, if he wishes, to bring me back into public even as I flee. Answer me this first: art thou certain that thou wilt deny if thou dost not flee, or uncertain? For if certain, thou hast already denied, because by presuming that thou wilt deny thou hast pledged that which thou hast presumed; and already thou fleest vainly lest thou deny, because if thou art going to deny, thou hast already denied. But if thou art uncertain, why, from the equal uncertainty of fear between either outcome, dost thou not also presume that thou canst confess and be saved the more by fleeing the less, as thou presumest that thou wilt deny in order to flee? Even now either both are in us, or all is in God. If it is in us to confess or deny, why do we not presume what is better—that is, that we shall confess? Unless thou art willing to confess, thou art unwilling to suffer. But to be unwilling to confess is to deny. But if all is in God, why do we not leave all to his decision, acknowledging his strength and power: that just as he can bring us into public while fleeing, so he can also overshadow us when not fleeing, indeed when dwelling even in the midst of the people?
+
+<!-- source: PA161-IA1 -->
+
+**The same.**[^v2-xxiii-m132]
+
+I do what is mine: I do not depart. God himself, if he wishes, will protect me. This rather is ours: to stand under God's decision, than to flee under our own.
+
+**The same.**[^v2-xxiii-m133]
+
+First indeed, if persecution is from God, how is it that the same one who inflicts it also commands it to be fled? If he wished it to be escaped, he would better not send it, lest he seem to violate his will by another will. For he wished us either to suffer persecution or to flee. If to flee, how to suffer? If to suffer, how to flee? But now, how great is the inconsistency of judgments in commanding flight and inviting to suffering contrary to flight! He who shall have confessed me, I also shall confess him before my Father. How will the fleeing man confess? How will the confessing man flee? He who shall have been ashamed of me, I also shall be ashamed of him before the Father. If I avoid suffering, I shame confession. Happy are those who have suffered persecution for the sake of my name. Unhappy, therefore, those who, fleeing according to the command, will not have suffered. He who endures unto the end shall be saved. Why then, commanding me to flee, dost thou wish me to endure unto the end?
+
+**The same.**[^v2-xxiii-m134]
+
+He himself also asked the Father that, if it could be done, the cup of suffering might pass from him. Ask thou also, but standing as he did; but asking only, and adding also the rest: Yet not what I will, but what thou wilt. But how wilt thou ask this while fleeing, thyself supplying for thyself the removal of the cup, doing not what the Father wishes, but what thou wishest?
+
+**The same.**[^v2-xxiii-m135]
+
+But he who commands us to shine as sons of light does not command us to be hidden by flight as sons of darkness. He commands us to stand immovable, certainly not movable by flight; and girded—for flight or for the encounter of the Gospel? He also displays arms, which would not be necessary for those about to flee, among them also the shield by which ye may extinguish the devil's darts, doubtless resisting and receiving all his force. Therefore John also teaches that souls must be laid down even for the brethren, much more for the Lord. This cannot be fulfilled by those who flee.
+
+**The same.**[^v2-xxiii-m136]
+
+But, omitting the divine exhortations, they rather apply to themselves that little Greek verse of worldly sentiment: He who fled will fight again. So that perhaps he may flee again also! And when will he conquer who, when he has fled, has been conquered? He presents a good soldier to Christ his commander, who, so fully armed by the apostle, when he hears the trumpet of persecution, deserts the day of persecution! I also shall answer something from the world: Is it so very miserable to die? Let him die in whatever manner, either conquered or victor. For even if he falls by denying, he has nevertheless fought with torments. I prefer one to be pitied rather than one to be ashamed of. More beautiful is the soldier lost in a fight, in battle, than safe in flight.[^v2-xxiii-n22]
+
+<!-- source: PA162 -->
+
+**Tertullian, On Flight in Persecution.**[^v2-xxiii-m137]
+
+He is Lord, he is powerful, all things are his. Wherever I may be, I am in his hand; let him do what he wishes. I do not depart, and if he wishes me to perish, let him himself destroy me while I preserve myself for him.
+
+**The same.**[^v2-xxiii-m138]
+
+Moreover, if it is neither fitting, indeed not even lawful, for those who preside over the flock to flee when wolves rush in—for he who pronounced such a shepherd evil certainly condemned him, and everything condemned is without doubt made unlawful—therefore the rulers of the Church ought not to flee in persecution.
+
+**The same, at the end.**[^v2-xxiii-m139]
+
+He who fears to suffer cannot belong to him who suffered. But he who does not fear to suffer will be perfect in the love of God. For perfect love casts fear outside, and therefore many are called, few chosen. For it is not asked who is ready to follow the broad way, but who the narrow. And therefore the Paraclete is the necessary guide of all truths, the exhorter to all endurance. Those who have received him have known neither to flee persecution nor to buy it off, having him who will be for us, as he will speak in interrogation, so also help in suffering.
+
+**Tertullian, To Scapula.**[^v2-xxiii-m140]
+
+We indeed neither dread nor greatly fear those things which we suffer from the ignorant, since we have come to this sect having accepted its condition, so as to enter these battles even having bargained away our souls: desiring to obtain the things which God promises, and fearing to suffer the things which he threatens for a contrary life. Indeed we contend with all your cruelty, even breaking forth of our own accord, and rejoice more when condemned than when acquitted.
+
+**Ambrose, book 5, Oration.**[^v2-xxiii-m141]
+
+The same Peter afterward, when Simon had been conquered, while he sowed God's precepts among the people and taught chastity, aroused the minds of the Gentiles. When they were seeking him, Christian souls begged him to withdraw for a little while. And although he was eager for suffering, nevertheless he was moved by consideration of the praying people. For he was asked to preserve himself for instructing and confirming the people. Why say more? At night he began to go out beyond the wall, and, seeing Christ meet him at the gate and enter the city, he said: Lord, whither comest thou? Christ answered: I come to be crucified again. Peter understood that the divine answer pertained to his own cross. For Christ could not be crucified again, who, having undertaken the suffering of death, had put off the flesh. For that he died, he died once; but that he lives, he lives unto God. Therefore Peter understood that Christ was to be crucified again in his servant. And so he returned of his own accord, gave an answer to the Christians who asked, and, immediately seized, through his cross glorified the Lord Jesus. Thou seest therefore that Christ wishes to suffer in his little servants.
+
+<!-- source: PA162-IA1 -->
+
+## Question XII. The patience and fortitude of the godly are from God alone. Satan is frustrated by patience. All evils are conquered by patience.
+
+**Answer.**
+
+Manifold are the spirit's incitements with darts, now small, now very great. But thou shouldst despise small ones for their insignificance, yield to the greatest on account of their surpassing magnitude.[^v2-xxiii-m142][^v2-xxiii-n23] Where injury is less, there is no necessity for impatience; but where injury is greater, there the medicine of patience is more necessary for the injury. Therefore let us strive to sustain the things inflicted by the evil one, so that the rivalry of our evenness of mind may frustrate the enemy's endeavor. But if we ourselves bring some things upon us, either through imprudence or even of our own accord, let us bear equally patiently those things which we impute to ourselves. But if we believe that some things are inflicted by the Lord, to whom should we offer patience more than to the Lord? Indeed, he teaches us also to congratulate ourselves and rejoice at the favor of divine chastisement: I, he says, chastise those whom I love. O that blessed servant, at whose amendment the Lord presses, with whom he deigns to be angry, whom he does not deceive by overlooking him! Therefore on every side we are bound to the duty of exercising patience.
+
+**Chrysostom, On Genesis, chapter 8, homily 25.**[^v2-xxiii-m143]
+
+For such is the custom of the righteous, that when they bear anything for God's sake, they look not at the very things which happen, but, weighing the cause within themselves, easily bear all things. For Paul also, the teacher of the Gentiles, called chains, tribunals, daily dangers, those many and unbearable afflictions, light—not because they were such by nature, but because of the cause for which they happened. For it produced such a judgment that he did not even notice if any grievous things befell him.
+
+**Bernard, Short Sermons, sermon 66.**[^v2-xxiii-m144]
+
+Vincent, who, when grievously tortured, is reported not only to have endured but even steadfastly to have challenged his torturer with these words: Rise up, he says, and rage with the whole spirit of malice; thou wilt see that by God's power I can do more while I am tortured than thou thyself canst who torturest me.
+
+**Bernard, On the Song of Songs, sermon 61.**[^v2-xxiii-m145]
+
+Indeed he will not feel his own wounds while he looks upon that one's wounds. The martyr stands dancing and triumphing, although his whole body is torn and iron searches his sides; not only bravely, but eagerly, he looks around upon the sacred blood bubbling from his flesh. Where then is the martyr's soul at that time? Surely in safety, surely in the rock, surely in Jesus' inward parts, his wounds plainly lying open for entrance. If it were in its own inward parts, it would certainly feel the iron searching them, would not bear the pain, would succumb and deny. But now, dwelling in the rock, what wonder if it has grown hard in the manner of a rock? Nor is this wonderful, if, exiled from
+
+<!-- source: PA163 -->
+
+the body, it does not feel the body's pains. Nor does numbness do this, but love. For sensation is subdued, not lost. Nor is pain absent, but it is overcome or despised. Therefore the martyr's fortitude is from the rock; thence plainly he is able to drink the Lord's cup.
+
+## Question XIII. The cross always follows the confession of faith. Entrance into the kingdom of heaven is open only through bitter things. None of the saints has been crowned without a struggle.
+
+**Answer.**
+
+**Origen, On Exodus, homily 3.**[^v2-xxiii-m146]
+
+For it is certain that before God's word is heard, before divine preaching arises, there is no tribulation, no temptation. For unless the trumpet sounds, war is not joined. But where the trumpet of preaching has shown the signal of war, there affliction follows, there every battle of tribulations arises.
+
+Therefore, from the time Moses and Aaron began to speak to Pharaoh, God's people is afflicted. From the time God's word has been brought forth into thy soul, necessarily a struggle of virtues against vices is stirred within thee.
+
+But before the word came to reprove, vices remained within thee in peace; but where God's word began to distinguish each thing, then great disturbance arises and war is born without treaty.
+
+**Origen, On Numbers, homily 27.**[^v2-xxiii-m147]
+
+Therefore they came to bitter things. Hearing of bitter things, do not be afraid or terrified. For all instruction for the present seems not sweet but bitter; but afterward it yields through itself the sweetest and most peaceful fruit of righteousness to those exercised by it. Thus the apostle James teaches.[^v2-xxiii-n24] Indeed, unleavened bread also is commanded to be eaten with bitterness. Nor is it possible to reach the land of promise unless we pass through bitter things. For as physicians introduce certain bitter things into medicines for the furtherance of health and the soundness of the sick, so also with regard to salvation the physician of our souls wished us to suffer the bitter things of this life through various temptations, knowing that the end of this bitterness acquires for our soul the sweetness of salvation; as also, conversely, the end of sweetness which is in bodily pleasure—as the examples of that rich man have taught—yields a bitter end in the hell of punishments.
+
+**Origen, On Joshua, homily 11.**[^v2-xxiii-m148]
+
+When the human soul has joined itself to God's Word, it ought not to doubt that it will immediately have enemies, and that those whom it previously had as friends will turn into adversaries. And let it expect to suffer this not only from men, but also know for certain that it threatens it from opposing powers and spiritual
+
+<!-- source: PA163-IA1 -->
+
+wickedness. And so it happens that he who seeks Jesus' friendship knows that the enmities of many must be endured by him. All who wish to live godly in Christ suffer persecution.
+
+**Chrysostom, To the People of Antioch, homily 1.**[^v2-xxiii-m149]
+
+Let us not marvel that, intent upon spiritual things, we suffer many adversities. For as robbers dig not where there are hay, chaff, and reeds, but where there are gold and silver, and keep continual watch, so also the devil especially presses upon those who undertake spiritual affairs. There are many snares where there is virtue, envy where there is mercy. But we have a very great weapon which is able to repel all such engines: the man who through all these things gives thanks to God.
+
+**Jerome, To Eustochium, On Preserving Virginity.**[^v2-xxiii-m150]
+
+Which of the saints was crowned without a struggle? Righteous Abel is killed. Abraham is in danger of losing his wife. And lest I extend an immense volume, seek and thou wilt find that each endured adversity. Solomon alone was in delights, and perhaps for that reason he fell. For whom the Lord loves he corrects, and he chastises every son whom he receives. Is it not better to fight for a brief time, carry a stake, take up arms, grow weary beneath a breastplate, and afterward rejoice as victor, than through the impatience of one hour to serve perpetually?
+
+**Jerome, On Isaiah, chapter 10.**
+
+In the temple wax from sweet things does not shine, but oil from bitter things.
+
+**Augustine, On Psalm 3, exposition 2.**[^v2-xxiii-m151]
+
+He scourges every son whom he receives. Is it truly every one? Where didst thou wish to hide thyself? Every one, therefore: no one excepted, no one will be without a scourge. What about “every”? Dost thou wish to hear whom “every” includes? Even the Only-begotten is without sin, yet not without a scourge.
+
+**Augustine, Sermon to Lippus.**[^v2-xxiii-m152]
+
+Hence it is to be inferred, when God corrects thee with immense persecutions, that he has also appointed thee within the number of his elect. For without tribulations of this kind we cannot possibly attain to him. For all who desire to return to Paradise must pass through fire and water, whether it be the apostle Peter, to whom the keys of the kingdom of heaven were given, or Paul, the vessel of election, or John, to whom heavenly secrets were revealed. It is necessary that all should say: Through many tribulations we must enter into the kingdom of God.
+
+**Augustine, On True Innocence, chapter 219.**[^v2-xxiii-m153]
+
+The progress of the faithful does not come about without temptation, nor does anyone become known to himself except by the test of proving, nor will anyone be crowned unless he has conquered, nor will he conquer unless he has struggled, nor will he struggle unless he has an enemy and resists temptation.
+
+**Augustine, Questions on the Old and New Testament, question 92.**[^v2-xxiii-m154]
+
+He who receives the Savior's peace will contract the world's enmity. For unless he has disagreed with the devil, he will not have peace with Christ.
+
+<!-- source: PA164 -->
+
+## Question XIIII. Under the cross God is very near us and fights for us.
+
+**Answer.**
+
+**Origen, On Numbers, homily 9.**[^v2-xxiii-m155]
+
+For then especially God's grace is present, when men's cruelty is stirred; and then we have peace with God, when we endure wars from men because of righteousness.
+
+**Origen, On Joshua, homily 4.**[^v2-xxiii-m156]
+
+There is absolutely nothing which the righteous man should fear; every creature serves him. Hear indeed how God also promises through the prophet, saying: If thou passest through a flame of fire, it will not burn thee, because I am the Lord thy God. Therefore every place receives the righteous man, and every creature exhibits its due service.
+
+**Augustine, Sermon on the passage of Wisdom, “The Souls of the Righteous.”**[^v2-xxiii-m157]
+
+In thy battle the Lord joins the encounter, the Lord fights, the Lord wages war, and the victory is ascribed to thee. Thy struggle is God's struggle; thy battle is Christ's battle. Why dost thou tremble? Why art thou afraid, as though thou foughtest by thine own strength? Take arms, advance into war, fight bravely; he who knows not how to be conquered is present to fight for thee.
+
+**Cyril, On John, book 6, chapter 20.**[^v2-xxiii-m158]
+
+For as now murderers or adulterers or those guilty of other capital crimes are expelled from the Church, so then confessors of Christ were cast out from the Jews' synagogue. The Pharisees indeed cast out that formerly blind man, but Christ received him. Then he more deserved to know Christ, when he was cast out from the company of Christ's enemies. For so long as he was among the Pharisees and had not suffered disgrace from them, Christ did not offer himself to be seen by him; but as soon as he was expelled from their company and afflicted with a mark of disgrace for Christ, Christ immediately showed himself present to him. By this example he clearly declared to us that those who are rejected and cast out by men for Christ and righteousness are immediately received by God; and the graver the reproaches inflicted upon anyone for God's sake, the nearer God is to him as helper. Blessed shall ye be, he says, when men curse you and reproach you and cast out your name as evil because of the Son of man. Rejoice in that day and exult, for behold, your reward is abundant in heaven.
+
+**Bernard, On the Psalm “He Who Dwells,” etc., sermon 2.**[^v2-xxiii-m159]
+
+In creation, in redemption, and in the other common benefits, God is the God of all; but in their temptations each of the elect possesses him as his own. For he is so ready to receive the falling man and rescue the fleeing man that he might seem, leaving all the others, to attend to him alone. Therefore it is expedient for every soul always to regard God as its own, not only helper but also observer.
+
+<!-- source: PA164-IA1 -->
+
+## Question XV. Under the cross we must imitate the serpent's prudence.
+
+**Answer.**
+
+**Epiphanius, Against Heresies, book 1, tome 3, heresy 37.**[^v2-xxiii-m160]
+
+But there is no prudence in the serpent except these two. The first: while it suffers persecution, knowing that its whole life exists in its head, and fearing the command spoken above to it by God on account of man—namely, thou shalt guard thy head from him, and he his heel from thee—it folds its whole body around its head, hiding its skull but surrendering the rest of its body through excellent cunning.[^v2-xxiii-n25] Thus that only-begotten God, who proceeded from the Father, wishes us, in the time of persecution and in the time of temptation, to surrender all our things to sword and fire, but to guard our own head, that is, not to deny Christ. For Christ is the head of every man; but the man is the head of the woman; and God is the head of Christ.
+
+**Chrysostom, On Matthew, chapter 10, homily 34.**[^v2-xxiii-m161]
+
+For as the serpent surrenders its whole self and cares not at all if its body is cut, provided it preserves its head whole: in the same way thou also shouldst not care to lose the rest, apart from faith. Pour out all thy money, surrender thy body, spare not life itself if there is need, provided thou preservest faith, which is head and root. If this is preserved, even if thou losest all things, nevertheless thou wilt recover all things again with greater magnificence.
+
+## Question XVI. We must not rush of our own accord into evils and tribulations.
+
+**Answer.**
+
+**Chrysostom, On Matthew, chapter 4, homily 14.**[^v2-xxiii-m162]
+
+For what reason, then, did he withdraw again? Namely, teaching us not to rush of our own accord into tribulations, but rather to yield and depart. For the crime is not to refrain from casting oneself into dangers, but not to remain bravely when thou hast fallen into them.
+
+## Question XVII. Why does God sometimes delay punishment among the saints and not immediately punish those who sin?
+
+**Answer.**
+
+**Chrysostom, To the People of Antioch, homily 3.**[^v2-xxiii-m163]
+
+For God is accustomed to do this: when we have sinned, he does not immediately rush upon the sins, but remits, giving us an appointed time for repentance, that we may be corrected and changed. But if, because we have not paid the penalties, we think the sin
+
+<!-- source: PA165 -->
+
+to have been erased and despise it, afterward we shall certainly be caught where we do not expect it. But this happens so that, when we have sinned and have not been punished, we may not be confident unless we have been changed, knowing that where we do not expect it we shall certainly fall. Therefore if thou hast sinned and hast not been punished, do not despise it, beloved, but for this very reason fear more, knowing that it is easy for God, whenever he wishes, to repay again. For he does not punish thee for this reason: that thou mayest receive time for repentance.
+
+**Ambrose, On Isaac.**[^v2-xxiii-m164]
+
+There are many who seek Christ in leisure and do not find him; and there are those who seek him in persecution and quickly find him. He is present in the dangers of his faithful ones.
+
+## Question XVIII. Which tribulation and temptation among all afflictions is the greatest, harmful, and damnable?
+
+**Answer.**
+
+**Augustine, On Psalm 45.**[^v2-xxiii-m165][^v2-xxiii-n26]
+
+Among all the tribulations of the human soul, there is no greater tribulation than the consciousness of offenses. For if there is no wound there, and the inward part of man which is called conscience is sound, wherever else he has suffered tribulations, he will flee there and there find God. But if there is no rest there because of the abundance of iniquity, since God also is not there, what is the man going to do? Whither will he flee when he has begun to suffer tribulations? He will flee from the field to the city, from the public place to the house, from the house into the chamber, and tribulation will follow.
+
+**Augustine, On True Innocence.**[^v2-xxiii-m166]
+
+A mind conscious of evil within itself, while it seems to itself to suffer no punishment, believes that God does not judge, although to abuse God's patience and not understand the kindness of him who spares is already great condemnation.
+
+## Question XIX. In temptation we must run to God alone and seek help from no other source.
+
+**Answer.**
+
+**Augustine, Questions on the Old and New Testament, question 119.**[^v2-xxiii-m167]
+
+If temptations come, let us not depart from the fear of God, nor hope for help from any other source than from him, remembering that it is written: I was a little child, and indeed have grown old, and never have I seen the righteous man forsaken, nor his seed seeking bread. Therefore he who hopes in God with his whole mind can never be deceived, although for a time tribulations have arisen through Satan's snares. The examples of holy men teach us that they are not permitted by God except for the increase of merits, because if they have been borne with an even mind,
+
+<!-- source: PA165-IA1 -->
+
+here consolation with effect will be given to us, and in the future eternal life with glory. For our God, who is righteous and with whom there is no respect of persons, permits us to be tried because he loves us, so that after labor he may give us the most ample rewards.
+
+**Augustine, On True Innocence, chapter 98.**[^v2-xxiii-m168]
+
+He who cleaves to God and always does his will is never forsaken by his Indweller; and if he suffers certain hard and adverse things, he is not abandoned, but proved.
+
+**Augustine, On Psalm 90.**[^v2-xxiii-m169]
+
+For can anyone endure sufferings except a man? Can anyone die and be crucified and humbled except a man? Therefore if thou also, when thou sufferest the troubles of this world which the devil has caused, either openly through men or secretly, as Job did, art brave and enduring, thou wilt dwell in the help of the Most High, as this Psalm says. For if thou departest from the help of the Most High, being unable to help thyself, thou wilt fall.
+
+**Augustine, On Psalm 96.**[^v2-xxiii-m170]
+
+But all the hairs of your head are numbered. Dost thou fear lest thou lose thy soul, thou who dost not lose a hair? All things are numbered to God; he who created all things will restore all things. They did not exist, and were created; they existed, and will they not be repaired? Therefore believe with your whole heart, my brethren, and ye who love the Lord, hate the evil one. Be brave, not only in loving God, but also in hating the evil one. For let not the more powerful terrify you. He who called you is almighty. For he is stronger than every strong one, higher than every lofty one. The Son of God died for us. Be secure that thou wilt receive his life, who hast his death as a pledge. For whom did he die? Was it for the righteous? Ask Paul. For Christ died for the ungodly. Thou wast ungodly, and he died for thee. Thou hast been justified, and will he forsake thee? He who justified the ungodly, will he abandon the godly? Ye who love the Lord, hate the evil one. Let no one fear. The Lord keeps the souls of his servants.
+
+**Augustine, On True Innocence.**[^v2-xxiii-m171]
+
+The whole salvation of the faithful, the whole fortitude of patience, must be referred to him who is wonderful in his saints; unless the Lord is these things in them, human frailty will succumb to the fury of the ungodly.
+
+## Question XX. Judgments are reserved and heaped up for the ungodly while they are not punished in this life.
+
+**Answer.**
+
+**Origen, On Exodus, homily 6, chapter 15.**[^v2-xxiii-m172]
+
+Therefore all who persecute the saints are neighing horses, but they have riders by whom they are driven, evil angels, and therefore they are fierce. Therefore if thou ever seest thy persecutor raging excessively, know that he is urged on by his rider, a demon, and therefore he is savage, therefore
+
+<!-- source: PA166 -->
+
+fierce. Therefore the Lord has cast horse and rider into the sea, and has become salvation for me.
+
+**Jerome, To Castrutius, folio 93.**[^v2-xxiii-m173]
+
+It is great wrath when God is not angry with sinners; hence also in Ezekiel to Jerusalem: Now, he says, I shall not be angry with thee; my jealousy has departed from thee. For whom the Lord loves he corrects, and he chastises every son whom he receives. A father does not instruct except him whom he loves. A master does not correct a pupil except him whom he sees to be of more ardent intelligence. If the physician has ceased to treat, he despairs. But if thou answerest how Lazarus received evil things in his life: I would gladly suffer torments now, that future glory may be reserved for me. For the Lord will not avenge the same thing twice.
+
+**Augustine, On Romans.**[^v2-xxiii-m174]
+
+But if the beginning is from us, what is the end of those who do not believe God's Gospel? And if the righteous man scarcely is saved, where will the sinner and ungodly man appear? He manifestly shows that those very sufferings which the righteous endure belong to God's judgments, which he said begin from God's house, so that from this it may be inferred how great things are reserved for the ungodly in the future.
+
+**The same, sermon 42.**[^v2-xxiii-m175][^v2-xxiii-n27]
+
+God is more angry when he is not angry. I wish thee to be angry with me, Father of mercies, namely with that anger by which thou correctest the wanderer, not that by which thou thrustest him off the way. Thy kindly correction produces that for us; dreadful overlooking nourishes this. For not when I am ignorant, but when I feel thee angry, then especially I trust thee to be propitious. For when thou hast been angry, thou wilt remember mercy.
+
+## Question XXI. God forgives the saints their sin, but not always the punishment of sin in this life.
+
+**Answer.**
+
+**Augustine, On Romans.**[^v2-xxiii-m176]
+
+Moreover, so great is the constancy of divine righteousness that, although spiritual and everlasting punishment has been remitted to the penitent, nevertheless bodily pressures and torments, by which we know that even martyrs have been exercised, and finally death itself, which our nature deserved by sinning, are remitted to no one. For that righteous and godly men nevertheless pay these punishments must be believed to come from God's just judgment. This is what is also called discipline in the sacred Scriptures, which none of the righteous is permitted to escape. For he excepted no one when he said: For whom God loves he corrects, and he scourges every son whom he receives. Hence even Job himself, who suffered so many things for this purpose, that it might appear to men what a man he was and how great a servant of God, nevertheless often testifies that he pays bodily penalties for his sins.
+
+<!-- source: PA166-IA1 -->
+
+**The same.**[^v2-xxiii-m177]
+
+Hence it seems to me that even those things which God threatened to King David through the prophet Nathan, although he immediately forgave him when penitent, nevertheless all happened for this reason: that it might be shown that that pardon was given spiritually, on account of the future judgment of punishments which awaits those who are unwilling to be corrected in this time.
+
+## Question XXII. Why do the saints sometimes rush together with the ungodly into common evils?
+
+**Answer.**
+
+**Augustine, The City of God, book 1, chapter 9.**[^v2-xxiii-m178]
+
+Therefore this seems to me no small cause why the good also are scourged with the evil, when it pleases God to punish ruined conduct even by the affliction of temporal penalties. For they are scourged together, not because they lead an evil life together, but because they love temporal life together—not indeed equally, but nevertheless together.
+
+**Augustine, On the Christian Life, chapter 5.**[^v2-xxiii-m179][^v2-xxiii-n28]
+
+But someone will say: What is it that we see even the good also perish with the evil? They do not perish, but escape, who are delivered from the company and persecutions of evil men and transferred to rest. Those plainly die and perish whom, departing from this world, the punishment and penalty of a still greater judgment awaits. For the good are called before their time lest they be pressed longer by injuries. But the evil and ungodly are taken away lest they persecute the good longer. The righteous are called from pressures, tribulations, and straits to rest; but the unrighteous are snatched from luxuries, wealth, and delights to punishment. The former go to judge, the latter to be judged; the former to avenge, the latter that vengeance may be celebrated upon them, as it is written: But if the righteous man has been overtaken by death, he shall be in refreshment. And again: Living among sinners, he was translated. And again: For his soul was pleasing to God, and therefore he hastened to snatch him from the midst of iniquity. And again: When the ungodly go to death, but they are in peace. Thou seest therefore that this dissolution of the body is rest, not punishment, for the righteous and God's elect, so that when they are dissolved they are delivered rather than perish.
+
+**Augustine, On the Barbarian Time, chapter 3.**[^v2-xxiii-m180]
+
+Someone may say: If the evil are deservedly scourged, why do the good suffer such things from the evil and with the evil? Why? Because they are called good according to a certain measure. But according to the right and true good, no one is good except God alone. Therefore even the good themselves, whoever are good, are not such as the good ought to be; for they are not perfectly good, for they advance from day to day. If they advance, certainly they advance through exercises.
+
+
+<!-- source: PA167 -->
+# XXIIII. Death
+
+I. What death is.
+
+II. How many kinds of death there are.
+
+III. Whence death cometh.
+
+IIII. Whether it is better and happier to die than to live. Whether death is good or evil. Also, that the whole life of man is death.
+
+V. The day of death hath been made uncertain by God. And why even the saints desire that the day of death be deferred.
+
+VI. Whether departed saints are to be lamented. How and to what extent.
+
+VII. The bodies of the saints must be honourably buried.
+
+**Death.**[^v2-xxiv-s]
+
+*Genesis 2.* For in whatsoever day thou eatest thereof, thou shalt surely die.
+
+*Genesis 3.* Remember that thou art dust, and unto dust shalt thou return.
+
+*2 Kings 14.* We all die, and as water slide away into the earth.
+
+*Psalm 31.* Into thy hands I commend my spirit; thou hast redeemed me, O God of truth.
+
+*Psalm 33.* The death of sinners is most evil.
+
+*Psalm 98.* Who shall live, and not see death?
+
+*Psalm 115.* How precious in the sight of the Lord is the death of his saints!
+
+*Wisdom 2.* Through the envy of the devil death entered into the world; and they that are of his part experience it.
+
+*Wisdom 3.* The souls of the righteous are in the hand of God, and the torment of death shall not touch them. More in the same place.
+
+*Wisdom 4.* But the righteous, if he be overtaken by death, shall be in refuge.
+
+*Ecclesiastes 7.* The day of death is better than the day of birth. It is better to go to the house of mourning than to the house of feasting, wherein the end of all men is seen; and the living man layeth it to his heart. More in the same place, etc.
+
+*Ecclesiasticus 14.* Remember that death tarrieth not.
+
+*Ecclesiastes, chapter 12.* See it.
+
+*Ecclesiasticus 30.* Death is better than a bitter life, and eternal rest than continuing sickness.
+
+<!-- source: PA167-IA1 -->
+
+*Ecclesiasticus 141.* O death, how bitter is the remembrance of thee to a man who hath peace in his possessions, to a quiet man whose ways are directed in all things, and who is yet willing to take food! O death, thy judgment is good unto the needy, etc. More in the same place.
+
+*Ezekiel 13.* I will not the death of a sinner.
+
+*Ezekiel 33.* I will not the death of the ungodly.
+
+*Hosea 13.* O death, I will be thy death, etc.
+
+*Isaiah 57.* The righteous perisheth, and no man layeth it to heart; beneficent men are taken away, and none considereth it. But the righteous is taken away before evil; peace cometh; they rest in their beds, and he goeth before him, etc.
+
+*Matthew 10.* Fear not them which kill the body, etc.
+
+*Luke 2.* Lord, now lettest thou thy servant depart, etc.
+
+*John 8.* If any man keep my word, he shall never see death.
+
+*Romans 5.* Wherefore, as by one man sin entered into the world, and death by sin, and so death passed upon all men, etc. More in the same place.
+
+*Romans 6.* See the chapter.
+
+*Romans 7.* See the chapter.
+
+*1 Corinthians 3.* For all things are yours, etc.; whether the world, or life, or death, or things present, etc.
+
+*1 Corinthians 15.* See the chapter.
+
+*Philippians 1.* To me to live is Christ, and to die is gain, etc. More in the same place.
+
+*Hebrews 2.* That through death he might destroy him that had the power of death.
+
+*Hebrews 9.* It is appointed unto men once to die.
+
+*2 Corinthians 5.* For we know that if our earthly dwelling of this tabernacle be destroyed, we have a building from God, a dwelling not made with hands, eternal in the heavens. For in this we groan, desiring to be clothed upon with our dwelling which is from heaven, etc.
+
+*James 5.* Is any sick among you? Let him call for the elders of the church, and let them pray over him, anointing him with oil in the name of the Lord; and the prayer of faith shall save him that languisheth, and the Lord shall raise him up; and if he be in sins, they shall be forgiven him.
+
+## Question I. What is death?
+
+**Answer.**
+
+**Origen, on the Epistle to the Romans, book 6.**[^v2-xxiv-1]
+
+Death in the Scriptures is indeed one name, but it signifieth many things. For the separation of the body from the soul is called death; but this can be called neither evil nor good. It is intermediate, what is called indifferent, that is, common. Again, the separation of the soul from God is called death, which cometh through sin. This is plainly evil, and is also called the wages of sin. God made not this death, neither delighteth he in the destruction of the living. Through the envy of the devil death entered into the world. And again the devil himself, the author of this death, is called death; and he is that enemy of Christ who is said to be destroyed last. But the place of hell also, wherein souls were held by death, is itself called death. That death is also called praiseworthy whereby a man dieth unto sin and is buried with Christ, through which the soul is cleansed and eternal life obtained.
+
+**Chrysostom, To the People of Antioch, Homily 7.**[^v2-xxiv-2]
+
+For death is nothing else than sleep, migration,
+
+<!-- source: PA168 -->
+
+translation, rest, a quiet harbour, release from disturbance, and deliverance from the cares of life.
+
+**Ambrose, On the Good of Death, chapter 1.**[^v2-xxiv-3]
+
+Life is to enjoy the gift of breathing; death, to be deprived of it.
+
+**The same, chapter 3.**[^v2-xxiv-4]
+
+Thus, by the teaching of Scripture, we have learned that death is the release of soul and body, and a certain separation of man. For when we depart, we are loosed from this bond of soul and body.
+
+**Augustine, Against the Pelagians, Hypomnesticon, book 1.**[^v2-xxiv-5]
+
+Death therefore is nothing but a name when life departeth: as hunger is lack of food, thirst want of drink, darkness the absence of light, barrenness lack of fruit, silence the absence of voice, poverty deprivation of resources, and whatever other things there are which, through deprivation of things, are found to be nothing but a name. For I suppose that death received its name because Adam was slain in Paradise, as it were, by the bite of the venomous serpent, that is, the devil.
+
+**Augustine, On the Consolation of the Dead, book 2, chapter 1.**[^v2-xxiv-6]
+
+For what is death but the separation of body and soul? When the soul departeth—which always liveth and knoweth not how to die, because it was breathed in from the breath of God—the body alone dieth; for one thing in us is mortal, another immortal. But the departing soul, which cannot be seen with bodily eyes, is received by angels and placed either in Abraham's bosom, if it is faithful, or in the custody of the prison of hell, if it is sinful, until the appointed day cometh when it shall receive its own body and render account of its works before the judgment-seat of Christ, the true judge.
+
+## Question II. How many kinds of death are there?
+
+**Answer.**
+
+**Ambrose, On the Good of Death, chapter 2.**[^v2-xxiv-7]
+
+But there are three kinds of death. One is the death of sin, of which it is written: The soul that sinneth, it shall die. Another is mystical death, when a man dieth unto sin and liveth unto God. Of this the same Apostle saith: For we are buried with him by baptism into death. The third is the death whereby we fulfil the course and duty of this life, that is, the separation of soul and body. We perceive therefore that one death is evil, whereby we die because of sin; another death is good, whereby he that is dead is justified from sin; the third death is intermediate, for it seemeth both good to the righteous and fearful to most men. Though it releaseth all, it delighteth few. But this is no fault of death, but of our weakness, who are taken captive by the pleasure of the body and delight in this life, and tremble to finish this course, wherein there is more bitterness than pleasure.
+
+**Ambrose, Oration on Faith in the Resurrection.**[^v2-xxiv-8]
+
+But what is meditation upon death save a certain separation of body and
+
+<!-- source: PA168-IA1 -->
+
+soul? For death itself is defined as nothing else than the separation of body and soul. But this is according to common opinion; according to the Scriptures we receive a threefold death. One is when we die unto sin and live unto God. Blessed therefore is death which, fleeing guilt and devoted to the Lord, separateth us from the mortal and consecrateth us to the immortal. Another death is departure from life, whereby the patriarch Abraham and the patriarch David died and were buried with their fathers, when the soul is freed from the bond of the body. The third death is that of which it was said: Let the dead bury their dead. By this death not only the flesh, but the soul also dieth. For the soul that sinneth, it shall die. It dieth unto the Lord, not through the weakness of nature, but of guilt. But this death is not the completion of this life, but the fall into error. One death therefore is spiritual, another natural, and the third penal.
+
+**Augustine, Book of 65 Questions, Question 32.**[^v2-xxiv-9]
+
+Holy Scripture plainly showeth four deaths. The first death is of the soul, which forsaketh its Creator; for when it forsaketh him, it sinneth. Let the dead, saith the Lord in the Gospel, bury their dead. Behold, thou hast those dead according to the soul, namely those burying the dead. And whom do they bury? Those dead according to the flesh. This sentence therefore most manifestly teacheth two deaths: one of the soul, which it incurreth by sinning; the other of the body. The third is of the soul alone, which it suffereth when it hath gone out of this body, according to that which we read in the Gospel of the rich man: Father Abraham, saith the rich man, send Lazarus, that with his finger he may cool my tongue, for I am tormented in this flame. The fourth death is when the soul receiveth the body also, that it may be cast into everlasting fire.
+
+**Augustine, On Care for the Dead, chapter 3.**[^v2-xxiv-10]
+
+The first death taketh the unwilling soul from the body. The second holdeth the unwilling soul in the body. From either death it hath this, that the soul suffereth concerning its body what it willeth not.
+
+## Question III. Whence cometh death?
+
+**Answer.**
+
+**Ambrose, Oration on Faith in the Resurrection.**[^v2-xxiv-11]
+
+The order of nature must not be dissolved. For what is common to all cannot be excepted in particular persons. And death indeed was not in nature, but hath been turned into nature. For God did not establish death from the beginning, but gave it as a remedy. For if death is good, why is it written that God made not death, but through the wickedness of men death entered into the world? In truth death was not necessary to God's work, since an unceasing succession of all good things flowed abundantly to those placed in Paradise. But after transgression was condemned, the life of men began to be miserable in divine labour [So printed.] and intolerable groaning; an end of evils had to be given, that death might restore what life had lost. For immortality
+
+<!-- source: PA169 -->
+
+is a burden rather than a benefit, unless grace breathe upon it. And if thou examine well, this death is not of nature, but of wickedness. For nature remaineth; wickedness dieth; what was riseth again—and would that, as it is free from sinning, so it were void of former guilt! Yet this itself is a proof that death is not of nature, because we shall be the same as we were.
+
+**Augustine, Enchiridion to Laurentius, chapter 93.**[^v2-xxiv-12]
+
+Neither the first death only, whereby the soul is compelled to leave its body, nor the second, whereby the soul is not permitted to leave its penal body, would have befallen man if no one had sinned. The mildest punishment of all shall certainly be theirs who, besides the original sin which they contracted, added none further. And in the other sins which they added, each shall have a more tolerable condemnation there in proportion as he had less iniquity here.
+
+**Augustine, On Care for the Dead, chapter 3.**[^v2-xxiv-13]
+
+It is God's just judgment that each perish through his own sin, although God maketh not sin, as he made not death, and yet slayeth him whom he hath judged worthy of death; whence it is read: Death and life are from God. These two things are contrary to one another [So printed.], as everyone plainly seeth who distinguisheth divine judgments from divine works; for it is one thing not to have made a mortal being in creating, and another to punish a sinner in judging.
+
+**Augustine, Against the Pelagians, book 1.**[^v2-xxiv-14]
+
+But through the envy of the devil death entered into the world. If thou seest, see that death came to men placed in the Paradise of delights, not from God as its author, but through error of life: that is, when through the reason of the soul, whereby they had been made good and living, they erred from the divine command, namely through the envy and seduction of the serpent. I hear, on the testimony of the prophet, that God made not death; but that in the book of Genesis he foretold to the first-formed man that it would come if he touched the forbidden tree.
+
+**Augustine, On the Merits of Sins, book 2, chapter 34.**[^v2-xxiv-15]
+
+So also God fixed bodily death upon man because of sin, and after the remission of sins took it not away, for the exercise of righteousness.
+
+**Fulgentius, To Monimus, book 1.**[^v2-xxiv-16]
+
+To this one death which the sinner brought upon himself by contempt of the divine command, through unjust desire, God by just judgment rendered a double death: that is, the first in the separation of soul and body; the second in the eternal torment of soul and body. And thus the first is that whereby, when the soul departeth, the flesh alone dieth; but the second is when the soul, returning into its prison, is tormented in and with the same flesh in which it sinned, so that, with that wherewith it shared the death of sin, which God's goodness forbade man, it may share the death of punishment, which divine justice prepared for the sinner.
+
+**The same.**[^v2-xxiv-17]
+
+The first death of the soul, therefore, which man brought upon himself, is the cause of the second death. And the second death, which God rendered unto man, is the punishment of
+
+<!-- source: PA169-IA1 -->
+
+the first death. And because man, being unjust, unjustly brought this upon himself, he justly received that from the just judge. And because in this the improvident sinner willingly soweth the seed of iniquity, in that he unwillingly reapeth the fruit of punishment. For he that soweth in his flesh shall of the flesh reap corruption; but he that soweth in the spirit shall of the spirit reap life everlasting.
+
+## Question IIII. Whether it is better and happier to die than to live. Whether death is good or evil. Also, that the whole life of man is death.
+
+**Answer.**
+
+**Hilary, on Psalm 61.**[^v2-xxiv-18]
+
+It is indeed a great gift of God that we come into life; and with nature herself as guide we rejoice that we are born. But because our lifetime is full of all anxieties or pains, there is more hope in God's mercy than in life: for death followeth this life by the law of sin, whereas mercy restoreth eternity out of death. As the sowing and dissolution of wheat is better than the preservation of the wheat itself—for God clotheth it in the ear as he willeth—so it is a great gift of God's mercy if, having died with Christ, we live in Christ. For even Adam's death was appointed under a token of mercy, lest the punishment of eternity remain; and the Apostle judgeth it better for himself to be dissolved.
+
+**Gregory Nazianzen, Oration.**[^v2-xxiv-19]
+
+Life and death therefore, although, as is said, they seem to differ most greatly, nevertheless agree with one another. But in what manner, seeing that they are opposed? Because life taketh its beginning from corruption, our mother, and the departure of the present ever passeth through corruption, until it turneth the dissolution of this life into corruption [So printed.]. But death hath deliverance from present evils, and often leadeth to the life above; and therefore I know not whether it ought properly to be called death, since it is terrible in name rather than in reality. We are therefore in danger of suffering, in a manner, an unreasonable passion when we fear things which are not terrible, but cherish as rather to be chosen those which deserve terror. There is one life: that we look unto life. There is one death: sin, for it is the destruction of the soul. But the other things which some magnify are visions of dreams which play amid existing things, and deceptive phantoms of the soul.
+
+**Ambrose, On the Good of Death, chapter 2.**[^v2-xxiv-20]
+
+For what is there wherein this life delighteth, full of miseries and cares, wherein are innumerable calumnies, many troubles, and many tears of those afflicted with troubles, and there is none, saith he, to comfort them? Therefore Ecclesiastes praiseth the dead more than the living. And better, saith he, than both these is he who hath not yet been born, who hath not seen this evil. Elsewhere the same Ecclesiastes declared him whom his mother cast forth in miscarriage better than a long-lived man, because he
+
+<!-- source: PA170 -->
+
+saw not these evils which are in this world, neither came into this darkness nor walked in the vanity of the world; and therefore he who came not into this life shall have more rest than he who came.
+
+**The same.**[^v2-xxiv-21]
+
+For what good hath man in this life, who liveth in a shadow and cannot be filled in his desires? Even if he be filled with riches, he loseth the fruit of rest, because he is compelled to guard what he sought with miserable greed, so that he possesseth them more miserably, though they cannot profit him. For what is more miserable than that their guarding should torment him whose abundance profiteth nothing? Therefore, if life is full of burden, its end is surely relief. But death is a good relief; and death is the end. Death therefore is good.
+
+**The same, chapter 8.**[^v2-xxiv-22]
+
+But if it is esteemed terrible among the living, it is not death itself that is terrible, but the opinion of death, which each interpreteth according to his own disposition, or shuddereth at according to his conscience. Let each therefore accuse the wound of his own conscience, not the bitterness of death. Indeed, death is a harbour of rest to the righteous, but is thought a shipwreck by the guilty. Certainly, for those to whom the fear of death is grievous, dying is not grievous, but living under the fear of death is grievous. Therefore it is not death that is grievous, but the fear of death.
+
+**The same.**[^v2-xxiv-23]
+
+Death therefore is the testimony of life. For if a pilot cannot be praised before he hath brought his ship into harbour, how wilt thou praise a man before he hath entered the station of death? He also is his own pilot, and is tossed upon the deep of this life. As long as he is on the sea, so long is he amid shipwrecks. The commander himself taketh not the laurel unless the battle is finished, nor doth the soldier lay aside his arms or obtain the reward of his service unless the enemy is overcome. Death therefore is the fullness of service, the sum of the reward, the favour of discharge.
+
+**The same, chapter 11.**[^v2-xxiv-24]
+
+Relying therefore on these things, let us go fearlessly unto our Redeemer Jesus, fearlessly unto the council of the patriarchs, fearlessly unto Abraham our father. When the day cometh, let us depart; let us go fearlessly unto that company of saints and assembly of the righteous. For we shall go unto our fathers; we shall go unto those teachers of our faith, that, even if works be wanting, faith may help, and the inheritance be defended.
+
+**Ambrose, Oration on Faith in the Resurrection.**[^v2-xxiv-25]
+
+Wherefore we have proposed, dearly beloved brethren, to console ourselves by common experience, and not to account hard whatever awaiteth all, and therefore not to lament death. First, because it is common and due unto all. Next, because it delivereth us from the miseries of this world. Lastly, because, under the appearance of sleep, when we have rested from the labour of this world, a more lively vigour is restored to us. What grief doth not the grace of the resurrection console? What sorrow doth it not exclude, if thou believe that nothing perisheth through death—nay, that through the swiftness of death itself it is brought about that no more can perish?
+
+<!-- source: PA170-IA1 -->
+
+**The same.**[^v2-xxiv-26]
+
+For death is equal to all, undisputed for the poor, undisputed for the rich. And therefore, although it was through the sin of one, it nevertheless passed upon all, that, as we flee not the author of our race, neither should we flee the author of death; and as death is ours through one, so also resurrection through one. Let us not refuse misery, that we may come to grace.
+
+**The same.**[^v2-xxiv-27]
+
+I fell from Paradise in Adam, was cast out in Adam, died in Adam. Whom should he recall, unless he find me in Adam, that as in him I am subject to guilt and indebted to death, so in Christ I may be justified? If therefore the debt of death is payment [So printed.], it ought to be tolerable.
+
+**The same.**[^v2-xxiv-28]
+
+In the sweat of thy face shalt thou eat thy bread, until thou return unto the earth from which thou wast taken. Thou hast a cessation of punishments; for against the thorns of this world, the cares of the world, and the pleasures of riches, which shut out the word and shut in punishment, death was given as a remedy, as it were an end of evils. For he said not: Because thou hast heard the voice of the woman, thou shalt return unto the earth. For this would be a penal sentence, as is that: Cursed is the earth; thorns and thistles shall it bring forth unto thee. But he said: Thou shalt eat thy bread in sweat, until thou return unto the earth. Thou seest that death is rather the limit of our punishments, whereby the course of this life is cut off. Therefore death is not only no evil, but is even good.
+
+**The same.**[^v2-xxiv-29]
+
+Whence Paul also saith: For to me to live is Christ, and to die is gain. What is Christ but the death of the body, the spirit of life? [So printed.] And therefore let us die with him, that we may live with him. Let there be in us a certain daily practice and affection of dying, that through that separation of which we have spoken our soul may learn to withdraw itself from bodily desires, and, as though set on high, where earthly lusts cannot approach or glue it to themselves, may take upon itself the likeness of death, lest it incur the punishment of death.
+
+**Ambrose, on Luke, book 7, chapter 12.**[^v2-xxiv-30]
+
+For death is the end of nature, not of punishment. And therefore death is the cessation of bodily suffering, but the punishment of the soul is perpetual; and thus God alone is to be feared, whose power nature doth not limit, but to whom that same nature is subject. Yet death is not terrible, which immortality shall redeem with more abundant interest.
+
+**Augustine, On True Innocence.**[^v2-xxiv-31]
+
+That death must not be thought evil which a good life hath preceded. For nothing maketh death evil save what followeth death. For those who must necessarily die ought not greatly to care what happeneth that they die, but whither they are compelled to go in dying.
+
+<!-- source: PA171 -->
+
+**The same.**[^v2-xxiv-32]
+
+The death even of the godly is the punishment of sin. Yet indeed it is called good for them, because they use it well: for them it is an end of temporal evils and a passage to eternal life. For as unrighteousness useth ill not only evil things but good things also, so righteousness useth well not only good things but evil things also.
+
+**Augustine, The City of God, book 1, chapter 11.**[^v2-xxiv-33]
+
+This I know: no one hath died who was not at some time to die. But the end of life maketh a long life and a short life the same. For what alike no longer is, is not one thing better and another worse, or one greater and another shorter. What mattereth it by what kind of death this life is ended, when he for whom it is ended is not compelled to die again? But since, amid the daily chances of this life, innumerable deaths in a manner threaten each mortal man, so long as it is uncertain which of them will come, I ask whether it is better to suffer one by dying, or to fear all by living. Nor am I ignorant that it is a more cowardly choice to live long under the fear of so many deaths than, by dying once, to fear none thereafter.
+
+**The same.**[^v2-xxiv-34]
+
+That death must not be thought evil which a good life hath preceded. For nothing maketh death evil save what followeth death. Therefore those who must necessarily die ought not greatly to care what happeneth that they die, but whither they are compelled to go in dying.
+
+**Augustine, The City of God, book 13, chapter 10.**[^v2-xxiv-35]
+
+For from the time when anyone beginneth to be in this body which is to die, there is never a time when it is not being done in him that death should not come [So printed.]. For this is what his mutability worketh throughout the whole time of this life, if indeed it ought to be called life: that he come unto death. For there is no one who is not nearer to death after a year than he was a year before, and tomorrow than today, and today than yesterday, and a little later than now, and now than a little before. For whatsoever time is lived is taken from the span of living, and daily what remaineth becometh less and less, so that the time of this life is altogether nothing else than a course unto death. In it no one is permitted to stand even a little, or to go somewhat more slowly; but all are urged with equal motion, and driven with no different advance. For he whose life was shorter did not pass a day more swiftly than he whose life was longer. But since equal moments were carried away equally from both, one had nearer and the other farther away that toward which both ran with equal speed. It is one thing to have gone more of the way, and another to have walked more slowly. He therefore who passeth longer stretches of time unto death goeth not more slowly, but accomplisheth more of the journey. See more in the same place.
+
+**Augustine, on John, Tractate 43.**[^v2-xxiv-36]
+
+When thou seest Christ dead, dost thou disdain to die? Since therefore thou art to die, thou hast no way of escape: be it today, be it tomorrow, it shall be; it is a debt; it must be paid. What therefore doth the fearful man do? Fleeing, doth he hide himself lest he be found by the enemy? Doth he bring it about that he shall not
+
+<!-- source: PA171-IA1 -->
+
+die, or that he shall die a little later? He receiveth no discharge from the debt, but asketh a delay. However long it be deferred, what is deferred shall come. Let us fear that death which the three men feared, when they said unto the king: God is able to deliver us even from this flame, etc.
+
+**Augustine, Against the Pelagians, book 1.**[^v2-xxiv-37]
+
+Therefore, that men die is the punishment of sin; that they return unto life is of the Lord who hath mercy. But he returneth unto true life who, sanctified by the blood of Christ through a good conversion coming from God's grace, entereth into the kingdom of heaven, so that, as though returned to his own country, from which he had been banished by sin, and about to please the Lord, he rejoiceth and triumpheth over death, and saith unto his soul: Return unto thy rest, O my soul, for the Lord hath dealt well with me. For he hath delivered my soul from death, mine eyes from tears, my feet from falling. I shall please the Lord in the land of the living. I shall please him. Whence? Because he hath dealt well with me. For the sinner also receiveth life, but returneth not unto life.
+
+**Chrysostom, on Genesis, chapter 10, Homily 35.**[^v2-xxiv-38]
+
+Since therefore we are assured that through death we shall pass to a better life, let us despise death even before the time to die cometh. But it must be lamented, someone will say, because after death the body is wholly corrupted. Yet I judge that we ought rather to rejoice for this cause, because through the corruption of the body death itself is corrupted. Mortality is destroyed, not the substance of the body. For when bronze is melted that a statue may be cast from it, we say that there is then no destruction of the bronze, since it is brought to a better use. So also shall it be with thy body.
+
+## Question V. The day of death hath been made uncertain by God. And why do even the saints desire that the day of death be deferred?
+
+**Answer.**
+
+**Augustine, on John, Tractate 49, chapter 11.**[^v2-xxiv-39]
+
+But every man feareth the death of the flesh; few, the death of the soul. Concerning the death of the flesh, which without doubt shall come upon everyone, all take care that it come not: this is why they labour. The man who must die laboureth that he may not die, and the man who shall live for ever laboureth not that he may not sin. And when he laboureth not to die, he laboureth without cause. For he bringeth it about that death is greatly deferred, not that it is escaped. But if he willeth not to sin, he shall not labour and shall live for ever.
+
+**Augustine, On the Grace of the New Testament, chapter 6.**[^v2-xxiv-40]
+
+Therefore all indeed know that the day of death shall come; yet all, or almost all, endeavour to defer it, even those who believe that after death they shall live more blessedly. So great is the power of the sweet fellowship of flesh and soul.
+
+<!-- source: PA172 -->
+
+**Augustine, On Contrition of Heart, chapter 1.**[^v2-xxiv-41]
+
+Nothing is more certain than death, nothing more uncertain than the hour of death. Let us therefore consider how short our life is, how slippery the way, how certain death, and how uncertain its hour. Let us consider with how much bitterness is mingled whatever sweet or pleasant thing smileth upon us amid the course of this life. How deceitful and suspect, how unstable and transitory, is whatsoever the love of this life disturbeth, whatsoever temporal appearance or beauty promiseth!
+
+**Augustine, Homily 13.**[^v2-xxiv-42]
+
+God hath wholesomely made the day of death uncertain. Let each wholesomely consider his last day. It is God's mercy that man knoweth not when he shall die. The last day is hidden, that all days may be observed.
+
+**Hegesippus, book 3, chapter 17.**[^v2-xxiv-43]
+
+The words of Josephus: Who would not wish his soul to be released from this very body of death, if it were lawful? But it is not lawful to loose it save for him who bound it. By the bond of nature the soul is joined to the body. Who is the author of nature but almighty God? Who would dare to interrupt and sunder this fellowship of our soul and body which is pleasing to God? If anyone remove from his hands the bonds laid upon them by his master's command, without his lord's decision, will he not be condemned for having struck his lord with a grievous injury? We are God's possession; we owe God service. As servants let us await his commands; as bound men let us preserve our bonds; as faithful men let us keep the good deposit. Let us not refuse the gift of this life which he gave us; let us not flee the heavenly gift. If thou reject a man's gifts, thou art insulting: how much more ought we to preserve what we have received from our God? From him therefore we have received that we are; to him also ought it to belong that we be as long as he willeth. For it is ungrateful both to depart sooner than he willeth, and to live longer than he who gave life hath willed.
+
+**The same.**[^v2-xxiv-44]
+
+Job himself awaited the Lord's command, who said: Let the day perish wherein I was born. Yet, placed amid wounds and pains, he broke not the bonds of this life, but prayed to be delivered, saying: Wherefore is light given in bitterness, and life in the sorrows of the soul? He therefore praised death when he said: But death is rest. Nevertheless he seized it not beforehand, but asked for it, as it is written: I am shaken in all my members; and because I am ungodly, why have I not died? Why fell I not from my mother's womb into the grave? Is not the time of my life short? Let me rest a little.
+
+Another saint also saith: Bring my soul out of custody. He asketh to escape, asketh to be freed from this body as from a certain prison. Yet none of the saints taketh death upon himself; none anticipateth it. If to die is gain, it is theft to take it before the expected time. If to live is good, it is sacrilege to reject it before it is demanded back.
+
+<!-- source: PA172-IA1 -->
+
+**The same.**[^v2-xxiv-45]
+
+But he is fearful both who will not die when he ought, and who willeth to die when he ought not. For who knoweth not that it is a woman's timidity and womanly fortitude to wish to die lest thou die? Indeed, frightened women, when they learn that some danger threateneth them, are wont to cast themselves down a precipice. Narrow souls cannot bear the burden of dread and the fear of death. But the patient man, who feareth not present things and considereth things to come, knoweth not how to tremble where there is no fear.
+
+**The same.**[^v2-xxiv-46]
+
+He therefore is condemned who striketh himself. For what is so contrary to the law of nature? What also is so contrary to the nature of all living creatures? In all, though fierce and wild, it is implanted to love themselves. For it is a strong law of nature to will to live and not to summon death to oneself. Indeed, no kind of animal can arm itself with steel against itself, even if it would. Men have invented the shameful noose of death; beasts know it not. But the bites of beasts are their weapons, their teeth their swords. Yet when hath anyone heard that any beast took away a limb from itself by its own bite? Against others they use the weapons of their jaws; toward themselves, kisses.
+
+## Question VI. Whether departed saints are to be lamented. How and to what extent?
+
+**Answer.**
+
+**Chrysostom, on Matthew, chapter 9, Homily 32.**[^v2-xxiv-47]
+
+Let no one therefore weep for the departed, let no one mourn, let no one slander the death of Christ, whereby death was overcome. Why weepest thou in vain, if thou believest that death hath been turned into sleep? Why dost thou beat thyself and mourn? The Gentiles do this because they believe not.
+
+**Cyril, on John, book 7, chapter 20.**[^v2-xxiv-48]
+
+For the Lord wept for him according to his humanity, whom he was about to raise by the power of his divinity. The Lord hath also taught us by his tears how we ought to weep for our beloved departed, with moderate tears tempered by the law of reason. For wholly to lack fellow-feeling and sorrow is savage and hard; but excess in these is womanish.
+
+**The same.**[^v2-xxiv-49]
+
+But mourning of this kind ought to be moderate and tempered by the law of right reason, and no more vehement than is fitting, lest it seem in you an evidence of unhappiness or unbelief concerning the immortality of the soul or the future resurrection of the flesh. For when we waste away with grievous mourning for a friend taken from us by death, and give ourselves only to tears, we seem to grieve either that his soul hath perished together with the body and remaineth not alive after the dissolution of the flesh, or that it shall never again be joined to the body at the consummation of the world. Therefore we lament as though our separation
+
+<!-- source: PA173 -->
+
+from our friend were perpetual, as if we should never see him thereafter. But the blessed Apostle Paul restrained this ungodly thought, writing thus to the Thessalonians: We would not have you ignorant concerning them which sleep, that ye sorrow not, even as others which have no hope.
+
+**The same.**[^v2-xxiv-50]
+
+Furthermore, how do we daily pray to God with sincere affection of soul, Thy will be done, as in heaven, so in earth, if with sighs drawn from the depth of our breast and a broad flood of tears we lament a friend taken from us? Shall we not be accounted in a manner to contradict God, and to bear impatiently what is pleasing to his will, as though in heart resisting and opposing him? Wherefore we must altogether fear lest we provoke divine wrath against ourselves by so obstinately rejecting what he who hath dominion over life and death hath appointed to be done. Moreover, it is not the work of a prudent and mature man continually to bewail him who cannot by tears be recalled to life, nor by weeping rescued from the grave. For this is to be consumed with vain labour over that which cannot be recovered or amended.
+
+**Ambrose, Oration on Faith in the Resurrection.**[^v2-xxiv-51]
+
+For what is more absurd than to lament as something peculiar that which thou knowest to be appointed unto all? This is to exalt the mind above its condition, to refuse the law, to reject the common fellowship of nature, to be puffed up in the mind of the flesh, and not to know the measure of the flesh itself. What is more absurd than not to know who thou art, and to aspire to what thou art not? Or what more foolish than to be unable to bear, when it happeneth, what thou knowest shall come? Nature herself calleth us back, and by a certain comparison with herself withdraweth us from sorrows of this kind.
+
+**The same.**[^v2-xxiv-52]
+
+There are also said to have been certain peoples who mourned the births of men and celebrated their deaths, and not unwisely. For they thought that those who had come into this sea of life should be mourned; but those who had emerged from the storms and waves of this world should be followed with no unjust joy. We ourselves also forget the birthdays of the departed, and renew with a celebrated solemnity the day on which they died.
+
+**The same.**[^v2-xxiv-53]
+
+Finally, there are said to have been ordinances of the Lycians which commanded men to put on women's clothing if they gave themselves to sorrow, because they judged mourning in a man soft and effeminate.
+
+**The same.**[^v2-xxiv-54]
+
+Lay aside sorrow if thou canst; shut it within if thou canst not. All grief must either be swallowed up or restrained. For why should not reason, rather than days, soften thy sadness? What the succession of time shall efface, prudence will better assuage.
+
+<!-- source: PA173-IA1 -->
+
+**The same.**[^v2-xxiv-55]
+
+But thou sayest: We have lost those whom we loved. Are not these things common to us with the world itself and the elements? For what is entrusted for a time we cannot hold for ever. The earth groaneth beneath ploughs, is beaten by rains, shaken by storms, bound by cold, scorched by the sun, that, fruitful, it may bring forth its yearly fruits; and when it hath clothed itself with varied flowers, it is stripped and despoiled of its own adornment. How many plunderers hath it! Yet it seeketh not its lost fruit, which it brought forth for this very cause, that it should lose it; nor doth it afterward refuse that which it remembereth must be taken from it.
+
+**The same.**[^v2-xxiv-56]
+
+For immoderate grief or fear of death is no small evil. How many hath it driven to the noose, armed for the sword, so that in this very thing they betrayed their madness, not bearing death yet seeking death, and taking as a means what they fled as an evil! Because they cannot bear and endure what agreeth with their nature, they fall into the contrary of their desire, so that they are separated for ever from those whom they desired to follow.
+
+**Chrysostom, on 1 Corinthians, chapter 5.**[^v2-xxiv-57]
+
+Since therefore we are already destined one day to enjoy such great goods, let us gladly enroll ourselves in that order which shineth like the sun. Let us not lament the dead, but rather those who depart from this life in perdition. Let us imitate husbandmen, who, when they see the grain dissolved, are not at all saddened. When it remaineth and lieth solid and whole in the field, they fear; soon, when they behold it dissolved, they rejoice. For dissolved grain is the beginning of the future sowing. So also let us, when that corruptible house of ours falleth, rejoice when man is sown.
+
+**Chrysostom, on Matthew, chapter 10, Homily 35.**[^v2-xxiv-58]
+
+Since therefore we are assured that through death we shall pass to a better life, let us despise death before the time to die cometh. But it must be lamented, someone will say, because after death the body is wholly corrupted. Yet I judge that we ought rather to rejoice for this cause, because through the corruption of the body death itself is corrupted. Mortality is destroyed, not the substance of the body. For when bronze is melted that a statue may be cast from it, we say that there is then no destruction of the bronze, since it is brought to a better use. So also shall it be with thy body.
+
+**Basil, Homily on Barlaam the Martyr.**[^v2-xxiv-59]
+
+Formerly indeed the deaths of the saints were honoured with lamentations and tears. Jacob vehemently lamented Joseph as dead. The Jews themselves also mourned the death of Moses not a little. With many tears also they honoured Samuel. But now we exult over the deaths of the saints, for after the cross the nature of sorrowful things hath been changed. We no longer follow the deaths of the saints with tears, but with divinely inspired rejoicings lead dances over their tombs. For death itself is sleep to the righteous—nay, rather, a departure unto a better life.
+
+<!-- source: PA174 -->
+
+## Question VII. The bodies of the saints must be honourably buried.
+
+**Answer.**
+
+**Augustine, On Care for the Dead, chapter 3.**[^v2-xxiv-60]
+
+Yet the bodies of the departed, especially of the righteous and faithful, are not therefore to be despised and cast away, which the Holy Spirit used as instruments and vessels for all good works.
+
+**The same.**[^v2-xxiv-61]
+
+Whence the funerals of the righteous of old were attended with dutiful piety, their obsequies celebrated, and burial provided; and they themselves, while they lived, gave their sons commands concerning the burial or even the removal of their bodies. And Tobias is commended, on the angel's testimony, for having deserved well of God by burying the dead. The Lord himself also, who was to rise on the third day, praiseth the good work of the devout woman and commendeth it to be praised, because she poured precious ointment upon his members and did this for his burial. And those are mentioned with praise in the Gospel who, receiving his body from the cross, took care that it should be carefully and honourably covered and buried. Yet these authorities do not teach that any sense is present in dead bodies; rather, to establish faith in the resurrection, they signify that the bodies of the dead also pertain to God's providence, to whom such offices of piety are pleasing.
+
+**Augustine, The City of God, book 1, chapter 12.**[^v2-xxiv-62]
+
+Many bodies of Christians therefore the earth did not cover; yet no one separated any of them from heaven and earth, all of which he filleth with his presence who knoweth how to raise again what he created. It is indeed said in the Psalm: They have given the mortal remains of thy servants for meat unto the fowls of heaven, the flesh of thy saints unto the beasts of the earth. They have shed their blood like water round about Jerusalem, and there was none to bury them. But this is rather to magnify the cruelty of those who did these things than the unhappiness of those who suffered them.
+
+**The same.**[^v2-xxiv-63]
+
+For though these things seem hard and dreadful in the sight of men, precious in the sight of the Lord is the death of his saints. Therefore all these things—that is, the care of the funeral, the condition of the burial, the pomp of the obsequies—are rather comforts of the living than aids of the dead. If a costly burial profiteth the ungodly, a cheap burial or none will harm the godly. A purple-clad company of servants displayed splendid obsequies for that rich man in the sight of men; but the ministry of angels provided far more splendid ones for that poor man full of sores in the sight of the Lord, who carried him not out to a marble tomb, but lifted him up into Abraham's bosom.
+
+<!-- source: PA174-IA1 -->
+
+**The same, chapter 13.**[^v2-xxiv-64]
+
+Yet the bodies of the departed, especially of the righteous and faithful, are not therefore to be despised, which the Holy Spirit used as instruments and vessels for all good works. For if a father's garment and ring, and anything belonging to a man, is so much dearer to his descendants as their affection toward their parents was greater, the bodies themselves must in no wise be despised, which we bear far more intimately and closely than any garments. For these pertain not to an ornament or aid applied from without, but to the very nature of man. Whence the funerals of the righteous of old were attended with dutiful piety, their obsequies celebrated, and burial provided; and they themselves, while they lived, gave their sons commands concerning the burial or even the removal of their bodies. And Tobias is commended, on the angel's testimony, for having deserved well of God by burying the dead. The Lord himself also, who was to rise on the third day, praiseth the good work of the devout woman and commendeth it to be praised, because she poured precious ointment upon his members and did this for his burial. And those are mentioned with praise in the Gospel who, receiving his body from the cross, took care that it should be carefully and honourably covered and buried. Yet these authorities do not teach that any sense is present in dead bodies; rather, to establish faith in the resurrection, they signify that the bodies of the dead also pertain to God's providence, to whom such offices of piety are pleasing.
+
+
+<!-- source: PA174-IA1 -->
+# XXV. The Resurrection of the Dead
+
+I. What the resurrection shall be like. With what brightness. Whether with distinction of sex. At what age and stature of body. Whether with bodily defect or multiplication of members.[^v2-xxv-o]
+
+II. The ease and power of the resurrection in God's sight. That resurrection is by no means impossible to God. That the certainty of the resurrection resteth upon many and various testimonies.
+
+III. What the glorification of bodies shall be like.
+
+<!-- source: PA175 -->
+
+What their condition shall be. What their agility. How great their glory.
+
+IIII. Whither the souls of the departed descend. In what place they are held until the hour of resurrection.
+
+V. The meaning or allegory of the three dead persons raised by Christ.
+
+**The Resurrection of the Dead.**[^v2-xxv-s]
+
+*Genesis 5.* And Enoch walked with God, and he was not, because the Lord took him.
+
+*Isaiah 26.* Thy dead shall live, my slain shall rise again. Awake and praise, ye that dwell in the dust.
+
+*Isaiah 62.* For behold, I create new heavens and a new earth, and the former things shall not be remembered.
+
+*Isaiah 66.* For behold, the Lord shall come in fire, and his chariots like a whirlwind, to render his fury in indignation and his rebuke in flames of fire. For by fire shall the Lord judge, and by his sword all flesh; and the slain of the Lord shall be multiplied.
+
+*Isaiah 66.* As the new heavens and the new earth which I make stand before me, saith the Lord God, so shall your seed and your name stand. And it shall be month after month, and sabbath after sabbath. All flesh shall come to worship before my face, saith the Lord. And they shall go forth and see the carcases of the men who have transgressed against me. Their worm shall not die, and their fire shall not be quenched, and they shall be a sight unto satiety to all flesh.
+
+*Ezekiel 37.* See the whole chapter.
+
+*Daniel 12.* And many of them that sleep in the dust of the earth shall awake: some unto everlasting life, others unto reproach, that they may see for ever. But they that are learned shall shine as the brightness of the firmament, and they that instruct many unto righteousness as the stars unto perpetual eternities.
+
+*Hosea 13.* I will deliver them from the hand of death; I will redeem them from death. O death, I will be thy death; O hell, I will be thy bite.
+
+*Job 9.* I also know that my redeemer liveth, and in the last time he shall apply his power unto the dust. But after he hath encompassed me with this skin of mine, I shall behold God out of my flesh, whom I shall contemplate for myself, and mine eyes shall see, and not another: this is my only desire.
+
+*Ezekiel 33.* As I live, saith the Lord, I will not the death of a sinner, but rather that he turn and live.
+
+*Matthew 22.* For in the resurrection they neither contract marriage nor are given in marriage, but are the angels of God in heaven. But concerning the resurrection of the dead, have ye not read what was spoken unto you by God, who saith: I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not of the dead, but of the living.
+
+*Luke 14.* Thou shalt be recompensed at the resurrection of the just.
+
+*Luke 20.* See the chapter.
+
+*John 6.* And this is the will of the Father who sent me, that I should lose nothing of all that he hath given me, but should raise it up at the last day.
+
+*John 6.* And this is the will of him who sent me, that everyone who seeth the Son and believeth in him should have everlasting life; and I will raise him up at the last day.
+
+*John 5.* Verily, verily, I say unto you, that the hour shall come, and now is, when the dead shall hear the voice of the Son of God; and they that hear shall live.
+
+*John 5.* Marvel not at this: for the hour shall come in which all that are in the graves shall hear his voice and shall come forth: they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of condemnation.
+
+*1 Corinthians 15.* See the whole chapter.
+
+*1 Thessalonians 4.* But I would not have you ignorant, brethren, concerning them which are fallen asleep, etc. See what followeth.
+
+<!-- source: PA175-IA1 -->
+
+*Philippians 3.* When Christ, our life, shall appear, then shall we also appear with him in glory.
+
+*John 11.* I am the resurrection and the life. He that believeth in me, though he were dead, yet shall he live; and everyone who liveth and believeth in me shall never die.
+
+## Question I. What shall the resurrection be like? With what brightness? Whether with distinction of sex? At what age and stature of body? Whether with bodily defect or mutilation of members? Etc.
+
+**Answer.**
+
+**Tertullian, On the Resurrection, folio 93.**[^v2-xxv-1]
+
+Hence now cometh that common quibble of unbelief. If, they say, the very same substance is recalled with its own form, line, and quality, then also with its remaining marks. Therefore the blind, the lame, and the paralytic, and everyone who departed marked by some distinction, shall return likewise. What is it to believe the resurrection but to long for it entire [So printed.]? For if the flesh shall be repaired from dissolution, much more shall it be recalled from affliction. Greater things prescribe for lesser. Is not the cutting off or disabling of any member the death of that member? If universal death is annulled by resurrection, what of partial death? If we are changed unto glory, how much more unto soundness? Mutilation of bodies is accidental; wholeness is proper to them. In this we are born, even if we suffer injury in the womb. The suffering is already that of a man; his kind precedeth his mischance. As life is bestowed by God, so is it restored. As we receive it, so do we receive it again. We are restored to nature, not to injury; we live again as we are born, not as we are harmed.
+
+**Epiphanius, Against Heresies, book 2, tome 1, Heresy 48.**[^v2-xxv-2]
+
+Not other bodies besides those which now are, but those very bodies which now are shall rise whole, and after the resurrection receive glory from him—from him who abundantly bestoweth glory upon his saints. For he hath power to give and bestow, as God and Lord.
+
+**Epiphanius, Ancoratus.**[^v2-xxv-3]
+
+For God hath shown likenesses of the resurrection which shall be wrought by him. But when children are conceived according to honourable marriage, which the Lord hath shown, first the seed of succession is cast, as the Lord said, into the generative wombs. But as time proceedeth, that which was cast is wrapped in the womb and perfected through the space of nine months; and that which was conceived is completed and born. But in the resurrection it shall not be thus, for the thing shall take place in a moment. For the trumpet shall sound, and the dead shall rise incorruptible, as the Lord showed in the tabernacle of testimony: that nuts, which living trees bear through twelve months, are formed upon dry wood and bring forth a shoot even in a single night. And not this only, but in the space of one hour he perfected that which, as hath been
+
+<!-- source: PA176 -->
+
+said, is brought forth through twelve months. And the offspring which is in the womb for nine months is formed and perfected over a long time; but in the resurrection it riseth complete in a moment.
+
+**Chrysostom, on 1 Thessalonians, chapter 4, Homily 8.**[^v2-xxv-4]
+
+For the resurrection shall take place in a point of time, in the twinkling of an eye. But as to his saying that they are to be gathered, everywhere he saith simply that they shall rise, but that they shall be gathered by angels. The resurrection therefore is indeed a work of divine power, because God hath commanded the overlying earth to withdraw, and none of the ministers shall do this, just as he once called Lazarus forth: Lazarus, come forth. But the bringing of them shall be the ministers' work. Yet if the angels shall gather them and run to and fro, how shall these thus be caught up? After the Lord's descent they shall be caught up, after they have been gathered.
+
+**Augustine, The City of God, book 22, chapter 14.**[^v2-xxv-5]
+
+What then shall we say of infants, save that they shall not rise in that littleness of body wherein they died, but shall receive by that wonderful and most swift work of God what would have come to them more slowly with time? For in the Lord's saying, where he saith, A hair of your head shall not perish, it is said that what was shall not be wanting; but it is not denied that what was wanting shall be present. More in the same place.
+
+**The same, chapter 16.**
+
+All therefore shall rise as great in body as they either were or would have been at the age of youth; although it will do no harm even if the form of an infant's or an old man's body remain, where no infirmity either of mind or of the body itself shall remain. Whence also, if anyone contend that each shall rise in the bodily size wherein he died, we must not fight against him with laborious contradiction.
+
+**Chrysostom, on 1 Corinthians 15.**[^v2-xxv-6]
+
+For it was not only worthy of wonder that these bodies, when they have wasted away, shall rise again; nor that those which rise from putrefaction shall be far more excellent; nor that they await a far better lot; nor that each shall receive his own body, and none another's. More wonderful is this: that so many and such great things, which wholly surpass all comprehension of reason and mind, shall all be done in a point of time, that is, in a most brief time.
+
+**Jerome, To Pammachius.**[^v2-xxv-7]
+
+Dost thou marvel if infants and old men rise unto the age of a perfect man, when man was made complete from the clay of the earth without any successive growth in years? A rib is changed into a woman; and in a third manner of human creation the lowly and shameful elements of our birth are changed into flesh, bound together in members, spread into veins, and hardened into bones.
+
+**The same.**[^v2-xxv-8]
+
+Therefore, thou wilt say, shall we also eat after the resurrection? I know not, for it is not written; and yet, if it be asked, I think we shall not eat. For I have read that the kingdom of God is not meat and drink, promising unto us things which eye hath not seen, nor ear heard, neither have entered into the heart of man.
+
+<!-- source: PA176-IA1 -->
+
+**Jerome, To Eustochium.**[^v2-xxv-9]
+
+According to the traditions of the churches and the Apostle Paul, we must answer that we shall rise unto a perfect man and unto the measure of the age of the fullness of Christ: at which age the Jews suppose that Adam was created, and at which we read that the Lord our Saviour rose again.
+
+**The same.**[^v2-xxv-10]
+
+But that also which thou objectest concerning marriage—that if the same members remain, marriage followeth—is answered by the Saviour: Ye do err, not knowing the Scriptures nor the power of God. For in the resurrection of the dead they neither marry nor are given in marriage. The difference of the sexes is shown.
+
+**Jerome, To Minervius.**[^v2-xxv-11]
+
+Those who rise from the dead, and those who while living are caught up in the clouds, shall pass unto incorruption and be changed from mortality into immortality: not in time, not even in a brief space, but in an atom and point of time, in the moment in which the eyelid can move, at the last trumpet. For the resurrection of the dead shall take place with such swiftness that the living, whom the time of the consummation shall find in their bodies, shall not be able to precede the dead rising from the lower regions.
+
+**Ambrose, On Faith in the Resurrection.**[^v2-xxv-12]
+
+Is it indeed marvellous that the graves of the dead are opened at the Lord's command, when the whole earth throughout its bounds is shaken by one thunderclap, the sea overfloweth its bounds, and again the course of its waves is restrained? Finally, he who believeth that in the twinkling of an eye, at the last trumpet, the dead shall rise, shall be caught up with the first in the clouds to meet Christ in the air. He who believeth not shall be left, and shall subject himself to the sentence of his own unbelief.
+
+**The same.**[^v2-xxv-13]
+
+Who therefore at the Lord's passion opened the tombs, gave a hand to those who rose, and showed them the way whereby they might go unto the holy city? If it was no one, then it was divine power which wrought in the bodies of the dead. Dost thou seek a man's help where thou seest God's work? Divine mysteries need no human aids. God commanded heaven to be made, and it was made; he determined that the earth should be created, and it was created. Who carried stones upon his shoulders? Who gathered the expenses? Who ministered his labour unto God as he wrought? These things were made in a moment. Wilt thou know how briefly? He spake, and they were made. If the elements arise at a word, why should not the dead rise at a word? Though they be dead, yet once they lived: they had the spirit of perception, they had powers of action; and there is a very great difference between never having had capacity for a soul and having remained lifeless.
+
+**Augustine, To Orosius, Question 20.**[^v2-xxv-14]
+
+Let us believe that man riseth not only with flesh and bones, but also with blood and whatever pertaineth to his nature, and is without any corruption there where there is always eternal life and eternal happiness, in contemplating God in the Trinity. Therefore, as the righteous shall rise with their flesh unto eternal happiness, so shall the ungodly rise unto eternal misery.
+
+<!-- source: PA177 -->
+
+**Augustine, To Laurentius, chapter 91.**[^v2-xxv-15]
+
+The bodies of the saints shall rise without any fault, without any deformity, as also without any corruption, burden, or difficulty; in them there shall be as much ease of rising as happiness.
+
+**The same, chapter 89.**[^v2-xxv-16]
+
+God, the wonderfully and ineffably skilful maker, shall restore our flesh from the whole whereof it consisted, with wonderful and ineffable swiftness. Nor shall it matter for its restoration whether hairs return to hairs and nails to nails, or whether whatever of them had perished be changed into flesh and recalled into other parts of the body, the maker's providence taking care that nothing unbecoming be done.
+
+**Augustine, Sermon 147, On the Season.**[^v2-xxv-17]
+
+They still dispute and ask us: Shall little children who die rise as little children, or shall the age of those who live again be full, though it was small when they died? We find not this defined in the Scriptures. Bodies incorruptible and immortal are promised to rise. But if little age is restored, if small stature is recalled, is infirmity therefore recalled also? If they shall be little, shall they lie down and be unable to walk? Yet it is more credible, more probable, and more reasonable to receive this: that full ages shall rise, so that what would have come with time may be restored by a gift.
+
+**Augustine, Epistle 49.**[^v2-xxv-18]
+
+As the ray of our eye reacheth things near no sooner than things far away, but toucheth both distances with equal swiftness, so, since the resurrection of the dead taketh place in the twinkling of an eye, it is as easy for God's omnipotence and ineffable nod to raise bodies recently dead as those which have fallen apart through a long time.
+
+**Augustine, On Ecclesiastical Dogmas, chapter 77.**[^v2-xxv-19]
+
+In the resurrection from the dead the form of sex shall not be changed, but a dead man shall rise in the form of a man, and a woman in the form of a woman, yet lacking the condition of the sexes in this life, not their natural appearance; lest it be no true resurrection if that rise not which falleth.
+
+**Cyril, on John, book 12, chapter 58.**[^v2-xxv-20]
+
+Thomas felt the Saviour's side, and more curiously handled the wound of the soldier's spear; more diligently he saw the marks of the nails. How then, someone will say, did signs of destruction appear in an incorruptible body? For the wounds of the hands and side, and the piercings of iron, are signs of bodily corruption. But the body of Christ, reformed unto incorruptibility, ought, together with corruption—that is, destruction—to have cast away all things belonging to corruption. Shall the lame perhaps limp in the other life also, or the one-eyed rise with one eye? And how shall the human race be wholly freed from corruption if those things which precede or follow destruction remain impressed upon our bodies?
+
+I am not ignorant that many higher things may be said upon this question by those more inquisitive and learned. But we say that no remains of corruption,
+
+<!-- source: PA177-IA1 -->
+
+no sign, no things consequent or antecedent, shall be in men after the resurrection; but what is sown in weakness shall rise in power, as Paul saith, and what is sown in dishonour shall rise in glory. But what else is it to rise in power and glory than that, with all infirmity and all the dishonour of corruption driven far away, the human race shall return unto pure incorruptibility?
+
+**Justin, To the Orthodox, Question 60.**[^v2-xxv-21]
+
+There are many reasons why those who rise ought each to rise in his own form. First, to show God's singular and divine power, that in so innumerable a multitude of those rising each one's own form can be preserved. Next, lest he be thought to create new men and not to awaken the dead. Therefore it is fitting that those who rise should each have his own form. For if the forms of him who inflicted injury and of him who suffered it are unknown, the equity of judgment perisheth, etc.
+
+## Question II. The ease and power of the resurrection in God's sight. That resurrection is by no means impossible to God. That the certainty of the resurrection resteth upon many and various testimonies.
+
+**Answer.**
+
+**Tertullian, On the Resurrection, folio 45.**[^v2-xxv-22]
+
+For what difference doth it make whether something is brought forth from nothing or from something, provided that what was not is made? Since also not to have been is to have been nothing; so, contrariwise, to have been is not to have been nothing. Now, even if there is a difference, both nevertheless support me. For whether God wrought all things from nothing, he will also be able to bring forth from nothing flesh reduced to nothing; or whether he ordered other things out of matter, he will also be able to recall from another thing flesh into whatsoever it hath been consumed. And surely he who made is able to remake, inasmuch as to have made is more than to have remade, to have given a beginning more than to have restored it. Thus thou mayest believe the restoration of the flesh easier than its first establishment, etc. See more in the same place.
+
+**The same.**[^v2-xxv-23]
+
+For the earth also hath instruction from heaven: to clothe trees after they have been stripped, to colour flowers anew, to put forth herbs again, to display the same seeds which were consumed, and not to display them before they have been consumed. A marvellous order: from a defrauder it becometh a preserver; it taketh away that it may restore, destroyeth that it may keep, marreth that it may make whole, and first wasteth away that it may even increase; for it restoreth things more abundant and more cultivated than those which it destroyed. Indeed, destruction is at interest, injury yieldeth usury, and loss gain. In a word, the whole creation reviveth. Whatever thou findest hath been; whatever thou hast lost, there is nothing which is not again.
+
+<!-- source: PA178 -->
+
+All things return to their condition when they have departed. They are ended that they may be made; nothing perisheth save unto preservation. Therefore this whole revolving order of things is a testimony to the resurrection of the dead. See more in the same place.
+
+**Tertullian, On the Resurrection, folio 97.**[^v2-xxv-24]
+
+The flesh therefore riseth: all of it, the very same flesh, and whole. Wherever it is, it is held in deposit with God, through Jesus Christ, the most faithful mediator of God and men, who shall restore God to man and man to God, spirit to flesh and flesh to spirit. He hath already united both in himself, and matched bride with bridegroom and bridegroom with bride. For even if someone contend that the soul is the bride, the flesh shall follow the soul at least under the name of dowry. The soul will not gain by being received naked by the bridegroom. It hath its equipment, its adornment, its servant, the flesh, which shall accompany it as its fellow-fosterling. But the flesh is the bride which in Christ Jesus hath experienced the spirit as bridegroom through blood. What thou thinkest its destruction, know to be its withdrawal. The soul alone is not laid aside; the flesh also hath its retreats, meanwhile in waters, in fires, in birds, in beasts. When it seemeth to be dissolved into these, it is poured into them as into vessels. Even if the vessels themselves fail, when it hath flowed out from them also into its mother earth, it is as it were reabsorbed through winding paths, that from her Adam may again be presented, to hear from the Lord: Behold, Adam is become as one of us—then truly possessed of the evil which he hath escaped and the good which he hath attained.
+
+**The same, folio 46.**[^v2-xxv-25]
+
+The confidence of Christians is the resurrection of the dead. Believing it, we are Christians; truth compelleth us to believe this, and God revealeth the truth. But the common people laugh at it, supposing that nothing remaineth after death. Yet they make offerings to the dead, and indeed with most lavish service according to their customs and the seasons of foods; so that those whom they deny to perceive anything they presume even to desire things. But I shall rather laugh at the common people, even when they most cruelly burn the very dead whom afterward they most greedily feed, both pleasing and offending them with the same fires. O piety making sport out of cruelty! Doth it sacrifice or insult, when it burneth for those who have been burned? Indeed, at times the wise also join their opinion with the common people. That there is nothing after death is the school of Epicurus. Seneca also saith that all things end after death, even death itself.
+
+**Tertullian, On Patience, folio 7.**[^v2-xxv-26]
+
+For believing the resurrection of Christ, we believe in ours also, for whose sake he both died and rose again. Therefore, since the resurrection of the dead is established, grief over death is idle, and impatience of grief is idle also. Why then shouldest thou grieve if thou believest not that he hath perished? Why bear impatiently the temporary withdrawal of him whom thou believest shall return? What thou thinkest death is a departure. He who goeth before must not be mourned, but indeed longed for. That longing also must be tempered by patience. For why shouldest thou bear immoderately the departure of him whom thou shalt soon follow?
+
+<!-- source: PA178-IA1 -->
+
+**Tertullian, On the Resurrection of the Flesh, folio 87.**[^v2-xxv-27]
+
+That the garments and shoes of the children of Israel remained unworn and undecayed during those forty years; that even in their bodies the fitness of usefulness and dignity fixed the ready growth of nails and hair, lest even excess be reckoned corruption; that the Babylonian fires injured neither the turbans nor the trousers of the three brethren, although foreign to the Jews; that Jonah, swallowed by the beast of the sea, in whose belly shipwrecks were digested, was spat out unharmed after three days; that today Enoch and Elijah, not yet discharged by resurrection because they have not undergone death, yet translated from the world and by this very fact already candidates for eternity, learn the flesh's immunity from every fault, every loss, every injury and insult—of what faith do these things seal the testimony, save that whereby we ought to believe these to be proofs of future wholeness? For the things written were figures of us, on the Apostle's authority, that we might believe the Lord more powerful than every law of bodies, and surely all the more a preserver of the flesh whose very garments and shoes he protected.
+
+**Tertullian, Apology against the Gentiles, chapter 48.**[^v2-xxv-28]
+
+Certainly, because the purpose of restoration is the appointment of judgment, necessarily the very same person who was is presented, that he may receive from God the judgment of good or contrary desert. Therefore bodies also shall be presented, because the soul alone can suffer nothing without stable matter, that is, flesh, in that they must altogether suffer by God's judgment. Souls earned their deserts not without the flesh, within which they did all things. But how, thou sayest, can dissolved matter be presented? Consider thyself, O man, and thou shalt find assurance of the thing. Think again what thou wast before thou wast: surely nothing; for thou wouldest remember if thou hadst been anything.
+
+**The same.**[^v2-xxv-29]
+
+Thou therefore, who wast nothing before thou wast, and art made nothing when thou ceasest to be, why canst thou not be again from nothing by the will of the same author who willed thee to be from nothing? What new thing shall happen to thee? Thou who wast not wert made; when again thou shalt not be, thou shalt be made. Give the reason, if thou canst, whereby thou wast made, and then thou shalt inquire whereby thou shalt be made. Yet surely thou shalt more easily be made what thou once wast, who wast with equal ease made what thou hadst never at any time been.
+
+**The same.**[^v2-xxv-30]
+
+Doubt will be entertained, I suppose, concerning the powers of God, who set this great body of the world out of that which had not been—no less than out of the death of emptiness and nothingness—and animated it with the spirit which animateth all souls, and marked it also as an example of human resurrection for a testimony unto us. Light, slain daily, shineth again; and darkness in equal alternation succeedeth by departing. Dead stars live again; seasons begin where they end; fruits are consumed and return. Surely seeds rise more fruitfully only after corruption and dissolution. All things are preserved by perishing; all things are reformed from destruction.
+
+<!-- source: PA179 -->
+
+**The same.**[^v2-xxv-31]
+
+Lord of all who die or rise, shalt thou die to this end, that thou mayest perish? Wherever thou shalt have been dissolved, whatever matter shall have destroyed, swallowed, abolished, or reduced thee to nothing shall restore thee. His is nothingness itself, whose also is the whole.
+
+**Irenaeus, Against Valentinus, book 4, chapter 11.**[^v2-xxv-32]
+
+For if God is not of the dead but of the living, yet here is called the God of the sleeping fathers, undoubtedly they live unto God and have not perished, since they are children of the resurrection. But the Lord himself is the resurrection, as he himself saith: I am the resurrection and the life.
+
+**Origen, On First Principles, book 2, chapter 10.**[^v2-xxv-33]
+
+Our bodies must be thought to fall into the earth like grain. In them is implanted that principle which holdeth the bodily substance together, so that, although the bodies have died and are corrupted and scattered, nevertheless by God's word that very principle, which is always preserved in the substance of the body, may raise them from the earth, restore, and repair them. As the power which is in a grain of wheat, after its corruption and death, repaireth and restoreth the living body and the ear, so also for those who shall deserve to attain the inheritance of the kingdom of heaven, that principle of repairing the body, of which we spoke above, at God's command repaireth out of an earthly and animal body a spiritual body which can dwell in heaven.
+
+**Epiphanius, Ancoratus.**[^v2-xxv-34]
+
+But our Lord, wishing to show a miracle unto others also, accomplished those difficult things, showing them easy. For when he came unto the recently dead girl, the daughter of the ruler of the synagogue, because she had died in that same hour, he deigned to say unto her: Arise, girl—by the word Arise strengthening what was already dissolved, for she was still upon the bed. But the widow's son at Nain, because he was already being carried out upon the bier, he raised more easily. For he touched the bier and said nothing unto the young man, but only touched the bier, and he arose. But that which is highest and far exceedeth every hope of men is that, when he came unto Lazarus four days dead, he neither said Arise nor touched the tomb with his hand, but thus readily calleth in his own power: Lazarus, come forth. For it is much easier and readier to say Come forth than to touch; and to touch is easier than to call, Arise, girl. Yet the holy Word of God thus doeth all things, that he may show us the hope of resurrection.
+
+**Jerome, To Pammachius.**[^v2-xxv-35]
+
+Christ, the firstborn from the dead, carried unto heaven the firstfruits of the mass of our bodies, which, laid in the tomb, he raised, giving us hope of resurrection in the resurrection of his own body. Whence we all hope thus to rise from the dead, as he rose: not in certain other strange and foreign bodies which are assumed in a phantom, but as he himself rose in that body
+
+<!-- source: PA179-IA1 -->
+
+which was laid in the holy sepulchre among us, so we also hope to rise in those very bodies wherewith we are now clothed and wherein we are now buried, in the same manner and appearance.
+
+**Ambrose, book 2, Epistle 8.**[^v2-xxv-36]
+
+For our flesh cannot be perpetual and daily [So printed.]. It must fall that it may rise; it must be dissolved that it may rest, that there may be a certain end of sin.
+
+**Cyprian, On the Resurrection of Christ.**[^v2-xxv-37]
+
+Man, who is composed of heavenly and earthly matter, clothed outwardly with skin and flesh, received a time when, at thy command, he should render unto the earth what he had taken from the earth, and the spirit should return unto its immaterial origin, whose nature admitteth not the injury of dissolution. The body, to be consumed by rottenness, and the flesh by worms, according to the order of their nature, could not enjoy the privilege of eternity, nor demand from their Creator what did not belong to them by right. But thou, most gracious Lord, willingly desiring to give grace unto the spirit, didst mercifully decree that from the fellowship and service which the flesh had rendered unto the soul some benefit should come to it; and that which had been its vehicle and partner in its pursuits should, in recompense for its ministry, return chaste and peaceable, joined again unto its beloved inhabitant, bringing back with it no injuries whereby it might thereafter disturb the purity of eternal rest.
+
+But this also, Lord, thou hast added to the fullness of thy benefit: that afterward there should be no difference between the law of the flesh and of the spirit, nor, after their covenant hath been made, should any rebellion again break out between them; but the reconciliation ordered by thy hand should endure firm for ever.
+
+**Epiphanius, Against Heresies, book 1, tome 1, Heresy 8.**[^v2-xxv-38]
+
+But they are convicted on every side concerning the resurrection of the dead. First, from Abel, because after death his blood speaketh unto the Lord. Now blood is not the soul, but the soul is in the blood. And he said not, The soul crieth unto me, showing that there is hope of the resurrection of bodies. Enoch also was translated that he should not see death, and was not found. Sarah also, after the deadening of her womb and the drying of its accustomed fountain, is again quickened for the casting of seed; and being old she conceiveth a son and beareth according to the promise, for the hope of resurrection. Moreover Jacob, taking care of his own bones, gave commands as concerning things which should not perish. And not he only, but Joseph also, giving the same commands in succession, showed a likeness of the resurrection.
+
+Aaron's rod also budded when it was dry, and brought forth fruit, signifying that our dead bodies shall rise in hope of life, and tending toward the resurrection. Moses' rod also, being likewise wooden, was animated according to God's will, and by becoming a serpent signified resurrection. Moreover Moses, blessing Reuben, saith: I seek Reuben, and let him not die [So printed.], though he had long since departed this life; that he might show that there is life after death, but the judgment of the second death unto condemnation. Wherefore he bestowed two blessings
+
+<!-- source: PA180 -->
+
+upon him, saying I seek, in the resurrection, and Let him not die, in the judgment; speaking not of the death which cometh through the departure of the body, but of that which cometh through condemnation.
+
+**Epiphanius, Ancoratus.**[^v2-xxv-39]
+
+And there are Greeks who utterly deny the resurrection because of the impiety of the multitude of iniquities committed among them. For they hate the resurrection, whereby they shall be confounded with shame because they knew not God and his commandments. Nevertheless they shall rise, even if unwilling; and the whole creation openly refuteth them, showing a likeness of the resurrection every day. For day dieth, and through sleep we signify the condition of the dead. Day ariseth, awakening us and showing a sign of resurrection. Fruits are plucked, and the condition of things is cut off, so that herein an image of our departure is set before us. The earth is sown and springeth forth, because things broken shall rise after cutting. The locust dieth when it hath buried in the earth a certain offspring cast forth from itself; and after a time the earth giveth back what was buried. Seeds of fruits are sown and first die, then are perfected. For unless they die, they are not quickened. God hath made tokens in us through ten nails and ten, which bear witness to the hope of our resurrection. He hath also declared our resurrection as through a crown of hair. For what appeareth to be a dead body in us—that is, the hairs—when cut each time sprout again, signifying the hope of resurrection. And innumerable things may be said from examples to assure unbelievers. Yet the little bird, the wood pigeon, hath not persuaded them, nor the animal, the dormouse. For the latter dieth for six months, and the wood pigeon for forty days, and after their own times they live again. Beetles near death hide themselves in a ball of dung, burying and digging such a ball into the earth; and thus they are found to revive again from their own moisture.
+
+**The same.**[^v2-xxv-40]
+
+But it is superfluous to speak of the phoenix, the Arabian bird; for its story hath already reached the ears of many, believers and unbelievers. The account of it appeareth thus. In its five-hundredth year, when it knoweth that the time of its death is at hand, it buildeth for itself a pyre of spices and carrieth them unto the Egyptian city called Heliopolis. Beating its breast vehemently with its own feet and wings, and bringing forth fire from its body, it kindleth the material laid beneath it in that place, and thus burneth itself and all its flesh together with its bones. But by God's dispensation a cloud is sent down which poureth forth rain and quencheth the flame consuming the bird's body, when the phoenix is already dead and thoroughly roasted. When the flame is quenched, some remains of its flesh still remain raw, which, dissolving in one day, produce a worm. The worm putteth forth feathers and becometh a chick. But on the third day it groweth, and having gained its growth showeth itself unto those in that place, and returneth again unto its own country and resteth.
+
+<!-- source: PA180-IA1 -->
+
+**The same.**[^v2-xxv-41]
+
+Furthermore, wonder entereth my mind concerning the understanding of the unbelieving Greeks and other barbarians, deceived in all things: that in their fables they fear not to declare resurrection unto all and often to sing of resurrection, as their fables relate. Alcestis, the daughter of Pelias, died for her husband Admetus, and through Hercules rose again after three days and was brought forth from the hidden places. And Pelops, the son of Tantalus, when his flesh had been distributed by his own father and Amphiaraus to their falsely named gods. [The printed construction is uncertain.] And Euclees was raised by Aesculapius. And Castor, through Pollux his brother, who willingly chose to alternate life with him on alternate days. And Protesilaus through Laodamia. But they also relate that Sisyphus and Tantalus, and the daughters of Caucasus whom they called the Erinyes, and together with these Tiresias, were thrust down into Tartarus and there pay penalties: the one through a stone, the other through a wheel, and others afflicted with punishment in other ways, and still in punishment, as those who have not been reduced to destruction but remain in bodies. For if they had no bodies, how could they be handed over to punishments under a stone and wheel?
+
+**The same.**[^v2-xxv-42]
+
+For if the heresies assert resurrection and think that there is indeed resurrection, but determine it concerning the soul, this very thing is foolish. For how shall the soul rise which hath not fallen? We bury not souls in tombs, but bodies. Souls fall not, but flesh, as common usage also is wont to call dead bodies cadavers. Therefore, if they themselves confess resurrection, it is manifest unto all that it is not of the soul but of the fallen body. Yet the Greeks are again refuted: while denying resurrection altogether, they bring food and drink unto tombs. On days called *pandemic*, that is, popular days, they wholly burn the food and pour out wine, bringing no benefit to the dead thereby, but rather injuring themselves. Nevertheless they are compelled by custom to confess the resurrection of the dead. For where the bodies of the departed are laid, they approach and cry aloud, uttering the names of the buried dead: Arise, they say, eat, and drink, and be glad.
+
+**The same.**[^v2-xxv-43]
+
+Wherefore, as man was composed of body and soul, a single man begotten of God, so again the righteous judge awakeneth the body and putteth its soul into it. And thus God's judgment shall be just, while both share either punishment because of sin or the worship of God and the recompense of reward to be rendered unto the saints because of virtue.
+
+**The same.**[^v2-xxv-44]
+
+Joseph showeth this, placing the hope of his bones in no secondary place. For he took care of them as things which should not perish, but should live again, and commanded them to be brought from the country of the Egyptians. Not in vain did Joseph signify it, saying: Bring the bones together for me,
+
+<!-- source: PA181 -->
+
+for the Lord shall surely visit you. If there had been no hope of resurrection, what care of bones would there be, that the righteous should give commands concerning corruptible bones?
+
+**The same.**[^v2-xxv-45]
+
+Aaron's rod also showeth this, which had been dry for many years and was left in the tabernacle from evening until morning. For living trees painfully bring forth fruit through twelve months, when the year's circuit is completed, with the sun warming, rains watering, dew spreading, and night and day nourishing them; yet with one word God made the difficulty easy. For the dry rod budded and put forth leaves and ripe fruits.
+
+**The same.**[^v2-xxv-46]
+
+Let the Lord's power persuade unbelievers. Let no one resist the declaration. Let Moses hear and show it. What is in thy hand? saith the Lord. He said: A rod. Now this rod was wooden and wholly dry. And he said: Cast it upon the earth. And he cast down the dry rod; and what was dry God made moist, and not moist only, but animated—nay, altered in nature and formed otherwise in its substance. This work was no apparition; for truth worketh by God's command, not by imagination.
+
+**Augustine, On True Innocence, chapter 216.**[^v2-xxv-47]
+
+All parts of our body which, separated, putrefied, or burned, are dissolved into ashes, cannot perish unto God. For they go into those elements of the world whence they were taken.
+
+**Augustine, To Laurentius, chapter 88.**[^v2-xxv-48]
+
+The earthly matter whereof the flesh of mortals is created perisheth not unto God. Into whatsoever dust or ash it be dissolved, into whatsoever vapours and airs it disperse, into whatsoever substance of other bodies or into the elements themselves it be changed, into the food of whatsoever animals or even men it pass, or into their flesh it be changed, it is restored in a point of time unto that human soul which first animated it, that a man might be made, live, and grow.
+
+**Augustine, On Faith, To Peter, chapter 38.**[^v2-xxv-49]
+
+Hold most firmly and doubt in no wise that Christ the Son of God shall come to judge the living and the dead for this purpose: that the men whom here he freely justifieth by faith through the gift of his grace, and to whom, thus justified, he granteth perseverance unto the end in the faith and holy charity of mother Church, he may at his coming raise and glorify, and according to his promise make equal unto the holy angels; and bring them unto that state wherein they shall be perfectly good, according to what God giveth each, and thereafter unable to change from that perfection. There the glory of the saints shall be diverse, but the eternal life of all shall be one.
+
+**Augustine, on Psalm 62.**[^v2-xxv-50]
+
+Therefore the resurrection of the flesh also is promised unto us; and such a resurrection of the flesh is promised that this very flesh which we now bear shall rise at the end. Nor let it seem incredible unto us. For if
+
+<!-- source: PA181-IA1 -->
+
+God made us who were not, is it a great thing for him to repair us who were? Therefore let this not seem incredible unto you because ye see the dead, as it were, putrefy and go into ashes and dust. Or if a dead man be burned, or dogs tear him apart, think ye that he shall not rise thence? All things which are torn apart and putrefy into ashes are whole unto God. For they go into those elements of the world whence they first came.
+
+**Augustine, on Psalm 65.**[^v2-xxv-51]
+
+We Christians know that resurrection hath already been accomplished in our head and shall be accomplished in the members. Christ is the head of the Church; the Church is Christ's members. What hath gone before in the head shall follow in the body. This is our hope; for this we believe, for this we endure and persevere amid so great wickedness of this world, hope comforting us before hope becometh reality. For it shall be reality when we also have risen and, changed unto a heavenly condition, have been made equal unto angels.
+
+**Augustine, On Repentance, chapter 8.**[^v2-xxv-52]
+
+The flesh itself, which dieth when the soul departeth, is our lowest part. It is not dismissed as something to be fled, but laid down as something to be received again; nor, once received, shall it be left again.
+
+**The same, book 2, chapter 2.**[^v2-xxv-53]
+
+He therefore who raiseth a grain of wheat for thy sake, shall he not be able to raise thee for his own? He who daily raiseth the sun as from the tomb of nights, and repaireth the moon as from destruction, and recalleth departing seasons for our use—shall he not seek us ourselves, for whom he repaireth all things, and shall he allow the ashes to be extinguished which he kindled with his breath and animated with his spirit, so that the man who hath piously known and worshipped him should not now live for ever?
+
+**The same.**[^v2-xxv-54]
+
+If thou doubtest again how thou canst be repaired after death, restored after ashes and consumed bones, O man, if we would ask, what wast thou before thou wast conceived in thy mother's womb? Surely nothing. Therefore God, who created thee from nothing, can he not more easily make what hath already been, who was able to create what had not been? He who commanded thee to grow from a drop of unformed liquid in thy mother's womb into sinews, veins, and bones can, believe me, beget thee again from the womb of the earth.
+
+**The same.**[^v2-xxv-55]
+
+But thou fearest lest thy dry bones cannot be clothed again with their former flesh? Estimate not God's power according to thy weakness. God, the Creator of all things, who clotheth trees with leaves and fields with flowers, shall also be able to clothe thy bones in the resurrection at that appointed season of spring.
+
+**The same, chapter 3.**[^v2-xxv-56]
+
+But thou doubtest how the whole man can be restored from little bones. Indeed, thou raisest a great flame from a little spark of fire; shall God not be able from a little leaven of ashes to restore the whole mass of thy small body? But thou sayest: Do remains of the flesh itself appear? For perhaps they have been consumed by fire or devoured by beasts.
+
+<!-- source: PA182 -->
+
+First know this: that whatever is consumed is contained in the bowels of the earth, whence it can again be brought forth at God's command. For thou also, when the seed of fire appeareth not, appliest a little stone and a little iron, and strikest from the bowels of the stone as much fire as is needed. Thou therefore, who by thy industry and wisdom, which God himself hath granted thee, bringest forth what appeareth not—shall that divine majesty not be able by its own power to strike forth things which meanwhile are unseen? Believe me, God can do all things.
+
+**Augustine, Sermon 34, On the Words of the Apostle.**[^v2-xxv-57]
+
+But I address thee, whosoever with an unbelieving mind doubtest concerning resurrection and thinkest that the dead cannot be raised. Which is greater: to make men from nothing that they may live, or after death to repair those who have been made and have lived? Surely it is more to make what never was than to repair what hath been. How then dost thou say it is impossible that God, who formed man, should reform him from nothing? How can he not raise us when changed into dust, who, even if we returned into nothing, could make us to be, as he also made us to be when before we had never been?
+
+**The same.**[^v2-xxv-58]
+
+Doubt not the resurrection, O unbelieving man. He who quickeneth dead and putrefied grains of seed, whereby thou livest in this world, shall much more raise thee thyself, that thou mayest live for ever. He who repaireth those things which are necessary unto thee, how doth he not repair thee thyself, for whose sake he hath deigned to repair other things also?
+
+**The same.**[^v2-xxv-59]
+
+The whole government of this world is a testimony to the future resurrection. We certainly see trees stripped of fruit and bared of leaves at the season or approach of winter, yet again in spring they express an image of resurrection: first they begin to swell in buds, then to be adorned with leaves and flowers, and afterward burdened with fruits. Ask thyself, O unbelieving man who doubtest concerning resurrection, where those things are which are brought forth at the time God hath appointed. See more in the same place.
+
+**Augustine, on John, Tractate 49, chapter 11.**[^v2-xxv-60]
+
+For ye have heard that the Lord Jesus raised a dead man. It sufficeth thee to know that, if he willed, he would raise all the dead. And this indeed he hath reserved unto himself for the end of the world. For concerning him whom ye have heard to have raised by a great miracle from the tomb one four days dead, the hour shall come, as he himself saith, when all that are in the graves shall hear his voice and come forth. He raised one who stank; yet in the stinking corpse there was still the form of members. At the last day, with one word, he shall turn ashes into flesh. But it was fitting that he should now do some things whereby, as tokens of his power given, we might believe in him and be prepared for that resurrection which shall be unto life, not unto judgment.
+
+<!-- source: PA182-IA3 -->
+
+**Ambrose, Oration on Faith in the Resurrection.**[^v2-xxv-61]
+
+Yet the faith of resurrection is gathered more evidently from three things, wherein all are comprehended: the order of the universe, example, and the testimony of what hath been done, because very many have risen. The reason is evident: since the whole exercise of our life is in the fellowship of body and soul, and resurrection hath either the reward of good conduct or the punishment of evil, the body whose conduct is weighed must rise. For how shall the soul be called unto judgment without the body, when an account must be given of its fellowship with the body?
+
+**The same.**[^v2-xxv-62]
+
+Why doubtest thou that body riseth from body? Grain is sown, grain riseth; fruit falleth, fruit riseth. But the grain is clothed with flower and clad with a husk. And this mortal must put on immortality, and this corruptible put on incorruption.
+
+**Ambrose, On Faith in the Resurrection, folio 39.**[^v2-xxv-63]
+
+Resurrection shall be unto all. But it is believed with difficulty because it is not our merit, but God's gift. The first assurance of resurrection therefore is the use of the world, the condition of all things, the succession of generations, the alternation of successions, the setting and rising of the stars, the ending of day and night, and their daily succession as though reviving. Nor can the order of this generative tempering subsist otherwise, unless the divine ordering restore by night dew as much of that moisture whereby all earthly things are generated as the heat of the daily sun drieth up.
+
+For what shall I say of fruits? Seem they not to thee to die when they fall, and to rise when they revive? What was sown riseth; what died riseth, and is reformed into the same kinds and the same appearances. These fruits the earth first restoreth; in these nature first imitated the likeness of our resurrection.
+
+**The same.**[^v2-xxv-64]
+
+But thou wonderest how putrefied things are made solid, scattered things come together, consumed things are repaired; thou wonderest not how seeds, dissolved by the warmth and pressure of the earth, grow green. For surely they themselves also are dissolved through putrefaction in the earthly vapour; and when the generative sap of the harrowed soil hath perceived it, by a certain vital warmth they breathe forth, as it were, the spirit of a green herb.
+
+**The same.**[^v2-xxv-65]
+
+Why therefore wonderest thou if the earth restore the men whom it hath received, when it quickeneth, raiseth, clotheth, strengtheneth, and defendeth the bodies of seeds which it receiveth? Cease therefore to doubt that the faithfulness of the earth restoreth the deposit of the human race, since it restoreth the seeds entrusted unto it multiplied with a certain usurious interest.
+
+**The same.**[^v2-xxv-66]
+
+We see the grape putrefy and the vine rise again; a shoot is grafted, and a tree is reborn. Is there divine providence for repairing trees, but no care for men? And he who hath not suffered the things which he gave for men's use to perish, shall he suffer man to perish, whom after his
+
+<!-- source: PA183 -->
+
+own image he made? But it seemeth incredible to thee that the dead should live again. Thou fool, doth not what thou thyself sowest first die, that it may be quickened? Sow any dry fruit: it is raised again. But it hath sap. Our body also hath its blood, it hath its moisture: this is the sap of our body.
+
+**The same.**[^v2-xxv-67]
+
+Doth the earth therefore fail in the case of men, which is wont to regenerate all things? Whence it is clear that we must not doubt what is according to nature rather than against nature: to perish [So printed.].
+
+**The same.**[^v2-xxv-68]
+
+The sea itself also commonly casteth upon neighbouring shores whatever human bodies its wave hath swallowed. But if it were not so, it would be difficult, I suppose, for God to connect scattered things and join dispersed things—he whom the world obeyeth, whom the mute elements serve and nature attendeth—as though it were not a greater miracle to animate clay than to join it! In the country of Arabia a bird called the phoenix, renewable by the reviving moisture of its flesh, liveth again when it hath died. Do we disbelieve that men alone are raised? Yet we have learned this by frequent report and the authority of writings: that the bird mentioned hath a span of five hundred years appointed for its life; and when by a certain foreknowing sense of its nature it hath perceived that the end of life is at hand, it prepareth for itself a case of frankincense, myrrh, and other perfumes. When both the work and the time are completed, it entereth it and dieth. From its moisture a worm ariseth, and gradually groweth into the form of the same bird and is fashioned for its use; then, supported by the oarage of its wings, it beginneth the offices of renewed life with a duty of piety.
+
+For that case—the tomb of its body or cradle of its resurrection, wherein, failing, it died, and dying, rose—it carrieth from Ethiopia into Lycaonia. Thus by this bird's resurrection the inhabitants of those places understand that a period of five hundred years hath been fulfilled. Therefore for that bird the five-hundredth year is the year of resurrection; for us, the thousandth: for it in this age, for us at the consummation of the world. Most also suppose that this bird itself kindleth its pyre and again reviveth from its own embers and ashes.
+
+**The same.**[^v2-xxv-69]
+
+Whence are this head and this marvellous countenance, whose maker we see not but whose work we see, formed for various offices and uses? Whence the more upright form, the loftier posture, the power of doing, the quickness of perceiving, the faculty of walking? Surely nature's instruments are unknown unto us, but their ministries known. Thou also wast seed, and thy body is the seed of one who shall rise again.
+
+**The same.**[^v2-xxv-70]
+
+Why wonder we that what hath been can be born again, when we see that what was not hath been born? This is marvellous: that although they believe not resurrection, yet lest the race of men perish they provide with a certain merciful kindness, and therefore say that souls pass and migrate into bodies, lest the world perish. But let them say which is more difficult:
+
+<!-- source: PA183-IA1 -->
+
+to pass or to return, to seek again one's own things or to seek new ones. Yet let those doubt who have not learned. But for us, who read the Law, the Prophets, the Apostles, and the Gospel, it is not lawful to doubt.
+
+**The same.**[^v2-xxv-71]
+
+Well therefore did he call it the rest of sleepers, that thou mightest understand that death is not perpetual, being entered for a time like sleep and excluded at a time. And he showeth the better advancement of that life which shall be after death than of that which before death is spent in mourning and pain; for the former is compared unto the stars, the latter assigned to affliction.
+
+**The same.**[^v2-xxv-72]
+
+But if the ancient wise believed that, when Hydra's teeth were sown in the Theban country, a crop of armed men bristled forth, although it is certain that seeds of one nature could not be turned into another nature, nor bring forth offspring discordant with their own seeds, so that men should be born from a serpent and flesh begotten from teeth: how much more surely must we believe that whatever hath been sown riseth again in its own nature; that crops differ not from their sowing; that soft things live not from hard things, nor hard things from soft; that poisons are not turned into blood; but flesh is repaired from flesh, bone from bones, blood from blood, moisture from moisture? Can ye therefore, O Gentiles, deny nature's restoration, who can assert its transformation? Can ye disbelieve your eyes, the Gospels, and the Prophets, who believe empty fables?
+
+**Cyril, on John, book 4, chapter 12.**[^v2-xxv-73]
+
+Shall not the whole human race which hath fallen into death return unto life? We shall answer that it shall certainly be so. For the dead shall rise, said the prophet; and we believe that the mystery of Christ's resurrection extendeth unto all human nature, and have learned that in him first the whole human race was freed from destruction. For all shall rise because of him who first rose and, as man, contained all in himself. And as in the first man we all died, so again in him who, being the firstborn, also died for us, all shall live again. But they who have done good, unto the resurrection of life, as it is written; and they who have done evil, unto the resurrection of judgment.
+
+**Jerome, To Pammachius.**[^v2-xxv-74]
+
+He also, the firstborn from the dead, carried unto heaven the firstfruits of the mass of our bodies, which, laid in the tomb, he raised, giving us hope of resurrection in the resurrection of his own body. Whence we all hope thus to rise from the dead, as he rose: not in certain other strange and foreign bodies which are assumed in a phantom, but as he himself rose in that body which was laid in the holy sepulchre among us, so
+
+<!-- source: PA184 -->
+
+we also hope to rise in those very bodies wherewith we are now clothed and wherein we are now buried, in the same manner and appearance.
+
+**Jerome, in Rufinus's Exposition of the Creed.**[^v2-xxv-75]
+
+But what thou seest done each year in the seeds which thou castest into the earth, believest thou not shall be done in thy flesh, which by God's law is sown in the earth? Why, I pray, art thou so narrow and feeble an estimator of divine power that thou believest not that the scattered dust of each one's flesh can be gathered according to its own principle and repaired? Dost thou not judge so, when thou seest that even mortal skill searcheth veins of metals sunk deep in the earth, and the craftsman's eye seeth gold where the unskilled supposeth earth? Why grant we not these things unto him who made man, when he whom he made can attain so much? And when mortal skill discerneth that gold hath its own vein, silver another, bronze also one far unlike, and iron and lead different, hidden within the appearance of earth, shall divine power not be thought able to find and distinguish the proper perception of each one's flesh, even if it seem scattered?
+
+**The same.**[^v2-xxv-76]
+
+If someone mix different seeds together and sow them undistinguished, or scatter them everywhere into the earth, shall not a grain of each seed, into whatsoever place it hath been cast, at the fitting time bring forth a shoot according to the likeness of its nature, to repair the condition of its own form and body? So therefore is the substance of each one's flesh, although scattered in various and diverse ways. Yet the principle itself which is in each one's flesh is immortal, because it is the flesh of an immortal soul, from that time when, bodies having been sown in the earth, it first smiled upon the will of the true God; it restoreth the perception of its substance, gathered and drawn from the earth, and repaireth it into that appearance which death once dissolved. [The printed syntax is uncertain.] Thus it cometh to pass that unto each soul is repaired no confused or foreign body, but its own which it had; so that according to the struggles of this present life the flesh with its soul may consequently either be crowned as chaste or punished as unchaste.
+
+**Justin, Questions to the Orthodox.**
+
+That man is eaten by fishes and fish by men dissolveth neither man into fish nor fish into man, because the dissolution of both is into the elements of which they were first composed, although the manner of dissolution be mutual eating. But the end of all dissolution, in whatever manner it take place, is that the things dissolved pass into the elements. Therefore no contrived controversy which taketh away resurrection ought to be brought from the mutual eating of man and fish; but God's power must be considered, who not only promised that he would accomplish the resurrection of the dead, but also, resurrection having already begun in Christ our Saviour, hath given us firm assurance of it.
+
+**Augustine, on the Gospel of John, Tractate 49.**[^v2-xxv-77]
+
+Christ saith: If I will that he remain, etc. John is believed to sleep alive
+
+<!-- source: PA184-IA1 -->
+
+beneath the earth. They also relate of him—and it is found in certain writings, though apocryphal—that when he commanded a tomb to be made for himself, he was present in good health; and when it had been dug and most carefully prepared, he laid himself there as upon a little bed, and immediately died. But as those think who thus understand these words of the Lord, he did not die, but lay like one dead; and being thought dead, was buried asleep, and so remaineth until Christ cometh, indicating his life by the bubbling up of dust. This dust is believed to be driven by the breath of the sleeper, so that it riseth from the bottom unto the surface of the tomb. Let those who know the place see whether the earth there doth or suffereth what is said; for we have indeed heard this from men of no light character.
+
+**Athenagoras, On the Resurrection of the Dead.**[^v2-xxv-78]
+
+For as to the order of our affairs and the judgment of other matters, it is a greater thing to foreknow what is not yet. But as to God's majesty and wisdom, both are natural and equally easy: to foreknow things not yet born, and to discern things dissolved. Yet even the creation of bodies showeth that God's powers suffice for their restoration. For if he founded bodies when they were not, and brought forth their principles whence they draw their origin, he shall also restore them, in whatsoever manner dissolved, with the same ease; for this is equally possible unto him.
+
+**The same.**[^v2-xxv-79]
+
+For to the same power it belongeth to transform shapeless matter from its condition, to adorn what is clothed in no figure with many and diverse appearances, to gather the parts of the elements into one, to divide into many the seed which is one and simple, to distinguish by joints what is unjointed, and to give life unto a lifeless thing. To that same power also it belongeth to unite what is scattered, to raise what lieth down, to quicken again what is dead, and to change the corruptible into incorruptibility. It shall belong to the same author and the same power and wisdom to separate from beasts that which hath been torn apart by a multitude of beasts of every kind, as many as are wont to attack such bodies or to gather their fill from them, and again to join it unto its own members and parts, etc.
+
+## Question III. What shall the glorification of bodies be like? What their condition? What their agility? How great their glory?
+
+**Answer.**
+
+**Tertullian, On the Resurrection, folio 93.**[^v2-xxv-80]
+
+For angels also were once as men, eating and drinking and extending their feet to be washed. For they had put on a human outward appearance, their own substance remaining safe within. Therefore, if angels made as men received fleshly handling in the same substance of spirit,
+
+<!-- source: PA185 -->
+
+why should not men made as angels, in the same substance of flesh, undergo a spiritual ordering, no more subject to the customary offices of flesh under an angelic clothing than angels then were to the customary offices of spirit under a human clothing? Finally, he said not, They shall be angels, lest he deny them to be men, but, As angels, that he might preserve them as men. He took not away the substance to which he attributed a likeness.
+
+**Tertullian, On the Resurrection of the Flesh, folio 94.**[^v2-xxv-81]
+
+Thus the flesh shall indeed remain even after resurrection, passible insofar as it is itself and the same, yet impassible because it hath been freed by the Lord for this very purpose, that it can suffer no more. Everlasting joy, saith Isaiah, upon their head. Nothing is everlasting save after resurrection. Pain and sorrow and groaning, he saith, have fled from them. Likewise the angel unto John: And God shall wipe away every tear from their eyes. Surely from the same eyes which formerly wept, and which could still have wept, unless divine indulgence dried every shower of tears.
+
+**Origen, On First Principles, book 2, chapter 10.**[^v2-xxv-82]
+
+Therefore, if it is certain that we must use bodies, and bodies which have fallen are proclaimed to rise—for nothing is properly said to rise again save that which hath first fallen—it is doubtful unto none that they rise for this purpose, that after the resurrection we may again be clothed with them. One thing therefore dependeth upon the other. For even if bodies rise, without doubt they rise for our clothing; and if we must be in these bodies, we ought to be in no others than our own bodies. But if it is true that they rise, and rise spiritual, there is no doubt that, corruption being cast away and mortality laid down, they are said to rise from the dead. Otherwise it would seem vain and superfluous for anyone to rise from the dead that he might die again.
+
+**Hilary, On the Trinity, book 11.**[^v2-xxv-83]
+
+Resurrection is the end of human life and death; and the most certain pay of our warfare is incorrupt eternity, remaining not for continuance of punishment, but never ceasing in the fruit and joy of perpetual glory. Since therefore this origin of our earthly bodies passeth into the condition of a better nature and is made conformable to the glory of the Lord's body, shall God, found in the form of a servant, though already glorified in body, nevertheless not be conformable to God according to that wherein he is in the form of a servant, so that he who shall bestow upon us the form of his glorified body can bestow nothing further upon his own body than what is common unto us and himself?[^v2-xxv-83a]
+
+**Cyprian, On the Resurrection of Christ.**[^v2-xxv-84]
+
+After resurrection the body shall not weigh down the soul, but the flesh shall be without bulk and weight, agile and mobile, shut in by no obstacles, penetrating and reaching all things by sight and hearing, running without hindrance whithersoever it willeth. In the raised bodies there shall be freedom subject to no vanity, which cannot be compelled unto anything, labouring in nothing, already brought out of hope and enjoying the thing itself, suspended by no expectation, and established in most quiet peace. Free from every fear, that unceasing continuance shall flourish again in spiritual delights.
+
+<!-- source: PA185-IA1 -->
+
+**Chrysostom, on Matthew, chapter 17, Homily 57.**[^v2-xxv-85]
+
+Then the saints shall shine as the sun—nay, much more than the sun. For this was not said because their brightness shall be only so great, but because we see nothing brighter than the sun, he willed from that which is most familiar unto us to signify the future brightness of the saints. For this cause also he is written to have shone upon the mountain as the sun. That that light was greater than this sunlight is evident from this: that the disciples, unable to bear it, fell down. Thus therefore the righteous shall surpass the sun in brightness, but sinners shall suffer the uttermost punishments. There shall then be no need of written bonds, no arguments, no witnesses, since all these are in the judge himself. He is the witness, he the root of arguments, he the judge; and all things are naked, all clear before his eyes. No one shall there appear rich or poor, strong or weak, wise or foolish, bond or free; but when these masks are broken, there shall be examination of works alone.
+
+**Jerome, To Eustochium.**[^v2-xxv-86]
+
+But if thou objectest: How then shall we be like angels, since among angels there is neither male nor female? Hear briefly: the Lord promiseth us not the substance of angels, but their manner of life and blessedness. When it is said, Ye shall be like angels, likeness is promised; nature is not changed.
+
+**Jerome, Epistle.**[^v2-xxv-87]
+
+Nor marvel if the flesh of the saints shall through resurrection be changed unto such glory that, suspended upon clouds and borne by the air, it is caught up to meet God, since the Apostle himself saith: Who shall transform the body of our humiliation, conformable to God's body of his glory. [So printed.] Therefore there is nothing absurd if the bodies of the saints are said to be lifted by clouds into the air, since they are said to be reformed after the pattern of Christ's body, which sitteth at the right hand.
+
+**Ambrose, On Faith in the Resurrection.**[^v2-xxv-88]
+
+The flower of resurrection is immortality; the flower of resurrection, incorruption. For what is more abundant than perpetual rest? What richer than daily security?
+
+**Augustine, On Ecclesiastical Dogmas, chapter 9.**[^v2-xxv-89]
+
+After resurrection and judgment, let us not believe that there shall be a restoration such as Origen madly imagineth: that demons or ungodly men after torments, as though purged by punishments, either the former return unto the angelic nature in which they were created, or the latter are granted the fellowship of the righteous, etc.
+
+**Chrysostom, on 1 Corinthians, chapter 15.**[^v2-xxv-90]
+
+It is the same flesh, and not the same: the same, because the substance is the same; not the same, because it is now better, the substance indeed remaining the same, but the adornment greater, and, to speak in one word, the same rising new. For unless this be so, there was no need of resurrection unless what fell should return more excellent. For why is it necessary to demolish a house unless thou wouldest build it more splendid?
+
+<!-- source: PA186 -->
+
+**Cyril, on John, book 10, chapter 1.**[^v2-xxv-91]
+
+For although all, good and evil, shall rise by Christ's power, yet not all shall live again unto glory; but some shall pass a life more cruel than any death, others shall live blessedly in Christ.
+
+## Question IIII. Whither do the souls of the departed go? In what place are they held until the hour of resurrection?
+
+**Answer.**
+
+**Irenaeus, at the end of book 5.**[^v2-xxv-92]
+
+For since the Lord went into the midst of the shadow of death, where the souls of the dead were, and afterward rose bodily, and after resurrection was taken up, it is manifest that the souls of his disciples also, for whose sake the Lord wrought these things, shall go into an invisible place appointed for them by God, and there shall abide until the resurrection, awaiting the resurrection. Afterward, receiving their bodies and rising perfectly, that is, bodily, as the Lord also rose, they shall thus come into the sight of God.
+
+**Ambrose, On Faith in the Resurrection.**[^v2-xxv-93]
+
+For the dew which is from thee is health unto them; but the land of the ungodly shall perish. Go, my people, and enter into thy chambers. Hide thyself a little, until the wrath of God pass. How well did he signify the tombs of the dead to be chambers, wherein we are hidden a little, that we may pass more tolerably unto God's judgment, which for our crimes he shall take up in his due indignation.
+
+He therefore liveth who is hidden, and resteth as though withdrawing himself from the midst and departing, lest the affliction of this world entangle him in tighter snares. Unto such, the heavenly oracles in prophetic voices promise that the joy of resurrection is laid up, and the health of dissolved bodies renewable by divine dew. And aptly is dew signified, whereby all the generative seeds of the earth are quickened.
+
+**Augustine, On the Consolation of the Dead, chapter 1.**[^v2-xxv-94]
+
+For what is death but the separation of body and soul? When the soul departeth—which always liveth and knoweth not how to die, because it was breathed in from the breath of God—the body alone dieth; for one thing in us is mortal, another immortal. But the departing soul, because it cannot be seen with bodily eyes, is received by angels and placed either in Abraham's bosom, if it is faithful, or in the custody of the prison of hell, if it is sinful, until the appointed day cometh when it shall receive its own body and render account of its works before the judgment-seat of Christ, the true judge.
+
+**Justin, To the Orthodox, Question 75.**[^v2-xxv-95]
+
+The souls have not the same condition after they have departed hence from the body
+
+<!-- source: PA186-IA1 -->
+
+as they have here with the body. For here all things which belong to unity are common unto the righteous and unrighteous, and in these there is no difference in this respect: such as to be born and die, to be healthy and sick, to be rich or poor, and other like things. But after departure from the body there is immediately a distinction between righteous and unrighteous. For they are led by angels unto places worthy of them: namely, the souls of the righteous into Paradise, where is the company and sight of angels and archangels—add also the sight of Christ the Saviour, as in that saying: Absent from the body and present with the Lord. But the souls of the unrighteous are led into the places of hell, as was said of Nebuchadnezzar, king of Babylon: Hell beneath was provoked, meeting thee, etc. And thus they shall be kept in places worthy of them until the day of resurrection and recompense.
+
+## Question V. The meaning or allegory of the three dead persons raised by Christ.
+
+**Answer.**
+
+**Augustine, on John, Tractate 49, chapter 11.**[^v2-xxv-96]
+
+We rightly understand that those three dead persons whom he raised in their bodies signify and figure something concerning the resurrections of souls which take place through faith. He raised the daughter of the ruler of the synagogue while she still lay in the house. He raised the young man, the widow's son, carried out beyond the city gate. He raised Lazarus, buried four days. Let each look upon his own soul. If it sinneth, it dieth; sin is the death of the soul. But sometimes sin is committed in thought. What is evil delighted thee; thou didst consent; thou hast sinned; that consent hath slain thee. Yet the death is within, because the evil thought hath not yet proceeded unto deed. Signifying that he raiseth such a soul, the Lord raised that girl who had not yet been carried forth, but because she lay dead within the house, was as though sin lay hidden. But if thou hast not only consented unto evil delight, but also done the evil itself, thou hast as it were carried thy dead beyond the gate. Already thou art outside, and hast been carried forth dead. Yet him also the Lord raised and restored unto his widowed mother. If thou hast sinned, repent, and let the Lord raise thee, and he shall restore thee unto thy mother the Church.
+
+The third dead man is Lazarus: an enormous kind of death, called evil custom. For it is one thing to sin, another to establish a custom of sinning. He who sinneth and is immediately corrected soon reviveth, because he is not yet entangled, nor buried by custom. But he who is accustomed to sin is buried, and well is it said of him, He stinketh. For he beginneth to have a most evil reputation, as a most foul smell. Such are all who are accustomed to crimes and abandoned manners. Thou sayest unto him: Do it not. When doth he hear thee, whom the earth thus presseth, who is corrupted with decay and weighed down by the mass of custom? Yet Christ's power was no less for raising him also. We know, we see daily, we see men, their most evil custom being changed, live better than those live who reproved them.
+
+
+<!-- source: PA187 -->
+
+# XXVI. The Last Judgment
+
+I. How Christ will come to judgment. How merciful and desirable to the godly. How terrible and dreadful to the ungodly.
+
+II. How great the wrath will be on the day of judgment. How great the trembling of the ungodly, and the gladness of the godly. How great the torment of the wicked in eternal fire.
+
+III. Throughout life the wrath of the future judgment must be set before our eyes. And we must always think of the last day itself as though it were already at hand.
+
+IIII. Why God has willed the hour of the last day to be hidden.
+
+V. There will be no injustice in that last judgment, but everyone will receive punishments worthy of his deeds. Whether the times of judgment should be calculated too curiously. How long the day of judgment is to be deferred.
+
+VI. On the day of judgment an account of the whole of life must be presented and rendered by all and each. And this in a moment and an instant of time.
+
+VII. The Sibyls' prophecies of Christ's coming to judgment.
+
+VIII. What the change of heaven and earth will be.
+
+IX. How human bodies can endure eternal fire, so that they do not die again or dissolve.
+
+**The Last Judgment.**
+
+**Psalm 1.** Therefore the ungodly shall not rise in judgment, nor sinners in the assembly of the righteous.[^v2-xxvi-scripture]
+
+**Psalm 9.** He has prepared his throne for judgment, and he himself shall judge the world in equity.
+
+<!-- source: PA187-IA1 -->
+
+**Psalm 142.** And enter not into judgment with thy servant, for no living person shall be justified in thy sight.
+
+**Ecclesiastes 11.** Know that for all these things God will bring thee into judgment.
+
+**Ecclesiastes 12.** God will bring all things that are done into judgment for every hidden thing, whether it be good or evil.
+
+**Ecclesiasticus 15.** Remember wrath on the day of consummation.
+
+**Isaiah 3.** The Lord shall come to judgment with the elders of his people.
+
+**Isaiah 13.** Wail, for the day of the Lord is near. More in the same place.
+
+**Isaiah 40.** Behold, the Lord God shall come in strength, and his arm shall rule. Behold, his reward is with him, and his work before him. Like a shepherd he shall feed his flock; in his arm he shall gather the waters.
+
+**Isaiah 51.** For the heavens shall melt away like smoke, and the earth shall be worn away like a garment, and its inhabitants shall perish like these things, etc.
+
+**Isaiah 65.** See the chapter.
+
+**Isaiah 66.** Behold, the Lord shall come into fire, and his chariots like a whirlwind, to render his fury in indignation and his rebuke in a flame of fire. For in fire the Lord shall judge, and with his sword upon all flesh, and those slain by the Lord shall be multiplied.
+
+**In the same place.** All flesh shall come to worship before my face, saith the Lord, and they shall go forth and see the corpses of the men who have transgressed against me. Their worm shall not die, and their fire shall not be extinguished, etc.
+
+**Daniel 2.** See the chapter.
+
+**Daniel 7.** I was looking, therefore, in the vision of the night, and behold, with the clouds of heaven one like a son of man was coming, and he reached the Ancient of Days, and they presented him in his sight. And he gave him power and honor and a kingdom, and all peoples, tribes and tongues shall serve him.
+
+**Zephaniah 1.** See the chapter.
+
+**Zephaniah 3.** Therefore await me, saith the Lord, on the day of my rising in the future, for my judgment is that I should gather the nations, collect the kingdoms, and pour out upon them my indignation, all the wrath of my fury. For in the fire of my zeal all the earth shall be devoured.
+
+**Malachi 4.** For behold, the day shall come burning like a furnace, and all the proud and all who do ungodliness shall be stubble, and the coming day shall set them ablaze, saith the Lord of hosts.
+
+**In the same place.** Behold, I shall send you Elijah the prophet before the great and dreadful day of the Lord comes.
+
+**Matthew 13.** I say unto you that for every idle word which men have spoken they shall render an account on the day of judgment, etc.
+
+**Matthew 24 and 25.** See the whole chapters.
+
+**Luke 10.** It shall be more tolerable for Tyre and Sidon on the day of judgment than for you.
+
+**Luke 11.** The queen of the South shall rise in judgment with the men of this generation. The men of Nineveh in judgment with this generation, and shall condemn it.
+
+**John 3.** He that believes in him is not condemned. But he that does not believe is condemned already, because he does not believe in the name of God's only-begotten Son. Now this is the condemnation, that light has come into the world, and men loved darkness more than light.
+
+**Acts 1.** Whether at this time. See the chapter.
+
+**John 5.** For neither shall the Father judge anyone, but he has given all judgment to the Son.
+
+**Romans 2.** Thou gatherest wrath for thyself on the day of wrath, when God's righteous judgment shall be revealed, who will render to each according to his deeds.
+
+**Romans 14.** For we shall all be set before Christ's tribunal, etc.
+
+**Hebrews 10.** For yet a very little time, and he that is to come shall come, and shall not delay.
+
+**2 Corinthians 5.** For we must all be manifested before Christ's tribunal, etc.
+
+**2 Peter 3.** See the whole chapter.
+
+**1 Thessalonians 5.** See the chapter.
+
+**2 Thessalonians 1.** Since it is just with God to render affliction to those who afflict us, and to you who are afflicted, rest with us, when the Lord Jesus shall be revealed from heaven with the angels
+
+<!-- source: PA188 -->
+
+of his power, with the burning of flame, who inflicts vengeance upon those who have not known God and who do not obey the Gospel of our Lord Jesus Christ; who shall pay the penalty, eternal destruction, from the face of the Lord and from the glory of his power, when he comes to be glorified in his saints.
+
+**Jude.** Now Enoch, the seventh from Adam, prophesied of these beforehand, saying: Behold, the Lord comes with his holy thousands, to execute judgment against all, and to convict all among them who are ungodly of all the deeds which they have committed ungodly.
+
+## Question I. How will Christ come to judgment? How merciful and desirable to the godly; how terrible and dreadful to the ungodly?
+
+**Answer.**
+
+**Chrysostom, On Matthew, chapter 15, homily 54.**
+
+For the time of this coming is one thing, and that of the future coming another. There is need now of these miracles which we now perform for you; but those which take place from heaven are reserved for that time. For now I have come as a physician; then I shall be present as a judge. Now I shall bring back, as it were, wandering sheep; then I shall demand accounts of deeds. And now, indeed, more secretly; but then I shall come most openly, with heaven rolled back, the sun hidden and the moon darkened. Then, with the powers of heaven shaken, my coming will suddenly appear to all like lightning.[^v2-xxvi-m01]
+
+**Jerome, On Joel, chapter 2.**
+
+When the splendor of the sun and moon and all the stars has been changed into darkness, the Lord shall roar or cry out from Zion like a lion, and his voice will be so lofty and terrible that the hinges of heaven and the foundations of the earth will be shaken. And although he will be so severe toward those who are to be punished, he will be merciful toward his people.[^v2-xxvi-m02]
+
+**Chrysostom, 1 Corinthians 15.**
+
+Truly a great voice, the terrible voice of a trumpet, which all the elements obey; which splits rocks, opens the regions below, breaks gates of brass, tears apart the bonds of the dead, and assigns souls freed from the depth of the abyss to their own bodies. It completes all these things in action more quickly than an arrow passes through the air, as the Apostle says, “In a moment, in the twinkling of an eye.”[^v2-xxvi-m03]
+
+**Augustine, On the Creed, book 3.**
+
+That Judge is neither anticipated by favor, nor any longer bent by mercy, nor corrupted by money, nor will he be softened by satisfaction or repentance. Here, while the soul has time, let it act for itself as long as there is a place for mercy, because there there will be a place for justice.[^v2-xxvi-m04]
+
+**Augustine, Psalm 6.**
+
+The advent is believed to be future after seven thousand years, counting the years from Adam, so that seven thousand years may pass like seven days.[^v2-xxvi-m05]
+
+**Augustine, Psalm 9.**
+
+The hidden judgment is the punishment by which each human being now
+
+<!-- source: PA188-IA1 -->
+
+is either exercised for purification, or admonished toward conversion, or, if he has despised God's calling and discipline, blinded unto condemnation. But the manifest judgment is that in which the Lord will come to judge the living and the dead, with all confessing that he is the one by whom rewards will be given to the good and punishments to the wicked. But now that confession will avail not for the remedy of the wicked, but for the increase of their condemnation.[^v2-xxvi-ps9]
+
+**Augustine, Psalm 88.**
+
+I would fear thy righteousness and thy coming judgment, unless thy mercy and truth went before thee. Why should I fear thy judgments at the end, when by thy preceding mercy thou blottest out my sins, and by exhibiting truth thou fulfillest thy promises? Thy mercy and truth go before thy face.[^v2-xxvi-m06]
+
+**Augustine, Psalm 147.**
+
+For if we love Christ, surely we ought to desire his coming. For it is perverse—and I do not know whether it is true—to fear that the one you love may come, to pray, “Thy kingdom come,” and to fear lest you be heard. But whence comes the fear? Because he will come as Judge? Is he unjust? Is he malevolent? Is he envious? Finally, does he await knowledge of your case from someone else, so that perhaps the one whom you have instructed may deceive you by collusion, or, lacking eloquence or ability, may simply be unable to demonstrate in words the goodness of your innocence? None of these things. Who, then, is to come? Why do you not rejoice? Who is to come to judge you, except he who came to be judged for you? Do not fear the accuser, concerning whom he himself said, “The prince of this world has been cast out.” Do not fear a bad advocate, for he who will be your Judge is now your advocate. There will be he, and you, and your case. The pleading of your case will be the testimony of your conscience. Whoever, therefore, fears the future Judge, correct your present conscience now.[^v2-xxvi-m07]
+
+**Augustine, Against the Pagans, etc., book, chapter 4.**
+
+Nor let those flatter themselves wrongly who, after receiving grace, refuse to be corrected and return again to those former wills of theirs. For the day of judgment is awaited. That most equitable Judge will be present, who will respect the person of no powerful man, whose palate no one will corrupt with gold and silver. All souls will stand by, so that each may receive according to what it has done through the body, whether good or evil. For the adversary, the Devil, will be at hand. The words of our profession will be recited. And if anyone is such that he departs from this life a debtor, that adversary will exult in the sight of the most serene Judge, declaring himself superior, and pleading such a case before such a Judge: “Most equitable Judge,” he says, “judge. Righteousness and judgment are the preparation of thy throne. Judge him to be mine, who refused to be thine. He is mine; he is to be condemned with me.”[^v2-xxvi-m08]
+
+<!-- source: PA189 -->
+
+**Justin Martyr, On Monarchy.**
+
+Now, that he alone can establish judgment both concerning the actions of life and concerning ignorance of divinity, I can cite witnesses of their own, and first of all Sophocles, who speaks thus of this:
+
+For it will come, that time of the ages will come,  
+When the fiery ether will release  
+A treasury full of fire, and the flame, having fed,  
+Will burn all things, both earthly and lofty,  
+Raging madly. When thereafter all things have ceased,  
+Nowhere will there be any abyss of waters,  
+And the earth will be deserted of dwellings, nor any longer  
+Bear the race of birds while it burns.  
+For we believe that there are two ways to the regions below,  
+One of the righteous, the other of the unrighteous,  
+And there will be an end; thereafter he will preserve all things that have perished.[^v2-xxvi-poets]
+
+**But Philemon also, again.**
+
+Do you think, O Nicostratus, that the dead,  
+Having enjoyed every delight in life,  
+Will be so covered by earth that henceforth for all time  
+They have escaped divinity, as though they had lain hidden?  
+There is an eye of equity which sees all things.  
+For if the righteous and the ungodly will be in the same condition,  
+Go, seize, steal, defraud, mix things up.  
+Do not err: there is judgment also in the regions below,  
+Which God, the Lord of all, will execute,  
+Whose dreadful name I would not even dare to name.
+
+**Augustine, On John, tractate 19, chapter 5.**
+
+The Judge will appear such as he can be seen both by those whom he will crown and by those whom he will condemn. The form of a servant, therefore, will be seen; the form of God will be hidden. The Son of God will be hidden in the servant, and the Son of man will appear, because he has given him power also to execute judgment, because he is the Son of man.[^v2-xxvi-m09]
+
+**Ambrose, Psalm 118, sermon 20.**
+
+But he who is righteous before God has another reason for not fearing judgment, because his case is before a merciful Judge. Before his Redeemer he wishes and hopes to be acquitted quickly. For early acquittal belongs to the saints; hence the Lord also says through Ezekiel to the angels who are ministers of vengeance, “Begin with my saints.” The Lord does not wish the saints to have a common share in judgment with the Devil's companions. For the Devil and his ministers will not be scourged with human beings. The punishment is separate where the guilt also differs. Therefore Scripture says elsewhere, “It is time for judgment to begin at the house of God.” For those whom he pities he chastises quickly, so that they may not be distressed longer by expectation of the future judgment, nor wasted away longer by the wretched lot of guilt; so that each may pay back even double sins, whereby he may at last be acquitted. For the punishment of the guilty is a certain acquittal of transgressions.[^v2-xxvi-m10]
+
+<!-- source: PA189-IA1 -->
+
+**Bernard, Letter 1.**
+
+He will come, he will come, who will judge anew things wrongly judged, refute things unlawfully sworn, who will execute judgment for those who suffer injury, who will judge the poor in righteousness and rebuke in equity on behalf of the meek of the earth.[^v2-xxvi-m11]
+
+**In the same place.**
+
+It will come, I say, the day of judgment will come, when pure hearts will avail more than crafty words, and a good conscience more than full purses, since that Judge will neither be deceived by words nor bent by gifts.[^v2-xxvi-m12]
+
+## Question II. How great will the wrath be on the day of judgment? How great the trembling of the ungodly, and the gladness of the godly? How great the torment of the wicked in eternal fire?
+
+**Answer.**
+
+**Tertullian, Apology against the Gentiles, chapter 41.**
+
+For he who has once appointed an eternal judgment after the end of the age does not hasten, before the end of the age, the separation which is a condition of judgment. Meanwhile he is equal toward the whole human race, both indulging and rebuking. He has willed advantages to be shared with the profane and disadvantages with his own, so that in equal fellowship we might all experience both his gentleness and his severity.[^v2-xxvi-m13]
+
+**In the same place, chapter 45.**
+
+The philosophers also knew the difference between hidden and common fire. Thus the fire which serves human use is far different from that which appears for God's judgment, whether drawing lightning bolts from heaven or erupting from the earth through the summits of mountains. For it does not consume what it burns, but while it expends, it restores. Thus mountains remain always burning, and he who is touched from heaven is preserved, so that he may no longer be reduced to ashes by any fire. And this will be a testimony of eternal fire, this an example of perpetual judgment: the mountains, nourishing punishment, burn and endure.[^v2-xxvi-m14]
+
+**Origen, On Luke, homily 22.**
+
+Great wrath hangs over this age; the whole world is to suffer God's wrath. God's wrath will overthrow this great vastness of heaven and breadth of earth, and the choirs of stars, the sun's splendor and the moon's nightly consolations. For all these things will pass away because of human sins. And formerly, indeed, God's wrath came only upon all things on earth, because all flesh had abandoned its way; upon the earth God's wrath will come.[^v2-xxvi-m15]
+
+**Cyprian, book 4, Letter 6.**
+
+O that day, how great and of what kind it will come, most beloved brethren, when God begins to review his people and, by the examination of divine knowledge, to recognize the merits of each, to send the guilty into Gehenna and condemn our persecutors to the perpetual burning of penal flame, but to pay us the reward of faith and devotion! What
+
+<!-- source: PA190 -->
+
+glory that will be, and how great a gladness, to be admitted to see God; to be honored so that with Christ your Lord you may receive the joy of salvation and eternal light; to greet Abraham and Isaac and Jacob and all the patriarchs, and the prophets, apostles and martyrs; to rejoice with the righteous and God's friends in the kingdom of heaven, with the delight of immortality granted; to receive there what neither eye has seen nor ear heard, nor has ascended into the human heart![^v2-xxvi-m16]
+
+**Chrysostom, 2 Corinthians 4.**
+
+Do you not see here the soldiers serving princes, how they seize, how they apply torches in tortures, how they cut? But all these things are play and laughter beside those punishments. For these punishments are temporary, but there neither does the worm die nor is the fire extinguished. For then the body of everyone that rises again is incorruptible.[^v2-xxvi-m17]
+
+**In the same place, chapter 5.**
+
+But if now, when the matter is not yet being enacted but is only set forth and pictured in thought, we perish from conscience, what shall we do when it is present? When the whole world stands by, when ranks are established on this side and that, and the rushing of all and the catching up into clouds, and a host full of movement; when trumpets on this side and that and those continual voices? For even if there were no Gehenna, what a punishment it would be to be repelled amid such brightness! Do you think it a small penalty not to be stationed in the choir, not to attain ineffable glory, to be cast far away from that assembly and its ineffable goods? See more in the same place.[^v2-xxvi-m18]
+
+**Chrysostom, On Ephesians, chapter 2, sermon 4.**
+
+There is only one consolation: not to fall into that unquenchable fire. But he who has fallen into it will not be granted any consolation, where there will be gnashing of teeth, where weeping, where the undying worm, where unquenchable fire. Or do you suppose that there will be any consolation at all, tell me, I pray, for one placed in tribulation and anguish? For henceforth you will be in yourself, not in others.[^v2-xxvi-m19]
+
+**Chrysostom, On 1 Thessalonians, chapter 4, homily 5.**
+
+When, therefore, those things have happened, then the voice of the Archangel will also be heard, commanding the remaining angels and crying out. Then trumpets too will be heard, or rather the sounds of trumpets. What trembling, then, what fear will seize those who will then be on earth, who will await the Judge? For one woman will be caught up and one left, and one man will be taken and one left. What will their mind be then, when they see these taken up, but themselves left behind?[^v2-xxvi-m20]
+
+**Jerome, On Joel, chapter 2.**
+
+That is the day of recompense for all transgressions. Hence the day is rightly called incurable, because when the day of judgment has come there will be no place for repentance. Because it is compared with eternity, it is near and not far away.[^v2-xxvi-m21]
+
+**In the same place.**
+
+What will happen to all on the day of judgment is fulfilled in each on the day
+
+<!-- source: PA190-IA1 -->
+
+of death. It is a day of darkness and anguish, a day of cloud and whirlwind, because all things are full of punishments and torments. A great people of angels will come, and so that he may render to each according to his works. And just as morning and rising dawn first occupy the mountains, so judgment will begin with the lofty and powerful, so that the powerful may suffer torments powerfully. The things contained in ancient histories, or which have happened to human beings through the inundation of the sea, the flooding of rivers, pestilence, diseases, famine, beasts or the devastation of enemies, will not be able to be compared with these punishments which are to be rendered on the day of judgment.[^v2-xxvi-m22]
+
+**In the same place.**
+
+Not even the sun and moon and the other stars will be able to look upon the sorrow of the last day and the torments of those who perish, but will withdraw their brightness, and will not dare to behold the severity of him who judges and renders each one's work upon his own head.[^v2-xxvi-m23]
+
+**Jerome, To Demetrias, On Virginity.**
+
+The event is recent, and you yourself heard of it, when at the shrill sound of the trumpet and the shouting of the Goths, Rome, mistress of the world, overwhelmed by mournful fear, trembled. Where now is the order of nobility? Where the fixed and distinct ranks of that dignity? All things were mingled and confused by fear. Every house had lamentation, and equal terror was throughout all. Slave and noble were one. The same image of death was before all, except that those whose life had been more pleasant feared it more. If we so fear mortal enemies and the human hand, what shall we do when the trumpet begins to thunder from heaven with a terrible blast, and at that voice of the Archangel, clearer than every trumpet, the whole world roars together? When we see above us not weapons made by hands brandished, but even the powers of heaven shaken?[^v2-xxvi-m24]
+
+**Bernard, On the Interior House, chapter 38.**
+
+The torments will be without interval and without mitigation. Fear will confound you when the earth is opened before you, and you rush and fall into the lake of burning and stinking sulfur. Fire will burn your flesh outwardly; the worm will gnaw your conscience inwardly. There you will be without end, without hope of pardon and mercy. But not to see God, and to lack the goods which you had it in your power to obtain, will surpass all the punishments of Gehenna.[^v2-xxvi-m25]
+
+**Cyril, homily 10.**
+
+I fear death, because it is bitter to me. I fear Gehenna, because it is eternal. I fear Tartarus, because it has no heat. I fear darkness, because it has no light. I fear the venom-bearing worm, because it is eternal. I fear the spirits to be appointed over judgment, because they are merciless. I fear, when I consider the terrible council of that day, unconquerable by gifts, the dreadful tribunal, the incorruptible Judge. I fear that river of fire flowing before the tribunal, burning with a most vehement flame, and sharp swords. I fear the most severe penalties. I fear punishment having no
+
+<!-- source: PA191 -->
+
+end. I fear that foul gloom. I fear deep darkness. I fear unbroken bonds, gnashing of teeth, inconsolable weeping. I fear inescapable proofs. For that Judge has no need of accusers, nor witnesses, nor demonstrations, nor proofs, but whatever we have done, said or decided, he brings into the midst before the eyes of the guilty. More in the same place.[^v2-xxvi-m26]
+
+**In the same place.**
+
+O brethren, consider what manner of persons we ought to be, when we shall render an account one by one of the things we have done, whether great or small. For we shall plead our case even concerning idle words before the righteous Judge. What manner of persons ought we to be in that hour? But if we have God propitious, what gladness shall we receive, separated to the King's right hand? See more and beautiful things in the same place.[^v2-xxvi-m27]
+
+## Question III. Throughout life the wrath of the future judgment must be set before our eyes. And we must always think of the last day itself as though it were already at hand.
+
+**Answer.**
+
+**Hilary, Psalm 118.**
+
+For in every manner of our life the memory of divine judgment must be brought into us and retained, so that when we do anything, with the memory of judgment residing in us—or rather never departing—our works may serve God's commandments. Blessed will be whoever has done all things not without remembrance of divine judgment.[^v2-xxvi-m28]
+
+**Cyprian, Exposition of the Creed.**
+
+I think it necessary to admonish that this handing down of the faith wishes us daily to be concerned about the Judge's coming, so that we may so prepare our acts as persons about to render an account to the Judge who is at hand.[^v2-xxvi-m29]
+
+**Chrysostom, On Romans, chapter 2.**
+
+Let each one, therefore, enter his own conscience and, having set down an account of his transgressions, diligently exact their penalties from himself, lest at some time he be condemned with this world. For the judgment will be terrible, the tribunal dreadful, the punishments full of woodland [so printed], and a fiery river which will seize the guilty.[^v2-xxvi-m30]
+
+**Chrysostom, On 1 Thessalonians, chapter 4, homily 5.**
+
+Let us shudder, I beseech you, and be terrified, just as if these things were already happening, lest we comfort ourselves from the delay and postponement. For since all things must happen, the delay will profit nothing.[^v2-xxvi-m31]
+
+**Chrysostom, On Romans, chapter 9.**
+
+Think of that terrible day on which Christ will come. For then you will not see pairs of masts, nothing conspicuous with gold, no dragon standards, no shields, but all things will be full of great horror and amazement, and will strike such terror that even the incorporeal powers themselves
+
+<!-- source: PA191-IA1 -->
+
+are dismayed. For he says, “The powers of heaven will be moved.” Then, indeed, all heaven will be open, and the gates of those vaults will stand open. That only-begotten Son of God will descend, accompanied not by twenty or a hundred attendants, but by innumerable myriads of angels.[^v2-xxvi-m32]
+
+**Jerome, On Matthew.**
+
+Whether I eat, or drink, or do anything else, that voice always seems to sound in my ears: “Arise, ye dead, and come to judgment.” Whenever I think of the day of judgment, I tremble in my whole heart and body. If there is any gladness in the present life, it must be conducted so that the bitterness of the future judgment never departs from memory.[^v2-xxvi-m33]
+
+**In the same place.**
+
+It is not ours to know the times; that is, it is not expedient for us to know the day of judgment, but, always uncertain concerning the Judge's coming, let us so live each day as if we were to be judged the next day.[^v2-xxvi-m34]
+
+**Ambrose, On Duties.**
+
+There is nothing which contributes more to an honorable life than that we believe he will be Judge, whom even hidden things do not deceive, whom dishonorable things offend and honorable things delight.[^v2-xxvi-m35]
+
+**Augustine, Letter 80.**
+
+Each person ought also to fear concerning the last day of this life of his. For in whatever state his own last day finds each one, in that state the world's last day will apprehend him. For as each one dies on this day, so will he be judged on that day.[^v2-xxvi-m36]
+
+**In the same place.**
+
+And therefore every Christian ought to watch, lest the Lord's coming find him unprepared. But that day will find unprepared the one whom the last day of this life of his has found unprepared.[^v2-xxvi-m37]
+
+**In the same place.**
+
+He does not, therefore, love the Lord's coming who asserts that it is drawing near; nor he who asserts that it is not drawing near. Rather, he who awaits it, whether it be near or far off, with sincerity of faith, firmness of hope and ardor of charity.[^v2-xxvi-m38]
+
+**Bernard, On Beginnings, Middles, etc., sermon, folio 83.**
+
+These are death, judgment and Gehenna. What is more horrible than death? What is more terrible than judgment? For nothing more intolerable than Gehenna can be conceived. What will someone fear if he does not tremble at these things, is not terrified, is not shaken with fear?[^v2-xxvi-m39]
+
+**In the same place.**
+
+Then, therefore, O human being, because in death you must be separated from all the goods of this body, and so sweet a bond of flesh and soul must be cut by a most bitter divorce: fear that in the terrible judgment you must be presented to him into whose hands it is dreadful to fall; and, as he examines, from whom nothing is hidden, if indeed iniquity is found in you, you must be estranged from the entirety of rest and glory, and separated from the number
+
+<!-- source: PA192 -->
+
+of the blessed. Fear that in Gehenna you must be exposed to eternal and immense torments, in the lot of the Devil and his angels, in the eternal fire prepared for them.[^v2-xxvi-m40]
+
+**Origen, On Luke, homily 22.**
+
+See of what kind and how great the wrath is which will consume the whole world, and will punish those who are worthy of punishment, and will find material on which to exercise itself. Each of us, from what he has done, has prepared material for wrath. For according to thy hardness and impenitent heart thou treasurest up wrath for thyself on the day of wrath and revelation of God's righteous judgment.[^v2-xxvi-m41]
+
+## Question IIII. Why has God willed the hour of the last day to be hidden? Whether the times of judgment should be calculated too curiously? How long is the day of judgment to be deferred?
+
+**Answer.**
+
+**Irenaeus, Against Valentinus, book 5.**
+
+For in as many days as this world was made, in so many thousand years it is also brought to its consummation. And for this reason the Scripture of Genesis says: “And heaven and earth were finished, and all their adornment. And on the sixth day God finished all his works which he made.”[^v2-xxvi-m42]
+
+**Origen, On Joshua, homily 11.**
+
+“Ask of me, and I will give thee the nations for thine inheritance, and the ends of the earth for thy possession.” Therefore, until the Father's promise is fulfilled, and churches grow from diverse nations, and the whole fullness of the Gentiles enters, and then at last all Israel is saved, the day is prolonged, sunset is deferred, and the sun never sets, but always rises, while the sun of righteousness pours the light of truth into believers' hearts. But when the measure of believers has been filled, and the already worse and faded age of the last generation has arrived, when, as iniquity increases, the charity of many grows cold, and very few remain in whom faith is found, then the days will be shortened.[^v2-xxvi-m43]
+
+**Hilary, On the Trinity, book 9.**
+
+But why knowledge of the last day is hidden is not obscure. For while he admonishes us always to remain intent with unrelaxed faith, he has taken away the security of knowledge, so that the anxious mind, hastening amid the uncertainty of suspended expectation and always awaiting the day of the advent, may hope by always awaiting, and the very uncertainty of a time which nevertheless is not to be doubted may maintain a thoroughly watchful care. For thus the Lord says: “Be ye also ready, because ye know not at what hour the Son of man will come.” And again: “Blessed is that servant whom his Lord, on coming, finds watching.” Ignorance was necessary not for error, but for perseverance. Nor was that denied to our detriment which, when unknown, bestowed increase.[^v2-xxvi-m44]
+
+<!-- source: PA192-IA1 -->
+
+**Augustine, Letter 78.**
+
+Concerning the Savior's coming, which is awaited at the end, I do not dare to reckon the times, nor do I think that any prophet has fixed a number of years concerning this matter. As to what the Lord says in another place, “But of that day and hour no one knows,” there are those who take it thus: they think they can calculate the times, but that no one knows only the day itself and the hour.[^v2-xxvi-m45]
+
+**In the same place.**
+
+To calculate the times, therefore, so that we may know when the end of this age or the Lord's coming will be, seems to me nothing other than to wish to know what he himself says no one can know. But the fitting occasion of that time will certainly not be before the Gospel is preached in the whole world, for a testimony to all nations.[^v2-xxvi-m46]
+
+**Augustine, Letter 79.**
+
+For my part, according to the capacity of my understanding, I say that neither the day, nor the month, nor the year of his coming can be known. But by seeing and believing the signs which belong to his coming, it befits me both to wait and to distribute this food to believers, so that, waiting, they may love his coming.[^v2-xxvi-m47]
+
+**In the same place.**
+
+It is certain that the time which must be shortened by the Lord, who has established the times, admits of no calculation. But that his coming has drawn near, some signs of which we have seen fulfilled from the things that have happened.[^v2-xxvi-m48]
+
+## Question V. There will be no injustice in the last judgment, but each will receive punishments worthy of his deeds; nor will eternal punishment for sins transacted in a brief moment be unjust.
+
+**Answer.**
+
+**Augustine, The City of God, book 20, chapter 1.**
+
+He judges not only universally concerning the race of demons and human beings, so that they are miserable because of the desert of the first sins, but also concerning the individual works of each, which they perform by the choice of the will. For the demons also beg not to be tormented, and surely it is not unjustly that they are either spared or tormented, each for his own wickedness. And human beings very often openly, very often secretly, pay penalties divinely for their deeds, whether in this life or after death.[^v2-xxvi-m49]
+
+**In the same place, chapter 2.**
+
+But when we have come to that judgment of God, whose time is now properly called the day of judgment and is sometimes named the day of the Lord, not only whatever will then be judged, but also whatever has been judged from the beginning and whatever is still to be judged up to that time,
+
+<!-- source: PA193 -->
+
+will appear most just. There this too will be manifested: by how just a judgment of God it comes about that now so many, and almost all, of God's just judgments are hidden from the senses and minds of mortals, although in this matter it is not hidden from the faith of the godly that what is hidden is just.[^v2-xxvi-m50]
+
+**Augustine, The City of God, book 21, chapter 11.**
+
+Here, however, some consider it unjust that for sins, however great, perpetrated nevertheless in a short time, anyone should be condemned to eternal punishment. As though the justice of any law ever considered that each should be punished for as long a period of time as the time in which he committed that for which he was punished! Tully writes that there are eight kinds of punishment in the laws: loss, bonds, lashes, retaliation, disgrace, exile, death and slavery. Which of these is confined to a short time in accordance with the swiftness of each sin, so that it is avenged in as little a moment as it is found to have been perpetrated, except perhaps retaliation?
+
+Moreover, if it is reasonable to avenge with a lash a kiss planted upon another man's woman, is not he who has done this in an instant of time beaten for an incomparably longer span of hours? What of bonds? Is each to be judged as obliged to remain there for only as long as he did that for which he deserved to be bound, when a slave most justly pays years of penalties in fetters for having provoked or struck his master with a word or blow that passed most swiftly? More in the same place.[^v2-xxvi-m51]
+
+**Chapter 12.**
+
+But eternal punishment seems hard and unjust to human senses for this reason: because in this weakness of dying senses there is lacking that sense of highest and purest wisdom by which it could be perceived how great an enormity was committed in that first transgression. For the more a human being enjoyed God, the greater the impiety with which he abandoned God, and he became worthy of eternal evil who destroyed in himself this good which could have been eternal. More in the same place.[^v2-xxvi-m52]
+
+**Augustine, On John, tractate 22.**
+
+Paul says, “We must all be presented before Christ's tribunal,” and do you dare to promise yourself that you will not come into judgment? “Far be it,” you say, “that I should dare to promise myself this; but I believe him who promises. The Savior speaks; Truth promises; he himself said to me: ‘He that hears my words and believes him who sent me has eternal life, and makes the passage from death into life, and will not come into judgment.’ Therefore I have heard my Lord's words; I have believed. Now, though I was unbelieving, I have become a believer; as he himself admonished, I have passed from death into life. I do not come to judgment, not by my presumption but by his promise.”
+
+**Augustine, On John, tractate 31.**
+
+The robber escaped; Christ was condemned. The criminal received pardon; he who forgave the crimes of all who confessed was condemned. Yet if you attend to it, the cross itself was also a tribunal. For with the Judge stationed in the middle, one robber who believed was freed, and the other who insulted was condemned. Already he signified what he would do concerning the living and the dead, setting some at the right hand and others at the left. Nothing, therefore,
+
+<!-- source: PA193-IA1 -->
+
+will be in between. That robber was like those who will be at the left, the other like those who will be at the right. He was being judged, and he threatened judgment.
+
+## Question VI. On the day of judgment an account of the whole of life must be presented and rendered by all and each, and this in a moment and an instant of time.
+
+**Answer.**
+
+**Origen, On Matthew, homily 7.**
+
+An account of our whole life must be set forth by the King, when we must all be presented before Christ's tribunal, so that each may receive the things proper to the body according to what he has done, whether good or evil; and every idle word which human beings have spoken will also be brought to account.[^v2-xxvi-m53]
+
+**In the same place.**
+
+But we do not think that these things are said as though we had need of much time for an account to be set forth to us concerning all the acts of our life, so that suspicion might arise, when the King sets forth an account to individuals in so great a multitude of servants, that perhaps the matter itself requires a long time, until all things which have been done by all from the beginning of the world to the consummation of the age—not of one, but of many ages—come to an end.
+
+But it is not so. For God, wishing to sift the minds of all, so that each may perceive his own acts, good or evil, will quickly bring into each person's mind, by a certain ineffable power, all things done by all at every time.
+
+The time of the future judgment will not need a span of time; but as the resurrection is said to be future in a moment, in the twinkling of an eye, so I think the judgment too will be.
+
+That judgment is like the twinkling of an eye, because, considering in the twinkling of an eye the acts of all the saints, he judges them.[^v2-xxvi-m54]
+
+**Origen, On Job.**
+
+Each one of all human beings will rise alone for himself in judgment, and will come alone to the inquiry, and alone will give an answer for himself alone in the visitation of souls. For a brother will not deliver a brother, nor will anyone defend another in judgment.[^v2-xxvi-m55]
+
+**Origen, On First Principles, book 2, chapter 11.**
+
+And I think that just as in the body an abundance of food, and the quality and quantity of nourishment, generate fevers, and fevers in diverse ways, also according to the measure of time in which imbalance has supplied the collected matter and fuel of fevers—the quality of this matter, gathered from diverse imbalance, becomes the cause of a disease either more bitter or more prolonged—
+
+so the soul, when it has gathered within itself a multitude of evil works and an abundance of sins, at the fitting time all that gathering of evils boils up and is inflamed into punishment,
+
+<!-- source: PA194 -->
+
+unto penalties, when the mind itself or conscience, receiving all things into memory through divine power, of which it had impressed certain signs and forms within itself when it sinned, will see exposed before its eyes a certain victim of its crimes and of each of the things which it had done foully and shamefully or even committed ungodly. Then conscience itself also is driven and pierced by its own goads, and itself becomes its own accuser and witness.[^v2-xxvi-m56]
+
+**Chrysostom, On Romans, chapter 2.**
+
+But if a deed secretly committed by one of us were brought into the midst today and laid bare, even before the Church alone, would he not rather wish to die and the earth to open sooner for him, than to have so many and such witnesses of his wickedness? What confidence, then, shall we have when all things are brought forth under the eyes of the whole world, into the midst of so splendid a theater, and made visible, with all people looking upon all our affairs, so well known?[^v2-xxvi-m57]
+
+**Augustine, Meditations, chapter 4.**
+
+God of gods, O Lord, merciful concerning evil. I know that thou wilt come manifestly; I know that thou wilt not always be silent, when fire blazes before thy sight and a mighty tempest falls upon thy surroundings; when thou callest heaven from above, and earth, to distinguish thy people. And behold, before so many soldiers of peoples all my iniquities will be laid bare. To so many hosts of angels all my crimes will be open, not only of acts, but also of thoughts and likewise words.
+
+Helpless I shall stand before as many judges as have surpassed me in good work. I shall be confounded by as many reprovers as have given me examples of living well. I shall be convicted by as many witnesses as have admonished me with profitable words and offered themselves for imitation in righteous actions.[^v2-xxvi-m58]
+
+**Bernard, On the Interior House, chapter 38.**
+
+If the righteous person will scarcely be saved, to what quarter will the sinner, thus caught, press himself? It will be impossible to hide, intolerable to appear. In so great a crisis your conscience, conscious of its evil, will torture you; the secrets will torment your heart. Under the compulsion of conscience you yourself will also be your own accuser and judge. Convicted by the witness of your own conscience and by the witnessing eyes of the Judge himself, you will not be able to flee, but will stand trembling and anxious, suspended before a most grave sentence in constricting danger and dangerous anguish, as though immediately to receive what you will never be able to lose. Your Judge will be vehemently angry and terribly severe. His sentence, once pronounced, will be unchangeable. Horrible torturers, who never have mercy, will be ready, when sentence has been given, to snatch you, condemned, to torments.[^v2-xxvi-m59]
+
+**Chrysostom, On Matthew.**
+
+On that day there is nothing for us to answer, when heaven and earth, air and water, and the whole world will stand against us as testimony of our sins. Even if all things are silent, our own thoughts and our own works will stand individually before our eyes, accusing us before God.[^v2-xxvi-m60]
+
+<!-- source: PA194-IA1 -->
+
+## Question VII. The Sibyls' prophecies of Christ's coming to judgment.
+
+**Answer.**
+
+**Augustine, Against the Jews, Pagans and Arians, chapter 16.**
+
+**The Sibyl's prophecy concerning Christ.**
+
+As a sign of judgment, the earth will grow wet with sweat.  
+From heaven will come the King who is to be throughout the ages,  
+Present, namely, in the flesh, to judge the world.  
+Hence both unbeliever and believer will see God  
+Exalted with the saints, at the very end of the age.  
+Thus souls will be present with the flesh, which he himself judges,  
+When the world lies uncultivated amid thick briars.  
+Men will cast away images, and likewise all their treasure.  
+Fire will burn the lands, the harbor and the pole,  
+Searching; it will break open the gates of foul Avernus.  
+But free light will be given to all the flesh  
+Of the saints, and eternal flame will burn the guilty.  
+Uncovering hidden acts, then each will speak  
+Secrets, and God will open hearts to the light.  
+Then there will also be mourning; all will gnash their teeth.  
+The sun's radiance is snatched away, and the choir perishes from the stars.  
+Heaven will be rolled up; the moon's splendor will pass away.  
+He will cast down hills and raise ramparts from the depths.  
+Nothing lofty or high will remain in human affairs.  
+Now mountains and the blue of the sea are made level with plains.  
+All things will cease; the shattered earth will perish.  
+Thus springs alike and rivers are scorched by fire.  
+And then the trumpet will send down a mournful sound from the lofty  
+Sphere, groaning over wretched crime and diverse toils.  
+And the gaping earth will reveal Tartarean chaos.  
+And kings will be stationed before the Lord, to a man.  
+And a river of fire and sulfur will fall from heaven.[^v2-xxvi-m61]
+
+## Question VIII. What will the change of heaven and earth be?
+
+**Answer.**
+
+**Origen, On First Principles, book 1, chapter 6.**
+
+For if the heavens will be changed, certainly what is changed does not perish. And if the fashion of the world passes away, this does not indicate an utter extermination or destruction of material substance, but a certain change of quality takes place and a transformation of fashion.[^v2-xxvi-m62]
+
+**Augustine, On Ecclesiastical Dogmas, chapter 70.**
+
+Let us believe that the elements, that is, heaven and earth, are not to be abolished by fire but changed for the better. Likewise, that the figure of the world—that is, its image, not its substance—will pass away.[^v2-xxvi-m63]
+
+<!-- source: PA195 -->
+
+## Question IX. How can human bodies endure eternal fire, so that they are not again dissolved in fire?
+
+**Answer.**
+
+**Augustine, The City of God, book 21, chapter 2.**
+
+What, therefore, shall I show whereby unbelievers may be convinced that human bodies, animated and living, can not only never be dissolved by death, but also endure in the torments of eternal fires? For they do not wish us to refer this to the power of the Almighty, but demand to be persuaded by some example.[^v2-xxvi-m64]
+
+**In the same place, chapter 3.**
+
+“But there is no body,” they say, “which can feel pain and cannot die.”
+
+Therefore, although there is now no such flesh as can endure the sensation of pain and cannot endure death, there will nevertheless then be such flesh as does not now exist, just as there will also be such a death as does not now exist.
+
+**In the same place, chapter 4.**
+
+Wherefore, as those who have rather curiously investigated the natures of animals have written, the salamander lives in fires. And certain very well-known mountains of Sicily, which through so long a duration and antiquity of time, up to now and onward, burn with flames and remain intact, are sufficiently suitable witnesses that not everything which burns is consumed.
+
+For who but God, the establisher of all things, gave the flesh of a dead peacock the ability not to putrefy? Since this seemed incredible when heard, it happened that at Carthage this bird was served cooked to us. From its breast we ordered a little, as much as seemed good, to be taken off and kept. After so many days as any other cooked flesh would putrefy in, it was brought out and presented, and offended our sense of smell in no way. It was put away again, and after more than thirty days the same condition was found. And likewise after a year, except that it was of a somewhat drier and more contracted bulk.
+
+Who gave straw either so cold a power that it preserves buried powers [so printed], or so hot a power that it ripens unripe fruits?
+
+What of coals? Is it not a marvelous thing? There is both such weakness that they are broken by the lightest blow and crushed by the easiest pressure, and such firmness that they are corrupted by no moisture and overcome by no age. So much is this the case that those who fix boundaries are accustomed to lay them underneath, to convict any litigant who, after however long a time, arises and contends that the boundary was not fixed.
+
+**In the same place, chapter 5.**
+
+They report that the salt of Agrigentum in Sicily, when brought to fire, flows as though in water; but when water itself is added to it, it crackles as though in fire. Among the Garamantes they say that there is a certain spring so cold by day that it is not drunk, and so hot by night that it is not touched.
+
+<!-- source: PA195-IA1 upper -->
+
+They say that fruits do grow in the land of the Sodomites, and reach the appearance of ripeness, but when tested by biting or pressure, with the skin breaking apart, vanish into smoke and ash.
+
+“For no reason,” they say, “admits that flesh should burn and not be consumed, feel pain and not die.” Great reasoners, indeed, who can render a reason for all things which are acknowledged to be marvelous! Let them, therefore, render a reason for these few things which we have set forth. If they did not know that these existed, and we said that they were to exist, they would undoubtedly believe them much less than what they now refuse to believe, when we say it will come at some time.
+
+**In the same place, chapter 7.**
+
+Why, therefore, could God not bring it about both that the bodies of the dead rise again and that the bodies of the condemned are tormented by eternal fire, he who made the world full of innumerable wonders in heaven, on earth, in the air and in the waters, when the world itself is undoubtedly a greater and more excellent wonder than all those of which it is full?
+
+**In the same place, chapter 8.**
+
+We do indeed have an answer from the sacred writings: namely, that this very human flesh was constituted differently before sin—that is, so that it could never suffer death—and differently after sin, as it has become known in the miseries of this mortality, so that it cannot hold perpetual life. Thus, therefore, it will be restored in the resurrection of the dead otherwise than it is known to us.
+
+
+<!-- source: PA195-IA1 lower -->
+
+# XXVII. Eternal Life, and in It the Crowning of God's Gifts in the Saints
+
+I. The recompense and crowning of the saints' labors are deferred to the future life, so that all the saints may together become partakers of glory.
+
+II. The future life will be equal for all the saints, yet the crowning of merits will be unequal.
+
+III. How great the future glory, gladness and joy will be in eternal life.
+
+<!-- source: PA196 -->
+
+IIII. God will crown his gifts in the saints by grace, not repay a reward as though it were owed to merits.
+
+V. With how great a longing the future life should be awaited and desired by the godly.
+
+**Eternal life, and in it the crowning of God's gifts in the saints.**
+
+**Ecclesiasticus 2.** Ye that fear the Lord, believe him, and your reward shall not be made void.[^v2-xxvii-scripture]
+
+**Ecclesiasticus 24.** They that make me known shall have eternal life.
+
+**Ecclesiasticus 51.** Work your work before the time, and he will give you your reward in his time.
+
+**Wisdom 6.** The righteous shall live forever, and their reward is with the Lord. More in the same place.
+
+**Isaiah 66.** See the chapter.
+
+**Jeremiah 31.** Let thy voice cease from weeping, and thine eyes from tears, for there is a reward for thy work, saith the Lord.
+
+**Matthew 5.** Rejoice and be glad, for your reward is plentiful in heaven.
+
+**Matthew 6.** Take heed that ye perform not your alms before men, to be seen of them; otherwise ye have no reward with your Father who is in heaven. See the whole chapter.
+
+**Matthew 7.** Enter through the narrow gate, for wide is the gate, etc.
+
+**Matthew 10.** Whosoever shall give one of these little ones a cup of cold water to drink, only in the name of a disciple: verily I say unto you, he shall not lose his reward.
+
+**Matthew 16.** For it shall come to pass that the Son of man shall come in the glory of his Father with his angels, and then he shall render to each according to his works, etc.
+
+**Matthew 19.** Verily I say unto you, that ye who have followed me, in the regeneration, when the Son of man shall sit upon the seat of his majesty, ye also shall sit upon twelve seats, judging the twelve tribes of Israel.
+
+**Matthew 20.** Everyone who has left houses, or brothers, or sisters, or father, or mother, or wife, or children, or fields, for my name's sake, shall receive a hundredfold, and shall obtain the inheritance of eternal life.
+
+**Luke 14.** It shall be repaid thee in the resurrection of the righteous.
+
+**John 3.** See the whole chapter.
+
+**John 17.** Now this is eternal life, that they may know thee, the only true God, and Jesus Christ whom thou hast sent.
+
+**1 John 5.** And this is the testimony, that God has given us eternal life, and this life is in his Son. He that has the Son has life; he that has not the Son of God has not life.
+
+**2 Timothy 4.** I have fought the good fight, I have finished the course, I have kept the faith. As for what remains, a crown of righteousness is laid up for me, which the Lord, who is the righteous judge, shall render to me in that day.
+
+**1 Corinthians 15.** Therefore, my beloved brethren, be steadfast, immovable, always abounding in the Lord's work, knowing that your labor is not vain in the Lord.
+
+**1 Corinthians 15.** There is one glory of the sun, another glory of the moon, and another glory of the stars. For star differs from star in glory; so also is the resurrection of the dead.
+
+**2 Corinthians 9.** See the whole chapter.
+
+**Revelation 21.** And God shall wipe away every tear from their eyes, and death shall be no more, neither mourning, nor crying, nor pain any more, because the former things have passed away.
+
+## Question I. The recompense and crowning of the saints' labors are deferred to the future life, so that all the saints may together become partakers of glory.
+
+<!-- source: PA196-IA1 -->
+
+**Answer.**
+
+**Origen, On Leviticus, homily 7.**
+
+For they have not yet received their joy—not even the apostles; but they too wait, so that I also may become a partaker of their joy. For the saints, on departing hence, do not immediately obtain the full rewards of their merits, but wait for us also, although we linger, although we are slothful. For their joy is not perfect as long as they grieve over our errors and mourn our sins.[^v2-xxvii-m01]
+
+**Chrysostom, On Genesis, chapter 10, homily 55.**
+
+For these reasons, if you have done anything good here for which you have not received a recompense here, be of a brave and tranquil mind. For greater rewards have been reserved for you in the future life. But if you have done anything amiss and have never paid a penalty for it, do not be careless. For a future and eternal punishment awaits you there, unless you make yourself better through repentance.[^v2-xxvii-m02]
+
+## Question II. The future life will be equal for all the saints, yet the crowning of merits will be unequal.
+
+**Answer.**
+
+**Augustine, On Holy Virginity.**
+
+But because eternal life itself will be equal alike for all the saints, a denarius has been assigned to all, which is the reward of all. Yet because in eternal life itself the lights of merits will shine distinctly, there are many mansions with the Father; and in the unequal denarius, indeed, one will not live longer than another, but in the many mansions one is honored more splendidly than another.[^v2-xxvii-m03]
+
+**Augustine, On the Spirit and the Letter, chapter 23.**
+
+Nevertheless, just as in God's kingdom the saints differ as star from star in glory, so also in the condemnation of everlasting punishment it will be more tolerable for Sodom than for another city.[^v2-xxvii-m04]
+
+**Augustine, On the Knowledge of True Life, chapter 48.**
+
+The last in the kingdom of heaven will shine like the sun, which then will be seven times brighter than it is now; and in this brightness each will differ from another according to merits, as much as star differs from star in brightness. But others in the kingdom precede these by as much greater glory of brightness as the morning star exceeds the Pleiades, the moon the morning star, and the sun the moon in brightness. Christ's body, however, does not surpass us all in brightness as much as the Creator transcends creatures.[^v2-xxvii-m05]
+
+**Augustine, Exposition, tractate 67, on chapter 14.**
+
+“In my Father's house are many mansions.” None of them will be estranged from that house, where each is to receive a mansion according to his own
+
+<!-- source: PA197 -->
+
+merit. That denarius is indeed equal for all, which the householder orders to be given to all who have worked in the vineyard, making no distinction in this between those who have labored less and those who have labored more. By this denarius, certainly, eternal life is signified, where no one lives longer than another, since no difference of measure in living will remain in eternity. But many mansions signify the different dignities of merits in one eternal life. For there is one glory of the sun, another glory of the moon, and another glory of the stars. For star differs from star in glory; so also is the resurrection of the dead.
+
+Like stars, the saints receive different mansions, different brightnesses, in the kingdom as in heaven; but because of the one denarius no one is separated from the kingdom. And thus God will be all in all, so that, because God is charity, through charity it comes to pass that what each has is common to all. For thus each himself also has it when he loves in another what he himself does not have. There will therefore be no envy of unequal charity, because the unity of charity will reign in all.[^v2-xxvii-m06]
+
+## Question III. How great the future glory, gladness and joy will be in eternal life.
+
+**Answer.**
+
+**Augustine, Psalm 75.**
+
+We shall contemplate God face to face. He is promised to us, in whom we now believe without seeing. How shall we rejoice when we have seen him? Brethren, if the promise now produces so great a joy in us, how great a joy will its fulfillment produce? For he will render to us what he has promised: himself, so that we may rejoice in his face and in the contemplation of him. Nor will anything else delight us, because nothing is better than he who made all things that delight.[^v2-xxvii-m07]
+
+**Augustine, Against the Jews, etc., book, chapter 21.**
+
+But how great a difference there is between this life and that life, your charity ought to know. Here is falsehood, there truth. Here disturbance, there faithful profession. Here most bitter misery, there everlasting delight. Here dangerous elation, there secure exaltation. Here we fear lest one who was a friend suddenly become an enemy; there a friend always remains a friend, because no enemy is admitted there. Here, whatever is good, we fear that it may perish; there, whatever you have received, you will be preserved by him who made it so that you do not pass away and do not lose what you have received. Here is death, there life.[^v2-xxvii-m08]
+
+**In the same place.**
+
+What joy there will be when you see yourself a companion of the angels, a partaker of the kingdom of heaven, reigning with the King, possessing all things while coveting nothing; rich without avarice, administering without money, judging without a successor, reigning without fear of barbarians, living an eternal life without death![^v2-xxvii-m09]
+
+**Augustine, On True Innocence, chapter 38.**
+
+Eternal are the joys of the eternal city; and the infinite perpetuity of days that stand still
+
+<!-- source: PA197-IA1 -->
+
+will neither change nor slip away, because they will enjoy unchangeable peace, whose good will belong to all, even those things which belong to each individually.[^v2-xxvii-innocence]
+
+**In the same place, chapter 198.**
+
+The inheritance in which we are Christ's fellow heirs is not diminished by the multitude of children, nor does it become narrower through the great number of fellow heirs. Rather, it is as great for many as for few, as great for each as for all.[^v2-xxvii-m10]
+
+**In the same place, chapter 270.**
+
+This is the difference between temporal and eternal things: temporal things are loved more before they are possessed, but grow cheap when they arrive. For nothing satisfies the soul except the true and certain eternity of incorruptible joy. But the eternal is loved more ardently when obtained than when desired. For no one esteems it more highly than it is, lest what has been prepared in greater abundance become cheaper. Yet there is such excellence there that charity will obtain much more than faith has believed or even hope has desired.[^v2-xxvii-m11]
+
+**In the same place, chapter 271.**
+
+The sufferings of this time are not worthy of the glory to come, which will be revealed in us. Let the world rage and roar, let it threaten with tongues and flash with weapons: whatever it has done, how much will it be in comparison with that which we are to receive? I weigh what I suffer against what I hope for. The one I indeed feel, the other I hope for; and yet what is hoped for is incomparably greater than what is taken away. Whatever rages against Christ's name, if it can be overcome, is bearable; if it cannot, it serves to obtain the reward more quickly, and the faithful person passes from the end of temporal evil to the reception of eternal good.[^v2-xxvii-m12]
+
+**Augustine, On the Threefold Dwelling, book, chapter 4.**
+
+Whatever a human being may say concerning that city is like a drop from the sea and like a spark from the hearth. In that city, namely, the righteous will shine, as the Lord also says. There will be the highest peace, the highest rest, no labor, no pain, no poverty, no old age, no death, no night, no desire for food, no burning thirst. Rather, the food and drink of all will be the sight of Christ and of the holy Trinity, the contemplation of divinity itself with the pure eye of the heart, and the continual reading, so to speak, of the book of life—that is, of eternal truth, of the highest wisdom, and of God's Word, which is the sight of Christ Jesus. There whatever is now hidden from us will be manifest. There the reason is manifest why this one is chosen and that one rejected; why this one is taken into a kingdom and that one reduced to slavery; why one dies in the womb, another in infancy, another in youth, another in old age; why one is poor and another rich; why an adulteress's son is baptized, and sometimes the son of a lawful wife dies before baptism; why one who begins to live well sometimes ends badly, and one who begins badly often ends well.
+
+All these things, and many of this kind, will be plain and open to everyone in the book of life. In the same city, the reward of each will belong to all, and through charity the reward of all to each. There the good of everyone will be open to all; there all will know one another's thoughts; there
+
+<!-- source: PA198 -->
+
+no superior will be proud, no inferior envious. For how could one who loves everyone as himself envy anyone, since no one envies himself? There no one will desire to be better or higher than he will be, because to be otherwise than what he has merited is not fitting. Nor will he desire to be otherwise than what he will be, because to be as he will be will be beautiful, not to himself alone but also to the whole body of the heavenly Church. For just as, if a member in the body is placed higher or lower than nature has established, the body is made monstrous and ugly, so indeed, if anyone in God's kingdom were ranked higher than the skill and will of the almighty Craftsman require, it would produce ugliness, not for himself alone but for the whole congregation. In that congregation, he who will be least will undoubtedly have greater glory than one who possesses the whole kingdom of the world, even if it were eternal.[^v2-xxvii-m13]
+
+**Bernard, On the Feast of All Saints, sermon 4.**
+
+So great, therefore, must the lightness and agility of the bodies of the blessed be believed to be that, if they wish, they can follow even the very speed of our thoughts to all things, without any delay or difficulty.[^v2-xxvii-m14]
+
+**Augustine, On the Threefold Dwelling, chapter 1.**
+
+No one clothed in flesh can express, or think, or understand the goods of the heavenly kingdom as they are. For they are far greater and better than they are thought and understood. God's kingdom is greater than all report, better than all praise, beyond all knowledge to reckon, more excellent than all the glory that is conceived. But no one can express or think the evils of hell as they are. For they are much worse than they are thought to be. See more in the same place.[^v2-xxvii-m15]
+
+## Question IIII. God will crown his gifts in the saints by grace, not repay a reward as though it were owed to merits, etc.
+
+**Answer.**
+
+**Augustine, Tractate 3 on John.**
+
+What is grace freely given? What is grace? It is freely bestowed, not repaid. If it was owed to you, a reward has been repaid, not grace bestowed. But if it was owed, you have truly been good. Yet if, as is true, it was not by your merit, you have been evil. But you have believed in him who justifies the ungodly. What does “who justifies the ungodly” mean? He makes a righteous person out of an ungodly one. Consider what ought to have threatened you through the Law, and what you have obtained through grace. But if you have obtained this grace of faith, you will be righteous by faith, for the righteous person lives by faith; and you will merit God by living through faith. When you merit God by living by faith, you receive as a reward immortality and eternal life, in return for grace. For if faith is grace, eternal life is also, as it were, the reward of faith. God indeed seems to repay eternal life as a debt. Owed to whom? To the believer, who has merited it through faith. But because faith itself is grace, eternal life also is grace for grace.[^v2-xxvii-m16]
+
+<!-- source: PA198-IA1 -->
+
+**Fulgentius, To Monimus, book 1.**
+
+But when God gives eternal life, he perfects his work, which he began by justifying the ungodly, by glorifying the righteous. Both these graces, however—that is, a good life and eternal life—are in Christ Jesus our Lord. For from his fullness we have all received, and grace for grace: namely, the grace of eternal glorification in return for the grace of unowed justification, so that the grace of justification may wipe out every evil merit by an unowed benefit, and confirm good merit by continual assistance, to which the grace of just glorification may be rendered as a reward. Yet this too is rightly called grace, because God not only renders his gifts in return for his gifts, but because even there the grace of divine recompense abounds so greatly that it incomparably and ineffably exceeds every merit of human willing and working, however good and given by God.[^v2-xxvii-m17]
+
+**In the same place.**
+
+The merciful recompense by which God in the present time renders good things to evil people is therefore grace: namely, to those whom he justifies when ungodly, so that faith may be reckoned for righteousness. And that just recompense is grace by which God, rendering better things to his good ones, will glorify the righteous. For this also will be a work of grace, because grace itself mercifully begins by going before, and preserves by following after, so that they may merit this.[^v2-xxvii-m18]
+
+**In the same place.**
+
+This, therefore, is the order of divine redemption and remuneration in a human being: that, justified now, he may believe what he is then to receive when glorified. In this justification, then, the saints go forth and weep, casting their seeds. But in that glorification, coming they will come with exultation, bearing their sheaves. In this, the householder's laborers work in the vineyard; but in that, they will undoubtedly obtain the denarius as their reward. God now gives the former, so that the unworthy person may freely receive the beginning of good merit. But he keeps the latter laid up for the future, so that he who received the beginning of good merit when unworthy may worthily receive the reward of good merit.[^v2-xxvii-m19]
+
+**In the same place.**
+
+In the saints, therefore, God crowns the righteousness which he himself freely bestowed upon them, freely preserved, and freely perfected. But he will condemn the unrighteous for impiety or righteousness which he himself did not produce in them. For in the former he glorifies his own works; in the latter, however, he condemns his own works.[^v2-xxvii-m20]
+
+## Question V. With how great a longing should the future life be awaited and desired by the godly?
+
+**Answer.**
+
+**Augustine, On True Innocence, chapter 226.**
+
+In the present life, temporal pleasures are sweet and temporal tribulations bitter. But who would not drink the cup of tribulation, fearing the fire of hell? And who would not despise the sweetness of this age, longing for the goods of eternal life?[^v2-xxvii-m21]
+
+<!-- source: PA199 -->
+
+**Augustine, On the Threefold Dwelling, book, chapter 3.**
+
+What is more foolish? What is more mad than to be deceived and overcome, like children, by the shadow and image and likeness of true glory and true delight, of true beauty, true splendor and true honor, and not to seek and desire glory itself? Who would choose an image in water, neglecting the gold itself, and not immediately be considered foolish and mad by everyone? Who would love the sun's disk reflected in a mirror, or formed in any material, more than the sun itself, and not be laughed at by all?
+
+So must anyone be laughed at and judged who loves, seeks and strives for this world's frailty and the fleeting and useless pleasure of the flesh, despising eternal glory and neglecting the ineffable joys of the heavenly kingdom. This exchange belongs to very wretched and senseless people, who do not have a sound heart, even if the punishments of hell, which cannot be expressed or conceived, did not follow.[^v2-xxvii-m22]
+
+**Bernard, Devout Meditations, chapter 16.**
+
+If we so love this unstable and fleeting life, where we live with such great labor, where by eating, drinking and sleeping we scarcely satisfy the necessities of the flesh, much more ought we, with good reason, to love eternal life, where we shall endure no labor, where there is always the highest pleasantness, the highest happiness, happy freedom and happy blessedness; where human beings will be like God's angels, and the righteous will shine like the sun in their Father's kingdom. What splendor of souls do you think there will then be, when the light of bodies will have the splendor of the sun? There will be no sadness there, no anguish, no pain, no fear, no labor there, no death, but perpetual health always endures there.
+
+Neither malice nor the misery of the flesh will make suggestions there. There is no sickness there, no necessity at all, no hunger there, no thirst, no cold, no heat, no weariness from fasting, no temptation of the enemy, no will to sin, no ability to transgress. Rather, gladness possesses all, exultation all. Human beings also, joined to the angels, will remain forever without any weakness of the flesh. There will be infinite pleasantness, everlasting blessedness, in which whoever is once received is always kept.[^v2-xxvii-m23]
+
+**Augustine, On the Epistle of John, tractate 4.**
+
+For now our salvation is in hope, not yet in possession. We do not yet possess what has been promised, but hope that it will come. He who has promised is faithful: he will not deceive you. Only do not fail, but await the promise, for truth knows not how to deceive. Do not you be a liar, professing one thing and doing another. Keep faith, and he keeps his promise. But if you do not keep faith, you defraud yourself, not he who has promised.[^v2-xxvii-m24]
+
+
+<!-- source: PA199-IA1 -->
+
+# XXVIII. The Devil
+
+I. What the angels of perdition were before their fall; what they are now; and why he is called Satan and Devil, and by other names.
+
+II. Why the Devil's sin is beyond recovery.
+
+III. What are Satan's deceits and illusions; what and how great are his malice and envy.
+
+IIII. How demons are said to know and announce future things. Whether they know the thoughts and secrets of the human heart.
+
+V. That the Devil has no power over God's saints except by permission.
+
+VI. How Satan is called the prince of the world.
+
+VII. Whether demons enter substantially into human souls.
+
+VIII. How Satan is to be resisted; how his snares are to be avoided.
+
+IX. Whether by the art of little women and Satan's power human beings can be transformed and changed into beasts of burden and other apparitions.
+
+## The Devil
+
+**Genesis 3.** Now the serpent was more cunning than all the beasts of the field, etc.
+
+**2 Kings 22.** I will go forth and be a lying spirit.[^v2-xxviii-scripture]
+
+**1 Chronicles 21.** Now Satan rose up against Israel and incited David, etc.
+
+**Isaiah 14.** How thou hast fallen from heaven, Lucifer, son of the dawn!
+
+**Zechariah 3.** And the Lord said unto the adversary: The Lord rebuke thee, O Satan, etc.
+
+**Zechariah 3.** And Satan stood at his right hand to oppose him.
+
+**Wisdom 2.** Through the Devil's envy death entered into the world.
+
+**Job 1.** See the chapter.
+
+**Job 40 and 41.** See the chapters.
+
+**Tobit 8.** The angel Raphael seized the demon.
+
+<!-- source: PA200 -->
+
+**Matthew 4.** The Devil took him up, etc.
+
+**Matthew 8.** What have we to do with thee, Jesus, Son of God? Hast thou come here before the time to torment us?
+
+**Matthew 12.** But when the unclean spirit has gone out of a man, he walks about, etc.
+
+**Matthew 15.** He who sowed them is the Devil.
+
+**Matthew 25.** Which was prepared for the Devil and his angels.
+
+**Luke 8.** And Jesus asked him, saying: What is thy name? And he said: Legion, etc.
+
+**Luke 10.** I saw Satan falling from heaven like lightning.
+
+**Luke 11.** When a strong man, armed, guards his court, etc.
+
+**Luke 14.** But this daughter of Abraham, whom Satan bound, etc.
+
+**Luke 22.** Behold, Satan has sought you, to sift you as wheat, etc.
+
+**John 8.** He was a murderer from the beginning and did not stand in the truth, because there is no truth in him.
+
+**2 Corinthians 2.** For we are not ignorant of his thoughts.
+
+**2 Corinthians 4.** In whom the god of this world has blinded the minds of unbelievers, etc.
+
+**2 Corinthians 11.** Satan himself transforms himself into an angel of light.
+
+**Ephesians 2.** According to the course of this world, according to the prince whose power is over the air, and the spirit now working in the disobedient children.
+
+**Ephesians 4.** Give no place to the Devil.
+
+**Ephesians 6.** For our wrestling is not against blood and flesh, but against principalities, etc.
+
+**1 Thessalonians 2.** But Satan hindered us.
+
+**1 Thessalonians 3.** Lest by any means the tempter should have tempted you.
+
+**1 Peter 5.** Be sober and watchful, because your adversary the Devil walks about like a roaring lion, seeking whom he may devour; resist him, steadfast in faith, etc.
+
+**2 Peter 2.** For if God did not spare the angels who had sinned, etc.
+
+**1 John 3.** He who commits sin is of the Devil, for the Devil sins from the beginning.
+
+**2 Timothy 2.** And may recover themselves from the Devil's snare, having been taken captive by him at his will.
+
+**James 4.** Resist the Devil, and he will flee from you.
+
+**Jude 1.** But when Michael the archangel, contending against the Devil, disputed concerning the body of Moses, he did not dare to bring against him a charge of railing, but said: The Lord rebuke thee, Satan.
+
+**Jude 1.** And the angels who did not keep their original estate, but left their own dwelling, he has kept under darkness in everlasting bonds unto the judgment of that great day.
+
+## Question I. What were the angels of perdition before their fall? What are they now, and why is he called Satan and Devil, and by other names?
+
+**Answer.**
+
+**Tertullian, On Patience.**
+
+What that angel of perdition was first—evil or impatient—I disdain to inquire, since it is plain that either impatience began together with malice, or malice began from impatience; afterward they conspired together and grew up inseparably in one father's bosom.[^v2-xxviii-m01]
+
+**Basil, Sermon That God Is Not the Author of Evils, etc.**
+
+He is therefore called Satan because he is opposed to good. For this is what the Hebrew word signifies, as we learn in the books of Kings. “For the Lord,” he says, “raised up as Satan against Solomon Adar, king of the <!-- source: PA200-IA1 --> Syrians.” He is called Devil simply—that is, slanderer—because he has become at once the instigator and accuser of our sin. He rejoices in our destruction. His nature, however, is incorporeal, according to the Apostle.[^v2-xxviii-m02]
+
+**Basil, In the Sermon Delivered in Lazi.**
+
+For the Devil was not immediately created a devil; but, having received an angel's power, he turned into the nature of a demon and became a wicked demon, marked with this wickedness as with a distinctive stamp, and estranged from fellowship with God. But after he had turned to the side of revolt, he saw man, a small creature indeed, yet honoured above every creature. Being older than man, he had seen that all mortal things had been created by a word. For he says: “Let the waters bring forth creeping things of living souls.” By a word he made the sea-monsters which dwell in the Atlantic ocean; by a word he made the land creatures. By a command the great size of elephants was made, and likewise that of camels. Horses and oxen, and whatever herd animals excel in size and strength, were created by one command. And, what is more wonderful, heaven by a command, the sun by a command, grass by a command, the nature of the waters by a command—both those above the heavens and those scattered beneath the earth, and those dispersed into caverns—all by a command.
+
+But man was fashioned by hands. The Devil saw man's honour and envied him; he saw him preferred to the sun itself. For the latter was brought into being by a command, whereas the former was fashioned by God's hands. And the latter was created for man's sake, but man for God's sake: man, that God might be glorified; the sun, that it might serve human beings.[^v2-xxviii-m03]
+
+**Lactantius, On the Origin of Error, Book 2, Chapter 9.**
+
+This one, therefore, who made himself evil from being good, the Greeks call Διάβολον; we call him an accuser, because he reports to God the crimes into which he himself entices men.[^v2-xxviii-m04]
+
+**The same, Chapter 15.**
+
+Both, indeed, affirm that demons are enemies and tormentors of human beings; for this reason Trismegistus calls them ἀγγέλους πονηρούς, “evil angels,” so far was he from being ignorant that, having been corrupted from heavenly beings, they are earthly.[^v2-xxviii-m05]
+
+**Augustine, Book 2, Question 1.**
+
+It must certainly be observed that “an evil spirit of God” is said with an addition. But when “Spirit of God” alone is said, even if “good” is not added, a good spirit is understood from this. Hence it appears that a good spirit is called God's Spirit according to substance, but an evil spirit according to ministry. Although one may still inquire whether, when “Spirit of God” is said, and from this alone, even if nothing is added, a good spirit is understood, that Spirit is meant who is in the Trinity, the Holy Spirit consubstantial with the Father and the Son, of whom it is said: “But where the Spirit of the Lord is, there is liberty”; and again: “But God has revealed it unto us by his Spirit”; and that other saying: “So also the things of God no one knows, except the Spirit of God.” And in many places “Spirit of God” is said in this way, and the Holy Spirit is understood even if it is not added, because the surrounding words sufficiently <!-- source: PA201 --> indicate of whom it is said; so that sometimes not even “of God” is added, and yet that Spirit of God who is holy in the highest sense is understood.[^v2-xxviii-m06]
+
+**Augustine, Questions on the Old and New Testament, Question 90.**
+
+Devil is not a particular name, but a common one. For in whomever the Devil's works are found, without doubt he is to be called a devil. For it is the name of a work, not of a nature.[^v2-xxviii-m07]
+
+**The same, Question 113.**
+
+For the Devil sowed on earth the transgression begun in heaven, persuading men to worship many gods, among whom he holds the chief place. For he wished to be the head and beginning of the rest, which was not owed to him, but to the Saviour. Therefore he pursues him even unto the earth, so that, by restraining him, he may expose the transgression of his error, the truth having been manifested in himself. Hence it is said: “Truth has sprung out of the earth.” For, cast out of heaven, he flees to the earth, so that he may accomplish below the divinity which he had contemplated above.[^v2-xxviii-m08]
+
+**Augustine, Against the Pagans, Chapter 2.**
+
+The angel, separated from God through pride because he did not stand in the truth, the author of falsehood and himself deceived, desired to deceive another. This adversary, having become the adversary of the human race, is the inventor of death, the founder of pride, the root of malice, the head of crimes, the prince of all vices, and also the persuader of shameful thoughts.[^v2-xxviii-m09]
+
+**The same, Book 1.**
+
+For the Devil is by nature an angel; and what he is by nature is God's work, but that he is a devil is his fault, through making evil use of the good of his nature.[^v2-xxviii-m10]
+
+**Justin, In the Dialogue with Trypho the Jew.**
+
+Moses calls the Devil a serpent; but by Job and Zechariah he is named Devil, and by Jesus, Satan, having obtained this designation as suitable to his pursuits. For Satan in the language of the Jews and Syrians signifies a deserter.[^v2-xxviii-m11]
+
+## Question II. Why is the Devil's sin beyond recovery?
+
+**Answer.**
+
+**Augustine, On the Inquiry into the Trinity.**
+
+**Question.** Why was the sin of the highest angel incurable, but man's curable? **Answer.** Because the angel himself was the inventor of the crime, whereas man was seduced by another's deceit. Again, the more exalted the angel was in glory, the greater he was in his fall; but the more fragile man was in nature, the more readily he could receive pardon.[^v2-xxviii-m12]
+
+<!-- source: PA201-IA1 -->
+
+## Question III. What are Satan's deceits and illusions, and what and how great are his malice and envy?
+
+**Answer.**
+
+**Tertullian, Apology against the Gentiles, chapter 22.**[^v2-xxviii-m13]
+
+Their operation is man's overthrow. Thus spiritual wickedness took its beginning from the outset with a view to man's destruction. Accordingly they inflict ill health upon bodies, and certain bitter accidents; upon the soul, however, sudden and extraordinary derangements by force. Their subtlety and fineness furnish them abundantly with spiritual powers for injuring either substance of man, although, invisible and imperceptible, they appear in their effect rather than in their actual operation.
+
+**Hilary, on Psalm 120.**[^v2-xxviii-m14]
+
+For these are now the Devil's ministries; these are all his offices in the time of this world: to consume with vices, to creep in with flatteries, to tear with detractions, to insinuate himself by ambition, to entice with wantonness, and to lay waste with the whole power of his strength.
+
+**Cyprian, On the Vanity of Idols, tract 4.**[^v2-xxviii-m15]
+
+Impure and wandering spirits, after they have been immersed in earthly vices and have departed from heavenly vigor through earthly contamination, do not cease, though lost themselves, to destroy others, and, though depraved themselves, to pour in the error of depravity. The poets also know these as demons, and Socrates proclaimed that he was instructed and governed at a demon's pleasure. From this the magicians also derive their power for harmful acts or tricks; yet their chief, Sosthenes, denies that the form of the true God can be seen, and says that true angels stand beside his throne.
+
+**Basil, in the Sermon Delivered in Lacizis.**[^v2-xxviii-m16]
+
+His arts are infinite. His offspring are cruelty, harshness, avarice, abuse: all things that the word of truth hates belong to the Devil. He is a hater of men, for he is also God's enemy. First he hated God, lifted up his neck against God Almighty, despised the Lord, and was estranged from God. But after he had seen man made in God's image and likeness, since he could not attack God, he poured out his depravity upon God's image. It is as if an angry man should assail an image with stones: since he cannot strike the king, he beats the wood that bears his likeness.
+
+**Chrysostom, on Matthew, chapter 13, homily 47.**[^v2-xxviii-m17]
+
+For the demon grieves much more if he perceives a soul superior to sin than if he has been cast out of a man. For his greatest strength is the increase of sin; to extinguish this, Christ hung upon the gibbet.
+
+**The same, chapter 15, homily 52.**[^v2-xxviii-m18]
+
+For every abuse and anger is the Devil's bed. Upon it a certain pernicious adulterer commits adultery with the soul through hidden pleasure, and from pernicious seed begets diabolical enmities.
+
+<!-- source: PA202 -->
+
+**Chrysostom, on John, chapter 1, homily 6.**[^v2-xxviii-m19]
+
+For such is the Devil's disposition, such his snares, that he persuades us to cross the bounds appointed for us, as though we were going to arrive at far better things. But when he has enticed us with this hope and deprived us of divine grace, then he not only bestows or grants us nothing more—for how could the Devil do so?—but does not even allow a return to our former condition, where we dwelt safely and securely. Instead he drags us everywhere as wanderers, since we have nowhere to stand firm.
+
+**Lactantius, On the Origin of Error, Book 2, chapter 17.**[^v2-xxviii-m20]
+
+But those who have fallen away from God's ministry, because they are enemies of truth and transgressors against God, attempt to claim for themselves the name and worship of gods, not because they desire any honor—for what honor belongs to the lost?—nor to injure God, who cannot be injured, but to injure men. They strive to turn these away from the worship and knowledge of the true Majesty, lest they be able to attain the immortality that the demons themselves have lost through their own wickedness. Accordingly they spread darkness and cover truth with obscurity, lest men know their Lord, lest they know their Father. And to entice them, they readily conceal themselves in temples and are present at all sacrifices; they also often produce prodigies, so that men, stupefied by these, may place faith in images as possessing divinity and divine power.
+
+**Augustine, on Psalm 69.**[^v2-xxviii-m21]
+
+You may see him from whatever quarter you see him. How is the Devil two-formed? He is a lion in assault, a dragon in ambush. Let the lion threaten: he is an enemy. Let the dragon lie in wait: he is an enemy. When are we secure? Behold, all are Christians: will the Devil too become a Christian? Therefore he does not cease to tempt; he does not cease to lie in wait. He is bridled and bound within the hearts of the ungodly, lest he rage in the Church and do as much as he wishes. Their teeth gnash against the Church's dignity and the Christians' peace. And because they have nothing they can accomplish, by raging, dancing, blaspheming and indulging in wantonness they do not strike Christians' bodies, but tear Christians' souls.
+
+**Augustine, On Ecclesiastical Dogmas, chapter 82.**[^v2-xxviii-m22]
+
+Not all our evil thoughts are always stirred up by the Devil's instigation; sometimes they arise from the movement of our own choice. Good thoughts, however, are always from God.
+
+**Ambrose, Book 4 on Luke, chapter 4.**[^v2-xxviii-m23]
+
+The Devil has not one weapon: he showers darts, to conquer you either by reward or by weariness. First he wounds with cupidity, secondly with piety, thirdly with health. For he fights with wounds of mind and body alike.
+
+**Cyril, Book 9, chapter 16, on John.**[^v2-xxviii-m24]
+
+You will find that this is indeed a triumph for the Devil. He is accustomed to tempt the hearts of the pious with depraved thoughts and to thrust them into the desire to sin through the heat of pleasures. But he especially drives them in the direction in which he perceives them to incline of themselves. <!-- source: PA202-IA1 --> Thus he turns our infirmity into weapons for his own wickedness and uses the disease of our disposition against us. One man suffers from the pleasure of the flesh: through this he attacks him. Another is set apart by avarice: he inflames him still more with the desire of possessing. Thus, using our affections as weapons, he overcomes us. And just as an excellent commander of an army prepares towers and covered approaches for himself at the point from which the besieged city can more easily be captured, in the same way Satan overthrows us through the weaker part of our soul, especially if he sees that admonitions and exhortations to virtue have no power with us, and most of all if he perceives that we despise the mystical blessing.
+
+**Augustine, On the Creed, Book 2, chapter 14.**[^v2-xxviii-m25]
+
+There are two very powerful kinds of the Devil's weapons, against which every soldier of Christ who desires to triumph and overcome the Devil's power must stand watchfully and bravely. What are these two kinds of weapons? Pleasure and fear. For he captures some through pleasure and breaks others through fear, etc.
+
+**Augustine, Book 15, chapter 33.**[^v2-xxviii-m26]
+
+And because it is a very widespread report, and many confirm that they have experienced it or heard it from those who have experienced it, whose trustworthiness should not be doubted, that woodland spirits and fauns, commonly called incubi, have often behaved wickedly toward women and have sought and accomplished intercourse with them; and because many men of such standing affirm that certain demons, whom the Gauls call dusii, continually attempt and accomplish this uncleanness, that denying it would seem impudent: I do not on that account dare rashly to determine whether certain spirits are embodied in the element of air. For this element too, when it is moved by a fan, is perceived by bodily sense and touch. They might also be capable of this lust, so that, in whatever way they can, they mingle with women who perceive it.
+
+## Question IIII. How are demons said to know and announce future things? Do they know the thoughts and secrets of the human heart?
+
+**Answer.**
+
+**Tertullian, Apology against the Gentiles, chapter 22.**[^v2-xxviii-m27]
+
+Every spiritual being is winged: this applies to angels and demons. Therefore they are everywhere in a moment. The whole world is one place to them; they know what is being done everywhere as easily as they announce it. Their swiftness is believed to be divinity because their substance is unknown. Thus they also sometimes wish to be regarded as the authors of the things they announce; and they plainly are sometimes the authors of evils, but never of good things. They also glean God's dispositions, now when the prophets preach and now when readings resound. Thus, taking from this source certain fortunes of the times, they imitate divinity while stealing divination.
+
+**Origen, Exposition on the Book of Job, folio 11.**[^v2-xxviii-origen]
+
+But now he is ignorant of those things that are thought or considered, whereas those things that are done in deeds and uttered by the voice he hears <!-- source: PA203 --> and sees, being a cunning and subtle spirit, present everywhere and suddenly flying through the whole world. For if the winds of the air suddenly blow through and traverse regions and provinces, do not aerial spirits—that is, the most wicked demons—much more suddenly fly through the whole world, suddenly traverse all things beneath heaven, and suddenly become present everywhere? In every battle or fight, in every disturbance and deadly catastrophe, in every sedition and tumult, in every contention and lawsuit, in every bloodshed and murder, and theft and adultery, and every lamentable war, whether of the east, west, south or north, the most wicked aerial demons are everywhere present, increasing disturbances, inflaming and stirring up all things.
+
+Hence come divinations: the most malignant demons and aerial spirits suddenly fly through this world, observing everything that takes place in every part of this world and hearing what is said. They reveal and disclose it to the ministers of their wickedness who are stationed elsewhere, wherever they may be, far away, both in dreams and in waking hours, and also in apparitions. And according to the things that exist or arise, they teach them to expect and approve yet other future things. From this the error of divination began to ensnare the sons of men, among those with whom it arose upon earth.
+
+For after all these things have been shown and mentioned, the most malignant aerial Devil says: “I have gone round the whole earth beneath heaven, and have come.” O most wicked adversary, O most malignant Devil, how malicious you are, and shrewd and cunning for every evil! For when you speak to God, feigning humility, you say that you have gone round the whole earth beneath heaven, and you make no mention of heaven.
+
+**Lactantius, On the Origin of Error, Book 2, chapter 15.**[^v2-xxviii-m28]
+
+The grammarians say that demons are so called as though they were *daēmones*, that is, experienced and knowledgeable about things. But they regard them as gods. They indeed know many future things, but not all, since they are not permitted to know God's counsel inwardly; and therefore they are accustomed to frame their responses to admit ambiguous outcomes. The poets both know and say that they are demons. Hesiod handed it down thus:
+
+> “These indeed are demons, by the counsels of great Zeus,
+> Good guardians upon earth of mortal men.”
+
+That is:
+
+> These indeed are demons, by great Jupiter's will,
+> Good earthly guardians of mortal men.
+
+**The same, chapter 17.**[^v2-xxviii-m29]
+
+Their inventions are astrology, inspection of entrails, augury, the things called oracles, necromancy, the magical art, and whatever other evils men practice, either openly or secretly. All these are false in themselves, as the Erythraean Sibyl testifies:
+
+> For all these things are deceit,
+> Which foolish men search out day by day.
+
+That is:
+
+> Because all these things are error,
+> Which foolish men investigate daily.
+
+<!-- source: PA203-IA1 -->
+
+But these same authors by their presence cause them to be believed true. Thus, with a feigned divinity, they delude men's credulity, because it does not suit them to disclose the truth. These are those who taught men to fashion images and likenesses; to turn men's minds away from the worship of the true God, they caused fabricated faces of dead kings, adorned with exquisite beauty, to be set up and consecrated, and clothed themselves in their names as in assumed characters.
+
+**Augustine, On Spirit and Soul, chapter 29.**[^v2-xxviii-m30]
+
+By both acuteness of sense and swiftness of movement of an aerial body, demons easily surpass the perception of earthly bodies and announce beforehand certain things they have learned, at which men marvel because of the sluggishness of an earthly body. Moreover, through the very long time over which their life extends, demons have acquired far greater experience of things than can fall to men's lot because of the brevity of life. Therefore they foretell certain future things and perform certain wonders by which they entice and seduce men. Hence certain women, turning after Satan and seduced by demons' illusions and apparitions, believe and profess that in the night hours they ride with Diana, the goddess of the pagans, or with Herodias and Minerva and an innumerable multitude of women, and obey their commands.
+
+**Augustine, On Ecclesiastical Dogmas, chapter 81.**[^v2-xxviii-m31]
+
+We are certain that the Devil does not see the soul's inward thoughts, but have learned by experience that he gathers them from the body's movements and the signs of the affections. But he alone knows the heart's secrets to whom it is said: “You alone know the hearts of the sons of men.”
+
+**Augustine, On the Divination of Demons, chapter 3.**[^v2-xxviii-m32]
+
+Such is the demons' nature that through the perception of an aerial body they easily surpass the perception of earthly bodies; and through swiftness, on account of the superior mobility of that same aerial body, they incomparably surpass not only the running of any men or beasts, but even the flight of birds. Endowed with these two things as far as the aerial body is concerned—that is, acuteness of perception and swiftness of movement—they predict or report things known to them long beforehand, at which men marvel according to what earthly perception affords.
+
+Demons have also acquired, over so long a period as that through which their life is extended, far greater experience of things than can accrue to men because of life's brevity. Through these powers, which the nature of an aerial body has received, demons not only foretell many future things but also perform many wonders.
+
+**The same, chapter 5.**[^v2-xxviii-m33]
+
+Since these things are so, first it must be known, because the question concerns the divination of demons, that they generally announce beforehand the things they themselves are going to do. For they often receive power to inflict diseases, to corrupt the air itself and render it pestilential, and to persuade the perverse and lovers of earthly advantages to evil deeds. From the character of such people they are certain that these will consent to them when they recommend such things.
+
+<!-- source: PA204 -->
+
+**The same.**[^v2-xxviii-m34]
+
+Sometimes, however, they foretell, not what they themselves do, but what they foresee will happen from natural signs—signs that cannot come within men's perception. For because a physician foresees what one ignorant of his art does not foresee, he is not therefore already to be regarded as a diviner. But what wonder is there if, just as he foresees future good or bad health in the disturbed or regulated constitution of the human body, so a demon foresees future weather in the condition and arrangement of the air, things known to him but unknown to us?
+
+Sometimes they also learn with complete ease men's designs, not only those uttered by voice but even those conceived in thought, when certain signs from the mind are expressed in the body. From this too they announce many future things, marvelous indeed to others who have not known those designs. See many and various matters in Augustine, Book 8, throughout the whole book, of *The City of God*.
+
+## Question V. That the Devil has no power over God's saints except by permission.
+
+**Answer.**
+
+**Tertullian, On Flight in Persecution.**[^v2-xxviii-m35]
+
+Nothing will be permitted to Satan against the servants of the living God unless the Lord permits it, either to destroy Satan himself through the faith of the elect victorious in temptation, or to expose as belonging to him those men who have deserted to him. You have the example of Job, upon whom the Devil could inflict no temptation unless he had received power from God; not even against his property, unless the Lord had said: “Behold, I give all that he has into your hand, but do not stretch out your hand against him.” Finally he did not stretch it out until, when he asked for this also, the Lord had said: “Behold, I deliver him to you; only preserve his soul.” Thus also he asked for the ability to tempt the apostles, not having it except by permission. Indeed the Lord says to Peter in the Gospel: “Behold, Satan has asked to sift you like wheat; but I have prayed for you, that your faith should not fail”; that is, lest so much be permitted to the Devil that faith should be imperiled.
+
+**The same.**[^v2-xxviii-m36]
+
+By this it is shown that both the shaking of faith and its protection are in God's hands, since both are sought from him—the shaking by the Devil, protection by the Son. And surely, since the Son of God has in his power the protection of faith that he asks from the Father, from whom he receives all power in heaven and on earth, how can it be that the Devil has the shaking of faith in his own hand? But in the appointed prayer, when we say to the Father, “Lead us not into temptation”—and what temptation is greater than persecution?—we confess that it comes from him from whom we beg to be spared it. For this is what follows: “But deliver us from the evil one”; that is, do not lead us into temptation by delivering <!-- source: PA204-IA1 --> us to the evil one. For then we are rescued from the Devil's hands when we are not delivered to him for temptation. Nor did the Devil's legion have power even over the herd of swine unless it had obtained it from God; so far is it from having power over God's sheep. I can say that even the swine's bristles were then numbered with God, much more the hairs of the saints.
+
+**The same.**[^v2-xxviii-m37]
+
+But against God's household he is permitted nothing from his own power; when he is permitted it—that is, for what causes—the examples recorded in the Scriptures demonstrate. For either the right of temptation is granted him for the purpose of testing, when he is challenged or issues a challenge, as in the preceding instances; or for the purpose of rejection a sinner is delivered to him for punishment, as to an executioner, as Saul was. “And the Spirit of the Lord,” it says, “departed from Saul, and an evil spirit from the Lord shook him and choked him.” Or it is for the purpose of restraint, as the Apostle relates that a thorn, an angel of Satan, was given to him that he might be buffeted. Nor is this kind of thing permitted to the Devil for humbling the saints through affliction of the flesh, so that at the same time virtue—namely endurance—may be perfected in weakness [so printed].
+
+**Basil, On Temporal Affairs, sermon “We are afflicted.”**[^v2-xxviii-m38]
+
+For daily, beloved, the enemy of truth brings upon us much and varied war. But he brings it, as you know, by making our own lusts into weapons against us and always taking strength from us to injure us. For since the Lord has bound his excessive power by indissoluble laws and does not permit him to wipe out the race from the earth by his assault, that envious one steals his remaining victory over us from our own madness.
+
+**Lactantius, On the Origin of Error, Book 1, chapter 16.**[^v2-xxviii-m39]
+
+Whom, then, can they injure except those whom they have in their power? Finally Hermes affirms that those who have known God are not only safe from demons' assaults, but are not even held by fate. He says:
+
+> Piety is the one protection. Neither an evil demon nor fate rules the pious man, for God delivers the pious man from every evil. For piety is the one and only good among men.
+
+That is, he says:
+
+> Piety is the one safeguard. For neither an evil demon nor fate holds the pious man, for God delivers the pious man from every evil; for piety is the one and only good among men.
+
+**Augustine, On Repentance, Book 1, chapter 12.**[^v2-xxviii-m40]
+
+For what harms the body helps the spirit. Let the serpent therefore eat my earth, let him torment the flesh and bruise the body. Let the Lord say also concerning me: “I deliver him to you; only preserve his soul.” How great is Christ's power, that the guarding of a man is commanded even to the Devil himself, who always wishes to harm!
+
+**The same.**
+
+Let him always be evil, so that God may always be good, who turns his malice into grace for us. He wishes to harm, but cannot if Christ opposes him. He wounds the flesh, but guards the soul. He devours the earth, but preserves the spirit.
+
+<!-- source: PA205 -->
+
+**Augustine, on Psalm 61.**[^v2-xxviii-m41]
+
+The Devil has a certain power; yet generally he wishes to harm and cannot, because that power is under another power. For if the Devil could harm as much as he wished, none of the righteous would remain, nor would any of the faithful be upon earth. Through his own vessels he pushes as against a leaning wall, but he pushes only as much as he has received power. But the Lord will uphold the wall lest it fall, because he who gives power to the tempter himself supplies mercy to the tempted. For the Devil is permitted to tempt according to measure. “And he will give us to drink,” it says, “in tears according to measure.” Do not therefore fear that the tempter does anything except what is permitted. For you have a most merciful Saviour. He is permitted to tempt only so much as profits you, that you may be exercised, that you may be tested, that you may discover yourself, you who did not know yourself.
+
+**Augustine, on Psalm 90.**[^v2-xxviii-m42]
+
+As Job labored, he did not see the Devil but understood God's power. He knew that the Devil could do nothing against him unless it were permitted by him whose power is supreme. He gave all glory to God; he did not give power to the Devil. For even when the Devil took everything away, he said this: “The Lord gave, the Lord took away.” He did not say, “The Lord gave, the Devil took away,” because the Devil would have taken nothing away unless the Lord had permitted it. Rather, the Lord permitted it that the man might be tested and the Devil conquered.
+
+**Augustine, on Psalm 103.**[^v2-xxviii-m43]
+
+Let the Devil, he says, attribute nothing to himself. He has the will to harm, but would have no power unless he received it. As much power as he has received, so much do I suffer. Therefore I suffer not from him, but from him who gave the power. Let my tempter's pride be despised; let my Father's scourges be endured.
+
+**Augustine, Book 2, Question 1.**[^v2-xxviii-m44]
+
+For God uses even evil spirits as ministers, for the punishment of the evil or the testing of the good: in one manner for the former, in another for the latter. For although every malignant spirit consequently desires to harm with an evil will, nevertheless he receives the power to harm only from him under whom all things are ordered by fixed and just degrees of desert. For just as an evil will is not from God, so power is only from God.
+
+## Question VI. How is Satan called the prince of the world?
+
+**Answer.**
+
+**Augustine, on John, tract 79, concerning chapter 15.**[^v2-xxviii-m45]
+
+And whenever the name “world” is employed in an evil sense, it denotes only the lovers of this world. Concerning them it is written elsewhere: “Whoever wishes to be a friend of this age is constituted an enemy of God.” Far be it, therefore, that the Devil should be understood as prince of the world in such a way as though he exercised rule over the whole <!-- source: PA205-IA1 --> world—that is, heaven and earth and everything in them. Concerning a world of this kind it was said, when the discourse concerned Christ the Word: “And the world was made through him.” Therefore the whole world, from the highest heavens to the lowest earth, is subject to its Creator, not to the deserter; to its Redeemer, not its destroyer; to its Liberator, not its captor; to its Teacher, not its deceiver.
+
+But how the Devil is to be understood as prince of the world the Apostle Paul explained more clearly when, after saying, “Our wrestling is not against flesh and blood,” that is, against men, he added and said, “but against principalities and powers and rulers of the world of this darkness.” For by the following expression he explained what he had meant by “world,” when he added “of this darkness,” lest anyone should understand by the name “world” the entire creation, of which the deserting angels are in no way rulers. “Of this darkness,” he says, that is, of the lovers of this world.
+
+## Question VII. Do demons enter substantially into men's souls?
+
+**Answer.**
+
+**Augustine, On Ecclesiastical Dogmas, chapter 83.**[^v2-xxviii-m46]
+
+We do not believe that demons, through their possessing operation, enter substantially into the soul, but that they are joined to it by application and oppression. But to enter the mind is possible only for him who created it, who, subsisting incorporeally by nature, is capable of containing his own workmanship.
+
+## Question VIII. How must Satan be resisted?
+
+**Answer.**[^v2-xxviii-m47]
+
+Precaution is easier where the danger is manifest. And the mind is prepared beforehand for the contest when the adversary declares himself. The enemy must be feared and guarded against more when he creeps in secretly, when, deceiving under the appearance of peace, he glides in by hidden approaches; whence he also received the name of serpent. Such is always his cunning; such is his dark and lurking deceit for circumventing man.
+
+**Cyprian, On Zeal and Envy, sermon 2.**[^v2-xxviii-m48]
+
+Moreover, the Lord commanded us to be prudent and enjoined us to watch with cautious care, lest the adversary, always watching and always lying in wait, at some time creep into the breast, build conflagrations out of sparks, heap up the greatest things from small beginnings, and, while flattering the careless and unwary with a gentler breeze and softer breath, raise storms and whirlwinds and contrive the ruin of faith and the shipwreck of salvation and life.
+
+Therefore, dearest brothers, we must keep watch and labor with all our strength, so that with anxious and full vigilance we may resist the raging enemy who directs his darts at every part of the <!-- source: PA206 --> body in which we can be struck and wounded, according as the Apostle Peter also forewarns and teaches in his epistle, saying: “Be sober and watch, because your adversary the Devil goes about like a roaring lion, seeking to devour someone.” He goes round each of us and, like an enemy besieging closed walls, examines and tries whether there is any part of our members less firm and less faithful, by access to which he may penetrate within.
+
+He offers enticing forms and easy pleasures to the eyes, to destroy chastity through sight. He tempts the ears through melodious music, so that a sweeter sound, when heard, may dissolve and soften Christian vigor. He provokes the tongue to abuse. By provoking injuries he urges the hands toward the recklessness of slaughter. To make a man fraudulent, he sets before him unjust gains. To capture the soul by money, he heaps up destructive profits. He promises earthly honors to take away heavenly ones; he displays false things to steal true ones. And when he cannot deceive secretly, he threatens openly and manifestly, directing the terror of turbulent persecution toward the subjugation of God's servants: always restless and always hostile, deceitful in peace, violent in persecution. Therefore, dearest brothers, the mind must stand equipped and armed against all the Devil's deceptive snares or open threats, always as ready to resist as the enemy is always ready to attack. And because his weapons that creep in secretly are more frequent, the more their hidden and clandestine discharge escapes observation, the more gravely and frequently it rages to wound us.
+
+**Cyprian, To Fortunatus, On Exhortation to Martyrdom.**[^v2-xxviii-m49]
+
+The adversary with whom we wage battle is old, and the enemy ancient. Six thousand years are fully completed since the Devil began to attack man. Through long use itself he has now learned every kind of tempting, and the arts and snares of overthrowing. If he finds Christ's soldier unprepared, if inexperienced, if not careful and watchful with his whole heart, he circumvents the ignorant, beguiles the unwary and deceives the inexperienced. But if anyone, keeping the Lord's precepts and adhering bravely to Christ, stands against him, he must be conquered, because Christ, whom that man confesses, is unconquered.
+
+**Ambrose, On Repentance, Book 1, chapter 13.**[^v2-xxviii-m50]
+
+Great is the power, great the grace, which commands the Devil to destroy himself. For he destroys himself when he makes stronger out of weakness the man whom he strives to supplant by tempting; because, while he weakens the flesh, he strengthens his mind. For sickness of the flesh repels sin, but luxury of the flesh increases guilt. Therefore the Devil is mocked, so that by the very wound of his own bite he arms against himself the man whom he thought to weaken.
+
+**Augustine, on Psalm 90.**[^v2-xxviii-m51]
+
+For could anyone endure sufferings except a man? Could anyone die and be crucified and humbled except a man? Thus, therefore, you too, when you suffer the troubles of this age that the Devil has caused, whether openly through men or secretly as with Job: be strong, be enduring; you will dwell in the help of the Most <!-- source: PA206-IA1 --> High, as that psalm says. For if you withdraw from the help of the Most High, unable to help yourself, you will fall.
+
+**Augustine, on Psalm 103.**[^v2-xxviii-m52]
+
+For many say: “Why has the Devil received such great power, that he rules in this age and is so strong and can do so much?” How strong is he, and how much can he do? Unless permitted, he has no strength. Act in such a way that he is not permitted against you; or, if he is permitted to tempt, let him depart conquered and not take possession.
+
+**Augustine, Questions on the Old and New Testaments, Question 2.**[^v2-xxviii-m53]
+
+Hence also the Devil, if he were evil by nature, would not have a will, for he could not discriminate, but would thrust himself upon everyone in one and the same way, as though blind. But he acts with a certain judgment: for he spares those who do his will; from certain novices he conceals himself; before those wishing to flee to God's help he sets stumbling blocks and impediments; he lays snares for God's servants and is more hostile to those who are more ready in his service. Hence it is manifest that his will is at fault.
+
+Therefore the Apostle Peter says: “Be sober and watch, because your adversary the Devil goes about like a roaring lion, seeking whom he may devour.” He does not seek Gentiles, he does not seek Jews, he does not seek those of evil life and conduct; but he seeks the servants of God and of Christ, whom he knows to be his enemies because they condemn his faction and presumption.
+
+**Fulgentius, On Repentance, Epistle 7.**[^v2-xxviii-m54]
+
+The Devil holds very many in sins under the single hope of pardon, and compels those whom he vainly deceives into rejoicing in God's goodness not to fear God's justice. Such people say, according to the Apostle's rebuke: “Let us do evil that good may come”—whose condemnation is just. By these indications we clearly recognize that a man repents in vain if, while repentance is being practiced, pardon is despaired of; and that pardon is hoped for in vain without repentance for sins. And therefore no one ought to sin securely under hope of forgiveness, nor, considering the multitude of his sins, remain bound by the chain of despair.
+
+For Holy Scripture exhorts us now to cease sinning and not to despair that what we have done will be forgiven us. For it says: “Son, have you sinned? Add no more; but pray also concerning past things, that they may be forgiven you.” Holy Scripture has forewarned us of both and shown that we ought neither to remain in sin nor to doubt the forgiveness of any iniquity.
+
+## Question IX. Can men, by women's art and Satan's power, be converted and changed into beasts of burden and other apparitions?
+
+<!-- source: PA207 -->
+
+**Answer.**
+
+**Augustine, On Spirit and Soul, chapter 26.**[^v2-xxviii-m55]
+
+Human opinion says that by a certain art of women and the power of demons men can be converted into wolves and beasts of burden, carry whatever is necessary and, after performing the work, return again to themselves; nor is a beast's mind formed in them, but a rational and human mind is preserved. This is to be understood in this way: demons do not create natures, but can do something of such a kind that things appear to be what they are not. For neither the mind, nor even the body, can truly be converted by any art or power into bestial limbs or features. But man's imaginative representation, which even in thinking or dreaming is varied through innumerable kinds of things, and which, although not a body, takes on forms resembling bodies with marvelous swiftness, can, when the man's bodily senses have been lulled and oppressed, be brought in a bodily form before others' perception. Yet the man's body itself lies somewhere, living indeed, but with its senses blocked much more heavily and strongly than in sleep. That imaginative representation, however, formed as though in the image of some animal, appears to the senses of others; and the man seems to himself to be such as he might seem to himself in dreams, and to carry burdens. If these burdens are true bodies, they are carried by demons so that men may be deluded, seeing partly the true bodies of the burdens, partly the false bodies of the beasts of burden.
+
+**Cyril, on John, Book 7, chapter 2.**[^v2-xxviii-m56]
+
+For although malignant spirits very often deceive the eyes of those watching by their illusions, presenting before them the appearance of a thing that is nevertheless not present, or suddenly, within a time scarcely discernible to us, bring certain things from elsewhere, imperceptibly removing those that were present, as though the former were seen to be produced from the latter or the latter converted into the former.
+
+**Augustine, The City of God, Book 19, chapter 18.**[^v2-xxviii-m57]
+
+For we too, when we were in Italy, heard such things concerning a certain region of those parts, where they said that women who kept inns, imbued with these evil arts, were accustomed to give something in cheese to whatever travelers they wished or could, whereby they were immediately changed into beasts of burden, carried whatever was necessary and, after performing the work, returned again to themselves.
+
+**The same.**
+
+A certain man named Praestantius reported that it happened to his father that he took that poison through cheese in his own house and lay in his bed as though asleep, yet could in no way be awakened. But after some days, as though waking up, he said and related as if they were dreams the things he had suffered—namely, that he had been made a horse.
+
+**The same.**
+
+Another also reported that at night in his own house, before he went to rest, he had seen a certain philosopher very well known to him coming to him, who explained to him certain Platonic matters that, when previously asked, he had wished to explain [so printed]. And when he inquired of that same philosopher why he had done in his house what he had refused to the petitioner in his own house, he said: “I did not do it, but dreamed that I did.”
+
+<!-- source: PA207-IA1 -->
+
+**The same.**
+
+Nevertheless it must be most firmly believed that Almighty God can do everything he wills, whether in judging or bestowing; and that demons do nothing according to the power of their nature—for it too is an angelic creature, although malignant through its own fault—except what he permits, whose judgments are often hidden, but none unjust.
+
+Nor indeed do demons create natures, if they do anything of the kind concerning which this question is raised. Rather, they change in outward appearance those things that have been created by the true God, so that they seem to be what they are not.
+
+
+<!-- source: PA207-IA1 -->
+
+# XXIX. Hell; Purgatory
+
+*The printed chapter numeral is XXVII.*[^v2-xxix-number]
+
+**I.** That the inventions concerning purgatory are vain, since it has no existence in the nature of things.
+
+**II.** That souls after the dissolution of the body do not wander about, but are detained in a certain place until the day of judgment.
+
+**III.** How great the torment will be; how great the sufferings will be in hell.
+
+## Hell; Purgatory
+
+**Proverbs 29.** Hell and destruction are never filled.[^v2-xxix-scripture]
+
+**Proverbs 30.** Three things are insatiable, and a fourth never says, “It is enough”: hell, the mouth of the womb, and the earth that is not satisfied with water; but fire never says, “It is enough.”
+
+**Ecclesiasticus 14.** Before your death work righteousness, because among the dead there is no finding of food.
+
+**Isaiah 38.** But you rescued my soul, that it should not perish; you cast all my sins behind your back, because hell will not confess to you, nor will death praise you; those who descend into the pit will not await your truth.
+
+**Hosea 13.** I will be your death, O death; I will be your bite, O hell.
+
+**Luke 16.** But the rich man died also and was buried in hell.
+
+**Matthew 5.** Amen, I say to you, you will not come out from there until you pay the last farthing.
+
+**Matthew 8.** But the sons of the kingdom will be cast into outer darkness; there will be weeping and gnashing of teeth.
+
+**Matthew 13.** The angels will go forth and separate the evil from the midst of the righteous, and cast them into the furnace of fire; there will be weeping and gnashing of teeth.
+
+**Matthew 22.** Cast him into outer darkness; there will be weeping and gnashing of teeth.
+
+**Matthew 24.** And he will assign his portion with the hypocrites; there will be weeping and gnashing of teeth.
+
+**Matthew 25.** Cast the unprofitable servant into outer darkness; there will be weeping and gnashing of teeth.
+
+<!-- source: PA208 -->
+
+## Question I. That the inventions concerning purgatory are vain, since it has no existence in the nature of things.
+
+**Answer.**
+
+**Hilary, on Psalm 50.**[^v2-xxix-m01]
+
+“When his anger has blazed up shortly.” This anger, through which they perish from the just way, does not delay, lest anyone meanwhile flatter himself with the profit of punishment's postponement amid the delays of judgment. For the anger blazes up shortly. Hell receives us immediately, and, departing from the body, if we have lived thus, we perish at once from the right way. The rich man and poor man of the Gospel are our witnesses: one the angels placed in the seats of the blessed and in Abraham's bosom, while the other the region of punishment received immediately. So immediately did punishment receive the dead man that his brothers still remained above. There is no postponement or delay there. For the day of judgment is the eternal restoration either of blessedness or of punishment. But meanwhile the time of death holds each according to its laws, while either Abraham or punishment reserves each for judgment.
+
+**The same, on Psalm 51.**[^v2-xxix-m02]
+
+For confession of sins exists only in the time of this age, while each is left to his own will and through the freedom of life has the choice of confession. For when we depart from life, we depart at the same time from the right of willing. Then the law already established according to the desert of the preceding will, either of rest or of punishment, receives the will of those departing from the body.
+
+**Cyprian, Against Demetrianus, tract 1.**[^v2-xxix-m03]
+
+Ever-burning gehenna and voracious punishment with living flames will burn those condemned to them, nor will there be any means by which the torments can ever have either rest or an end. Souls with their bodies will be preserved in infinite tortures for pain. There we shall always behold him who beheld us here for a time; and in the persecutions committed, the brief enjoyment of cruel eyes will be recompensed by perpetual sight, according to the faith of Holy Scripture, which says: “Their worm will not die, and their fire will not be extinguished, and they will be for a sight to all flesh.”
+
+**The same.**[^v2-xxix-m04]
+
+Then repentance will be without fruit, and there will be the pain of punishment, vain lamentation and ineffectual entreaty. Too late do they believe in eternal punishment who were unwilling to believe in eternal life.
+
+**The same.**[^v2-xxix-m05]
+
+When departure from here has taken place, there is no longer any place for repentance, no effect of satisfaction. Here life is either lost or retained; here provision is made for eternal salvation by the worship of God and the fruit of faith. Let no one be held back either by sins or by years from coming to attain salvation. For one still remaining in this world no repentance is too late. <!-- source: PA208-IA1 --> Access to pardon stands open; for those seeking and understanding the truth, approach is easy.
+
+**Epiphanius, Against Heresies, Book 2, tome 1, heresy 59.**[^v2-xxix-m06]
+
+This is the shelter of the rock, the shelter of hope and of the truth of faith, and the things adjoining the wall: that is, before the gate is closed, before the king stationed within the walls no longer admits anyone after departure from here and death, when things are no longer adjoining the wall, but the gates have been shut and it is no longer possible to make correction. For in the coming age after man's death there is no provision of fasting, no summons to repentance, no display of almsgiving; indeed neither are there criminal works, nor war, nor adultery, nor wantonness; indeed neither righteousness nor repentance.
+
+**Chrysostom, on Genesis, chapter 1, homily 5.**[^v2-xxix-m07]
+
+For neither will he who has not washed away his sins in the present life find any consolation afterward. For it says: “In hell who will confess to you?” And rightly so: for this is the time of contests, wrestlings and struggles; that is the time of crowns, recompenses and rewards.
+
+**Chrysostom, On Repentance, Conti., etc., homily 22.**[^v2-xxix-m08]
+
+Thus be well disposed toward your adversary while you are on the way with him in this life. For when the way has been completed, there is no longer time for repentance for you. Take heed lest the adversary deliver you to the judge, and the judge to the avenging powers, and you be cast into prison, into outer darkness, until you pay the last farthing, to be judged not only concerning your actions but also concerning your thoughts.
+
+**Augustine, Against Pelagius, Book 5.**[^v2-xxix-m09]
+
+For the faith of Catholics believes by divine authority that the first place is the kingdom of heaven, from which, as I have said, one not baptized is excluded; the second is gehenna, where every apostate or one alien to Christ's faith will experience eternal punishments. A third we are entirely ignorant of; indeed we do not even find in Holy Scripture that it exists.
+
+Invent, Pelagian, from the workshop of your doctrine, a place where infants alien to Christ's grace may possess a life of rest and glory. There are the right hand and the left of the just Judge seated, the kingdom and gehenna, life and death, the righteous and the unrighteous. Therefore the righteous are stationed on the right, the workers of iniquity on the left. In the kingdom is the rest of the baptized; in gehenna the punishment of unbelievers; life for the joy of glory, death for weeping and gnashing of teeth; the righteous in the Father's kingdom with Christ, the unrighteous in eternal fire prepared for the Devil and his angels.
+
+**Ambrose, On the Good of Death, chapter 2.**[^v2-xxix-m10]
+
+For he who has not received forgiveness of sins here will not be there. But he will not be there because he will not have been able to arrive at eternal life, since eternal life is forgiveness of sins.
+
+<!-- source: PA209 -->
+
+**Augustine, Book 21, chapter 16, On the Trinity.**[^v2-xxix-m11]
+
+But let them suppose that there will be no purgatorial punishments except before that last dreadful judgment. Yet it must by no means be denied that even eternal fire itself, according to differing deserts, evil though those deserts are, will be lighter for some and heavier for others.
+
+**Justin, Question 60, To the Orthodox.**[^v2-xxix-unheaded]
+
+But this account of Lazarus and the rich man is a clear narrative and evident discourse by which we are taught that after the soul's departure from the body men cannot obtain any benefit through any provision or effort.
+
+**Ignatius the Martyr, Epistle 6.**
+
+But reason altogether demands that you pass whatever time remains to us in a more amended and corrected manner, while in this span of life opportunity for repentance is given. For it is truly said that after death there is no place for confession.
+
+**Augustine, On the Creed, Book 2, chapter 8.**
+
+Let each hasten while he lives, that he may live; let him run, that he may be redeemed by his precious blood, lest, when he has not been found in the number of the redeemed, he remain in the number of the lost. Here, while we live, a better place is chosen. Here is the time of faith. But in hell, says the prophet, who will confess to you? He who wishes to live always and not fear death, let him fear life, that death may be overcome by life. He who does not wish to fear that Judge when he judges, let him now employ him as his defender.
+
+**Augustine, Questions on the Testaments, 102.**
+
+For everything that has not been granted here in life cannot be granted in the future either. For here, as the Lord said, sins are either bound or loosed. But in the future there will be nothing else except reward or condemnation. For everyone who is rejected here in life cannot be chosen or judged worthy in the future.
+
+## Question II. That souls after the dissolution of the body do not wander about, but are detained in a certain place until the day of judgment.
+
+**Answer.**
+
+**Chrysostom, on Matthew, chapter 8, homily 29.**[^v2-xxix-m12]
+
+For the soul, separated from the body, cannot wander in these regions. For the souls of the righteous are in God's hand. And if those of the righteous, those of infants similarly, for they have not sinned. But those of sinners after this departure are at once led away, as is made plain in Lazarus and the rich man. Elsewhere also the Lord says: “Today they will demand your soul from you.” Therefore the soul, when it has departed from the body, cannot wander here among us; nor is this without reason. For if those who travel upon the earth, accustomed to and familiar with it and clothed in a body, when they come into unknown regions do not know where they will go unless they have a guide, how much more will the soul, when it has left the body and enters upon a life and way entirely new to it, be ignorant where it will go unless it obtains a guide?
+
+<!-- source: PA209-IA1 -->
+
+It can be proved from many places of Scripture that the souls of righteous men do not wander here after death. For Stephen also says: “Receive my spirit.” And Paul desired to depart and be with Christ. Concerning the patriarch also Scripture said: “And he was gathered to his fathers, having been nourished to a good old age.”
+
+But that the souls of sinners cannot remain here either, hear the rich man, who anxiously seeks this very thing but obtains nothing. For if men's souls could live here, he himself would have come, as he desired, and would have informed his own people concerning the torments of hell. From this passage of Scripture this also is clearly apparent: after departure from the body souls are led to a certain fixed place, whence they cannot return of their own accord, but there await that terrible day of judgment.
+
+## Question III. How great will the torment be, and how great the sufferings in hell?
+
+**Answer.**
+
+**Chrysostom, on Matthew, chapter 12, homily 44.**[^v2-xxix-m13]
+
+And hear what the prophets foretold concerning that day: “The day of the Lord is incurable, full of fury and anger.” For there will be no one to stand by, no one who can help; you will never be able to behold Christ's pleasant and peaceful face. But just as those condemned to the mines are delivered to harsh men in such a way that afterward they see none of their friends, but only those in charge, something similar will happen then—indeed something harsher and more savage. For here indeed we can sometimes approach rulers and plead for the condemned; but there it is no longer permitted, and they will persevere in such great pain and trouble as it is not possible for man even to tell. For if we cannot describe in speech the most bitter pains that this fire and this flame inflict, what shall we say of that one? Especially since here a man placed in fire expires in a moment of time, whereas there he is indeed burned and set aflame, but what is burned is by no means consumed.
+
+**Augustine, On the Threefold Condition, chapter 1.**[^v2-xxix-m14]
+
+But no one can tell or conceive the evils of hell as they are. For they are far worse than they are conceived to be. Therefore God's kingdom is full of light and peace and charity and wisdom and glory and honor and sweetness and melody and joy and perpetual blessedness and every ineffable good, which can neither be spoken nor conceived. But the lake of hell is full of darkness, discord, hatred, folly, misery, foulness, bitterness, offense, pain, burning, thirst, hunger, inextinguishable fire, sorrow, perpetual vengeance and every ineffable evil, which can neither be spoken nor conceived.
+
+<!-- source: PA210 -->
+
+**The same.**[^v2-xxix-m15]
+
+The citizens of heaven are righteous men and angels, whose king is Almighty God. But, on the contrary, the citizens of hell are ungodly men and demons, whose prince is the Devil. The sight of holy men and angels, and above all of God himself, satisfies the righteous. The sight of condemned men and demons, and above all of the Devil himself, torments the ungodly and sinners. Nothing is desired in God's kingdom that is not found. But in hell nothing is found that is desired. In God's kingdom nothing is found except what pleases and delights and satisfies. But, on the contrary, in the lake of perpetual misery nothing is seen and nothing felt except what displeases, except what offends, except what torments. In the eternal kingdom there will be life without death, truth without error, happiness without disturbance. Every good abounds in God's kingdom, and no evil. Every evil abounds in the Devil's prison, and no good. No unworthy person is received into God's kingdom; but no worthy person, no righteous person, into hell.
+
+**The same, chapter 2.**[^v2-xxix-m16]
+
+There are two principal torments in hell: intolerable cold and the heat of inextinguishable fire. Hence it is read in the Gospel: “There will be weeping and gnashing of teeth.” For weeping and the melting of the eyes arise from heat, but gnashing of teeth arises from cold. Hence also blessed Job says: “From the waters of snow they will pass to excessive heat.” Upon these two depend innumerable kinds of punishments, namely intolerable thirst, the punishment of hunger, the punishment of stench, the punishment of horror, the punishment of fear, the punishment of anguish, the punishment of darkness, the torturer's severity, the presence of demons, the ferocity of beasts, the cruelty of attendants, tearing by immortal worms, the worm of conscience, fiery tears, sighs of misery, pain without remedy, bonds without release, eternal death, punishment without end, the absence of Christ with respect to the vision of him; this absence alone surpasses all the things aforesaid and is more intolerable than all punishments.
+
+**Augustine, The City of God, Book 19, chapter 28.**[^v2-xxix-m17]
+
+Therefore that second death will be harder than the first, because it cannot be ended by death. But here, when that conflict occurs, either pain conquers and death takes away sensation, or nature conquers and health removes pain. But there pain remains to afflict, and nature endures to feel, because neither fails for this very reason: that punishment may not fail.
+
+**THE END.**
+
+
+<!-- source: PA211 -->
+
+# Index of the Loci or Titles of the Second Volume, and of Their Questions
+
+*The folio references in this original index refer to the Latin edition, not to the pages of the English translation.*[^v2-index-loci]
+
+## Locus I. On Good Works — folio 1
+
+**1.** Whether a man by his own powers can work well and merit anything as a debt.
+
+**2.** That no one ought to exalt himself in his own works or glory in any of them, because he who is proud of his own merits makes himself abominable before God and men.
+
+**3.** That good works do not precede faith and the justified person, but follow them, as fruit follows a good tree, heat and smoke a kindled fire, brightness and heat the risen sun.
+
+**4.** That no work done outside faith pleases God, however excellent in outward appearance.
+
+**5.** That good works do not justify.
+
+**6.** That God works in us that we may act, and therefore nothing is to be ascribed to us, but everything to him, who for this reason also crowns not our works but his own gifts.
+
+**7.** How good works ought to be done by the justified, so that they may be truly good and please God.
+
+## Locus II. On Invocation — folio 18
+
+**1.** What prayer is.
+
+**2.** What prayer ought to be like.
+
+**3.** How many forms of prayer there are.
+
+**4.** How one ought to pray, and with what attention of heart.
+
+**5.** How often one ought to pray.
+
+**6.** In what place one ought to pray.
+
+**7.** What things ought to be prayed for and sought from God.
+
+**8.** How great the force, efficacy and power of prayer are.
+
+**9.** What prayers are rejected by God.
+
+**10.** Why God sometimes hears those who pray more slowly.
+
+**11.** With what ceremonies prayer ought to be made.
+
+**12.** How prayer requires perseverance.
+
+**13.** That the Lord wills prayers to be public and common.
+
+**14.** That disdain and interruption of prayer are a sign of the soul's death.
+
+**15.** That the same and equal honor is to be rendered in invocation to the Father and the incarnate Son.
+
+**16.** That God's ears are always open to the prayers of the saints who invoke the Father in the Son's name.
+
+**17.** That one ought to pray in the words prescribed by the Son, which the Father most willingly receives.
+
+## Locus III. On Hope and Confidence in God; Perseverance in Faith; Constancy, etc. — folio 34
+
+**1.** That the covenant between Christ and his own is to be willing to suffer; and that he who fears to suffer cannot belong to him who suffered.
+
+**2.** That salvation is promised to those who persevere, not to those who begin; therefore the cross must be endured with great constancy and perseverance.
+
+**3.** The braver the saints are under the cross, the weaker Satan is; and conversely.
+
+**4.** Under persecution the serpent is to be imitated: it exposes its whole body and wraps up and covers only its head.
+
+**5.** Why God wills all the elect to be subjected to affliction and the cross.
+
+## Locus IIII. On Thanksgiving, Praise of the Divine Name, Gratitude toward God — folio 36
+
+**1.** That nothing is more acceptable to God than the sacrifice of praise, which alone he requires and demands from us for all his benefits.
+
+**2.** That no gratitude of human hearts can attain to the greatness of God's benefits.
+
+**3.** That thanks ought to be given to God no less in adversity than in prosperity.
+
+**4.** That God ought to be glorified in the morning, evening and throughout life; even the tiniest animals and little birds exhort and admonish us to this by their examples to praise him.
+
+## Locus V. On Idolatry, Magic, Astrology — folio 39
+
+**1.** Whence idolatry derives its origin.
+
+**2.** That nothing is so contrary to the Christian religion as astrology and the imaginings of the astrologers.
+
+**3.** That idols ought to be shunned and abolished, and God alone worshipped.
+
+**4.** Why the Romans, although they received the gods of all nations, refused to receive Christ.
+
+**5.** Why the oracles fell silent when Christ was born.
+
+**6.** What the vanity of the nations' augury is.
+
+<!-- source: PA211-IA1 -->
+
+## Locus VI. On the Invocation of Saints — folio 44
+
+**1.** What the state of departed saints is; and whether they know what is done here in life.
+
+**2.** Whether departed saints pray for the Church.
+
+**3.** Whether the saints ought to be invoked and worshipped.
+
+**4.** What the veneration of saints ought to be like.
+
+**5.** Whether Mary, the Lord's mother, died or not, and was assumed into heaven.
+
+Whether Mary ought to be invoked.
+
+## Locus VII. Heresies — folio 48
+
+**1.** What heresies are. Whence they are named. The difference between a heretic and a schismatic. The difference between a heretic and one who believes a heretic.
+
+**2.** Whether heresies benefit more than they harm the elect and true members of the Church.
+
+**3.** How heretics ought to be treated. How and to what extent they ought to be resisted. Whether one ought to dispute with heretics.
+
+**4.** The character of heretics.
+
+**5.** Whence heresies arise. The origin of heresies.
+
+**6.** That heresies prevail only among those who are not strong in faith. That those established in faith remain immovable.
+
+**7.** That one ought not to have familiarity or dealings with heretics.
+
+**8.** Rules for judging, recognizing and shunning heresies.
+
+**9.** That those infected by the poison of heretics are recalled with difficulty.
+
+## Locus VIII. Ceremonies; Traditions — folio 56
+
+**1.** What ceremonies were instituted by Christ. What were handed down by the apostles. What the traditions and rites of the primitive and ancient Church were.
+
+**2.** What ceremonies ought to be observed and received without any contradiction. What ought to be abolished and cut away.
+
+**3.** That every institution, rite and ceremony established against God's divine disposition and Word is impious, and no custom or ceremony ought to be preferred to God's Word.
+
+**4.** Rules concerning the free observance of certain ceremonies.
+
+## Locus IX. Civil Government — folio 63
+
+**1.** What things ought necessarily to be present in rulers.
+
+**2.** That through civil government God restrains Satan's fury and preserves the world, lest it fall into ruin through the Devil's malice.
+
+**3.** To what extent the civil magistrate ought to be obeyed.
+
+**4.** How and why the magistrate ought to be honored.
+
+**5.** What the duties of the civil magistrate are.
+
+**6.** That the civil magistrate is within the Church, not above it.
+
+That in causes of faith the political order ought to subject itself to the priests.
+
+That the inferior magistrate ought to yield to the superior.
+
+## Locus X. Chastity; Virginity — folio 67
+
+**1.** Whence virginity took its beginning. What virginity is. Whether it can be obtained by entreaty. And what rewards it has.
+
+**2.** That virginity detracts nothing from marriage, and that there is chastity in marriage also.
+
+**3.** That it is better to marry than to burn.
+
+## Locus XI. Marriage — folio 69
+
+**1.** What marriage would have been like in Paradise. What it is now, with nature corrupted.
+
+**2.** That marriage was instituted by God, confirmed by Christ, approved by the Old and New Testaments, and honored by the Church; therefore it is good and praiseworthy, and by no means to be condemned.
+
+**3.** That lust is evil even in marriage. That evil lust detracts nothing from good marriage. What the use of marriage ought to be like, so that it may be without fault.
+
+**4.** That marriage ought to be contracted with the parents' consent.
+
+**5.** Whether the bond of marriage remains if offspring does not follow.
+
+**6.** Why children who are not holy are born of baptized and holy parents.
+
+**7.** Whether marriage can be contracted between persons advanced in age.
+
+**8.** Whether second and third marriages are permitted and lawful.
+
+**9.** Whether the marriage of priests is lawful and allowed by Scripture and the Church.
+
+**10.** With what diligence spouses ought to preserve the bond of peace and shun adultery.
+
+## Locus XII. Mortification of the Flesh — folio 77
+
+<!-- source: PA212 -->
+
+**1.** How horrible an infirmity of the flesh remains in the regenerate saints. How fiercely the law of the members fights against the law of the mind in the saints throughout life.
+
+**2.** How the flesh ought to be mortified by the pious, so that it may neither reign nor command, but be subject and obedient to the spirit.
+
+**3.** That Satan, even unwillingly, aids the mortification of the flesh when he weakens the flesh. For what harms the flesh aids the spirit.
+
+## Locus XIII. Fasting — folio 80
+
+**1.** What fasting is. What true, great and general fasting is.
+
+**2.** How fasting ought to be practiced, lest it harm soul and body.
+
+**3.** What the efficacy of fasting is.
+
+**4.** That immoderate fasts ought to be avoided.
+
+**5.** What fasts are useless and pernicious.
+
+## Locus XIIII. Adultery; Fornication; Luxury; Lust — folio 84
+
+**1.** The origin, occasion and tinder of fornication, lust and adultery.
+
+**2.** That fornication, luxury and lust are more pernicious in the regenerate after faith has been received.
+
+**3.** How lust and fornication ought to be resisted.
+
+**4.** That lust is evil even in married people, but nevertheless venial and detracting nothing from good marriage; most evil and damnable in adultery.
+
+## Locus XV. Gluttony; Drunkenness — folio 87
+
+**1.** Why wine was created by God and given to men.
+
+**2.** A description and portrayal of the insanity, madness and contests of drunkards.
+
+**3.** That drunkenness ought to be shunned by the pious as a pestilence, and its first beginnings cut away immediately.
+
+**4.** What and how great the evils and disadvantages of drunkenness and gluttony are.
+
+## Locus XVI. Charity; Gentleness; Patience; Clemency — folio 92
+
+**1.** What charity is. What it means to love one's neighbor. Who one's neighbor is. What true or feigned charity is. That charity and patience are from God.
+
+**2.** Whether perfect charity belongs to this life.
+
+**3.** What is proper to charity and patience.
+
+**4.** That the highest virtue of Christians is to love, especially their enemies. That Christ's disciples are recognized by the sign of charity.
+
+**5.** That God has patience with debtors.
+
+**6.** How great the force and efficacy of repentance are: it even casts injuries back upon those who inflict them.[^v2-index-repentance]
+
+**7.** That it is more excellent to be conquered than to conquer. It is greater to overcome enemies by patience than by the sword. That nothing more grievous than patience can befall evildoers.
+
+**8.** What degree and order ought to be observed in love.
+
+**9.** How each ought to bear the other's burdens according to the Lord's commandment.
+
+**10.** That the impatient, and those who do not forgive injuries but avenge them under any appearance of right, will be inexcusable on the day of judgment.
+
+## Locus XVII. Fraternal Correction — folio 98
+
+**1.** What pastors and other pious people who wish to reprove and correct others ought to observe in correcting, so that they may gain and build up those whom they reprove, and not destroy them.
+
+**2.** That one ought not to judge the hidden things of another's heart.
+
+**3.** That one who is about to judge others should first judge and examine himself: whether he is going to reprove his brother out of love, rather than bitterness of spirit and desire for vengeance.
+
+**4.** That correcting and instructing others fraternally is a great evidence of faith and a sign of a Christian heart.
+
+**5.** That one ought not to cease correcting a brother until he is recalled, even if he resists.
+
+**6.** Whether a diseased sheep ought to be separated. Whether dogs ought to be tolerated in the Church.
+
+## Locus XVIII. Lawsuits; Contentions; Hatred; Anger; Envy — folio 102
+
+**1.** That an injured person who defends himself falls into the same sin as the one who injured him. That he who takes vengeance for himself offends God.
+
+**2.** That those who think they inflict an injury suffer it.
+
+**3.** How anger ought to be restrained.
+
+**4.** How great a sin and diabolical evil envy is. And what characteristics it has.
+
+**5.** That the cause of every contention is “Mine” and “Yours.” How lawsuits ought to be shunned by the pious.
+
+**6.** What anger and vengeance are lawful.
+
+<!-- source: PA212-IA1 -->
+
+**7.** How the angry ought to be avoided. How the angry are conquered by silence and yielding.
+
+## Locus XIX. Almsgiving — folio 107
+
+**1.** What the care of the poor and the manner of distributing alms were in the primitive Church.
+
+**2.** Whether regard ought to be had to the persons of the poor in doing good.
+
+**3.** That God regards not the quantity of the alms but the will of the giver.
+
+**4.** How and to what extent good ought to be done to the needy. And how the poor ought to be received.
+
+**5.** That it is a great alms to offer oneself to God. That it is a great alms to forgive one's neighbor's offenses.
+
+**6.** Whether alms from plunder and unjustly acquired goods ought to be called alms.
+
+## Locus XX. Riches; Avarice — folio 114
+
+**1.** Who is called rich, avaricious and a usurer, etc.
+
+**2.** Who is truly rich. What true riches are.
+
+**3.** What usury is lawful, allowed, pious and Christian.
+
+**4.** What use of riches brings condemnation; and what use is pious, good and salutary, etc.
+
+**5.** How fleeting and slippery the nature of riches is, etc.
+
+**6.** How riches, when dispersed, help and grow, and, when retained, vanish.
+
+**7.** Whether anyone is exempt from the obligation of distribution for the sake of children. Whether riches ought to be gathered and preserved for the sake of children.
+
+**8.** Whether riches can be obtained without fraud and deceit, etc.
+
+**9.** How the entry of the rich into the kingdom of heaven is possible and impossible, etc.
+
+**10.** Whether money should be accepted as a loan at usury.
+
+**11.** In what things usury is said to occur.
+
+**12.** How insatiable the rich, the avaricious and usurers are.
+
+**13.** What the evils, disadvantages and torments of avarice and usury are, etc.
+
+**14.** How execrable usury, avarice and riches are, etc.
+
+**15.** That pleasure is always the companion of riches.
+
+**16.** Whether a Christian man may possess property of his own.
+
+**17.** The difference between the alms of the poor and of the rich.
+
+## Locus XXI. Lying; Calumny; Detraction — folio 136
+
+**1.** What lying, calumny, perjury and detraction are. How many kinds of lying and detraction there are.
+
+**2.** Whether it is sometimes lawful to lie for some cause. And whether every lie is a sin.
+
+**3.** That liars, detractors and calumniators harm themselves more than others.
+
+**4.** That lies and calumnies rebound upon the calumniators through the patience of the pious. And how detractions ought to be despised and conquered by silence.
+
+**5.** That one ought not to judge the hidden things of another's heart.
+
+**6.** How detestable lies and detractions are before God and men. With how many and what evils detractors burden themselves.
+
+**7.** With what diligence the pious ought to beware of and shun lies, calumnies and detractions.
+
+## Locus XXII. Pride — folio 141
+
+**1.** That pride is from the Devil, the cause of evils, the mother of sins.
+
+**2.** With what diligence Christians ought to shun pride and beware of it: they have no place left for pride, since they know that they have all things from God, and that through pride even God's best gifts are defiled.
+
+**3.** That God confounds the proud by punishments and plagues, employing the tiniest animals, and giving victory to the despised over the proud.
+
+**4.** What the distinction between pride and the other sins is.
+
+## Locus XXIII. Temptation; Persecution; the Cross and Affliction of Saints; Patience — folio 146
+
+**1.** That God tempts his own in one way, Satan in another.
+
+**2.** Why God permits the elect to be afflicted by Satan and evil men. How great the good things are that the cross works in the pious. How salutary the end and effect of temptation are.
+
+**3.** That God, in his immense goodness, permits Satan nothing against his elect except what he knows will profit the saints.
+
+**4.** How the saints ought to prepare themselves for temptations and for enduring evils. How they ought to conduct themselves in adversity and prosperity.
+
+**5.** That God's saints ought to fear prosperity more than adversity. That the cross and affliction are more salutary for the pious than peace and tranquillity.
+
+<!-- source: PT1 -->
+
+That evils and adversities are more to be desired than prosperity.
+
+**6.** Why it is well with the ungodly in this life, and ill with the good.
+
+**7.** That the wind carries off chaff, not wheat. That gold is purified in fire, not consumed.
+
+**8.** That he who refuses to bear the cross is alien to faith and Christ. With what bravery and constancy evils ought to be borne.
+
+**9.** That great evils ought to be undertaken with greater bravery. For the more laborious the contests, the more glorious the victories.
+
+**10.** Why God sometimes keeps the saints longer under the cross and permits them to be afflicted. When God delays help in temptation, one ought not to depart from God: for he does not forsake his own in the end, but turns mourning into joy.
+
+**11.** Whether one ought to flee in persecution, or rather stand fast and ask God for help to endure it.
+
+**12.** That the patience and fortitude of the pious are from God alone. That Satan is eluded by patience. That all evils are conquered by patience.
+
+**13.** That the cross always follows confession of faith. That entrance into the kingdom of heaven is open only through bitternesses. That none of the saints has been crowned without a contest.
+
+**14.** That under the cross God is nearest to us and fights for us.
+
+**15.** That under the cross the prudence of the serpent ought to be imitated.
+
+**16.** That one ought not to rush voluntarily into evils and tribulations.
+
+**17.** Why God sometimes delays punishment in the saints and does not punish sinners immediately.
+
+**18.** What tribulation and temptation among all afflictions is greatest, harmful and damnable.
+
+**19.** That in temptation one ought to run to God alone, and seek help from nowhere else.
+
+**20.** That the judgments of the ungodly are kept and accumulated when they are not punished in this life.
+
+**21.** That God forgives sin to the saints, but not always the punishment of sin, in this life.
+
+**22.** Why the saints are sometimes afflicted with the ungodly in common evils, and what difference there is in the cross they bear.
+
+## Locus XXIIII. Death — folio 167
+
+**1.** What death is.
+
+**2.** How many kinds of death there are.
+
+**3.** Whence death comes.
+
+**4.** Whether it is better and easier to die than to live. Whether death is good or evil. That the whole life of man is death.
+
+**5.** That the day of death has been appointed uncertain by God. And why the saints nevertheless desired the day of death to be delayed.
+
+**6.** Whether dead saints ought to be mourned. How and to what extent.
+
+**7.** That the bodies of saints ought to be buried honorably.
+
+## Locus XXV. Resurrection of the Dead — folio 174
+
+**1.** What the resurrection will be like; with what brightness. Whether with distinction of sex. At what age and stature of bodies. Whether with bodily defect or mutilation of members.
+
+**2.** That the resurrection is easy and within God's power. That resurrection is by no means impossible for God. That the certainty of the resurrection is established by many and various testimonies.
+
+**3.** What the future glorification of bodies will be like. What their state, what their agility, how great their glorification.
+
+**4.** What ought to be thought concerning the souls of the departed. In what place they are kept until the hour of resurrection.
+
+**5.** The meaning or allegory of the three dead persons raised by Christ.
+
+## Locus XXVI. The Last Judgment — folio 187
+
+**1.** How Christ will come to judgment. How gentle and delightful to the pious. How dreadful and terrible to the ungodly.
+
+**2.** How great the wrath will be on the day of judgment. How great the trembling of the ungodly, the joy of the pious. How great the torment of the evil in eternal fire.
+
+**3.** That throughout life the wrath of the future judgment ought to be placed before one's eyes, and that the last day itself ought always to be thought of as already at hand.
+
+**4.** Why God willed the hour of the last day to be hidden.
+
+**5.** That there will be no injustice in that last judgment, but everyone will receive punishments worthy of their deeds. Whether the times of judgment ought to be calculated too curiously. How long the day of judgment is to be deferred.
+
+**6.** That on the day of judgment an account of the whole life ought to be given and rendered by each and all; and indeed in a moment and point of time.
+
+**7.** The Sibyls' predictions concerning Christ's coming to judgment.
+
+**8.** What the change of heaven and earth will be like.
+
+**9.** How human bodies can endure eternal fire without dying again or being dissolved.
+
+## Locus XXVII. Eternal Life, and in It the Crowning of God's Gifts in the Saints — folio 195
+
+**1.** That the recompense and crowning of the saints' labors are deferred to the future life, so that all the saints may share in glory together.
+
+**2.** That the future life will be equal for all the saints, but nevertheless the crowning of merits will be unequal.
+
+**3.** How great the future glory, gladness and joy will be in eternal life.
+
+**4.** That God will crown his own gifts in the saints from grace, not repay a reward as if owed to merits.
+
+**5.** With what longing the future life ought to be awaited and sought by the pious.
+
+<!-- source: PT2 -->
+
+## Locus XXVIII. The Devil — folio 199
+
+**1.** What the angels of perdition were before their fall. What they are now, and why he is called Satan and the Devil, and by other names.
+
+**2.** Why the Devil's sin is irreparable.
+
+**3.** What Satan's frauds and illusions are; what and how great his malice and envy are.
+
+**4.** How demons are said to know and announce future things. Whether they know the thoughts and secrets of the human heart.
+
+**5.** That the Devil has no power against God's saints except what is permitted.
+
+**6.** How Satan is called the prince of the world.
+
+**7.** Whether demons enter substantially into men's souls.
+
+**8.** How Satan ought to be resisted. How his snares ought to be avoided.
+
+**9.** Whether by the art of little women and Satan's power men can be converted and changed into beasts and other apparitions.
+
+## Locus XXIX. Hell; Purgatory — folio 207
+
+**1.** That the inventions concerning purgatory are vain, because it has no existence in the nature of things.
+
+**2.** That souls after the dissolution of the body do not wander, but are detained in a certain place until the day of judgment.
+
+**3.** How great the torment will be. How great the sufferings will be in hell.
+
+**THE END.**
+
+
+<!-- source: PT2 -->
+
+# Index of Noteworthy Matters and Terms of the Second Volume, Most Diligently Compiled in Alphabetical Order
+
+A signifies the first side, B the other. But where the pious reader sees neither of these letters attached to the numbers, let him know that both sides of the leaf are meant.[^v2-index-subjects]
+
+## A
+
+Why Abner was punished — 65.a.
+
+Why Absalom was cruelly punished — Ibid.
+
+Let Christ's lovers desire his coming, and not fear him as judge — 188.b.
+
+The difference between the coming into flesh and the coming to judgment — 188.a.
+
+Neither the hour nor the day of the coming can be known — 192.b.
+
+When the coming will take place — 188.a.
+
+The time of the coming admits no calculation — 192.b.
+
+An adulteress is a viper — 86.a.
+
+Adultery is against nature — 67.b and 86.a.
+
+Adultery or fornication has deadly guilt — 73.a.
+
+Whence the Egyptians' greatest god arose — 40.b.
+
+Why God punished the Egyptians through frogs and flies — 144.b.
+
+Affliction is a sign that God cares for us — 148.b.
+
+Under affliction power ought to be ascribed to God, not to the Devil — 205.a.
+
+The saints ought to desire afflictions — 154.b.
+
+What afflictions Christians ought not to fear — 157.b.
+
+The afflictions of saints indicate the future evils of the ungodly — 166.a.
+
+The effect of affliction — 147.b and 156.b.
+
+What the *agapē* was in Tertullian's time — 108.b.
+
+What Alexander, seventh from Peter, instituted — 57.b.
+
+Alexander commanded Hephaestion to be worshipped as a god — 40.a.
+
+It was decreed thirteen times that Alexander should be named a god — 40.a.
+
+Food ought to be taken as medicine — 89.b.
+
+How each ought to bear the other's burdens — 97.b.
+
+How exceedingly evil ambition is — 143.a.
+
+Ambrose's reply to Augustine concerning ceremonies — 59.b and 60.b.
+
+Friendship with this world is enmity toward God, and conversely — 156.a.
+
+A friend is given to us by God for the punishment of ignominy, not for pride — 144.b.
+
+Nothing proves a friend so much as bearing a friend's burden — 98.a.
+
+What Anacletus instituted — 57.b.
+
+What Anastasius instituted — 58.a.
+
+Anaxarchus — 159.a.
+
+The angels also can glory only in God — 3.a.
+
+Why the sin of the highest angel is incurable, but man's curable — 201.a.
+
+Like the angels in the other life — 184.b, 185.
+
+What an angel of perdition is — 200.
+
+Into what evils the angel fell through pride — 201.a.
+
+What Anicetus instituted — 58.a.
+
+How an afflicted soul sighs for eternal rest — 149.b.
+
+The soul is dead that does not rouse itself to pray — 32.b.
+
+A soul that associates itself with God's Word immediately has enemies — 163.a.
+
+Where the soul goes when separated from the body — 168.a.
+
+<!-- source: PT3 -->
+
+How pitiable it is to sell to the Devil, for the pleasure of a single moment of lust, a soul redeemed by Christ's blood — 85.b.
+
+Nothing so commends a Christian soul as mercy toward the poor — 128.b.
+
+Neither the souls of the pious nor those of the ungodly wander after death — 209.
+
+Why we suffer many evils from dumb animals — 145.a.
+
+One ought not to wait for the dearness of grain, but always distribute liberally — 117.a.
+
+Whence the dearness of grain and scarcity of things come, with which we are scourged — 121.a.
+
+Antony's saying against the steadfastness of the martyrs — 159.a.
+
+Apis, king of the Argives, was made the Egyptians' greatest god — 40.b.
+
+What apostolic traditions were preserved in the Church — 57.a.
+
+Arrogance is not from Christ's teaching, but from the spirit of Antichrist — 142.b.
+
+The saying of Archytas of Tarentum to his steward — 106.b.
+
+Argoland, king of the Saracens — 110.b.
+
+Astrologers make God the author of evil — 41.
+
+Astrologers ought not to be listened to — 41.b.
+
+Why avarice and idolatry are called by one name — 133.b.
+
+Why avarice is called idolatry by Paul — 125.b.
+
+Avarice is marked with equal execration in both Testaments — 133.b.
+
+Avarice subjects man to the Devil — 132.a.
+
+What avarice gathers, luxury consumes, and makes Satan's lodgings out of God's temples — 124.b.
+
+Avarice rides on four wheels of vices — Ibid.
+
+From avarice seven wickednesses proceed — 133.b.
+
+Avarice alone is not confined within its own bounds — 130.a.
+
+Avarice alone among the other vices does not grow old, but always grows young — Ibid.
+
+The cruelty of avarice is against nature — Ibid.
+
+The blindness of avarice — 131.b.
+
+The disease of avarice is like the nature of fire — 129.b.
+
+One subject to avarice is devoted to all evils — 134.b.
+
+The thirst and unquenchable burning of avarice — 129.
+
+The disposition of the avaricious man — 130.b and 131.
+
+The insatiable desire of the avaricious man — 129.a.
+
+By what and how many cares the avaricious are afflicted — 131.b.
+
+The avaricious and illiberal are more cruel than beasts — 121.b.
+
+Even today there happens to the avaricious what once happened to those gathering manna — 123.b.
+
+Not even the whole world suffices for the avaricious man — 130.b.
+
+The avaricious rich man is not the possessor of his goods — 129.b.
+
+Who is avaricious toward none and generous toward all — 111.a.
+
+The avaricious man is most ungrateful of all — 135.a.
+
+The avaricious man of earth will rise a beggar — 116.a.
+
+Let us imitate birds in praising God and giving thanks — 38.b.
+
+That augury is vain — 43.b.
+
+The madness of digging gold from the earth and hiding it again in the same earth — 132.a.
+
+How those seeking gold are strangled — 134.a.
+
+How one is rightly said to possess gold — 115.b.
+
+Only human error makes gold, common earth, precious — 116.a.
+
+## B
+
+All the blessed have what they will — 33.a.
+
+Whence blessedness ought to be sought — 42.b, 45.a.
+
+Belus, king of the Assyrians, and his idol — 40.a.
+
+That good ought to be done to all in need — 108.
+
+Good deeds have no force unless from a good will — 109.b.
+
+The efficacy of benevolence — 96.
+
+To take benevolence from human practice is to take the sun from the world — 96.a.
+
+All good things are from God alone, none from us — 23.
+
+No one can conceive the goods of the kingdom of heaven and the evils of hell — 193.a.
+
+What Boniface V instituted — 58.a.
+
+Why the good are scourged together with the evil — 166.b.
+
+It is difficult to enjoy present and future goods, etc. — 126.b.
+
+He who guards his body keeps a good little dog — 79.b.
+
+## C
+
+Whether the blind and lame will rise with bodily defect — 175.
+
+What ceremonies ought to be regarded as free and indifferent — 26.b.
+
+Whether unwritten ceremonies ought to be received, and when — 58.b.
+
+What ceremonies were instituted, and by whom — 75.b, 58.a.
+
+Ceremonies, rites and discipline in the Church in Tertullian's time — 56.b, 57.
+
+Ceremonies in Epiphanius's time — 57.b.
+
+What ceremonies ought to be observed, and what rejected — 58.b, 59, 60 and 62.
+
+Christ fulfilled the ceremonies of the Old Testament, instituting a few others — 57.a.
+
+What Callistus instituted — 58.a.
+
+Every calumny is wicked — 51.b, 140.b.
+
+The calumniator first kills himself — 139.b.
+
+Calumniators and slanderers are broken by patience, etc. — 139.b.
+
+Why candles are lit in churches for the reading of the Gospel — 57.b.
+
+How dogs ought to be tolerated in the Church, yet without giving what is holy to dogs — 102.a.
+
+It is great madness to adorn the flesh and defile the soul — 144.b.
+
+Not to suffer the opposition of the flesh, but to be led by the flesh, is condemnation — 77.a.
+
+The vigor of the spirit overcomes the infirmities of the flesh — 79.a and 86.a.
+
+The resurrection of the flesh is proved from the nature of the phoenix — 183.a.
+
+The flesh's little sparks indicate that its substance will rise — 184.a.
+
+Whether flesh will remain passible after the resurrection — 185.a.
+
+The flesh that falls will rise, etc. — 180.b.
+
+In the resurrection the flesh will rise in the same substance, but with greater adornment — 185.b.
+
+<!-- source: PT4 -->
+
+Flesh and soul will be presented at judgment — 178.b.
+
+The flesh, deposited with God, will be restored to the soul in the resurrection — 178.a.
+
+The flesh is not dismissed to be thrown away, but laid down to be received back — 181.b.
+
+The flesh ought not to command, but follow in obedience — 78.b.
+
+Let no flesh glory in the Lord's sight — 4.a.
+
+Our flesh has entered a covenant with the Devil — 76.b.
+
+The flesh falls and rises — 179.b.
+
+How the flesh ought to be mortified by the pious — 78.b and 79.
+
+Charles, king of the Franks — 110.b.
+
+What virginal chastity is — 67.b.
+
+Imposing necessity on chastity gives authority to lust — Ibid.
+
+The very hard contests of chastity — Ibid.
+
+The cause ought to be examined before sentence is passed — 100.a.
+
+Charity increases from day to day even in the holiest — 94.b.
+
+Charity does not help one alone, despising others — 97.a.
+
+When full charity will be ours — 94.
+
+What feigned or true charity is — 93.b.
+
+The appearance and condition of charity — 93.b and 94.b.
+
+Christ's disciples are recognized by the bond of charity — 95.a.
+
+The force and efficacy of charity — 95.b and 96.a.
+
+Diverse members are held together by the unity of charity — 98.a.
+
+We are Christians only for the sake of the future age — 38.a and 155.b.
+
+By what sign Christians are distinguished — 101.a.
+
+It belongs to the Christian to stand in persecution; to God to protect when he wills — 161.b.
+
+Sober Christians ought always to stand in battle array — 89.a.
+
+How Christians burdened with gold follow the poor Christ — 121.a.
+
+He is not worthy to be called a Christian who, in feeding Christ, fears that he is fed by him — 123.b.
+
+A Christian ought not to exalt himself concerning merits — 2.b.
+
+No one is a Christian unless he has persevered to the end — 54.a.
+
+A Christian, seeing a woman with sound eyes, is blind to lust — 67.b.
+
+Let a Christian be grateful everywhere, ungrateful nowhere — 38.a.
+
+A Christian is born male for his own wife alone — 67.b.
+
+By Christ's example we are admonished not to shine in this world — 144.a.
+
+One ought to give to Christ on earth, so that he may repay in heaven — 119.a.
+
+How much we owe Christ for his merits toward us — 6.
+
+The dove points out Christ; the serpent tempts him — 52.b.
+
+We ought to strive with the greatest diligence to have Christ as our debtor — 118.a.
+
+Why Christ commanded prayer in his name — 33.a.
+
+Christ ought to be invoked equally with God the Father — 32.b and 33.a.
+
+Christ, sought in leisure, is not found — 155.b and 165.a.
+
+Christ ought to be sought in simplicity, not in philosophy — 52.b.
+
+Christ is said to do whatever things are done by the saints — 13.b.
+
+How Christ wills his own to flee and to stand — 161.b.
+
+Christ distinguishes the duties of both powers by their distinct dignities — 66.b.
+
+Scant food and a belly always hungry are preferred to a three-day fast — 81.b.
+
+Who the citizens of heaven and the citizens of hell are — 210.a.
+
+Evil thoughts are not always ours, but are stirred up by the Devil's prompting — 202.a.
+
+We are all kinsmen — 109.b.
+
+What the future change of the heavens will be like — 194.b.
+
+All things were common in Tertullian's time, except wives — 108.a.
+
+Sharing produces decrease in other things, but increase in spiritual things — 123.b.
+
+How one ought to eat — 81.b.
+
+What a preacher's speech ought to be like — 99.b.
+
+What intercourse is lawful or unlawful — 73.a.
+
+Whence shame in intercourse comes, even between spouses — 74.a.
+
+The concupiscence of the flesh ought not to be imputed to marriage — 72.b.
+
+The time of confession is in this life, not in the future one — 208.a and 209.a.
+
+One ought to trust in the Lord alone, not in our wisdom or any powers — 14.a.
+
+How the conjugal debt ought to be rendered — 74.a.
+
+Whence conjugal intercourse derives its fault — 73.b.
+
+Conjugal intercourse for the sake of procreation is blameless — 73.a.
+
+Conjugal chastity is God's gift — 72.b.
+
+When and to what extent the use of marriage is without sin — 73.b.
+
+When a married person sins damnably, and when venially — Ibid.
+
+Spouses are not guilty, but fornicators are — 69.b.
+
+What the good use of marriage is — 72.a.
+
+How great a good faithful marriage is — 71.a.
+
+Divine law forbids the dissolution of marriage for religion's sake — 75.b.
+
+The moderate use of marriage is blameless — 74.b.
+
+When the use of marriage is good or evil — 72.b.
+
+Whether marriage is permitted to priests — 75.b and 76.a.
+
+Let one who condemns marriage be anathema — 71.b.
+
+Immoderation in marriage is not the fault of marriage, but a vice of men — 73.a.
+
+That the habits of spouses ought to be borne — 76.b and 94.b.
+
+What happens in the Church when marriage is abolished — 71.a.
+
+Each person's own conscience will accuse him at judgment — 194.a.
+
+The immovable decree of Constantius against the worship of idols — 42.b.
+
+Evil custom ought to be cast away and torn out by the roots — 60.a.
+
+Custom ought not to be put forward against truth — 59.a.
+
+When custom ought to be kept unshaken — 60.a.
+
+Let custom always yield to truth — Ibid. and 61.b.
+
+Custom without truth is the antiquity of error — 59.a and 61.
+
+A change of custom, even one that aids usefulness, disturbs by its novelty — 59.b.
+
+Those who despise superiors have never departed unpunished — 65.a.
+
+Let the custom of becoming drunk be removed from the feasts of the pious — 89.b.
+
+What a right heart and a twisted heart are — 5.a.
+
+<!-- source: PT5 -->
+
+Many crowns where there are many contests — 160.a.
+
+Those who do not fight in this life do not receive a crown — 155.b.
+
+Let us not expect the crown before we conquer — Ibid.
+
+How bodies can endure eternal torments — 195.a.
+
+Our bodies, dissolved into ashes, cannot perish for God — 181.a.
+
+The earth does not cover the bodies of many saints, but no one has separated any of them from heaven and earth — 174.a.
+
+The bodies of saints ought to be buried honorably — 174.
+
+Bodies, like grains, fall into the earth and rise — 179.a.
+
+Bodies will rise spiritual and incorruptible — 185.a.
+
+What harms the body aids the spirit — 80.a.
+
+How great the agility of bodies will be after the resurrection — 185.a and 198.a.
+
+How great the brightness and glory of the saints' bodies will be — 185.b.
+
+The body ought to be chastened, not despised — 79.a.
+
+God will restore the body with marvelous speed on the last day — 177.a.
+
+The body ought not to be broken, but governed — 81.b.
+
+Our body is the seed of that which will rise — 183.a.
+
+In whatever manner the body is corrupted, it rises — 181.a.
+
+It is necessary to circumcise the body's sins; when we nourish them, we strengthen the enemy against us — 78.b.
+
+What the risen body will be like — 176.b.
+
+The manner of correcting a brother — 99.b, 100.a.
+
+One ought not to cease from correcting — 101.b.
+
+What one who wishes to correct others ought to do — 100.b.
+
+We are corrected in the present age so that we may obtain rest in the future — 148.b.
+
+The evils of gluttony and the benefits of abstinence — 82, 90, 91 and 92.
+
+One who avoids the cross casts away Christ — 158.b.
+
+One who refuses to bear the cross is disowned and alien to faith — 158.a.
+
+That the cross is fruitful and useful for the pious — 149.b.
+
+How differently the pious and the ungodly bear the cross — 157.b.
+
+What the end of all bodily torments is — 150.b.
+
+Under the cross deliverance ought to be sought by persevering, not by fleeing — 161.b.
+
+Under the cross one ought to persevere for the sake of others — 157.b.
+
+What ought to help us under the cross — 158.b.
+
+Under the cross one ought to hope most firmly in God — 160.a.
+
+To whom the cross and affliction are adversity, and to whom they are not — 155.a.
+
+How necessary and useful the cross is for the pious — 149.b.
+
+Curiosity is forbidden to Christians — 52.b.
+
+What Cyril's son, devoted to drunkenness, perpetrated — 91.b.
+
+## D
+
+Whether demons enter substantially into men's souls — 205.b.
+
+Why and how demons foretell the future — 202.b.
+
+Demons are men's enemies and tormentors — 200.b.
+
+Ruined demons do not cease to ruin — 201.b.
+
+How demons aspire to divine worship, and why — 202.a.
+
+How demons deceive men's eyes by their illusions — 207.a.
+
+What the inventions of demons are — 203.a.
+
+The nature of demons and the swiftness of their senses — Ibid.
+
+Whether by the power of demons and the art of women men can be changed into beasts, etc. — 207.a.
+
+The evils of future damnation ought always to be considered — 190.b.
+
+Why Dathan and Abiram were swallowed alive — 65.a.
+
+Why God forgave David when he repented, and nevertheless punished him — 166.b.
+
+Hyginus instituted the dedication of churches — 58.a.
+
+What suffices for health is too little for pleasure — 90.a.
+
+An account of offenses ought to be rendered in this life — 191.a.
+
+One who has a resolve to sin ought scarcely to be admitted to pardon — 79.b.
+
+Delights are the fuel of avarice — 92.a.
+
+The delights of the present life ought to be set after eternal ones — 198.b.
+
+Democritus blinding himself — 67.b.
+
+When God's grace and peace are most present with us — 164.a.
+
+God's grace not only made us, but remakes us — 3.a.
+
+He imitates the Godhead who shares his fruits with fraternity — 121.b.
+
+Let us ascribe all things to God as received from him — 6.a.
+
+What ought to be done when God delays help — 160.b.
+
+Nothing is acceptable to God without faith — 4.a.
+
+We can serve and please God only by his gift — 37.b.
+
+How much we owe God for such infinite benefits — 37.a.
+
+Let us attribute all things to God, both what we are and what good we are — 3.a and 15.b.
+
+One who loves God does not greatly love coins — 120.b.
+
+It is magnificent to praise God even in adversity — 158.a.
+
+Even beasts testify that God alone ought to be worshipped — 42.a.
+
+God acts in man as an emperor through an army — 2.a.
+
+God acts in us so that we both will and do what he wills — 14.a.
+
+God tempts in one way, Satan in another — 147.b.
+
+Why God delays punishment in the pious — 164.b.
+
+Why God scourges his own — 147 and following.
+
+Why God permits his own to be tempted — 149.a.
+
+Why God permits his own to be afflicted for a longer time — 160.
+
+Why God mingles his gifts with scourges — 150.a.
+
+Why God turns joys into mourning — 160.b.
+
+Why God is indignant with his own in this life — 150.a.
+
+Why God scourges some and allows some to go unpunished — 151.a.
+
+Why God mingles bitternesses with felicities — Ibid.
+
+Why God punishes sins and also bestows prosperity — 152.b.
+
+<!-- source: PT6 -->
+
+Why God sometimes hears petitioners more slowly — 29 and 30.a.
+
+Through bitternesses God teaches his own to love better things — 152.a.
+
+God is more angry when he is not angry — 156.a, 166.a.
+
+God ought to be entreated with the voice, fasts, tears and every kind of supplication — 81.b.
+
+God hears some, not according to their will, but for their salvation — 33.b.
+
+God crowns his gifts, not our merits — 14.b.
+
+God is a debtor, not from our merits, but from his promise — 12.a and 15.a.
+
+God causes us to act — 2.b.
+
+God does not choose those who work well, but believers — 9.b.
+
+With no preceding merits God imparts both faith and love of himself — Ibid.
+
+God receives nothing apart from the truth of faith — 10.a.
+
+God is the author of all good effects, works and virtues — 13.b, 14, 15 and 16.a.
+
+God ought to be loved freely, not for reward — 18.a.
+
+God promises nothing that he does not render — 31.b.
+
+God is a faithful debtor; we are avaricious exactors — Ibid.
+
+God ought to be preferred to all powers — 55.a.
+
+God employs even evil spirits as ministers — 205.a.
+
+For the poor person's few things God will repay great things — 117.a.
+
+How God deals with the pious and the ungodly — 152.b.
+
+What God is like toward the afflicted — 164.a.
+
+Is God unjust in punishing sins committed in a short time with eternal punishments? — 193.a.
+
+God always loves us, whether he caresses or threatens — 38.a.
+
+That one ought to despair of no one — 101.a.
+
+Why detractors are hateful to God — 141.a.
+
+Detractors ought not to be listened to — 140.b.
+
+What the Devil's bed is — 201.b.
+
+What the Devil's ministries are — 201.b.
+
+To the Devil who desires to harm man even the guardianship of man is commanded — 204.b.
+
+How the Devil is said to be two-formed — 202.a.
+
+The Devil led man to death by pride; Christ led him back to life by humility — 143.a.
+
+How the Devil is mocked when he afflicts us — 80.a and 206.a.
+
+The Devil has not one weapon, but many — 202.a.
+
+Divinity was denied the Devil in heaven, and is sought by him on earth — 201.a.
+
+The Devil is by nature God's work, but vicious through using the good of nature badly — Ibid.
+
+Devil is a common name, not a special one — Ibid.
+
+The Devil greatly trusts in the assistance of our flesh — 78.b.
+
+How the Devil is called prince of the world — 205.
+
+How the Devil is named by Moses, Job, Zechariah and Christ — 201.a.
+
+The Devil has the will to harm, but not the power — 205.a.
+
+The Devil spares those who do his will, but is hostile to the pious — 206.b.
+
+Let dialectic be removed where faith alone is sought — 55.b.
+
+A description of dialectic — 51.a.
+
+The glory of dialecticians is to assail truth with words — 51.
+
+Love distinguishes God's children from the Devil's children — 95.a.
+
+Love is the special virtue of the pious — 94.b.
+
+Every number of virtue is contained in love — 96.a.
+
+The members of our body teach mutual love — 95.a.
+
+The degrees of love — 97.a.
+
+Every man ought to be loved — Ibid.
+
+What it means to love one's neighbor as oneself — Ibid.
+
+Diogenes tramples Plato's proud couches with another pride — 143.b.
+
+Unless discipline restrains the fury of souls, nothing would be safe in the world — 64.b.
+
+All things are established by discipline, and preserved by it — 64.a.
+
+How great the account of discipline is — Ibid.
+
+Disputations against God ought to be crushed, and the fortifications of reason destroyed — 53.a.
+
+With what things the avaricious rich man can be filled — 132.b.
+
+How the rich man claims the earth's produce for himself alone — 120.a.
+
+Rich and poor are opposites, and the two are necessary to each other — 119.a.
+
+What a rich man is — 114.b.
+
+What the rich man ought to consider — 122.b.
+
+Who is truly rich, and who poor — 115.a and 116.a.
+
+That it is absurd for riches to cherish a vile little worm — 134.b.
+
+What preaching befits the rich man — 110.a.
+
+The rich claim for themselves alone things created for the use of all — 133.a.
+
+Who ought to be regarded as rich before God — 115.b and 116.a.
+
+The avaricious rich are most unjust — 114.a.
+
+Let the rich entrust their treasures to Christ — 121.b.
+
+Why the rich are truly poor — 129.a.
+
+The avaricious rich are always in grief and mourning — 131.a.
+
+Why God made rich and poor — 110.b.
+
+The rich are inexcusable in their sacrilegious barrenness — 132.a.
+
+The rich cruelly consume in luxury that with which they could relieve the needs of many — 122.a.
+
+With how great anxiety the rich are tormented — 131.a.
+
+Nature, which begets all poor, knows no rich — 129.b.
+
+The rich do not know that they are poor — Ibid.
+
+Why the rich do not enter the kingdom of heaven — 126.
+
+Why the rich ought not to despise the poor — 134.b.
+
+How grievous a judgment the rich summon upon themselves — 133.a.
+
+If the rich wish to have full hands, let them fill Christ's hands — 121.b.
+
+Whence the rich are reduced to poverty — 125.a.
+
+The rich are strangled like little birds — 134.a.
+
+Why God gives fertility to the rich — 124.a.
+
+Whether riches can be obtained without fraud and another's loss — 125.b and 126.a.
+
+Why riches ought not to be desired — 134.b.
+
+Riches ought to be sown among the poor, so that they may bear fruit — 121.b.
+
+<!-- source: PT7 -->
+
+Riches ought not to be coveted, but perpetual goods pursued — 114.b.
+
+How fleeting the world's riches are — 122.b and 123.a.
+
+Riches ought not to be stored up, but their enjoyment ought to fill the soul — 119.b.
+
+Accumulated riches bring about double punishment — 125.b.
+
+Riches are sought for luxury's sake — 92.a.
+
+How dispersed riches remain, and retained riches are alienated — 123.b.
+
+Riches are like a well — Ibid.
+
+How riches ought to be acquired without labor — 124.a.
+
+All riches descend from iniquity — 126.a.
+
+When riches condemn — Ibid.
+
+The more riches grow, the more want grows — 130.a.
+
+Why riches are compared to thorns — 133.b.
+
+Riches profit nothing, since they do not deliver from death — Ibid.
+
+Riches are a flattering and slippery possession — 134.a.
+
+Riches are the cause and occasion of lawsuits — 135.a.
+
+What the greatest and truest use of riches is — 122.a.
+
+Love of riches tortures with desire and labor; their possession torments with fear — 131.b.
+
+When someone is master or slave of riches — 131.b.
+
+The beauty of riches is not in little bags, but in nourishment for the poor — 114.b.
+
+Pleasure is the companion of riches — 135.a.
+
+Who is the slave of riches — 122.a.
+
+Let one who has no riches not desire them; one who has them not presume — 116.a.
+
+We receive riches not to hide them, but to distribute them — 115.a.
+
+That riches laid away are useless, but distributed ones fruitful — 124.a.
+
+One who anxiously gathers riches weaves a spider's web — 132.a.
+
+Why God does not distribute goods equally to rich and poor — 119.a.
+
+How the entry of the rich into the kingdom of heaven is possible or impossible — 126.b.
+
+The Lord God of those dying and rising — 179.a.
+
+That those sleeping in the earth live — Ibid.
+
+## E
+
+Drunkenness ought to be shunned by Christians — 89.
+
+Why drunkenness ought to be avoided — 89.b.
+
+Drunkenness is a pit of hell — 92.a.
+
+On how many grounds drunkenness ought to be detested — 91.b.
+
+Priests especially will have to render an account for drunkenness — 89.b.
+
+To corrupt someone's soul through drunkenness is a greater evil than to wound the flesh with a sword — 88.b.
+
+The evils and disadvantages of drunkenness and gluttony — 90, 91 and 92.
+
+Drunkards are worse than untamed animals — 89.a.
+
+Drunkards are aptly compared to marshes — 92.a.
+
+The conflicts, contests and victories of drunkards are aptly described — 87 and 88.
+
+How the Church conducts itself against heretics — 50.a.
+
+The Church employs heretics and all who err for her own advancement — 51.a.
+
+What is proper to the Church — 49.a.
+
+That the Church exists in three modes of traditions — 60.b.
+
+Ecclesiastical rights cannot be dissolved by imperial judgment — 65.a.
+
+How and to what extent good ought to be done to the needy — 110.
+
+That election is of grace, not merit — 2.b.
+
+Why the life of the elect is disturbed — 150.a.
+
+He whom God corrects by persecutions is in the number of the elect — 150.b.
+
+Alms supplied from just labors please God — 121.a.
+
+Alms made from others' tears are an abomination before God — Ibid.
+
+Alms are useless by which one is helped from what has been taken from many — Ibid.
+
+It is a great alms to grant pardon to an offender — 111.b.
+
+The greatest alms is to forgive an enemy from the heart — Ibid.
+
+The greatest and best alms is to offer oneself to God — 111.
+
+What is distributed from ill-gotten things is not alms — 111.b and 112.a.
+
+Alms are weighed not by their quantity, but by the giver's means and disposition — 109.
+
+Two alms: of the heart and of money — 111.b.
+
+God regards not the quantity of the alms, but the will of the giver — 109.
+
+How alms were collected in Tertullian's time — 108.a.
+
+How alms diminish sin — 109.a.
+
+Disposition makes alms rich or poor — Ibid.
+
+In what the greatness of alms consists — Ibid.
+
+The difference between the alms of the poor and the rich — 135.b.
+
+In giving alms not even the poor person can excuse himself — 109.a.
+
+In giving alms let us regard not the man receiving them, but God as surety — 118.a.
+
+The elements will not be abolished, but changed by fire — 194.b.
+
+Empedocles — 159.a.
+
+What Eutychian instituted — 58.a.
+
+What diet Epicurus commends — 92.a.
+
+The times of the last day ought not to be calculated — 192.b.
+
+Why knowledge of the last day is hidden — 192.a.
+
+What future things on the last day ought to be feared — 191.b.
+
+On the last day you will be able to answer nothing — 194.a.
+
+Why the last day is prolonged — 192.a.
+
+How terrible the last day is — 191.
+
+How the last day ought to be meditated upon beforehand — 194.a.
+
+The last day is salutary for the pious, terrible for the ungodly — 189.b.
+
+## F
+
+One who has no intention of deceiving does not lie — 137.b.
+
+To be deceived in things that do not pertain to faith is either no sin or a very light one — 138.a.
+
+To be deceived in things that pertain to faith is more grievous than to deceive in other matters — Ibid.
+
+<!-- source: PT8 -->
+
+How falsehood always raises itself against truth — 52.a.
+
+Hunger ought not to be hoped for on account of gold — 117.a.
+
+Soothsayers are speakers of falsehood — 41.b.
+
+Astrological fate is opposed — 40.b and 41.
+
+The fever of the soul is more vehement than that of the body — 86.a.
+
+We are betrothed to Christ by faith, not works — 9.b.
+
+When faith sleeps, we are in danger — 36.a.
+
+Both the shaking and the protection of faith are with God, so that Satan has no power except by permission — 204.a.
+
+Peace is dangerous to faith — 155.a.
+
+Peace is material for the corruption of faith — Ibid.
+
+The whole world is the riches of a faithful man — 116.a.
+
+A faithful man is truly rich — Ibid.
+
+There is no advancement of the faithful without temptation — 163.b.
+
+That faith is given by the bounty of divine grace — 9.b.
+
+Faith is stirred up by temptations — 36.a.
+
+Faith is possessed by God's gift, and is not bestowed from preceding merits — 8.a.
+
+Faith obtains forgiveness of sins — 2.b.
+
+Unexercised faith grows languid — 155.a.
+
+Faith gives life not when received, but when guarded in afflictions — 157.b.
+
+Faith ought to be followed rather than tortuous questions — 52.b.
+
+How greatly faith outweighs arguments — 55.b.
+
+Faith is the root of all virtues — 10.b.
+
+Faith rejects useless questions of philosophy — 59.a.
+
+Faith ought to be preserved, all other things being set after it — 35.b.
+
+When children are born to the world, and when to God — 74.b.
+
+Children are the fruits of the good of nature, not of the evil of lust — 86.b.
+
+What is given to the poor is not taken from one's children — 124.b.
+
+How greatly one sins who gathers riches for the sake of children and is unwilling to distribute to the poor — 124 and 132.
+
+Scourges ought to be ascribed to God, not to the Devil — 153.b.
+
+Scourges ought not to be believed to be ruin or destruction bringing death — 148.a.
+
+That one ought to pray for the scourges of this life — 154.b.
+
+That he is happy who gives thanks to God for each thing — 15.a.
+
+Two degrees of felicity — 78.b.
+
+He is not happy who has gold in his chest, but he who has God in his conscience — 115.b.
+
+The sobriety and honorableness of women among the ancients — 84.b.
+
+Why a usurer never enjoys his own things pleasantly — 131.b.
+
+A usurer thinks, sees, dreams and wishes for nothing but gold — 130.b.
+
+A usurer is one who receives anything beyond the principal — 128.b.
+
+A usurer, like a flood swallowing all things, is never filled — 130.a.
+
+A usurer's money does not know how to stand in one place — Ibid.
+
+One who slays the poor person by usury is no less cruel than one who steals something from a rich person — 116.a.
+
+Usury has always been regarded even by the nations as a sign of extreme impudence — 133.b.
+
+Whence usury takes its Latin name — 114.a.
+
+Fornication after faith has been received is of greater disgrace — 85.b.
+
+How fornication ought to be resisted — Ibid.
+
+Fortitude of soul, not of body, is required in those who serve God as soldiers — 26.b.
+
+One ought not to cease correcting a brother until he is recalled — 101.b.
+
+In zeal for gathering fraternity, many things ought to be forgiven and passed over — 99.a.
+
+Where grain is well stored and guarded — 117.a.
+
+## G
+
+Why the Lord willed us to rejoice in persecutions — 149.a.
+
+The groans of the pious are cries in God's ears — 27.b.
+
+Astrologers do injury to heaven — 41.b.
+
+Astrologers take away God's judgment — 42.a.
+
+The answers of astrologers possess no art — 41.b.
+
+The vanity of astrologers is shown by an example — 40.b.
+
+The nations who deny the resurrection declare it in their fables — 180.b.
+
+The greatest disagreement of the nations among themselves concerning their gods — 42.a.
+
+Desire for glory is hostile to faith — 144.b.
+
+No place for boasting has been left to Christians — 143.b.
+
+Boasting makes one unjust both toward God and toward men — 4.b.
+
+How boasting and pride in right deeds ought to be suppressed — Ibid.
+
+What pious and permitted boasting is — 7.a.
+
+What perfect and complete boasting is — 4.b.
+
+How the Greeks celebrated those who died for their country — 45.b.
+
+The Greeks conferred the honor of gods upon the most shameful men — 40.a.
+
+Whom the most ancient Greeks named gods — 40.b.
+
+As grain rises from grain, so the body will rise from the body — 182.b.
+
+Nothing is more pleasing to God than a grateful soul — 36.b.
+
+From grace God will crown the saints, and by just judgment condemn the ungodly — 198.b.
+
+God's grace makes us good — 8.b.
+
+When grace is given, merits begin to be good — Ibid.
+
+God's grace is not given according to our merits — Ibid.
+
+God's grace precedes and prepares the will for good — 8.a.
+
+The work of justification and glorification will be of grace — 198.b.
+
+Grace justifies, so that those justified may afterward live righteously — 9.a.
+
+Grace finds no place in one who relies on his own works — 6.a.
+
+What grace is in the other life — 198.b.
+
+The same operation of grace in a will both begun and confirmed — 10.a.
+
+<!-- source: PT9 -->
+
+Everything ought to be imputed to grace, not to our merits — 12.a.
+
+God requires thanksgiving alone from us for so many and such great benefits — 36.b.
+
+Let us give thanks to God morning and evening and throughout life — 38.
+
+Let us give thanks to God in prosperity and adversity — 37.b, 38.a.
+
+To give thanks in prosperity is no great thing — 37.b.
+
+Let us always give thanks to God, whether we receive what we have sought or not — 30.b, 31.a.
+
+Gratitude toward God makes one happy — 37.a.
+
+No gratitude can attain to the greatness of God's benefits — Ibid.
+
+True gratitude is to give thanks to God even in the time of the cross — 37.b.
+
+The benefits of gratitude and disadvantages of ingratitude — Ibid.
+
+Gregory instituted litanies — 58.a.
+
+Rulers ought to have three necessary things — 64.a.
+
+## H
+
+The inheritance of God's promises is not the reward of any debt or work, but of divine grace — 10.b and 11.a.
+
+How great the inheritance of the future life is — 197.b.
+
+The nature of heresy is explained by a similitude — 53.a.
+
+Heresies are instigated by philosophy — 52.a.
+
+Heresies prevail only among those who are not strong in faith — 53.b.
+
+Heresies bear fruit from what is ours, but are not ours — 50.b.
+
+Why God permits heresies to exist — 49.
+
+Let no one be astonished or scandalized because of heresies — 49.a.
+
+Heresies have no force if they encounter strong faith — 53.b.
+
+When heresies began — 49.a, 53.b.
+
+How heresies ought to be avoided, shunned and guarded against — 54.b and 55.
+
+When heresies arise — 53.b.
+
+Whence heresies take their name — 48.b.
+
+Heresy is whatever has a sense contrary to truth — Ibid.
+
+How heresy and schism differ — 49.a.
+
+Heresy does not overcome truth on account of the authority of a fallen person — 54.a.
+
+Heretics ought not to be admitted to disputation concerning the Scriptures — 50.
+
+Heretics cannot be Christians — 50.b.
+
+Heretics ought not to be killed — 51.a.
+
+How heretics deceive the inexperienced — 52.a.
+
+Who are heretics — 50.a, 53.b.
+
+How greatly heretics benefit the pious — 49.b, 50.a.
+
+When heretics ought to be bodily separated from the Church — 55.b.
+
+Who is one who believes a heretic — 49.a.
+
+In correcting heretics one ought to employ love — 99.b.
+
+The mouths of heretics ought to be stopped — 51.a.
+
+How heretics ought to be treated — Ibid.
+
+Heretics ought to be resisted and not spared — Ibid.
+
+Whence a distorted understanding of Scripture is supplied to heretics — 52.a.
+
+The blindness and perversity of heretics — 51.b.
+
+The company and conversations of heretics ought to be avoided — 54.
+
+The contradiction of heretics always profits — 51.b.
+
+The beginnings of heretics — Ibid.
+
+The victories of heretics among themselves are the Church's triumphs — 49.b.
+
+The grievous bites of heretics — 55.b.
+
+Philosophers are the patriarchs of heretics — 52.b.
+
+The perfidy of heretics stirs up Christian faith the more, etc. — 49.b.
+
+The character of heretics — 51.
+
+Who are the most pernicious of heretics — 55.b.
+
+Those infected by the poison of heretics are recalled with difficulty — 56.a.
+
+Those who follow heretics are condemned with them — 54.b.
+
+Who is a heretic — 48.b.
+
+Hesiod and Homer first sang of the generation of the gods — 42.a.
+
+Hilarion's saying against the wantonness of the flesh — 82.b.
+
+Man has from God both that he exists and that it is well with him — 3.b.
+
+Man works well by God's grace, not by his own powers — 2.b.
+
+Man obeying nature cannot harm man — 93.b.
+
+Let man claim nothing for himself as his own — 16.a.
+
+Man is never without sin — 2.a.
+
+Every man is weak, wretched, powerless, a liar, etc. — 7.b.
+
+Man is the receptacle of God's operation and power — 4.a.
+
+Man living according to himself is like the Devil — 140.b.
+
+Man becomes known to himself only through temptation — 150.b.
+
+Man alone among the other animals cannot bear a fellow — 133.a.
+
+The whole man, in soul and body, will be placed at judgment — 180.b.
+
+The old man ought to be crucified diligently and constantly — 79.b.
+
+How unbecoming it is for man, raised up with an upright face, to become curved by contemplating earthly things — 134.b.
+
+How men ought to be loved — 93.b.
+
+How men have been transformed by women's art into wolves, beasts, etc. — 207.
+
+Punishment is owed to every man — 14.b, 15.b.
+
+One who is unwilling to benefit others strips himself of the name of man — 93.b.
+
+God is man's glory — 4.a.
+
+What man's great knowledge is — 2.b.
+
+What man's firmness is, and whence it comes — Ibid.
+
+Man's perfection is to know that he is imperfect — 16.b.
+
+Whom we ought to honor — 115.b.
+
+Who truly tears down his own barns — 120.a.
+
+The horror of the last day ought to be placed before one's eyes as if already about to come — 191.a.
+
+All human and carnal things fly away before they arrive — 123.a.
+
+Humility in evil deeds pleases God more than pride in good ones — 5.b.
+
+Hyginus instituted the dedication of churches — 58.a.
+
+<!-- source: PT10 -->
+
+## I
+
+Jacob was chosen not by his merits but by God's grace — 2.b.
+
+One who boasts of his merits incurs the Pharisee's condemnation — 5.b.
+
+One who boasts of his merits is alien to grace — Ibid.
+
+Boasting is idle, because nothing is ours — 143.b.
+
+Why idols ought not to be worshipped — 42.b, 45.a.
+
+Whence it is established that idols are not gods — 39.b.
+
+Idolatry flowed from a few to many — 40.a.
+
+The origin of idolatry — 39.b, 40.
+
+The Devil is the inventor of idolatry — 39.b.
+
+The origin of idols — 39.b, 40.
+
+The different names of idols among different peoples — 40.a.
+
+That one ought to fast in distress — 81.b.
+
+How one ought to fast — 81, 82.a.
+
+Fasts instituted by the apostles, and why — 57.a.
+
+Fasts in the Church in Epiphanius's time — Ibid.
+
+What fasts are vain and displeasing to God — 83.b, 84.a.
+
+Immoderate fasts ought to be avoided — 83.a.
+
+Fasts ought to be fattened with the richness of mercy — 82.a.
+
+When fasts are pleasing to God — Ibid.
+
+How fasts ought to be practiced — 81.b.
+
+The efficacy and effect of fasting — 82.
+
+The excessively superstitious observance of fasting by some — 83.a.
+
+Why the saints temper their bodies with fasts — 82.b.
+
+By fasts and prayers pardon for past sins ought to be sought from God — 83.a.
+
+Fasting from sin pleases God — 81.a.
+
+Fasting is harmful to a proud soul — 82.b.
+
+Great, general and perfect fasting — 81.a.
+
+Who instituted the fast of the four seasons — 58.a.
+
+Paul also numbers fasting among his other afflictions — 82.b.
+
+Who instituted fasting for seven weeks before Easter — 58.a.
+
+What salutary fasting is — 81.a.
+
+Let fasting be abstinence from foods and vices alike — 82.a.
+
+What spiritual fasting is, and how one ought to fast — 81.a.
+
+True fasting is abstinence from vices — Ibid.
+
+There will be no consolation in the fire of judgment — 190.a.
+
+Eternal fire will be lighter for some, heavier for others — 209.a.
+
+Eternal fire, unlike ours, is preserved for eternal punishments — 189.b.
+
+A sacrifice from iniquity is a defiled offering — 112.a.
+
+The impatient summon more grievous evils upon themselves — 158.b.
+
+By commanding, the pious serve those whom they command — 65.b.
+
+A good emperor is within the Church, not above it — 66.b.
+
+How the emperor is greater than all — 65.b.
+
+How Christians honor the emperor — 65.
+
+The emperor is not permitted to presume anything against divine commandments — 65.a, 66.a.
+
+To what extent the laws of emperors ought to be obeyed — 65.a.
+
+How the ungodly will feel God's wrath abundantly in the future life — 193.
+
+That the misfortune of the ungodly, not of the pious, ought to be mourned — 155.a.
+
+What the torments of the ungodly will be like — 190.b, 191.a.
+
+What the trembling of the ungodly will be like at the trumpet's voice — 190.a.
+
+What ought to be thought concerning incubi — 202.b.
+
+How great the torments and sufferings of hell will be — 209.b and 210.a.
+
+The evils of hell cannot be spoken or conceived — 209.b.
+
+The principal torments of hell are cold and heat — 210.a.
+
+How great and how horrible an infirmity remains in the saints — 77.b, 78.
+
+Not to love the weak for Christ's sake is a sign of death — 95.a.
+
+It is clemency that God denies the ungrateful what they ask — 37.a.
+
+How greatly ingratitude toward God harms us — 15.b and 37.a.
+
+Ingratitude made the lepers in the Gospel unhappy — 36.b.
+
+It is great insanity not to believe that what occurs in seeds can occur in flesh — 184.a.
+
+Injury does not take away injury — 95.b.
+
+The greater the injury, the greater let patience be — 162.b.
+
+One who despises an injury is better than one who grieves over it — 140.a.
+
+To suffer injury is not evil, but to inflict injury or not know how to suffer it — 139.b.
+
+Those who think they inflict an injury suffer it — 103.b and 139.b.
+
+The envious are nourished by others' adverse fortune — 105.b.
+
+Envy is compared to the basilisk's poison — Ibid.
+
+Envy is the serpent's teaching, the demons' invention, etc. — 105.a.
+
+Envy is a domestic evil to its possessor — 105.a.
+
+No evil is worse than envy — 105.b.
+
+Envy is proper to the Devil — 105.a.
+
+The greater the envy, the greater the goods of the one envied — 105.b.
+
+What envy is — 105.a.
+
+The evils of envy — 105.b.
+
+The character of envy — Ibid.
+
+It is proper to the envious to exult over others' calamities and be tormented by another's happiness — Ibid.
+
+Envy ought to be banished from the gathering of the faithful — Ibid.
+
+Those who invoke God have no need of patrons — 33.a.
+
+The history of John still alive beneath the earth — 184.b.
+
+How John fled from the bath when Cerinthus came — 54.b.
+
+Irascibility ought to be restrained if it cannot be avoided — 104.a.
+
+Anger is lawful only against one's own offenses — 106.a.
+
+Wrath is great when God is not angry with sinners — 66.a.
+
+How deformed anger makes man — 104.a.
+
+<!-- source: PT11 -->
+
+How shameful anger is, and alien to a good man — 104.b.
+
+How great the wrath will be that consumes the whole world — 192.a.
+
+How anger ought to be restrained — 104.
+
+How anger grows mild if it is avoided — 106.b.
+
+How many and how great the evils of anger are — 103.b, 104.b.
+
+Anger ought to be resisted, or at least yielded to — 104.a.
+
+The greatness of the coming wrath — 189.b.
+
+To contain anger is greater than to capture a city — 104.a.
+
+Let us hold anger subject to reason like a horse under the yoke — Ibid.
+
+It is more glorious to escape anger by silence than to overcome it by speaking — 106.b.
+
+To be angry and disturbed is human, but to persevere in anger is diabolical — 104.b.
+
+How one ought to yield to the angry — 106.b.
+
+One ought not to answer an angry person — Ibid.
+
+Isidore's struggle with the flesh — 78.b.
+
+The coming Judge is not bent by gifts or words — 188.a and 189.b.
+
+Christ, who will come as Judge, will judge again things badly judged — 189.b.
+
+That one ought not to judge unknown things — 140.a.
+
+To judge the hidden things of another's heart is sin — 100.a and 140.a.
+
+In what seat those about to judge others ought to sit — 140.a.
+
+Let one who is about to judge others first judge himself — 100.b, 140.a.
+
+Let us prepare ourselves to render an account to the Judge — 191.a.
+
+Why God wills advantages and disadvantages before the day of judgment to be common to the wicked and his own — 189.b.
+
+How an account is rendered at the last judgment in a moment of time — 193.b.
+
+In judgment we shall approve God's judgments as most just — 192.b.
+
+In judgment each alone will give an answer for himself alone — 193.b.
+
+What the last judgment will be like — 188.b.
+
+The coming judgment ought always to be meditated upon beforehand — 191.a.
+
+The horrible judgment ought to be feared — 191.b.
+
+What hidden and manifest judgment are — 188.
+
+The judgment ought not to be feared by the pious — 188.b.
+
+Who will not come into judgment — 194.a.
+
+That Christ will come to judgment in the form of a servant — 189.a.
+
+To what extent Christian soldiers obeyed the emperor Julian — 65.a.
+
+One who swears a falsehood that he thinks true — 137.a.
+
+What swearing, and swearing deceitfully, are — Ibid.
+
+Nature brought forth common right; usurpation made private right — 122.a.
+
+What companions an oath has — 137.a.
+
+Why the righteous ought to be without fear — 164.a.
+
+Why the righteous are tested — 150.a.
+
+When we are righteous — 17.a.
+
+We are righteous before God not by our righteousness, but by God's — 12.a.
+
+Justification is not from works, but from faith — 9.b.
+
+The beginning, middle and end of justification — 10.a.
+
+No one justifies except Christ — 45.b.
+
+Human righteousness is impure — 3.b.
+
+Excessive righteousness incurs sin — 5.a.
+
+From what our righteousness chiefly consists — 4.a.
+
+Our righteousness is nothing before God — 13.a.
+
+There is perfect righteousness in no man — 12.a.
+
+How righteousness is perfected in iniquity — 148.a.
+
+Man does not work righteousness unless justified by faith — 9.b.
+
+What the merits of the righteous are like — 9.a.
+
+It is difficult to be righteous in God's sight — 16.a.
+
+Let the righteous person not fear judgment — 189.a.
+
+The righteous man holds his own things as common — 122.a.
+
+The righteous man conquers by silence and yielding — 106.b.
+
+Let young people be joined in marriage before they are entangled in lusts — 70.b.
+
+## L
+
+Where labor is greater, there also the fruit is greater — 160.a.
+
+Labors beget glory and offer a crown — 159.b.
+
+The great labors of the pious bring great and perpetual glory — 152.a.
+
+Nothing so restrains those who injure as the patience of the injured — 95.b and 96.a.
+
+How one injured by another can conquer — 96.b.
+
+The injured person who arrogates to himself the decision of defense falls into the same sin as the one who injures — 103.a.
+
+The thief was justified by faith — 9.a.
+
+One who desires praise steals from God whatever favor he gains here — 7.a.
+
+No one is righteous from the Law — 11.a.
+
+To what extent the laws of emperors and magistrates ought to be obeyed — 64.b, 65.a and 66.a.
+
+How it ought to be understood that doers of the Law are justified — 8.b.
+
+What the law of faith is — 15.a.
+
+The law of emperors is not above God's Law, but beneath it — 65.a, 66.a.
+
+The law of sin, remitted in spiritual generation, remains in mortal flesh — 73.a.
+
+Liberality toward the needy ought not to be deferred — 111.a.
+
+What perfect liberality is — 109.a.
+
+What foundation liberality ought to have — 110.b.
+
+What measure ought to be observed in liberality — 110.
+
+One ought not to fear being reduced to poverty by liberality — 123.a.
+
+What it means to care for children and neglect the poor — 125.a.
+
+No one can excuse himself from helping the poor by the multitude of his children — 124.b.
+
+Whence the disease of lust comes — 72.b.
+
+When the use of lust is good — Ibid.
+
+<!-- source: PT12 -->
+
+Whether lust was present even in our first parents before the Fall — 74.a.
+
+Lust is more burning than a fever — 86.b.
+
+In whom lust is damnable — 72.a and 86.b.
+
+The evil of lust does not impair the good of marriage — 69.a, 72.a and 86.b.
+
+Lust is not a natural good, but an evil that has befallen mankind — 85.a.
+
+Lust is always evil, yet venial in married persons — 72, 73 and 87.b.
+
+Whence lust takes its name and origin — 85.a.
+
+Nothing makes the tongue guilty except a guilty mind — 137.a.
+
+How the tongue must be bridled — 141.b.
+
+What Linus, Peter's successor, instituted — 57.b.
+
+Gregory instituted litanies — 58.a.
+
+In what respect the rich man differs from the poor — 121.b.
+
+The richer anyone is toward the world, the poorer he is toward God — 120.b.
+
+The first place is the kingdom of heaven; the second, hell; a third is unknown — 208.b.
+
+What shameful gain is — 129.a.
+
+In mourning the dead, sorrow must either be swallowed up or restrained — 173.a.
+
+Let us not contradict God by excessive mourning for a deceased friend — 173.a.
+
+What ought to draw us away from mourning over death — Ibid.
+
+The disadvantages of excessive mourning — 173.b.
+
+How mourning for the dead should be moderated — 172.b, 173.
+
+Let us imitate the nightingale by praising God day and night — 38.b.
+
+The Lycians' ordinance against those who mourn excessively — 173.a.
+
+## M
+
+When and to what extent the civil magistrate ought to be obeyed — 64.b and 65.a.
+
+The duties of the civil magistrate — 65.b and 66.a.
+
+Why the magistrate, even a heathen one, ought to be honored — 65.b.
+
+Which magistrates ought to be called happy — Ibid.
+
+The magistrate subjects his will to priests in God's affairs — 66.a.
+
+The higher magistrate must always be preferred to the lower — 65.a and 66.b.
+
+Slanderers are entangled in snares and cast down — 141.a.
+
+Mammon, the god of avarice among the Syrians — 39.b.
+
+Mary ought not to be worshiped — 47.
+
+Whether Mary, the Lord's mother, died or was buried — 47.a.
+
+How Mary was formerly worshiped by women in Arabia — Ibid.
+
+Why Scripture is silent concerning Mary's death — Ibid.
+
+How the memory of martyrs ought to be celebrated — 46 and 47.a.
+
+Astrology makes God the author of evils — 41.a.
+
+To devote attention to astrology is especially contrary to Christians — Ibid.
+
+The art of astrology must be shunned by Christians — Ibid.
+
+Whence the good fruit of marriage comes — 72.a.
+
+How great is the happiness of a marriage brought about through the Church — 69.b.
+
+Whether marriage ought to be contracted between persons worn out with age — 57.a.
+
+Marriage ought to be contracted with the consent of parents — 74.
+
+Lies do not deceive for long — 139.b.
+
+The fabrications of lying are difficult and laborious — 140.b.
+
+Every kind of lying must be most carefully avoided — 139.a.
+
+How many kinds of lying there are — 138.a.
+
+Two kinds of lies in which there is no great fault — 139.a.
+
+What a lie is — 136.b, 137.b.
+
+Not every lie is equally sinful — 138.b.
+
+How lying and concealing the truth differ — 139.a.
+
+It is not lying to say something false which we believe to be true — 136.b, 137.
+
+It is not lawful to lie for humility's sake — 138.b.
+
+The perfect man ought not to lie for the sake of temporal life — 139.a.
+
+Who is rightly or wrongly said to lie — 136.b.
+
+A cheap and simple table is the mother of health — 90.b, 91.a.
+
+Let us ascribe good merits to God, not to ourselves — 8.b.
+
+Human merits merit nothing — 13.a.
+
+God crowns not our merits, but His own gifts — 14.b and 15.
+
+Our merits ought not to be exaggerated — 7.b.
+
+Let us never boast of our merits, for they themselves are God's gifts — 15.a.
+
+What ought to be thought concerning merits — 18.a.
+
+The recompense of merits is reserved for the other life — 196.b.
+
+What the testimony of merits is like — 9.b.
+
+Sinners cannot have merit — 2.a.
+
+“Mine” and “thine” are the cause of all disputes — 106.a, 133.b.
+
+A soldier is better lost in battle than safe in battle [so printed] — 161.b.[^v2-index-soldier]
+
+Christ's miracles in the three persons raised from the dead are testimonies to the resurrection — 179.a.
+
+Mercy is commanded to all — 111.a.
+
+Who should be helped by mercy — 96.b, 97.a.
+
+A proclamation of God's mercy and loving-kindness — 79.b.
+
+We owe mercy to all, but must consider who asks for it fraudulently — 109.a.
+
+What each of the ancient bishops instituted for the celebration of Mass — 57.b.
+
+Human misery is medicine, not a penal sentence — 151.b.
+
+How offenders ought to be admonished — 101.a.
+
+Moderation is best in every matter — 81.b.
+
+<!-- source: PT13 -->
+
+To wish to die when one ought not is a mark of womanish timidity — 172.b.
+
+Let us die with Christ, that we may also live with Him — 170.b.
+
+By dying, the godly return to true life — 171.b.
+
+Death is a relief and an end of evils — 170.a.
+
+Death is destroyed by the corruption of the body — Ibid.
+
+Why death ought to be tolerable — 170.b.
+
+Christ's death is more effectual for good than our sins are for evil — 15.b.
+
+Death is common to all and unavoidable — 170.b.
+
+Why death ought to be despised — 173.b.
+
+Why death is better than life — 169.b.
+
+Why death ought not to be mourned — 170.a.
+
+Death is the limit of troubles, the end of evils, etc. — 170.b.
+
+Death is feared both impiously and in vain — 171.a.
+
+Why death and persecution ought not to be feared by the godly — 158.a.
+
+How many things death signifies in the Scriptures — 167.b.
+
+Death is the end of nature, not of punishment — 170.b.
+
+No death is evil except that which death follows — Ibid.
+
+Death is not perpetual — 183.b.
+
+The death which a good life has preceded is not evil — 171.a.
+
+Death came to mankind through the error of life, not with God as its author — 169.a.
+
+Death belongs not to nature, but to wickedness — 168.b.
+
+Why the death of the godly is called good, even though it is a punishment — 171.a.
+
+The first death is the cause of the second; the second is the punishment of the first — 169.b.
+
+The first death takes away the unwilling soul; the second retains it unwillingly — 168.b.
+
+The first and second deaths were appointed because of sin — 169.a.
+
+What death is according to Scripture — 168.a.
+
+What death is — 167.b, 168.a and 186.a.
+
+Death is nothing when life departs — 168.a.
+
+How much harsher the second death is than the first — 210.a.
+
+Death is threefold according to Scripture — 169.b.
+
+Death is a testimony of life, etc. — 170.a.
+
+Whence death takes its name — 168.a.
+
+God did not establish death in the beginning, but afterward gave it as a remedy — 168.b.
+
+We all fear the death of the flesh; few fear the death of the soul — 171.b.
+
+Why even the saints try to defer death — Ibid.
+
+Through death let us pass fearlessly to the assembly of saints — 170.a.
+
+Let no one inflict death upon himself — 172.
+
+Holy Scripture shows four deaths — 168.b.
+
+The certainty of death and the uncertainty of life's brevity must always be considered — 172.a.
+
+Why God appointed an undetermined day of death — Ibid.
+
+The hour of death ought to be awaited, not summoned of one's own accord — Ibid.
+
+The idea of death is terrible, not death itself — 170.a.
+
+Three kinds of death — 168.a.
+
+Whether the dead know what is done here — 44.b.
+
+Whether and how the dead ought to be mourned — 172.b and 173.
+
+The ungodly dead are reserved for future torments — 208.a.
+
+In what stature the dead will rise — 176.a.
+
+Hell immediately receives the ungodly dead — 208.a.
+
+Moses is a figure of those who pray — 30.b, 31.a and 35.b.
+
+How Moses cried to God — 21.b and 27.b.
+
+How mad it is to prefer the world's delights to eternal things — 199.a.
+
+We strive to please the world with greater care than God — 77.b.
+
+The world, surrounding us on every side, attacks us through five gates — 78.b.
+
+In as many thousands of years as the days in which the world was made, it will be consummated — 192.a.
+
+The whole world stands and is preserved by discipline — 64.a.
+
+The sea-moray — 85.a, 86.a.
+
+Mutius — 159.a.
+
+A loan given at usury brings harm both to the lender and to the borrower — 128.a.
+
+One ought to lend to God rather than to men — 117.b.
+
+How wretched is the condition of one who borrows at usury — 127.b.
+
+To borrow is to cast oneself into slavery — 127.a.
+
+Why one ought not to borrow — Ibid.
+
+What sort of life a borrower leads at first, and what sort afterward — Ibid.
+
+Those who borrow at usury receive poison in place of remedies — 133.a.
+
+To avoid being compelled to borrow, we must consider our own expenses — 127.b.
+
+Borrowing is a beginning of falsehood and an occasion of ingratitude — 127.
+
+## N
+
+Nebuchadnezzar established a sacrilegious law — 64.b.
+
+Let no one exalt himself above another — 4.b.
+
+King Ninus, the inventor of idols — 40.a.
+
+A good name is better than great riches — 119.b.
+
+It is better to marry than to burn — 68.a.
+
+Naked we are born, naked we are reborn, naked we hasten to heaven's gate — 126.b.
+
+What form of divine worship Numa had — 42.b.
+
+How money ought to be used — 120.b.
+
+Marriage is good even amid the evil of lust — 72.b, 86.b.
+
+Marriage is good because of three things — 71.a.
+
+Why and when marriage is good — 70.b.
+
+Marriage does not make us hateful to God — Ibid.
+
+Marriage is not an impediment in the path of virtue — Ibid.
+
+What marriage would have been in Paradise, and what it is now — 69.
+
+<!-- source: PT14 -->
+
+Whether second, third and fourth marriages are permitted — 75.
+
+That marriage was instituted by God — 69.b.
+
+Christ Himself approved marriage by His presence and gift — 70 and 71.a.
+
+Why God instituted marriage — 70.b and 71.b.
+
+Let anyone who condemns marriage be anathema — 71.b.
+
+The Church glorifies, praises and honors marriage — 70.a.
+
+Those who regard marriage as abominable are reproved — Ibid.
+
+The good of marriage is not blameworthy because of the evil of incontinence — 73.b.
+
+The threefold good of marriage — Ibid.
+
+The abuse of good marriage is evil — 71.b.
+
+What the lawful use of marriage is — Ibid.
+
+The permission of marriage is good; concupiscence is evil — 72.a and 86.b.
+
+Whether the bond of marriage remains even in a barren union — 74.b.
+
+The evil of lust ought not to be imputed to marriage — 72.b.
+
+Both the new and the old law favor marriage — 71.a.
+
+## O
+
+How and when the rebuke of another's sin ought to be undertaken — 100.b.
+
+Detraction must be avoided even concerning true and manifest things — 141.a.
+
+Kinds of detraction — 138.b.
+
+Rest ought not to be sought before the battle — 155.b.
+
+What perfect hatred is — 94.a.
+
+No one has good works from himself — 3.b.
+
+Whence and when works are good — Ibid.
+
+Our works are nothing in comparison with our debts — 6.a.
+
+The good works of all the saints are nothing when compared with Christ's merits — 6.b.
+
+Works arise from faith and necessarily follow it — 8, 9.a.
+
+Works follow election; they do not precede it — 9.a.
+
+We do not have good works from ourselves, nor do we merit eternal life by them — 10.a.
+
+No works please God without faith — 10.
+
+Works, however upright, do not suffice to make the heart upright without faith — 10.b.
+
+Works do not justify — 11, 12, 13.
+
+Works indeed shine before men, but not before Christ — Ibid.
+
+All human works and righteousness are nothing in comparison with God — Ibid.
+
+Works without Christ avail nothing — 13.a.
+
+How our works must be rolled upon the Lord — 14.a.
+
+All good works and effects in us come from God — 13.b, 14, 15, 16.a.
+
+How works are to be done so as to be great — 16.b.
+
+The greater the works we have done, the smaller the things we ought to say about ourselves — Ibid.
+
+Works ought not to be boasted of — 16, 17, 18.a.
+
+How good works are done unjustly — 17.a.
+
+Having received grace, let us attribute good works to God, not to ourselves — Ibid.
+
+How good works ought to be done — 17.b, 18.a.
+
+By our works we merit nothing, but merely discharge a debt — 16.a.
+
+For one who does great things not to know that he does great things is great and rare virtue — 7.a.
+
+We cannot work except insofar as we are evil — 3.a.[^v2-index-working]
+
+No one can work well unless he has been justified — 2.b.
+
+Let God's laborer await his reward in the other life, not here — 12.a.
+
+The worker of righteousness ought not to boast — 16.a.
+
+How good works ought to be forgotten — 16.b.
+
+The remembrance of good works makes them vain and empty — 16.
+
+What the beginning of good works is — 17.a.
+
+Riches are an occasion of disputes, etc. — 135.b.
+
+No work demands God's recompense as a debt — 11.a.
+
+Who ought to be regarded as richest of all — 115.a.
+
+What the order of divine redemption is among the saints — 198.b.
+
+Why the oracles fell silent when Christ was born — 43.b.
+
+Christ Himself prescribed a form of prayer so that we might be heard more readily — 33.b.
+
+One who neglects the practice of prayer has no outstanding endowment in his soul — 32.b.
+
+A rule of prayer handed down by the Master of the nations — 32.a.
+
+In praying let us imitate Christ and the apostles — 30.b, 31.
+
+The stronger we are in prayer, the weaker Satan will be in attacking us — 30.b.
+
+What one who prays ought to think if he is not heard immediately — 29.b, 30.b.
+
+Why those who pray ought to stand — 30.a.
+
+It is impossible for one who prays continually to fall into sin — 31.a.
+
+One saint avails more by praying than innumerable sinners by fighting — 26.b.
+
+How one ought to pray, and with what attention of mind, reverence, humility, etc. — 22.b, 23.
+
+Why prayer should be offered at fixed intervals of time — 24.a.
+
+What it is to pray always and with unwearied prayers — Ibid.
+
+What one who prays may undoubtedly hope for — 27.b.
+
+Why those who pray are not always heard — 28.
+
+How great is the madness of one whose mouth prays while his mind wanders abroad — 23.b.
+
+What it is to pray in the spirit, and likewise in the flesh — 21.a.
+
+What it is to pray in God's sight — 23.a.
+
+Whoever does not desire to pray is dead — 32.b.
+
+How frequently prayers ought to be offered — 24.a.
+
+<!-- source: PT15 -->
+
+When prayers may be offered more conveniently — 24.b.
+
+A devout mind, not a place, commends prayer — 25.a.
+
+By prayer God is conquered, being overcome — 27.a.[^v2-index-victus]
+
+In prayer, words are necessary for us, not for God — 22.a.
+
+The prayers of the saints resist God's wrath — 27.a.
+
+Frequent prayers are the weapons and defenses of the saints — 28.a.
+
+Which prayers God despises — 28.
+
+The united force of the Church's prayers is pleasing to God — 32.a.
+
+Christ taught that prayer should be public, not private — Ibid.
+
+Let us use the prayer prescribed by God's Son, which is most efficacious — 33.b.
+
+One must apply oneself to prayer and persevere in it — 30.b and 31.
+
+The prayers of the godly prevail over the arms, cavalry and armies of the ungodly — 27.a.
+
+What bending the knees and rising again in prayer signify — 30.a.
+
+Those who live in manifest offenses must be cast out from common prayer — 29.a.
+
+The etymology of prayer, and what it signifies in Scripture — 21.a.
+
+The disadvantages of wordy prayer — 21.b.
+
+What the order of prayer ought to be — 21.b, 22.a.
+
+The business of prayer is conducted more by groans than by words — 22.a.
+
+Four kinds of prayer — 22.
+
+Two modes of prayer — 22.b.
+
+At the time of prayer we ought to enter the heavenly court — 23.b.
+
+The power and efficacy of prayer — 26.b, 27, 28.a.
+
+What prayer ought to be like — 21, 22.a.
+
+Prayer proceeding from a blushing conscience itself blushes — 21.a.
+
+Prayer ought to be brief and frequent — 21.b.
+
+What the best prayer is — Ibid.
+
+In what temple prayer ought to be offered — 22.a, 24.b, 25.a.
+
+In what places prayer ought to be offered — 24.b, 25.a.
+
+Prayer requires the mind rather than the voice — 24.a.
+
+Prayer is the light of the soul — 26.b.
+
+Prayer makes men temples of God — 27.a.
+
+Prayer is a most steadfast shield — Ibid.
+
+Prayer, before it has yet gone out from our mouth, is written in God's book — 27.b.
+
+What prayer penetrates heaven, and what does not — Ibid.
+
+How silent prayer is a cry before God — Ibid.
+
+Useless prayer — 28.a.
+
+Prayer grows heavy with sin and is far from God — Ibid.
+
+Prayer is hindered in two ways — 29.a.
+
+Why, when about to pray, we look toward the east — 30.a.
+
+When about to pray, let us raise our eyes and minds to heaven after Christ's example — Ibid.
+
+What chamber one about to pray ought to enter — 25.a.
+
+Let us pray not only for ourselves, but also for emperors, brethren and all men — 32.a.
+
+Why kisses were formerly forbidden to women — 84.b.
+
+Examples show that bones may very easily be clothed with flesh — 181.b.
+
+How the whole man can be restored from small bones — 181.b, 182.a.
+
+## P
+
+One who receives the Savior's peace contracts the world's enmity — 163.b.
+
+How we ought to be peaceable even with the enemies of peace — 94.a.
+
+A certain Pambus could not fulfill in his whole life the single verse of the Psalm, “I said, I will keep my ways,” etc. — 77.b.
+
+Bread offered to a hungry person bears fruit like grain — 116.b, 118.b, 119.
+
+Paphnutius opposed the enemies of marriage — 75.b.
+
+What the administration of the Paraclete is — 62.b.
+
+One who has received the Paraclete can neither flee persecution nor buy himself out of it — 34.b.
+
+Why holy parents do not also beget holy children — 74.b.
+
+Pastors may not flee in persecution — 126.a.
+
+A father who leaves riches to his children has driven the wretched into endless precipices — 125.b.
+
+Who is a transgressing and treacherous father — 124.b.
+
+What a father who truly loves his children ought chiefly to do — Ibid.
+
+One who fears to suffer cannot belong to Him who suffered — 34.b and 162.a.
+
+To be willing to suffer is the covenant of the godly with Christ — Ibid.
+
+A patient man is better than a mighty man — 160.b.
+
+How the patient man avenges himself upon his adversary — 139.b.
+
+Patience has God as its debtor — 95.b.
+
+To abuse God's patience brings great condemnation — 185.a.
+
+By patience every injury is broken, every pain is lightened — 95.b.
+
+Nothing more grievous to enemies can befall them than the patience of the godly — 96.a.
+
+The godly conquer by patience, not by hand-to-hand combat — 96.b.
+
+To conquer by patience is greater than to overcome by the sword — Ibid.
+
+The whole natural order shows God's power in raising the flesh — 178.b.
+
+The sadness of the sufferer is better than the gladness of the offender — 96.b.
+
+What domestic peace is — 65.b.
+
+How a poor man is richer than a rich one — 126.a.
+
+Who is truly poor — 116.a.
+
+Why God presents the poor to be fed by the rich, although He Himself could feed them — 110.b.
+
+How the poor should be received, according to Christ's saying — 110.a.
+
+<!-- source: PT16 -->
+
+In what respect the poor surpass the rich — 131.b.
+
+One will never lack poor people — 123.b.
+
+One ought to give to the poor cheerfully and abundantly — 122.
+
+Whether anyone injures the poor by retaining his own possessions — 120.b.
+
+We can never do as much for the poor as Christ has done for us — Ibid.
+
+Whatever we give to the poor profits ourselves — 119.a.
+
+What we give to the poor we place in the Lord's hands — 118.b.
+
+From what one ought to give to the poor — 119.a, 121.a.
+
+What is given to a poor person is not a gift, but a loan — 119.a.
+
+We bestow on the poor not what is ours, but what is theirs — Ibid.
+
+It is better not to give to the poor than to give from usury — 132.b.
+
+One who has mercy on the poor lends to God at interest — 117.a.
+
+The condition of the poor man is much better than that of the avaricious rich man — 131.a.
+
+It is better to live in poverty than to borrow much at usury — 128.a.
+
+Why we observe the sins of others — 141.b.
+
+Sinners ought always to fear, but especially when they are not corrected — 155.a.
+
+Sins are diminished in the godly in this life, but cease only at death — 78.a.
+
+When one sin is suppressed, another arises, etc. — Ibid.
+
+By God's just judgment, each person dies for his own sin — 169.a.
+
+That every sin is a lie — 140.b.
+
+That every sin is pride — 115.a.
+
+One who wishes to render something from his own trembles at sin — 5.b.
+
+It is better to be a humble sinner than a proud righteous man — 6.b.
+
+Which sinners God hears, and which He does not — 29.a.
+
+It is a sinner's utmost evil when he is not corrected by God — 154.b.
+
+Whence remission of sins must necessarily be obtained — 10.a.
+
+Remission of sins is not the merit of goodness, etc. — 11.b.
+
+Money ought not to be hoarded even from just resources — 132.b.
+
+Money is provision for man's journey: much is a burden; a moderate amount is useful — 122.b.
+
+How retained money perishes, but scattered money bears fruit — 123.b.
+
+What the use of money ought to be — 119.b.
+
+Why money is called *chrēmata* by the Greeks — 115.a.
+
+Who is the master of money, and who its slave — Ibid.
+
+Who the perfect are — 100.
+
+What perjury is — 137.a.
+
+Persecution ought not to be fled for a twofold reason — 161.a.
+
+Those who contend that one ought to flee in persecution are refuted — Ibid.
+
+What should be done when more frequent persecutions threaten — 159.b.
+
+The outcome of persecution is the proving and disproving of faith — 147.b.
+
+The end of persecution is God's glory, which proves and disproves — 148.a.
+
+Whether one ought to flee in time of persecution — 161, 162.a.
+
+In time of persecution and temptation, let us imitate the serpent — 35.b.
+
+Persecutors are neighing horses — 165.b.
+
+Those who have begun well must persevere, etc. — 35.a.
+
+Eternal salvation is promised to those who persevere to the end — Ibid.
+
+What regard for persons ought to be observed in love — 97.a.
+
+Whether regard for persons ought to be had in doing good — 108.b, 109.a.
+
+We often do not know what ought to be asked of God — 25.b, 29.b, 30.a.
+
+What things chiefly ought to be asked of God, and in what order — 25.b, 26.a.
+
+When asking for things that benefit us and that befit God to give, let us not cease until we receive — 31.b.
+
+Petition to God is not bounded by words — 21.a.
+
+The story of Peter being recalled to the cross — 161.a.
+
+Peter also yielded to Paul when he preached the truth — 60.a.
+
+Why the Pharisee in the Gospel went away empty from the temple — 6.a.
+
+Philosophy and human traditions ought not so much to be shunned as refuted — 53.a.
+
+That philosophy ought to be guarded against — 52.a.
+
+The simple truth of fishermen excludes the words of philosophers — 51.b.
+
+Those who presume upon their own strength are compared to madmen — 5.b.
+
+That there ought not to be pictures in the Church — 41.a.
+
+Why the godly perish together with the ungodly in common calamities — 166.b.
+
+The godly ought always to be sober — 89.
+
+Let the godly, despising the world, give earthly things to Christ, being about to receive heavenly things — 116.b.
+
+The godly imitate the earth in giving — 118.b, 119.b.
+
+The godly are most fiercely attacked by three enemies — 73.b.
+
+The godly are governed by the Lord as a pupil by a teacher — 149.b.
+
+Let the godly fear prosperity more than adversity — 155, 156.a.
+
+What the godly should consider, so that strength and faith may grow in them, etc. — 165.b.
+
+Why God sometimes indulges the godly and sometimes chastens them — 149.a.
+
+Why it goes ill with the godly in this life and well with the ungodly — 153.b, 156.b.
+
+It is no wonder that Satan lies in wait for the godly — 163.b.
+
+The strength of the godly must be referred to God alone — 165.b.
+
+The labors of the godly are training, not damnation — 152.a.
+
+<!-- source: PT17 -->
+
+None of the godly is without temptation — 160.b.
+
+The battle of the godly, etc. — 164.a.
+
+The cause of their evils makes the godly strong beneath the cross — 162.b.
+
+The godly man is not abandoned in temptation, but proved — 165.b.
+
+Pliny the Younger testifies to the Christians' innocence — 159.a.
+
+Though spiritual punishment is remitted in the saints, bodily affliction is not relaxed — 166.a.
+
+Polycarp's reply to Marcion — 54.b.
+
+Repentance in the future life will be fruitless — 208.a.
+
+There is no time for repentance after this life — 208.b.
+
+Certain persons freed from gout by fasting — 92.b.
+
+Certain peoples mourn men's births and celebrate their deaths — 173.a.
+
+Drinkers' entreaties over their cups — 88.b.
+
+To foreknow things not yet born and to discern things dissolved are equally easy for God — 184.b.
+
+Who is rightly called a preacher — 114.a.
+
+Affliction follows the trumpet of preaching — 163.a.
+
+There are differing degrees of rewards in the other life, but no envy — 197.a.
+
+The rewards of merits are distributed by grace, not by merit — 198.a.
+
+One ought not to presume upon one's own working, but upon Christ's grace — 5.
+
+Why God's ears are always ready for the prayer of good men — 33.a.
+
+Princes ought to obey their own laws — 66.a.
+
+The ordinances of princes do not take precedence over ecclesiastical ordinances — Ibid.
+
+The Promiser of salvation must be awaited — 199.b.
+
+By what right anyone may possess private property — 135.b.
+
+That one ought especially to grieve in prosperity — 155.a.
+
+There will be no excuse on judgment day for those who do not forgive their neighbor — 98.a.
+
+Who one's neighbor is, and how many neighbors each person has — 94.a, 97.b.
+
+The saints' grievous battle against the enemy within — 79.b.
+
+Whence shame comes — 69.b.
+
+That there is no purgatory — 208 and 209.a.
+
+## R
+
+Let stolen things be restored either to those from whom they were taken or to the poor — 121.a.
+
+Let us not accumulate a multitude of sins in the hope of redemption — 85.b.
+
+Entrance into the kingdom of heaven lies open only through bitter experiences — 163.a.
+
+By what right the kingdom of heaven ought to be sought — 7.b.
+
+The rule of faith — 54.b.
+
+Rules for guarding against and avoiding heresies — 54.b and 55.
+
+A rule to be retained in ceremonies — 59.a and 60.b.
+
+Regulus — 159.a.
+
+Christ did not burden religion with ceremonies, but freed it — 59.b and 61.b.
+
+The reproof of the wicked ought to be despised — 140.a.
+
+To seek rest in this life is foreign to the Christian profession — 155.a.
+
+The same bodies will rise, not different ones — 175.b.
+
+Bodies will rise in a moment — Ibid.
+
+Bodies will rise without defect or deformity — 177.a.
+
+For what reasons each of those who rise will have his own form — 177.b.
+
+All will rise because of Him who rose first — 183.b.
+
+All will rise, but not all to glory — 186.a.
+
+After the resurrection there will be no remnants of corruption — 177.
+
+The whole natural order demonstrates the future resurrection of the flesh — 177.b.
+
+The nature of the phoenix demonstrates the resurrection of the flesh — 180.a.
+
+Whether there will be marriage after the resurrection — 176.b.
+
+After the resurrection there will be no other restoration — 185.b.
+
+Whether sex is to be changed in the resurrection — 177.a.
+
+Those who deny the resurrection are convicted by examples from Scripture — 179.b.
+
+We may not doubt the resurrection — 183.b.
+
+Sure testimonies of the resurrection — 178.b.
+
+Whence the possibility of the resurrection is evident — Ibid.
+
+The hope of the resurrection in Christ's body — 179.a.
+
+Because of his hope of the resurrection, Joseph takes care for his bones — 180.b.
+
+The whole natural order convicts those who contradict the resurrection — 180.a.
+
+The governance of the world is a testimony to the resurrection — 182.a.
+
+Wonder at the resurrection is removed by the rotting of seeds — 182.b.
+
+The benefits of the resurrection — 185.b.
+
+Faith in the resurrection is gathered from three things — 182.b.
+
+The resurrection of the dead is the confidence of Christians — 175.a.
+
+Why the resurrection is not incredible — 181.a.
+
+The resurrection accomplished in the Head will also occur in the members — 181.b.
+
+Resurrection is a work of divine power; gathering together is the work of angels — 176.a.
+
+The resurrection of so many and such great bodies in so brief a time is most worthy of wonder — Ibid.
+
+The resurrection will be at the age of a perfect man — Ibid.
+
+The resurrection will occur in an indivisible instant and point of time — 176.b, 177.a.
+
+Why the resurrection is believed with difficulty — 181.b.
+
+The resurrection of the flesh is asserted from the fable of the Hydra — 181.b.
+
+<!-- source: PT18 -->
+
+What resurrection is — 185.a.
+
+That dead bodies will rise by the power of God's voice is beautifully confirmed — 176.b.
+
+At what age they will rise — Ibid.
+
+As Christ rose, so shall we also rise.
+
+The possibility of raising bodies, both recently dead and long dead — 177.a.
+
+The possibility of raising the dead is clear from creation — 182.a.
+
+Raising the dead is easier for God than creation — 181.b.
+
+The raising of Lazarus shows the resurrection — 182.a.
+
+God's recompenses, which we ought not to forget — 14.b.
+
+Four recompenses — Ibid.
+
+The Romans can offer no reason why they did not receive Christ — 43.
+
+Why the Romans, who received the gods of all nations, refused to receive Christ — 43.a.
+
+The Romans' decree concerning the reception of gods — Ibid.
+
+The Romans' opinion that all gods ought to be worshiped by a wise man — Ibid.
+
+## S
+
+What sacraments Christ instituted — 57.a.
+
+Eternal salvation is promised to those who persevere, not to those who begin — 35.a.
+
+Why the saints ought to be courageous in temptations — 158.b.
+
+All saints, none excepted, are without scourges [so printed] — 163.b.[^v2-index-scourges]
+
+Why the saints are refined by tribulations — 151.a.
+
+Why the saints do not feel wounds in torments — 162.b.
+
+How the saints rejoice more when condemned than when acquitted — 159.b, 162.a.
+
+How the saints ought to conduct themselves in prosperity and adversity — 145.a.
+
+The saints retain their brightness, like gold, in prosperity and adversity — 157.a.
+
+The saints also are compelled to pray for their sins — 3.b.
+
+Let the saints desire to be praised in the other life, not in this one — 7.b.
+
+The saints are vessels of mercy, not vessels of merits — 14.b and 15.a.
+
+All saints have been enriched with good things — 15.b.
+
+The saints neither see nor hear what is done in this life — 44.b.
+
+The departed saints help us with their prayers — Ibid.
+
+The saints do not wish divine worship to be offered to them — 45.a.
+
+The saints can provide no aid of mercy — Ibid.
+
+The saints do not need our glorification — 45.b.
+
+How the saints ought to be venerated — 46, 47.a.
+
+No saints are reproached because of married life — 67.b.
+
+Saints also were friends of God in marriage — 70.a.
+
+How saints were rich — 126.a.
+
+No one is ever justified in the saints — 45.b.
+
+The dead saints have not yet received joy, but await us — 196.b.
+
+If anything in the saints is praiseworthy, God alone is praiseworthy in them — 7.a.
+
+Even the holiest are scourged because of sins — 151.a.
+
+The abuse of the veneration of saints — 46.b.
+
+The groans and prayers of the saints are cries in God's ears — 27.b.
+
+The condition of the saints after departure from this life — 44.
+
+None of the saints ought to be invoked — 44.b.
+
+What the veneration of saints was like in Cyril's time — 45.b.
+
+How anyone can and ought to call himself holy without pride — 5.b.
+
+How great the saints' splendor will be in the other life — 195.
+
+None of the saints is crowned without a contest — 163.b.
+
+Why power over the saints is given to sinners — 151.a.
+
+Satan is an old and practiced adversary — 206.a.
+
+Whence Satan had hatred for man — 21.b.
+
+While Satan weakens the flesh, he strengthens the mind — 80.a.
+
+When and how Satan destroys himself in the godly — 206.a.
+
+Why Satan now minimizes sin, now exaggerates it — 206.b.
+
+When Satan wounded Job, he armed him more strongly against himself — 80.a.
+
+Satan is more to be feared when he creeps in secretly — 205.b.
+
+How Satan ought not only to be put to flight, but also to be crushed — 159.b.
+
+In how many ways Satan lays snares — 206.a.
+
+Satan has harmed once; when he now wishes to harm, he is conquered — 80.a.
+
+Whence Satan and the Devil take their names — 200.a.
+
+Satan was not created a devil, but was changed into the nature of a demon — 200.b.
+
+Whence Satan is called the Devil — Ibid.
+
+Whether Satan sees inward thoughts — 203.b.
+
+Satan attacks us with our own weapons and steals victory from us — 204.b.
+
+Whom Satan can harm — Ibid.
+
+What Satan's operations are — 201.b.
+
+What Satan's arts are — Ibid.
+
+How great is Satan's grief at man's superiority — Ibid.
+
+That Satan is permitted nothing against God's servants — 152.b, 153 and 204.a.
+
+Satan has no power over animate or inanimate things unless it is permitted — 153.a.
+
+With what diligence Satan's snares must be guarded against — 205.b and 206.
+
+<!-- source: PT19 -->
+
+Why God grants Satan power to do harm — 204.b.
+
+What Satan's power is — 205.a.
+
+How great Satan's power is — 206.b.
+
+Satan's disposition and snares — 202.a.
+
+Why Saul was stripped of his dignity — 65.a.
+
+Why Scripture was divinely arranged so as to furnish material even to heretics — 52.a.
+
+Scripture ought to be preferred to all the writings of bishops — 62.a.
+
+In the future age there will be no deliverance — 208.b.
+
+What it is to sow in the flesh and to sow in the spirit — 79.a.
+
+It is no wonder that graves are opened at the Lord's command — 176.b.
+
+Care for the buried is more a consolation of the living than an aid to the dead — 174.a.
+
+Why every discourse is subject to contradiction — 52.b.
+
+The serpent's prudence ought to be imitated in persecutions — 35.b and 164.b.
+
+Let us, His servants, suffer willingly, since our Lord has suffered — 158.a.
+
+Christ's future severity toward the ungodly, and clemency toward the godly — 188.a.
+
+What Sixtus, eighth from Peter, instituted — 57.b.
+
+Man and wife are the first bond of human society — 71.a.
+
+What Soter, thirteenth from Peter, instituted — 58.a.
+
+One who places hope in man incurs a curse — 7.b.
+
+Let us hope for greater things than those taken away from us here — 156.a.
+
+One who hopes in God with his whole mind is never deceived — 35.a.
+
+Hope of salvation must be conceived when God corrects, is angry, etc. — 148.a.
+
+Spiritual things are firm, immovable, etc. — 123.a.
+
+When “spirit” in Scripture is understood of the Holy Spirit — 200.b.
+
+Eagerness to please by beauty does not come from an upright conscience — 143.b.
+
+What the proud ought to consider and ponder — 143.a.
+
+Pride must be guarded against even in good deeds — 145.a.
+
+Pride must be shunned, for it changed even the prince of angels into the Devil — 144.a.
+
+Pride is the cause of all evils — 142.b.
+
+Pride is the greatest sin because it alone has no excuse — 145.b.
+
+Pride, the beginning of sin, contaminates even outstanding virtues — 144.a.
+
+Pride, the greatest offense, brought the almighty Physician down from heaven — 143.a.
+
+Nothing is worse than pride — 142.b.
+
+Nothing is more destructive than pride, for it empties out even spiritual riches — 143.b.
+
+Pride does works similar to charity's — 144.a.
+
+Pride alone is a great offense, the head of all sins — 143.a.
+
+When pride is removed, riches do no harm — 126.a.
+
+The beginning of pride is not to know the Lord — 143.b.
+
+The distinction between pride and envy — 145.a.
+
+Impenitence accompanies pride — 143.a.
+
+That pride comes from the Devil — 142.b, 143.a.
+
+One ought not to be proud or boast in one's own strength — 4, 5, 6, 7.
+
+One who is proud of good things loses their reward — 144.a.
+
+Do not be proud, since God's Son was made humble for thee — 143.b.
+
+How great the magnitude of the punishments will be — 190.a.
+
+Future punishments cannot be compared with the torments of this life — 190.b.
+
+The Sibyl's prophecy concerning Christ's last coming — 194.b.
+
+What Syrinus instituted — 58.a.[^v2-index-syrinus]
+
+## T
+
+What Telesphorus instituted — 57.b, 58.a.
+
+One who snatches temporal things loses eternal things — 122.b.
+
+How and to what extent temporal things ought to be asked of God — 25.b and 26.
+
+To be exalted by temporal things does not belong to the Christian religion — 156.b.
+
+The distinction between temporal and eternal things — 197.b.
+
+The present time is a time for sowing, not gathering — 118.b.
+
+Why God permits us to be tempted — 35.a, 36.a.
+
+Every temptation is a proving — 150.a.
+
+Temptation is the Lord's scourge, not the power of temptation — 153.b.[^v2-index-temptation]
+
+How greatly temptation benefits God's servants — 150.b.
+
+The temptation of saints occurs in two ways — 151.b.
+
+Why temptations ought not to be feared — 155.b.
+
+That there are two temptations — 147.b.
+
+In temptation, help must be hoped for from God alone — 165.a.
+
+Temptations, like wind, separate the chaff from the wheat — 157.a.
+
+No force of temptation will take the elect away from Christ's side — Ibid.
+
+When temptations come, help must be sought from the Lord alone — 35.a.
+
+Theotimus, carried away by an impulse of lust — 86.a.
+
+Let one who has risen with Christ flee earthly things — 79.a.
+
+As the earth quickens seeds, so it will restore men — 182.b and 183.a.
+
+The earth, regenerating all things, will not fail to do so in man.
+
+In the Old Testament there is lamentation over the dead; in the New, exultation — 173.b.
+
+Let us transfer our treasures into that life where we shall remain forever — 118.a.
+
+How much better it is to store treasure in heaven than on earth — 117.b.
+
+<!-- source: PT20 -->
+
+Tiberius, a patron of Christians — 43.a.
+
+What the endurance of bodily evils ought to teach the godly — 158.b.
+
+The whole man, in soul and body, will be presented at judgment — 180.b.
+
+How great the power of the angel's trumpet will be — 188.a.
+
+What the tumults of the dead are — 186.a.
+
+Human tradition ought not to be preferred to the divine arrangement — 61.a.
+
+How the Church's traditions ought to be observed — 60.a.
+
+The apostles' traditions also ought to be used, not Scripture alone — 58.b.
+
+The emperor Trajan — 159.
+
+What true and solid tranquility is — 114.b.
+
+An example of trembling at the Lord's coming — 190.b.
+
+Tribulation is medicine, not punishment — 151.b.
+
+Tribulation ought to be chosen rather than prosperity in this life — 156.a.
+
+One ought to consider future benefit, not present tribulation — 149.a.
+
+What the greatest and best business in tribulation is — 154.b.
+
+One who withdraws from the help of the Most High in tribulation falls — 165.b.
+
+That all tribulations are good — 143.b.
+
+Blessedness in the kingdom of heaven follows tribulations — 160.a.
+
+Tribulations come, but do not remain — 160.b.
+
+One ought not to rush voluntarily into tribulations — 164.b.
+
+How a firm foundation should be laid against future tribulations — 154.a.
+
+How God's glory appears most greatly in tribulations — 248.b.
+
+Which is greatest of all tribulations — 165.a.
+
+Why sorrow is inflicted on the godly by the good God — 148.b.
+
+Sorrow according to God's will begets an understanding of life — 147.b.
+
+The sorrow of one who suffers injustice is better than the gladness of one who does it — 156.a.
+
+How great sorrow will be when the last day draws near — 190.a.
+
+## V
+
+Every living man is altogether vanity, even in his virtues — 2.a.
+
+The sweetest word on judgment day will be “Come”; the saddest, “Depart” — 120.a.
+
+Words ought to be construed according to their meanings — 55.a.
+
+How gentle words soothe wrath — 107.a.
+
+God's truth ought to be followed, not human custom — 61.a, 62.a.
+
+Truth must be sought before judgment — 100.
+
+Truth blushes at nothing except being hidden — 52.b.
+
+Truth is an everlasting and ancient thing — 61.a.
+
+Truth prevails and grows strong forever — 59.a and 61.
+
+God's truth commands; it does not work by imagination — 151.a.[^v2-index-truth]
+
+How great the power of truth is — 49.a.
+
+What followers of truth ought to do against falsehoods — 53.b.
+
+Nothing can prescribe against truth — 61.a.
+
+What Victor instituted — 58.a.
+
+Victory is not glorious where the contests are not laborious — 160.a.
+
+There can be no victory unless a battle precedes it — 157.a.
+
+With alternating efforts we ought to rebuke and entreat — 99.b.
+
+By what means necessary sustenance can be procured — 128.a.
+
+The widow in the Gospel confounds all rich people — 116.b.
+
+Let every Christian watch, awaiting the last day — 191.b.
+
+Vincent the martyr — 162.b.
+
+It is often better to be conquered than to conquer — 96.b.
+
+Those who take vengeance for themselves offend God — 103.a.
+
+Those soaked in wine all seem equal to themselves — 91.b.
+
+Why wine was given to mankind by God — 87.b.
+
+Wine does not spare even its own author — 92.b.
+
+The nature of the viper — 76.b.
+
+Who is called a man of riches — 114.a.
+
+A man endowed with reason is recognized by gentleness — 106.a.
+
+How virgins ought to be subject to Christ — 67.b.
+
+Aaron's rod is a witness to the resurrection — 181.a.
+
+Moses' rod is a witness to the resurrection — Ibid.
+
+Virginity cannot be commanded, but may be desired — 67.b.
+
+Whence virginity took its beginning — 67.a.
+
+Praiseworthy virginity detracts nothing from marriage — 67.b.
+
+The Church glorifies virginity and honors chaste marriage — 70.a.
+
+All virtues must be hoped for only from the Lord of hosts — 3.b.
+
+What virtues are like without humility — 6.b.
+
+True virtue requires nothing except God's grace, etc. — 17.a.
+
+Virtue cannot grow together with vices — 79.b.
+
+The highest virtue is to love even those who are hostile to us.
+
+Whether we shall eat in eternal life — 176.a.
+
+Eternal life is equal, but the lights of merits will shine with differing brightness — 196.b.
+
+Eternal life is God's gift, not the reward of good deeds — 11.b.
+
+The whole ordering of life must be placed in the future judgment — 193.b.
+
+What the joy of the future life is like — 197.a.
+
+The glory of the future life cannot be explained in words — 197.b.
+
+The distinction between this life and the future life — 197.a.
+
+The evils of this life ought not to be compared with future glory — 197.b.
+
+Eternal life is given by grace — 12.b.
+
+The whole life of unbelievers is sin — 10.b.
+
+<!-- source: PT21 -->
+
+A good life is God's grace — 12.a.
+
+How life and death agree — 169.b.
+
+Life is a road to death, and is itself death — 171.a.
+
+Life is not for food, but food for life, etc. — 90.a.
+
+A prosperous life ought not to be chosen and an adverse one avoided; both must be guarded against — 155.b.
+
+Why we ought to love the future life more — 199.a.
+
+To give life to an inanimate thing and to quicken the dead belong to the same power — 184.b.
+
+Vices must be carefully watched, and the heads of those reborn immediately cut off — 79.b.
+
+Vices put to flight always return — 78.a.
+
+All other vices prevail only in evil deeds; pride must be guarded against even in good deeds — 145.a.
+
+Vices must be renounced like a heavy burden — 76.b.
+
+Let us live each day as though we were to be judged on the next — 191.b.
+
+What vengeance is lawful — 106.a.
+
+Since we cannot govern the measure of vengeance, let us have nothing to do with it — 103.a.
+
+Man's will follows God's grace and is joined beneath it — 8.a.
+
+Men's wills make them both rich and poor — 116.a.
+
+Pleasure is the Devil's hook, etc. — 86.a.
+
+An evil vow ought not to be repaid for an evil deed — 103.b.
+
+Let the voice “Arise, ye dead” always sound in our ears — 191.b.
+
+Why Uzziah was afflicted with leprosy — 65.a, 115.b.
+
+From whom usury may lawfully be exacted — 134.a.
+
+In how many passages of Scripture usury is condemned — 132.b.
+
+Nothing is more shameful or cruel than usury — 132.a.
+
+Usury is winding like a serpent — 135.a.
+
+Why usury is called *tokos* by the Greeks — 114.a, 135.a.
+
+Even small gifts are usury — 128.b.
+
+What usury is — Ibid.
+
+In what things usury occurs — Ibid.
+
+The wonderful nature of the usury conducted with God — 118.a.
+
+Usury is the offspring of vipers — 114.a.
+
+The increase of usury alone is infinite — 130.b.
+
+One who takes usury from the poor exceeds all humanity — 132.b.
+
+A usurer's money is like the bite of an asp — 127.a.
+
+A usurer who does not desist is cast out of the Church — Ibid.
+
+It is better to marry a wife than to be wounded by hidden darts — 68.a.
+
+The apostles also had wives — 71.b.
+
+What sort of wife ought to be chosen — 76.b.
+
+## X
+
+The guest-houses of the ancient Church — 108.b.
+
+## Z
+
+Zeal must be tempered with mercy — 99.a.
+
+Zeal which denies pardon is fury — Ibid.
+
+Zeno of Elea — 159.a.
+
+What Zephyrinus instituted — 58.a.
+
+**THE END.**
+
+<!-- Editorial footnotes and original marginal annotations -->
 [^v2-pre-titus]: The title page cites Titus 2 without verse numbers; the passage is Titus 2:11–13. Its wording is translated as printed, including *illuxit* (“hath shone forth”), *salutifera omnibus hominibus* (“bringing salvation to all men”), and *illustrationem gloriae* (“the appearing of the glory”). Familiar English biblical phrasing is used where it agrees with this Latin; the Latin has not been replaced by another version.
 [^v2-pre-highness]: The dedication alternates the honorific abbreviations *T. C.* and *C. T.*; both are rendered “Your Highness.” The address, rank, and territorial titles follow the printed dedication.
 [^v2-pre-luther]: These are Musculus's references as printed: “Tom. 4. fo. 106,” “fo. 130. fa. 2,” and “Tom. 2. Gene. fo. 232. fa. 2.” The quotations are translated from the Latin given here. The particular collected edition of Luther intended by these volume and folio references has not been independently established, and the quotations have not been collated against Luther's own text.
@@ -9995,3 +16975,569 @@ I say plainly to you: God hates all sins—lying, perjury, theft, and the rest. 
 [^v2-xxii-m29]: Margin: “The distinction between pride and envy.”
 [^v2-xxii-m30]: Margin: “Every sin is pride, yet pride itself is far distinguished from the other sins.”
 [^v2-xxii-m31]: Margin: “Pride is therefore the greatest sin, because it alone has no excuse.”
+
+[^v2-xxiii-n01]: The unusual phrase “in tribulatione murmuris, doctrina tua eis” is translated as printed; no other biblical wording has been substituted.
+[^v2-xxiii-n02]: The print labels the sowing-in-tears quotation Psalm 124; it corresponds to Psalm 126:5–6 in common English numbering, 125 in the usual Vulgate numbering. The printed citation is retained.
+[^v2-xxiii-n03]: The Letter to Zenas circulated under Justin's name; the attribution here reproduces Musculus's heading without establishing Justin's authorship.
+[^v2-xxiii-n04]: The print reads “aram,” “altar,” within the winnowing image. This is retained rather than silently changed to “aream,” “threshing floor.”
+[^v2-xxiii-m01]: Margin: “God tries in one way, the devil in another.”
+[^v2-xxiii-m02]: Margin: “Sorrow according to God's will produces understanding of life.”
+[^v2-xxiii-m03]: Margin: “There are two temptations.”
+[^v2-xxiii-m04]: Margin: “The outcome of persecution is the approval and rejection of faith.”
+[^v2-xxiii-m05]: Margin: “The effect and operation of affliction in the Church.”
+[^v2-xxiii-n05]: The extract prints “ter lapidatum,” “stoned three times.” This differs consequentially from 2 Corinthians 11:25, which distinguishes three beatings with rods from one stoning; the source wording is retained.
+[^v2-xxiii-m06]: Margin: “The end of persecution is the glory of God, who approves and rejects.”
+[^v2-xxiii-m07]: Margin: “Righteousness is perfected in iniquity, which is permitted by God for the proving of faith.”
+[^v2-xxiii-m08]: Margin: “Scourges are not to be believed destruction, nor penal death.”
+[^v2-xxiii-m09]: Margin: “Hope of salvation is to be recognized when God corrects, chastises, is indignant, and is angry.”
+[^v2-xxiii-m10]: Margin: “We are corrected in the present world for this reason: that we may obtain rest in the future.”
+[^v2-xxiii-m11]: Margin: “God's glory appears especially in tribulations.”
+[^v2-xxiii-m12]: Margin: “Why sorrowful things are inflicted upon the godly by the good God.”
+[^v2-xxiii-m13]: Margin: “Affliction is a sign that we are a care to God.”
+[^v2-xxiii-m14]: Margin: “Why all sufferings are good.”
+[^v2-xxiii-n06]: The title To a Sick Friend and attribution to Jerome are reproduced as printed; this is not an independent authentication of the letter's authorship.
+[^v2-xxiii-n07]: The printed word is read as “eligendarum,” “to be chosen,” in the phrase about nurturing powers. Its awkward sense is retained rather than silently replacing the word with a conjecture.
+[^v2-xxiii-m15]: Margin: “Why the Lord wished his own to rejoice in persecution.”
+[^v2-xxiii-m16]: Margin: “Why God sometimes indulges the godly and sometimes chastises them.”
+[^v2-xxiii-m17]: Margin: “Why God permits his own to be tried and swiftly rescues them in temptation is declared by an example.”
+[^v2-xxiii-m18]: Margin: “The present tribulation is not to be considered, but the future benefit from affliction.”
+[^v2-xxiii-m19]: Margin: “How the afflicted soul hastens toward eternal rest is shown by a comparison.”
+[^v2-xxiii-m20]: Margin: “How necessary and useful the cross is for the godly is demonstrated by comparisons.”
+[^v2-xxiii-m21]: Margin: “We are ruled by the Lord as a pupil by his teacher.”
+[^v2-xxiii-m22]: Margin: “It is confirmed by sayings of the Gentiles that the cross is both fruitful and useful for the godly.”
+[^v2-xxiii-n08]: The heading is printed “SERM. AD LIPPI.” Its addressee and work are not securely identified here; “Lippus” is a literal expansion, not a verified attribution.
+[^v2-xxiii-n09]: The Questions on the Old and New Testament circulated under Augustine's name and are conventionally associated with Ambrosiaster; compare [Souter’s CSEL 50 edition in the Perseus catalogue](https://atlas.perseus.tufts.edu/library/urn%3Acts%3AlatinLit%3Astoa0022a.stoa001.opp-lat1/). Musculus's attribution and numbering are retained.
+[^v2-xxiii-m23]: Margin: “Why God mingles scourges with his gifts.”
+[^v2-xxiii-m24]: Margin: “Why the life of the elect is disturbed.”
+[^v2-xxiii-m25]: Margin: “Why God is indignant with his own in this life.”
+[^v2-xxiii-m26]: Margin: “Every temptation is a proving and, as it were, an interrogation.”
+[^v2-xxiii-m27]: Margin: “How God scourges the good through the evil is declared by a comparison.”
+[^v2-xxiii-m28]: Margin: “No one becomes known to himself except through temptation.”
+[^v2-xxiii-m29]: Margin: “A sure inference that the tried man is among the number of the elect.”
+[^v2-xxiii-m30]: Margin: “Why the righteous are proved.”
+[^v2-xxiii-m31]: Margin: “What the end of all bodily torments is.”
+[^v2-xxiii-m32]: Margin: “How much temptation profits God's servants is shown by Job's example.”
+[^v2-xxiii-n10]: On True Innocence and its Augustine attribution follow Musculus's heading; the compilation's traditional attribution does not establish Augustine's authorship of the collection.
+[^v2-xxiii-m33]: Margin: “Why power over the saints is given to sinners by God.”
+[^v2-xxiii-m34]: Margin: “Why it is necessary for the godly to suffer reproaches from the ungodly.”
+[^v2-xxiii-m35]: Margin: “Why the saints are refined by tribulations.”
+[^v2-xxiii-m36]: Margin: “Why God permits his own to be troubled.”
+[^v2-xxiii-m37]: Margin: “Even the holiest are scourged because of sins.”
+[^v2-xxiii-m38]: Margin: “For what cause God scourges some and allows others to go unpunished.”
+[^v2-xxiii-m39]: Margin: “Why the good God mingles bitter things with felicities.”
+[^v2-xxiii-m40]: Margin: “Tribulation is medicine, not punishment; it is chastisement, and not condemnation.”
+[^v2-xxiii-m41]: Margin: “The godly do not fear to be scourged, but to be disinherited.”
+[^v2-xxiii-m42]: Margin: “Each one is necessarily scourged for his sins.”
+[^v2-xxiii-m43]: Margin: “Misery is medicine, not a penal sentence.”
+[^v2-xxiii-m44]: Margin: “Why God gives his own happiness and adds scourges.”
+[^v2-xxiii-m45]: Margin: “The temptation of the saints occurs in two ways.”
+[^v2-xxiii-m46]: Margin: “Through bitter things God teaches his own to love better things.”
+[^v2-xxiii-m47]: Margin: “Why God scourges his own.”
+[^v2-xxiii-m48]: Margin: “The labors of the godly are exercise, not condemnation, nor can they be compared with Christ's labors.”
+[^v2-xxiii-m49]: Margin: “Great labors bring perpetual glory.”
+[^v2-xxiii-m50]: Margin: “To be humbled is a good sign.”
+[^v2-xxiii-m51]: Margin: “God acts in one way with the ungodly, in another with the godly. The godly and the ungodly conduct themselves in one way and another under the cross.”
+[^v2-xxiii-m52]: Margin: “Why God punishes sins and also bestows prosperity.”
+[^v2-xxiii-m53]: Margin: “That nothing is permitted to Satan against God's servants is proved from the history of Job.”
+[^v2-xxiii-n11]: The images “drop from a bucket,” “dust of a threshing floor,” and “spittle” follow the printed excerpt; the wording is not replaced with another version of Isaiah's imagery.
+[^v2-xxiii-n12]: The print has “cohabitationis,” “cohabitation,” in the list of reasons for permitted temptation. This unusual reading is retained rather than silently emended to a different reason.
+[^v2-xxiii-n13]: The On Job heading and Origen attribution are retained as supplied by Musculus; they do not establish the authorship of this transmitted homiletic material.
+[^v2-xxiii-m54]: Margin: “Nothing is permitted to Satan against the household of faith from his own power, and for what causes the right of temptation is granted to him.”
+[^v2-xxiii-m55]: Margin: “The heat of persecution is the tenor of faith.”
+[^v2-xxiii-m56]: Margin: “Great is God's goodness, which permits Satan nothing, not even against animals, except where he knows it will benefit the godly.”
+[^v2-xxiii-m57]: Margin: “Satan has no power over the godly except what is permitted by God.”
+[^v2-xxiii-m58]: Margin: “Why it goes ill with the godly in this life, well with the ungodly.”
+[^v2-xxiii-m59]: Margin: “Scourges are to be referred to God, not to the devil.”
+[^v2-xxiii-m60]: Margin: “In temptation glory is to be given to God, and power is not to be attributed to the devil.”
+[^v2-xxiii-m61]: Margin: “Temptation is the Lord's scourge, not the tempter's power, in which even the hairs of the saints are numbered.”
+[^v2-xxiii-m62]: Margin: “How much is conceded to the devil in tempting.”
+[^v2-xxiii-n14]: The opening prints “terram” (“earth”) twice, followed later by the explicit “petram Christum Iesum” (“the rock, Christ Jesus”). Both are retained.
+[^v2-xxiii-n15]: The first clause prints “cum iam corripimur,” without “non”; the second says “cum iam non corrigimur.” The resulting apparent contradiction is retained rather than supplying an unprinted negative.
+[^v2-xxiii-m63]: Margin: “How a firm foundation must be laid and a house built before the tempest arises.”
+[^v2-xxiii-m64]: Margin: “How the saints ought to conduct themselves in prosperity and adversity.”
+[^v2-xxiii-m65]: Margin: “Defenses against temptations must be sought in peace.”
+[^v2-xxiii-m66]: Margin: “What the greatest and best business in tribulation is.”
+[^v2-xxiii-m67]: Margin: “What the terrible and extreme evil under affliction is.”
+[^v2-xxiii-m68]: Margin: “Why one should pray for the scourges of this life.”
+[^v2-xxiii-m69]: Margin: “The saints ought to desire afflictions, lest we be reserved for eternal punishments.”
+[^v2-xxiii-n16]: The print reads “in stemmate” in the athletic image; “in the arena” conveys the setting, but the transmitted Latin wording is irregular and has not been silently treated as a secure reading of the usual sporting term.
+[^v2-xxiii-m70]: Margin: “Peace is dangerous to faith.”
+[^v2-xxiii-m71]: Margin: “To whom the cross and affliction are troublesome and adverse. For whom there is no pain from evils.”
+[^v2-xxiii-m72]: Margin: “Why the misfortune of the ungodly, not of the godly, must be lamented.”
+[^v2-xxiii-m73]: Margin: “To seek rest is alien to the Christian profession.”
+[^v2-xxiii-m74]: Margin: “Why one should grieve in prosperity.”
+[^v2-xxiii-m75]: Margin: “Unexercised faith grows languid, and peace is the corruption of faith.”
+[^v2-xxiii-m76]: Margin: “Why temptations are not to be feared.”
+[^v2-xxiii-m77]: Margin: “Leisure must not be sought before the battle.”
+[^v2-xxiii-m78]: Margin: “Those who are not in labor with the saints are spectators and do not receive the crown of victory.”
+[^v2-xxiii-m79]: Margin: “Christ, sought in leisure, is not found.”
+[^v2-xxiii-m80]: Margin: “Prosperous life must not be chosen and adversity avoided, but both must be guarded against.”
+[^v2-xxiii-m81]: Margin: “Prosperous things are more to be feared by the godly than adverse things.”
+[^v2-xxiii-m82]: Margin: “The saints vainly hope for present good things and promise themselves worldly happiness.”
+[^v2-xxiii-m83]: Margin: “Whether tribulation or the prosperity of this life should rather be desired and chosen.”
+[^v2-xxiii-m84]: Margin: “Sorrow is better than gladness.”
+[^v2-xxiii-m85]: Margin: “The bitter cup of tribulation is to be preferred to sweet delights.”
+[^v2-xxiii-m86]: Margin: “The things which we hope for are greater than those which are taken away here.”
+[^v2-xxiii-m87]: Margin: “Friendship with this world is enmity with God, and conversely.”
+[^v2-xxiii-m88]: Margin: “God is more angry when he is not angry; therefore it should be desired that he be angry.”
+[^v2-xxiii-m89]: Margin: “Why the godly and ungodly are not punished equally, but only the godly.”
+[^v2-xxiii-m90]: Margin: “Why it goes well with the ungodly.”
+[^v2-xxiii-m91]: Margin: “Those who are not in labor with the saints are spectators and do not receive the crown of victory.”
+[^v2-xxiii-m92]: Margin: “Why one should not murmur that the evil flourish in this life.”
+[^v2-xxiii-m93]: Margin: “The effect and operation of affliction in the Church.”
+[^v2-xxiii-n17]: The abbreviated heading “DE TEMPO. BARA.” is translated conservatively as On the Barbarian Time; it reproduces the collection's designation without independently establishing the exact work or textual recension.
+[^v2-xxiii-m94]: Margin: “Temptations, like wind, separate chaff from wheat.”
+[^v2-xxiii-m95]: Margin: “There can be no victory unless a battle precedes.”
+[^v2-xxiii-m96]: Margin: “The saints retain their splendor, like gold, in prosperity and adversity. The contrary is the case with the ungodly.”
+[^v2-xxiii-m97]: Margin: “No force of temptation can take the elect away from Christ's side.”
+[^v2-xxiii-m98]: Margin: “Why Christians ought not to fear afflictions.”
+[^v2-xxiii-m99]: Margin: “That the godly and the ungodly bear the cross differently is shown by most beautiful comparisons.”
+[^v2-xxiii-m100]: Margin: “Faith quickens, not when received, but when guarded in afflictions.”
+[^v2-xxiii-m101]: Margin: “We must persevere under the cross also to stir others to constancy.”
+[^v2-xxiii-m102]: Margin: “Why death and persecution are not to be feared by the godly.”
+[^v2-xxiii-m103]: Margin: “The servant must suffer, because the Lord suffered first.”
+[^v2-xxiii-m104]: Margin: “Why the saints ought to be of strong mind in temptations.”
+[^v2-xxiii-m105]: Margin: “To seek rest is alien to the Christian profession.”
+[^v2-xxiii-m106]: Margin: “He who refuses to bear the cross is disowned and alien to faith.”
+[^v2-xxiii-m107]: Margin: “It is magnificent to praise God even in adversity.”
+[^v2-xxiii-m108]: Margin: “Temptations are not to be feared.”
+[^v2-xxiii-m109]: Margin: “He who avoids the cross casts away Christ.”
+[^v2-xxiii-m110]: Margin: “The impatient heap up graver evils for themselves.”
+[^v2-xxiii-m111]: Margin: “Under the cross let us consider the labors and troubles which men undergo for temporal things.”
+[^v2-xxiii-m112]: Margin: “The endurance of evils in bodily things admonishes the godly what they ought to suffer.”
+[^v2-xxiii-m113]: Margin: “An exhortation to perseverance under the gravest persecution, taken from the constancy and endurance of the Gentiles.”
+[^v2-xxiii-n18]: The taunts are printed “Sarmenticios” and “semissios.” The literal renderings retain the wordplay connected with execution by burning; the following description prints “dimidii assis,” half a board or plank.
+[^v2-xxiii-n19]: The printed “rogo se secundum matrimonium dedit” presents the pyre as the foundress's second marriage; the wording is retained. Historical names and anecdotes in this extract follow Musculus's text without silent correction.
+[^v2-xxiii-n20]: Both the Greek utterance and the source's following Latin explanation are translated, preserving their repetition and the Latin's interrogative form.
+[^v2-xxiii-m114]: Margin: “Antonius's saying against the constancy of the martyrs.”
+[^v2-xxiii-m115]: Margin: “The innocence of the Christians reported by Pliny the Younger to Trajan.”
+[^v2-xxiii-m116]: Margin: “What must be done when persecutions threaten more frequently.”
+[^v2-xxiii-m117]: Margin: “The saints, having once accepted the condition of suffering, rejoice more when condemned than when acquitted.”
+[^v2-xxiii-m118]: Margin: “The stronger and more constant we are, the weaker Satan is, and conversely, etc.”
+[^v2-xxiii-m119]: Margin: “Labors generate glory and offer crowns.”
+[^v2-xxiii-n21]: The source's harpist sentence prints “neque nervum intendit, ut non abruptum pati,” an irregular construction with a negative. Its awkward form is reflected here; the following contrast with over-loosening is retained without silently supplying a smoother Latin reading.
+[^v2-xxiii-m120]: Margin: “Where there are many struggles, there are many crowns.”
+[^v2-xxiii-m121]: Margin: “Where labor is greater, there fruit also is greater.”
+[^v2-xxiii-m122]: Margin: “Victory is not glorious unless the struggles are laborious.”
+[^v2-xxiii-m123]: Margin: “Present evils must be endured until the promised blessedness comes.”
+[^v2-xxiii-m124]: Margin: “Under the cross we must hope most firmly in God, to whom all things yield and difficult things become easy.”
+[^v2-xxiii-m125]: Margin: “Why God sometimes permits his own to be afflicted longer.”
+[^v2-xxiii-m126]: Margin: “What must be done when God delays help.”
+[^v2-xxiii-m127]: Margin: “None of the saints is without temptation; and why God sometimes keeps the godly longer under the cross.”
+[^v2-xxiii-m128]: Margin: “Why God turns joys into mourning is shown by a comparison.”
+[^v2-xxiii-m129]: Margin: “Tribulations come, but do not remain, because the godly are always victors in every affliction.”
+[^v2-xxiii-n22]: The concluding body text prints the redundant “in pugna praelio,” both translated here; both body and margin conclude “in fuga salvus,” “safe in flight.”
+[^v2-xxiii-m130]: Margin: “A twofold reason why persecution should not be fled.”
+[^v2-xxiii-m131]: Margin: “An answer to the objections of those who think that one should flee in persecution.”
+[^v2-xxiii-m132]: Margin: “It is ours to stand and not flee; it is God's to protect, if he wishes.”
+[^v2-xxiii-m133]: Margin: “Whether one should flee in persecution or not.”
+[^v2-xxiii-m134]: Margin: “After Christ's example, deliverance under the cross must be asked by persisting, not by fleeing.”
+[^v2-xxiii-m135]: Margin: “Christ commands his own to shine as sons of light, not to be hidden by flight as sons of darkness.”
+[^v2-xxiii-m136]: Margin: “A soldier lost in battle is better than one safe in flight.”
+[^v2-xxiii-n23]: No author heading is printed above the opening extract of Question XII. The passage corresponds to [Tertullian, On Patience 11](https://www.tertullian.org/latin/de_patientia.htm), but the collection begins with the abbreviated, irregular “Multiplicia spiritus incitamenta iaculis.” Its reference to darts and its “cedas,” “yield,” are retained; no missing author heading or smoother opening has been inserted.
+[^v2-xxiii-m137]: Margin: “A worthy saying which ought to be in the mouth of all the godly under the cross.”
+[^v2-xxiii-m138]: Margin: “Pastors are not permitted to flee in persecution.”
+[^v2-xxiii-m139]: Margin: “He who fears to suffer cannot belong to him who suffered.”
+[^v2-xxiii-m140]: Margin: “The saints, having once accepted the condition of suffering, rejoice more when condemned than when acquitted.”
+[^v2-xxiii-m141]: Margin: “The history of Peter recalled to the cross from his flight.”
+[^v2-xxiii-m142]: Margin: “The greater the injury, the greater patience should be, by which Satan is especially frustrated.”
+[^v2-xxiii-m143]: Margin: “The cause of evils makes the godly strong under the cross.”
+[^v2-xxiii-m144]: Margin: “By God's power the saints are stronger than their torturers.”
+[^v2-xxiii-m145]: Margin: “Why the saints do not feel their wounds in torments.”
+[^v2-xxiii-n24]: The source explicitly names James in connection with the statement about present discipline and its subsequent peaceful fruit. The familiar biblical parallel is Hebrews 12:11; the source's attribution is retained.
+[^v2-xxiii-m146]: Margin: “Before preaching there is no tribulation, but affliction follows the trumpet of preaching.”
+[^v2-xxiii-m147]: Margin: “It is shown by examples that entrance into the kingdom of heaven is open only through bitter things.”
+[^v2-xxiii-m148]: Margin: “The soul joining itself to God's Word immediately has enemies.”
+[^v2-xxiii-m149]: Margin: “Why Satan lies in wait for the godly, and that this ought not to be wondered at, is declared by an example.”
+[^v2-xxiii-m150]: Margin: “None of the saints has been crowned without a struggle.”
+[^v2-xxiii-m151]: Margin: “All the saints, none excepted, are subjected to scourges.”
+[^v2-xxiii-m152]: Margin: “A sure inference that the tried man is among the number of the elect.”
+[^v2-xxiii-m153]: Margin: “The progress of the faithful does not come about without temptation.”
+[^v2-xxiii-m154]: Margin: “He who receives the Savior's peace contracts the world's enmity.”
+[^v2-xxiii-n25]: The extract announces “these two” instances of prudence but includes only the first. Its quotation of the serpent's sentence uses “custodies” and reciprocal guarding of head and heel; that wording is retained instead of substituting a standard English form of Genesis 3:15.
+[^v2-xxiii-m155]: Margin: “When God's grace and peace are very near us.”
+[^v2-xxiii-m156]: Margin: “The righteous man is without fear because every creature serves him.”
+[^v2-xxiii-m157]: Margin: “In the battle of the godly God joins the encounter, the Lord fights; our battle is Christ's battle, and victory is ascribed to the saints.”
+[^v2-xxiii-m158]: Margin: “Those whom the world rejects, God receives, and conversely.”
+[^v2-xxiii-m159]: Margin: “In creation God is the God of all; but in temptations each of the elect possesses him as his own.”
+[^v2-xxiii-m160]: Margin: “The serpent's prudence is proposed for imitation under persecution.”
+[^v2-xxiii-m161]: Margin: “Under persecution the serpent's nature must be imitated.”
+[^v2-xxiii-m162]: Margin: “We must not rush of our own accord into tribulations.”
+[^v2-xxiii-m163]: Margin: “Why God delays punishment among the godly and does not punish immediately.”
+[^v2-xxiii-m164]: Margin: “Christ, sought in leisure, is not found.”
+[^v2-xxiii-m165]: Margin: “Which signification is greatest.”
+[^v2-xxiii-n26]: The margin prints “significatio,” “signification,” an unexpected label beside the discussion of the greatest tribulation. The label is retained rather than silently replaced by “tribulatio.”
+[^v2-xxiii-m166]: Margin: “To abuse God's patience is great condemnation.”
+[^v2-xxiii-m167]: Margin: “In temptation help must be hoped for and sought from no other source than God.”
+[^v2-xxiii-m168]: Margin: “In temptation the saints are not forsaken, but proved.”
+[^v2-xxiii-m169]: Margin: “He who departs from the help of the Most High in tribulation falls.”
+[^v2-xxiii-m170]: Margin: “What things must be pondered by the godly, that fortitude, faith, and constancy may grow in them.”
+[^v2-xxiii-m171]: Margin: “The salvation and fortitude of the godly under the cross must be referred to God alone.”
+[^v2-xxiii-m172]: Margin: “Persecutors are neighing horses, having evil angels as riders.”
+[^v2-xxiii-n27]: The source prints “The same, sermon 42” after Augustine, although this passage appeared above under Bernard, On the Song of Songs, sermon 42 (PA156), and agrees with Bernard 42.4. Both printed placements and the repeated text are retained; the second heading has not been silently reassigned. Unlike PA156, this occurrence reads “Illud ... parit, hoc ... nutrit”; its contrast of “that” and “this” is translated separately (compare the note to the earlier Bernard excerpt in Question V, source folio 156r).
+[^v2-xxiii-n28]: On the Christian Life circulated under Augustine's name; Musculus's heading is retained without claiming independently established Augustinian authorship.
+[^v2-xxiii-m173]: Margin: “It is great wrath when God is not angry with sinners.”
+[^v2-xxiii-m174]: Margin: “From the saints' afflictions the future evils of the ungodly are made manifest.”
+[^v2-xxiii-m175]: Margin: “God is more angry when he is not angry; therefore it should be desired that he be angry.”
+[^v2-xxiii-m176]: Margin: “Although spiritual punishment is remitted for the saints, pressures and torments are nevertheless not remitted.”
+[^v2-xxiii-m177]: Margin: “Why God forgave penitent David and yet punished him.”
+[^v2-xxiii-m178]: Margin: “Why the good are scourged with the evil.”
+[^v2-xxiii-m179]: Margin: “Why the godly perish with the ungodly in common evils.”
+[^v2-xxiii-m180]: Margin: “Why the good are scourged by the evil and with the evil.”
+[^v2-xxiii-n29]: The printed extract has a consequentially misplaced negative: “quibus non per impatientiam mergerentur” and “Bona vero aeterna & magna perdunt.” Both are retained here, although they reverse the argument. [Augustine, On Patience 2.2](https://www.augustinus.it/LATINO/pazienza/pazienza_libro.htm) instead has no negative in the former clause and “non perdunt” in the latter: the patient escape worse evils and do not lose eternal good things. The print also has the awkward “quia quae” before “per patientiam,” treated here as a syntactic duplication.
+[^v2-xxiii-n30]: The print reads “Illa tua nobis benigna animadversio parcit, formidulosa nutrit dissimulatio,” retained despite its difficult second clause. [Bernard, Sermons on the Song of Songs 42.4](https://monumenta.ch/latein/text.php?domain=&hide_apparatus=1&hilite_id=&id=&inframe=1&lang=0&level=3&links=1&rumpfid=Bernardus+Claraevallensis%2C+Sermones+in+Cantica+Canticorum%2C+++42&tabelle=Bernardus_Claraevallensis) has “Illud ... parit, hoc ... nutrit”: kindly correction produces the former result, dreadful disregard nourishes the latter. The parallel is recorded without replacing the collection’s wording.
+[^v2-xxiii-n31]: Joshua 24 prints “affliget nos,” “will afflict us,” after its second-person address. Judith 8 prints “ut probaremur si vere colerent Deum suum,” shifting from “we might be proved” to “they ... their God.” These unusual pronoun shifts are preserved.
+
+[^v2-xxiv-s]: The printed biblical wording, abbreviations, and references are retained. “2 Kings” is 2 Samuel in modern English numbering; Psalms 33 and 115 follow Latin numbering. The source prints “Psalm 31” beside the commendation of the spirit, “Psalm 98” beside “Who shall live” (Latin Psalm 88), and “Ezekiel 13” beside “I will not the death of a sinner” (compare Ezekiel 18:32). “Ecclesiasticus 141” is printed for 41. Wisdom 4 has *in refugio*, “in refuge,” not the usual *in refrigerio*, “in refreshment.” Isaiah 57 ends *praeceditque ante illum*, “and he goeth before him,” retained without harmonizing it with a familiar English version. “See it,” “see the chapter,” and the directions to further text are the compiler's own; no unprinted continuation is supplied.
+[^v2-xxiv-1]: Margin: “Death in the Scriptures signifieth many things.”
+[^v2-xxiv-2]: Margin: “What death is.”
+[^v2-xxiv-3]: Margin: “What death is.”
+[^v2-xxiv-4]: Margin: “What death is according to Scripture.”
+[^v2-xxiv-5]: Margin: “It is declared by examples that death is nothing when life departeth. And whence death is named.” The etymology connects Latin *mors*, “death,” with *morsus*, “bite.” The *Hypomnesticon* is transmitted under Augustine's name; the attribution is retained as Musculus gives it, not asserted as settled authorship.
+[^v2-xxiv-6]: Margin: “What death is, and whither the soul departeth when separated from the body.” The printed heading is *De conso. mortu. lib. 2. cap. 1*; the expanded title and attribution follow the source and have not been independently established.
+[^v2-xxiv-7]: Margin: “There are three kinds of death.”
+[^v2-xxiv-8]: Margin: “Death is threefold according to Scripture.”
+[^v2-xxiv-9]: Margin: “Scripture showeth four kinds of death.” The heading prints *Lib. q. 65. q. 32*; its designation of a collection of sixty-five questions is retained without correcting the cited question number.
+[^v2-xxiv-10]: Margin: “The first death taketh away the unwilling soul. The second holdeth it unwilling.”
+[^v2-xxiv-11]: Margin: “Death is not of nature, but of wickedness.” *Peccandi liberum* means “free from sinning,” with the genitive dependent on *liberum*. Compare Ambrose, *De excessu fratris* 2.48, [Latin text](https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Excessu_Fratris_Sui_Satyri_Libri_Duo%2C_MLT.pdf); this is not permission to sin. Earlier Musculus prints *in labore divino*, “in divine labour,” where the same Ambrosian parallel has *diuturno*, “long-lasting”; the printed reading is preserved and flagged.
+[^v2-xxiv-12]: Margin: “Neither the first nor the second death would have befallen man if sin had not intervened.”
+[^v2-xxiv-13]: Margin: “By God's just judgment each dieth through his own sin.” Musculus prints *Quae duo inter se contraria*, “these two things are contrary to one another,” without a negative. The parallel in Augustine, *Opus imperfectum contra Julianum* 4.33, has *non esse contraria*, “are not contrary”; see the [Latin text](https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Contra_Secundam_Juliani_Responsionem%2C_MLT.pdf). Musculus's contrary reading and his heading *On Care for the Dead*, chapter 3, are retained and flagged, not silently corrected.
+[^v2-xxiv-14]: Margin: “Death came to men not with God as its author, but through error of life.” The opening *Si vides, vide* (“if thou seest, see”) is retained.
+[^v2-xxiv-15]: Margin: “Why God, having appointed death because of sin, did not take it away when sin was forgiven.”
+[^v2-xxiv-16]: Margin: “What the first and second death appointed because of sin are.”
+[^v2-xxiv-17]: Margin: “The first death is the cause of the second. The second death is the punishment of the first.”
+[^v2-xxiv-18]: Margin: “The present life is a great gift of God, but there is more of God's mercy in the hope of the future life.”
+[^v2-xxiv-19]: Margin: “How life and death agree, though they seem most widely separated.” The heading supplies no oration number. The difficult printed Latin reads *vita ex corruptione matre nostra initium sumit, ac semper per corruptionem praesentis transit excessus, donec vitae huius dissolutionem in corruptionem vertat*. Its repeated “corruption,” including *in corruptionem* at the end, is preserved; the syntax of the middle clause remains uncertain. No conjectural “incorruption” has been substituted.
+[^v2-xxiv-20]: Margin: “Because of the innumerable afflictions of this life, death is better than life.”
+[^v2-xxiv-21]: Margin: “There is nothing good in this life, even amid the greatest riches; therefore death is relief and the end of evils.”
+[^v2-xxiv-22]: Margin: “Not death itself, but the opinion of death, is terrible.”
+[^v2-xxiv-23]: Margin: “Death is the testimony of life and the fullness of service.”
+[^v2-xxiv-24]: Margin: “Through death we must go fearlessly unto the council of the patriarchs and the company of the saints.”
+[^v2-xxiv-25]: Margin: “Death must not be lamented, for two causes.” The margin says *duas*, “two,” although the body enumerates three considerations.
+[^v2-xxiv-26]: Margin: “Death is common, equal, and undisputed for all.”
+[^v2-xxiv-27]: Margin: “Death ought to be tolerable, because the debt of death is payment.” The awkward body and margin print *debitum mortis est solutio*. The translation preserves the printed nominative *debitum* rather than silently reading *debiti*, which would give “death is payment of a debt.”
+[^v2-xxiv-28]: Margin: “Death is the bound of afflictions, the end of evils, and was given as a remedy.”
+[^v2-xxiv-29]: Margin: “We must die with Christ, that we may live with him.” The text visibly prints *mors corporis, spiritus vitae*, “death of the body, spirit of life.” Its unusual order is retained rather than silently changed to “life of the spirit.”
+[^v2-xxiv-30]: Margin: “Death is the end of nature, not of punishment.”
+[^v2-xxiv-31]: Margin: “Death is not evil, save that which death followeth.” The margin repeats *mors*; the body explains the evil as what follows death.
+[^v2-xxiv-32]: Margin: “Why the death of the godly is called good, although it is a punishment.”
+[^v2-xxiv-33]: Margin: “Whether it is more cowardly to wish to live long under the fear of death than, by dying once, thereafter not to fear death.”
+[^v2-xxiv-34]: Margin: “That death is not evil which a good life hath preceded.” This extract repeats the earlier passage; it is retained in full.
+[^v2-xxiv-35]: Margin: “Life is the way unto death, and death itself.” Musculus prints *nunquam in eo non agitur, ut mors non veniat*, with a second *non*. Augustine's [*City of God* 13.10](https://www.monumenta.ch/latein/text.php?domain=&hide_apparatus=1&inframe=1&lang=0&level=4&links=1&rumpfid=Augustinus%2C+De+Civitate+Dei%2C+Liber+13%2C++10&tabelle=Augustinus) reads *ut mors veniat*, “that death may come.” The extra negative is preserved and flagged in the translation.
+[^v2-xxiv-36]: Margin: “Death is feared both impiously and in vain.”
+[^v2-xxiv-37]: Margin: “By dying the godly return unto true life; sinners receive life, but return not unto life.”
+[^v2-xxiv-38]: Margin: “Through the corruption of the body death itself is corrupted.” This passage recurs under Question VI, there headed “on Matthew, chapter 10, Homily 35”; here the source prints “on Genesis.” Both headings and both extracts are retained.
+[^v2-xxiv-39]: Margin: “All beware of and fear the death of the flesh, but few the death of the soul.”
+[^v2-xxiv-40]: Margin: “Whence even the saints endeavour to defer death, which they know shall come.”
+[^v2-xxiv-41]: Margin: “The certainty of death, and the uncertainty of life's shortness and its bitterness, must always be set before our eyes.” The margin prints *incertitudo brevitatis*, “uncertainty of shortness,” while the body speaks of the uncertain hour of death. Its wording is retained. The title *On Contrition of Heart* and attribution follow the print; independent authorship has not been established. In the last sentence *perturbat*, “disturbeth,” is retained as printed.
+[^v2-xxiv-42]: Margin: “Why God made the day of death uncertain.”
+[^v2-xxiv-43]: Margin: “Death must not be inflicted upon oneself; one must wait until he who confined us commandeth us to go forth.” The author heading and the introduction “The words of Josephus” are both printed; the extract is Josephus's reported speech within the work attributed to Hegesippus.
+[^v2-xxiv-44]: Margin: “By Job's example it is shown that the hour of death must be awaited, not voluntarily summoned.” The composite Job quotations are translated as printed, including “because I am ungodly, why have I not died?”; they have not been replaced with the wording of a modern Bible.
+[^v2-xxiv-45]: Margin: “It is the part of a fearful man to wish to die when he ought not.”
+[^v2-xxiv-46]: Margin: “It is most beautifully shown that death must not be inflicted upon oneself.”
+[^v2-xxiv-47]: Margin: “The dead must not be lamented.”
+[^v2-xxiv-48]: Margin: “By Christ's example we are taught how we ought to weep for the dead.”
+[^v2-xxiv-49]: Margin: “How mourning for the departed ought to be moderated.” The print reads *infelicitatis*, “unhappiness,” before *aut incredulitatis*, “or unbelief”; no conjectural “unfaithfulness” is substituted.
+[^v2-xxiv-50]: Margin: “We must beware lest through immoderate mourning we contradict God.”
+[^v2-xxiv-51]: Margin: “What ought to withdraw us from mourning over death.”
+[^v2-xxiv-52]: Margin: “Certain peoples mourned men's births and celebrated their deaths; the Church imitated this custom in venerating the saints.”
+[^v2-xxiv-53]: Margin: “The ordinance of the Lycians against those who mourned immoderately.”
+[^v2-xxiv-54]: Margin: “In mourning for the departed grief must either be swallowed up or restrained.”
+[^v2-xxiv-55]: Margin: “From the nature of the earth it is shown that mourning must be moderated.”
+[^v2-xxiv-56]: Margin: “The harms which arise from immoderate mourning.”
+[^v2-xxiv-57]: Margin: “Let us learn from husbandmen that the dead must not be mourned.” The opening prints *tantis iam olim bonis fruituri simus*. *Olim* can refer to the future as well as the past; the translation takes it prospectively with *fruituri*, “destined one day to enjoy.” The heading “on 1 Corinthians, chapter 5” is retained.
+[^v2-xxiv-58]: Margin: “Why death must be despised, and why the dead must not be lamented.” See the different heading attached to the repeated extract in Question IV.
+[^v2-xxiv-59]: Margin: “In the Old Testament, lamentation over the dead; in the New, exultation.”
+[^v2-xxiv-60]: Margin: “The bodies of the saints must be honourably buried.”
+[^v2-xxiv-61]: Margin: “It is proved by the testimonies and examples of Scripture that the funerals of the righteous must be dutifully attended.”
+[^v2-xxiv-62]: Margin: “The earth covered not the bodies of many saints, but no one separated any of them from heaven and earth.”
+[^v2-xxiv-63]: Margin: “The care and pomp of burial are rather comforts of the living than aids of the dead.”
+[^v2-xxiv-64]: Margin: “The bodies of the saints must be honourably buried, not as an aid to the departed, but for other most evident causes.” The repeated material from the earlier two extracts is printed again and retained in full.
+
+[^v2-xxv-o]: The outline prints *multiplicatione membrorum*, “multiplication of members”; the full question instead prints *mutilatione*, “mutilation.” The outline’s fourth item has *descendant*, “descend,” whereas the question has *discedant*, “go.” Both distinctions are preserved.
+[^v2-xxv-s]: Scripture references and wording follow this edition. Its “Isaiah 62” passage corresponds to Isaiah 65:17; “Job 9” to Job 19:25–27; and the passage headed “Philippians 3” to Colossians 3:4. Daniel 12 prints *ut videant semper*, “that they may see for ever”; Matthew 22 prints “are the angels” without a word meaning “like”; Isaiah 66 ends *ad satietatem visionis*, rendered literally. These readings are retained, not conformed to another biblical text.
+[^v2-xxv-1]: **Margin:** Whether the blind, lame, and maimed shall rise with the same bodily defect. The scan clearly prints *ardere*, “burn” or “long ardently,” in *nisi integram ardere*. The English gives a tentative sense of this unusual construction. The parallel in [Tertullian, *De resurrectione carnis* 57](https://www.documentacatholicaomnia.eu/1003/1001/0160-0220%2C_Tertullianus%2C_De_Resurrectione_Carnis%2C_MLT.html) has *credere*, “believe”; that reading has not been substituted.
+[^v2-xxv-2]: **Margin:** Not other bodies, but the same bodies, shall rise.
+[^v2-xxv-3]: **Margin:** Flesh formed in the womb through nine months shall rise in a moment. The printed *semen consequentiae* is rendered literally “the seed of succession,” apparently referring to the continuation of offspring.
+[^v2-xxv-4]: **Margin:** Resurrection shall take place in a point of time by divine power, but the gathering by angels. The enlarged image reads *impositae telluri*, “the overlying earth”; the ligature at the end of *impositae* is confirmed by a second reader. The dative construction is regular.
+[^v2-xxv-5]: **Margin:** At what age or stature the dead shall rise.
+[^v2-xxv-6]: **Margin:** It is more wonderful that so many and such great things shall happen in a moment than that resurrection is possible.
+[^v2-xxv-7]: **Margin:** Resurrection shall take place at the age of a perfect man.
+[^v2-xxv-8]: **Margin:** Whether we shall eat in the other life.
+[^v2-xxv-9]: **Margin:** At what age we shall rise.
+[^v2-xxv-10]: **Margin:** Whether there shall also be marriage after resurrection.
+[^v2-xxv-11]: **Margin:** With what swiftness resurrection shall take place.
+[^v2-xxv-12]: **Margin:** It is no wonder that the graves of the dead are opened at the Lord's command, since the whole earth is shaken by one thunderclap.
+[^v2-xxv-13]: **Margin:** That the bodies of the dead shall rise by the power of God's voice is most beautifully confirmed.
+[^v2-xxv-14]: **Margin:** What kind of body shall rise.
+[^v2-xxv-15]: **Margin:** Bodies shall rise without fault, corruption, or deformity.
+[^v2-xxv-16]: **Margin:** God, as a wonderful craftsman, shall with marvellous swiftness restore the body as it had consisted.
+[^v2-xxv-17]: **Margin:** At what age we shall rise.
+[^v2-xxv-18]: **Margin:** The possibility of raising recent and most ancient corpses is declared by a likeness.
+[^v2-xxv-19]: **Margin:** Whether sex shall be changed in resurrection.
+[^v2-xxv-20]: **Margin:** Whether maimed bodies shall rise maimed.
+[^v2-xxv-21]: **Margin:** Reasons why each of those rising shall have his own form.
+[^v2-xxv-22]: **Margin:** Restoration of the flesh is easier unto God than its first establishment.
+[^v2-xxv-23]: **Margin:** The whole nature of things showeth that there shall be a resurrection of the flesh.
+[^v2-xxv-24]: **Margin:** The flesh also, wherever it is, is held in deposit with God, and shall be restored unto the soul in resurrection.
+[^v2-xxv-25]: **Margin:** The confidence of Christians is the resurrection of the dead, which even the Gentiles who deny it confirm by their funeral rites. The source prints the grammatically irregular *hoc credere veritatis cogit*, rendered according to its apparent meaning, “truth compelleth us to believe this.”
+[^v2-xxv-26]: **Margin:** Believing the resurrection of Christ, we believe ours also; therefore let us not grieve for those whom we believe not to have perished.
+[^v2-xxv-27]: **Margin:** Certain and irrefutable testimonies of the future resurrection.
+[^v2-xxv-28]: **Margin:** Both flesh and soul shall be presented in judgment, that each may receive from God the judgment of good or contrary desert.
+[^v2-xxv-29]: **Margin:** The possibility of the future resurrection is manifest from this: someone shall more easily be made what he was than what he was made when he was not.
+[^v2-xxv-30]: **Margin:** The whole nature of things showeth God's patience in raising the flesh. [So printed.] The margin visibly prints *Patientiam Dei*, “God’s patience,” rather than the expected *potentiam*, “power.”
+[^v2-xxv-31]: **Margin:** God is Lord of those dying and rising, whose is nothingness itself, whose also is the whole. The body begins abruptly *Dominus omnium morientium surgentiumue, ad hoc morieris vt pereas*. In the fuller [Tertullian, *Apologeticum* 48.9](https://tertullian.org/latin/apologeticus.htm), the opening addresses man as lord of creatures and asks a rhetorical question. The English follows that construction without supplying omitted words or inserting a negative. Musculus’s marginal interpretation, which speaks of God, is separately preserved.
+[^v2-xxv-32]: **Margin:** God is God of the living, and God of the sleeping fathers; therefore they live.
+[^v2-xxv-33]: **Margin:** Our bodies fall into the earth like grains and rise again.
+[^v2-xxv-34]: **Margin:** Christ's miracles wrought upon three raised persons are testimonies of the future resurrection. The printed claim that Christ said nothing unto the young man at Nain is retained; it differs from the command recorded at Luke 7:14.
+[^v2-xxv-35]: **Margin:** Christ gave hope of resurrection in his own body.
+[^v2-xxv-36]: **Margin:** Flesh falleth and riseth again. The print has *diurna*, “daily,” in *perpetuo esse ac diurna non potest*; the awkward wording is retained rather than silently substituting the probable *diuturna*, “lasting.”
+[^v2-xxv-37]: **Margin:** How at God's command the flesh returneth into the earth and is raised again to be joined unto the soul.
+[^v2-xxv-38]: **Margin:** Those denying resurrection are refuted by many examples of Scripture. The repeated *Quaero Rubin* is printed as “I seek Reuben,” rather than the “Let Reuben live” of Deuteronomy 33:6. This wording has not been silently replaced.
+[^v2-xxv-39]: **Margin:** The whole nature of things refuteth those who gainsay the resurrection of the flesh.
+[^v2-xxv-40]: **Margin:** The nature of the phoenix, a little Arabian bird, showeth the resurrection of the flesh.
+[^v2-xxv-41]: **Margin:** The Gentiles who deny resurrection of the flesh declare resurrection in their own fables. The mythological names and combinations follow the printed account, including Pelops and Amphiaraus, Euclees, Caucasus, and Tantalus with a wheel. The fragment concerning Pelops reads *a proprio eius patre & Amphiarao, falso appellatis ipsorum Deis*; the grammatical connection of Amphiaraus is uncertain and has not been silently reconstructed. The names and events have not been harmonized with other versions of the myths.
+[^v2-xxv-42]: **Margin:** Not the soul, but the flesh which falleth shall rise; whence dead bodies are called cadavers from falling, whose resurrection the Gentiles affirm by denying it. The Latin wordplay is *cadauer* (“corpse”) from *cadere* (“fall”).
+[^v2-xxv-43]: **Margin:** The whole man, in soul and body, shall be presented in judgment.
+[^v2-xxv-44]: **Margin:** Joseph hath care of his bones because of the hope of resurrection.
+[^v2-xxv-45]: **Margin:** Aaron's rod is a witness of resurrection.
+[^v2-xxv-46]: **Margin:** Moses' rod, cast down and changed into another form, is a witness of resurrection.
+[^v2-xxv-47]: **Margin:** All parts of our body, though dissolved into ashes, cannot perish unto God.
+[^v2-xxv-48]: **Margin:** In whatsoever manner the body is corrupted, it perisheth not unto God, and shall return in a moment.
+[^v2-xxv-49]: **Margin:** Christ, coming to judge the living and the dead, shall raise the bodies of all.
+[^v2-xxv-50]: **Margin:** Why the promised resurrection of the flesh ought not to be incredible.
+[^v2-xxv-51]: **Margin:** The resurrection accomplished in the head shall be accomplished also in the members.
+[^v2-xxv-52]: **Margin:** The flesh is not dismissed as something to be fled, but laid down as something to be received again.
+[^v2-xxv-53]: **Margin:** That raising the dead shall not be impossible unto God is shown by examples.
+[^v2-xxv-54]: **Margin:** Raising again is easier unto God than creation.
+[^v2-xxv-55]: **Margin:** How God shall most easily be able to clothe dry bones with flesh is declared by examples.
+[^v2-xxv-56]: **Margin:** How the whole man can be restored from little bones is shown by examples.
+[^v2-xxv-57]: **Margin:** The possibility of raising again becometh clear from creation.
+[^v2-xxv-58]: **Margin:** God, who repaireth all things, shall much more repair man.
+[^v2-xxv-59]: **Margin:** The whole government of this world is a testimony to the future resurrection.
+[^v2-xxv-60]: **Margin:** The raising of Lazarus was wrought by Christ to show us hope of resurrection.
+[^v2-xxv-61]: **Margin:** The faith of resurrection is gathered from three things.
+[^v2-xxv-62]: **Margin:** Since grain riseth from grain, it is no wonder that body shall rise from body.
+[^v2-xxv-63]: **Margin:** Why resurrection is believed with difficulty, whose assurance is the use of the whole world, the succession of generations, and the condition of all things.
+[^v2-xxv-64]: **Margin:** Wonder at the resurrection of the flesh is removed by the putrefaction of seeds.
+[^v2-xxv-65]: **Margin:** As the earth quickeneth seeds received, so shall it restore men.
+[^v2-xxv-66]: **Margin:** Putrefied seeds rise again; therefore man also.
+[^v2-xxv-67]: **Margin:** The earth which regenerateth all things shall not fail in man alone. The printed *quod secundum naturam magis quam contra naturam est interire* makes perishing the natural action. The parallel in [Ambrose, *De excessu fratris* II.57](https://www.documentacatholicaomnia.eu/02m/0339-0397%2C_Ambrosius%2C_De_Excessu_Fratris_Sui_Satyri_Libri_Duo%2C_MLT.pdf) contains an intervening explanation that the rising of growing things is natural and ends by calling perishing contrary to nature. Musculus’s abridged wording is preserved; the likely omission has not been repaired in the body.
+[^v2-xxv-68]: **Margin:** Resurrection of the flesh is proved from the nature of the phoenix. The source prints *Licaoniam*, “Lycaonia,” and assigns the thousandth year to our resurrection. Both are retained as features of the cited historical account.
+[^v2-xxv-69]: **Margin:** We were seed, and our body is the seed of one who shall rise again.
+[^v2-xxv-70]: **Margin:** Let us allow the Gentiles to doubt resurrection; for us it is not lawful.
+[^v2-xxv-71]: **Margin:** Death is not perpetual, but is entered for a time like sleep and excluded at a time.
+[^v2-xxv-72]: **Margin:** Resurrection of the flesh is asserted from the poets' fable of Hydra.
+[^v2-xxv-73]: **Margin:** All shall rise because of him who first rose.
+[^v2-xxv-74]: **Margin:** Christ gave us hope of resurrection in his own body.
+[^v2-xxv-75]: **Margin:** It is great madness not to believe that this can be done in our flesh which we see done daily in seeds. The heading is *HIERONYMVS IN SYMBOLO RVFFINI*. The extract is found in [Rufinus, *Commentarius in Symbolum Apostolorum* 42](https://catholiclibrary.org/library/view?chunk.id=00000185&docId=Fathers-OR/PL.021.html). The unusual printed attribution is preserved. Musculus prints *sensum*, “perception,” where the parallel has *censum*, the proper substance or stock belonging to each body.
+[^v2-xxv-76]: **Margin:** By a likeness it is shown that the substance of each one's flesh shall rise, although scattered. The difficult wording *quia immortalis animae caro est ex eo tempore, quo seminatis in terram corporibus primum veri Dei voluntati arrisit* is retained with explicit syntactic uncertainty. *Animae* is genitive: “of an immortal soul.” The same difficult wording occurs in the consulted [Rufinus, *Commentarius* 43](https://catholiclibrary.org/library/view?chunk.id=00000185&docId=Fathers-OR/PL.021.html), so no conjectural “spring” has been substituted for *veri*. Musculus again prints *sensum*, “perception,” where that parallel has *censum*.
+[^v2-xxv-77]: **Margin:** The history of John still living beneath the earth. The printed heading gives Tractate 49; the account corresponds to Augustine’s discussion of John 21 in Tractate 124. The printed reference remains unchanged.
+[^v2-xxv-78]: **Margin:** To foreknow things not yet born and to discern things dissolved are equally easy unto God.
+[^v2-xxv-79]: **Margin:** It belongeth to the same power both to give life unto a lifeless thing and to quicken again what is dead.
+[^v2-xxv-80]: **Margin:** How we shall be as angels in the other life.
+[^v2-xxv-81]: **Margin:** Whether the flesh shall remain passible after resurrection.
+[^v2-xxv-82]: **Margin:** If we must use bodies, they shall therefore rise. If they shall rise, they shall rise spiritual and incorruptible.
+[^v2-xxv-83]: **Margin:** Resurrection is the end of life and death, and the pay of the saints' warfare.
+[^v2-xxv-83a]: The closing sentence is a rhetorical question, as its fuller setting in [Hilary, *De Trinitate* XI.43](https://la.wikisource.org/wiki/De_Trinitate_%28Hilarius%29/11) makes clear. The printed *non* is therefore retained as part of the question, not treated as a doctrinal assertion or silently deleted.
+[^v2-xxv-84]: **Margin:** What shall be the agility of rising bodies.
+[^v2-xxv-85]: **Margin:** How great shall be the brightness of rising bodies.
+[^v2-xxv-86]: **Margin:** How we shall be like angels.
+[^v2-xxv-87]: **Margin:** How great shall be the future glory of the rising bodies of the saints. The print has *conforme Dei corpori claritatis suae*, including *Dei*, hence the awkward “God’s body of his glory.” The additional word has not been removed to conform the quotation to Philippians 3:21.
+[^v2-xxv-88]: **Margin:** The benefits of resurrection. The source reads *diurna securitate*, “daily security,” which is retained; it is not silently expanded to *diuturna*, “lasting.”
+[^v2-xxv-89]: **Margin:** After resurrection there shall be no other restoration.
+[^v2-xxv-90]: **Margin:** In resurrection the flesh is the same in substance, but greater in adornment.
+[^v2-xxv-91]: **Margin:** All shall rise, but not all unto glory.
+[^v2-xxv-92]: **Margin:** Whither the souls of saints, released from the body, go.
+[^v2-xxv-93]: **Margin:** The tombs of the dead are the retreats of the dead, wherein we are hidden for a time.
+[^v2-xxv-94]: **Margin:** What death is, and whither the separated soul departeth.
+[^v2-xxv-95]: **Margin:** Souls which have left the body have not the same condition which they had while still in the body. The print has *quae unitatis sunt*, “which belong to unity.” The possible sense “things belonging to human life” is not substituted for the visible wording.
+[^v2-xxv-96]: **Margin:** The meaning of the three dead persons raised by Christ.
+
+[^v2-xxvi-scripture]: The collection's abbreviated references, pointers and wording are preserved. “Ecclesi.” means Ecclesiastes for 11–12, but Ecclesiasticus/Sirach for 15. The latter quotation is normally Sirach 18:24; “Matthew 13” introduces Matthew 12:36. Isaiah 40 prints *aquas*, “waters,” where the familiar text has *agnos*, “lambs.” The opening of Isaiah 66 prints *in ignem*, “into fire,” rather than *in igne*, “in fire”; its second sentence does have *in igne*. Luke 11 omits the repeated verb in its second sentence; the compression remains. The Thessalonian quotation prints “those who afflict us,” not the familiar “you.”
+[^v2-xxvi-m01]: **Margin:** “The difference between the coming in the flesh and the coming to judgment.”
+[^v2-xxvi-m02]: **Margin:** “Christ's future severity toward the ungodly, and mercy toward his own.”
+[^v2-xxvi-m03]: **Margin:** “How great the power of the angel's trumpet will be.”
+[^v2-xxvi-m04]: **Margin:** “The future Judge will be inflexible.” The historical Augustinian heading is preserved; the exact attribution of this Creed-book passage has not been independently authenticated.
+[^v2-xxvi-m05]: **Margin:** “The advent will be after seven thousand years.” The extract and margin are translated as printed. In [Augustine's complete exposition of Psalm 6, §1](https://monumenta.ch/latein/text.php?tabelle=Augustinus&rumpfid=Augustinus%2C%20Enarrationes%20in%20Psalmos%2C%20006), this calculation is introduced as a view held by some; Augustine then rejects claiming knowledge of the date by counting years. Musculus's extract omits both that introduction and the ensuing rejection, so it must not be mistaken for Augustine's unqualified conclusion.
+[^v2-xxvi-ps9]: This separately headed extract has no printed margin. The source prints *nunc*, “now,” in the last sentence, though the judgment described is future; the reading is retained.
+[^v2-xxvi-m06]: **Margin:** “The godly need not fear the coming judgment, since Christ's mercy goes before.”
+[^v2-xxvi-m07]: **Margin:** “Lovers of Christ should also desire his coming, and not fear him when he comes as Judge.”
+[^v2-xxvi-m08]: **Margin:** “What the last judgment will be like is beautifully described.” The abbreviated heading has no book numeral; none has been invented. The unusual *palatum*, “palate,” remains as printed.
+[^v2-xxvi-poets]: Both separately headed verse quotations are retained with the source's lineation and attributions. Their classical authenticity has not been independently established. In the second, *misce* is rendered literally “mix things up”; the compressed imperative is not expanded into an unprinted act.
+[^v2-xxvi-m09]: **Margin:** “Christ will come to judgment in the form of a servant.”
+[^v2-xxvi-m10]: **Margin:** “He who is righteous before God has reason not to fear the future judgment.” The printed *reddat etiam duplicia peccata*, “pay back even double sins,” is retained without silently substituting a different noun.
+[^v2-xxvi-m11]: **Margin:** “Christ the Judge will come to judge anew things wrongly judged.”
+[^v2-xxvi-m12]: **Margin:** “The future Judge will not be bent by gifts or deceived by words.”
+[^v2-xxvi-m13]: **Margin:** “Why God has willed advantages to be common to the profane, and disadvantages to his own, before the day of judgment.”
+[^v2-xxvi-m14]: **Margin:** “That eternal fire will not consume, but preserve for eternal punishments, is confirmed by examples.”
+[^v2-xxvi-m15]: **Margin:** “The greatness of the wrath to come upon the whole world.” The last sentence is syntactically compressed in print and repeats the earthly scope; it is not silently expanded from another text.
+[^v2-xxvi-m16]: **Margin:** “How great the glory of the last day will be, how saving for the godly and terrible for the ungodly.”
+[^v2-xxvi-m17]: **Margin:** “How great the magnitude of the future punishments will be.”
+[^v2-xxvi-m18]: **Margin:** “How great the sorrow will be, with the last day imminent.”
+[^v2-xxvi-m19]: **Margin:** “There will be no consolation in the fire of judgment.” The final sentence's compressed *In te ipso … non in aliis* is retained rather than expanded.
+[^v2-xxvi-m20]: **Margin:** “What the trembling of the ungodly will be at the coming of the Archangels.” The plural in the margin is retained, though the excerpt speaks of the Archangel in the singular.
+[^v2-xxvi-m21]: **Margin:** “That judgment will take its beginning from the powerful is shown by a comparison.” This marginal caption is placed beside the first Jerome excerpt in the source, though its subject develops in the next one.
+[^v2-xxvi-m22]: **Margin:** “Future punishments cannot be compared with any torments of this life.”
+[^v2-xxvi-m23]: **Margin:** “Not even the stars will be able to look upon the sorrow of the ungodly on the last day.”
+[^v2-xxvi-m24]: **Margin:** “What the trembling at the Lord's coming will be is shown by an example.”
+[^v2-xxvi-m25]: **Margin:** “Of what kind the torments of the ungodly are in the future life.” The source's Bernard attribution is retained; the exact authorship of this Interior House text has not been authenticated here.
+[^v2-xxvi-m26]: **Margin:** “The innumerable evils of future damnation must always be set before our eyes.” The printed *infracta vincula* is rendered “unbroken bonds”: beside the participle meaning “broken,” late Latin has a privative adjective *infractus*, “unbroken, unweakened,” appropriate to this list of enduring horrors; see [Lewis and Short, via the BBAW Comprehensive Latin Dictionary](https://cld.bbaw.de/lemma/lat/infractus). No negative has been added to the Latin. The numbered homily's precise collection is not independently identified.
+[^v2-xxvi-m27]: **Margin:** “The future judgment must always be pondered beforehand.”
+[^v2-xxvi-m28]: **Margin:** “Throughout life the memory of divine judgment must be instilled.”
+[^v2-xxvi-m29]: **Margin:** “Let us so prepare the acts of life as persons about to render an account to the imminent Judge.” The compiler's attribution is retained; it is not an assertion that this Creed exposition is securely Cyprian's.
+[^v2-xxvi-m30]: **Margin:** “In this life let us set down the account of transgressions, lest it be exacted before Christ's dreadful tribunal.” The enlarged scan clearly reads *plenae nemoris poenae*, literally “punishments full of woodland.” A printing error for wording about dread is likely, but no unmarked reconstruction has been substituted.
+[^v2-xxvi-m31]: **Margin:** “The horror of the last day must be set before our eyes, as if it were already about to happen.”
+[^v2-xxvi-m32]: **Margin:** “How terrible the last day will be.” The printed *malorum paria* is rendered literally “pairs of masts.” The corresponding passage in [Chrysostom, Homily 14 on Romans](https://www.newadvent.org/fathers/210214.htm) has pairs of mules among the marks of worldly pomp, suggesting *mulorum* as the intended Latin. The visible *malorum* and the source's Romans 9 heading are retained; the precise Latin intermediary is unestablished.
+[^v2-xxvi-m33]: **Margin:** “Let that voice, ‘Arise, ye dead,’ always sound in the ears.” The familiar saying is preserved under the compiler's Jerome heading; its authenticity and exact location in the named commentary remain unverified.
+[^v2-xxvi-m34]: **Margin:** “Let us so live each day as though we were to be judged on the next day.”
+[^v2-xxvi-m35]: **Margin:** “It contributes to an honorable life to believe that Christ will be Judge.”
+[^v2-xxvi-m36]: **Margin:** “Each person ought to fear concerning the last day.”
+[^v2-xxvi-m37]: **Margin:** “Every Christian ought to watch, lest the last day find him unprepared.”
+[^v2-xxvi-m38]: **Margin:** “Who can be said to love the last day.”
+[^v2-xxvi-m39]: **Margin:** “The dreadful judgment must be feared.” The abbreviated title and folio reference are retained; the precise cited edition is not established.
+[^v2-xxvi-m40]: **Margin:** “The things which will happen on the last day must now be feared and guarded against.” The extract's opening *Tunc ergo* (“Then, therefore”) leaves a compressed construction; it is not silently replaced by an imperative found in other forms of the text.
+[^v2-xxvi-m41]: **Margin:** “How great the wrath will be which is to consume the whole world.”
+[^v2-xxvi-m42]: **Margin:** “In as many days as the world was made, in so many thousand years it will be consummated.” The quoted sixth day remains as printed.
+[^v2-xxvi-m43]: **Margin:** “The last day is prolonged until the whole fullness of the Gentiles has entered.”
+[^v2-xxvi-m44]: **Margin:** “Why knowledge of the last day is hidden.”
+[^v2-xxvi-m45]: **Margin:** “The prophets fixed nothing concerning the day and hour of the advent.”
+[^v2-xxvi-m46]: **Margin:** “The times of the last day are not to be calculated.”
+[^v2-xxvi-m47]: **Margin:** “Neither the hour, nor the day, nor the year of the advent can be known.” The body instead enumerates day, month and year; both lists are retained.
+[^v2-xxvi-m48]: **Margin:** “The time of the advent admits of no calculation.” The final sentence is elliptical in print; no unprinted main verb has been supplied.
+[^v2-xxvi-m49]: **Margin:** “Judgment will be not only concerning original sin, but also concerning the individual sins of each.”
+[^v2-xxvi-m50]: **Margin:** “At the last judgment, judgments which now seem unjust will appear most just.”
+[^v2-xxvi-m51]: **Margin:** “Whether God is unjust in punishing with eternal torments sins committed in a brief moment in this life.”
+[^v2-xxvi-m52]: **Margin:** “Who will not come into judgment.” This caption stands beside City of God 21.12 in the print; its wording applies more naturally to the following On John 22 extract. The original placement is retained. The two following On John excerpts have no separately printed marginal captions.
+[^v2-xxvi-m53]: **Margin:** “The account of our whole life must be set forth by the King in the future judgment.” Both body and margin print *a rege*, “by the King”; the phrase is not silently changed to “to the King.”
+[^v2-xxvi-m54]: **Margin:** “How an account will be rendered and exacted in a moment of time on the last day is elegantly asserted.”
+[^v2-xxvi-m55]: **Margin:** “Each human being will come alone to the inquiry, and alone will give an answer for himself alone.” The printed Origen attribution to On Job remains; the exact homiletic collection is not independently identified.
+[^v2-xxvi-m56]: **Margin:** “How the ungodly will feel God's accumulated wrath is shown by a comparison.” The source prints *hostiam quandam scelerum suorum*, “a certain victim of its crimes,” and its heading reads chapter 11. The corresponding passage is [On First Principles 2.10.4 in the usual numbering](https://www.newadvent.org/fathers/04122.htm), where the parallel describes a history of one's crimes. Neither Musculus's printed noun nor his chapter number has been silently replaced. This work is transmitted here through Latin; the exact edition used by the compiler remains unestablished.
+[^v2-xxvi-m57]: **Margin:** “If we blush when our transgressions are now made manifest, what will happen when they are brought forth under the eyes of the whole world?”
+[^v2-xxvi-m58]: **Margin:** “How the last day must be pondered beforehand.” The source prints *militibus populorum*, “soldiers of peoples”; it has not been silently changed to *millibus*, “thousands.” The compiler's Augustine attribution to Meditations is retained without authentication.
+[^v2-xxvi-m59]: **Margin:** “One's own conscience will accuse each person. The future Judge will be horrible, the torturers savage, the torments without interval.”
+[^v2-xxvi-m60]: **Margin:** “On the last day we shall be able to answer nothing, for the world will stand as testimony against sinners.”
+[^v2-xxvi-m61]: **Margin:** “The Sibyl's prophecy concerning Christ's last coming.” All 27 printed verse lines are retained, as are the heading, its chapter 16, and attributed source. The poem's acrostic effect in its older-language forms is not reproduced by replacing the literal translation with newly composed verse. The line about free light has been syntactically carried across the same two lines as the Latin. Musculus prints *portum*, “harbor,” and *vallos*, “ramparts.” The Latin parallel in [Augustine, City of God 18.23](https://www.monumenta.ch/latein/text.php?nf=1&rumpfid=Augustinus%2C+De+Civitate+Dei%2C+Liber+18%2C++23&tabelle=Augustinus) has *pontum*, “sea,” and *valles*, “valleys.” The printed variants here are retained. That parallel identifies the poem; it does not establish the compiler's exact intermediary for the differently titled work.
+[^v2-xxvi-m62]: **Margin:** “Of what kind the future change of the heavens will be.”
+[^v2-xxvi-m63]: **Margin:** “The elements are not to be abolished by fire, but changed for the better.” The compiler's Augustine attribution and chapter70 remain; the authorship and numbering of this Dogmas collection are not silently normalized.
+[^v2-xxvi-m64]: **Margin:** “How bodies after the resurrection can endure eternal torments, so that they do not die again or dissolve, is demonstrated by many examples.” This single extended marginal annotation accompanies the opening and chapter3; the subsequent separately headed chapters4,5,7,8 have no additional marginal notes. All six extracts remain distinct. The straw example prints *vires*, “powers,” where the parallel in [Augustine, City of God 21.4](https://www.newadvent.org/fathers/120121.htm) concerns snow; the printed reading is retained with an explicit marker. The source's *Sola mandra* is understood as the animal name salamander; the natural-history examples are historical claims of the quoted author, not independent modern assertions.
+
+[^v2-xxvii-scripture]: The collection's references and wording are retained as printed. “Ecclesi.” here introduces Ecclesiasticus/Sirach. Wisdom 6 introduces wording normally found at Wisdom 5:15; Matthew 20 introduces Matthew 19:29. The chapter-only directions and “More in the same place” are retained without supplying additional verses.
+[^v2-xxvii-m01]: **Margin:** “The departed saints have not yet received joy, but await us, so that we may become partakers of their joy.” The Origen passage is translated as cited; its historical claim is not silently harmonized to another author.
+[^v2-xxvii-m02]: **Margin:** “The recompense of the saints' merits is reserved for the other life, as also the punishment of the ungodly.”
+[^v2-xxvii-m03]: **Margin:** “Eternal life will be equal for all the saints, and yet in it the different lights of merits will shine distinctly.” Musculus prints *in denario quidem impari*, “in the unequal denarius,” despite the equal denarius earlier in the same extract. The anomalous *impari* is retained. [Augustine, On Holy Virginity 26.26](https://www.augustinus.it/latino/santa_verginita/santa_verginita_libro.htm) reads *non impari*, “not unequal.” The omission is also found in some later quotations; its origin is not established here.
+[^v2-xxvii-m04]: **Margin:** “As the rewards are unequal, so also the punishments will be unequal in the future life.”
+[^v2-xxvii-m05]: **Margin:** “How great will be the splendor, how great the brightness of the saints in the kingdom of heaven.” The printed Augustinian attribution is retained; the work circulates among the pseudo-Augustinian writings. Its precise authorship is not asserted here. The parallel is chapter 46 in [the Migne text](https://la.wikisource.org/wiki/De_cognitione_verae_vitae), whereas Musculus prints 48. The final sentence prints *Nos autem omnes non tantum corpus Christi in claritate excedit, quantum creator creaturas transcendit*: its negative is retained. The parallel omits *non*, reversing that comparison.
+[^v2-xxvii-m06]: **Margin:** “The different dignities of rewards in the other life, in which nevertheless there will be no envy of unequal brightness.” The body prints *imparis charitatis*, “unequal charity,” whereas the margin has *imparis claritatis*, “unequal brightness.” The body difference is retained; compare [Augustine, On John 67.2](https://www.monumenta.ch/latein/a.php?apparat=&domain=&id=Augustinus%2C+In+Ioannis+Evangelium+Tractatus+CXXIV%2C+++67%2C+++2&inframe=1&lang=0&not_first_frame=&nummer=&s=126073&sectio=2&string=&tabelle=Augustinus&target=), which has *claritatis*.
+[^v2-xxvii-m07]: **Margin:** “How great and of what kind the joy of eternal life will be.”
+[^v2-xxvii-m08]: **Margin:** “How great a difference there is between this life and the future life.” Musculus's abbreviated heading leaves the book number unspecified; none has been supplied. The printed *fida professio*, “faithful profession,” is retained.
+[^v2-xxvii-m09]: **Margin:** “Of what kind the joy of the future life will be.”
+[^v2-xxvii-innocence]: This separate excerpt has no printed marginal annotation. The heading *On True Innocence* and its chapter number are retained as printed, as are the following separately headed extracts. The wording *quorum erit omnium bonum, etiam quae sunt singulorum* is compressed; it expresses the common enjoyment of individual goods.
+[^v2-xxvii-m10]: **Margin:** “The inheritance of the future life is as great for many as it is for few.”
+[^v2-xxvii-m11]: **Margin:** “What difference there is between temporal and eternal things.” The printed *quam se habet* and the surrounding comparison are retained in sense; the precise intended construction remains uncertain.
+[^v2-xxvii-m12]: **Margin:** “The evils which the godly are compelled to endure in this world are not to be compared with future glory.”
+[^v2-xxvii-m13]: **Margin:** “The glory and blessedness of the future life cannot be explained in words; in it those things which are now covered and hidden will be most manifest.” The source attributes *On the Threefold Dwelling* to Augustine; that attribution is retained without claiming independent authentication of the work's authorship.
+[^v2-xxvii-m14]: **Margin:** “How great the agility of bodies will be after the resurrection.”
+[^v2-xxvii-m15]: **Margin:** “No one can express, or think, or understand the goods of the heavenly kingdom and the evils of hell.”
+[^v2-xxvii-m16]: **Margin:** “Even the rewards of merits are distributed by grace, not by merit.”
+[^v2-xxvii-m17]: **Margin:** “The distribution of rewards will also be grace, not the reward of merit. The work of justification and glorification will be grace.”
+[^v2-xxvii-m18]: **Margin:** “The recompense of merits in the other life is also grace.”
+[^v2-xxvii-m19]: **Margin:** “What the order of divine redemption in the saints is.”
+[^v2-xxvii-m20]: **Margin:** “God will crown the saints by grace, and condemn the ungodly by a just judgment.” The body prints *vel iustitia*, “or righteousness,” and *opera sua condemnat*, “condemns his own works.” Both anomalous readings are retained. The parallel in [Fulgentius, To Monimus 1.13, PL 65, column 162B](https://voarchadumia.com/PatrologiaLatina/Pages/065), has *vel iniustitia*, “or unrighteousness,” and *opera non sua condemnat*, “condemns works that are not his own.”
+[^v2-xxvii-m21]: **Margin:** “The delights of the present life must be put after the eternal ones.”
+[^v2-xxvii-m22]: **Margin:** “How great the madness is of those who neglect future glory for the fleeting delights of this world is shown by comparisons.”
+[^v2-xxvii-m23]: **Margin:** “If we value this life so highly, why we ought deservedly to love the future life more is beautifully declared.” The printed *Non suggerit ibi malitia, nec carnis miseria* is rendered literally; its compressed wording has not been silently reconstructed.
+[^v2-xxvii-m24]: **Margin:** “Our salvation is now in hope. Yet since the Promiser is faithful, he is to be awaited.”
+
+[^v2-xxviii-scripture]: PA199-IA1–PA200. All thirty-six labelled Scripture entries are retained, including the two pointer entries directing the reader to three chapters of Job and all abbreviated “etc.” clauses. References follow the printing. The lying-spirit passage printed “2 Kings 22” corresponds to modern 1 Kings 22:22; “Matthew 15” for the enemy who sowed refers to Matthew 13:39, and “Luke 14” for Abraham's daughter to Luke 13:16. No missing text is supplied to complete the source's abridgments. The printed Jude passage includes the name “Satan.” These source features are not silently harmonized with a modern Bible.
+[^v2-xxviii-m01]: PA200. Margin: “What the angel of perdition was first.” The kinship metaphor and both alternatives are retained. Musculus supplies no chapter number in this heading.
+[^v2-xxviii-m02]: PA200–PA200-IA1. Margin: “Whence he is called Satan and Devil, and why.” The source says Adar, king of the Syrians; its correspondence with the adversaries of Solomon in 1 Kings 11 remains a historical wording issue. The name, national designation and quoted wording are retained as printed.
+[^v2-xxviii-m03]: PA200-IA1. Margin: “Satan was not created a devil, but turned into the nature of a demon, and from the excellence of man's creation conceived hatred against him.” The heading's place-name is retained provisionally as Lazi. The account of creation is translated as quoted, without correcting or extending its assertions from Genesis.
+[^v2-xxviii-m04]: PA200-IA1. Margin: “Whence Satan is called Devil.” Greek Διάβολον is retained; the Latin *criminator* is “accuser.” Musculus's title designates the second book of Lactantius's work; no additional words have been imported from another edition.
+[^v2-xxviii-m05]: PA200-IA1. Margin: “Demons are enemies and tormentors of human beings.” The Greek phrase is retained and translated; accents are normalized. The excerpt says “both” without supplying the two antecedents in this selection; they have not been invented.
+[^v2-xxviii-m06]: PA200-IA1–PA201. Margin: “When in Scripture ‘spirit’ is understood as the Holy Spirit or an evil spirit.” The abbreviated printed heading supplies Book 2, Question 1 without a work-title. The full distinction between substance and ministry, and the subsequent question about the Trinitarian Spirit, are preserved. The citations correspond to 2 Corinthians 3:17 and 1 Corinthians 2:10–11.
+[^v2-xxviii-m07]: PA201. Margin: “Devil is a common name, not a particular one.” The historical attribution to Augustine is retained; this collection's attribution and exact intermediary edition remain unverified here.
+[^v2-xxviii-m08]: PA201. Margin: “The Devil, denied divinity in heaven, seeks it on earth.” The excerpt's changing pronouns and the reference to the Saviour are retained without supplying a new explanatory subject in the body. Psalm 85:11 in modern numbering is quoted.
+[^v2-xxviii-m09]: PA201. Margin: “Into what evils the angel fell through pride.” The heading prints *CONT. PAGA. LIB. CAP. 2*, without a book numeral between *lib.* and *cap.*; the following heading separately gives Book 1. The historical reference is retained without an invented book number.
+[^v2-xxviii-m10]: PA201. Margin: “The Devil is by nature God's work, but vicious through making evil use of the good of nature.” The distinction between created nature and its misuse remains explicit.
+[^v2-xxviii-m11]: PA201. Margin: “How the Devil is called by Moses, Job, Zechariah and Christ.” The printed etymology “deserter” is retained as the quoted author's explanation, not endorsed as an independently verified modern linguistic derivation.
+[^v2-xxviii-m12]: PA201. Margin: “Why the highest angel's sin was incurable, but man's curable.” The internal question and answer are preserved. Musculus's work-title and Augustinian attribution have not been authenticated against a critical edition.
+[^v2-xxviii-m13]: PA201-IA1. Margin: “What Satan's operations are.” The chapter numeral is read as 22; the same work and chapter recur explicitly in Question IIII.
+[^v2-xxviii-m14]: PA201-IA1. Margin: “What the Devil's ministries are.”
+[^v2-xxviii-m15]: PA201-IA1. Margin: “After demons have perished, they do not cease, though lost, to destroy.” The proper name is printed *Sosthenes* and is retained; its relation to the name Ostanes in other witnesses remains a citation issue.
+[^v2-xxviii-m16]: PA201-IA1. Margin: “What Satan's arts of deceiving and misleading are, and whence he drew hatred toward man.” The place-name is printed *Lacizis* in this heading; the earlier heading's different spelling has been retained separately.
+[^v2-xxviii-m17]: PA201-IA1. Margin: “How great Satan's grief is when he sees a man superior to sin, and what his greatest strength is.”
+[^v2-xxviii-m18]: PA201-IA1. Margin: “What the Devil's bed is.”
+[^v2-xxviii-m19]: PA202. Margin: “What Satan's disposition and snares are.” This source image bears the irregular printed folio numeral 203; the stable viewer identifier PA202 is used throughout the audit.
+[^v2-xxviii-m20]: PA202. Margin: “How demons lay claim to divine worship, and why.”
+[^v2-xxviii-m21]: PA202. Margin: “How the Devil is said to be two-formed.”
+[^v2-xxviii-m22]: PA202. Margin: “Evil thoughts are not always our own, but are stirred up by the Devil's instigation.” The margin's wording does not precisely match the qualification in the body; both are preserved. The work is historically printed under Augustine; its attribution is not independently established here.
+[^v2-xxviii-m23]: PA202. Margin: “The Devil has not one weapon, but showers darts.” The sequence *cupiditate ... pietate ... sanitate* is retained without harmonizing its surprising second and third terms.
+[^v2-xxviii-m24]: PA202–PA202-IA1. Margin: “What the Devil's triumph is, and his office.” The military *vineae* are protective siege galleries or covered approaches, not agricultural vines. The unusual *avaritia separatur* is translated literally as “is set apart by avarice”; its precise reading and intention remain uncertain. “Mystical blessing” retains the source's sacramental expression.
+[^v2-xxviii-m25]: PA202-IA1. Margin: “There are two kinds of the Devil's weapons: pleasure and fear.” The source's terminal *etc.* is retained.
+[^v2-xxviii-m26]: PA202-IA1. Margin: “What should be thought concerning incubi.” Musculus prints Book 15, chapter 33, with no work-title; the passage is verified in [*City of God* 15.23](https://www.thelatinlibrary.com/augustine/civ15.shtml), not 15.33. The historical report and the author's stated uncertainty are translated as printed, not presented as verified events. The concluding syntax is punctuated into English sentences without dropping the conditional uncertainty.
+[^v2-xxviii-m27]: PA202-IA1. Margin: “Why and how demons announce future things.” Enlargement confirms *Omnis spiritus ales est* (“Every spirit is winged”), with tightly set words that can be misread as *spirituales*. The reading agrees with the independent Latin text of [Tertullian, Apology 22.8](https://tertullian.org/latin/apologeticus.htm); no emendation is required.
+[^v2-xxviii-origen]: PA202-IA1–PA203. No marginal annotation accompanies this extract. The attribution and folio reference to the historical Job exposition are retained, without attributing the text to Origen on independent critical authority. PA203 bears the irregular printed folio numeral 200.
+[^v2-xxviii-m28]: PA203. Margin: “Whence demons are named, and how they foretell future things.” Both the printed Greek distich and its following Latin rendering have been translated separately. The Greek and Latin name Zeus/Jupiter respectively; the etymology is the quoted ancient explanation.
+[^v2-xxviii-m29]: PA203–PA203-IA1. Margin: “Inventions of demons: astrology, inspection of entrails, augury, oracles, necromancy and the magical art.” The Greek Sibylline verses and the immediately following Latin rendering are both represented, rather than merging the two printed witnesses into one quotation.
+[^v2-xxviii-m30]: PA203-IA1. Margin: “How demons announce future things.” The reported beliefs concerning nocturnal riding are retained as a historical quotation. Musculus's attribution of *On Spirit and Soul* to Augustine is historical and has not been critically authenticated here.
+[^v2-xxviii-m31]: PA203-IA1. Margin: “Whether Satan sees inward thoughts.” The distinction between inference from bodily signs and direct knowledge of the heart is preserved.
+[^v2-xxviii-m32]: PA203-IA1. Margin: “The nature of demons and their acuteness of perception.” The repeated account of their experience and aerial bodies is deliberately retained in full.
+[^v2-xxviii-m33]: PA203-IA1. Margin: “What the divination of demons is.”
+[^v2-xxviii-m34]: PA204. Margin: “Whence demons' divinations come.” The final direction to *City of God* Book 8 is retained as printed; it does not replace the preceding heading's reference to *On the Divination of Demons*.
+[^v2-xxviii-m35]: PA204. Margin: “That Satan is permitted nothing against God's servants is demonstrated by Job's example.” “Soul” renders the quoted *anima*; in the Job passage the preservation of life is in view.
+[^v2-xxviii-m36]: PA204–PA204-IA1. Margin: “Both the shaking and protection of faith are with God, and Satan has no power except by permission.”
+[^v2-xxviii-m37]: PA204-IA1. Margin: “For what causes God hands Satan power to do harm.” The negative in *Nec hanc speciem permitti Diabolo in sanctos humiliandos ...* is retained although its syntax is defective. [Oehler’s Latin text of Tertullian, On Flight 2](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Astoa0275.stoa016.opp-lat1%3A2/) has *nisi simul* (“unless at the same time”) where Musculus has only *simul*; another [critical text](https://tertullian.org/latin/de_fuga_app.htm) reads *ne <ignoremus>* (“lest we be ignorant”) in place of *nec*. Neither repair is silently substituted in the body.
+[^v2-xxviii-m38]: PA204-IA1. Margin: “Satan attacks us with our own weapons, and with these steals victory over us.” The work-title and sermon's incipit are both preserved in the heading.
+[^v2-xxviii-m39]: PA204-IA1. Margin: “Whom Satan can harm.” Musculus prints Book 1, chapter 16 under *On the Origin of Error*, whereas earlier extracts use Book 2; the reference is retained, not silently corrected. The Greek quotation and its subsequent Latin rendering are translated separately.
+[^v2-xxviii-m40]: PA204-IA1. Margin: “The custody of a man is also imposed upon the Devil, who desires to harm him.” The following separate *Ibidem* excerpt has no additional marginal annotation. The Augustinian attribution is retained as printed pending independent identification.
+[^v2-xxviii-m41]: PA205. Margin: “What Satan's power is.” The quotation about tears reflects Psalm 79:6 in the Latin numbering; the text's measure-language is retained.
+[^v2-xxviii-m42]: PA205. Margin: “By Job's example it is demonstrated that the power under affliction is given not to the Devil but to God.” This translates the printed marginal construction, while the body plainly distinguishes God's supreme power from the Devil's permission to act.
+[^v2-xxviii-m43]: PA205. Margin: “The Devil has the will to harm, but not the power unless he receives it. Therefore we suffer not from Satan but from God.”
+[^v2-xxviii-m44]: PA205. Margin: “God uses even evil spirits as ministers, for two causes.” As with the earlier Book 2, Question 1 heading, the edition does not supply a work-title here.
+[^v2-xxviii-m45]: PA205–PA205-IA1. Margin: “How the Devil is called prince of the world.” The heading’s reference to John chapter 15 is retained as printed. The extract is verified in [Augustine, Tractate 79.2](https://www.augustinus.it/latino/commento_vsg/omelia_079_testo.htm), whose subject is John 14:28–31.
+[^v2-xxviii-m46]: PA205-IA1. Margin: “Whether demons enter souls substantially.” *Energiacam operationem* concerns demonic possession or operation, not modern physical “energy.”
+[^v2-xxviii-m47]: PA205-IA1. Margin: “Satan must be guarded against and feared more when he creeps in secretly than when he openly shows himself an adversary.” No author-heading is printed above this opening excerpt; the next has an explicit Cyprian heading. Its separate placement is preserved.
+[^v2-xxviii-m48]: PA205-IA1–PA206. Margin: “How Satan's snares must be guarded against, and in how many ways he lays snares.”
+[^v2-xxviii-m49]: PA206. Margin: “Satan, an old and ancient adversary, has learned by long experience the snares of overthrowing.” The six-thousand-year statement is retained as the historical author's chronology, not a modern date calculation.
+[^v2-xxviii-m50]: PA206. Margin: “When and how Satan destroys himself in the pious.” The Ambrosian heading is preserved; the closely related earlier passage was printed under Augustine.
+[^v2-xxviii-m51]: PA206–PA206-IA1. Margin: “That the pious dwelling in the help of the Most High are harmed by the Devil.” This compressed margin does not restate the body's conditional reassurance; both are retained. The running head on PA206-IA1 prematurely reads *Purgatorium* although the Devil chapter continues.
+[^v2-xxviii-m52]: PA206-IA1. Margin: “How great Satan's power is.”
+[^v2-xxviii-m53]: PA206-IA1. Margin: “The Devil spares those who do his will, but is hostile to the pious.” The phrase *a quibusdam neotericis dissimulat* is rendered “from certain novices he conceals himself”; its precise historical application remains uncertain. The Augustinian attribution is historical.
+[^v2-xxviii-m54]: PA206-IA1. Margin: “Satan diminishes sin to make men secure under hope of pardon, and magnifies it to compel them to despair.” The citation of the Apostle corresponds to Romans 3:8; the closing admonition follows Sirach 21:1 in traditional numbering.
+[^v2-xxviii-m55]: PA207. Margin: “Whether by women's art and demons' power men can be converted into wolves and beasts of burden.” *Phantasticum hominis* means the person's imaginative image or representation; its distinction from the physical body is preserved throughout.
+[^v2-xxviii-m56]: PA207. Margin: “How demons mock and deceive men's eyes.” The excerpt begins with a concessive “although” but does not print a corresponding main clause; its unfinished syntax is preserved rather than supplying an invented conclusion.
+[^v2-xxviii-m57]: PA207–PA207-IA1. Shared marginal annotation beside the first of the four *City of God* excerpts: “What must be believed concerning transformations, when women change natures by incantations, so that men become animals, and conversely.” Musculus prints Book 19, chapter 18; the material is verified in [Book 18, chapter 18](https://www.thelatinlibrary.com/augustine/civ18.shtml). All four separately headed excerpts, including the concluding qualification, are retained. The penultimate excerpt prints *voluisset* (“had wished”) where the following refusal suggests “had been unwilling”; the printed positive is retained. The independent Latin text reads *noluisset* (“had been unwilling”), confirming the consequential difference.
+
+[^v2-xxix-number]: PA207-IA1. The large chapter heading is misnumbered XXVII. This is the twenty-ninth and final locus, following XXVIII; the sequential numeral XXIX is supplied for navigation, while the printed numeral is explicitly preserved here. The running heads on neighboring leaves are inconsistent and do not determine the chapter boundaries.
+[^v2-xxix-scripture]: PA207-IA1. All twelve labelled Scripture entries are retained. The printed Proverbs 29 reference corresponds to Proverbs 27:20. “Ecclesiasticus 14” is Sirach 14:16–17; “food” renders the printed *cibum* without replacing it with a different biblical text. The source's bodily “bite” in Hosea 13 and “buried in hell” in Luke 16 remain as printed.
+[^v2-xxix-m01]: PA208. Margin: “That hell immediately receives the ungodly dead is proved from the history of the rich glutton; where, then, is purgatory?” The heading prints Psalm 50, but the extract is Hilary, On Psalm 2, section 48, independently checked in the Latin text (clerus.org/bibliaclerusonline/it/f4a.htm). Musculus prints restitutio (“restoration”) where that text has retributio (“recompense”); the printed wording and incorrect heading remain visible.
+[^v2-xxix-m02]: PA208. Margin: “In this life is the time for confession of sins; in the other, the law of rest is established. Where, then, is purgatory?” The final *voluntatem* is rendered as printed (“the will”), without silently substituting a different noun.
+[^v2-xxix-m03]: PA208. Margin: “The ungodly are preserved when dead for infinite torments; therefore there is no liberation in purgatory.” The historical comparison of persecutors' temporary spectacle with perpetual vision, and the scriptural quotation ending “all flesh,” are retained in full.
+[^v2-xxix-m04]: PA208. Margin: “Repentance will be without fruit in the other life; where, then, is purgatory?”
+[^v2-xxix-m05]: PA208–PA208-IA1. Margin: “The inventions of purgatory are manifestly rejected here.” The source's *isto* (“this”) is retained in the reference to remaining in the world.
+[^v2-xxix-m06]: PA208-IA1. Margin: “In the coming age, after death, there is no liberation; to what purpose, then, is purgatory?” The rocky shelter and adjoining wall language is translated literally; its relation to the imagery of Song of Songs 2:14 and the precise historical Latin edition remain to be verified. The final statement that there is neither righteousness nor repentance in that age is part of the quoted text, not silently harmonized with the surrounding argument.
+[^v2-xxix-m07]: PA208-IA1. Margin: “He who has not washed away sins here will not afterward receive consolation; what hope, then, is there of liberation in purgatory?”
+[^v2-xxix-m08]: PA208-IA1. Margin: “When this life is completed, there is no further time for repentance; therefore the things devised concerning purgatory are false.” The abbreviated *CONTI. etc.* is retained in the author-heading without inventing a fully expanded work-title.
+[^v2-xxix-m09]: PA208-IA1. Margin: “The first place is the kingdom of heaven; the second, gehenna; a third is unknown.” The scan clearly prints Book 5. The passage was independently located in the Latin Hypomnesticon, Book 5, chapter 5, section 10 (la.wikisource.org/wiki/Hypomnesticon). The historical Augustinian attribution is retained, without certifying critical authorship. Musculus omits perversi (“perverse”) before “doctrine”; it is not imported from the parallel text.
+[^v2-xxix-m10]: PA208-IA1. Margin: “He who has not received forgiveness of sins here will not be there; to what purpose, then, is purgatory?” The source repeats “will not be there”; its explanation identifies eternal life as the destination.
+[^v2-xxix-m11]: PA209. Margin: “There are no purgatorial punishments after the last judgment.” The printed title *On the Trinity* is incorrect: the passage was independently checked in The City of God 21.16 (augustinus.it/latino/cdd/cdd_21_libro.htm). The statement concerns purgatorial punishments before, rather than after, the final judgment and is retained in full despite the surrounding chapter's polemical thesis.
+[^v2-xxix-unheaded]: PA209. The following four excerpts—Justin, Ignatius, and two under Augustine—have no printed marginal annotations. Their separate headings and complete wording are retained. “Questions on the Testaments, 102” renders the abbreviated *Q. TESTA.102*; the precise collection and historical authorship remain unverified. The surprising admonition “let him fear life” translates *timeat vitam* without silently correcting it.
+[^v2-xxix-m12]: PA209–PA209-IA1. Margin: “It is elegantly explained that the souls neither of the pious nor of the impious wander after death.” The assertion concerning infants and the unqualified phrase “they have not sinned” are retained as part of the historical quotation.
+[^v2-xxix-m13]: PA209-IA1. Margin: “How great the calamity will be in the future age is explained.” The initial biblical wording “incurable” is retained, as are the comparison with prisoners in mines and the distinction between burning and consumption.
+[^v2-xxix-m14]: PA209-IA1. Margin: “The evils of hell cannot be told because they are worse than they are conceived; likewise the honors and blessedness of the kingdom are ineffable.” The full contrasting lists are preserved; the historical Augustinian attribution to *De triplici habitu* remains unverified critically.
+[^v2-xxix-m15]: PA210. Margin: “What the citizens of heaven are like, what those of hell are like, and what goods and evils are in each.”
+[^v2-xxix-m16]: PA210. Margin: “The two principal torments in hell are cold and heat.” The complete catalogue of punishments is retained. The reference to the waters of snow and excessive heat follows the quoted Latin form of Job 24:19. The final *quo ad visionem* is rendered “with respect to the vision”; the clause concerns deprivation of the vision of Christ.
+[^v2-xxix-m17]: PA210. Margin: “How much harder the second death is than the first.” The passage was independently checked in The City of God 19.28 (augustinus.it/latino/cdd/cdd_19_libro.htm); Musculus joins two portions of that chapter and the translation does not insert its intervening text. The source's final *FINIS* is translated above. PA210-IA1 is a blank verso with show-through, not omitted substantive text.
+
+[^v2-index-loci]: The original chapter and question index is retained independently of the new English table of contents. Its folio references use the source edition's pagination. Unnumbered supplementary prompts are preserved. The final locus is correctly numbered XXIX here, although the main-text heading prints XXVII. The marriage reference 69 follows the index; that chapter actually begins on the image PA68, whose printed folio is misnumbered 69. Later blue annotations in the Munich copy are not part of the printed text; comparison with the clean Regensburg copy is recorded in the audit.
+[^v2-index-repentance]: The index prints poenitentiae, “of repentance,” in the sixth prompt of the charity/patience chapter. This differs from the subject of the chapter and is retained as printed; the clean Regensburg copy confirms the reading.
+
+[^v2-index-subjects]: This is a complete translation of the original alphabetical index, retaining its Latin alphabetical order under translated English entries, its repetitions, and its original folio references. The letters a and b refer to recto and verso, not to pages in this English edition. Where later blue annotations obscure printed numbers in the primary copy, the same 1563 edition in the Regensburg copy (BSB bsb11059676) has been used to recover the print. Apparent original reference errors, including references beyond the volume's extent, are retained; these references have not all been independently verified against their target passages.
+[^v2-index-soldier]: Both copies print *Miles melior in praelio amissus, quam in pugna salvus*, literally a soldier lost in battle rather than safe in battle. The cited body and margin on folio161v were directly checked: both have *in fuga salvus*, “safe in flight.” The index's *pugna* is preserved, not silently replaced.
+[^v2-index-scourges]: Both copies print *Sancti omnes, nullo excepto, sine flagellis*, without a negative: “all saints, none excepted, without scourges.” The cited body on folio163v says that none will be without the scourge, and its margin says all saints, none excepted, are subject to scourges. The index therefore appears to lack a negative; its printed wording is retained.
+[^v2-index-syrinus]: The index prints *Syrinus*, as does the corresponding life heading in Locus VIII. The unusual form is retained rather than silently normalized to Siricius.
+[^v2-index-victus]: The index prints *Oratione vincitur Deus victus*, with *victus* (“overcome”), in both copies. The corresponding body passage and margin at folio27a instead speak of the unconquered God being conquered by prayer. The index's missing *in-* is not silently supplied.
+[^v2-index-truth]: The printed index has *Veritas Dei praecipit, non imaginatione operatur*. Its wording is translated as printed; *operatur* is not changed to *opperitur* (“awaits”).
+[^v2-index-working]: This short entry refers to the passage in Locus I, Question I, where human beings are told to turn from their own working to God's working: the following explanation says that God works so that they may be good. The compressed index wording has not been expanded into that explanation.
+[^v2-index-temptation]: The index prints *tentationis*, “of temptation.” Direct comparison with folio153v found *tentatoris* in the margin and *temptatoris* in the body, both meaning “of the tempter.” The index's different wording is preserved.

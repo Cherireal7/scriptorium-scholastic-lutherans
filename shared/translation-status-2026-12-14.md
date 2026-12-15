@@ -2,13 +2,15 @@
 
 This snapshot reconciles the programme list in README.md with newer per-work records and the separate Musculus continuation checkout. “No translation found” concerns this repository and these checkouts, not the history of English translations worldwide. Counts refer to work entries, not equal-sized volumes. The README’s queue is stale and should not be used to restart finished work.
 
-## Musculus Volume II — authorized and begun 15 December 2026
+## Musculus Volume II — completed 15 December 2026
 
-**Andreas Musculus, Loci communes theologici, Volume II (Erfurt, Georg Baumann, 1563), is now in translation.** Only Volume I is completed, as the 1,243-page English edition. The earlier list omitted Volume II; completing Volume I did not complete the two-volume set.
+**Andreas Musculus, Loci communes theologici, Volume II (Erfurt, Georg Baumann, 1563), is finished as a 796-page English PDF and editable DOCX.** Volume I was completed separately as a 1,243-page edition; both volumes of this 1563 work are now translated.
 
-The user authorized this work on 15 December with “lets get on it.” The printed title and imprint have now been directly verified in [Google Books NNBBAAAAcAAJ](https://books.google.com/books?id=NNBBAAAAcAAJ), corresponding to [Munich MDZ bsb10330036](https://www.digitale-sammlungen.de/en/view/bsb10330036). It is *Continens locos ad doctrinam operum pertinentes*, Andreas Musculus's second volume concerning the doctrine of works. The catalogue extent is **[4], 210, [13] leaves**; the digital witness has **462 image identifiers** including duplicate captures. All images and raw OCR are acquired; whole-volume physical completeness remains a separate unfinished audit. The 1561 and 1573 *Precationes* are distinct prayer books, not these Loci volumes.
+The complete original preliminary matter, all 29 loci and 209 questions, and both indexes are retained. All 451 distinct text-bearing source surfaces received saved-English/source comparisons; the 462-identifier inventory was physically reconciled, including blanks and duplicate captures. Contents, footnotes, pagination, fonts and exports are verified. Historical citations were checked selectively; remaining source and index-reference uncertainties are explicitly disclosed.
 
-The current translation, coverage, source comparisons and exact resume point are maintained in [Volume II HANDOFF.md](../dogmatics/musculus-loci-communes-vol-ii/HANDOFF.md). No finished Volume II PDF/DOCX exists. Volume I and other completed works remain closed.
+Source: [Google Books NNBBAAAAcAAJ](https://books.google.com/books?id=NNBBAAAAcAAJ), [Munich BSB bsb10330036](https://www.digitale-sammlungen.de/en/view/bsb10330036), catalogue extent [4], 210, [13] leaves. The 1561 and 1573 Precationes remain distinct prayer books.
+
+Final files, hashes and detailed completion evidence: [Volume II HANDOFF.md](../dogmatics/musculus-loci-communes-vol-ii/HANDOFF.md). Delivery copies are in `/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/`. No further book is automatically started by completing this volume.
 
 ## Immediate queue: Melanchthon’s doctrinal works outside the Loci
 
@@ -59,6 +61,7 @@ These entries need source-edition and scope verification before translation begi
 
 ## Finished or already translated — do not restart
 
+- Andreas Musculus, *Loci communes theologici*, volume II, Erfurt 1563: complete 796-page English PDF/DOCX; full source comparisons and verified exports. See its [HANDOFF.md](../dogmatics/musculus-loci-communes-vol-ii/HANDOFF.md).
 - Andreas Musculus, *Loci communes theologici*, volume I, Erfurt 1563: translation and whole-volume comparison finished; 1,243-page English PDF/DOCX. Current release is in the separate `scriptorium-musculus-continuation` checkout, commit 9306b16. Source and historical limitations remain disclosed.
 - Andreae’s collected disputations (1593): finished 864-page reading edition, all 50 disputations and supplements retained.
 - Melanchthon’s Latin *Examen ordinandorum*: finished 143-page edition; no need to append unrelated works to it.

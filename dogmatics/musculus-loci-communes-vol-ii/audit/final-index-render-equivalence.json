@@ -1,0 +1,66 @@
+{
+  "final_pdf_sha256": "1af1cd1a32751b2ff8eb1954f23fe8698dbfca6371213fcc8cc1e7b921afe0cc",
+  "method": "Compare the previously visually reviewed index-page renders at1.7scale after masking only the footer page-number band; final English pagination independently validated by validate-exports.py.",
+  "pages": [
+    {
+      "previous_physical_page": 719,
+      "final_physical_page": 717,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 720,
+      "final_physical_page": 718,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 733,
+      "final_physical_page": 731,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 734,
+      "final_physical_page": 732,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 735,
+      "final_physical_page": 733,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 736,
+      "final_physical_page": 734,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 764,
+      "final_physical_page": 762,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 765,
+      "final_physical_page": 763,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 793,
+      "final_physical_page": 791,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 794,
+      "final_physical_page": 792,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 797,
+      "final_physical_page": 795,
+      "body_and_header_pixels_unchanged": true
+    },
+    {
+      "previous_physical_page": 798,
+      "final_physical_page": 796,
+      "body_and_header_pixels_unchanged": true
+    }
+  ]
+}

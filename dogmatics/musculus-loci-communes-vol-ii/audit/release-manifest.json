@@ -1,0 +1,22 @@
+{
+  "manuscript_sha256": "8a25b668e54d4e75fc4419c8b6092bca2c3cef8e87217fdb1b13a48436280f6c",
+  "proof_status": "English reading edition; source comparison complete; disclosed textual and historical limitations",
+  "output_stem": "Musculus-Theological-Commonplaces-1563-Vol-II-English",
+  "literal_numbered_markers_preserved": 187,
+  "reviewed_sentence_page_joins": 160,
+  "layout": "Royal; Palatino 11; IM FELL English titles; mirrored margins; recto sections; live running heads; expanded TOC",
+  "pdf_pages": 796,
+  "outputs": {
+    "pdf": "1af1cd1a32751b2ff8eb1954f23fe8698dbfca6371213fcc8cc1e7b921afe0cc",
+    "docx": "06e6cb1e052d4459b94724a802698a245122b98e09526816d8143a3456ba3b03"
+  },
+  "completion_date": "2026-12-15",
+  "canonical_master": "review/musculus-loci-vol-ii-1563.md",
+  "source_comparison": "audit/second-pass-coverage.json",
+  "physical_sequence": "audit/physical-sequence.json",
+  "export_integrity": "audit/export-integrity.json",
+  "visual_review": "audit/visual-review.md",
+  "central_delivery_folder": "/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics",
+  "scope": "Andreas Musculus, Erfurt1563, Volume II only. Volume I was completed separately.",
+  "limits": "Selective historical citation checks; disclosed source anomalies and unverified original index targets retained."
+}

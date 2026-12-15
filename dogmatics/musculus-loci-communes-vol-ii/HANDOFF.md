@@ -1,58 +1,47 @@
 # Andreas Musculus — Theological Commonplaces, Volume II (1563)
 
-## Current state — 15 December 2026
+## Completed — 15 December 2026
 
-**Complete preliminary matter and Loci I–XXII integrated and source-compared. The volume remains incomplete.** No finished Volume II PDF or DOCX exists.
+**The complete English reading edition is finished: 796-page PDF and editable DOCX.** The original title, dedication, author catalogue, all 29 loci and 209 questions, and both original indexes through FINIS are retained. No translation or publication task remains for this volume.
 
-The user authorized this volume on 15 December with “lets get on it,” superseding the earlier stop after the completed Melanchthon work for this volume only. Do not reopen Volume I, Andreae, Melanchthon's completed works, Selnecker, or Flacius.
+- [Finished PDF](review/Musculus-Theological-Commonplaces-1563-Vol-II-English.pdf)
+- [Editable DOCX](review/Musculus-Theological-Commonplaces-1563-Vol-II-English.docx)
+- Canonical manuscript: `review/musculus-loci-vol-ii-1563.md`
+- Delivery copies: `/Users/cheri/Documents/Scholastic-Lutherans/translated-pdfs/dogmatics/`
+- Current hashes, build and verification records: `audit/release-manifest.json`
 
-Canonical translation: **`review/musculus-loci-vol-ii-1563.md`**. The machine-readable ledger is `progress.json`. Local `work/` files are ignored staging fragments. Preliminary matter and I–XXII are now integrated; assembly hashes are in `audit/assembly*.json`. Never overwrite the canonical text from an older stage. The user has authorized finishing the entire Volume II; continue across checkpoints without seeking further permission.
+The manuscript contains **275,186 words including apparatus; 1,766 extracts; 1,700 translated marginal annotations; 1,937 distinct note definitions used at 1,954 references**. Both original indexes are retained:29 titles and 209 numbered questions in the first, and1,487 subject entries in the second. Original index references remain source folios, not English pages. The subject index follows the source's Latin alphabetical order under translated English entries.
 
-## Exact continuation and active assignments
+## Verified source and physical completeness
 
-The contiguous master ends with XXII on upper PA145-IA1, *peccatum non esse superbiam*. **Next: XXIII, the Cross and Afflictions, mid PA145-IA1**. A is finishing XXIII. B is separately comparing XXV. C is independently comparing root's complete XXVI draft. XXIV and XXVII–XXIX are complete with separate comparisons. Do not duplicate active assignments.
+Andreas Musculus (1514–1581), not Wolfgang Musculus: *Locorum communium theologicorum … Tomus secundus: continens locos ad doctrinam operum pertinentes*. Erfurt, Georg Baumann,1563. Title and imprint directly inspected.
 
-XXVIII–XXIX are complete in staging, with separate full comparisons in their audit reports. Both original indexes are fully drafted through FINIS. The first is fully compared; the second has been compared against every primary surface and the clean same-edition Regensburg copy, with final explanatory notes being reconciled against main-text passages. The parent is assembling the finished chapters and preparing the house-format build. These later stages are not included in contiguous coverage counts.
+Primary: [Google Books NNBBAAAAcAAJ](https://books.google.com/books?id=NNBBAAAAcAAJ), corresponding to [Munich BSB bsb10330036](https://www.digitale-sammlungen.de/en/view/bsb10330036), shelfmark2Hom.364-1/2, VD16M7181, OCLC633660014. Official extent: **[4],210,[13] leaves**, or454 catalogue faces.
 
-The source-navigation audit identified true50 verso as PA50-IA3; PA50-IA1 repeats49v and PA50-IA2 repeats50r. The complete saved translation was directly compared with PA50-IA3 and corroborating same-edition Regensburg00110. No primary leaf is missing. Both cross-page joins are confirmed. True182v is PA182-IA3; PA182-IA1 repeats181v and IA2 repeats182r. The physical audit records these relationships. Clean Regensburg index surfaces431–455 clarify references obscured by blue annotations. Alternate456 repeats454; primaryPT22–PT24 are blank.
+All 462 digital identifiers were acquired and visually classified: **451 distinct text-bearing surfaces, three catalogued blank faces, six duplicate captures and two additional terminal blanks**. All454 catalogued faces are represented. No missing text-bearing primary surface was found. `audit/physical-sequence.json` records the exact map and misfoliations; inventory screening is distinct from the full text comparisons.
 
-## Verified source and acquisition
+Primary PA50-IA1 repeats49v, PA50-IA2 repeats50r and PA50-IA3 is true50v. Likewise PA182-IA1 repeats181v, PA182-IA2 repeats182r and PA182-IA3 is true182v. The correct primary surfaces and joins were compared, with corroboration from Regensburg BSB bsb11059676, another copy of the same edition. Its cleaner index surfaces resolve printed references obscured by later blue annotations. Main text ends at 210r; viewer PA211/PA212 are unnumbered index pages; PT21 ends FINIS; PA210-IA1 and PT22–PT24 are blank.
 
-Andreas Musculus (1514–1581), *Locorum communium theologicorum ... Tomus secundus: continens locos ad doctrinam operum pertinentes*. Erfurt, Georg Baumann, 1563. **Not Wolfgang Musculus.** Printed title and imprint inspected on PP1/PP3.
+Local source images and raw OCR: `sources-original/1563-vol2-{identifier}.png` and `sources-original/ocr-raw/{identifier}.txt`;462 of each. Images govern; OCR was only an aid. Large images and local staging fragments are ignored by Git. The canonical translation, audit reports and build scripts are tracked.
 
-- Primary: [Google Books NNBBAAAAcAAJ](https://books.google.com/books?id=NNBBAAAAcAAJ), corresponding to [Munich MDZ bsb10330036](https://www.digitale-sammlungen.de/en/view/bsb10330036), shelfmark 2 Hom. 364-1/2, VD16 M7181, OCLC 633660014.
-- Official catalogue extent: **[4], 210, [13] leaves**; 227 leaves, or 454 page faces by that collation. Digital inventory: **462 identifiers**, including duplicate captures. These are different measures.
-- All 462 source images are downloaded and decode successfully. `audit/source-files.json` records hashes, sizes and dimensions. All 462 raw Latin OCR texts are also present. OCR is fragmentary and unreliable; source images control the translation.
-- Images: `sources-original/1563-vol2-{identifier}.png` (many files contain JPEG data despite the inherited filename suffix). OCR: `sources-original/ocr-raw/{identifier}.txt`. These large local source files are git-ignored.
-- The whole-inventory physical audit is complete:451distinct text-bearing surfaces, all454catalogued faces represented, six duplicate captures and two additional terminal blank captures. See audit/physical-sequence.json and .md. This inventory screening is distinct from the full saved-English/source comparisons.
-- Main text ends at printed 210r. Viewer PA211/PA212 are unnumbered index pages. The chapter/question index and alphabetical index must both be translated. `audit/source-identification.md` maps all 29 loci from the original index and identifies an alternate Regensburg witness.
+## Translation and citation audit
 
-## Completed batch
+Every section of saved English received a separate full comparison against its assigned printed surfaces, including headings, complete quotations, repetitions, margins, reference-only directions and page joins. Most second passes were by the translating agent. Invocation Questions II–IIII and Loci XXVI–XXVII also received independent separate-agent comparisons. XXIII's 43 surfaces were divided into three disjoint comparison ranges:11 by root,10 by another reader,22 by its translator.
 
-| Portion | Preserved content | Comparison record |
-|---|---|---|
-| Preliminary matter, PP1–PP10 | Unique title, entire dedication dated 13 January 1563, all 28 author-catalogue entries. PP3 duplicates PP1; PP2/PP4 are blank versos. | audit/preliminaries.md |
-| I. On Good Works, PA1–PA18 | All 7 outline items, all 48 labelled Scripture entries including 12 chapter pointers, all 7 questions, **191 extracts and 187 marginal annotations**. | audit/goodworks-a.md, goodworks-b.md, goodworks-c.md |
-| II. On Invocation, PA18-IA1–PA33-IA1 | All 17 outline items, full Scripture collection (105 labelled reference/ibid. entries plus unlabelled continuations), all 17 questions, **138 extracts and 135 marginal annotations**. | audit/invocation-a.md, invocation-b.md, invocation-c.md, invocation-d.md |
+`audit/second-pass-coverage.json` maps every one of the 451 distinct text surfaces to a full comparison report and verifies the assembled later-stage bodies and notes. Early normalization is recorded in `audit/assembly.json`; later integrations in `audit/assembly*.json`. Reports are preliminaries.md, goodworks-a/b/c.md, invocation-a/b/c/d.md, locus-03.md through locus-29.md, index-loci.md and index-subjects.md. Their earlier references to pending assembly are historical; this completion record supersedes them.
 
-Additional completed loci III–XXII preserve all outlines, Scripture collections, questions, extracts and marginal notes. Separate full-comparison reports are `audit/locus-03.md` through `audit/locus-22.md`; assembly hashes are recorded for each integration batch.
+Consequential historical and biblical parallels were selectively checked. Printing errors, difficult readings and attribution discrepancies remain explicit in reader-facing notes. **Not every historical intermediary, author attribution or original index target has been authenticated.** These disclosed bibliographical limits do not represent omitted translation. See `audit/OPEN-ISSUES.md` and the detailed reports. Do not silently substitute a modern Bible or later patristic wording for Musculus's print.
 
-Integrated total: **149 questions, 1,241 extracts, 1,198 original marginal annotations**; **174,462 words including notes**, **1,380 note definitions**. Repeated note references are intentional.
+## Publication verification
 
-**301 of 462 source identifiers traversed (65.15%); 161 remain** in the contiguous master. Later completed stages are not counted in that percentage. This is an image-sequence measure, not publication readiness.
+House format: Royal 6.14×9.21in, Palatino 11pt body,9.5pt notes, IM FELL English display titles, red section headings, mirrored margins, recto major openings, running heads and English page numbers. The modern contents is expanded and linked. Long headings retain their entire source wording in subtitles. Necessary model credit names Astra.
 
-## Audit status and limitations
+`validate-progress.py` passes:29 loci,209 questions,451 distinct source anchors, no undefined/unused/duplicate footnotes. `audit-second-pass.py` passes against the final manuscript. `validate-exports.py` passes against the final 796-page exports: all 7,181 reading-edition paragraphs preserved in order, all 1,954 note occurrences preserved at their references, PDF body and note text verified,35 major sections on rectos, all contents numbers and destinations matching bookmarks, correct trim, embedded fonts, no clipped or replacement-character text.
 
-Every integrated portion received a separate full comparison of the saved English against its assigned source-image range. Most second passes were by the translating agent; Invocation Questions II–IIII received an independent second-agent comparison. The detailed records identify the actual method, scope, corrections and limits. `audit/structural-validation.json` records matching footnotes, ordered source anchors and the question/ledger checks; these mechanical checks do not replace visual comparison.
+The reading edition joins 160 continuing sentences interrupted only by hidden scan-page boundaries. `audit/paragraph-page-joins.json` records the reviewed contexts; the build asserts no visible non-whitespace text changed. Canonical scan anchors remain intact. Visual review corrected adjoining note calls, a stranded author heading and an internal note identifier. `audit/visual-review.md` records the exact sample and its limits; it does not claim every English page was visually inspected.
 
-Consequential historical parallels were selectively checked. Printed errors and uncertain readings remain visible in the notes, including missing negatives, anomalous titles, reference numbers and difficult words. **Do not silently harmonize Musculus's text with a modern Bible or patristic edition.** His own abbreviations and cross-references are preserved rather than filled out with invented or imported text.
+Rebuild: `python3 build-preview.py --reading-edition`, then `/tmp/cr23-pdf-tools/bin/python validate-exports.py` (PyMuPDF required). This local audit workflow uses the retained source/staging materials. Keep final PDF/DOCX names easy to identify; obsolete partial review exports have been removed.
 
-See `audit/OPEN-ISSUES.md` and the tranche reports. Identification of every historical intermediary edition or attribution is not claimed. Exhaustive external bibliography should not indefinitely delay a faithful translation when unresolved references are disclosed.
+## Scope and next work
 
-## Remaining work and verification
-
-Finish XXIII and the separate comparisons of XXV–XXVI and integrate the already drafted final chapters and indexes; assemble the completed source-order/completeness audit and whole-volume comparison records; consolidate consequential citation checks; then prepare and verify the complete house-format PDF and editable DOCX, including contents, footnotes, pagination and fonts. No final export or whole-volume completion is claimed now.
-
-Run `python3 validate-progress.py` after updating the canonical master and ledger. `acquire-source.py` resumes image acquisition; `prepare-source.py` generates missing raw Latin OCR using the trained data beside the existing Volume I source directory. Reacquisition/OCR is unnecessary for the present local copy.
-
-Work in substantial tranches, record exact source boundaries and unresolved readings, and push accumulated progress to GitHub in bulk. Necessary model credit: **Astra**.
+Volume II is complete. Volume I was completed separately as a 1,243-page edition; together these close this two-volume1563 work. The user's 15 December authorization superseded the earlier stop after Melanchthon only for this volume. Do not automatically begin another book. Leave Flacius, Selnecker, Andreae, Volume I and completed Melanchthon works untouched. The broader queue is recorded in `shared/translation-status-2026-12-14.md`. GitHub updates are batched; no permission is needed for the already-authorized final bulk push.

@@ -2,12 +2,11 @@
 
 Updated 2026-12-15. This file is an index to the detailed tranche reports and reader-facing notes, not a claim that all historical references have been authenticated.
 
-## Whole-volume work still required
+## Publication status
 
-- Finish XXIII and the separate comparisons of XXV–XXVI, then integrate all remaining completed loci and indexes. Preliminary matter and I–XXII are integrated.
-- Physical sequence audit is complete:all462IDs accounted;451distinct text-bearing surfaces;no missing text-bearing surface found. Final master anchors must be checked against audit/physical-sequence.json. Viewer PA211/PA212 belong to unnumbered index matter.
-- Complete the volume's final comparison and formatting review. No final PDF/DOCX or whole-volume certification exists.
-- Carry forward unresolved intermediary editions and attributions. Selective consequential citation checks are required; exhaustive historical bibliography must not indefinitely prevent delivery when uncertainties are honestly disclosed.
+Translation, all source-image comparisons, physical completeness, final formatting and export verification are complete. All29 loci,209 questions, both original indexes and 451 distinct text surfaces are present. The final 796-page PDF/DOCX is recorded in HANDOFF.md and audit/release-manifest.json. No translation or publication work remains for this volume.
+
+The issues below are disclosed historical/source limitations, not missing translation. Consequential citation checks are complete within the stated selective scope; no exhaustive authentication of every intermediary edition, attribution or original index reference is claimed.
 
 ## Translated opening: readings requiring continued disclosure
 
@@ -24,8 +23,14 @@ Every translated portion has a separate comparison report specifying the actual 
 
 ## Corrected capture navigation and additional comparisons
 
-Primary PA50-IA1 repeats49v, PA50-IA2 repeats50r, and PA50-IA3 supplies true50v. The initially used Regensburg bsb11059676 image00110 is corroboration; the full text was subsequently compared with PA50-IA3 and both joins confirmed. There is no missing primary leaf. It is fully translated and separately compared in VII. Clean Regensburg index images431–458 are available to read original references obscured by later blue annotations. See each new locus audit for consequential variants and remaining bibliographical uncertainties.
+Primary PA50-IA1 repeats49v, PA50-IA2 repeats50r, and PA50-IA3 supplies true50v. The initially used Regensburg bsb11059676 image00110 is corroboration; the full text was subsequently compared with PA50-IA3 and both joins confirmed. No missing text-bearing primary surface was found. It is fully translated and separately compared in VII. Clean Regensburg index images431–458 are available to read original references obscured by later blue annotations. See each new locus audit for consequential variants and remaining bibliographical uncertainties.
 
 ## Newly integrated VII–XIX
 
 The separate locus reports and reader-facing notes preserve all identified consequential variants. Particular issues include the corrected50v capture mapping; Cyprian headings for Hilary excerpts; printed positive/negative and resemblance/dissimilarity variants in VII; unusual pope-name forms in VIII; ambiguous Bernard vocabulary in XI; conjectural pilot wording in XIII; the corrupt contest-master sentence and eye-word in XV; repeated but differently numbered Augustine excerpts in XVII; Basil's abbreviated sermon titles and disputed intermediaries in XVI–XIX; and the two consecutive QuestionVI headings in XIX. Printed wording is retained with clear notes rather than silently repaired from parallels.
+
+## Final loci and original indexes
+
+Reports locus-20.md through locus-29.md record all final source comparisons and consequential differences. These include source negatives and attribution errors in the Cross chapter; Gregory and Chrysostom difficulties in Death; original Resurrection references and the corrected182v capture; Augustine's quoted but rejected chronological calculation in Last Judgment; printed variants in the Sibyl verses and Origen citation; eternal-reward parallels and Fulgentius's justice/injustice; and Devil/Purgatory attribution and reference differences. Reader-facing notes preserve the actual print and distinguish verified parallels from uncertainty.
+
+Both indexes are fully translated and separately compared, including the clean same-edition Regensburg copy. The first retains 209 numbered questions and unnumbered prompts. The subject index retains 1,487 entries and their source references, including repeated entries, Ibid., anomalous248b, and the printed Syrinus. Three consequential XXIII targets were reconciled: tempter/temptation at 153v, safety in flight/battle at 161v, and saints subject to/without scourges at 163v. The index's truth entry pointing to 151a remains unverified; no conjectural target is supplied. Not every original index target has been externally reconciled. See index-loci.md and index-subjects.md.

@@ -74,14 +74,14 @@ def main(path, reading_edition=False):
            para('ENGLISH READING EDITION' if reading_edition else 'WORKING TRANSLATION · UNDER REVIEW',size=24,before=500),
            para('2026' if reading_edition else 'Translation and verification in progress · 15 December 2026',size=20),pagebreak(),
            para('Copyright © 2026 The Scholastic Lutherans translation team',size=19,before=1000,italic=True),
-           para('Translated from the 1563 Latin edition, BSB witness NNBBAAAAcAAJ. Translation prepared with Astra.',size=19,italic=True),
+           para('Translated from the 1563 Latin edition, BSB bsb10330036, distributed as Google Books NNBBAAAAcAAJ. Translation prepared with Astra.',size=19,italic=True),
            para('CC BY-NC-SA 4.0. The sixteenth-century source is in the public domain.',size=19,italic=True),boundary(front=True)]
     body.extend(front)
     body.append(para('About This Edition' if reading_edition else 'About This Working Preview',style='Heading1'))
     if reading_edition:
-        body.append(para('This English reading edition translates Andreas Musculus’s second volume of Theological Commonplaces, printed by Georg Baumann at Erfurt in 1563. It includes the original title, dedication and author catalogue, all twenty-nine loci and 209 questions, and both original indexes through FINIS. The entire saved translation has received a separate comparison against the printed source images, including quotations, repetitions, marginal notes and numbered arguments. The principal witness is the Munich copy, BSB bsb10330036, distributed as Google Books NNBBAAAAcAAJ.'))
+        body.append(para('This edition translates Andreas Musculus’s second volume of Theological Commonplaces, printed by Georg Baumann at Erfurt in 1563: the title, dedication, author catalogue, twenty-nine loci, 209 questions and both indexes through FINIS. Every section received a separate saved-English/source comparison, including quotations, repetitions, margins and numbered arguments. Most comparisons were by the translating agent; selected portions were independently checked by another agent. The principal witness is Munich BSB bsb10330036, distributed as Google Books NNBBAAAAcAAJ.'))
         body.append(para('The printed witness governs the translation, including biblical wording that differs from familiar English versions. Uncertain readings, apparent printing errors and consequential variants are disclosed in notes; bracketed conjectures are identified as such. Historical citations have been checked selectively. The compiler’s attributions, chapter numbers and unusual readings are preserved, and not every attribution or intermediary edition has been independently authenticated. This is a translation of Musculus’s compilation, not a critical edition of each quoted author.'))
-        body.append(para('The primary scan set includes repeated captures around folios 50 and 182. The correct versos are present under later identifiers; their text and cross-page joins have been compared, with corroboration from the same Erfurt 1563 edition in the Regensburg copy, BSB bsb11059676. The same clean copy also resolves printed index references obscured by later annotations in the primary scan. Duplicate captures are represented once, with their relationships documented in the accompanying audit records.'))
+        body.append(para('The primary scans repeat captures around folios 50 and 182. The correct versos appear under later identifiers; their text and joins were compared, with corroboration from Regensburg BSB bsb11059676, another copy of the same edition. That cleaner copy also resolves index references obscured by later annotations. Duplicates are represented once; the audit records document their relationships.'))
         body.append(para('The modern contents refer to English pagination. Both original indexes retain their source folio references, including apparent errors. The subject index preserves the original Latin alphabetical order under translated English entries. The original references have not been exhaustively reconciled with their target passages; the notes distinguish verified anomalies from unresolved matters. These disclosed limitations remain part of the edition.'))
     else:
         body.append(para('This is a working proof of the current translation of Andreas Musculus’s second volume, printed at Erfurt by Georg Baumann in 1563. It is incomplete and is not a finished reading edition. The progress ledger records the exact translated and compared extent. Later chapters may exist in staging without appearing in this proof.'))
@@ -138,6 +138,28 @@ def main(path, reading_edition=False):
                 continue
         body.append(el)
     body.append(section())
+
+    # Standalone author headings must stay with the extract they introduce.
+    # Separate consecutive note calls visibly without changing source prose.
+    for p in body.iter(w('p')):
+        text_runs=[r for r in p.iter(w('r'))
+                   if ''.join(t.text or '' for t in r.iter(w('t'))).strip()]
+        text=''.join(t.text or '' for r in text_runs for t in r.iter(w('t')))
+        if text_runs and len(text)<250 and all(r.find('./'+w('rPr')+'/'+w('b')) is not None for r in text_runs):
+            pp=p.find(w('pPr'))
+            if pp is None: pp=add(p,'pPr')
+            prop(pp,'keepNext')
+        previous_call=False
+        for child in list(p):
+            is_call=child.tag==w('r') and child.find(w('footnoteReference')) is not None
+            if is_call and previous_call:
+                separator=E.Element(w('r'))
+                add(add(separator,'rPr'),'rStyle',val='HouseFootnoteSeparator')
+                t=add(separator,'t');t.text=',\u2009'
+                t.set('{http://www.w3.org/XML/1998/namespace}space','preserve')
+                p.insert(list(p).index(child),separator)
+            if is_call: previous_call=True
+            elif child.tag==w('r') and any((t.text or '').strip() for t in child.iter(w('t'))): previous_call=False
 
     # Preserve verse lineation without stretching spaces at manual line breaks.
     for p in body.iter(w('p')):
@@ -196,6 +218,10 @@ def main(path, reading_edition=False):
             prop(pp,'keepNext')
 
     styles=E.fromstring(data['word/styles.xml'])
+    separator_style=add(styles,'style',type='character',styleId='HouseFootnoteSeparator')
+    add(separator_style,'name',val='House Footnote Separator')
+    add(separator_style,'basedOn',val='FootnoteReference')
+    add(add(separator_style,'rPr'),'vertAlign',val='superscript')
     default=styles.find('./'+w('docDefaults')+'/'+w('rPrDefault')+'/'+w('rPr'))
     prop(default,'rFonts',ascii='Palatino',hAnsi='Palatino',eastAsia='Palatino',cs='Palatino')
     prop(default,'sz',val=22);prop(default,'szCs',val=22)

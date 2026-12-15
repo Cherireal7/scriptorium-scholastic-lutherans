@@ -1,0 +1,806 @@
+{
+  "manuscript_sha256": "8a25b668e54d4e75fc4419c8b6092bca2c3cef8e87217fdb1b13a48436280f6c",
+  "method": "All 160 listed English boundary contexts were reviewed. Their continuing sentences are joined in the reading edition, removing only source-image comments and surrounding whitespace. Source anchors remain in the canonical manuscript. Verse hard breaks, headings, completed sentences and index entries are not joined.",
+  "joins": [
+    {
+      "image": "PA3-IA1",
+      "before": "on? Therefore only those imbued with his teaching are to be called prudent;",
+      "after": "only those who have obtained forgiveness of sins from his mercy are righteo"
+    },
+    {
+      "image": "PA15",
+      "before": "r evil is repaid for evil, as God will repay the ungodly with eternal fire;",
+      "after": "either good for good, as he will repay the righteous with the eternal kingd"
+    },
+    {
+      "image": "PA15-IA1",
+      "before": "All the good we have, we have from our maker;",
+      "after": "but if what is in us is what we ourselves have made, we shall be condemned "
+    },
+    {
+      "image": "PA29-IA1",
+      "before": " he, taking greater care for your salvation, does not regard your petition;",
+      "after": "rather, before you ask, he foresees what will benefit you. For if fathers, "
+    },
+    {
+      "image": "PA35",
+      "before": "ese combats, pledging even our own lives,[^v2-iii-auctoritati][^v2-iii-m03]",
+      "after": "desiring to obtain what God promises and fearing to suffer what he threaten"
+    },
+    {
+      "image": "PA37",
+      "before": " the fourth thing which the Apostle added: thanksgiving, since they neither",
+      "after": "returned nor gave thanks to God. Even to this day we also see many asking q"
+    },
+    {
+      "image": "PA37-IA1",
+      "before": "e owe you all that we can do, all that we live, all that we understand. But",
+      "after": "who has anything that is not yours? You, Lord our God, from whom all good t"
+    },
+    {
+      "image": "PA38",
+      "before": "and not in adversity, how is it at all times? How always? And we have heard",
+      "after": "many such utterances from many people: when some happiness comes to them, t"
+    },
+    {
+      "image": "PA41",
+      "before": "on about the necessities of births is true: the calculation cannot be true;",
+      "after": "points pass away; irrecoverable time flees. There is no doubt: I am led to "
+    },
+    {
+      "image": "PA41-IA1",
+      "before": "rk; in vain do the Prophets and Gospels attempt to call us back from vices,",
+      "after": "since it does not lie within us to abstain from evil works."
+    },
+    {
+      "image": "PA42",
+      "before": "—do a great injury to heaven, in whose most illustrious senate, as it were,",
+      "after": "and most splendid council chamber they suppose that the commission of crime"
+    },
+    {
+      "image": "PA43",
+      "before": "image in them. For because he commended the philosophy of Pythagoras, whose",
+      "after": "doctrines he also followed, he had learned that God is entirely without suc"
+    },
+    {
+      "image": "PA43-IA1",
+      "before": "hose people can never be freed from the bond of this question who, although",
+      "after": "they worship greater and lesser gods whom they think to be gods, do not wor"
+    },
+    {
+      "image": "PA44-IA1",
+      "before": "eople after each one's death? Or should those whose awareness is elsewhere,",
+      "after": "whether well or ill according to their merits, be thought to know even thes"
+    },
+    {
+      "image": "PA45-IA1",
+      "before": "n these as though doing them a favor by their own power, but by the promise",
+      "after": "and permission of him who forewarned them by his counsel to make friends fo"
+    },
+    {
+      "image": "PA46-IA1",
+      "before": "ns do not do, and in most lands no such custom exists—nevertheless, whoever",
+      "after": "does this, after setting them out, prays and carries them away to eat, or e"
+    },
+    {
+      "image": "PA47-IA1",
+      "before": "he was taken away, as it is written, “A sword shall pass through her soul,”",
+      "after": "her glory is among the martyrs, and her holy body is in praises, through wh"
+    },
+    {
+      "image": "PA49",
+      "before": "f some temporal advantage, and especially of his own glory and preeminence,",
+      "after": "produces or follows false and new opinions. But one who believes men of thi"
+    },
+    {
+      "image": "PA50",
+      "before": "y of ours. For while, blind, they struggle to empty the treasures of faith,",
+      "after": "being emptied of the hope of faith, they cause the fullness of the Church’s"
+    },
+    {
+      "image": "PA50-IA3",
+      "before": "r faith owes obedience to the apostle, who forbids entering into questions,",
+      "after": "and lending one’s ears to novel words, and directs that a heretic be confro"
+    },
+    {
+      "image": "PA51",
+      "before": "emies to the apostles, except from the diversity of doctrine which each one",
+      "after": "of his own judgment has either produced or received against the apostles? T"
+    },
+    {
+      "image": "PA51-IA1",
+      "before": " recognizes its own condition, nevertheless, through shame at rising again,",
+      "after": "presumes authority for itself, drawing from its numbers this impudence: tha"
+    },
+    {
+      "image": "PA53",
+      "before": "and to have followed rather the faith which is in God; for the feeble sense",
+      "after": "would easily have put off the sophism of syllogistic interrogation through "
+    },
+    {
+      "image": "PA55",
+      "before": "en, performed mighty works, was fastened to the cross, and on the third day",
+      "after": "rose again; that he was taken up into heaven and sits at the Father’s right"
+    },
+    {
+      "image": "PA55-IA1",
+      "before": "m of their evils through our good things. For nothing can be more dangerous",
+      "after": "than those heretics who, although they have discoursed soundly in all thing"
+    },
+    {
+      "image": "PA57",
+      "before": " assembly and all holy fellowship. Approved elders preside, having obtained",
+      "after": "that honor by testimony, not by a price. For no thing of God costs a price,"
+    },
+    {
+      "image": "PA57-IA1",
+      "before": "e, most excellent in signification, such as baptism consecrated in the name",
+      "after": "of the Trinity, participation in his body and blood, and anything else comm"
+    },
+    {
+      "image": "PA59",
+      "before": "o great force, we should unwittingly inflict damage even upon the principal",
+      "after": "parts of the Gospel; indeed, rather, we should reduce the very preaching of"
+    },
+    {
+      "image": "PA59-IA1",
+      "before": "ch men followed in establishing them can scarcely or never at all be found,",
+      "after": "I judge ought to be cut away without any doubt wherever the opportunity is "
+    },
+    {
+      "image": "PA61",
+      "before": "be free in very few and most manifest sacraments of celebration, so greatly",
+      "after": "that the condition of the Jews is more tolerable. Although they have not kn"
+    },
+    {
+      "image": "PA62",
+      "before": "If Christ alone is to be heard, we ought not to attend to what",
+      "after": "someone before us thought ought to be done, but to what Christ, who is firs"
+    },
+    {
+      "image": "PA66",
+      "before": "glory, which they deserve not to possess through any good deeds whatsoever;",
+      "after": "and unto the wicked he giveth punishment, whereas they deserve greater for "
+    },
+    {
+      "image": "PA70",
+      "before": " daily diligence without hindrance. No secret signing, no fearful greeting,",
+      "after": "no mute blessing. Psalms and hymns sound between the two, and they challeng"
+    },
+    {
+      "image": "PA71",
+      "before": "leave father and mother, and shall cleave unto his wife, and they shall be—",
+      "after": "“—in the beginning God made male and female, and said, For this cause shall"
+    },
+    {
+      "image": "PA71-IA1",
+      "before": ", it can be loved both well and ill: well, indeed, when order is preserved;",
+      "after": "but ill when order is disturbed. This a certain man briefly expressed in pr"
+    },
+    {
+      "image": "PA72-IA1",
+      "before": "nourable among all, and the bed undefiled. For insofar as marriage is good,",
+      "after": "so far doth it make much good even from the evil of lust; for it is not lus"
+    },
+    {
+      "image": "PA74",
+      "before": "l your things may be done honourably, in the rendering of the conjugal debt",
+      "after": "let conjugal use so receive the infirmity of the flesh that the flesh serve"
+    },
+    {
+      "image": "PA75-IA1",
+      "before": "eater praise and honour before the whole congregation. But he who could not",
+      "after": "be content when one had died, for some cause—fornication or adultery, or a "
+    },
+    {
+      "image": "PA76",
+      "before": "ould raise an occasion of fornication either for them or for their spouses,",
+      "after": "And these things Paphnutius set forth, although he himself was inexperience"
+    },
+    {
+      "image": "PA78-IA1",
+      "before": "annot flee from the body, nor drive it away from me. I must carry it about,",
+      "after": "because it is bound unto me. I may not destroy it; I am compelled to sustai"
+    },
+    {
+      "image": "PA79",
+      "before": "f bondage; let us renounce luxury and pleasures, which bind us with certain",
+      "after": "bonds of desires, and tie us with chains. For pleasures profit a fool nothi"
+    },
+    {
+      "image": "PA79-IA1",
+      "before": "stile. Although, as we advance unto better things, they grow less and less,",
+      "after": "yet while we live here they cease not to be. When the godly soul departeth "
+    },
+    {
+      "image": "PA81-IA1",
+      "before": "utward fast is observed. For this may contribute somewhat even to the soul,",
+      "after": "if it be done with reason: when it is done neither for imitation of certain"
+    },
+    {
+      "image": "PA82-IA1",
+      "before": "y, are easily submerged through infirmities. But those which use frugal and",
+      "after": "light nourishment escape even the evil expected from sickness, as a rising "
+    },
+    {
+      "image": "PA83-IA1",
+      "before": "d, and amid our very fasts thinking of fornications, injuries, and hatreds;",
+      "after": "but giving some paltry trifle, while we cannot bear the poor man knocking a"
+    },
+    {
+      "image": "PA84",
+      "before": "ood and enlarged in sin? He therefore who devoutly enjoineth fasts upon his",
+      "after": "body should chiefly renounce vices, repress the tinder of desires, break th"
+    },
+    {
+      "image": "PA85",
+      "before": "shore, it announceth its presence by hissing, and calleth her to a conjugal",
+      "after": "embrace. But the moray, when invited, faileth not to come, and imparteth to"
+    },
+    {
+      "image": "PA87",
+      "before": "For that thou mayest understand lust to be evil in adultery: if a man",
+      "after": "even lack the opportunity of lying with another's wife, yet it be somehow p"
+    },
+    {
+      "image": "PA87-IA1",
+      "before": "greedy at every feast, and pour not thyself out upon every kind of food. In",
+      "after": "many meats there shall be sickness, and greediness shall come near to chole"
+    },
+    {
+      "image": "PA88",
+      "before": " enclose the knives with which they are to fight. When the dishes are to be",
+      "after": "divided, boys stand ready, shining in their hair, chosen from a barbarian n"
+    },
+    {
+      "image": "PA88-IA1",
+      "before": "he can no longer retain the immoderate draughts, he panteth more violently,",
+      "after": "sweateth, groaneth, and betrayeth by signs what he is ashamed to confess. T"
+    },
+    {
+      "image": "PA89",
+      "before": "ght, and refuse to give even one cup to the poor who ask before their door,",
+      "after": "nor consider that what they seem to pour into the luxurious ought to be rec"
+    },
+    {
+      "image": "PA89-IA1",
+      "before": " that cause; but, considering the harm that ariseth thence, let us chastise",
+      "after": "the motions of the flesh, and not suffer them, through our sloth, to rise u"
+    },
+    {
+      "image": "PA90",
+      "before": "ass than that by which necessity compelleth us to pass. And although health",
+      "after": "be the cause of eating and drinking, dangerous delight joineth itself as a "
+    },
+    {
+      "image": "PA90-IA1",
+      "before": "t dawn, when the sun's brightness ariseth, breathe out wine as though newly",
+      "after": "taken, and appear unpleasant to those who meet them, contemptible to their "
+    },
+    {
+      "image": "PA91",
+      "before": " Burden it not, lest thou sink it. What is sufficient is food and pleasure;",
+      "after": "for nothing so produceth pleasure as food well digested, nothing so bringet"
+    },
+    {
+      "image": "PA91-IA1",
+      "before": " be beggars. In one day they drink up the labours of many. From drunkenness",
+      "after": "they rise to arms; weapons succeed cups; blood is poured out instead of win"
+    },
+    {
+      "image": "PA94-IA1",
+      "before": "pe, and, forgetting the things behind, toward what things ahead we ought to",
+      "after": "stretch ourselves. And thus, as it seems to me, in that righteousness which"
+    },
+    {
+      "image": "PA95",
+      "before": " of God and one's neighbor is the proper and particular virtue of the godly",
+      "after": "and the saints, whereas the other virtues can be common to both the good an"
+    },
+    {
+      "image": "PA95-IA1",
+      "before": "ust as, when fire burns fiercely, water thrown upon it quenches it, so also",
+      "after": "a word uttered with meekness quenches the mind, a furnace blazing still mor"
+    },
+    {
+      "image": "PA97",
+      "before": "person and that person are human; the necessity is one. The need in both is",
+      "after": "the same. Give to the brother and the traveler; do not turn away from the b"
+    },
+    {
+      "image": "PA101",
+      "before": "r when we examine our own life with diligent scrutiny, conscious of our own",
+      "after": "frailty, we more easily forgive another's. And when we have amended our own"
+    },
+    {
+      "image": "PA102",
+      "before": "he guilt even of a just condemnation, and himself not condemn the condemned",
+      "after": "person. Yet pastoral necessity requires that the sick sheep be separated fr"
+    },
+    {
+      "image": "PA103-IA1",
+      "before": " lightly, you will rage; if too abundantly, you will be burdened. What have",
+      "after": "I to do with revenge, whose measure I cannot govern through impatience of p"
+    },
+    {
+      "image": "PA104-IA1",
+      "before": "gry, and do not sin.” Since no one can prevent himself from becoming angry,",
+      "after": "inasmuch as anger is a natural movement arising from causes, which is accus"
+    },
+    {
+      "image": "PA105-IA1",
+      "before": "ay the forms of those whom they have painted by a crooked nose or some scar",
+      "after": "or mutilation, whether natural or inflicted by some accident.[^v2-xviii-m22"
+    },
+    {
+      "image": "PA109",
+      "before": "cation of goods, or shipwreck. For all are worthy of compassion, and do not",
+      "after": "look to our hands any differently from the way we look to God's hands when "
+    },
+    {
+      "image": "PA110",
+      "before": "o many and some rejoice in your generosity, nevertheless there are far more",
+      "after": "to whom you have given nothing. For Darius's resources and Croesus's riches"
+    },
+    {
+      "image": "PA111-IA1",
+      "before": "ou to offer to the Lord only those things which a thief can steal, an enemy",
+      "after": "seize, and confiscation remove; things which can come and go and, like wave"
+    },
+    {
+      "image": "PA113-IA1",
+      "before": " nor riches; bestow only what is necessary for my sustenance, lest perhaps,",
+      "after": "being satisfied, I be enticed to deny and say, “Who is the Lord?” or, compe"
+    },
+    {
+      "image": "PA114",
+      "before": "and conceived anew at the same time. Therefore this species of avarice also",
+      "after": "found this name among the Greeks. For it is called *tokos*, that is, “birth"
+    },
+    {
+      "image": "PA114-IA1",
+      "before": "eceived to be distributed? Or will the one who strips even a clothed person",
+      "after": "be called a thief and plunderer, while the one who does not clothe the nake"
+    },
+    {
+      "image": "PA115",
+      "before": " the station of a salutary harbor, lifts his eyes from earth to heaven, and",
+      "after": "admitted to the Lord's gift and now near his God in mind, glories that what"
+    },
+    {
+      "image": "PA115-IA1",
+      "before": "We shall be shown to have many superfluous things among our resources,",
+      "after": "if we retain only what is necessary. For nothing suffices for those who see"
+    },
+    {
+      "image": "PA116",
+      "before": "Sons of Adam, avaricious and ambitious race, hear! What",
+      "after": "have you to do with earthly riches and temporal glory, which are neither tr"
+    },
+    {
+      "image": "PA117-IA1",
+      "before": "ell, where thieves cannot take it from you. Enclose it in the hearts of the",
+      "after": "poor, where no moth, no weevil consumes it, no old age corrupts it. You hav"
+    },
+    {
+      "image": "PA118",
+      "before": "Therefore, moving every stone, let us take care to have Christ as our",
+      "after": "debtor. For this present time is the time for lending. Now, certainly, Chri"
+    },
+    {
+      "image": "PA118-IA1",
+      "before": "needy elsewhere. For what advantage is it to leave many riches in a foreign",
+      "after": "region, but lack necessities in one's own country and homeland? Therefore, "
+    },
+    {
+      "image": "PA119",
+      "before": "ides, he confers more upon you, since he is the debtor of salvation. If you",
+      "after": "clothe a naked person, you clothe yourself with righteousness. If you bring"
+    },
+    {
+      "image": "PA120",
+      "before": "e even unwillingly; but you will carry the glory of good works to the Lord,",
+      "after": "when all the people standing around before the common judge will call you n"
+    },
+    {
+      "image": "PA121",
+      "before": "whom you take away weeps. Which of these two will God hear? You say to him,",
+      "after": "to whom you have given, “Give thanks, because you received.” But another sa"
+    },
+    {
+      "image": "PA121-IA1",
+      "before": " of riches have slept their sleep, and the men of riches have found nothing",
+      "after": "in their hands. For they slept in their desires; it delights them. That sle"
+    },
+    {
+      "image": "PA122-IA1",
+      "before": "hings are from God. For just as it is impossible that anyone should surpass",
+      "after": "his own shadow, which accompanies him everywhere and always follows however"
+    },
+    {
+      "image": "PA123",
+      "before": "d to another. Look upon houses in the city: how many names, since they were",
+      "after": "built, have they changed, bearing a different name from each different poss"
+    },
+    {
+      "image": "PA123-IA1",
+      "before": "authority of the divine promise. The Holy Spirit speaks through Solomon and",
+      "after": "says, “One who gives to the poor will never be in need; but one who turns a"
+    },
+    {
+      "image": "PA124-IA1",
+      "before": "he numerousness of children restrains you from liberally persisting in good",
+      "after": "works.” Yet for this very reason you ought to work more, because you are th"
+    },
+    {
+      "image": "PA125",
+      "before": "th her children eat what remained from it. Nor did she hesitate to obey, or",
+      "after": "as a mother in famine and poverty prefer her children to Elijah. Rather, in"
+    },
+    {
+      "image": "PA126",
+      "before": " belong to God, like it; and what he granted in common for the uses of all,",
+      "after": "avarice denies, when it gathers these things to itself precisely so that ot"
+    },
+    {
+      "image": "PA126-IA1",
+      "before": "pening of a needle does not permit a camel, a twisted and misshapen animal,",
+      "after": "to pass through, so also the narrow gate of heaven by no means permits a ri"
+    },
+    {
+      "image": "PA127-IA1",
+      "before": "dvancing time brings interest with it, nights bring no rest, the day is not",
+      "after": "cheerful, the sun not pleasant; rather he bears life with difficulty, hates"
+    },
+    {
+      "image": "PA128-IA1",
+      "before": "easure. Therefore neither turn away one wishing to receive a loan from you,",
+      "after": "nor give your money at interest, so that you may learn useful things from t"
+    },
+    {
+      "image": "PA129",
+      "before": "the Law says: “You shall not receive,” it says, “the interest of foods, nor",
+      "after": "of all things.” Likewise, food is usury, clothing is usury, and whatever is"
+    },
+    {
+      "image": "PA129-IA1",
+      "before": "For the disease of avarice never rests, but is like the nature",
+      "after": "of fire. For fire, after it has touched a blaze, hastens to devour all the "
+    },
+    {
+      "image": "PA131",
+      "before": "illed within with all things, but wealth flowing around him and storehouses",
+      "after": "overflowing afflict his soul, lest perhaps, looking toward outsiders, it be"
+    },
+    {
+      "image": "PA131-IA1",
+      "before": "locked at home by anxious labor, possessing it only so that another may not",
+      "after": "be permitted to possess it. And O how great a difference in names! They cal"
+    },
+    {
+      "image": "PA132",
+      "before": "h her grieving, you also grow in mind together with your growing purse, and",
+      "after": "decrease with its decreasing. For you are both contracted by sadness when i"
+    },
+    {
+      "image": "PA132-IA1",
+      "before": "tore away money from just labors, but to keep houses open to the poor, from",
+      "after": "others' poverty we collect resources for ourselves, thinking we have discov"
+    },
+    {
+      "image": "PA133",
+      "before": " Feigning such things, flattering with such words and enticing the wretched",
+      "after": "person, when he has bound him with documents and, in addition to pressing p"
+    },
+    {
+      "image": "PA134",
+      "before": "es not help those who do not have it. Yet grant that money sometimes helps,",
+      "after": "still it helps one who is inferior and himself desiring it. We possess what"
+    },
+    {
+      "image": "PA134-IA1",
+      "before": "See people cross seas, keep vigil before the doors of the powerful,",
+      "after": "suffer everything which the condition of slaves scarcely suffers, so that t"
+    },
+    {
+      "image": "PA135",
+      "before": "asting for your use? Beware of ambushes, beware of frauds. And in this very",
+      "after": "fact that the devil shakes the whole world by crafty fraud to overthrow a h"
+    },
+    {
+      "image": "PA137",
+      "before": "hing, whether he deceives when he is believed as he declares what is false,",
+      "after": "or does not deceive, either when he is not believed, or when, with the will"
+    },
+    {
+      "image": "PA137-IA1",
+      "before": "was not guilty—for he did not know that what he swore to be true was false—",
+      "after": "and he seemed to himself to have discovered, not rashly or negligently but "
+    },
+    {
+      "image": "PA138",
+      "before": "ceive. But since deceiving always belongs to the will, while being deceived",
+      "after": "belongs either to weakness or to rashness, and what proceeds from the will "
+    },
+    {
+      "image": "PA138-IA1",
+      "before": "ind, because not even truth is to be declared for the sake of pleasing men;",
+      "after": "how much less a lie, which in itself, because it is a lie, is surely shamef"
+    },
+    {
+      "image": "PA139",
+      "before": "s. For the man who lies to help does not sin in the same way as the man who",
+      "after": "lies with the will to harm; nor does the man who by lying sends a traveler "
+    },
+    {
+      "image": "PA140-IA1",
+      "before": "e human race is shown to be prompt and ready, with indiscreet judgment, for",
+      "after": "reproof, although it does not wish to be judged by others in the manner in "
+    },
+    {
+      "image": "PA141-IA1",
+      "before": "abroad, lest it be said of thee: There is no plaster to apply, nor oil, nor",
+      "after": "bandage. Sobriety of mind has its own reins, by which it is ruled and gover"
+    },
+    {
+      "image": "PA143",
+      "before": "The proud devil led proud man unto",
+      "after": "death. Humble Christ led obedient man back unto life. For just as the forme"
+    },
+    {
+      "image": "PA143-IA1",
+      "before": "e accompanies pride. For an exalted heart, hard and without piety, ignorant",
+      "after": "of compunction, is dry of all the dew of spiritual grace, because God resis"
+    },
+    {
+      "image": "PA144",
+      "before": "The wise man says well: The beginning of pride is not to know the",
+      "after": "Lord. The angel would not have been cast out of heaven, nor have fallen, ch"
+    },
+    {
+      "image": "PA147",
+      "before": "er how our father Abraham was tried, and, proved through many tribulations,",
+      "after": "became God's friend. Thus Isaac, thus Jacob, thus Moses, and all who please"
+    },
+    {
+      "image": "PA148-IA1",
+      "before": "and exercises a kind of jealousy toward thee, recognize that thou hast hope",
+      "after": "of salvation. But if, chastised, thou dost not repent, corrected, thou art "
+    },
+    {
+      "image": "PA150",
+      "before": "ere: Nothing, he says, seems more unhappy than the man to whom nothing ever",
+      "after": "adverse has happened. He has not been permitted to try himself, when everyt"
+    },
+    {
+      "image": "PA151-IA1",
+      "before": "ile he slept, a tempest arose, and they began to be in danger. Therefore in",
+      "after": "the Christian heart there will also be tranquillity and peace, but so long "
+    },
+    {
+      "image": "PA152",
+      "before": "ful is human; for we are troubled by men because of faith. For they try us,",
+      "after": "whether they can lead us away from faith. But men are tried because of mist"
+    },
+    {
+      "image": "PA152-IA1",
+      "before": "cts the good in patience. Likewise God's mercy embraces the good to cherish",
+      "after": "them, as God's severity corrects the evil to punish them. For it has please"
+    },
+    {
+      "image": "PA153-IA1",
+      "before": " in prayer: And suffer us not to be led into temptation. In this part it is",
+      "after": "shown that the adversary can do nothing against us unless God has first per"
+    },
+    {
+      "image": "PA154-IA1",
+      "before": " is recognized with difficulty amid the whirlwinds of tribulations. Nor are",
+      "after": "defenses easily found in adversity which have not been sought in peace."
+    },
+    {
+      "image": "PA157",
+      "before": "f deniers. For these are the ladders which Jacob dreams, showing to some an",
+      "after": "ascent into the higher things, to others a descent into the lower. Thus per"
+    },
+    {
+      "image": "PA158",
+      "before": "If we could escape death, we would deservedly fear to die. But",
+      "after": "since a mortal must die, let us embrace the occasion coming from the divine"
+    },
+    {
+      "image": "PA159-IA1",
+      "before": "hing else concerning their rites than assemblies before dawn for singing to",
+      "after": "Christ and God and for binding themselves to discipline, forbidding homicid"
+    },
+    {
+      "image": "PA160",
+      "before": "owns. Through many tribulations we must enter the kingdoms of heaven, which",
+      "after": "I also perceive. But blessedness in the kingdom of heaven receives these tr"
+    },
+    {
+      "image": "PA161",
+      "before": "duce the freedom of our faith to captivity, but of our confession, which in",
+      "after": "Christ we possess, no one is master. For the sinner's rod is not left over "
+    },
+    {
+      "image": "PA163",
+      "before": " grown hard in the manner of a rock? Nor is this wonderful, if, exiled from",
+      "after": "the body, it does not feel the body's pains. Nor does numbness do this, but"
+    },
+    {
+      "image": "PA163-IA1",
+      "before": "so know for certain that it threatens it from opposing powers and spiritual",
+      "after": "wickedness. And so it happens that he who seeks Jesus' friendship knows tha"
+    },
+    {
+      "image": "PA165",
+      "before": "d changed. But if, because we have not paid the penalties, we think the sin",
+      "after": "to have been erased and despise it, afterward we shall certainly be caught "
+    },
+    {
+      "image": "PA165-IA1",
+      "before": " the increase of merits, because if they have been borne with an even mind,",
+      "after": "here consolation with effect will be given to us, and in the future eternal"
+    },
+    {
+      "image": "PA166",
+      "before": "he is urged on by his rider, a demon, and therefore he is savage, therefore",
+      "after": "fierce. Therefore the Lord has cast horse and rider into the sea, and has b"
+    },
+    {
+      "image": "PA168",
+      "before": "For death is nothing else than sleep, migration,",
+      "after": "translation, rest, a quiet harbour, release from disturbance, and deliveran"
+    },
+    {
+      "image": "PA168-IA1",
+      "before": "But what is meditation upon death save a certain separation of body and",
+      "after": "soul? For death itself is defined as nothing else than the separation of bo"
+    },
+    {
+      "image": "PA169",
+      "before": "d to be given, that death might restore what life had lost. For immortality",
+      "after": "is a burden rather than a benefit, unless grace breathe upon it. And if tho"
+    },
+    {
+      "image": "PA169-IA1",
+      "before": "th. And the second death, which God rendered unto man, is the punishment of",
+      "after": "the first death. And because man, being unjust, unjustly brought this upon "
+    },
+    {
+      "image": "PA170",
+      "before": "s mother cast forth in miscarriage better than a long-lived man, because he",
+      "after": "saw not these evils which are in this world, neither came into this darknes"
+    },
+    {
+      "image": "PA171-IA1",
+      "before": "elf lest he be found by the enemy? Doth he bring it about that he shall not",
+      "after": "die, or that he shall die a little later? He receiveth no discharge from th"
+    },
+    {
+      "image": "PA173",
+      "before": "the consummation of the world. Therefore we lament as though our separation",
+      "after": "from our friend were perpetual, as if we should never see him thereafter. B"
+    },
+    {
+      "image": "PA176",
+      "before": "is only, but in the space of one hour he perfected that which, as hath been",
+      "after": "said, is brought forth through twelve months. And the offspring which is in"
+    },
+    {
+      "image": "PA177-IA1",
+      "before": "ose more inquisitive and learned. But we say that no remains of corruption,",
+      "after": "no sign, no things consequent or antecedent, shall be in men after the resu"
+    },
+    {
+      "image": "PA179-IA1",
+      "before": " bodies which are assumed in a phantom, but as he himself rose in that body",
+      "after": "which was laid in the holy sepulchre among us, so we also hope to rise in t"
+    },
+    {
+      "image": "PA180",
+      "before": " of the second death unto condemnation. Wherefore he bestowed two blessings",
+      "after": "upon him, saying I seek, in the resurrection, and Let him not die, in the j"
+    },
+    {
+      "image": "PA181",
+      "before": "Not in vain did Joseph signify it, saying: Bring the bones together for me,",
+      "after": "for the Lord shall surely visit you. If there had been no hope of resurrect"
+    },
+    {
+      "image": "PA181-IA1",
+      "before": " now bear shall rise at the end. Nor let it seem incredible unto us. For if",
+      "after": "God made us who were not, is it a great thing for him to repair us who were"
+    },
+    {
+      "image": "PA183",
+      "before": "gave for men's use to perish, shall he suffer man to perish, whom after his",
+      "after": "own image he made? But it seemeth incredible to thee that the dead should l"
+    },
+    {
+      "image": "PA184",
+      "before": "himself rose in that body which was laid in the holy sepulchre among us, so",
+      "after": "we also hope to rise in those very bodies wherewith we are now clothed and "
+    },
+    {
+      "image": "PA184-IA1",
+      "before": "hrist saith: If I will that he remain, etc. John is believed to sleep alive",
+      "after": "beneath the earth. They also relate of him—and it is found in certain writi"
+    },
+    {
+      "image": "PA185",
+      "before": "gels made as men received fleshly handling in the same substance of spirit,",
+      "after": "why should not men made as angels, in the same substance of flesh, undergo "
+    },
+    {
+      "image": "PA186-IA1",
+      "before": "ls have not the same condition after they have departed hence from the body",
+      "after": "as they have here with the body. For here all things which belong to unity "
+    },
+    {
+      "image": "PA188",
+      "before": " with us, when the Lord Jesus shall be revealed from heaven with the angels",
+      "after": "of his power, with the burning of flame, who inflicts vengeance upon those "
+    },
+    {
+      "image": "PA188-IA1",
+      "before": "The hidden judgment is the punishment by which each human being now",
+      "after": "is either exercised for purification, or admonished toward conversion, or, "
+    },
+    {
+      "image": "PA190",
+      "before": "urning of penal flame, but to pay us the reward of faith and devotion! What",
+      "after": "glory that will be, and how great a gladness, to be admitted to see God; to"
+    },
+    {
+      "image": "PA190-IA1",
+      "before": "t will happen to all on the day of judgment is fulfilled in each on the day",
+      "after": "of death. It is a day of darkness and anguish, a day of cloud and whirlwind"
+    },
+    {
+      "image": "PA191",
+      "before": "sharp swords. I fear the most severe penalties. I fear punishment having no",
+      "after": "end. I fear that foul gloom. I fear deep darkness. I fear unbroken bonds, g"
+    },
+    {
+      "image": "PA191-IA1",
+      "before": "nt, and will strike such terror that even the incorporeal powers themselves",
+      "after": "are dismayed. For he says, “The powers of heaven will be moved.” Then, inde"
+    },
+    {
+      "image": "PA192",
+      "before": "stranged from the entirety of rest and glory, and separated from the number",
+      "after": "of the blessed. Fear that in Gehenna you must be exposed to eternal and imm"
+    },
+    {
+      "image": "PA193",
+      "before": "dged from the beginning and whatever is still to be judged up to that time,",
+      "after": "will appear most just. There this too will be manifested: by how just a jud"
+    },
+    {
+      "image": "PA193-IA1",
+      "before": " setting some at the right hand and others at the left. Nothing, therefore,",
+      "after": "will be in between. That robber was like those who will be at the left, the"
+    },
+    {
+      "image": "PA194",
+      "before": " time all that gathering of evils boils up and is inflamed into punishment,",
+      "after": "unto penalties, when the mind itself or conscience, receiving all things in"
+    },
+    {
+      "image": "PA197",
+      "before": "ed from that house, where each is to receive a mansion according to his own",
+      "after": "merit. That denarius is indeed equal for all, which the householder orders "
+    },
+    {
+      "image": "PA197-IA1",
+      "before": "s of the eternal city; and the infinite perpetuity of days that stand still",
+      "after": "will neither change nor slip away, because they will enjoy unchangeable pea"
+    },
+    {
+      "image": "PA198",
+      "before": "yone will be open to all; there all will know one another's thoughts; there",
+      "after": "no superior will be proud, no inferior envious. For how could one who loves"
+    }
+  ]
+}

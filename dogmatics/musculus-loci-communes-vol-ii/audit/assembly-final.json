@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-15",
+  "previous_master_sha256": "a48bf323dfbfb98adac535cc6360bd3800680f3c6888e2442cbdedbcfc1306b9",
+  "stages": [
+    {
+      "stage": "work/locus-23.md",
+      "sha256": "8f9d654b7b946ce6ac2b75253983eb0bcea7557c9e5baeff7587f4e3430d5cea",
+      "comparison": "audit/locus-23.md"
+    },
+    {
+      "stage": "work/locus-24.md",
+      "sha256": "52d55a64395597ef6631677cea6a4e9abde06e63b0ca6e68b140a770d21bb4fa",
+      "comparison": "audit/locus-24.md"
+    },
+    {
+      "stage": "work/locus-25.md",
+      "sha256": "d8d36f027e6199ecf76e0734478d0e82ec91ef10a7f327585f0ed328eaa30226",
+      "comparison": "audit/locus-25.md"
+    },
+    {
+      "stage": "work/locus-26.md",
+      "sha256": "22f71d37b537905ee7f8abea428424747e5a5ee1a7b862febf20755ba5e50fab",
+      "comparison": "audit/locus-26.md"
+    },
+    {
+      "stage": "work/locus-27.md",
+      "sha256": "7ae1697de49585627aa3397fa34cbbfb5a4cd52f5f221426ad77e78a7355b129",
+      "comparison": "audit/locus-27.md"
+    },
+    {
+      "stage": "work/locus-28.md",
+      "sha256": "ad02182ac0f92642c7302bd334b604a4e1b8787ddd543e490a6d1e545ce40ebd",
+      "comparison": "audit/locus-28.md"
+    },
+    {
+      "stage": "work/locus-29.md",
+      "sha256": "e2d1e8716d4de9e2c9e3198a0871d083f2ec303f5ad1a7098eba26ca9631b420",
+      "comparison": "audit/locus-29.md"
+    },
+    {
+      "stage": "work/index-loci.md",
+      "sha256": "94a535f3be41e0eaceb0f71980b4af5b00d5f63a8cdfd5350b1cb4cb715c2130",
+      "comparison": "audit/index-loci.md"
+    },
+    {
+      "stage": "work/index-subjects.md",
+      "sha256": "a81108bcbe2dc2cd8a5ee8e203bc8ff961adc9a4287b100a1df46388ec08620a",
+      "comparison": "audit/index-subjects.md"
+    }
+  ],
+  "master_sha256": "8a25b668e54d4e75fc4419c8b6092bca2c3cef8e87217fdb1b13a48436280f6c",
+  "assembly_corrections": [
+    "Moved nested XXIII n26 footnote reference from the m165 definition to the body beside m165; text unchanged.",
+    "Replaced a literal internal note identifier in XXIII n27 with the reader-facing passage reference."
+  ]
+}

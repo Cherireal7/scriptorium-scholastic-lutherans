@@ -28,6 +28,26 @@ if reading_edition:
 preview = re.sub(r'(?m)^# Notes\s*$', '', master_bytes.decode())
 # Replace the work-log banner with the edition's separately generated front matter.
 preview = '---\nlang: en-US\n---\n\n' + preview[preview.index('<!-- source: PP1 -->'):]
+# A scan-page boundary is not a paragraph boundary within a sentence.
+# Only the reviewed contexts are joined; the canonical anchors remain intact.
+join_record=json.loads((vol/'audit/paragraph-page-joins.json').read_text())
+if join_record['manuscript_sha256']!=master_hash:
+    raise RuntimeError('Paragraph-join review must match the current manuscript')
+join_contexts={x['image']:x for x in join_record['joins']}
+joined=[]
+def join_page(m):
+    previous,image_id,following=m[1],m[2],m[3]
+    context=join_contexts.get(image_id)
+    if not context or not previous.endswith(context['before']) or not following.startswith(context['after']):
+        return m[0]
+    joined.append(image_id)
+    return previous+' '+following
+before_join=preview
+preview=re.sub(r'([^\n]+)\n[ \t\n]*<!-- source: (\S+).*? -->[ \t\n]*\n([^\n]+)',join_page,preview)
+assert joined==[x['image'] for x in join_record['joins']], 'Reviewed page joins changed'
+def visible_without_whitespace(t):
+    return re.sub(r'\s+','',re.sub(r'<!--.*?-->','',t,flags=re.S))
+assert visible_without_whitespace(before_join)==visible_without_whitespace(preview), 'Page joins changed text'
 # Source numerals are textual evidence, not automatically generated labels.
 # In particular, Word must not normalize IIII to IV or restart a sequence.
 # A blank line before each literal marker also preserves adjacent index items
@@ -71,6 +91,7 @@ with tempfile.TemporaryDirectory(prefix='musculus-ii-preview-') as work:
             'proof_status':'English reading edition; source comparison complete; disclosed textual and historical limitations' if reading_edition else 'Working proof of the current canonical translation; see progress.json for extent; not a finished edition',
             'output_stem':stem,
             'literal_numbered_markers_preserved':len(literal_markers),
+            'reviewed_sentence_page_joins':len(joined),
             'layout':'Royal; Palatino 11; IM FELL English titles; mirrored margins; recto sections; live running heads; expanded TOC',
             'pdf_pages':len(text.split('\f'))-1,
             'outputs':{ext:hashlib.sha256((review/(stem+'.'+ext)).read_bytes()).hexdigest() for ext in ['pdf','docx']}}

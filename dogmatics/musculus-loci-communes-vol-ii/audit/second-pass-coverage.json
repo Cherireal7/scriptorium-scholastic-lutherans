@@ -1,0 +1,2191 @@
+{
+  "date": "2026-12-15",
+  "manuscript_sha256": "8a25b668e54d4e75fc4419c8b6092bca2c3cef8e87217fdb1b13a48436280f6c",
+  "physical_sequence_sha256": "361ee9b68bf418d742ac9219418f7a5de13564f3740a130e492d9d3163e78383",
+  "all_canonical_text_images_have_comparison_evidence": true,
+  "source_inventory_identifiers": 462,
+  "distinct_compared_text_surfaces": 451,
+  "loci": 29,
+  "questions": 209,
+  "reports": [
+    {
+      "stage": "work/00-preliminaries.md",
+      "stage_sha256": "01ed5d9cc7243edfbf1cbdcbc10e2cd6f16ce808d64c07c3e6b82e1ff29f0ba8",
+      "comparison_report": "audit/preliminaries.md",
+      "report_sha256": "a99a668c89a3f71739ec405563f924e40cb5c8c59fa3454824717ff3a61ab115",
+      "source_images": [
+        "PP1",
+        "PP5",
+        "PP6",
+        "PP7",
+        "PP8",
+        "PP9",
+        "PP10"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/01-goodworks-a.md",
+      "stage_sha256": "f2dda2d8620c39d3dfc5ca4cffe34815d53bc6067a1b1ddcf35de0698004bd9f",
+      "comparison_report": "audit/goodworks-a.md",
+      "report_sha256": "f978072d32b3acac72a9d00a828a0361cfd7ad4c3ad5af1bc40c4e1f3e140de3",
+      "source_images": [
+        "PA1",
+        "PA1-IA1",
+        "PA2",
+        "PA2-IA1",
+        "PA3",
+        "PA3-IA1",
+        "PA4",
+        "PA4-IA1",
+        "PA5",
+        "PA5-IA1",
+        "PA6",
+        "PA6-IA1",
+        "PA7",
+        "PA7-IA1",
+        "PA8",
+        "PA8-IA1",
+        "PA9",
+        "PA9-IA1",
+        "PA10"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/02-goodworks-b.md",
+      "stage_sha256": "5f91455a2122423392c45b472d255c8075f54020cdb7f701c4dcbbe2cf47d272",
+      "comparison_report": "audit/goodworks-b.md",
+      "report_sha256": "78ce96676772ca1ea46f4812e71f510da3d133de204e69817ea6cb2c13b55782",
+      "source_images": [
+        "PA10",
+        "PA10-IA1",
+        "PA11",
+        "PA11-IA1",
+        "PA12",
+        "PA12-IA1",
+        "PA13",
+        "PA13-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/03-goodworks-c.md",
+      "stage_sha256": "d31af55203d75c04ef393f05d0537eb05b18bc5d25e0509f89dd622e1c3080f5",
+      "comparison_report": "audit/goodworks-c.md",
+      "report_sha256": "597df6ae663fa15836d51792fd1b2a3ea074950bd7c898464f84c6b56189d42f",
+      "source_images": [
+        "PA13-IA1",
+        "PA14",
+        "PA14-IA1",
+        "PA15",
+        "PA15-IA1",
+        "PA16",
+        "PA16-IA1",
+        "PA17",
+        "PA17-IA1",
+        "PA18"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/04-invocation-a.md",
+      "stage_sha256": "85b5067dd7e66b9fd639ffaedab844e17c691bae834454b4784e8635d4f30982",
+      "comparison_report": "audit/invocation-a.md",
+      "report_sha256": "0891fe7645d7737665b36e194ac7671eabb5e14e8b2f8fdb020e06459c8bc203",
+      "source_images": [
+        "PA18-IA1",
+        "PA19",
+        "PA19-IA1",
+        "PA20",
+        "PA20-IA1",
+        "PA21"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/05-invocation-b.md",
+      "stage_sha256": "c9dc5b247176a240151a3b93bbc1887648f0d909db65a716387b2eebc6cb07e9",
+      "comparison_report": "audit/invocation-b.md",
+      "report_sha256": "7ce980c4c28ed7c42abe75a188ce75ec0699ec97acc130468737c2069c46d642",
+      "source_images": [
+        "PA21",
+        "PA21-IA1",
+        "PA22",
+        "PA22-IA1",
+        "PA23",
+        "PA23-IA1",
+        "PA24"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/06-invocation-c.md",
+      "stage_sha256": "df02746bf59d9ac20264f8b9aa57f69ab33280ccdff7f4fa34b47c5ccf653cc9",
+      "comparison_report": "audit/invocation-c.md",
+      "report_sha256": "fcc48c3a7866ffa3f8d4969f2bdf7bf6a9955f6d11284af573b85670e3357a73",
+      "source_images": [
+        "PA24",
+        "PA24-IA1",
+        "PA25",
+        "PA25-IA1",
+        "PA26",
+        "PA26-IA1",
+        "PA27",
+        "PA27-IA1",
+        "PA28",
+        "PA28-IA1",
+        "PA29",
+        "PA29-IA1",
+        "PA30"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/07-invocation-d.md",
+      "stage_sha256": "e44ae329f3f47579b9f1050f9d1b563281ecbbf320f71b5a725e3774c2dd2842",
+      "comparison_report": "audit/invocation-d.md",
+      "report_sha256": "e5c8a1331f937aa74b12a1ac084357db30ac2337b33d11c8754069409b66644c",
+      "source_images": [
+        "PA30",
+        "PA30-IA1",
+        "PA31",
+        "PA31-IA1",
+        "PA32",
+        "PA32-IA1",
+        "PA33",
+        "PA33-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": null
+    },
+    {
+      "stage": "work/locus-03.md",
+      "stage_sha256": "dc44d0ab5d97e6e23dcfeadb9e75e657523c2f3eacd414b9a496113e42975f25",
+      "comparison_report": "audit/locus-03.md",
+      "report_sha256": "6b0eb914f3af7777daa4c1d2119bd650639d1d952f861e92b21921dc5d0c474f",
+      "source_images": [
+        "PA34",
+        "PA34-IA1",
+        "PA35",
+        "PA35-IA1",
+        "PA36"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-04.md",
+      "stage_sha256": "221788533fa0dcde87d76b53bd1ea4632abdac989aa4baa1ffb2e4e13b83bc32",
+      "comparison_report": "audit/locus-04.md",
+      "report_sha256": "93ee6013eed509e1a3197527f4666721bfef3577ac4df58cbe6cda5b6faf5484",
+      "source_images": [
+        "PA36",
+        "PA36-IA1",
+        "PA37",
+        "PA37-IA1",
+        "PA38",
+        "PA38-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-05.md",
+      "stage_sha256": "8273a5c79f2a22f42337e608ed7f81b3b8655c3e9ab38fa929f7f08e61b1bcdc",
+      "comparison_report": "audit/locus-05.md",
+      "report_sha256": "9309162942e5e1429509dadbf8a2fb0fdeedfc0375249675ca679e2bd1ce1da6",
+      "source_images": [
+        "PA39",
+        "PA39-IA1",
+        "PA40",
+        "PA40-IA1",
+        "PA41",
+        "PA41-IA1",
+        "PA42",
+        "PA42-IA1",
+        "PA43",
+        "PA43-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-06.md",
+      "stage_sha256": "db82984efb0ca42ecb36e4aa7155acf439d03f5c478057259821ad0a66fec01a",
+      "comparison_report": "audit/locus-06.md",
+      "report_sha256": "bb5684a46a5e9b5c026f3bc1dc25eb78e218d8d359763e828a6e279f42503bc2",
+      "source_images": [
+        "PA44",
+        "PA44-IA1",
+        "PA45",
+        "PA45-IA1",
+        "PA46",
+        "PA46-IA1",
+        "PA47",
+        "PA47-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-07.md",
+      "stage_sha256": "9245c6b9265fd7dcbe214973cf68b2576475e59f96c73108849dcb7b493b0a82",
+      "comparison_report": "audit/locus-07.md",
+      "report_sha256": "a83b45f947eaababba67bab2cd6a0082ebf9fc144ef65cbc5f4b1865dff1c634",
+      "source_images": [
+        "PA48",
+        "PA48-IA1",
+        "PA49",
+        "PA49-IA1",
+        "PA50",
+        "PA50-IA3",
+        "PA51",
+        "PA51-IA1",
+        "PA52",
+        "PA52-IA1",
+        "PA53",
+        "PA53-IA1",
+        "PA54",
+        "PA54-IA1",
+        "PA55",
+        "PA55-IA1",
+        "PA56"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-08.md",
+      "stage_sha256": "6499d1569f7ce1579f3f024751478f617711b25b1b4aa09f0ee5497d09ec2548",
+      "comparison_report": "audit/locus-08.md",
+      "report_sha256": "7a466e34b50210477502cbd41b377160d1ffe345d29ec48e273296625a3d9eaf",
+      "source_images": [
+        "PA56",
+        "PA56-IA1",
+        "PA57",
+        "PA57-IA1",
+        "PA58",
+        "PA58-IA1",
+        "PA59",
+        "PA59-IA1",
+        "PA60",
+        "PA60-IA1",
+        "PA61",
+        "PA61-IA1",
+        "PA62",
+        "PA62-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-09.md",
+      "stage_sha256": "cbf942a9f5da04d5707fd6903baf503d26f4335af974da18bed7792e6b34b5c6",
+      "comparison_report": "audit/locus-09.md",
+      "report_sha256": "587945fce6c90c3450a93918ec01835e56f1252ddfb690da75bec778dcca60b6",
+      "source_images": [
+        "PA63",
+        "PA63-IA1",
+        "PA64",
+        "PA64-IA1",
+        "PA65",
+        "PA65-IA1",
+        "PA66",
+        "PA66-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-10.md",
+      "stage_sha256": "c7ec6f60e7e00c281159da583db484baca1b5783d1368ef7947e54f8bab6e7ad",
+      "comparison_report": "audit/locus-10.md",
+      "report_sha256": "d85ee911861d176c45cd95dd04344e581e2f50617a573eed72d3fd700c9b8647",
+      "source_images": [
+        "PA67",
+        "PA67-IA1",
+        "PA68"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-11.md",
+      "stage_sha256": "01e967bab493b6d11cee5c0841c5f3e4dbb53bcf18a9abeee6cb3ac39bc881a6",
+      "comparison_report": "audit/locus-11.md",
+      "report_sha256": "efd60f73c45bb2a3d9bb4664fc7d7404d30660f2ed5f647ff628cf34aa0c27c5",
+      "source_images": [
+        "PA68",
+        "PA68-IA1",
+        "PA69",
+        "PA69-IA1",
+        "PA70",
+        "PA70-IA1",
+        "PA71",
+        "PA71-IA1",
+        "PA72",
+        "PA72-IA1",
+        "PA73",
+        "PA73-IA1",
+        "PA74",
+        "PA74-IA1",
+        "PA75",
+        "PA75-IA1",
+        "PA76",
+        "PA76-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-12.md",
+      "stage_sha256": "789647eea2acd8a803d7d32a96b2f6567b55d20234caf4d929e908031779c5f8",
+      "comparison_report": "audit/locus-12.md",
+      "report_sha256": "08c222f3d2307a323e35919b8a093bb563d3e5bdd53b61a7bb7d61b95ff5f839",
+      "source_images": [
+        "PA77",
+        "PA77-IA1",
+        "PA78",
+        "PA78-IA1",
+        "PA79",
+        "PA79-IA1",
+        "PA80"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-13.md",
+      "stage_sha256": "fa1c39f5c0b16b1e0a48301d99a343f2be8c7f54cc01ccbdbc01ca4f4b5ffc71",
+      "comparison_report": "audit/locus-13.md",
+      "report_sha256": "affb1f877fc6b2f10cf867dfa3e2d99d3ad53cb0dbed779ed6eb276f7100c06a",
+      "source_images": [
+        "PA80-IA1",
+        "PA81",
+        "PA81-IA1",
+        "PA82",
+        "PA82-IA1",
+        "PA83",
+        "PA83-IA1",
+        "PA84"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-14.md",
+      "stage_sha256": "8ce60aa2a051c52a4ee44aa3316f21d2370a2826968ecf181349e2884d230015",
+      "comparison_report": "audit/locus-14.md",
+      "report_sha256": "8ed7e9f3a238cfd0522dd1ca8b0d8900c999e21766b9cf5974162081285a3d3d",
+      "source_images": [
+        "PA84",
+        "PA84-IA1",
+        "PA85",
+        "PA85-IA1",
+        "PA86",
+        "PA86-IA1",
+        "PA87"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-15.md",
+      "stage_sha256": "ab3690818bd57c635633eb068040a227347f5709bf6d868970520325f9b203b4",
+      "comparison_report": "audit/locus-15.md",
+      "report_sha256": "7ad4bb71764a2b2d8d6403222ac515e8973e8e0499b04f528f314dbdb5ec033b",
+      "source_images": [
+        "PA87",
+        "PA87-IA1",
+        "PA88",
+        "PA88-IA1",
+        "PA89",
+        "PA89-IA1",
+        "PA90",
+        "PA90-IA1",
+        "PA91",
+        "PA91-IA1",
+        "PA92",
+        "PA92-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-16.md",
+      "stage_sha256": "82b520c482741940483a9b73ee5091a2c2de7ab4391b8bcabb89f10289ebf4dd",
+      "comparison_report": "audit/locus-16.md",
+      "report_sha256": "ced6e56ec0f220945e07117c494900f1f187a66db5e0aed2645bda566643cd88",
+      "source_images": [
+        "PA92-IA1",
+        "PA93",
+        "PA93-IA1",
+        "PA94",
+        "PA94-IA1",
+        "PA95",
+        "PA95-IA1",
+        "PA96",
+        "PA96-IA1",
+        "PA97",
+        "PA97-IA1",
+        "PA98"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-17.md",
+      "stage_sha256": "a5e8058b58ae9f8c3c014333f929d647a95b33a01cdf7cea076bd02fa2cfce6d",
+      "comparison_report": "audit/locus-17.md",
+      "report_sha256": "6c4807a6efb1eb839f46a2da8bbc38a3b5ba1aab106901bc37df7aa6162903c3",
+      "source_images": [
+        "PA98-IA1",
+        "PA99",
+        "PA99-IA1",
+        "PA100",
+        "PA100-IA1",
+        "PA101",
+        "PA101-IA1",
+        "PA102"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-18.md",
+      "stage_sha256": "b0f9d574e39242bc487b46a1a817d1c289d9a9c6c365ba3c278ee6fc1cc5234a",
+      "comparison_report": "audit/locus-18.md",
+      "report_sha256": "2eda25601ca8d09f604254ef9f384fce805b046d215eaa9c9026d8b1b9ac0530",
+      "source_images": [
+        "PA102",
+        "PA102-IA1",
+        "PA103",
+        "PA103-IA1",
+        "PA104",
+        "PA104-IA1",
+        "PA105",
+        "PA105-IA1",
+        "PA106",
+        "PA106-IA1",
+        "PA107"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-19.md",
+      "stage_sha256": "c1013df4b0eef080db433e0dc727c5e4a0cbf08c9fb4ccf883885a42c91ee46d",
+      "comparison_report": "audit/locus-19.md",
+      "report_sha256": "b7da323e20d547a70b6f14dc930c9e6a6282f2421737810f2136724aaac28ffc",
+      "source_images": [
+        "PA107",
+        "PA107-IA1",
+        "PA108",
+        "PA108-IA1",
+        "PA109",
+        "PA109-IA1",
+        "PA110",
+        "PA110-IA1",
+        "PA111",
+        "PA111-IA1",
+        "PA112"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-20.md",
+      "stage_sha256": "4326a18cb232a73e12d2e9812798e35082d8ee92700a3b1a747a4dfcafde2c9c",
+      "comparison_report": "audit/locus-20.md",
+      "report_sha256": "d8c9e9fe26ba8ec7aeae7b7fd8292297f6b25755b6af470e067f356ed15565b2",
+      "source_images": [
+        "PA112-IA1",
+        "PA113",
+        "PA113-IA1",
+        "PA114",
+        "PA114-IA1",
+        "PA115",
+        "PA115-IA1",
+        "PA116",
+        "PA116-IA1",
+        "PA117",
+        "PA117-IA1",
+        "PA118",
+        "PA118-IA1",
+        "PA119",
+        "PA119-IA1",
+        "PA120",
+        "PA120-IA1",
+        "PA121",
+        "PA121-IA1",
+        "PA122",
+        "PA122-IA1",
+        "PA123",
+        "PA123-IA1",
+        "PA124",
+        "PA124-IA1",
+        "PA125",
+        "PA125-IA1",
+        "PA126",
+        "PA126-IA1",
+        "PA127",
+        "PA127-IA1",
+        "PA128",
+        "PA128-IA1",
+        "PA129",
+        "PA129-IA1",
+        "PA130",
+        "PA130-IA1",
+        "PA131",
+        "PA131-IA1",
+        "PA132",
+        "PA132-IA1",
+        "PA133",
+        "PA133-IA1",
+        "PA134",
+        "PA134-IA1",
+        "PA135",
+        "PA135-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-21.md",
+      "stage_sha256": "2fa2a80111f54d7afd7c8f3b7b35eca5029bde410068be84f3a396fa260e3564",
+      "comparison_report": "audit/locus-21.md",
+      "report_sha256": "1e4c7dc1f7e62edfb8d99203a8358db508cca5f2b903667571c4e1720e28fa86",
+      "source_images": [
+        "PA136",
+        "PA136-IA1",
+        "PA137",
+        "PA137-IA1",
+        "PA138",
+        "PA138-IA1",
+        "PA139",
+        "PA139-IA1",
+        "PA140",
+        "PA140-IA1",
+        "PA141",
+        "PA141-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-22.md",
+      "stage_sha256": "61e3ab7ea0a8528e168577fcbcebd09ceee0723174fc4391cf15cf8df77c91fc",
+      "comparison_report": "audit/locus-22.md",
+      "report_sha256": "d6479f7dfe129adf6dfcff382473e51bbbb0402daf13f90a6a2a562a94907b4c",
+      "source_images": [
+        "PA141-IA1",
+        "PA142",
+        "PA142-IA1",
+        "PA143",
+        "PA143-IA1",
+        "PA144",
+        "PA144-IA1",
+        "PA145",
+        "PA145-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-23.md",
+      "stage_sha256": "8f9d654b7b946ce6ac2b75253983eb0bcea7557c9e5baeff7587f4e3430d5cea",
+      "comparison_report": "audit/locus-23.md",
+      "report_sha256": "e5a6baac766e8c6f33c2f09b41ac19a08fa452d9fc40fc6ba986c768fc3fcdde",
+      "source_images": [
+        "PA145-IA1",
+        "PA146",
+        "PA146-IA1",
+        "PA147",
+        "PA147-IA1",
+        "PA148",
+        "PA148-IA1",
+        "PA149",
+        "PA149-IA1",
+        "PA150",
+        "PA150-IA1",
+        "PA151",
+        "PA151-IA1",
+        "PA152",
+        "PA152-IA1",
+        "PA153",
+        "PA153-IA1",
+        "PA154",
+        "PA154-IA1",
+        "PA155",
+        "PA155-IA1",
+        "PA156",
+        "PA156-IA1",
+        "PA157",
+        "PA157-IA1",
+        "PA158",
+        "PA158-IA1",
+        "PA159",
+        "PA159-IA1",
+        "PA160",
+        "PA160-IA1",
+        "PA161",
+        "PA161-IA1",
+        "PA162",
+        "PA162-IA1",
+        "PA163",
+        "PA163-IA1",
+        "PA164",
+        "PA164-IA1",
+        "PA165",
+        "PA165-IA1",
+        "PA166",
+        "PA166-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-24.md",
+      "stage_sha256": "52d55a64395597ef6631677cea6a4e9abde06e63b0ca6e68b140a770d21bb4fa",
+      "comparison_report": "audit/locus-24.md",
+      "report_sha256": "3ede976654964e901358dd7f3106cc3381355c314f667679e023fabe577d0a36",
+      "source_images": [
+        "PA167",
+        "PA167-IA1",
+        "PA168",
+        "PA168-IA1",
+        "PA169",
+        "PA169-IA1",
+        "PA170",
+        "PA170-IA1",
+        "PA171",
+        "PA171-IA1",
+        "PA172",
+        "PA172-IA1",
+        "PA173",
+        "PA173-IA1",
+        "PA174",
+        "PA174-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-25.md",
+      "stage_sha256": "d8d36f027e6199ecf76e0734478d0e82ec91ef10a7f327585f0ed328eaa30226",
+      "comparison_report": "audit/locus-25.md",
+      "report_sha256": "cefe51e47c12600213d44203e650f436dfd8b8c685758e75a4d39a4d4ea7f022",
+      "source_images": [
+        "PA174-IA1",
+        "PA175",
+        "PA175-IA1",
+        "PA176",
+        "PA176-IA1",
+        "PA177",
+        "PA177-IA1",
+        "PA178",
+        "PA178-IA1",
+        "PA179",
+        "PA179-IA1",
+        "PA180",
+        "PA180-IA1",
+        "PA181",
+        "PA181-IA1",
+        "PA182",
+        "PA182-IA3",
+        "PA183",
+        "PA183-IA1",
+        "PA184",
+        "PA184-IA1",
+        "PA185",
+        "PA185-IA1",
+        "PA186",
+        "PA186-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-26.md",
+      "stage_sha256": "22f71d37b537905ee7f8abea428424747e5a5ee1a7b862febf20755ba5e50fab",
+      "comparison_report": "audit/locus-26.md",
+      "report_sha256": "fede7816de6e9738a45f9a1a58f17d575e992032a96b22c5679bb1ed20d252b4",
+      "source_images": [
+        "PA187",
+        "PA187-IA1",
+        "PA188",
+        "PA188-IA1",
+        "PA189",
+        "PA189-IA1",
+        "PA190",
+        "PA190-IA1",
+        "PA191",
+        "PA191-IA1",
+        "PA192",
+        "PA192-IA1",
+        "PA193",
+        "PA193-IA1",
+        "PA194",
+        "PA194-IA1",
+        "PA195",
+        "PA195-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-27.md",
+      "stage_sha256": "7ae1697de49585627aa3397fa34cbbfb5a4cd52f5f221426ad77e78a7355b129",
+      "comparison_report": "audit/locus-27.md",
+      "report_sha256": "6aa5b3fa339e9d06490e1fc6c15e994ce76c15c6967f8524bf6aa83152d17081",
+      "source_images": [
+        "PA195-IA1",
+        "PA196",
+        "PA196-IA1",
+        "PA197",
+        "PA197-IA1",
+        "PA198",
+        "PA198-IA1",
+        "PA199"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-28.md",
+      "stage_sha256": "ad02182ac0f92642c7302bd334b604a4e1b8787ddd543e490a6d1e545ce40ebd",
+      "comparison_report": "audit/locus-28.md",
+      "report_sha256": "d80de44cbeb5da7e4e3134c00f36d9c91baec13efde43a6a838f6088c89afa32",
+      "source_images": [
+        "PA199-IA1",
+        "PA200",
+        "PA200-IA1",
+        "PA201",
+        "PA201-IA1",
+        "PA202",
+        "PA202-IA1",
+        "PA203",
+        "PA203-IA1",
+        "PA204",
+        "PA204-IA1",
+        "PA205",
+        "PA205-IA1",
+        "PA206",
+        "PA206-IA1",
+        "PA207",
+        "PA207-IA1"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/locus-29.md",
+      "stage_sha256": "e2d1e8716d4de9e2c9e3198a0871d083f2ec303f5ad1a7098eba26ca9631b420",
+      "comparison_report": "audit/locus-29.md",
+      "report_sha256": "84c7124b2a50b4ef2206e4a8042bed305379ff8cfd434bb5a08b3a94bb616f18",
+      "source_images": [
+        "PA207-IA1",
+        "PA208",
+        "PA208-IA1",
+        "PA209",
+        "PA209-IA1",
+        "PA210"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/index-loci.md",
+      "stage_sha256": "94a535f3be41e0eaceb0f71980b4af5b00d5f63a8cdfd5350b1cb4cb715c2130",
+      "comparison_report": "audit/index-loci.md",
+      "report_sha256": "3132de81666578472775a097731f64a4672ff219101ef2512f218e7100e262fd",
+      "source_images": [
+        "PA211",
+        "PA211-IA1",
+        "PA212",
+        "PA212-IA1",
+        "PT1",
+        "PT2"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    },
+    {
+      "stage": "work/index-subjects.md",
+      "stage_sha256": "a81108bcbe2dc2cd8a5ee8e203bc8ff961adc9a4287b100a1df46388ec08620a",
+      "comparison_report": "audit/index-subjects.md",
+      "report_sha256": "5e853a189d0a3e696c255cc8c680fa142788b4ad21c801cced7fff1251fc1905",
+      "source_images": [
+        "PT2",
+        "PT3",
+        "PT4",
+        "PT5",
+        "PT6",
+        "PT7",
+        "PT8",
+        "PT9",
+        "PT10",
+        "PT11",
+        "PT12",
+        "PT13",
+        "PT14",
+        "PT15",
+        "PT16",
+        "PT17",
+        "PT18",
+        "PT19",
+        "PT20",
+        "PT21"
+      ],
+      "later_stage_body_and_notes_preserved": true
+    }
+  ],
+  "image_comparison_evidence": {
+    "PP1": [
+      "audit/preliminaries.md"
+    ],
+    "PP5": [
+      "audit/preliminaries.md"
+    ],
+    "PP6": [
+      "audit/preliminaries.md"
+    ],
+    "PP7": [
+      "audit/preliminaries.md"
+    ],
+    "PP8": [
+      "audit/preliminaries.md"
+    ],
+    "PP9": [
+      "audit/preliminaries.md"
+    ],
+    "PP10": [
+      "audit/preliminaries.md"
+    ],
+    "PA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA1-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA2": [
+      "audit/goodworks-a.md"
+    ],
+    "PA2-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA3": [
+      "audit/goodworks-a.md"
+    ],
+    "PA3-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA4": [
+      "audit/goodworks-a.md"
+    ],
+    "PA4-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA5": [
+      "audit/goodworks-a.md"
+    ],
+    "PA5-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA6": [
+      "audit/goodworks-a.md"
+    ],
+    "PA6-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA7": [
+      "audit/goodworks-a.md"
+    ],
+    "PA7-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA8": [
+      "audit/goodworks-a.md"
+    ],
+    "PA8-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA9": [
+      "audit/goodworks-a.md"
+    ],
+    "PA9-IA1": [
+      "audit/goodworks-a.md"
+    ],
+    "PA10": [
+      "audit/goodworks-a.md",
+      "audit/goodworks-b.md"
+    ],
+    "PA10-IA1": [
+      "audit/goodworks-b.md"
+    ],
+    "PA11": [
+      "audit/goodworks-b.md"
+    ],
+    "PA11-IA1": [
+      "audit/goodworks-b.md"
+    ],
+    "PA12": [
+      "audit/goodworks-b.md"
+    ],
+    "PA12-IA1": [
+      "audit/goodworks-b.md"
+    ],
+    "PA13": [
+      "audit/goodworks-b.md"
+    ],
+    "PA13-IA1": [
+      "audit/goodworks-b.md",
+      "audit/goodworks-c.md"
+    ],
+    "PA14": [
+      "audit/goodworks-c.md"
+    ],
+    "PA14-IA1": [
+      "audit/goodworks-c.md"
+    ],
+    "PA15": [
+      "audit/goodworks-c.md"
+    ],
+    "PA15-IA1": [
+      "audit/goodworks-c.md"
+    ],
+    "PA16": [
+      "audit/goodworks-c.md"
+    ],
+    "PA16-IA1": [
+      "audit/goodworks-c.md"
+    ],
+    "PA17": [
+      "audit/goodworks-c.md"
+    ],
+    "PA17-IA1": [
+      "audit/goodworks-c.md"
+    ],
+    "PA18": [
+      "audit/goodworks-c.md"
+    ],
+    "PA18-IA1": [
+      "audit/invocation-a.md"
+    ],
+    "PA19": [
+      "audit/invocation-a.md"
+    ],
+    "PA19-IA1": [
+      "audit/invocation-a.md"
+    ],
+    "PA20": [
+      "audit/invocation-a.md"
+    ],
+    "PA20-IA1": [
+      "audit/invocation-a.md"
+    ],
+    "PA21": [
+      "audit/invocation-a.md",
+      "audit/invocation-b.md"
+    ],
+    "PA21-IA1": [
+      "audit/invocation-b.md"
+    ],
+    "PA22": [
+      "audit/invocation-b.md"
+    ],
+    "PA22-IA1": [
+      "audit/invocation-b.md"
+    ],
+    "PA23": [
+      "audit/invocation-b.md"
+    ],
+    "PA23-IA1": [
+      "audit/invocation-b.md"
+    ],
+    "PA24": [
+      "audit/invocation-b.md",
+      "audit/invocation-c.md"
+    ],
+    "PA24-IA1": [
+      "audit/invocation-c.md"
+    ],
+    "PA25": [
+      "audit/invocation-c.md"
+    ],
+    "PA25-IA1": [
+      "audit/invocation-c.md"
+    ],
+    "PA26": [
+      "audit/invocation-c.md"
+    ],
+    "PA26-IA1": [
+      "audit/invocation-c.md"
+    ],
+    "PA27": [
+      "audit/invocation-c.md"
+    ],
+    "PA27-IA1": [
+      "audit/invocation-c.md"
+    ],
+    "PA28": [
+      "audit/invocation-c.md"
+    ],
+    "PA28-IA1": [
+      "audit/invocation-c.md"
+    ],
+    "PA29": [
+      "audit/invocation-c.md"
+    ],
+    "PA29-IA1": [
+      "audit/invocation-c.md"
+    ],
+    "PA30": [
+      "audit/invocation-c.md",
+      "audit/invocation-d.md"
+    ],
+    "PA30-IA1": [
+      "audit/invocation-d.md"
+    ],
+    "PA31": [
+      "audit/invocation-d.md"
+    ],
+    "PA31-IA1": [
+      "audit/invocation-d.md"
+    ],
+    "PA32": [
+      "audit/invocation-d.md"
+    ],
+    "PA32-IA1": [
+      "audit/invocation-d.md"
+    ],
+    "PA33": [
+      "audit/invocation-d.md"
+    ],
+    "PA33-IA1": [
+      "audit/invocation-d.md"
+    ],
+    "PA34": [
+      "audit/locus-03.md"
+    ],
+    "PA34-IA1": [
+      "audit/locus-03.md"
+    ],
+    "PA35": [
+      "audit/locus-03.md"
+    ],
+    "PA35-IA1": [
+      "audit/locus-03.md"
+    ],
+    "PA36": [
+      "audit/locus-03.md",
+      "audit/locus-04.md"
+    ],
+    "PA36-IA1": [
+      "audit/locus-04.md"
+    ],
+    "PA37": [
+      "audit/locus-04.md"
+    ],
+    "PA37-IA1": [
+      "audit/locus-04.md"
+    ],
+    "PA38": [
+      "audit/locus-04.md"
+    ],
+    "PA38-IA1": [
+      "audit/locus-04.md"
+    ],
+    "PA39": [
+      "audit/locus-05.md"
+    ],
+    "PA39-IA1": [
+      "audit/locus-05.md"
+    ],
+    "PA40": [
+      "audit/locus-05.md"
+    ],
+    "PA40-IA1": [
+      "audit/locus-05.md"
+    ],
+    "PA41": [
+      "audit/locus-05.md"
+    ],
+    "PA41-IA1": [
+      "audit/locus-05.md"
+    ],
+    "PA42": [
+      "audit/locus-05.md"
+    ],
+    "PA42-IA1": [
+      "audit/locus-05.md"
+    ],
+    "PA43": [
+      "audit/locus-05.md"
+    ],
+    "PA43-IA1": [
+      "audit/locus-05.md"
+    ],
+    "PA44": [
+      "audit/locus-06.md"
+    ],
+    "PA44-IA1": [
+      "audit/locus-06.md"
+    ],
+    "PA45": [
+      "audit/locus-06.md"
+    ],
+    "PA45-IA1": [
+      "audit/locus-06.md"
+    ],
+    "PA46": [
+      "audit/locus-06.md"
+    ],
+    "PA46-IA1": [
+      "audit/locus-06.md"
+    ],
+    "PA47": [
+      "audit/locus-06.md"
+    ],
+    "PA47-IA1": [
+      "audit/locus-06.md"
+    ],
+    "PA48": [
+      "audit/locus-07.md"
+    ],
+    "PA48-IA1": [
+      "audit/locus-07.md"
+    ],
+    "PA49": [
+      "audit/locus-07.md"
+    ],
+    "PA49-IA1": [
+      "audit/locus-07.md"
+    ],
+    "PA50": [
+      "audit/locus-07.md"
+    ],
+    "PA50-IA3": [
+      "audit/locus-07.md"
+    ],
+    "PA51": [
+      "audit/locus-07.md"
+    ],
+    "PA51-IA1": [
+      "audit/locus-07.md"
+    ],
+    "PA52": [
+      "audit/locus-07.md"
+    ],
+    "PA52-IA1": [
+      "audit/locus-07.md"
+    ],
+    "PA53": [
+      "audit/locus-07.md"
+    ],
+    "PA53-IA1": [
+      "audit/locus-07.md"
+    ],
+    "PA54": [
+      "audit/locus-07.md"
+    ],
+    "PA54-IA1": [
+      "audit/locus-07.md"
+    ],
+    "PA55": [
+      "audit/locus-07.md"
+    ],
+    "PA55-IA1": [
+      "audit/locus-07.md"
+    ],
+    "PA56": [
+      "audit/locus-07.md",
+      "audit/locus-08.md"
+    ],
+    "PA56-IA1": [
+      "audit/locus-08.md"
+    ],
+    "PA57": [
+      "audit/locus-08.md"
+    ],
+    "PA57-IA1": [
+      "audit/locus-08.md"
+    ],
+    "PA58": [
+      "audit/locus-08.md"
+    ],
+    "PA58-IA1": [
+      "audit/locus-08.md"
+    ],
+    "PA59": [
+      "audit/locus-08.md"
+    ],
+    "PA59-IA1": [
+      "audit/locus-08.md"
+    ],
+    "PA60": [
+      "audit/locus-08.md"
+    ],
+    "PA60-IA1": [
+      "audit/locus-08.md"
+    ],
+    "PA61": [
+      "audit/locus-08.md"
+    ],
+    "PA61-IA1": [
+      "audit/locus-08.md"
+    ],
+    "PA62": [
+      "audit/locus-08.md"
+    ],
+    "PA62-IA1": [
+      "audit/locus-08.md"
+    ],
+    "PA63": [
+      "audit/locus-09.md"
+    ],
+    "PA63-IA1": [
+      "audit/locus-09.md"
+    ],
+    "PA64": [
+      "audit/locus-09.md"
+    ],
+    "PA64-IA1": [
+      "audit/locus-09.md"
+    ],
+    "PA65": [
+      "audit/locus-09.md"
+    ],
+    "PA65-IA1": [
+      "audit/locus-09.md"
+    ],
+    "PA66": [
+      "audit/locus-09.md"
+    ],
+    "PA66-IA1": [
+      "audit/locus-09.md"
+    ],
+    "PA67": [
+      "audit/locus-10.md"
+    ],
+    "PA67-IA1": [
+      "audit/locus-10.md"
+    ],
+    "PA68": [
+      "audit/locus-10.md",
+      "audit/locus-11.md"
+    ],
+    "PA68-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA69": [
+      "audit/locus-11.md"
+    ],
+    "PA69-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA70": [
+      "audit/locus-11.md"
+    ],
+    "PA70-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA71": [
+      "audit/locus-11.md"
+    ],
+    "PA71-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA72": [
+      "audit/locus-11.md"
+    ],
+    "PA72-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA73": [
+      "audit/locus-11.md"
+    ],
+    "PA73-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA74": [
+      "audit/locus-11.md"
+    ],
+    "PA74-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA75": [
+      "audit/locus-11.md"
+    ],
+    "PA75-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA76": [
+      "audit/locus-11.md"
+    ],
+    "PA76-IA1": [
+      "audit/locus-11.md"
+    ],
+    "PA77": [
+      "audit/locus-12.md"
+    ],
+    "PA77-IA1": [
+      "audit/locus-12.md"
+    ],
+    "PA78": [
+      "audit/locus-12.md"
+    ],
+    "PA78-IA1": [
+      "audit/locus-12.md"
+    ],
+    "PA79": [
+      "audit/locus-12.md"
+    ],
+    "PA79-IA1": [
+      "audit/locus-12.md"
+    ],
+    "PA80": [
+      "audit/locus-12.md"
+    ],
+    "PA80-IA1": [
+      "audit/locus-13.md"
+    ],
+    "PA81": [
+      "audit/locus-13.md"
+    ],
+    "PA81-IA1": [
+      "audit/locus-13.md"
+    ],
+    "PA82": [
+      "audit/locus-13.md"
+    ],
+    "PA82-IA1": [
+      "audit/locus-13.md"
+    ],
+    "PA83": [
+      "audit/locus-13.md"
+    ],
+    "PA83-IA1": [
+      "audit/locus-13.md"
+    ],
+    "PA84": [
+      "audit/locus-13.md",
+      "audit/locus-14.md"
+    ],
+    "PA84-IA1": [
+      "audit/locus-14.md"
+    ],
+    "PA85": [
+      "audit/locus-14.md"
+    ],
+    "PA85-IA1": [
+      "audit/locus-14.md"
+    ],
+    "PA86": [
+      "audit/locus-14.md"
+    ],
+    "PA86-IA1": [
+      "audit/locus-14.md"
+    ],
+    "PA87": [
+      "audit/locus-14.md",
+      "audit/locus-15.md"
+    ],
+    "PA87-IA1": [
+      "audit/locus-15.md"
+    ],
+    "PA88": [
+      "audit/locus-15.md"
+    ],
+    "PA88-IA1": [
+      "audit/locus-15.md"
+    ],
+    "PA89": [
+      "audit/locus-15.md"
+    ],
+    "PA89-IA1": [
+      "audit/locus-15.md"
+    ],
+    "PA90": [
+      "audit/locus-15.md"
+    ],
+    "PA90-IA1": [
+      "audit/locus-15.md"
+    ],
+    "PA91": [
+      "audit/locus-15.md"
+    ],
+    "PA91-IA1": [
+      "audit/locus-15.md"
+    ],
+    "PA92": [
+      "audit/locus-15.md"
+    ],
+    "PA92-IA1": [
+      "audit/locus-15.md",
+      "audit/locus-16.md"
+    ],
+    "PA93": [
+      "audit/locus-16.md"
+    ],
+    "PA93-IA1": [
+      "audit/locus-16.md"
+    ],
+    "PA94": [
+      "audit/locus-16.md"
+    ],
+    "PA94-IA1": [
+      "audit/locus-16.md"
+    ],
+    "PA95": [
+      "audit/locus-16.md"
+    ],
+    "PA95-IA1": [
+      "audit/locus-16.md"
+    ],
+    "PA96": [
+      "audit/locus-16.md"
+    ],
+    "PA96-IA1": [
+      "audit/locus-16.md"
+    ],
+    "PA97": [
+      "audit/locus-16.md"
+    ],
+    "PA97-IA1": [
+      "audit/locus-16.md"
+    ],
+    "PA98": [
+      "audit/locus-16.md"
+    ],
+    "PA98-IA1": [
+      "audit/locus-17.md"
+    ],
+    "PA99": [
+      "audit/locus-17.md"
+    ],
+    "PA99-IA1": [
+      "audit/locus-17.md"
+    ],
+    "PA100": [
+      "audit/locus-17.md"
+    ],
+    "PA100-IA1": [
+      "audit/locus-17.md"
+    ],
+    "PA101": [
+      "audit/locus-17.md"
+    ],
+    "PA101-IA1": [
+      "audit/locus-17.md"
+    ],
+    "PA102": [
+      "audit/locus-17.md",
+      "audit/locus-18.md"
+    ],
+    "PA102-IA1": [
+      "audit/locus-18.md"
+    ],
+    "PA103": [
+      "audit/locus-18.md"
+    ],
+    "PA103-IA1": [
+      "audit/locus-18.md"
+    ],
+    "PA104": [
+      "audit/locus-18.md"
+    ],
+    "PA104-IA1": [
+      "audit/locus-18.md"
+    ],
+    "PA105": [
+      "audit/locus-18.md"
+    ],
+    "PA105-IA1": [
+      "audit/locus-18.md"
+    ],
+    "PA106": [
+      "audit/locus-18.md"
+    ],
+    "PA106-IA1": [
+      "audit/locus-18.md"
+    ],
+    "PA107": [
+      "audit/locus-18.md",
+      "audit/locus-19.md"
+    ],
+    "PA107-IA1": [
+      "audit/locus-19.md"
+    ],
+    "PA108": [
+      "audit/locus-19.md"
+    ],
+    "PA108-IA1": [
+      "audit/locus-19.md"
+    ],
+    "PA109": [
+      "audit/locus-19.md"
+    ],
+    "PA109-IA1": [
+      "audit/locus-19.md"
+    ],
+    "PA110": [
+      "audit/locus-19.md"
+    ],
+    "PA110-IA1": [
+      "audit/locus-19.md"
+    ],
+    "PA111": [
+      "audit/locus-19.md"
+    ],
+    "PA111-IA1": [
+      "audit/locus-19.md"
+    ],
+    "PA112": [
+      "audit/locus-19.md"
+    ],
+    "PA112-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA113": [
+      "audit/locus-20.md"
+    ],
+    "PA113-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA114": [
+      "audit/locus-20.md"
+    ],
+    "PA114-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA115": [
+      "audit/locus-20.md"
+    ],
+    "PA115-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA116": [
+      "audit/locus-20.md"
+    ],
+    "PA116-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA117": [
+      "audit/locus-20.md"
+    ],
+    "PA117-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA118": [
+      "audit/locus-20.md"
+    ],
+    "PA118-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA119": [
+      "audit/locus-20.md"
+    ],
+    "PA119-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA120": [
+      "audit/locus-20.md"
+    ],
+    "PA120-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA121": [
+      "audit/locus-20.md"
+    ],
+    "PA121-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA122": [
+      "audit/locus-20.md"
+    ],
+    "PA122-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA123": [
+      "audit/locus-20.md"
+    ],
+    "PA123-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA124": [
+      "audit/locus-20.md"
+    ],
+    "PA124-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA125": [
+      "audit/locus-20.md"
+    ],
+    "PA125-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA126": [
+      "audit/locus-20.md"
+    ],
+    "PA126-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA127": [
+      "audit/locus-20.md"
+    ],
+    "PA127-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA128": [
+      "audit/locus-20.md"
+    ],
+    "PA128-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA129": [
+      "audit/locus-20.md"
+    ],
+    "PA129-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA130": [
+      "audit/locus-20.md"
+    ],
+    "PA130-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA131": [
+      "audit/locus-20.md"
+    ],
+    "PA131-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA132": [
+      "audit/locus-20.md"
+    ],
+    "PA132-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA133": [
+      "audit/locus-20.md"
+    ],
+    "PA133-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA134": [
+      "audit/locus-20.md"
+    ],
+    "PA134-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA135": [
+      "audit/locus-20.md"
+    ],
+    "PA135-IA1": [
+      "audit/locus-20.md"
+    ],
+    "PA136": [
+      "audit/locus-21.md"
+    ],
+    "PA136-IA1": [
+      "audit/locus-21.md"
+    ],
+    "PA137": [
+      "audit/locus-21.md"
+    ],
+    "PA137-IA1": [
+      "audit/locus-21.md"
+    ],
+    "PA138": [
+      "audit/locus-21.md"
+    ],
+    "PA138-IA1": [
+      "audit/locus-21.md"
+    ],
+    "PA139": [
+      "audit/locus-21.md"
+    ],
+    "PA139-IA1": [
+      "audit/locus-21.md"
+    ],
+    "PA140": [
+      "audit/locus-21.md"
+    ],
+    "PA140-IA1": [
+      "audit/locus-21.md"
+    ],
+    "PA141": [
+      "audit/locus-21.md"
+    ],
+    "PA141-IA1": [
+      "audit/locus-21.md",
+      "audit/locus-22.md"
+    ],
+    "PA142": [
+      "audit/locus-22.md"
+    ],
+    "PA142-IA1": [
+      "audit/locus-22.md"
+    ],
+    "PA143": [
+      "audit/locus-22.md"
+    ],
+    "PA143-IA1": [
+      "audit/locus-22.md"
+    ],
+    "PA144": [
+      "audit/locus-22.md"
+    ],
+    "PA144-IA1": [
+      "audit/locus-22.md"
+    ],
+    "PA145": [
+      "audit/locus-22.md"
+    ],
+    "PA145-IA1": [
+      "audit/locus-22.md",
+      "audit/locus-23.md"
+    ],
+    "PA146": [
+      "audit/locus-23.md"
+    ],
+    "PA146-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA147": [
+      "audit/locus-23.md"
+    ],
+    "PA147-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA148": [
+      "audit/locus-23.md"
+    ],
+    "PA148-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA149": [
+      "audit/locus-23.md"
+    ],
+    "PA149-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA150": [
+      "audit/locus-23.md"
+    ],
+    "PA150-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA151": [
+      "audit/locus-23.md"
+    ],
+    "PA151-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA152": [
+      "audit/locus-23.md"
+    ],
+    "PA152-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA153": [
+      "audit/locus-23.md"
+    ],
+    "PA153-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA154": [
+      "audit/locus-23.md"
+    ],
+    "PA154-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA155": [
+      "audit/locus-23.md"
+    ],
+    "PA155-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA156": [
+      "audit/locus-23.md"
+    ],
+    "PA156-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA157": [
+      "audit/locus-23.md"
+    ],
+    "PA157-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA158": [
+      "audit/locus-23.md"
+    ],
+    "PA158-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA159": [
+      "audit/locus-23.md"
+    ],
+    "PA159-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA160": [
+      "audit/locus-23.md"
+    ],
+    "PA160-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA161": [
+      "audit/locus-23.md"
+    ],
+    "PA161-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA162": [
+      "audit/locus-23.md"
+    ],
+    "PA162-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA163": [
+      "audit/locus-23.md"
+    ],
+    "PA163-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA164": [
+      "audit/locus-23.md"
+    ],
+    "PA164-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA165": [
+      "audit/locus-23.md"
+    ],
+    "PA165-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA166": [
+      "audit/locus-23.md"
+    ],
+    "PA166-IA1": [
+      "audit/locus-23.md"
+    ],
+    "PA167": [
+      "audit/locus-24.md"
+    ],
+    "PA167-IA1": [
+      "audit/locus-24.md"
+    ],
+    "PA168": [
+      "audit/locus-24.md"
+    ],
+    "PA168-IA1": [
+      "audit/locus-24.md"
+    ],
+    "PA169": [
+      "audit/locus-24.md"
+    ],
+    "PA169-IA1": [
+      "audit/locus-24.md"
+    ],
+    "PA170": [
+      "audit/locus-24.md"
+    ],
+    "PA170-IA1": [
+      "audit/locus-24.md"
+    ],
+    "PA171": [
+      "audit/locus-24.md"
+    ],
+    "PA171-IA1": [
+      "audit/locus-24.md"
+    ],
+    "PA172": [
+      "audit/locus-24.md"
+    ],
+    "PA172-IA1": [
+      "audit/locus-24.md"
+    ],
+    "PA173": [
+      "audit/locus-24.md"
+    ],
+    "PA173-IA1": [
+      "audit/locus-24.md"
+    ],
+    "PA174": [
+      "audit/locus-24.md"
+    ],
+    "PA174-IA1": [
+      "audit/locus-24.md",
+      "audit/locus-25.md"
+    ],
+    "PA175": [
+      "audit/locus-25.md"
+    ],
+    "PA175-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA176": [
+      "audit/locus-25.md"
+    ],
+    "PA176-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA177": [
+      "audit/locus-25.md"
+    ],
+    "PA177-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA178": [
+      "audit/locus-25.md"
+    ],
+    "PA178-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA179": [
+      "audit/locus-25.md"
+    ],
+    "PA179-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA180": [
+      "audit/locus-25.md"
+    ],
+    "PA180-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA181": [
+      "audit/locus-25.md"
+    ],
+    "PA181-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA182": [
+      "audit/locus-25.md"
+    ],
+    "PA182-IA3": [
+      "audit/locus-25.md"
+    ],
+    "PA183": [
+      "audit/locus-25.md"
+    ],
+    "PA183-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA184": [
+      "audit/locus-25.md"
+    ],
+    "PA184-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA185": [
+      "audit/locus-25.md"
+    ],
+    "PA185-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA186": [
+      "audit/locus-25.md"
+    ],
+    "PA186-IA1": [
+      "audit/locus-25.md"
+    ],
+    "PA187": [
+      "audit/locus-26.md"
+    ],
+    "PA187-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA188": [
+      "audit/locus-26.md"
+    ],
+    "PA188-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA189": [
+      "audit/locus-26.md"
+    ],
+    "PA189-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA190": [
+      "audit/locus-26.md"
+    ],
+    "PA190-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA191": [
+      "audit/locus-26.md"
+    ],
+    "PA191-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA192": [
+      "audit/locus-26.md"
+    ],
+    "PA192-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA193": [
+      "audit/locus-26.md"
+    ],
+    "PA193-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA194": [
+      "audit/locus-26.md"
+    ],
+    "PA194-IA1": [
+      "audit/locus-26.md"
+    ],
+    "PA195": [
+      "audit/locus-26.md"
+    ],
+    "PA195-IA1": [
+      "audit/locus-26.md",
+      "audit/locus-27.md"
+    ],
+    "PA196": [
+      "audit/locus-27.md"
+    ],
+    "PA196-IA1": [
+      "audit/locus-27.md"
+    ],
+    "PA197": [
+      "audit/locus-27.md"
+    ],
+    "PA197-IA1": [
+      "audit/locus-27.md"
+    ],
+    "PA198": [
+      "audit/locus-27.md"
+    ],
+    "PA198-IA1": [
+      "audit/locus-27.md"
+    ],
+    "PA199": [
+      "audit/locus-27.md"
+    ],
+    "PA199-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA200": [
+      "audit/locus-28.md"
+    ],
+    "PA200-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA201": [
+      "audit/locus-28.md"
+    ],
+    "PA201-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA202": [
+      "audit/locus-28.md"
+    ],
+    "PA202-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA203": [
+      "audit/locus-28.md"
+    ],
+    "PA203-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA204": [
+      "audit/locus-28.md"
+    ],
+    "PA204-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA205": [
+      "audit/locus-28.md"
+    ],
+    "PA205-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA206": [
+      "audit/locus-28.md"
+    ],
+    "PA206-IA1": [
+      "audit/locus-28.md"
+    ],
+    "PA207": [
+      "audit/locus-28.md"
+    ],
+    "PA207-IA1": [
+      "audit/locus-28.md",
+      "audit/locus-29.md"
+    ],
+    "PA208": [
+      "audit/locus-29.md"
+    ],
+    "PA208-IA1": [
+      "audit/locus-29.md"
+    ],
+    "PA209": [
+      "audit/locus-29.md"
+    ],
+    "PA209-IA1": [
+      "audit/locus-29.md"
+    ],
+    "PA210": [
+      "audit/locus-29.md"
+    ],
+    "PA211": [
+      "audit/index-loci.md"
+    ],
+    "PA211-IA1": [
+      "audit/index-loci.md"
+    ],
+    "PA212": [
+      "audit/index-loci.md"
+    ],
+    "PA212-IA1": [
+      "audit/index-loci.md"
+    ],
+    "PT1": [
+      "audit/index-loci.md"
+    ],
+    "PT2": [
+      "audit/index-loci.md",
+      "audit/index-subjects.md"
+    ],
+    "PT3": [
+      "audit/index-subjects.md"
+    ],
+    "PT4": [
+      "audit/index-subjects.md"
+    ],
+    "PT5": [
+      "audit/index-subjects.md"
+    ],
+    "PT6": [
+      "audit/index-subjects.md"
+    ],
+    "PT7": [
+      "audit/index-subjects.md"
+    ],
+    "PT8": [
+      "audit/index-subjects.md"
+    ],
+    "PT9": [
+      "audit/index-subjects.md"
+    ],
+    "PT10": [
+      "audit/index-subjects.md"
+    ],
+    "PT11": [
+      "audit/index-subjects.md"
+    ],
+    "PT12": [
+      "audit/index-subjects.md"
+    ],
+    "PT13": [
+      "audit/index-subjects.md"
+    ],
+    "PT14": [
+      "audit/index-subjects.md"
+    ],
+    "PT15": [
+      "audit/index-subjects.md"
+    ],
+    "PT16": [
+      "audit/index-subjects.md"
+    ],
+    "PT17": [
+      "audit/index-subjects.md"
+    ],
+    "PT18": [
+      "audit/index-subjects.md"
+    ],
+    "PT19": [
+      "audit/index-subjects.md"
+    ],
+    "PT20": [
+      "audit/index-subjects.md"
+    ],
+    "PT21": [
+      "audit/index-subjects.md"
+    ]
+  },
+  "method": "Collation of the separately recorded full saved-English/source-image comparisons; the physical audit independently screened every capture. Most textual comparisons were by the translator; Invocation Questions II\u2013IIII and Loci XXVI\u2013XXVII have independent separate-agent comparisons; XXIII was separately compared in three non-overlapping ranges by three agents. This script checks evidence coverage and later-stage assembly integrity; it does not itself read scans or certify historical attributions. Early-stage heading/margin normalization is recorded in audit/assembly.json.",
+  "limits": "Historical citations selectively checked; printed anomalies, unresolved readings and index-reference limitations remain disclosed in the edition and reports."
+}
