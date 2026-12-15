@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "canonical_master": "review/musculus-loci-vol-ii-1563.md",
+  "staging_files": [
+    {
+      "staging_file": "00-preliminaries.md",
+      "sha256": "01ed5d9cc7243edfbf1cbdcbc10e2cd6f16ce808d64c07c3e6b82e1ff29f0ba8"
+    },
+    {
+      "staging_file": "01-goodworks-a.md",
+      "sha256": "f2dda2d8620c39d3dfc5ca4cffe34815d53bc6067a1b1ddcf35de0698004bd9f"
+    },
+    {
+      "staging_file": "02-goodworks-b.md",
+      "sha256": "5f91455a2122423392c45b472d255c8075f54020cdb7f701c4dcbbe2cf47d272"
+    },
+    {
+      "staging_file": "03-goodworks-c.md",
+      "sha256": "d31af55203d75c04ef393f05d0537eb05b18bc5d25e0509f89dd622e1c3080f5"
+    },
+    {
+      "staging_file": "04-invocation-a.md",
+      "sha256": "85b5067dd7e66b9fd639ffaedab844e17c691bae834454b4784e8635d4f30982"
+    },
+    {
+      "staging_file": "05-invocation-b.md",
+      "sha256": "c9dc5b247176a240151a3b93bbc1887648f0d909db65a716387b2eebc6cb07e9"
+    },
+    {
+      "staging_file": "06-invocation-c.md",
+      "sha256": "df02746bf59d9ac20264f8b9aa57f69ab33280ccdff7f4fa34b47c5ccf653cc9"
+    },
+    {
+      "staging_file": "07-invocation-d.md",
+      "sha256": "e44ae329f3f47579b9f1050f9d1b563281ecbbf320f71b5a725e3774c2dd2842"
+    }
+  ],
+  "normalization": "Question headings normalized to H2; Answer to bold; author headings in opening of Locus II to bold; lower-case mid-sentence page joins rejoined while retaining anchors. No translation text otherwise altered. Four original margins in Invocation Question I were relocated from inline italic paragraphs into footnotes without changing their wording. Shared PA24 anchor identifies the Question V continuation.",
+  "notes": 378
+}

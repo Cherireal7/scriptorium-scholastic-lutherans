@@ -1,0 +1,4165 @@
+{
+  "date": "2026-12-15",
+  "checks": "Each inventory image exists, decodes, and has a SHA-256 digest. Physical page completeness and textual comparison are separate, unfinished whole-volume audits.",
+  "count": 462,
+  "images": [
+    {
+      "id": "PP1",
+      "file": "sources-original/1563-vol2-PP1.png",
+      "bytes": 4004831,
+      "sha256": "6d1a4e464fc641bece9fc3a51963d2486847f244e00b56c36faaca7d981a9011",
+      "width": 1465,
+      "height": 2500,
+      "image_format": "PNG"
+    },
+    {
+      "id": "PP2",
+      "file": "sources-original/1563-vol2-PP2.png",
+      "bytes": 311219,
+      "sha256": "b89c36a615b85eadb20d1e97a864c211a734a12e7e577c3cb30306584cffcd90",
+      "width": 1451,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP3",
+      "file": "sources-original/1563-vol2-PP3.png",
+      "bytes": 392490,
+      "sha256": "0c07cd8dd1039e0d2fdecc6db5b3680bd6dd65bfe1e6a56949b5a29fd18c0c66",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP4",
+      "file": "sources-original/1563-vol2-PP4.png",
+      "bytes": 260920,
+      "sha256": "6b2768c135ea94954eb3e8e571bd529f770d55d15d85c024cfbeeece8937f1cd",
+      "width": 1361,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP5",
+      "file": "sources-original/1563-vol2-PP5.png",
+      "bytes": 443919,
+      "sha256": "57b77f36fa636dcfa58b1612b8b9009037587ad85c17394c84da733f960a52dc",
+      "width": 1447,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP6",
+      "file": "sources-original/1563-vol2-PP6.png",
+      "bytes": 429476,
+      "sha256": "a64f385b514d802416a0c8fc38393b4e98bec57e92387ec6963c065735a4eb27",
+      "width": 1376,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP7",
+      "file": "sources-original/1563-vol2-PP7.png",
+      "bytes": 474654,
+      "sha256": "32a822cc9ecd305ad5eb89e860d9e28f0fee02be6d419bb9029b8a08cb9dcc1c",
+      "width": 1417,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP8",
+      "file": "sources-original/1563-vol2-PP8.png",
+      "bytes": 484063,
+      "sha256": "110dfee5a73ff5b4054b7de97130e7b085f38b383fb756699672a32188574f55",
+      "width": 1445,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP9",
+      "file": "sources-original/1563-vol2-PP9.png",
+      "bytes": 452043,
+      "sha256": "7cb05f3d468e7249e03fd11b9fc885103024d472f50b51bf9e8d6df6237fbdc1",
+      "width": 1415,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PP10",
+      "file": "sources-original/1563-vol2-PP10.png",
+      "bytes": 428625,
+      "sha256": "19c09decf0265bece1963fdc1f0b9844a00fc99bc9e597bd64faedaa7937872d",
+      "width": 1455,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA1",
+      "file": "sources-original/1563-vol2-PA1.png",
+      "bytes": 369275,
+      "sha256": "fa1e67b0778c8faad30f4cf13469fbb5152a0363c43434c4740906b44f895e7b",
+      "width": 1453,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA1-IA1",
+      "file": "sources-original/1563-vol2-PA1-IA1.png",
+      "bytes": 393327,
+      "sha256": "1373d2cd27574b7a221da9c5eaf4bb98ebde81fdeb06c070fbc1f01ab4de9c73",
+      "width": 1408,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA2",
+      "file": "sources-original/1563-vol2-PA2.png",
+      "bytes": 420897,
+      "sha256": "acc19a7b4f6251fc6d082c929683f655f7b78542c3cf26a467f08e7785147f9f",
+      "width": 1458,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA2-IA1",
+      "file": "sources-original/1563-vol2-PA2-IA1.png",
+      "bytes": 470020,
+      "sha256": "1b2cd1bc52f11b406e0f34eece34c661116dcc29b89cab06eb376e68ad887e07",
+      "width": 1452,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA3",
+      "file": "sources-original/1563-vol2-PA3.png",
+      "bytes": 489862,
+      "sha256": "6b64b010181224b266e1be8bb484534524177235f3ec4c1292d512f3c7df71c2",
+      "width": 1421,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA3-IA1",
+      "file": "sources-original/1563-vol2-PA3-IA1.png",
+      "bytes": 413671,
+      "sha256": "a6ca3f9f025be5736af92786d04a0b2e07e04bca739221751c9f433796bf423a",
+      "width": 1386,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA4",
+      "file": "sources-original/1563-vol2-PA4.png",
+      "bytes": 439647,
+      "sha256": "c58ae0a6ea11b2828a3bbbf4fa9ae674ceee0016b4d35b774e213ae2856a3ebf",
+      "width": 1439,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA4-IA1",
+      "file": "sources-original/1563-vol2-PA4-IA1.png",
+      "bytes": 494605,
+      "sha256": "860f20e317d6a1def26397c0e07e35aee83248021ff8abe2b3e971e5f30919ee",
+      "width": 1448,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA5",
+      "file": "sources-original/1563-vol2-PA5.png",
+      "bytes": 455659,
+      "sha256": "22568e6f07f0b91d8098f3856cd29d39a3bcca54568e2e10cde99fa89f449326",
+      "width": 1406,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA5-IA1",
+      "file": "sources-original/1563-vol2-PA5-IA1.png",
+      "bytes": 463406,
+      "sha256": "d9517b5df8efda64f01e7f38571ed7f23a1a22f577a35b27e35f58380b1268b6",
+      "width": 1438,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA6",
+      "file": "sources-original/1563-vol2-PA6.png",
+      "bytes": 484309,
+      "sha256": "97c27b772d6be6bd3479eb941340e4285ce306643f07028172e09be7831fd92f",
+      "width": 1406,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA6-IA1",
+      "file": "sources-original/1563-vol2-PA6-IA1.png",
+      "bytes": 476434,
+      "sha256": "84e661a7131c56377013c422da756fe7dfc5c376fc9e9181540915b5e097c031",
+      "width": 1398,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA7",
+      "file": "sources-original/1563-vol2-PA7.png",
+      "bytes": 480054,
+      "sha256": "ef247a68d6e3578d9f8a33d6c1a82f4acad89100501fb34a5e17e5d9aec4c9e0",
+      "width": 1429,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA7-IA1",
+      "file": "sources-original/1563-vol2-PA7-IA1.png",
+      "bytes": 446026,
+      "sha256": "ce5098bb7df9b2b4ac183849e99f161c7ae7dc0f5d5a0050f910a2dfe6bf5bf8",
+      "width": 1411,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA8",
+      "file": "sources-original/1563-vol2-PA8.png",
+      "bytes": 458311,
+      "sha256": "f9c1042179873ff8f3a1d64173f039fb51c77c7545ec4ac4a31ee101eef014b4",
+      "width": 1406,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA8-IA1",
+      "file": "sources-original/1563-vol2-PA8-IA1.png",
+      "bytes": 479211,
+      "sha256": "601754b7d04aab3c0a6919a6b9d963af7458495cc21db8779c5e2a689945be56",
+      "width": 1449,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA9",
+      "file": "sources-original/1563-vol2-PA9.png",
+      "bytes": 463497,
+      "sha256": "79132c3c774016985ab3bcfa77c1493bb96b5f8bfd48c2a8e005de16a7dc60c7",
+      "width": 1419,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA9-IA1",
+      "file": "sources-original/1563-vol2-PA9-IA1.png",
+      "bytes": 466961,
+      "sha256": "72979d3091f8b40d20beff6a52a21a56bc0ae8c0d66a17686b5e218329fa0160",
+      "width": 1405,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA10",
+      "file": "sources-original/1563-vol2-PA10.png",
+      "bytes": 441959,
+      "sha256": "412b73d0e8cd16ffe8a464f91b0c4f595660b67716f3c312c874e4d78a952b3d",
+      "width": 1417,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA10-IA1",
+      "file": "sources-original/1563-vol2-PA10-IA1.png",
+      "bytes": 458957,
+      "sha256": "c692cfe0b39e97ba5fd47108c08ad2d85ae72c250292b73bc1955775df5a8c3a",
+      "width": 1448,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA11",
+      "file": "sources-original/1563-vol2-PA11.png",
+      "bytes": 458584,
+      "sha256": "01459f325af3021b2ba0c9a34713a30c0b1553aa9ba9fd03570cfde007a37041",
+      "width": 1421,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA11-IA1",
+      "file": "sources-original/1563-vol2-PA11-IA1.png",
+      "bytes": 469311,
+      "sha256": "ecd64e78eb346a5f9862adc6d1216cb8124b688cde6ec1b4f34d7f2d50c95d2a",
+      "width": 1413,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA12",
+      "file": "sources-original/1563-vol2-PA12.png",
+      "bytes": 468434,
+      "sha256": "028666d1d02ea1a9d552c33e56f050e25e026b18f0abafb01819671b41d0fa27",
+      "width": 1412,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA12-IA1",
+      "file": "sources-original/1563-vol2-PA12-IA1.png",
+      "bytes": 466532,
+      "sha256": "61dd50fd698a17b929becde5e9c00c978da62f802c49852731f553a5193f6c50",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA13",
+      "file": "sources-original/1563-vol2-PA13.png",
+      "bytes": 476458,
+      "sha256": "5d6eb96b02470eb2d631231c933501fe442c13bc3165193040c7b40bc3947be2",
+      "width": 1412,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA13-IA1",
+      "file": "sources-original/1563-vol2-PA13-IA1.png",
+      "bytes": 473625,
+      "sha256": "1a1c74a938b81485ab7dadba8024311d9606198b0a546bce256fe3e3e12094d9",
+      "width": 1441,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA14",
+      "file": "sources-original/1563-vol2-PA14.png",
+      "bytes": 469135,
+      "sha256": "8505e53c49faf4c9045d6d2cff4d971c8e7cac76b9e2cae6f57a32290bc4f503",
+      "width": 1417,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA14-IA1",
+      "file": "sources-original/1563-vol2-PA14-IA1.png",
+      "bytes": 484700,
+      "sha256": "9ea7b043dbed232ac55fe325b3092b9feba14219e12280304e4d0cf993a31cb8",
+      "width": 1461,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA15",
+      "file": "sources-original/1563-vol2-PA15.png",
+      "bytes": 451827,
+      "sha256": "c0909e5ae5f5f6bda813d90afd8b65567b61900d59d1a02255c44c7e51f07345",
+      "width": 1412,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA15-IA1",
+      "file": "sources-original/1563-vol2-PA15-IA1.png",
+      "bytes": 471981,
+      "sha256": "1aa318d784c0bb5302251d61daf48def01a003cee183fcae32ed47398342483d",
+      "width": 1395,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA16",
+      "file": "sources-original/1563-vol2-PA16.png",
+      "bytes": 464869,
+      "sha256": "4a2cdf66b2975a9d64bb237aa9316eb28f2a801d59b43842d40c60b0235696ab",
+      "width": 1426,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA16-IA1",
+      "file": "sources-original/1563-vol2-PA16-IA1.png",
+      "bytes": 459930,
+      "sha256": "3eff8d76b97bf1a9c7e5b4455057d02832a9a26a391d20836e98dd21e0d22345",
+      "width": 1401,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA17",
+      "file": "sources-original/1563-vol2-PA17.png",
+      "bytes": 469099,
+      "sha256": "9e28eb109ccd227e0547c1769b19caed3d0e97f4876f1336260ee7bc9576fd2d",
+      "width": 1420,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA17-IA1",
+      "file": "sources-original/1563-vol2-PA17-IA1.png",
+      "bytes": 455407,
+      "sha256": "eb795c3ced317a906716aa757db12bc4930b278b572506fb4a73c24a75ccee98",
+      "width": 1398,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA18",
+      "file": "sources-original/1563-vol2-PA18.png",
+      "bytes": 444206,
+      "sha256": "c4fb66494f3fd9ab6bf610c53cdd083de3864343b4d6c3b70341438d72e19e72",
+      "width": 1393,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA18-IA1",
+      "file": "sources-original/1563-vol2-PA18-IA1.png",
+      "bytes": 367718,
+      "sha256": "c66e92d17abb1f25f47b25b4b8f8640e9e2b57cdf0ed3eb3fffe2ec82fa88c3d",
+      "width": 1395,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA19",
+      "file": "sources-original/1563-vol2-PA19.png",
+      "bytes": 413782,
+      "sha256": "60c50ac7f3b617d7a56ea3db4bf0708e7de0d999ba708644774bfd76748321d0",
+      "width": 1409,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA19-IA1",
+      "file": "sources-original/1563-vol2-PA19-IA1.png",
+      "bytes": 435407,
+      "sha256": "3a7feef0597179f5e5c781f8954922042ead452376b3c84931cfe293ad69f8a1",
+      "width": 1425,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA20",
+      "file": "sources-original/1563-vol2-PA20.png",
+      "bytes": 464487,
+      "sha256": "b1caa123466f07de4a69c6e09f54454565bdac4ccb84266373143eac89692507",
+      "width": 1448,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA20-IA1",
+      "file": "sources-original/1563-vol2-PA20-IA1.png",
+      "bytes": 471479,
+      "sha256": "19f3ffc32ec0ac41b9de1790c49aaebb8b37d005d45b58a8f1b91929b632e958",
+      "width": 1467,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA21",
+      "file": "sources-original/1563-vol2-PA21.png",
+      "bytes": 450959,
+      "sha256": "60d48928899ee169cb6e4249626a52f7234a916000654eeaf5ba568deceae2bc",
+      "width": 1421,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA21-IA1",
+      "file": "sources-original/1563-vol2-PA21-IA1.png",
+      "bytes": 503443,
+      "sha256": "096ba3717caca7f13d775ec464de123d84e5b10bed350a4690acccadf2c894df",
+      "width": 1475,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA22",
+      "file": "sources-original/1563-vol2-PA22.png",
+      "bytes": 472390,
+      "sha256": "5c25e692abce231634dcfd6f89e87fd48b09b1b4791044f04065034abd885f19",
+      "width": 1409,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA22-IA1",
+      "file": "sources-original/1563-vol2-PA22-IA1.png",
+      "bytes": 493716,
+      "sha256": "6cff5e531b1d4d341a1d297a269c8267236824e788dc980fc581ed7ae205cfa4",
+      "width": 1468,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA23",
+      "file": "sources-original/1563-vol2-PA23.png",
+      "bytes": 474223,
+      "sha256": "f8f6e58a78750b42ee8bd6180b40d5f5ebf1a10d0a30f475bce39d7c63a8d6c5",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA23-IA1",
+      "file": "sources-original/1563-vol2-PA23-IA1.png",
+      "bytes": 484084,
+      "sha256": "bfeb01862089c789e15c2d03d11673956320cc92fc8d470223d07316e58862c2",
+      "width": 1403,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA24",
+      "file": "sources-original/1563-vol2-PA24.png",
+      "bytes": 450778,
+      "sha256": "c80aa3a49720a3fd3fae38d763b9512c77fe34edbd4aab68982c955d6b69d5a9",
+      "width": 1415,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA24-IA1",
+      "file": "sources-original/1563-vol2-PA24-IA1.png",
+      "bytes": 456318,
+      "sha256": "9b759b297e348fb86556d44d1df9b4150200b7c641c49b897530fe7e6a55d2fc",
+      "width": 1411,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA25",
+      "file": "sources-original/1563-vol2-PA25.png",
+      "bytes": 479227,
+      "sha256": "50de07257d200926d24daf26450883bd66d172080b7d3b53afabb231564df5a7",
+      "width": 1434,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA25-IA1",
+      "file": "sources-original/1563-vol2-PA25-IA1.png",
+      "bytes": 443413,
+      "sha256": "e8d333aee53714f8ed05fc130b9191decc87ae607564ace75efa64be6d888695",
+      "width": 1401,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA26",
+      "file": "sources-original/1563-vol2-PA26.png",
+      "bytes": 485829,
+      "sha256": "7791eb39531446fc6357ff7dddc9a03b92a59ec70faba3ef76ebddb3c72b0acc",
+      "width": 1445,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA26-IA1",
+      "file": "sources-original/1563-vol2-PA26-IA1.png",
+      "bytes": 484997,
+      "sha256": "f34ab789324deb8d1adf413ef2ae26ad51b68a4c596897cbd290bdcc3738a900",
+      "width": 1467,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA27",
+      "file": "sources-original/1563-vol2-PA27.png",
+      "bytes": 481846,
+      "sha256": "d1cf007f651cdb4f76e855a95e78d8e50141d47132ea9aab59eaf5af9ae1b512",
+      "width": 1442,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA27-IA1",
+      "file": "sources-original/1563-vol2-PA27-IA1.png",
+      "bytes": 488884,
+      "sha256": "e273bb940789989dbc18a3ba4085099658ddc7d2a8e55d69e3da98f1735ed943",
+      "width": 1442,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA28",
+      "file": "sources-original/1563-vol2-PA28.png",
+      "bytes": 485761,
+      "sha256": "1bacc1e5eab817220d8f6ad950243818a1d36057ee5527827dacab5a7bf39cad",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA28-IA1",
+      "file": "sources-original/1563-vol2-PA28-IA1.png",
+      "bytes": 495002,
+      "sha256": "4ecd3ab8ccf611853777005885aa3b79ff48cafbab892c5d5ccc356d07e489ce",
+      "width": 1460,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA29",
+      "file": "sources-original/1563-vol2-PA29.png",
+      "bytes": 482751,
+      "sha256": "a5da80dfd51fdacb04cd9317862e3e884fbd9a5c3fa8b7a47e355df1723acd7d",
+      "width": 1450,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA29-IA1",
+      "file": "sources-original/1563-vol2-PA29-IA1.png",
+      "bytes": 495592,
+      "sha256": "fec38c35a1d2edc32ff2d25c9a4b889da3540dc76ac0c3b8f1fe2e7c9ea09100",
+      "width": 1457,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA30",
+      "file": "sources-original/1563-vol2-PA30.png",
+      "bytes": 454383,
+      "sha256": "0422fc1a8c6c494a965cb3aced591cf3335942589a1f776d101c0d64d019afc4",
+      "width": 1419,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA30-IA1",
+      "file": "sources-original/1563-vol2-PA30-IA1.png",
+      "bytes": 473840,
+      "sha256": "d7059fb9f612cb9be6d80a4ef5f87a73622212c42f0ed64b161e9de1d49d872b",
+      "width": 1413,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA31",
+      "file": "sources-original/1563-vol2-PA31.png",
+      "bytes": 487093,
+      "sha256": "435052063d3558b45675aa2490bd35c80df310d88fe7395667ad048fa5554642",
+      "width": 1415,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA31-IA1",
+      "file": "sources-original/1563-vol2-PA31-IA1.png",
+      "bytes": 481886,
+      "sha256": "c524fb015b9548a13a0ef5ccdedd7926bceecd334df5289810e1579dbcac49bb",
+      "width": 1452,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA32",
+      "file": "sources-original/1563-vol2-PA32.png",
+      "bytes": 501187,
+      "sha256": "d2ac82afbeeb530fff6c1c0210b2eef58c6fc3356a5f4d895b02e758cd9345fe",
+      "width": 1450,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA32-IA1",
+      "file": "sources-original/1563-vol2-PA32-IA1.png",
+      "bytes": 462342,
+      "sha256": "e2f469619c6c725201d66cf7d1042da3f4bbf1685a0af2afb07166afed4abf5d",
+      "width": 1409,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA33",
+      "file": "sources-original/1563-vol2-PA33.png",
+      "bytes": 490170,
+      "sha256": "3cbfb9ff724583a0cfd11e5496983112b0e2ba798e514a07990e5a80b6bdb5bb",
+      "width": 1441,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA33-IA1",
+      "file": "sources-original/1563-vol2-PA33-IA1.png",
+      "bytes": 485487,
+      "sha256": "38b57ad6482810dd17eaed144998923913232a26aff10f072c627f3002b32933",
+      "width": 1415,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA34",
+      "file": "sources-original/1563-vol2-PA34.png",
+      "bytes": 420019,
+      "sha256": "9790c7c3141fc7f439a1d169c06e985deea4df197a69b5da5283499a1b5ed725",
+      "width": 1422,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA34-IA1",
+      "file": "sources-original/1563-vol2-PA34-IA1.png",
+      "bytes": 454960,
+      "sha256": "95b03c204d171b452f2abc7feb069c846a533286d04bdaf3cc930c8d01185b7d",
+      "width": 1450,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA35",
+      "file": "sources-original/1563-vol2-PA35.png",
+      "bytes": 462937,
+      "sha256": "77ce40ccd68239345b0b85716008d4e49a052544827f5c8a090cc7a7fab84a5b",
+      "width": 1404,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA35-IA1",
+      "file": "sources-original/1563-vol2-PA35-IA1.png",
+      "bytes": 446412,
+      "sha256": "614f637f6069e49686eeb462b669109eef82595a9d3f8d18c72e8978d4519537",
+      "width": 1422,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA36",
+      "file": "sources-original/1563-vol2-PA36.png",
+      "bytes": 413327,
+      "sha256": "e19c9b2d9502f58aa17b3b86012c71ec7293c4231e1d494559dafdab8c86c584",
+      "width": 1417,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA36-IA1",
+      "file": "sources-original/1563-vol2-PA36-IA1.png",
+      "bytes": 457336,
+      "sha256": "b7eb537fe9ff97f5bf273ae1d502ae978b9dd4574f33ea704053c876fdae6248",
+      "width": 1413,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA37",
+      "file": "sources-original/1563-vol2-PA37.png",
+      "bytes": 476158,
+      "sha256": "f193d6f14a6f19d834c37bc67df3ded4dd142b951f1c9b7593478c4b42f3595b",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA37-IA1",
+      "file": "sources-original/1563-vol2-PA37-IA1.png",
+      "bytes": 489666,
+      "sha256": "d159e2b5b334f4df114645fa3e430027c94591255413778090a8c5cc06baf8ec",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA38",
+      "file": "sources-original/1563-vol2-PA38.png",
+      "bytes": 492298,
+      "sha256": "a3ae83f7c682a6b5a87bb9b32d3212275697b5c5e1be8edd636a4373317bb792",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA38-IA1",
+      "file": "sources-original/1563-vol2-PA38-IA1.png",
+      "bytes": 468958,
+      "sha256": "0feaadc6d8a264d55cf23afdef6d2518424c54b87589760aee77c4825217c42a",
+      "width": 1442,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA39",
+      "file": "sources-original/1563-vol2-PA39.png",
+      "bytes": 389523,
+      "sha256": "6e2551e56bf2c65793f122ecd0ec0469715df561e85a76a5bf14f204640001c9",
+      "width": 1470,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA39-IA1",
+      "file": "sources-original/1563-vol2-PA39-IA1.png",
+      "bytes": 428244,
+      "sha256": "b0cbf44bd9a51e9d462c43af3dd5d0ab2d052c203185f8437b47ef94a33eeb33",
+      "width": 1431,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA40",
+      "file": "sources-original/1563-vol2-PA40.png",
+      "bytes": 476685,
+      "sha256": "79d0f802f8f70b464d5263feb6bc86a9a45d3c3a33503ba40752cabf01912677",
+      "width": 1419,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA40-IA1",
+      "file": "sources-original/1563-vol2-PA40-IA1.png",
+      "bytes": 463782,
+      "sha256": "96ecfcf00b982e100c5e4449fd54b92bb87fc0eee334ed4d3765465406e1a3d5",
+      "width": 1429,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA41",
+      "file": "sources-original/1563-vol2-PA41.png",
+      "bytes": 488934,
+      "sha256": "28693697b9dec3c14d3c6a10ab9430e491ac9c4698680b62b60c40fc865393e7",
+      "width": 1425,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA41-IA1",
+      "file": "sources-original/1563-vol2-PA41-IA1.png",
+      "bytes": 496577,
+      "sha256": "f860ab1ab8e51ecb29680b6e90a8466bb4e4883e334b664dd8db0e16a1c93b0b",
+      "width": 1468,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA42",
+      "file": "sources-original/1563-vol2-PA42.png",
+      "bytes": 476141,
+      "sha256": "b85817ebe810898b8bebe7a1a37d5cc444f40cb38727b28b497d2a71245aea13",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA42-IA1",
+      "file": "sources-original/1563-vol2-PA42-IA1.png",
+      "bytes": 480925,
+      "sha256": "d23470694fd24c086afaf4a0d763251a993382fce45b68a7ed65691148eea72b",
+      "width": 1429,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA43",
+      "file": "sources-original/1563-vol2-PA43.png",
+      "bytes": 465932,
+      "sha256": "d50769fb604c9817a99fa530d1df9db77aabb52e9d39e35ed1b32635bdd54a13",
+      "width": 1425,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA43-IA1",
+      "file": "sources-original/1563-vol2-PA43-IA1.png",
+      "bytes": 423003,
+      "sha256": "d8a0d7fc94032257f2b5174fba237e851dfaccaf4cebb64f72bb5dc619db5165",
+      "width": 1417,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA44",
+      "file": "sources-original/1563-vol2-PA44.png",
+      "bytes": 378125,
+      "sha256": "46f9dd8ceb0a4c855a43583b28a4152aba0e830aef3b0347cbb15f1ee697f2a0",
+      "width": 1435,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA44-IA1",
+      "file": "sources-original/1563-vol2-PA44-IA1.png",
+      "bytes": 478246,
+      "sha256": "30312442be3fda9abb70e020e0e463fdc3d43f7e3abac7a3056272ee3cfba861",
+      "width": 1467,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA45",
+      "file": "sources-original/1563-vol2-PA45.png",
+      "bytes": 511240,
+      "sha256": "269f062cf2bcfa95f64a2bfd8bb1161a7ee5f76370d162b5834919d8d530aaf5",
+      "width": 1476,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA45-IA1",
+      "file": "sources-original/1563-vol2-PA45-IA1.png",
+      "bytes": 496215,
+      "sha256": "82ece6a234155f00f357771d4c5fc55050bdfdd0dafaa0a39691dd4c7fcd669c",
+      "width": 1477,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA46",
+      "file": "sources-original/1563-vol2-PA46.png",
+      "bytes": 476333,
+      "sha256": "9796a9f85926b842694e0a94ef737d22f68898398d51cf83cd3a8c342f5cd791",
+      "width": 1418,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA46-IA1",
+      "file": "sources-original/1563-vol2-PA46-IA1.png",
+      "bytes": 493224,
+      "sha256": "61446c199bdb7a47d73e4f4500b1c25c25bbe393357a2d3f6cc02308d441c223",
+      "width": 1475,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA47",
+      "file": "sources-original/1563-vol2-PA47.png",
+      "bytes": 474962,
+      "sha256": "73e9d289543cfec0db99b47e0ffc549c5266b4598a32ab52e772d30d74cc57fe",
+      "width": 1474,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA47-IA1",
+      "file": "sources-original/1563-vol2-PA47-IA1.png",
+      "bytes": 482197,
+      "sha256": "c65243e6540b83255337fd49e7433f03c4d20952295e2516b358796908da505e",
+      "width": 1456,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA48",
+      "file": "sources-original/1563-vol2-PA48.png",
+      "bytes": 371155,
+      "sha256": "5a3a43b21032db8d6b3ae91d42d1722a7175dcf9d2937cbd6304f4d0fe7508d4",
+      "width": 1474,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA48-IA1",
+      "file": "sources-original/1563-vol2-PA48-IA1.png",
+      "bytes": 458850,
+      "sha256": "a30ab89e8155e37aca06884ed13e49c666461eeb4feda8db8c3d7973298c5509",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA49",
+      "file": "sources-original/1563-vol2-PA49.png",
+      "bytes": 489646,
+      "sha256": "0c43338ea8a17702a64c8d3e6c324113930bb086a380f4342409afaad5ee6385",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA49-IA1",
+      "file": "sources-original/1563-vol2-PA49-IA1.png",
+      "bytes": 492631,
+      "sha256": "eeb2bcb881ebb15d15f4fe86c074d2198e7bebae2dc92da5af0738ea515dc08e",
+      "width": 1440,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA50",
+      "file": "sources-original/1563-vol2-PA50.png",
+      "bytes": 487185,
+      "sha256": "9c4dddb82d8e3b3167cf7c20c756d65bd7d94c2974fd705951abe388c4f0fa3f",
+      "width": 1438,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA50-IA1",
+      "file": "sources-original/1563-vol2-PA50-IA1.png",
+      "bytes": 495023,
+      "sha256": "0d78d1ae7f47c5d0d1f3ee9dfebc00a357e2f72499de84c5fd3aa227db4d0a70",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA50-IA2",
+      "file": "sources-original/1563-vol2-PA50-IA2.png",
+      "bytes": 491257,
+      "sha256": "e900dec8e31526f8c588e74212f09fd15eeeb554031f8faefadceef8e377c2aa",
+      "width": 1467,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA50-IA3",
+      "file": "sources-original/1563-vol2-PA50-IA3.png",
+      "bytes": 487337,
+      "sha256": "1d6622c7e63ec5864adc26a8726975f2151cc6aad11d24be5d3bc128971f5bac",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA51",
+      "file": "sources-original/1563-vol2-PA51.png",
+      "bytes": 472482,
+      "sha256": "5496be8fc4d9be98bfbc1ba6cf593ad8ef3428ac7965b6110f84049ba53ae616",
+      "width": 1441,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA51-IA1",
+      "file": "sources-original/1563-vol2-PA51-IA1.png",
+      "bytes": 468773,
+      "sha256": "47e0671f4db4836c60ee92f2e01df9c3819d6bd23847e62e13b8467522d42912",
+      "width": 1431,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA52",
+      "file": "sources-original/1563-vol2-PA52.png",
+      "bytes": 487133,
+      "sha256": "a4b7b8b69208716371219a4220b6972c8205571f1e0fb98d6b572fe5c023034c",
+      "width": 1479,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA52-IA1",
+      "file": "sources-original/1563-vol2-PA52-IA1.png",
+      "bytes": 482513,
+      "sha256": "99f93ce8b0b217f641d8da32246185ff3e59f1b6c79e7385d1b1f697b3c4e695",
+      "width": 1435,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA53",
+      "file": "sources-original/1563-vol2-PA53.png",
+      "bytes": 480201,
+      "sha256": "a9679b89105ef277f9dea2254b3e809560ab7152720e5909a0f7a27dbbc809fe",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA53-IA1",
+      "file": "sources-original/1563-vol2-PA53-IA1.png",
+      "bytes": 473047,
+      "sha256": "364d0f2b6d555dcae6bc2a0ac24355657da9170f2c705bfb035a63e3f9a08dd2",
+      "width": 1448,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA54",
+      "file": "sources-original/1563-vol2-PA54.png",
+      "bytes": 494424,
+      "sha256": "9e0098f8f01d1a28ed0f65ab74cc68f54fbd751ca0588036b8a1e6db4a6c2a67",
+      "width": 1472,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA54-IA1",
+      "file": "sources-original/1563-vol2-PA54-IA1.png",
+      "bytes": 472787,
+      "sha256": "6903ca545523045a77a6e91020a8ce2d0561e6a5aef2d6d2a6b7f933dc5884b9",
+      "width": 1440,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA55",
+      "file": "sources-original/1563-vol2-PA55.png",
+      "bytes": 493253,
+      "sha256": "20c7b8c3bec9ddfa3fe2b4a433d60509e8f5e61c1e43554756f094e343751183",
+      "width": 1437,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA55-IA1",
+      "file": "sources-original/1563-vol2-PA55-IA1.png",
+      "bytes": 490381,
+      "sha256": "125b2467b3db844f5a8dbe26e039f0b6523d11aac3f918e14352e6981fcbdcf9",
+      "width": 1431,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA56",
+      "file": "sources-original/1563-vol2-PA56.png",
+      "bytes": 423812,
+      "sha256": "ccb43fcc403e7791a01250a03755d4f48f7338bfb0ffcdab0ce134c2c591e4dd",
+      "width": 1467,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA56-IA1",
+      "file": "sources-original/1563-vol2-PA56-IA1.png",
+      "bytes": 463495,
+      "sha256": "192bdc84fdda0b5731adbe45822d72bf45981b0d8e8c99a8a7e636438ef90c58",
+      "width": 1434,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA57",
+      "file": "sources-original/1563-vol2-PA57.png",
+      "bytes": 504410,
+      "sha256": "f6d250f2f732220bc6483164cf4af662f2afc43ae0d9145ff07ef6a10a0d49ba",
+      "width": 1489,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA57-IA1",
+      "file": "sources-original/1563-vol2-PA57-IA1.png",
+      "bytes": 478938,
+      "sha256": "400b5b5be25eed9e4f658b3482c673006c36f5d27af94d5e60fa689977ecedcf",
+      "width": 1470,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA58",
+      "file": "sources-original/1563-vol2-PA58.png",
+      "bytes": 442095,
+      "sha256": "40e445a839d458b01a1910e5028e442a6fd941d0aef20eb60bd10d4aead6a799",
+      "width": 1480,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA58-IA1",
+      "file": "sources-original/1563-vol2-PA58-IA1.png",
+      "bytes": 490386,
+      "sha256": "5e1db94619422a846a695da85fa215ec1c1b52bb555d8a88acec2c17412a0416",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA59",
+      "file": "sources-original/1563-vol2-PA59.png",
+      "bytes": 484711,
+      "sha256": "ed33efc700b4f0fb24b3da03b525f193806ec5daeedeaa4389f745237fc9129a",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA59-IA1",
+      "file": "sources-original/1563-vol2-PA59-IA1.png",
+      "bytes": 478142,
+      "sha256": "b8288042cd1145edf58d594bc12aaad3999907067a0c610595103c1ced90423e",
+      "width": 1437,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA60",
+      "file": "sources-original/1563-vol2-PA60.png",
+      "bytes": 484984,
+      "sha256": "bdbee320d487b60ba8564c70be494dab5fe9e122166419f82cee186c9b3a9dc2",
+      "width": 1468,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA60-IA1",
+      "file": "sources-original/1563-vol2-PA60-IA1.png",
+      "bytes": 485831,
+      "sha256": "f76cb711b92febd8b53b7ec6e13e10f67c04d5750fa12c560a47bdd0ad3ddf1e",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA61",
+      "file": "sources-original/1563-vol2-PA61.png",
+      "bytes": 446506,
+      "sha256": "e99466927f30b49fec652bb83b2168ee202b33de6529c8895bc214e92cdc107b",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA61-IA1",
+      "file": "sources-original/1563-vol2-PA61-IA1.png",
+      "bytes": 459302,
+      "sha256": "e64c13ce0bb565029d342123d3813382ff992afb7422e741aa44be2f8eeba44b",
+      "width": 1437,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA62",
+      "file": "sources-original/1563-vol2-PA62.png",
+      "bytes": 484572,
+      "sha256": "4c564bdd4fe06f40b2f6591a7520a83bda136b436e7270413ab73623624a2abc",
+      "width": 1467,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA62-IA1",
+      "file": "sources-original/1563-vol2-PA62-IA1.png",
+      "bytes": 462192,
+      "sha256": "c66d4f90eda6700f765d9b3b9f1b467db814dbcd02e03383ba263f36350a94c6",
+      "width": 1461,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA63",
+      "file": "sources-original/1563-vol2-PA63.png",
+      "bytes": 424263,
+      "sha256": "9d334b33142b7831fdc9170b6c621b261d811a7fdf8379c4ce1260a385710d8c",
+      "width": 1476,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA63-IA1",
+      "file": "sources-original/1563-vol2-PA63-IA1.png",
+      "bytes": 448586,
+      "sha256": "e08808148c40e0ba0141b81f1c6ed5de6b901741a09e7bd306bdfc266c1c575c",
+      "width": 1473,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA64",
+      "file": "sources-original/1563-vol2-PA64.png",
+      "bytes": 480962,
+      "sha256": "8263d037524ceb67e67592984127c97c9cced6664fd131a28ba3b09a3ca2e316",
+      "width": 1493,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA64-IA1",
+      "file": "sources-original/1563-vol2-PA64-IA1.png",
+      "bytes": 489664,
+      "sha256": "ceef0f1655c1f5045f1a13708d57a6a0aea77e5f301c62a8861ba7fc7f13fa2f",
+      "width": 1481,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA65",
+      "file": "sources-original/1563-vol2-PA65.png",
+      "bytes": 490854,
+      "sha256": "a1fcae3a0d261dd47b20fe6ebcce1a4ceef4c04483f028c7bec47ed2b908a3bf",
+      "width": 1431,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA65-IA1",
+      "file": "sources-original/1563-vol2-PA65-IA1.png",
+      "bytes": 484053,
+      "sha256": "ada6a83a55fae46c608e854767804ebbb3b2222171ee240760337be7a0c7d142",
+      "width": 1457,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA66",
+      "file": "sources-original/1563-vol2-PA66.png",
+      "bytes": 494537,
+      "sha256": "295d9e02131bb14b088f474ad4fee1fdaa50f7d44b67656095f376f456845102",
+      "width": 1484,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA66-IA1",
+      "file": "sources-original/1563-vol2-PA66-IA1.png",
+      "bytes": 409896,
+      "sha256": "92d9632c71f89d98d776cf8acdddc5f50074a259d481ac8ffbdbc11a860ef83f",
+      "width": 1468,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA67",
+      "file": "sources-original/1563-vol2-PA67.png",
+      "bytes": 417764,
+      "sha256": "da716592d5efc16024925b3c23c4750cca4d549d4329692009fb2121e4d088c8",
+      "width": 1485,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA67-IA1",
+      "file": "sources-original/1563-vol2-PA67-IA1.png",
+      "bytes": 480753,
+      "sha256": "9f1a546cd88b7ecbb15d24097ca3f50810a5bd641febdee851c0be68b13c68be",
+      "width": 1455,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA68",
+      "file": "sources-original/1563-vol2-PA68.png",
+      "bytes": 428921,
+      "sha256": "14612b75c65964edb355a0f784309800620fd562c12aab011ce80af45274535f",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA68-IA1",
+      "file": "sources-original/1563-vol2-PA68-IA1.png",
+      "bytes": 419397,
+      "sha256": "d8d4e998d0071e52a59b14bfca1e321a820b401990b1fb3cf7395e15cbb4aa6b",
+      "width": 1475,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA69",
+      "file": "sources-original/1563-vol2-PA69.png",
+      "bytes": 465566,
+      "sha256": "e201f773fec5cfe8bd142610a921c2b2382fcb46186b0cc8443504b9d719556b",
+      "width": 1490,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA69-IA1",
+      "file": "sources-original/1563-vol2-PA69-IA1.png",
+      "bytes": 467859,
+      "sha256": "42db5804bfb7d1a3cb7c39f629e4d9bc4a95f56a91d33ce3313e428d6e4fde52",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA70",
+      "file": "sources-original/1563-vol2-PA70.png",
+      "bytes": 500646,
+      "sha256": "6c61277e4bdd787e03836020c0a2124af9f6e2d93c1e1b3a24209d3082b7c04e",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA70-IA1",
+      "file": "sources-original/1563-vol2-PA70-IA1.png",
+      "bytes": 493375,
+      "sha256": "fbd518cced27154dc3228e1b8953815b562aacdc9891097889bb4c26b223ac28",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA71",
+      "file": "sources-original/1563-vol2-PA71.png",
+      "bytes": 464257,
+      "sha256": "7c13e093a801872a1547ff881b540c050bb3380c8ce2de8ca5c35c35f88d7a47",
+      "width": 1431,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA71-IA1",
+      "file": "sources-original/1563-vol2-PA71-IA1.png",
+      "bytes": 456607,
+      "sha256": "5a43b0639b6073383a9116e53d1ad66eb825b1ca579e711bc3033bf078acb04a",
+      "width": 1463,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA72",
+      "file": "sources-original/1563-vol2-PA72.png",
+      "bytes": 468540,
+      "sha256": "07c0bfc927ec89f8faf2d57daae3ffeb9de9ed646647f3711cabd8de7bf6e858",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA72-IA1",
+      "file": "sources-original/1563-vol2-PA72-IA1.png",
+      "bytes": 472236,
+      "sha256": "8e0c7462d8a5ad2266a5172bad2d3025d741c4b93d0e8874fc708cae1507a777",
+      "width": 1425,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA73",
+      "file": "sources-original/1563-vol2-PA73.png",
+      "bytes": 479428,
+      "sha256": "7a07a1a97731526e53e645c0ac2aa0a4f5f67eda6abcc7b0bd94c981b29b19af",
+      "width": 1476,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA73-IA1",
+      "file": "sources-original/1563-vol2-PA73-IA1.png",
+      "bytes": 484714,
+      "sha256": "e302d79d6b47afd08fdb3f9469b11b2c7e3e7a0f21e60cb0c58aac1d1acbdcdb",
+      "width": 1448,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA74",
+      "file": "sources-original/1563-vol2-PA74.png",
+      "bytes": 499955,
+      "sha256": "cd3a83ee67e274a28fcafe0db2611679d697dfff2c01c195595684f6b4882d95",
+      "width": 1476,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA74-IA1",
+      "file": "sources-original/1563-vol2-PA74-IA1.png",
+      "bytes": 464027,
+      "sha256": "f9d67963cd42a32ed107102bff88fad3db15d554d7db9a370693d383909cd853",
+      "width": 1455,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA75",
+      "file": "sources-original/1563-vol2-PA75.png",
+      "bytes": 489484,
+      "sha256": "259dedf5de51834d37fec2dbb6636787f77de05f4eed01b4f4fe8c1062d76d61",
+      "width": 1427,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA75-IA1",
+      "file": "sources-original/1563-vol2-PA75-IA1.png",
+      "bytes": 479244,
+      "sha256": "775ee8466f780fe6c92ccd9e854e00693f3115e76a16144c9133f07498023c6d",
+      "width": 1466,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA76",
+      "file": "sources-original/1563-vol2-PA76.png",
+      "bytes": 468092,
+      "sha256": "68502f22115db676b5b5b14798cafe3b74cb7282229ae2d689d80dbcda98641f",
+      "width": 1425,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA76-IA1",
+      "file": "sources-original/1563-vol2-PA76-IA1.png",
+      "bytes": 452856,
+      "sha256": "d0377b87d8392f21b22b263135916ed991703855669605e6b820b2f979d6de34",
+      "width": 1463,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA77",
+      "file": "sources-original/1563-vol2-PA77.png",
+      "bytes": 415932,
+      "sha256": "c26c81d7e90dd26577054fd97e516e1fca8b121d71d8c1442f9dbce93293847c",
+      "width": 1468,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA77-IA1",
+      "file": "sources-original/1563-vol2-PA77-IA1.png",
+      "bytes": 458098,
+      "sha256": "b64ca9a627bd689bc1675b23e5853880701f02ce517ad7a3fb8eb7e69dcc1482",
+      "width": 1468,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA78",
+      "file": "sources-original/1563-vol2-PA78.png",
+      "bytes": 477499,
+      "sha256": "53c552266110cad62be488ee702e7ecd73e8c1f29d451ce08a26863507e73501",
+      "width": 1474,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA78-IA1",
+      "file": "sources-original/1563-vol2-PA78-IA1.png",
+      "bytes": 448241,
+      "sha256": "8305fb9a6e277a8c2615409efe62a3a79773d9cd95c55e3747cd822e5c0f5789",
+      "width": 1435,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA79",
+      "file": "sources-original/1563-vol2-PA79.png",
+      "bytes": 493664,
+      "sha256": "6c274a86d6b834c3a51bc5f4514e5b4178cc237e15e178584511f703a2ea1e1c",
+      "width": 1460,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA79-IA1",
+      "file": "sources-original/1563-vol2-PA79-IA1.png",
+      "bytes": 472401,
+      "sha256": "030449a7264348297e4539b4c15e441cbfaa552fbef5e4e7f07110c472addd7c",
+      "width": 1452,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA80",
+      "file": "sources-original/1563-vol2-PA80.png",
+      "bytes": 407647,
+      "sha256": "bc479e810031808185cbe87c611b2c16478bd846d8d61e492b7490814c1e1241",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA80-IA1",
+      "file": "sources-original/1563-vol2-PA80-IA1.png",
+      "bytes": 384036,
+      "sha256": "02db073ad6920a21b17b182fe9af346396df747e51ce94cc34285c8532456d7d",
+      "width": 1457,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA81",
+      "file": "sources-original/1563-vol2-PA81.png",
+      "bytes": 470471,
+      "sha256": "4780e0c05cf51d6edcbf368fdbad23300870c6d0ee3fabac44192e04f37f7295",
+      "width": 1446,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA81-IA1",
+      "file": "sources-original/1563-vol2-PA81-IA1.png",
+      "bytes": 487919,
+      "sha256": "26834ba09ad7c4e155136d926941483b6ff60dff4c62b827446cf419c2e723ab",
+      "width": 1449,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA82",
+      "file": "sources-original/1563-vol2-PA82.png",
+      "bytes": 484503,
+      "sha256": "29fd6baf2abd204d06ab76f57f12aabca8d78a9d38b3a7937e86e893f9e3fe34",
+      "width": 1479,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA82-IA1",
+      "file": "sources-original/1563-vol2-PA82-IA1.png",
+      "bytes": 474762,
+      "sha256": "05380632d29f7bf7172931ffd775748ee5da83a1836ace1d526e9a1af034f578",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA83",
+      "file": "sources-original/1563-vol2-PA83.png",
+      "bytes": 462102,
+      "sha256": "9e961fcefd315b1c7c49e1bb223a443e99df6599a4e9208200186f12dbd2d684",
+      "width": 1485,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA83-IA1",
+      "file": "sources-original/1563-vol2-PA83-IA1.png",
+      "bytes": 445512,
+      "sha256": "7264f7b0a203ce3e42fb9c8f8a4e6b0cf26bb04850e641e4ec3daf83dd06bd8f",
+      "width": 1450,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA84",
+      "file": "sources-original/1563-vol2-PA84.png",
+      "bytes": 419643,
+      "sha256": "59ca45e480d0d3a032dc66893ac6f9687a9ac83d8d33f0365f6b1bcec920c82f",
+      "width": 1484,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA84-IA1",
+      "file": "sources-original/1563-vol2-PA84-IA1.png",
+      "bytes": 444146,
+      "sha256": "70db60b00342e01b64d66b6b38aa95d3d68f34d05a25d46e982b997ee33d11e0",
+      "width": 1429,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA85",
+      "file": "sources-original/1563-vol2-PA85.png",
+      "bytes": 483491,
+      "sha256": "9bf9a03e93623377f9b4eaece67c0a8984815914f1da01abed714d7c603cc645",
+      "width": 1444,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA85-IA1",
+      "file": "sources-original/1563-vol2-PA85-IA1.png",
+      "bytes": 485606,
+      "sha256": "466194c2dd65974824fc3bf00474b1c86c7d9909c201e9be4e9ec9a1f255c262",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA86",
+      "file": "sources-original/1563-vol2-PA86.png",
+      "bytes": 500997,
+      "sha256": "d87cba01a3d44af783349cd6c651c4e96dc90523e4090e384f46edf0189fc012",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA86-IA1",
+      "file": "sources-original/1563-vol2-PA86-IA1.png",
+      "bytes": 478336,
+      "sha256": "d465681edc14e02adb70241a5567ff71f33ef8a13131f116911e34cdf57ab9f1",
+      "width": 1451,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA87",
+      "file": "sources-original/1563-vol2-PA87.png",
+      "bytes": 416649,
+      "sha256": "8569de932920ae1b671687666bf9b7d35ca631baf9b0414d9020d0c0f12ebec7",
+      "width": 1477,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA87-IA1",
+      "file": "sources-original/1563-vol2-PA87-IA1.png",
+      "bytes": 450956,
+      "sha256": "422a14546d594abffe78fc9466cdbf8b2a1590c7684a85a11e61679b627bb0e0",
+      "width": 1456,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA88",
+      "file": "sources-original/1563-vol2-PA88.png",
+      "bytes": 506671,
+      "sha256": "7fbea1a624d21e8e13a8475a291c60eb42dc5df9b1a7d6dce885786ffa6bfdd4",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA88-IA1",
+      "file": "sources-original/1563-vol2-PA88-IA1.png",
+      "bytes": 477654,
+      "sha256": "efbaa9e241b572925a97e5ce2528317a032ecd7ea5d3f489c0dfd3a537d37d2c",
+      "width": 1429,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA89",
+      "file": "sources-original/1563-vol2-PA89.png",
+      "bytes": 495231,
+      "sha256": "cd97b03217750ac3844bb6aaf3e135def8edd942a516cbc840b50c9678bd91c3",
+      "width": 1489,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA89-IA1",
+      "file": "sources-original/1563-vol2-PA89-IA1.png",
+      "bytes": 481914,
+      "sha256": "23a630d9eefa27a57526d362b7001e1c291d2ebcd0ca37c5fbbe115e01d1591d",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA90",
+      "file": "sources-original/1563-vol2-PA90.png",
+      "bytes": 486986,
+      "sha256": "c2b5c772a8fc28acfc413e538520493919b650233a692d49bde66cd48674461a",
+      "width": 1443,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA90-IA1",
+      "file": "sources-original/1563-vol2-PA90-IA1.png",
+      "bytes": 489326,
+      "sha256": "76d767ea4bc5f8fe4a95d1ceea8ed00c6e803f4c1d892c32c33d442f60897a68",
+      "width": 1464,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA91",
+      "file": "sources-original/1563-vol2-PA91.png",
+      "bytes": 479432,
+      "sha256": "41bac6706536d0441540a3fb69b4c5856015d9a686ef3518f4baf16e06562caf",
+      "width": 1474,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA91-IA1",
+      "file": "sources-original/1563-vol2-PA91-IA1.png",
+      "bytes": 474552,
+      "sha256": "109d72cc35dd80a2333fa5fd34c1ec1cb31466687d2e262830de1fae4a428cdb",
+      "width": 1438,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA92",
+      "file": "sources-original/1563-vol2-PA92.png",
+      "bytes": 484723,
+      "sha256": "770535ac5e4edf134aaf77999fd250aae30b661cdb96cfd02984255cde6be0f0",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA92-IA1",
+      "file": "sources-original/1563-vol2-PA92-IA1.png",
+      "bytes": 416282,
+      "sha256": "0060e43112de8177cfeb82434675e3c346329388803940a3c47e1b0c79f27fae",
+      "width": 1477,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA93",
+      "file": "sources-original/1563-vol2-PA93.png",
+      "bytes": 416729,
+      "sha256": "28f86991bad3392260b40502370097cb251ebca9c7e146c7285aa4a58c12e51a",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA93-IA1",
+      "file": "sources-original/1563-vol2-PA93-IA1.png",
+      "bytes": 469415,
+      "sha256": "9a3438db0e2f72664e5db2ede9e83c0ed7baf897c7d889b22e4c17400f5d82d3",
+      "width": 1418,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA94",
+      "file": "sources-original/1563-vol2-PA94.png",
+      "bytes": 481775,
+      "sha256": "4fb89417777d15aa4084c9a08307a1781cb56046ead981634e7fc05d88416bce",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA94-IA1",
+      "file": "sources-original/1563-vol2-PA94-IA1.png",
+      "bytes": 470315,
+      "sha256": "9e56b254be83129526ef3eacca7cc48c88a170c6c4051d59545a4fd60049eb92",
+      "width": 1470,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA95",
+      "file": "sources-original/1563-vol2-PA95.png",
+      "bytes": 495429,
+      "sha256": "11b1e1b6dced65ea341b224bcd1e795390087b946de29ee10c7e3953661c6753",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA95-IA1",
+      "file": "sources-original/1563-vol2-PA95-IA1.png",
+      "bytes": 472008,
+      "sha256": "e4138c048cc41f7c1a57f6d55fe30e10c58a47f11688f4b60d67b9a9b7f3cbcb",
+      "width": 1464,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA96",
+      "file": "sources-original/1563-vol2-PA96.png",
+      "bytes": 488943,
+      "sha256": "4e0d87f35030a627d60ae51bb441555c4c2b10b762c0a1b3a4a2714a3a1ef507",
+      "width": 1496,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA96-IA1",
+      "file": "sources-original/1563-vol2-PA96-IA1.png",
+      "bytes": 470470,
+      "sha256": "5414152ad49196a4d666c2908986abeae042922a22f73c2990b6f6c0942f4d1e",
+      "width": 1484,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA97",
+      "file": "sources-original/1563-vol2-PA97.png",
+      "bytes": 508428,
+      "sha256": "81bf8949283b445f425c5ea0152a57d4115a3785baf3adcb47211edb2e7653a7",
+      "width": 1477,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA97-IA1",
+      "file": "sources-original/1563-vol2-PA97-IA1.png",
+      "bytes": 476095,
+      "sha256": "d0fb218c2d34150fc1f1aea4e7829ac28700823b1cc06c193c808f6d2fd31408",
+      "width": 1429,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA98",
+      "file": "sources-original/1563-vol2-PA98.png",
+      "bytes": 427867,
+      "sha256": "5267a96f6ed3b3f7d542039737cec7c2c6e3aa634dd0cb286ab75051e3956204",
+      "width": 1445,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA98-IA1",
+      "file": "sources-original/1563-vol2-PA98-IA1.png",
+      "bytes": 401553,
+      "sha256": "b2647d901108059069ad7d26c7c4606a118f88e8555771f211a27d4498a07bbb",
+      "width": 1455,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA99",
+      "file": "sources-original/1563-vol2-PA99.png",
+      "bytes": 462539,
+      "sha256": "de0ef32825310b0bc79d47d3514b1344d5f8e89d59f7fca6a86b605d1cea71cd",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA99-IA1",
+      "file": "sources-original/1563-vol2-PA99-IA1.png",
+      "bytes": 481486,
+      "sha256": "465aac087a6a9300bf5830c8fb073c8bdcd1df4cb9464ad681c6737ab5026baa",
+      "width": 1413,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA100",
+      "file": "sources-original/1563-vol2-PA100.png",
+      "bytes": 485943,
+      "sha256": "427497bb653939f8ef48a5edeb17c12617011cae1507fc91cf5ff5940c33c9ac",
+      "width": 1498,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA100-IA1",
+      "file": "sources-original/1563-vol2-PA100-IA1.png",
+      "bytes": 495524,
+      "sha256": "02e86e5e631c7a0f75791094cfb710a8f2c802277b2a07f962567fe0cfa2f3c2",
+      "width": 1470,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA101",
+      "file": "sources-original/1563-vol2-PA101.png",
+      "bytes": 474114,
+      "sha256": "778f5d23d6f8dbcd73c2e33ea5b7e78fb9adeb9f937bd083d20248ac72496b8f",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA101-IA1",
+      "file": "sources-original/1563-vol2-PA101-IA1.png",
+      "bytes": 459252,
+      "sha256": "100ac97e3436e1423e71ca88cf56a14bde340ad13b27c55687aaac5580799581",
+      "width": 1426,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA102",
+      "file": "sources-original/1563-vol2-PA102.png",
+      "bytes": 445991,
+      "sha256": "539b232e6d6ca5320a40485b98de8239e41485ed10f32fe0946e05db769e068c",
+      "width": 1451,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA102-IA1",
+      "file": "sources-original/1563-vol2-PA102-IA1.png",
+      "bytes": 428840,
+      "sha256": "85ea500efcfe7e7960eb99c84a6d2f710c44ceb6731306548fa299fea1a8872a",
+      "width": 1421,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA103",
+      "file": "sources-original/1563-vol2-PA103.png",
+      "bytes": 466926,
+      "sha256": "4740a8a76c6c1dc7f23e8c1941ca66df8b6a8b71572d76e1563ef0897cea8003",
+      "width": 1448,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA103-IA1",
+      "file": "sources-original/1563-vol2-PA103-IA1.png",
+      "bytes": 454446,
+      "sha256": "8ac310c769cfceb296a57a0f62492202d1deacd26432a3428f9b5619ca61de3c",
+      "width": 1415,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA104",
+      "file": "sources-original/1563-vol2-PA104.png",
+      "bytes": 492124,
+      "sha256": "7bc72332d38d307a3e2c23a1deeb53af1a962f0a488cfb36e5b90d84824b8ccd",
+      "width": 1445,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA104-IA1",
+      "file": "sources-original/1563-vol2-PA104-IA1.png",
+      "bytes": 480649,
+      "sha256": "e9c29796509d4804ce9abc39d9ee5ff29d0fb43664e8b33c7604ddacd0a7387b",
+      "width": 1422,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA105",
+      "file": "sources-original/1563-vol2-PA105.png",
+      "bytes": 495318,
+      "sha256": "82f8815df0bacb25f1755248e694c0a637418b86ba8e8d76897803a855c5ded4",
+      "width": 1449,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA105-IA1",
+      "file": "sources-original/1563-vol2-PA105-IA1.png",
+      "bytes": 452781,
+      "sha256": "329ab54a0fc66a68f739c8f286e2cd2e916f5e64cd932388f60049734c78ba2d",
+      "width": 1418,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA106",
+      "file": "sources-original/1563-vol2-PA106.png",
+      "bytes": 426774,
+      "sha256": "2e4229ba65c2067390ad10cc52d2be358b4d743d72ca19774ff9c5d40f917b94",
+      "width": 1450,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA106-IA1",
+      "file": "sources-original/1563-vol2-PA106-IA1.png",
+      "bytes": 479440,
+      "sha256": "c103c83d2b1866d21a8ffa2d1a5ffa14ee86347ab4bf53c2dabeecca7282ce3c",
+      "width": 1435,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA107",
+      "file": "sources-original/1563-vol2-PA107.png",
+      "bytes": 427554,
+      "sha256": "d05f0e3659c80e9d79a94862fda78722b9506f5333d3208001523798f3d501ef",
+      "width": 1463,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA107-IA1",
+      "file": "sources-original/1563-vol2-PA107-IA1.png",
+      "bytes": 474316,
+      "sha256": "45dc76cfc427fde5994d2a78b9cedee24a2893daeafc70e101e5d6030338550d",
+      "width": 1473,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA108",
+      "file": "sources-original/1563-vol2-PA108.png",
+      "bytes": 449550,
+      "sha256": "d5a44b3f2684ca5087d7858ca99778186665c086e6871e02289092f7ae3f1038",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA108-IA1",
+      "file": "sources-original/1563-vol2-PA108-IA1.png",
+      "bytes": 479618,
+      "sha256": "a6bfb6a40165e9c8223a9950568b30e43f46bb80ed8f5e10170233790c0efe84",
+      "width": 1443,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA109",
+      "file": "sources-original/1563-vol2-PA109.png",
+      "bytes": 480455,
+      "sha256": "8e9d35e90005102c94ea2b3e015717bce30834c869fa636e5555fc9bf75be2c1",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA109-IA1",
+      "file": "sources-original/1563-vol2-PA109-IA1.png",
+      "bytes": 496524,
+      "sha256": "e961c0a287e855b72510d7a6d12daad199a20a5e98757e66b7381fc4230ca004",
+      "width": 1460,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA110",
+      "file": "sources-original/1563-vol2-PA110.png",
+      "bytes": 477146,
+      "sha256": "1fbf37054b55e7076c3b555b2a69dba9d68a90dcb7563b394dda595563215b45",
+      "width": 1485,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA110-IA1",
+      "file": "sources-original/1563-vol2-PA110-IA1.png",
+      "bytes": 496408,
+      "sha256": "e1ec2918942f863267d20f43ed619d5865bd8027ae8165304e4968d4e4e4a3a3",
+      "width": 1455,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA111",
+      "file": "sources-original/1563-vol2-PA111.png",
+      "bytes": 484033,
+      "sha256": "a9366c48efcd6eaec0c27d5bdde2037416e90de61db75587d4224a6f7504d3f8",
+      "width": 1476,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA111-IA1",
+      "file": "sources-original/1563-vol2-PA111-IA1.png",
+      "bytes": 488011,
+      "sha256": "264899295f8a13ead38ff09c93443ad68fb8e03fc4d1b8da6e038e723f7e998c",
+      "width": 1459,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA112",
+      "file": "sources-original/1563-vol2-PA112.png",
+      "bytes": 448943,
+      "sha256": "6f676330f15e7352efa24ff9c66692b720924df09a5d23c6ef24fc8bf1f2efdd",
+      "width": 1490,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA112-IA1",
+      "file": "sources-original/1563-vol2-PA112-IA1.png",
+      "bytes": 366205,
+      "sha256": "ea056cd0d6f9a1f63e89e218d03547a33ed5f7c49b0923ff878028ad0fddf91c",
+      "width": 1458,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA113",
+      "file": "sources-original/1563-vol2-PA113.png",
+      "bytes": 455046,
+      "sha256": "a90c79350f99bc756c6cc0b70ca63269719394151a3ac6bcfcb205d07731d14f",
+      "width": 1493,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA113-IA1",
+      "file": "sources-original/1563-vol2-PA113-IA1.png",
+      "bytes": 468942,
+      "sha256": "a262da1c3b585f7af71809f731b7631b4b3a1aa14b1cdf1ff394d9b36f800e10",
+      "width": 1447,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA114",
+      "file": "sources-original/1563-vol2-PA114.png",
+      "bytes": 509429,
+      "sha256": "9097e881e40776311e4db4eeca1c51649eb57645b9bf917e3a501d623c3066fe",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA114-IA1",
+      "file": "sources-original/1563-vol2-PA114-IA1.png",
+      "bytes": 479638,
+      "sha256": "1775cfcdf5244633b2106ead76acd28ae1c802d644bb7fdc6622d4ceb953142c",
+      "width": 1456,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA115",
+      "file": "sources-original/1563-vol2-PA115.png",
+      "bytes": 502143,
+      "sha256": "0739f737ca33457b82df278a4fe4ef960ff1c4ec85dd20da08a30da48993ae73",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA115-IA1",
+      "file": "sources-original/1563-vol2-PA115-IA1.png",
+      "bytes": 496849,
+      "sha256": "8c3fb32fbc7fdb50bd5cac6affd5d5d4dfda4722356347d0510fc29b887726fc",
+      "width": 1464,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA116",
+      "file": "sources-original/1563-vol2-PA116.png",
+      "bytes": 493138,
+      "sha256": "0ffc6275cf08f3f8a6c25bef1e2ed079dd90184dcf7766e3613f321072ea1d0e",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA116-IA1",
+      "file": "sources-original/1563-vol2-PA116-IA1.png",
+      "bytes": 481947,
+      "sha256": "55932da08f58c7097a4f3ccd34b03dbec83823e411b9d9056317148e26c4ce8a",
+      "width": 1452,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA117",
+      "file": "sources-original/1563-vol2-PA117.png",
+      "bytes": 507847,
+      "sha256": "2f2aa3a42665bdeb35da347bb987895ed5da44b289c0e752755b10ae6cc14283",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA117-IA1",
+      "file": "sources-original/1563-vol2-PA117-IA1.png",
+      "bytes": 497181,
+      "sha256": "e7a56c3fbfc8d4d280f6179b792ead0482be7bae29a6bbb08b379d618c619dbf",
+      "width": 1451,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA118",
+      "file": "sources-original/1563-vol2-PA118.png",
+      "bytes": 498845,
+      "sha256": "ddbfd8ba123cc8b0fddc01f7a79cb9c54b507b975936fdf220244790b25c32fd",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA118-IA1",
+      "file": "sources-original/1563-vol2-PA118-IA1.png",
+      "bytes": 504036,
+      "sha256": "c4a091076691f2a55c5ce96208fcf14d0dafacaa86c3ea9ee86923ff5c03d50a",
+      "width": 1456,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA119",
+      "file": "sources-original/1563-vol2-PA119.png",
+      "bytes": 499251,
+      "sha256": "7f6109816f3c3cc9aadd35888e6e554385c2b975b351fb69dd133a60af20790e",
+      "width": 1499,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA119-IA1",
+      "file": "sources-original/1563-vol2-PA119-IA1.png",
+      "bytes": 483969,
+      "sha256": "207d2224d3fc60f7620fd26c47d724fef04c758f823e609ba8331a69eb63f82d",
+      "width": 1447,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA120",
+      "file": "sources-original/1563-vol2-PA120.png",
+      "bytes": 508402,
+      "sha256": "d1ecbdf18ad985ea9aa5ef49e5cc6de85eaa121896be97a995e3c5a7095ea2f1",
+      "width": 1480,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA120-IA1",
+      "file": "sources-original/1563-vol2-PA120-IA1.png",
+      "bytes": 512980,
+      "sha256": "8750a4f331bdb924064835c1018d3630119eccca0da91d8323b3f11cbd1d4fa6",
+      "width": 1458,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA121",
+      "file": "sources-original/1563-vol2-PA121.png",
+      "bytes": 501355,
+      "sha256": "77f1faff869ab9e5a09cbeaf0f84451f38c75ec91c761bd236502148200d6033",
+      "width": 1481,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA121-IA1",
+      "file": "sources-original/1563-vol2-PA121-IA1.png",
+      "bytes": 493954,
+      "sha256": "b31e1b30beb111580ea6440b2a0d5eabab4dd75fd838ae58d2c0c68798aac17e",
+      "width": 1451,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA122",
+      "file": "sources-original/1563-vol2-PA122.png",
+      "bytes": 497227,
+      "sha256": "0f250939b28f3de51d1381d0de60b4c916fb20983df93c030ab3eb33c55262f7",
+      "width": 1470,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA122-IA1",
+      "file": "sources-original/1563-vol2-PA122-IA1.png",
+      "bytes": 459321,
+      "sha256": "9b08ab487db73f31d19da3c55bf48b1ef6c314d93720593ca905443f7331041a",
+      "width": 1449,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA123",
+      "file": "sources-original/1563-vol2-PA123.png",
+      "bytes": 473047,
+      "sha256": "758d8e949699520e5274e0b7612278601b6e7a37a32eb1823983127d3b95d1a8",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA123-IA1",
+      "file": "sources-original/1563-vol2-PA123-IA1.png",
+      "bytes": 469471,
+      "sha256": "e56c9f0cebb922a0330e8d0624f1ec865695abb8eb617b42cb3b608b7d13a6ab",
+      "width": 1458,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA124",
+      "file": "sources-original/1563-vol2-PA124.png",
+      "bytes": 466932,
+      "sha256": "94774fedd278f10fd0b2710e14847f0fbe041bfca8eed8a5b09405b6429d4b39",
+      "width": 1475,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA124-IA1",
+      "file": "sources-original/1563-vol2-PA124-IA1.png",
+      "bytes": 478420,
+      "sha256": "5fd305f28e2438382f396b9ec650d4e6f1b5bf7c7dc2581fe6e396f4d5a99671",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA125",
+      "file": "sources-original/1563-vol2-PA125.png",
+      "bytes": 479127,
+      "sha256": "216fd381a9029197da28494d3ee3597abd94082ecb747bcc94c6759eaeada5cd",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA125-IA1",
+      "file": "sources-original/1563-vol2-PA125-IA1.png",
+      "bytes": 476698,
+      "sha256": "a028db580c6900fb8e1c8a3d9a37bdb2110a74788aaf1936380d07282c11520b",
+      "width": 1472,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA126",
+      "file": "sources-original/1563-vol2-PA126.png",
+      "bytes": 477009,
+      "sha256": "dc21d0fdc988d9a4d6ef92ac9884746c13f59f0527b7785deccf81678a3326b1",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA126-IA1",
+      "file": "sources-original/1563-vol2-PA126-IA1.png",
+      "bytes": 483809,
+      "sha256": "ac4081c4d1fb4b97f7b8c3ca20879db144560f90fa9d088fc2c01c888233fecb",
+      "width": 1472,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA127",
+      "file": "sources-original/1563-vol2-PA127.png",
+      "bytes": 485912,
+      "sha256": "82950f34d6dde771bde3b77a468a52dcc2bc247c30501b21cf7b665581c5c191",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA127-IA1",
+      "file": "sources-original/1563-vol2-PA127-IA1.png",
+      "bytes": 467688,
+      "sha256": "5bf873a2eed47beb419746fd386fa0d7c2d83d4bbe39af005cd33ddb2fe416ee",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA128",
+      "file": "sources-original/1563-vol2-PA128.png",
+      "bytes": 516069,
+      "sha256": "60c9b0b0e1a2665cd16fa5d57e1622b51bcc9b1bfcc33d9445ec41401a56aa1b",
+      "width": 1502,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA128-IA1",
+      "file": "sources-original/1563-vol2-PA128-IA1.png",
+      "bytes": 459408,
+      "sha256": "b0e5c5cfa8fd59040e38fb1a814d41617c99b087cb7c2e742d45b289576f5f64",
+      "width": 1451,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA129",
+      "file": "sources-original/1563-vol2-PA129.png",
+      "bytes": 472585,
+      "sha256": "617fcc8bda2acd1163b4e9345d4fa39d741a97599f0b0083b430065106e8ce0b",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA129-IA1",
+      "file": "sources-original/1563-vol2-PA129-IA1.png",
+      "bytes": 480777,
+      "sha256": "951780c70380e598e69326354ec7627dc9c24b1dba65bf501d19848b13641027",
+      "width": 1475,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA130",
+      "file": "sources-original/1563-vol2-PA130.png",
+      "bytes": 492950,
+      "sha256": "03c15efb037a422689088a8d1d2d1bf282dac2507631d5875a6efde2ec2a90e0",
+      "width": 1496,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA130-IA1",
+      "file": "sources-original/1563-vol2-PA130-IA1.png",
+      "bytes": 476055,
+      "sha256": "0eb7de8c482aa1ce965bf197d0fd75e988834269a67bbe1933902aec48d58f6f",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA131",
+      "file": "sources-original/1563-vol2-PA131.png",
+      "bytes": 484837,
+      "sha256": "52461f45b0e93a85f36fde5a9a7929a401105fc84f4d8b9833c4d95f8890e49c",
+      "width": 1477,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA131-IA1",
+      "file": "sources-original/1563-vol2-PA131-IA1.png",
+      "bytes": 479455,
+      "sha256": "aa4da1ea20759dfe93bda38ad401e97dce6fa033068c238611c98584ae9d0579",
+      "width": 1452,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA132",
+      "file": "sources-original/1563-vol2-PA132.png",
+      "bytes": 468297,
+      "sha256": "6c2740f823e8543253597335830c7978a5ec5eea5b52f55aa45912a8248f15ef",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA132-IA1",
+      "file": "sources-original/1563-vol2-PA132-IA1.png",
+      "bytes": 475111,
+      "sha256": "49daf8deda90969a970a76fc9548e4c07be9f356199241754bf47d95c5308090",
+      "width": 1453,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA133",
+      "file": "sources-original/1563-vol2-PA133.png",
+      "bytes": 494619,
+      "sha256": "8fd06762317edef3779426c66492769401b9cb63262fa230cd9792e62cac1d04",
+      "width": 1499,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA133-IA1",
+      "file": "sources-original/1563-vol2-PA133-IA1.png",
+      "bytes": 496753,
+      "sha256": "dfa1719b5adf6deb2eab8393bcf88730254cd29a2c37d9038618937998bba92f",
+      "width": 1476,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA134",
+      "file": "sources-original/1563-vol2-PA134.png",
+      "bytes": 491959,
+      "sha256": "1d2b697ed86ef38a49b1f54612e6c94d5935dd550af0963b07318d491e86a265",
+      "width": 1484,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA134-IA1",
+      "file": "sources-original/1563-vol2-PA134-IA1.png",
+      "bytes": 493466,
+      "sha256": "11aaa70e30d272a81f5d6c8aacb1e403010fbd4f24a064acbc7fd0c031a6726a",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA135",
+      "file": "sources-original/1563-vol2-PA135.png",
+      "bytes": 452225,
+      "sha256": "fee4db32a3cb18b082aca1bd449a5878c660f2b06267f6017b5ef2aed0cdc4ec",
+      "width": 1476,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA135-IA1",
+      "file": "sources-original/1563-vol2-PA135-IA1.png",
+      "bytes": 413692,
+      "sha256": "7750237e32736154e363983ede9d57650ff62f4e784d19c5b5c6d1db6b0db83a",
+      "width": 1480,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA136",
+      "file": "sources-original/1563-vol2-PA136.png",
+      "bytes": 385670,
+      "sha256": "e12432d356214fb32b4445bd66be9e9297e3d165adde457e320f1096684e06f2",
+      "width": 1479,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA136-IA1",
+      "file": "sources-original/1563-vol2-PA136-IA1.png",
+      "bytes": 461636,
+      "sha256": "f3fdb1b602cd82133b77660eb3f6e6001c979fe4edba309720691c52e24c8748",
+      "width": 1497,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA137",
+      "file": "sources-original/1563-vol2-PA137.png",
+      "bytes": 471636,
+      "sha256": "c105c2a6937836a9c14aaa4c1ae2ce6421b114d4e2e213dd536aafcfc95d8ca1",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA137-IA1",
+      "file": "sources-original/1563-vol2-PA137-IA1.png",
+      "bytes": 487184,
+      "sha256": "8184837e90715cca4b8b5ac1479e5c950cd1ac0dd822e7cf559aa7fe2b1aba10",
+      "width": 1487,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA138",
+      "file": "sources-original/1563-vol2-PA138.png",
+      "bytes": 503604,
+      "sha256": "a8f8a20447a49f91e290b4eff0e1d4e338b8c603951f6db9ca5c003b1761a9e2",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA138-IA1",
+      "file": "sources-original/1563-vol2-PA138-IA1.png",
+      "bytes": 469893,
+      "sha256": "c50b987a6c567ee2db4108c0b55894ddd780a31a9a2bbb0efcdd383ecca889f7",
+      "width": 1443,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA139",
+      "file": "sources-original/1563-vol2-PA139.png",
+      "bytes": 469354,
+      "sha256": "833840a439664cbb2660af020bf013235407a49cd97ef18f592b791ebf85fc3e",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA139-IA1",
+      "file": "sources-original/1563-vol2-PA139-IA1.png",
+      "bytes": 479002,
+      "sha256": "676a7c0dabd6030c5f72b084e20038fcdd881efefc5bcf137f92ef2b159a222f",
+      "width": 1464,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA140",
+      "file": "sources-original/1563-vol2-PA140.png",
+      "bytes": 486046,
+      "sha256": "967622d5f3e039ba3e701cb66169ae5bc68d9e13c00b6cac29ec8afc7ed8697f",
+      "width": 1474,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA140-IA1",
+      "file": "sources-original/1563-vol2-PA140-IA1.png",
+      "bytes": 481825,
+      "sha256": "7e2f44d7e91c0ed4ddf8a62be1b9a5cded290d4e9bb1e770e4666c611fb0268c",
+      "width": 1480,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA141",
+      "file": "sources-original/1563-vol2-PA141.png",
+      "bytes": 497565,
+      "sha256": "86aed21ec3b7fb8d40f34dad7f4c0e43799768e59e6b5ffe955c79966c294289",
+      "width": 1487,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA141-IA1",
+      "file": "sources-original/1563-vol2-PA141-IA1.png",
+      "bytes": 424099,
+      "sha256": "081b5618b48ab985e5907e003dfbfd5b69051febdea8d01f6deaaacfd41fcd44",
+      "width": 1443,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA142",
+      "file": "sources-original/1563-vol2-PA142.png",
+      "bytes": 461418,
+      "sha256": "654b30941bd0c834d0779e4be42db3700298beb6dea67fa50f29ff4138584fe8",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA142-IA1",
+      "file": "sources-original/1563-vol2-PA142-IA1.png",
+      "bytes": 490888,
+      "sha256": "da825be89ce278d6f06c335e8673f3294cb80be07934e2ffd4e9338cf8768bf9",
+      "width": 1453,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA143",
+      "file": "sources-original/1563-vol2-PA143.png",
+      "bytes": 497743,
+      "sha256": "9f13b0239d277279806a81948a80bd1a4c6d1ef96f855d831c664028acaf840a",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA143-IA1",
+      "file": "sources-original/1563-vol2-PA143-IA1.png",
+      "bytes": 487460,
+      "sha256": "2e595537d6cf47546b7569847cddc8143ffe75e5705a3c6b74c023e947e89e4b",
+      "width": 1453,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA144",
+      "file": "sources-original/1563-vol2-PA144.png",
+      "bytes": 511477,
+      "sha256": "ece403d4b8a8d7178d6093ef41df91ad811b0b1d1227ef45054c30e47fcc7fbc",
+      "width": 1490,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA144-IA1",
+      "file": "sources-original/1563-vol2-PA144-IA1.png",
+      "bytes": 480205,
+      "sha256": "ed7dedd370a068b6e8c0eacf3c760fe241ae4d38ce73726f417b1829acbb066a",
+      "width": 1460,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA145",
+      "file": "sources-original/1563-vol2-PA145.png",
+      "bytes": 475971,
+      "sha256": "c534bff7c1c43016023a065be9a40f2e0f62f14f1c3586b6a957d5636468f59d",
+      "width": 1488,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA145-IA1",
+      "file": "sources-original/1563-vol2-PA145-IA1.png",
+      "bytes": 409688,
+      "sha256": "f5d487b800b035e8463ec0d2cd428c988695e8ad5157749cdd95904a82ab6e9d",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA146",
+      "file": "sources-original/1563-vol2-PA146.png",
+      "bytes": 392468,
+      "sha256": "cb5cd7fc5f04b993f3bbbf09b65dc97f1e55c89dae0dcdbad449d02923bdfe02",
+      "width": 1502,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA146-IA1",
+      "file": "sources-original/1563-vol2-PA146-IA1.png",
+      "bytes": 417571,
+      "sha256": "16d9501281a2723a4a3cda01b931ba14fdf8bfb8d99ce7163dd6cd7b80bf5124",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA147",
+      "file": "sources-original/1563-vol2-PA147.png",
+      "bytes": 492371,
+      "sha256": "3dab9fb59445744af7f5f4e1fc4b1f7d24224150785a55542d45a0826e71c45a",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA147-IA1",
+      "file": "sources-original/1563-vol2-PA147-IA1.png",
+      "bytes": 470891,
+      "sha256": "1f06d2bdbefbdc48b2930257c4bcecbaf444fb714a6d2897507c8889507e2950",
+      "width": 1485,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA148",
+      "file": "sources-original/1563-vol2-PA148.png",
+      "bytes": 516239,
+      "sha256": "6e438ef59d8cd74b3dd229180d6c3eb4600bee5a486869fd9be69940ebf5c432",
+      "width": 1497,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA148-IA1",
+      "file": "sources-original/1563-vol2-PA148-IA1.png",
+      "bytes": 497472,
+      "sha256": "e066f6e0eb32f5ca2d24cb4c330be4ac08f9ab7443de612904080592ee3c019c",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA149",
+      "file": "sources-original/1563-vol2-PA149.png",
+      "bytes": 497296,
+      "sha256": "9dba13757ee77198a47bdbb3afd86e9c6faa346cbf479a6d629924bea03a5651",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA149-IA1",
+      "file": "sources-original/1563-vol2-PA149-IA1.png",
+      "bytes": 494597,
+      "sha256": "c570f1fb6d2f91e5d07e7904922d60fcf8d6f247be53a665a6b68f2d1ab0070e",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA150",
+      "file": "sources-original/1563-vol2-PA150.png",
+      "bytes": 491321,
+      "sha256": "1df813907576fe7e012d7c85ad55d7aebc6d25c89d7b33fc7610b6bf659ce4ea",
+      "width": 1499,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA150-IA1",
+      "file": "sources-original/1563-vol2-PA150-IA1.png",
+      "bytes": 470779,
+      "sha256": "1ad1aa61c07dff1aa5abb04ecb1edc0d81a40d718ab91b3368d412973fe0ef90",
+      "width": 1445,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA151",
+      "file": "sources-original/1563-vol2-PA151.png",
+      "bytes": 435304,
+      "sha256": "b29e5997e8d95c7227d5935a539398b5a4ddc3e9bff410c795f72be23dc09381",
+      "width": 1495,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA151-IA1",
+      "file": "sources-original/1563-vol2-PA151-IA1.png",
+      "bytes": 494255,
+      "sha256": "6aba908f3ad0c01513566aaf9ec50407670f75616505c1a0b881f39f74df8698",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA152",
+      "file": "sources-original/1563-vol2-PA152.png",
+      "bytes": 500013,
+      "sha256": "34620a5ea517f9a29bc8580203b8c4700e9b4bb3d190e9c459dc392541610177",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA152-IA1",
+      "file": "sources-original/1563-vol2-PA152-IA1.png",
+      "bytes": 505183,
+      "sha256": "422c6ba28880e4665a13d9bec30fe2a1e7e84d317365e1eb315233ab85d116ce",
+      "width": 1495,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA153",
+      "file": "sources-original/1563-vol2-PA153.png",
+      "bytes": 508952,
+      "sha256": "dbdacbde374d61914e9d3a3616d46baea71c5f1c226382a434b5f3f7948ac87d",
+      "width": 1480,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA153-IA1",
+      "file": "sources-original/1563-vol2-PA153-IA1.png",
+      "bytes": 495982,
+      "sha256": "d8e9e3996289ed35e1dc946bdf03a5a44c9ae703038a7391cee5ad255ba85a63",
+      "width": 1504,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA154",
+      "file": "sources-original/1563-vol2-PA154.png",
+      "bytes": 494562,
+      "sha256": "9480d963fa4e60e3b1039e7628167744ed5d5d022d4a0965587f0b649ac7e248",
+      "width": 1493,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA154-IA1",
+      "file": "sources-original/1563-vol2-PA154-IA1.png",
+      "bytes": 474156,
+      "sha256": "a7ce7727bc49e340326306a148677af527a6b1af0771d1f6faec5b303beb1b06",
+      "width": 1430,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA155",
+      "file": "sources-original/1563-vol2-PA155.png",
+      "bytes": 503793,
+      "sha256": "383317e1b6e31388ad29ebd417090fda745a3cf1e919783e5755606903e7194b",
+      "width": 1489,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA155-IA1",
+      "file": "sources-original/1563-vol2-PA155-IA1.png",
+      "bytes": 489467,
+      "sha256": "b293f17dfd86301ab18bd02cf6b1ad0b560c017b948c1722f788d45e7e3d029b",
+      "width": 1499,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA156",
+      "file": "sources-original/1563-vol2-PA156.png",
+      "bytes": 493584,
+      "sha256": "a54698b072e8882596267ef2ca5d082ab6919881bc2a56a780a7bc7f5cbfde29",
+      "width": 1504,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA156-IA1",
+      "file": "sources-original/1563-vol2-PA156-IA1.png",
+      "bytes": 467468,
+      "sha256": "1d11dfdbba03f5c0b24a187ef792e898e4700eb0638f8c5bccb1d5b5885bf30a",
+      "width": 1449,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA157",
+      "file": "sources-original/1563-vol2-PA157.png",
+      "bytes": 503203,
+      "sha256": "787229c2942cb0d2ab5ff3688f9559d0148385d159fb5b1ac174c06a70931a70",
+      "width": 1486,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA157-IA1",
+      "file": "sources-original/1563-vol2-PA157-IA1.png",
+      "bytes": 475257,
+      "sha256": "26a8ea47fa9a2ab80be55784a97c3c77cf4a195c851cb948728685ef9a51c4c3",
+      "width": 1453,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA158",
+      "file": "sources-original/1563-vol2-PA158.png",
+      "bytes": 504718,
+      "sha256": "366d29f4be4ccd9401e40673d146c1d2b03b7874b5dfff08c9179454dbb7b14c",
+      "width": 1497,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA158-IA1",
+      "file": "sources-original/1563-vol2-PA158-IA1.png",
+      "bytes": 484743,
+      "sha256": "04682d4d0fe2b92be229580be43fc20cd8b860a69ca3365af0a03b26bad1b316",
+      "width": 1451,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA159",
+      "file": "sources-original/1563-vol2-PA159.png",
+      "bytes": 527357,
+      "sha256": "de63bab8c443a4d3543427ceb5fb900d4c02b876176faa295a098cbfcf399297",
+      "width": 1520,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA159-IA1",
+      "file": "sources-original/1563-vol2-PA159-IA1.png",
+      "bytes": 488136,
+      "sha256": "b920b17cc51732dc45e15b0d5a68bdb49dabacf02b9893ce7499f8b38702ca8f",
+      "width": 1449,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA160",
+      "file": "sources-original/1563-vol2-PA160.png",
+      "bytes": 454173,
+      "sha256": "37e6129736020ce92189fd2d46c033c508f099879137c5191aacdf972798c13e",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA160-IA1",
+      "file": "sources-original/1563-vol2-PA160-IA1.png",
+      "bytes": 503097,
+      "sha256": "c88508f29b675a742a3b006ffbf4f8e97111e7aa15e2111f1cfe9a923837550b",
+      "width": 1447,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA161",
+      "file": "sources-original/1563-vol2-PA161.png",
+      "bytes": 489046,
+      "sha256": "59e7c0479dcc6decd410b3297b81dbdb97a9a1f2bc9beb909759791764095b61",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA161-IA1",
+      "file": "sources-original/1563-vol2-PA161-IA1.png",
+      "bytes": 480778,
+      "sha256": "dc93deba7adc824d4ef71c6e4995bc9bd61e4d61820b6fbea3e0ee77aaa9f0cf",
+      "width": 1445,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA162",
+      "file": "sources-original/1563-vol2-PA162.png",
+      "bytes": 493674,
+      "sha256": "a5618850a16437062451300942c95bed967ffc172eafce08feaeb4c3ab044937",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA162-IA1",
+      "file": "sources-original/1563-vol2-PA162-IA1.png",
+      "bytes": 479585,
+      "sha256": "d945dca3204173e640707643f21d7418e947fe69265513b38ffaac20c235bbee",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA163",
+      "file": "sources-original/1563-vol2-PA163.png",
+      "bytes": 503467,
+      "sha256": "188bd10d0577966f35f3013aebb6a918e404b056ca9f5a319b495c34133ad3af",
+      "width": 1512,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA163-IA1",
+      "file": "sources-original/1563-vol2-PA163-IA1.png",
+      "bytes": 492954,
+      "sha256": "bd05ff16bd444c7d4cf5ff182568ec7549152b50b90a36294215b00b1dbec5d8",
+      "width": 1490,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA164",
+      "file": "sources-original/1563-vol2-PA164.png",
+      "bytes": 501483,
+      "sha256": "821ef95c91fa2c616d913efbc3096869913884958ce51bf7a40a4706bc961a7f",
+      "width": 1502,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA164-IA1",
+      "file": "sources-original/1563-vol2-PA164-IA1.png",
+      "bytes": 464899,
+      "sha256": "cb2bc199aa9bca62d560091d91544371a8a45b4f7f3e7e81f7b1c93d5ce473ba",
+      "width": 1489,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA165",
+      "file": "sources-original/1563-vol2-PA165.png",
+      "bytes": 473335,
+      "sha256": "238af91ff3e65c4531613a514dd7313cb935d9b6c1ff391d6403c521700d87a8",
+      "width": 1522,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA165-IA1",
+      "file": "sources-original/1563-vol2-PA165-IA1.png",
+      "bytes": 491598,
+      "sha256": "57601451d4090428e68af24d9cd4b53daa5b0652f7edb89314dc3d807c2c1afc",
+      "width": 1504,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA166",
+      "file": "sources-original/1563-vol2-PA166.png",
+      "bytes": 489738,
+      "sha256": "9e5dbcf73d1cfa598c12f5de5a2388013c12edf983c8af52547afebac17dcae5",
+      "width": 1521,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA166-IA1",
+      "file": "sources-original/1563-vol2-PA166-IA1.png",
+      "bytes": 476810,
+      "sha256": "fc2b539b2e5e82ee5f9e5d7e6ad42275b532383dd62da9b8f6ad6f8e4ae0f5b3",
+      "width": 1516,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA167",
+      "file": "sources-original/1563-vol2-PA167.png",
+      "bytes": 375721,
+      "sha256": "de5ecdebeb3a52c21f5bee910cbbe6c58b141493155776e17ae0d77f0adc4626",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA167-IA1",
+      "file": "sources-original/1563-vol2-PA167-IA1.png",
+      "bytes": 450769,
+      "sha256": "3c1fd62842a4350f17b9b87a7c06e748989a280e95c65eede92927954307b4cb",
+      "width": 1506,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA168",
+      "file": "sources-original/1563-vol2-PA168.png",
+      "bytes": 490903,
+      "sha256": "d59b2b5f7ea144231c8ba5b48a12fc7eeb0eff8c888992ea06966b9c99fa7f0a",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA168-IA1",
+      "file": "sources-original/1563-vol2-PA168-IA1.png",
+      "bytes": 473806,
+      "sha256": "6a121f3425a244b9b945724f389a6cd6eb05ccc6a90e2436059018140040150a",
+      "width": 1433,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA169",
+      "file": "sources-original/1563-vol2-PA169.png",
+      "bytes": 486674,
+      "sha256": "e3cfaa6e7fc1587f4da30eb7b9bee9827041a465460124023c15c6cc4eac7531",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA169-IA1",
+      "file": "sources-original/1563-vol2-PA169-IA1.png",
+      "bytes": 483458,
+      "sha256": "a7d64a7c0ea00ba9d77bb959c1418e3c26c1d9ad1367ef021f4a0ace93c80d01",
+      "width": 1443,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA170",
+      "file": "sources-original/1563-vol2-PA170.png",
+      "bytes": 513572,
+      "sha256": "5429c91d97dafb98039227b3d0501c2f106f4d8af48ef95b32e68277664d9122",
+      "width": 1528,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA170-IA1",
+      "file": "sources-original/1563-vol2-PA170-IA1.png",
+      "bytes": 475620,
+      "sha256": "d1e26b20d420b088cd7b93e51f6453c8106ea9268424017431a555994d414a51",
+      "width": 1502,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA171",
+      "file": "sources-original/1563-vol2-PA171.png",
+      "bytes": 521239,
+      "sha256": "747b106a87591893308bfa802bb323ad4c577d2f40a847d2e45484fdf787533e",
+      "width": 1549,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA171-IA1",
+      "file": "sources-original/1563-vol2-PA171-IA1.png",
+      "bytes": 471543,
+      "sha256": "9da213aaff241e4f2a1e7959d74bd00a787a7edb08c420e3e2dd3339a2bed8f9",
+      "width": 1442,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA172",
+      "file": "sources-original/1563-vol2-PA172.png",
+      "bytes": 499162,
+      "sha256": "17f6ec2182273d6318fe0e2b8ca51079e30da3b16f3b5eaab45e2c61f429db3a",
+      "width": 1504,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA172-IA1",
+      "file": "sources-original/1563-vol2-PA172-IA1.png",
+      "bytes": 480737,
+      "sha256": "7f99954e9808eba319a4669f7ae2e2c90a4a6880abed00680167839d0fcb808c",
+      "width": 1452,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA173",
+      "file": "sources-original/1563-vol2-PA173.png",
+      "bytes": 478872,
+      "sha256": "178da6cdd65d64380a878ee5a48e7beb30643576fc50b8ddf3c0f525b23751a8",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA173-IA1",
+      "file": "sources-original/1563-vol2-PA173-IA1.png",
+      "bytes": 498518,
+      "sha256": "5b1b6ae1c050b30aa3170c56b8aef61527bfe5e6d2e204f12551571f0d0e5ce3",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA174",
+      "file": "sources-original/1563-vol2-PA174.png",
+      "bytes": 499145,
+      "sha256": "dd02dd85ceedf947a6b701fd148faca38aa5c3b11c5c3b1a496033bec8f7bc6e",
+      "width": 1550,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA174-IA1",
+      "file": "sources-original/1563-vol2-PA174-IA1.png",
+      "bytes": 439349,
+      "sha256": "6863de91c64477a7b03af4518380036dae09b9b4f95a4a9cf4fabdae1f5a0a1c",
+      "width": 1481,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA175",
+      "file": "sources-original/1563-vol2-PA175.png",
+      "bytes": 438453,
+      "sha256": "77542c9310d4f19bbe8db29f46d2cf3daadfb78869982aa4611882c159ccba9b",
+      "width": 1515,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA175-IA1",
+      "file": "sources-original/1563-vol2-PA175-IA1.png",
+      "bytes": 477259,
+      "sha256": "14984138834139e88daf8d0bfd5bb50f1000f4ea922a1d7e5553e20b33d19948",
+      "width": 1491,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA176",
+      "file": "sources-original/1563-vol2-PA176.png",
+      "bytes": 487404,
+      "sha256": "e7bfd3835a598568b0dc3aad872dd4c12955583a8169361cf18ee5e47002237a",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA176-IA1",
+      "file": "sources-original/1563-vol2-PA176-IA1.png",
+      "bytes": 475121,
+      "sha256": "bb4bfe5ad3e9d58160192a7df6111209989d3717d3c0290720ece5195520e5fe",
+      "width": 1472,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA177",
+      "file": "sources-original/1563-vol2-PA177.png",
+      "bytes": 487287,
+      "sha256": "7b63b64dd3f65546993a39fe3138403f8e289f0749098e438887a1f67f23a159",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA177-IA1",
+      "file": "sources-original/1563-vol2-PA177-IA1.png",
+      "bytes": 460602,
+      "sha256": "f17d794bdf1ddec990115aecb100b89a4f7fed2d98eca867611b97ef5f944cc1",
+      "width": 1497,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA178",
+      "file": "sources-original/1563-vol2-PA178.png",
+      "bytes": 461739,
+      "sha256": "5e3a0900c565e4957393dbd04be9a0b3bd20e36f767535daf0929c62a7466f63",
+      "width": 1496,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA178-IA1",
+      "file": "sources-original/1563-vol2-PA178-IA1.png",
+      "bytes": 485166,
+      "sha256": "dc0eba4a517e2b219eaac263a5fd2e79c37a22e35ea94d2ff28ba8c7591809e9",
+      "width": 1503,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA179",
+      "file": "sources-original/1563-vol2-PA179.png",
+      "bytes": 485678,
+      "sha256": "1924ef1a3a02761d8c96297356d49dbd72f157226e024002a589bfcd37c29ebb",
+      "width": 1548,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA179-IA1",
+      "file": "sources-original/1563-vol2-PA179-IA1.png",
+      "bytes": 485443,
+      "sha256": "fee1926dc30f9cff7e7d67386d4aa4a69ea5c16ca601945a78ce8b1297809924",
+      "width": 1498,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA180",
+      "file": "sources-original/1563-vol2-PA180.png",
+      "bytes": 499429,
+      "sha256": "d1183fc3a8494625c624fefca4c8c783244ae874cc23f1d953a7413d511f2f95",
+      "width": 1552,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA180-IA1",
+      "file": "sources-original/1563-vol2-PA180-IA1.png",
+      "bytes": 486475,
+      "sha256": "f29a8aa94b907b04645663925efb7bc520454b18e0c894ac6994954fb333dfc9",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA181",
+      "file": "sources-original/1563-vol2-PA181.png",
+      "bytes": 495113,
+      "sha256": "39f6fa6b4f02b133770c6a88440ae87e845b91381bb87fe416c52fa8ae0380f4",
+      "width": 1502,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA181-IA1",
+      "file": "sources-original/1563-vol2-PA181-IA1.png",
+      "bytes": 490301,
+      "sha256": "a69aad11fe123be0f0f2d4cc781f278dcf00781400e2e9c51960144984850d1a",
+      "width": 1509,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA182",
+      "file": "sources-original/1563-vol2-PA182.png",
+      "bytes": 501016,
+      "sha256": "51423a2a1e971c514427394ab2fd2db709079da27dcc2c0fac831e8dbfdb0cf3",
+      "width": 1515,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA182-IA1",
+      "file": "sources-original/1563-vol2-PA182-IA1.png",
+      "bytes": 496795,
+      "sha256": "7b9b7d3334b0e14ecd72aea2b5859fac14f81732c222d8e0fae84b91843d48f8",
+      "width": 1514,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA182-IA2",
+      "file": "sources-original/1563-vol2-PA182-IA2.png",
+      "bytes": 504465,
+      "sha256": "df6513571175923e1d87006bf52610cdc586672168b4b80483c517b3705f1825",
+      "width": 1530,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA182-IA3",
+      "file": "sources-original/1563-vol2-PA182-IA3.png",
+      "bytes": 508398,
+      "sha256": "b34c3a7806752d4d8f4f27e830a23aca27991c980f18025acbebfaeaeb94b12c",
+      "width": 1514,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA183",
+      "file": "sources-original/1563-vol2-PA183.png",
+      "bytes": 514778,
+      "sha256": "99169bdab10339b0cb67d603d95c2dd6d136d488846c0ddbe7124ec402e6a0cf",
+      "width": 1542,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA183-IA1",
+      "file": "sources-original/1563-vol2-PA183-IA1.png",
+      "bytes": 481100,
+      "sha256": "03244caa87f247f43f4510fb848534e21dcffddabd2774dc93b0b22accfba847",
+      "width": 1530,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA184",
+      "file": "sources-original/1563-vol2-PA184.png",
+      "bytes": 487294,
+      "sha256": "60639e434d189e9d1ef39600eb11b097997989997fbfdb26ebb571996ddec446",
+      "width": 1528,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA184-IA1",
+      "file": "sources-original/1563-vol2-PA184-IA1.png",
+      "bytes": 504017,
+      "sha256": "447286c55eede5c5a59cb3031c402618bea394ecffb098ee54c77a47a5430277",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA185",
+      "file": "sources-original/1563-vol2-PA185.png",
+      "bytes": 520040,
+      "sha256": "3f877e5a4012f2ffcb5683eecaa61c298a078d571d3e92ed246393ea1f5b3a54",
+      "width": 1529,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA185-IA1",
+      "file": "sources-original/1563-vol2-PA185-IA1.png",
+      "bytes": 499187,
+      "sha256": "55d5f4dd66b2d633006229cdec8d163d83ca3893d12ca5f13c2dd3bbf5e65743",
+      "width": 1512,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA186",
+      "file": "sources-original/1563-vol2-PA186.png",
+      "bytes": 485336,
+      "sha256": "cb58e17dde3f368ea346e342de14a182da7805d197fe627d9cd1c09d726de3d1",
+      "width": 1555,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA186-IA1",
+      "file": "sources-original/1563-vol2-PA186-IA1.png",
+      "bytes": 501493,
+      "sha256": "14ccab6a26cdcc6737b4aeea9e93f7035338f578837cb085dd8b14afeaa1005d",
+      "width": 1509,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA187",
+      "file": "sources-original/1563-vol2-PA187.png",
+      "bytes": 391486,
+      "sha256": "94a507aaae204513fb59aa3ec477c9e59b304e666232af76f9329b1c25f903d2",
+      "width": 1533,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA187-IA1",
+      "file": "sources-original/1563-vol2-PA187-IA1.png",
+      "bytes": 463443,
+      "sha256": "a98e32af3a6b3d7b2519703061928bceae0e4fd22243a138ad480c12b968d5be",
+      "width": 1505,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA188",
+      "file": "sources-original/1563-vol2-PA188.png",
+      "bytes": 481160,
+      "sha256": "378c90b3478d1d6f1c5483323eca38d804baa710caeb7ba8cc00a416bb3277bc",
+      "width": 1538,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA188-IA1",
+      "file": "sources-original/1563-vol2-PA188-IA1.png",
+      "bytes": 487353,
+      "sha256": "b0237086aeb24a7be18dda99e6b1a4df2f639029683a208582e1d527e38f559f",
+      "width": 1526,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA189",
+      "file": "sources-original/1563-vol2-PA189.png",
+      "bytes": 457359,
+      "sha256": "cd068871681af0564d13fc152a4fc9389e42c34c8ea6f12ae5a62dc958b0f52f",
+      "width": 1555,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA189-IA1",
+      "file": "sources-original/1563-vol2-PA189-IA1.png",
+      "bytes": 476509,
+      "sha256": "fa476faffc8cdfd18e3a6db6b3fc9b0e80c02a56d62846dec3a2d05e42b9af9f",
+      "width": 1509,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA190",
+      "file": "sources-original/1563-vol2-PA190.png",
+      "bytes": 485466,
+      "sha256": "a246995b1fabf649ac560de910ef40ea8d8b0f137385bc48bd0bc420d9fd1736",
+      "width": 1535,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA190-IA1",
+      "file": "sources-original/1563-vol2-PA190-IA1.png",
+      "bytes": 500620,
+      "sha256": "18702fbef3e7c6713760ee6e6dea6d99c5622d4f7ebf72a11dd8c58fc45c32d9",
+      "width": 1506,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA191",
+      "file": "sources-original/1563-vol2-PA191.png",
+      "bytes": 487110,
+      "sha256": "dfd770f0f22e99662cb45f0d96a56e9b1b90dbbf688198a28bc565eadc77078e",
+      "width": 1537,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA191-IA1",
+      "file": "sources-original/1563-vol2-PA191-IA1.png",
+      "bytes": 498564,
+      "sha256": "13b53aec027c14a0766c6c90484eb448387fad089687254ae10a39e996991905",
+      "width": 1511,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA192",
+      "file": "sources-original/1563-vol2-PA192.png",
+      "bytes": 480458,
+      "sha256": "a09c2f70133bc07e30ad0a078e11e6333c2d62a0a64c1de9d959bb6b8da1c72d",
+      "width": 1547,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA192-IA1",
+      "file": "sources-original/1563-vol2-PA192-IA1.png",
+      "bytes": 468833,
+      "sha256": "ad26cd1e57067e75c1568076923f9d2560baad22d402c11324d8b929bd6e6d20",
+      "width": 1516,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA193",
+      "file": "sources-original/1563-vol2-PA193.png",
+      "bytes": 500429,
+      "sha256": "dde5c7b4eefbdbfa06d674273aeb6a52c5c6c2a4624a2a21a4d85b34f0770d74",
+      "width": 1585,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA193-IA1",
+      "file": "sources-original/1563-vol2-PA193-IA1.png",
+      "bytes": 470927,
+      "sha256": "430582c6ad64d0c04f238bc58cdb6276fe4e5969ec91cf1616ba8dc12d142735",
+      "width": 1526,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA194",
+      "file": "sources-original/1563-vol2-PA194.png",
+      "bytes": 506054,
+      "sha256": "f3f80da88c3639e6fcfe2ac5910232f6cea1548fcabd2933ccec644ca71f6174",
+      "width": 1536,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA194-IA1",
+      "file": "sources-original/1563-vol2-PA194-IA1.png",
+      "bytes": 452770,
+      "sha256": "5424fe144cf5440eb2749fcaa722cc83202fc6105db63c55890b9a8dedc32abb",
+      "width": 1543,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA195",
+      "file": "sources-original/1563-vol2-PA195.png",
+      "bytes": 482347,
+      "sha256": "dcaa9c2eaeb612928df67f706fbeeb6c7ac11783c4a7ff3ddd1ee80ff8f20d45",
+      "width": 1554,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA195-IA1",
+      "file": "sources-original/1563-vol2-PA195-IA1.png",
+      "bytes": 423884,
+      "sha256": "80702a33e799ee6ebce8e5730415349cc98a38d1156f303e73821fc458865795",
+      "width": 1514,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA196",
+      "file": "sources-original/1563-vol2-PA196.png",
+      "bytes": 463022,
+      "sha256": "2e9d3c25da68b371b2707f08ceaad2e8c2a2911b69d017ee33c31e825522792a",
+      "width": 1569,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA196-IA1",
+      "file": "sources-original/1563-vol2-PA196-IA1.png",
+      "bytes": 476677,
+      "sha256": "884126363f56b798be1e7af824e787f08b76f4d276449f3f33922d9d10e13a38",
+      "width": 1524,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA197",
+      "file": "sources-original/1563-vol2-PA197.png",
+      "bytes": 500669,
+      "sha256": "e5c2a75984bb542b2088c401a0191bb8796a6d1d0d994d864b4bf56e6aad0f14",
+      "width": 1558,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA197-IA1",
+      "file": "sources-original/1563-vol2-PA197-IA1.png",
+      "bytes": 500283,
+      "sha256": "a628e0abd35a8b479ca89f3c16a4c0e7e8d5e855884c223e7db6e9804eb99e30",
+      "width": 1531,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA198",
+      "file": "sources-original/1563-vol2-PA198.png",
+      "bytes": 491634,
+      "sha256": "3c34f0723625c90522bc9ae727ea637af1ecba0a6c3c7061290678f1d662f757",
+      "width": 1554,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA198-IA1",
+      "file": "sources-original/1563-vol2-PA198-IA1.png",
+      "bytes": 472420,
+      "sha256": "7515a602913cffbd8a93e8d2f944b071bd22a0c16abd87156d0b73e9d417873e",
+      "width": 1489,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA199",
+      "file": "sources-original/1563-vol2-PA199.png",
+      "bytes": 492512,
+      "sha256": "ec550db92db39c1be6f3016ade3c833d25b891f655312f1867cdbeb64eaf2f20",
+      "width": 1538,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA199-IA1",
+      "file": "sources-original/1563-vol2-PA199-IA1.png",
+      "bytes": 392206,
+      "sha256": "b881070999d42bfc485584c0b3087e567cc14775a949ab2d5ee4354a3f099de6",
+      "width": 1490,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA200",
+      "file": "sources-original/1563-vol2-PA200.png",
+      "bytes": 444940,
+      "sha256": "62f7e762c4193ea7274b70a95688c8a55424d9ffe55cebad619fe6d7bfc391c5",
+      "width": 1535,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA200-IA1",
+      "file": "sources-original/1563-vol2-PA200-IA1.png",
+      "bytes": 495524,
+      "sha256": "7cf41f90102c026bbaaf099a1a46bb8f98c736a07262531ac8e623d005570b83",
+      "width": 1500,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA201",
+      "file": "sources-original/1563-vol2-PA201.png",
+      "bytes": 467534,
+      "sha256": "3976758dbaa482afc2cace49deedd03ce1645ad983c48cf400ffe81219ab27ea",
+      "width": 1541,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA201-IA1",
+      "file": "sources-original/1563-vol2-PA201-IA1.png",
+      "bytes": 499341,
+      "sha256": "11805f752dc12ebc451c4df7b0b2dc129ea29fe931bc332f354dad9dbd9eba43",
+      "width": 1490,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA202",
+      "file": "sources-original/1563-vol2-PA202.png",
+      "bytes": 504230,
+      "sha256": "949967d34cec43a4f3ad38c9ff9e360f012c8b7c6d75e0b4cbe34d05eb6a3b40",
+      "width": 1577,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA202-IA1",
+      "file": "sources-original/1563-vol2-PA202-IA1.png",
+      "bytes": 491850,
+      "sha256": "6a69daa78bdd0d3ce5c8a14884407b60bc85b18cad658909008cdee7f806b032",
+      "width": 1506,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA203",
+      "file": "sources-original/1563-vol2-PA203.png",
+      "bytes": 484656,
+      "sha256": "7fd81c4e6d6442c320a0e6b0440e64c1be1bdb459dd4a40eb62ca6dd192bf5c4",
+      "width": 1541,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA203-IA1",
+      "file": "sources-original/1563-vol2-PA203-IA1.png",
+      "bytes": 489070,
+      "sha256": "99a7fa34b1990ef853f21b18ab27612ee26de12c95818db64ad06c53033b4d42",
+      "width": 1504,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA204",
+      "file": "sources-original/1563-vol2-PA204.png",
+      "bytes": 504614,
+      "sha256": "5748f7d3e0f1c849c22d876332f97cfc6e7c193ca257ace3c8684ca3bd06eab1",
+      "width": 1576,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA204-IA1",
+      "file": "sources-original/1563-vol2-PA204-IA1.png",
+      "bytes": 496551,
+      "sha256": "0eed15e2fae2135fa1bb3a735d86697ca9a8e29877177e8a574038150cf1a8a9",
+      "width": 1495,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA205",
+      "file": "sources-original/1563-vol2-PA205.png",
+      "bytes": 513160,
+      "sha256": "ccd4c9fe0ae23aab484c5158d6f75381e92df27f99083a3165d26e8f247d599b",
+      "width": 1577,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA205-IA1",
+      "file": "sources-original/1563-vol2-PA205-IA1.png",
+      "bytes": 487813,
+      "sha256": "6224eb1a831ecc232d8eb82043922f768cd84641b906248bfcd3bcbce1360097",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA206",
+      "file": "sources-original/1563-vol2-PA206.png",
+      "bytes": 493925,
+      "sha256": "085d9a3b1fdd82630fee7c66c9614ae67c82d87d15844215ac40c9c83f7c0399",
+      "width": 1531,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA206-IA1",
+      "file": "sources-original/1563-vol2-PA206-IA1.png",
+      "bytes": 472194,
+      "sha256": "90330ba80a7b3663c178368451744ca06a1c408ec5fec8eff328a7ea0e45ed8a",
+      "width": 1494,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA207",
+      "file": "sources-original/1563-vol2-PA207.png",
+      "bytes": 508759,
+      "sha256": "db65f9900e7328a88b57c75fe0d042fcb3a6e4c9df2769f1d143b0f83497bb54",
+      "width": 1579,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA207-IA1",
+      "file": "sources-original/1563-vol2-PA207-IA1.png",
+      "bytes": 433850,
+      "sha256": "21739627f236e73dc731b76e27cacaa7a2c29df1ddefac2e32a1dc7f4dad54c3",
+      "width": 1511,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA208",
+      "file": "sources-original/1563-vol2-PA208.png",
+      "bytes": 498216,
+      "sha256": "725beaa430fd3842b3beb4a2027ac876417efade660df02d30315cdfe17ee710",
+      "width": 1574,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA208-IA1",
+      "file": "sources-original/1563-vol2-PA208-IA1.png",
+      "bytes": 490588,
+      "sha256": "d302dafdebb35971de02da8ff1147399373bf652e951f3db90b0d8bb81e32c30",
+      "width": 1531,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA209",
+      "file": "sources-original/1563-vol2-PA209.png",
+      "bytes": 490057,
+      "sha256": "a26046bcea39c034afb6ddbf224fd3b5b0174a3e68641feaf9a0e36494dddacf",
+      "width": 1581,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA209-IA1",
+      "file": "sources-original/1563-vol2-PA209-IA1.png",
+      "bytes": 473985,
+      "sha256": "61ccd5bbd24f9258543debc40a668b24367367444179734b3029431b2b181a89",
+      "width": 1521,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA210",
+      "file": "sources-original/1563-vol2-PA210.png",
+      "bytes": 479225,
+      "sha256": "48f364e68efcd612019ada9d8dab793f97d22faf57219eb10dbafe10aedf3e64",
+      "width": 1581,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA210-IA1",
+      "file": "sources-original/1563-vol2-PA210-IA1.png",
+      "bytes": 306981,
+      "sha256": "2d495828c3ceb8dcdff5f7b758261c9c30c32979ac1914a0420f11733126847b",
+      "width": 1526,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA211",
+      "file": "sources-original/1563-vol2-PA211.png",
+      "bytes": 497727,
+      "sha256": "e3a5c4759213522eaf049780e329c1ab507bc20201a310b47ee37650285d19f4",
+      "width": 1576,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA211-IA1",
+      "file": "sources-original/1563-vol2-PA211-IA1.png",
+      "bytes": 476969,
+      "sha256": "62ec4e34f11e5488362251546e7ecb645da7359da48b282d891957c7c0602546",
+      "width": 1485,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA212",
+      "file": "sources-original/1563-vol2-PA212.png",
+      "bytes": 509023,
+      "sha256": "b2595c5a152e8e322ffe2b16933232fb7359fcf4bcccf31fd0e54db2706ab34e",
+      "width": 1586,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PA212-IA1",
+      "file": "sources-original/1563-vol2-PA212-IA1.png",
+      "bytes": 486701,
+      "sha256": "4c125732217214f0bace57c619335a7b43b31f563cb90953e4ebbcebd914ec5d",
+      "width": 1483,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT1",
+      "file": "sources-original/1563-vol2-PT1.png",
+      "bytes": 532290,
+      "sha256": "85c7149edb2bd5d3d33cf8cbb80b35994b2b704c6e93f9d3072087b1ecbc56d9",
+      "width": 1579,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT2",
+      "file": "sources-original/1563-vol2-PT2.png",
+      "bytes": 496463,
+      "sha256": "dac53a3040be47eae252b26e681dad8ab0eb9d4461a9cc0af11ca804cdac3c02",
+      "width": 1468,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT3",
+      "file": "sources-original/1563-vol2-PT3.png",
+      "bytes": 537262,
+      "sha256": "d47174a3521585620b4a5703132490f22918fdee465386e94e5ae658e7747ea9",
+      "width": 1579,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT4",
+      "file": "sources-original/1563-vol2-PT4.png",
+      "bytes": 533135,
+      "sha256": "bf68cc6383645a5f5291063d3dde84edad4dea2cfa34ee798941f9f038bcbb84",
+      "width": 1478,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT5",
+      "file": "sources-original/1563-vol2-PT5.png",
+      "bytes": 539024,
+      "sha256": "303e9700ee71017e573ff017dce71af99b0b9fbb2da02b4ff9b7bdb65fa6bd85",
+      "width": 1580,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT6",
+      "file": "sources-original/1563-vol2-PT6.png",
+      "bytes": 539303,
+      "sha256": "565139e3e668ffe459d71898f5441e934591edba3fb29fddf97d72579ee58fc0",
+      "width": 1526,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT7",
+      "file": "sources-original/1563-vol2-PT7.png",
+      "bytes": 534428,
+      "sha256": "c7b5eba86b4ef01edaa4161801e311ca332cabd4553e2fbd2213f8791c448a5b",
+      "width": 1567,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT8",
+      "file": "sources-original/1563-vol2-PT8.png",
+      "bytes": 510712,
+      "sha256": "3a18a26cbacea4e88f4462d93df70e28c5f4c66c41227620cf6ed1a2db89c5bc",
+      "width": 1467,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT9",
+      "file": "sources-original/1563-vol2-PT9.png",
+      "bytes": 531316,
+      "sha256": "777fb1525465d0d1b6f5aeef8c47bd3a313302f2a8ce7b392d5a69d5de24ce71",
+      "width": 1572,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT10",
+      "file": "sources-original/1563-vol2-PT10.png",
+      "bytes": 512309,
+      "sha256": "8d6dd8c9de96b9a5a9963520c57a426c84f8d5c383f19cdaed60e0e1fe93e358",
+      "width": 1519,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT11",
+      "file": "sources-original/1563-vol2-PT11.png",
+      "bytes": 522825,
+      "sha256": "c8375a0d7aed6bcf395f5b0bc0cd8ed9bb28ea815b1a361d34b8f53c0de43320",
+      "width": 1579,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT12",
+      "file": "sources-original/1563-vol2-PT12.png",
+      "bytes": 516752,
+      "sha256": "a6bdf4267fcc04b811ad766fb67e6b8ba85fafb89f1ff024bae057a2faeea269",
+      "width": 1528,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT13",
+      "file": "sources-original/1563-vol2-PT13.png",
+      "bytes": 524385,
+      "sha256": "449687cfe416658ccfda1a08b83f734bb6b6c603819b85bc6eae287700d527ad",
+      "width": 1580,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT14",
+      "file": "sources-original/1563-vol2-PT14.png",
+      "bytes": 500189,
+      "sha256": "bd055c3a309d435287a7cc21b1d30909fde4a3126c128032781a504f4dd86870",
+      "width": 1463,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT15",
+      "file": "sources-original/1563-vol2-PT15.png",
+      "bytes": 517181,
+      "sha256": "0590247a04fdbcfffe3c1914de61e7d517ffad3280b82c475dc00be3bb0d1036",
+      "width": 1579,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT16",
+      "file": "sources-original/1563-vol2-PT16.png",
+      "bytes": 508910,
+      "sha256": "2243c154b7c5cd39222aea820c2b888762cf609415207bfa4298e41255a8e0b2",
+      "width": 1526,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT17",
+      "file": "sources-original/1563-vol2-PT17.png",
+      "bytes": 504763,
+      "sha256": "e98cf470f2c4d24a335c20a905507cc7e6bcf313c146b7160a5fd38c3824b195",
+      "width": 1565,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT18",
+      "file": "sources-original/1563-vol2-PT18.png",
+      "bytes": 503911,
+      "sha256": "bed7422afd28e982592cf53c00662b285d33c07548dccaa057be5190cdca3d44",
+      "width": 1509,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT19",
+      "file": "sources-original/1563-vol2-PT19.png",
+      "bytes": 525386,
+      "sha256": "0e315f5f2af1546fae63c8bc04ab65c3004ef2a32685772178b364d1f1ca0ff2",
+      "width": 1580,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT20",
+      "file": "sources-original/1563-vol2-PT20.png",
+      "bytes": 524048,
+      "sha256": "5aab8c8f5ef17a160a15467289034ffb12cfbdf5fa46da70c9cf09a593ed81f8",
+      "width": 1526,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT21",
+      "file": "sources-original/1563-vol2-PT21.png",
+      "bytes": 414685,
+      "sha256": "ab3f52703ef5e346f1881e6d0482ed4c16a0bbf6803cf6f4e222e8d520267a0f",
+      "width": 1586,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT22",
+      "file": "sources-original/1563-vol2-PT22.png",
+      "bytes": 292621,
+      "sha256": "7f36372bcad9022defd3ea89715fa5a3c8a0d207dab5ba7f2f40622740f56e47",
+      "width": 1533,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT23",
+      "file": "sources-original/1563-vol2-PT23.png",
+      "bytes": 292715,
+      "sha256": "d69676e6848c6a6bf6c19c2fc80bf3ef4246cefb1549f2699a47a9a0d514e1fd",
+      "width": 1572,
+      "height": 2500,
+      "image_format": "JPEG"
+    },
+    {
+      "id": "PT24",
+      "file": "sources-original/1563-vol2-PT24.png",
+      "bytes": 3435204,
+      "sha256": "0412e4ffb25f4d1d1eb8708bddeef3b16c6f4891ed5eb18a24a6b1db3578a858",
+      "width": 1531,
+      "height": 2500,
+      "image_format": "PNG"
+    }
+  ]
+}

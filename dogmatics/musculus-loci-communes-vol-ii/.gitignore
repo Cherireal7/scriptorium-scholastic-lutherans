@@ -1,0 +1,4 @@
+# Parallel draft fragments are temporary local staging; the canonical translation
+# is review/musculus-loci-vol-ii-1563.md. Assembly hashes record their provenance.
+/work/
+__pycache__/

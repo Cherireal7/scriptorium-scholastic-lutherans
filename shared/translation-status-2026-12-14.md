@@ -2,13 +2,13 @@
 
 This snapshot reconciles the programme list in README.md with newer per-work records and the separate Musculus continuation checkout. “No translation found” concerns this repository and these checkouts, not the history of English translations worldwide. Counts refer to work entries, not equal-sized volumes. The README’s queue is stale and should not be used to restart finished work.
 
-## Outstanding Musculus volume — omission corrected 14 December 2026
+## Musculus Volume II — authorized and begun 15 December 2026
 
-**Andreas Musculus, Loci communes theologici, Volume II (Erfurt, Georg Baumann, 1563), remains untranslated.** Only Volume I is completed, as the 1,243-page English edition. The earlier list incorrectly omitted Volume II from outstanding work; completing Volume I did not complete the two-volume set.
+**Andreas Musculus, Loci communes theologici, Volume II (Erfurt, Georg Baumann, 1563), is now in translation.** Only Volume I is completed, as the 1,243-page English edition. The earlier list omitted Volume II; completing Volume I did not complete the two-volume set.
 
-The second volume is catalogued as *Continens locos ad doctrinam operum pertinentes*, containing topics concerning the doctrine of works. Bibliographic references: [OCLC author/work catalogue](https://entities.oclc.org/worldcat/entity/E39PBJrrvb3pXTTfGjtXgDDKBP.html) and [PRDL record listing both 1563 volumes](https://www.prdl.org/recent_findings.php?limit=500&s=85500&sort=). The previously recorded [Google Books candidate](https://books.google.com/books?id=NNBBAAAAcAAJ) still requires direct title-page, contents and scan-completeness verification before translation. No Volume II translation or release was found in either repository checkout or the final translated-pdfs library on this check. The 1561 and 1573 *Precationes* are distinct prayer-book editions, not the two volumes of the *Loci*.
+The user authorized this work on 15 December with “lets get on it.” The printed title and imprint have now been directly verified in [Google Books NNBBAAAAcAAJ](https://books.google.com/books?id=NNBBAAAAcAAJ), corresponding to [Munich MDZ bsb10330036](https://www.digitale-sammlungen.de/en/view/bsb10330036). It is *Continens locos ad doctrinam operum pertinentes*, Andreas Musculus's second volume concerning the doctrine of works. The catalogue extent is **[4], 210, [13] leaves**; the digital witness has **462 image identifiers** including duplicate captures. All images and raw OCR are acquired; whole-volume physical completeness remains a separate unfinished audit. The 1561 and 1573 *Precationes* are distinct prayer books, not these Loci volumes.
 
-This correction records pending work only. The user’s instruction to stop after the completed Melanchthon *Explicatio* remains in force; Volume II has not been started.
+The current translation, coverage, source comparisons and exact resume point are maintained in [Volume II HANDOFF.md](../dogmatics/musculus-loci-communes-vol-ii/HANDOFF.md). No finished Volume II PDF/DOCX exists. Volume I and other completed works remain closed.
 
 ## Immediate queue: Melanchthon’s doctrinal works outside the Loci
 
@@ -70,6 +70,6 @@ These entries need source-edition and scope verification before translation begi
 
 Read the latest per-work HANDOFF and notes before resuming. The inventory was checked in `/Users/cheri/Documents/Github/scriptorium-scholastic-lutherans`, with Musculus’s final status checked in `/Users/cheri/Documents/Github/scriptorium-musculus-continuation`. Existing active translation ownership takes precedence over a stale README queue. Work in substantial batches, preserve precise source anchors and disclosed uncertainties, and push only the current session’s changes in bulk.
 
-## Stop instruction after Explicatio
+## Historical stop instruction after Explicatio and subsequent authorization
 
-The user requested that this run stop after completing the 1561 *Explanation of the Nicene Creed*, because their token allowance is ending. The next unstarted CR work is *On the Church and the Authority of God’s Word*, but it has not been started or newly authorized for this run. Flacius remains untouched.
+The user requested a stop after completing the 1561 *Explanation of the Nicene Creed*, because their token allowance was ending. That work was completed. On 15 December the user separately authorized starting Musculus Volume II; this new authorization supersedes the stop for that volume. The next unstarted CR work remains *On the Church and the Authority of God’s Word* and is not the present task. Flacius remains untouched.

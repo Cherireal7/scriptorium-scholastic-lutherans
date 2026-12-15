@@ -1,0 +1,23 @@
+# Open issues and retained source differences
+
+Updated 2026-12-15. This file is an index to the detailed tranche reports and reader-facing notes, not a claim that all historical references have been authenticated.
+
+## Whole-volume work still required
+
+- Translate Loci III–XXIX and both original indexes. The next source is PA34, **III. Spes et confidentia in Deum ...**, beginning with its five-part outline and Scripture collection.
+- Reconcile the complete physical scan sequence, duplicates, blank leaves, printed foliation errors, and any missing text. All 462 digital identifiers are acquired, but that does not establish completeness of the physical book. Viewer PA211/PA212 belong to unnumbered index matter.
+- Complete the volume's final comparison and formatting review. No final PDF/DOCX or whole-volume certification exists.
+- Carry forward unresolved intermediary editions and attributions. Selective consequential citation checks are required; exhaustive historical bibliography must not indefinitely prevent delivery when uncertainties are honestly disclosed.
+
+## Translated opening: readings requiring continued disclosure
+
+- **Preliminaries:** the subscription *dd.* remains unexpanded. Musculus's historical catalogue dates and names are retained; they are not silently modernized. The exact Luther edition behind the dedication's references remains unidentified. The defective/abbreviated Jeremiah23 quotation remains as printed.
+- **I, Questions I–III:** Irenaeus's *munus incompletè* differs from the identified parallel's *munus incorruptelae*. Bernard's *humanitatis* title and *mutata* remain printed-source readings. See goodworks-a.md and the corresponding master notes.
+- **I, Question IIII:** the Origen Job attribution is historically problematic; *unius unigeniti Dei patris* remains syntactically uncertain. *DE VERA INVOC. CAP.56* is visibly printed, while the passage is found in Prosper's Sentences106. Do not silently normalize this heading.
+- **I, Question V:** Augustine's merits/gifts sentence has printed *tua* where the identified Sermon169 parallel has *mea*. Bernard's Six Tribulations passage lacks *non* before *compatimur*, reversing the sense; the printed reading and the parallel are both explained. These are known divergences, not unmarked emendations.
+- **I, Questions VI–VII:** the Origen heading says Judith, while the located passage is Judges2.1; its hypothetical denial contains a further negative absent from the parallel. Bernard68 and Augustine John3 each have a consequential missing negative in Musculus. The ambiguous *DE VERA INVOC. LIB. Q.311* remains qualified. See goodworks-c.md.
+- **II, opening–Question I:** mixed Kings/Samuel and Psalm numbering is retained and annotated. “Ambrose, Philippians6” is identified with Ambrosiaster on Ephesians6:18–20; the source's *precaturus* differs from *peccaturus* in that parallel. Body text preserves the source; the note supplies the comparison.
+- **II, Questions II–IIII:** Hilary's printed *facta* has unresolved sense; it was not replaced by conjectural *tacita*. Ambrose's *in corruptione* differs from the verified *in incorruptione* parallel. Bernard's printed *aduertentes* is retained with an explicit contextual caveat. See invocation-b.md.
+- **II, Questions V–XVII:** detailed source and citation caveats are recorded in invocation-c.md and invocation-d.md and in the corresponding footnotes. Preserve those records when continuing or building the edition. The source's VolumeI cross-reference is an abbreviation to be preserved, not permission to invent or duplicate an omitted passage.
+
+Every translated portion has a separate comparison report specifying the actual extent of its review. Mechanical validation cannot replace those comparisons. Printed variants belong in reader-facing notes as well as in these audit records.

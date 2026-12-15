@@ -1,0 +1,12 @@
+{
+  "master": "review/musculus-loci-vol-ii-1563.md",
+  "words_including_notes": 46223,
+  "note_definitions": 378,
+  "note_references": 379,
+  "source_anchors": 78,
+  "distinct_source_images": 73,
+  "questions": 24,
+  "sha256": "ff967135897ef175eddf4b20361e97e4ea70226dd8a4b38bc7bc1ca4fdf40379",
+  "errors": [],
+  "limit": "Structural checks only. See separate image-comparison reports; no export or whole-volume completion is implied."
+}
