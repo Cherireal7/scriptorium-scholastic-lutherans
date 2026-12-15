@@ -6,11 +6,11 @@ Exact boundaries: begins with the large VII / HAERESES title on PA48; ends on th
 
 All 17 actual source surfaces were read directly in full during drafting, with raw OCR used only as an aid. After the complete English and notes were saved, a separate full comparison reopened every surface in order, PA48 through PA56 upper, and compared the saved English, headings, Scripture entries, and margins. No body extract is summarized or omitted. The repeated author headings and separate “same” extracts are retained.
 
-## Recovered source surface
+## Capture-navigation correction
 
 The primary Google capture named PA50-IA1 is a second photograph of physical folio49 verso, not the expected50 verso. Both photographs begin Hilary “Haeretici igitur omnes contra Ecclesiam veniunt” and end “fidei concertant,” with matching physical blemishes. Their differing hashes reflect different captures, not different printed pages. This duplication was not inserted into the translation as a repetition.
 
-The true50 verso was recovered from another copy of the same Erfurt1563 edition: Regensburg/BSB bsb11059676, local `sources-original/alternate-bsb11059676/00110.jpg`; official metadata is saved in that directory. [Replacement leaf](https://api.digitale-sammlungen.de/iiif/image/v3/bsb11059676_00110/full/1800,/0/default.jpg). The opening “stiones inire” joins PA50 “quae-”; the close “unus-” joins PA51 “quisque.” Neighboring alternate00109 and00111 were verified by the coordinating agent. The replacement was itself directly read and reopened for the separate comparison. The anchor remains PA50-IA1, with explicit note v2-vii-n07 identifying this replacement and its extent. The original incorrect capture was not modified.
+The initial translation and separate comparison of true50 verso used another copy of the same Erfurt1563 edition: Regensburg/BSB bsb11059676, local `sources-original/alternate-bsb11059676/00110.jpg`; official metadata is saved in that directory. [Corroborating alternate leaf](https://api.digitale-sammlungen.de/iiif/image/v3/bsb11059676_00110/full/1800,/0/default.jpg). A subsequent complete source-navigation audit identified true50 verso in the primary collection as PA50-IA3; PA50-IA2 is a repeat of50 recto. I directly opened PA50-IA3 and compared its entire text and both marginal notes with the saved English. It confirms the translated surface. The opening “stiones inire” joins PA50 “quae-”; the close “unus-” joins PA51 “quisque.” The anchor is now PA50-IA3, and note v2-vii-n07 records the actual sequence. This was a capture-navigation error, not a missing primary leaf. The alternate remains corroborating evidence; no original capture was modified.
 
 ## Counts
 
@@ -38,7 +38,7 @@ These counts are based on the printed extract boundaries and author headings, in
 | PA49 | 4 | 4 |
 | PA49-IA1 | 6 | 6 |
 | PA50 | 4 | 4 |
-| PA50-IA1, replacement | 2 | 2 |
+| PA50-IA3 | 2 | 2 |
 | PA51 | 6 | 6 |
 | PA51-IA1 | 6 | 6 |
 | PA52 | 5 | 5 |

@@ -2,19 +2,19 @@
 
 ## Current state — 15 December 2026
 
-**Complete preliminary matter and Loci I–XIX integrated and source-compared. The volume remains incomplete.** No finished Volume II PDF or DOCX exists.
+**Complete preliminary matter and Loci I–XXII integrated and source-compared. The volume remains incomplete.** No finished Volume II PDF or DOCX exists.
 
 The user authorized this volume on 15 December with “lets get on it,” superseding the earlier stop after the completed Melanchthon work for this volume only. Do not reopen Volume I, Andreae, Melanchthon's completed works, Selnecker, or Flacius.
 
-Canonical translation: **`review/musculus-loci-vol-ii-1563.md`**. The machine-readable ledger is `progress.json`. Local `work/` files are ignored staging fragments. Preliminary matter and I–XIX are now integrated; assembly hashes are in `audit/assembly*.json`. Never overwrite the canonical text from an older stage. The user has authorized finishing the entire Volume II; continue across checkpoints without seeking further permission.
+Canonical translation: **`review/musculus-loci-vol-ii-1563.md`**. The machine-readable ledger is `progress.json`. Local `work/` files are ignored staging fragments. Preliminary matter and I–XXII are now integrated; assembly hashes are in `audit/assembly*.json`. Never overwrite the canonical text from an older stage. The user has authorized finishing the entire Volume II; continue across checkpoints without seeking further permission.
 
 ## Exact continuation and active assignments
 
-The contiguous master ends with XIX, PA112, *addit potius peccatum quam minuat*. **Next: XX, Riches and Avarice, PA112-IA1**. Three agents are actively working on nonoverlapping ranges: XX; XXI–XXIII; XXIV–XXVII. The XX agent will then complete the whole-volume physical sequence audit. Do not duplicate those assignments.
+The contiguous master ends with XXII on upper PA145-IA1, *peccatum non esse superbiam*. **Next: XXIII, the Cross and Afflictions, mid PA145-IA1**. A is finishing XXIII. B is separately comparing XXV. C is independently comparing root's complete XXVI draft. XXIV and XXVII–XXIX are complete with separate comparisons. Do not duplicate active assignments.
 
 XXVIII–XXIX are complete in staging, with separate full comparisons in their audit reports. Both original indexes are fully drafted through FINIS. The first is fully compared; the second has been compared against every primary surface and the clean same-edition Regensburg copy, with final explanatory notes being reconciled against main-text passages. The parent is assembling the finished chapters and preparing the house-format build. These later stages are not included in contiguous coverage counts.
 
-A missing physical folio50 verso in the primary scan has been recovered and fully translated from the same-edition Regensburg copy: `sources-original/alternate-bsb11059676/00110.jpg`. Primary PA50-IA1 duplicates49v; it is not translated twice. The replacement begins *stiones inire* and joins PA50's *quae-*; it ends *unus-quisque* into51r. The primary capture remains intact; the canonical anchor keeps PA50-IA1 with an explicit replacement note. Clean index surfaces431–455 recover references obscured by blue annotations. Alternate456 repeats454; primaryPT22–PT24 are blank.
+The source-navigation audit identified true50 verso as PA50-IA3; PA50-IA1 repeats49v and PA50-IA2 repeats50r. The complete saved translation was directly compared with PA50-IA3 and corroborating same-edition Regensburg00110. No primary leaf is missing. Both cross-page joins are confirmed. True182v is PA182-IA3; PA182-IA1 repeats181v and IA2 repeats182r. The physical audit records these relationships. Clean Regensburg index surfaces431–455 clarify references obscured by blue annotations. Alternate456 repeats454; primaryPT22–PT24 are blank.
 
 ## Verified source and acquisition
 
@@ -24,7 +24,7 @@ Andreas Musculus (1514–1581), *Locorum communium theologicorum ... Tomus secun
 - Official catalogue extent: **[4], 210, [13] leaves**; 227 leaves, or 454 page faces by that collation. Digital inventory: **462 identifiers**, including duplicate captures. These are different measures.
 - All 462 source images are downloaded and decode successfully. `audit/source-files.json` records hashes, sizes and dimensions. All 462 raw Latin OCR texts are also present. OCR is fragmentary and unreliable; source images control the translation.
 - Images: `sources-original/1563-vol2-{identifier}.png` (many files contain JPEG data despite the inherited filename suffix). OCR: `sources-original/ocr-raw/{identifier}.txt`. These large local source files are git-ignored.
-- Whole-volume physical completeness and all duplicate/page-order relationships remain to be audited. Acquisition success is not a textual audit.
+- The whole-inventory physical audit is complete:451distinct text-bearing surfaces, all454catalogued faces represented, six duplicate captures and two additional terminal blank captures. See audit/physical-sequence.json and .md. This inventory screening is distinct from the full saved-English/source comparisons.
 - Main text ends at printed 210r. Viewer PA211/PA212 are unnumbered index pages. The chapter/question index and alphabetical index must both be translated. `audit/source-identification.md` maps all 29 loci from the original index and identifies an alternate Regensburg witness.
 
 ## Completed batch
@@ -35,11 +35,11 @@ Andreas Musculus (1514–1581), *Locorum communium theologicorum ... Tomus secun
 | I. On Good Works, PA1–PA18 | All 7 outline items, all 48 labelled Scripture entries including 12 chapter pointers, all 7 questions, **191 extracts and 187 marginal annotations**. | audit/goodworks-a.md, goodworks-b.md, goodworks-c.md |
 | II. On Invocation, PA18-IA1–PA33-IA1 | All 17 outline items, full Scripture collection (105 labelled reference/ibid. entries plus unlabelled continuations), all 17 questions, **138 extracts and 135 marginal annotations**. | audit/invocation-a.md, invocation-b.md, invocation-c.md, invocation-d.md |
 
-Additional completed loci III–XIX preserve all outlines, Scripture collections, questions, extracts and marginal notes. Separate full-comparison reports are `audit/locus-03.md` through `audit/locus-19.md`; assembly hashes are recorded for each integration batch.
+Additional completed loci III–XXII preserve all outlines, Scripture collections, questions, extracts and marginal notes. Separate full-comparison reports are `audit/locus-03.md` through `audit/locus-22.md`; assembly hashes are recorded for each integration batch.
 
-Integrated total: **121 questions, 963 extracts, 922 original marginal annotations**; **135,341 words including notes**, **1,071 note definitions and 1,087 references**. Repeated note references are intentional.
+Integrated total: **149 questions, 1,241 extracts, 1,198 original marginal annotations**; **174,462 words including notes**, **1,380 note definitions**. Repeated note references are intentional.
 
-**235 of 462 source identifiers traversed (50.87%); 227 remain** in the contiguous master. Later completed stages are not counted in that percentage. This is an image-sequence measure, not publication readiness.
+**301 of 462 source identifiers traversed (65.15%); 161 remain** in the contiguous master. Later completed stages are not counted in that percentage. This is an image-sequence measure, not publication readiness.
 
 ## Audit status and limitations
 
@@ -51,7 +51,7 @@ See `audit/OPEN-ISSUES.md` and the tranche reports. Identification of every hist
 
 ## Remaining work and verification
 
-Complete the active remaining translations XX–XXVII and integrate the already drafted final chapters and indexes; complete the source-order/completeness audit and whole-volume comparison records; consolidate consequential citation checks; then prepare and verify the complete house-format PDF and editable DOCX, including contents, footnotes, pagination and fonts. No final export or whole-volume completion is claimed now.
+Finish XXIII and the separate comparisons of XXV–XXVI and integrate the already drafted final chapters and indexes; assemble the completed source-order/completeness audit and whole-volume comparison records; consolidate consequential citation checks; then prepare and verify the complete house-format PDF and editable DOCX, including contents, footnotes, pagination and fonts. No final export or whole-volume completion is claimed now.
 
 Run `python3 validate-progress.py` after updating the canonical master and ledger. `acquire-source.py` resumes image acquisition; `prepare-source.py` generates missing raw Latin OCR using the trained data beside the existing Volume I source directory. Reacquisition/OCR is unnecessary for the present local copy.
 

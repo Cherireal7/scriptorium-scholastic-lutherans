@@ -4,8 +4,8 @@ Updated 2026-12-15. This file is an index to the detailed tranche reports and re
 
 ## Whole-volume work still required
 
-- Complete XX–XXVII and integrate the finished XXVIII–XXIX and indexes; current active assignments are in HANDOFF.md and progress.json. Preliminary matter and I–XIX are integrated.
-- Reconcile the complete physical scan sequence, duplicates, blank leaves, printed foliation errors, and any missing text. All 462 digital identifiers are acquired, but that does not establish completeness of the physical book. Viewer PA211/PA212 belong to unnumbered index matter.
+- Finish XXIII and the separate comparisons of XXV–XXVI, then integrate all remaining completed loci and indexes. Preliminary matter and I–XXII are integrated.
+- Physical sequence audit is complete:all462IDs accounted;451distinct text-bearing surfaces;no missing text-bearing surface found. Final master anchors must be checked against audit/physical-sequence.json. Viewer PA211/PA212 belong to unnumbered index matter.
 - Complete the volume's final comparison and formatting review. No final PDF/DOCX or whole-volume certification exists.
 - Carry forward unresolved intermediary editions and attributions. Selective consequential citation checks are required; exhaustive historical bibliography must not indefinitely prevent delivery when uncertainties are honestly disclosed.
 
@@ -22,10 +22,10 @@ Updated 2026-12-15. This file is an index to the detailed tranche reports and re
 
 Every translated portion has a separate comparison report specifying the actual extent of its review. Mechanical validation cannot replace those comparisons. Printed variants belong in reader-facing notes as well as in these audit records.
 
-## Recovered source gap and additional comparisons
+## Corrected capture navigation and additional comparisons
 
-Primary PA50-IA1 repeats49v; the missing50v has been recovered in the same1563edition, Regensburg bsb11059676 image00110, with both cross-page joins confirmed. It is fully translated and separately compared in VII. Clean Regensburg index images431–458 are available to read original references obscured by later blue annotations. See each new locus audit for consequential variants and remaining bibliographical uncertainties.
+Primary PA50-IA1 repeats49v, PA50-IA2 repeats50r, and PA50-IA3 supplies true50v. The initially used Regensburg bsb11059676 image00110 is corroboration; the full text was subsequently compared with PA50-IA3 and both joins confirmed. There is no missing primary leaf. It is fully translated and separately compared in VII. Clean Regensburg index images431–458 are available to read original references obscured by later blue annotations. See each new locus audit for consequential variants and remaining bibliographical uncertainties.
 
 ## Newly integrated VII–XIX
 
-The separate locus reports and reader-facing notes preserve all identified consequential variants. Particular issues include the recovered50v; Cyprian headings for Hilary excerpts; printed positive/negative and resemblance/dissimilarity variants in VII; unusual pope-name forms in VIII; ambiguous Bernard vocabulary in XI; conjectural pilot wording in XIII; the corrupt contest-master sentence and eye-word in XV; repeated but differently numbered Augustine excerpts in XVII; Basil's abbreviated sermon titles and disputed intermediaries in XVI–XIX; and the two consecutive QuestionVI headings in XIX. Printed wording is retained with clear notes rather than silently repaired from parallels.
+The separate locus reports and reader-facing notes preserve all identified consequential variants. Particular issues include the corrected50v capture mapping; Cyprian headings for Hilary excerpts; printed positive/negative and resemblance/dissimilarity variants in VII; unusual pope-name forms in VIII; ambiguous Bernard vocabulary in XI; conjectural pilot wording in XIII; the corrupt contest-master sentence and eye-word in XV; repeated but differently numbered Augustine excerpts in XVII; Basil's abbreviated sermon titles and disputed intermediaries in XVI–XIX; and the two consecutive QuestionVI headings in XIX. Printed wording is retained with clear notes rather than silently repaired from parallels.

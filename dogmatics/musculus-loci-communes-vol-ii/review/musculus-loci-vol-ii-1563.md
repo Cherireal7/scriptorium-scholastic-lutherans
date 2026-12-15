@@ -3056,7 +3056,7 @@ How, and to what extent, are they to be resisted? Whether one should dispute wit
 
 They put forward the Scriptures, and by this audacity of theirs immediately move some people. But in the encounter itself they weary the strong, capture the weak, and dismiss those in between with a scruple. We therefore block this step above all, holding that they ought not to be admitted to that discussion of the Scriptures, if these are their weapons, so that they may not be able to possess them. It must be determined to whom the possession of the Scriptures belongs, lest he be admitted to it to whom it in no way belongs. I should have introduced this through a policy of distrust or a desire for some differently framed procedure, were no reason established, especially this: that our faith owes obedience to the apostle, who forbids entering into questions,
 
-<!-- source: PA50-IA1 -->
+<!-- source: PA50-IA3 -->
 
 and lending one’s ears to novel words, and directs that a heretic be confronted after one rebuke, not after a disputation.[^v2-vii-n07] He so thoroughly forbade disputation by designating rebuke as the reason for confronting a heretic, and this once, namely because he is not a Christian, lest he should appear to be one who ought to be chastised according to the custom of a Christian once and again, and under two or three witnesses, when he ought to be chastised for the very reason for which one ought not to dispute with him.
 
@@ -6857,6 +6857,1762 @@ One sacrificing from injustice is a stained offering. The Most High does not app
 
 Perhaps someone thinks and says, “Many Christians are rich, avaricious, covetous. I shall have no sin if I take from them and give to the poor. For from that with which they do no good I shall be able to have a reward.” But a thought of this kind is suggested by the Devil's cunning. For even if he bestows upon the poor everything he had taken away, he adds to sin rather than diminishes it.[^v2-xix-m38]
 
+<!-- source: PA112-IA1 -->
+
+# XX. Riches, Avarice
+
+I. Who is called rich, avaricious, and a usurer, etc.
+
+II. Who is truly rich. What true riches are.
+
+III. What usury is lawful, permitted, godly, and Christian.
+
+IIII. What use of riches brings condemnation, and what use is godly, good, and salutary, etc.
+
+V. How fleeting and slippery the nature of riches is, etc.
+
+VI. How riches, when scattered, remain and grow, and when retained, vanish.
+
+VII. Whether anyone is exempt from the duty of distribution for his children's sake. Whether riches must be gathered and kept for one's children's sake.
+
+VIII. Whether riches can be acquired without fraud and deceit, etc.
+
+IX. How the rich person's entrance into the kingdom of heaven is possible and impossible, etc.
+
+X. Whether money should be received as a loan at interest.
+
+XI. In what things usury is said to occur.
+
+XII. How insatiable the rich, the avaricious, and usurers are.
+
+XIII. What the evils, disadvantages, and torments of avarice and usury are, etc.
+
+<!-- source: PA113 -->
+
+XIIII. How execrable usury, avarice, and riches are, etc.
+
+XV. Pleasure is always the companion of riches.
+
+XVI. Whether a Christian person may hold private property.
+
+XVII. The distinction between the alms of the poor and of the rich.
+
+**Riches, avarice.**[^v2-xx-e006]
+
+**Deuteronomy 23.** You shall not lend money at interest to your brother, nor crops, nor any other thing, but to a stranger. But you shall lend to your brother without interest what he needs.
+
+**Exodus 22.** If you give money as a loan to a poor person of my people who dwells with you, you shall not press him as an exactor, nor oppress him with usury.
+
+**Leviticus 25.** You shall not receive interest from him, nor more than you gave. Fear your God, so that your brother may live with you. You shall not give him your money at interest, nor exact an excess of crops.
+
+**2 Kings 5.** See the chapter concerning Gehazi, Elisha's servant.
+
+**2 Esdras 5.** Let none of you exact interest from your brothers.
+
+**Job 20.** He will vomit the riches which he has devoured, and God will draw them from his belly.
+
+**Psalm 14.** The one who has not given his money at interest and has not received gifts against an innocent person.
+
+**Psalm 36.** A little belonging to the righteous person is better than the many riches of sinners, because sinners' arms will be broken, but the Lord strengthens the righteous.
+
+**Psalm 48.** And they will leave their riches to strangers.
+
+**Psalm 49.** See the psalm.
+
+**Psalm 61.** Do not hope in iniquity, and do not desire plunder. If riches flow in, do not set your heart upon them.
+
+**Isaiah 5.** Woe to you who join house to house and connect field to field until space fails! Will you alone dwell upon the earth?
+
+**Jeremiah 6.** Their houses also will be transferred to others, their fields together with their wives, because I will stretch out my hand upon the inhabitants of this land, says the Lord, because from their least to their greatest everyone gapes after avarice and gain, etc.
+
+**Jeremiah 17.** The partridge broods, but does not lay eggs; so one who acquires resources, but contrary to equity and justice, will leave them in the middle of his days, and at his end is foolish and destitute of counsel.
+
+**Proverbs 1.** Such are the paths of everyone who greedily gapes after gain, that they take life away from those who possess it.
+
+**Proverbs 11.** Riches will not profit in the day of vengeance, but righteousness will deliver from death.
+
+**Proverbs 11.** Some distribute their own possessions and become richer; others seize what is not theirs and are always in want.
+
+**Proverbs 11.** One who trusts in his riches will fall, but righteousness will sprout like a green leaf.
+
+**Proverbs 15.** One who follows avarice troubles his house, but one who hates gifts will live.
+
+**Proverbs 22.** A good name is better than many riches, for good favor is above silver and gold.
+
+**Proverbs 22.** One who falsely accuses the poor person in order to increase his riches will himself give to a richer person and be in need.
+
+**Proverbs 28.** One who hates avarice will make his days long.
+
+**Proverbs 30.** Give me neither beggary nor riches; bestow only what is necessary for my sustenance, lest perhaps,
+
+<!-- source: PA113-IA1 -->
+
+being satisfied, I be enticed to deny and say, “Who is the Lord?” or, compelled by need, steal and swear falsely by the name of my God.
+
+**Proverbs 10.** Treasures acquired wickedly will not profit, but righteousness will deliver from death. The Lord will not permit the righteous person's soul to suffer hunger, but will drive away the ungodly person's cunning.
+
+**Ecclesiastes 5.** An avaricious person will not be filled with money, and one who loves riches receives no fruit from them.
+
+**Ecclesiastes 5.** There is also another very evil infirmity which I have seen under the sun: riches kept to their owner's harm, for they perish in a very evil affliction. He has begotten a son who will be in extreme need.
+
+**Ecclesiastes.** See chapters 5 and 6.
+
+**Ecclesiasticus 10.** Nothing is more wicked than an avaricious person. Why are you proud, earth and ashes? Nothing is more unjust than loving money, for such a person has even his soul for sale.
+
+**Ecclesiasticus 11.** If you are rich, you will not be free from offense. More in the same place.
+
+**Ecclesiasticus 13.** If a rich person has inflicted injury, he will even threaten besides. If a poor person has suffered injury, he must be a suppliant.
+
+**Ecclesiasticus 27.** Two kinds appear difficult and dangerous to me: a merchant will scarcely avoid offense, and a retailer will not be free from fault. Many have sinned because of want, and one who seeks to abound perverts his utterance.[^v2-xx-e001]
+
+**Ecclesiasticus 31.** One who loves gold will not be justified.
+
+Many have been brought to a fall by gold, and their destruction has come about through its appearance.
+
+Blessed is the rich person who is found without stain and who has not gone after gold or hoped in money and treasures. Who is this, and we will praise him?
+
+**Matthew 6.** Do not lay up for yourselves treasures on earth, where rust and moth corrupt, and where thieves dig through and steal, etc.
+
+**Matthew 13.** But the one sown among thorns is the one who hears God's word, and the care of this world and the deceitfulness of riches choke the word, and he becomes fruitless.
+
+**Matthew 19.** Truly I say to you that a rich person will enter the kingdom of heaven with difficulty. And again I say to you: it is easier for a camel to pass through a needle's eye than for a rich person to enter the kingdom of heaven.
+
+**Luke 6.** Nevertheless, woe to you who are rich, because you have your consolation.
+
+**Luke 6.** Give a loan, hoping for nothing from it.
+
+**Luke 12.** See and beware of all avarice, because a person's life does not consist in the abundance of what he possesses.
+
+**1 Corinthians 5.** If anyone who is called a brother is a fornicator or avaricious or devoted to idols or a reviler or a drunkard or rapacious, do not even take food with such a person.
+
+**1 Corinthians 6.** Neither thieves nor the avaricious nor the rapacious will receive the inheritance of God's kingdom.
+
+**Ephesians 5.** For know this: every fornicator or unclean or avaricious person, who is a worshiper of images, has no inheritance in the kingdom of Christ and God.
+
+**1 Timothy 6.** But those who wish to become rich fall into temptation and a snare and many foolish and harmful desires, which plunge people into destruction and ruin.
+
+For the love of money is the root of all evils, which some, pursuing it, have strayed from the faith and entangled themselves in many sorrows.
+
+**Hebrews 13.** Let your conduct be free from avarice, being content with what is present, since he himself has said, “I do not forsake you nor abandon you,” so that we may confidently say, “The Lord is my helper; I will not fear what a human being may do to me.”
+
+## Question I. Who is called rich, avaricious, and a usurer?
+
+**Answer.**
+
+**Basil, On Psalm 14, homily 4.**
+
+They say that hares give birth, rear their young, and conceive again at the same time. With moneylenders, too, money is lent at interest, begotten, and conceived anew at the same time. Therefore this species of avarice also
+
+<!-- source: PA114 -->
+
+found this name among the Greeks. For it is called *tokos*, that is, “birth,” because of the evil's fertility, as I judge; just as the Latins say *foenus*, as though *foetus*, “offspring.” For from where else? Or perhaps it is called “birth” because of the pains and troubles of childbirth which the spirit of those who have received a loan from a usurer is accustomed to bring upon itself. For just as the pain of childbirth presses upon one giving birth, so the appointed time presses upon the debtor: interest upon interest, the evil offspring of evil parents. These interests and offspring of usury are called a brood of vipers. They say that vipers are born by gnawing through their mother's womb; and interest is begotten by gnawing through and consuming the debtors' houses.[^v2-xx-m001]
+
+**In the same place, on Luke's saying “I Will Pull Down,” etc.**
+
+It is the worst species of avarice not even to impart to the needy those things which spoil. “Whom,” he says, “do I injure if I retain and preserve what is mine?” Tell me, what is yours? From where did you receive and bring it into life? It is as if someone, having occupied a place in a theater for viewing, then prevented those entering, judging as his own what has been set before all for common use. Such are the rich: they seize common things first, and because of their anticipation make them private. For if each person took what consoled his own necessity and let the excess go to the needy, no one would be rich and no one destitute. Did you not come naked from the womb? Will you not return naked again into the earth? But from where do you have present things? If you say from spontaneous chance, you are ungodly, not acknowledging the Creator, nor do you give thanks to the giver. But if you confess that they are from God, tell us the reason for which you received them. Is God unjust, who has distributed life's necessities unequally to us? Why are you rich, while that person is needy? Assuredly, so that you also may receive the reward of goodness and faithful distribution, and he may bear prizes for great contests of patience. But you, having encompassed them in avarice's insatiable folds, think you injure no one, when you deprive so many.[^v2-xx-m002]
+
+**Ambrose, On Naboth.**
+
+But who these are the Prophet indicated by saying, “All men of riches.” He said all; he excepted no one. And he well called them men of riches, not riches of men, to show that they are not possessors of riches but are possessed by their riches. For the possession ought to belong to the possessor, not the possessor to the possession. Therefore whoever does not use his patrimony as a possession, who does not know how to bestow upon the poor and distribute, is the servant of his resources, not their lord: he guards another's things as a servant, and does not use his own as a lord. Therefore in this disposition we say that he is a man of riches, not that the riches are the man's.[^v2-xx-m003]
+
+**Basil, in the Sermon on “I Will Pull Down,” etc.**
+
+Who is avaricious? One who is not content with what is enough. Who is a despoiler and plunderer? One who takes away what belongs to individuals. But are you not avaricious, not a plunderer, who make your private property the things you received to be distributed? Or will the one who strips even a clothed person
+
+<!-- source: PA114-IA1 -->
+
+be called a thief and plunderer, while the one who does not clothe the naked, although he can do this, is worthy of some other name? The bread which you retain belongs to the hungry; the cloak which you preserve in the wardrobe belongs to the naked. More in the same place.[^v2-xx-m004]
+
+**Chrysostom, Against Avarice, homily 2.**
+
+An avaricious person is one thing, a rich person another. An avaricious person is not rich. An avaricious person needs many things, but one who needs many things can never be rich. An avaricious person is a guardian, not a lord; he is possessed by money, not its possessor. For he would more easily share with someone from his own flesh than from buried gold.[^v2-xx-m005]
+
+**Ambrose, On Naboth, chapter 6.**
+
+For what is a rich person except an insatiable hunger and thirst for gold? The more he draws in, the more he burns. Thus the Prophet admonishes: “One who loves silver will not be satisfied with silver.” And the same author below: “Indeed, this is a very evil sickness: for as he was, so he departed, and his abundance labors for the wind. Indeed, all his days are in darkness and mourning and much wrath and sickness and anger.” The condition of servants is more tolerable, for they serve human beings, but he serves sin.[^v2-xx-m006]
+
+## Question II. Who is truly rich? What are true riches?
+
+**Answer.**
+
+**Ambrose, Letters, book 7, epistle 64.**
+
+The beauty of riches is not in rich people's purses but in poor people's nourishment. Resources shine better among those weak and needy people.[^v2-xx-m007]
+
+**Hilary, Psalm 61.**
+
+But the root of iniquities lies especially in the desire for money, and whoever pursues it is submerged in the shipwreck of a most grievous storm. For it follows: “Do not hope in iniquity, and do not desire plunder. If riches flow in, do not set your heart upon them.” For in these there are great enticements to desire and love them; they seize the faculties and lay hold of wavering minds. Therefore not only must plundering them not be desired, but our will must be restrained from them even if they are offered and flow in, lest, desired and sought, they exercise dominion. For these goods are not coeternal with our hopes, nor will they either descend with us into the underworld or rise again from the underworld. Faith, piety, continence, and kindness must be sought, and above all the knowledge of God must be pursued. But these things, vain and by their very nature ensnaring one into every compulsion to iniquity, must be avoided. And that the other ought rather to be sought for the hope of eternity, the Prophet adds, saying, etc.[^v2-xx-m008]
+
+**Cyprian, Letters, book 2, epistle 2.**
+
+Therefore there is one placid and faithful tranquility, one solid and firm and perpetual security: if someone, drawn out of these whirlwinds of a restless world, grounded in the station of a salutary harbor, lifts his eyes from earth to heaven, and
+
+<!-- source: PA115 -->
+
+admitted to the Lord's gift and now near his God in mind, glories that whatever seems lofty and great to others in human affairs lies within his own conscience.[^v2-xx-m009]
+
+**Chrysostom, on Luke, chapter 16, On Lazarus, sermon 2.**
+
+Indeed, if the truth may be confessed, even he is not rich who is surrounded by many resources, but he who does not need many things. Nor is he poor who possesses nothing, but he who desires many things. Learn from this that this is the boundary of poverty and wealth. If you see someone desiring many things, consider him the poorest of all, even if he possesses everyone's resources. Again, if you see someone not needing many things, call him wealthier, even if he possesses nothing. For we are accustomed to assess poverty and wealth by the mind's disposition, not by the measure of resources.[^v2-xx-m010]
+
+**In the same place.**
+
+But those who take what they have of their own in good part, who are content with their lot and do not look around at others' resources, ought to be considered the wealthiest of all, even if they are the neediest of all. For the wealthiest of all is not one who needs other people's things, but one who thinks that what he has is enough for him.[^v2-xx-m011]
+
+**Chrysostom, on John, chapter 1, homily 18.**
+
+I do not accuse those who have houses, fields, money, and slaves, provided that they use these things well, for frugality and as is fitting—that is, as a lord, not as a slave; that one possesses them, is not possessed by them; that one uses them, does not abuse them. For *chrēmata*, that is, money, is named from *chraomai* (χράομαι), which means “to use,” and precisely for this reason, that we may use it in necessities, not that we may preserve it. The latter belongs to a slave, the former to a lord and one who has authority over it. You did not receive riches to bury them in the earth but to distribute them liberally. If God had wished them to be preserved, he certainly would not have given them to man, but would have left them entrusted [to the earth].[^v2-xx-e002] But because he wishes them to be spent, he bestowed them upon us so that through them we might share with one another. One who preserves money is not its lord. But if you preserve it so that it may increase, certainly the best way of increasing it is that it should be distributed among all.[^v2-xx-m012]
+
+**Ambrose, Letters, book 7, epistle 44.**
+
+How blessed is one who has been able to cut away avarice, the root of vices! For avarice very often dulls human understanding and perverts opinions, so that people think gain is piety, and money, as it were, the reward of prudence. But the great reward of piety and gain of sobriety is to have enough for use. For what advantage do superfluous riches bring in this world, since in them there are neither aids to being born nor impediments to dying? For we are born into this world without covering, depart without provisions for the journey, and are buried without an inheritance.[^v2-xx-m013]
+
+**Augustine, On True Innocence, chapter 80.**
+
+We shall be shown to have many superfluous things among our resources,
+
+<!-- source: PA115-IA1 -->
+
+if we retain only what is necessary. For nothing suffices for those who seek vain things, and one who uselessly possesses things that would benefit the poor is in a certain way a retainer of another's property.[^v2-xx-m014]
+
+**Augustine, on John, tractate 26.**
+
+That man lives badly and is happy; this man lives justly and suffers. Let one who lives justly and suffers not be indignant. Within he has what that happy man does not have. Therefore let him not be saddened, not be worn away, not fail. That happy man has gold in his chest; this man has God in his conscience. The former has what perishes, and has it in a place from which it perishes. The latter has God, and one who cannot perish.[^v2-xx-m015]
+
+**Augustine, homily 30.**
+
+Gold and silver belong to one who knows how to use gold and silver. For even among human beings, someone is then to be said to have something when he uses it well. For what he does not handle justly, he does not hold by right. If he says it is his, this will not be the voice of a just possessor but the wickedness of an impudent usurper.[^v2-xx-m016]
+
+**Augustine, sermon 212, On the Season.**
+
+Poor in his cell, rich in his conscience. For one rich in conscience sleeps more securely on the ground than a rich person in purple.[^v2-xx-m017]
+
+**Augustine, Questions on the Old and New Testaments, question 32.**
+
+For those who are of good conduct are held to be rich before God, and the more contemptible they are in the world, the more honorable they are in heaven. For those who have the benefit of circumstances in enlarging their resources, if they acknowledge and understand God's will, because he gave the earth to all and commands his sun to rise upon everyone and pours forth rains without distinction—but the injustice of circumstances, or of a chance occasion, or need denies some what God gave to all—they themselves minister to them, so that, fulfilling God's will, they may be rich not only in the world, lest riches of a short time exclude eternal riches.[^v2-xx-m018]
+
+**Cyril, on John, book 4, chapter 4.**
+
+But even from the things themselves we can recognize how senseless and insane those are who admire a person for outward appearance, not for inward goods. For all the splendor of riches brings people an adventitious and perishable glory. But the splendor of virtue and of the inward person brings one's own natural riches, which do not customarily fall together with this flesh, but are in the soul, and fly away with it to the place where the Creator of all things has appointed. For there are many mansions with the Father. Therefore we ought to honor those whom we recognize as running by the splendor of their works toward inextinguishable glory, in whom inward beauty shines with every gift of virtue, rather than those distinguished by riches or glowing with earthly glory like little flowers.[^v2-xx-m019]
+
+**Bernard, sermon 4, In Advent.**
+
+Sons of Adam, avaricious and ambitious race, hear! What
+
+<!-- source: PA116 -->
+
+have you to do with earthly riches and temporal glory, which are neither true nor yours? Are not gold and silver red and white earth, which human error alone makes—or rather considers—precious? Finally, if these things are yours, take them with you. But when a person dies, he will not take everything, nor will his glory descend with him. Therefore true riches are not resources but virtues, which conscience carries with itself, so that it may become rich forever.[^v2-xx-m020]
+
+**Bernard, On the Song, sermon 21.**
+
+For a faithful person the whole world consists of riches. Entirely the whole, because its adverse and favorable things alike all serve him and work together for good. Therefore the avaricious person hungers for earthly things like a beggar; the faithful person despises them like a lord. The former begs while possessing; the latter preserves while despising.[^v2-xx-m021]
+
+**Decretum, case 14, question 4; and it is Augustine's, to Macedonius.**
+
+What shall I say of interest, which even the laws and judges themselves order to be paid? Is one who secretly takes something away or snatches it from a rich person crueler than one who slaughters a poor person by usury? Certainly these and things of this kind are certainly badly possessed, and I would wish them to be restored, but there is no judge through whom they may be recovered. Now let us prudently consider what is written: “For a faithful person the whole world consists of riches, but for an unfaithful person, not even a penny.” Do we not convict all those who seem to themselves to rejoice over their acquisitions, and do not know how to use them, of possessing another's property? For certainly what is possessed by right is not another's; but that is possessed by right which is possessed justly, and that justly which is possessed well. Therefore everything badly possessed is another's. But one possesses badly who uses badly.[^v2-xx-m022]
+
+**Ambrose, Letters, book 3, epistle 1.**
+
+And truly rich is one who can seem rich in God's sight, in whose sight the earth is small and the world itself narrow. But God knows only him to be rich who is rich for eternity, who stores away the fruits not of resources but of virtues. But who is rich before God except a quiet and modest spirit, which is never corrupted? Does he not seem rich to you who has peace of soul and the tranquility of repose, so that he desires nothing, is tossed by no storms of desires, does not disdain old things and seek new ones, and is not always needy amid the greatest riches because of his desiring? That peace is truly rich which surpasses every understanding. Rich is peace, rich modesty, rich faith. For the whole world is the faithful person's possession.[^v2-xx-m023]
+
+**Chrysostom, on Philippians, chapter 1.**
+
+He is not poor—not poor, I say—who has nothing, but he who desires many things. Conversely, he is not rich who possesses many things, but he who needs no one's resources. For what advantage will it bring if you possess the entire world, but lead a sadder life than those who have nothing usually lead? Human wills make people both rich and poor, not either the abundance or deficiency of money.[^v2-xx-m024]
+
+<!-- source: PA116-IA1 -->
+
+## Question III. What usury is lawful, permitted, pious, and Christian?
+
+**Answer.**
+
+**Cyprian, sermon 1, On Almsgiving.**
+
+For if God is lent to through alms to the poor, and when something is given to the least it is given to Christ, there is no reason why anyone should prefer earthly things to heavenly, or place human things before divine.[^v2-xx-m025]
+
+**In the same place.**
+
+Therefore, most beloved brothers, whose fear inclines toward God, and whose mind, the world now despised and trampled upon, is lifted toward things above and divine: with full faith, a devout mind, and continual work, let us offer service to the Lord. Let us give Christ earthly garments, to receive heavenly clothing; let us give worldly food and drink, being destined to come with Abraham, Isaac, and Jacob to the heavenly banquet. Lest we reap little, let us sow very much.[^v2-xx-m026]
+
+**In the same place.**
+
+Let the rich be ashamed of their barrenness and unhappiness. A widow—and a needy widow—is found at work. And although all the things that are given are bestowed upon orphans and widows, she gives who ought to have received, so that we may know what punishment awaits a barren rich person, since by this very example even poor people ought to work. And so that we may understand that all these things are given to God, and that when anyone does these things he merits God's favor, Christ calls those things God's gifts, and indicates that the widow cast two small coins among God's gifts, so that it may be increasingly manifest to us that one who has mercy on the poor lends to God.[^v2-xx-m027]
+
+**Basil, Psalm 14, sermon 5.**
+
+For one who has mercy on the poor hands something over to God at interest. Do you not wish to have the Lord of all things obligated to you for repayment? But if some rich person in the city promised you that he would pay on behalf of others, you would accept his surety. Yet do you not admit God as payer on behalf of the poor? Give the silver deposited to no purpose, without burdening it with additions, and it will go well for both. For the security of its keeping will fall to you, and the profit from its use to the one who received it. But if you seek an addition as well, be content with those things which come to you from the Lord; he himself will pay interest on behalf of the poor. Expect kindness from him who is truly kind.[^v2-xx-m028]
+
+**Basil, in the Sermon on that saying, “I Will Pull Down,” etc.**
+
+For just as grain fallen into the earth becomes gain for the one who cast it away, so bread thrown to the hungry yields manifold benefit afterward.[^v2-xx-m029]
+
+<!-- source: PA117 -->
+
+**Basil, Psalm 14, homily 4.**
+
+For even the one who asks here, being poor, asks you for a loan, showing you that rich person in heaven who pays you the debt on his behalf. For one who has mercy on the poor hands something over to God at interest. But the guarantor and surety and pledge deposited for the loan given is the kingdom of heaven. Therefore the Lord manifestly commands us, saying, “And do not turn away from one wishing to receive a loan from you.”[^v2-xx-m030]
+
+**In the same place, homily 5.**
+
+But what is the Lord's own counsel? “Lend to those from whom you do not hope that you will receive.” And what kind of loan is this, he says, to which no hope of repayment is attached? Consider, and you will admire the humanity both of the saying and of the lawgiver. When you wish to give to the poor on account of the Lord, the same thing is both a gift and a loan, because of the magnificence of the Lord who pays on his behalf, who, having received a few things through the poor person, will render great things for them.[^v2-xx-m031]
+
+**Basil, on Luke's saying, “I Will Pull Down My Barns,” etc.**
+
+And are you ungenerous about making expenditures through which you will attain such great glory? It is God who receives, angels who praise, all human beings from creation who proclaim you blessed. Eternal glory, the crown of righteousness, and the kingdom of heaven will be your rewards for making little of these corruptible things, of which you take no care, despising because of your enthusiasm for present things those things laid up in hope itself. Come, therefore, dispense your riches in various ways, becoming ambitious and splendid about spending on the needy. Let it also be said of you, “He scattered, he gave to the poor; his righteousness remains forever.” Do not be possessed of a burdensome mind, hovering over necessities and expecting them. Do not await a shortage of grain, so that you may then open your barns. For one who stores grain until the high price of provisions is accursed among the people. Do not hope for famine on account of gold, or common poverty on account of private wealth; do not become a retailer of human calamities; do not make God's wrath an occasion for acquiring money.[^v2-xx-m032]
+
+**Ambrose, book On Naboth, etc., chapter 7.**
+
+“He scattered, he gave to the poor; his righteousness remains forever.” What is better than this good, if you bestow upon the poor, in which you make God your debtor by a certain lending of piety? The goods are good if you open the barns of your righteousness, so that you may be bread for the poor, life for the needy, an eye for the blind, a father for orphaned infants. You have the means of doing this; what do you fear? I convict you by your own voice. You have many goods laid up for many years; you can abound for yourself and others. You have public fertility; why do you destroy your barns? I show you where you may better guard your grain, where you may hedge it well, where thieves cannot take it from you. Enclose it in the hearts of the
+
+<!-- source: PA117-IA1 -->
+
+poor, where no moth, no weevil consumes it, no old age corrupts it. You have as storehouses the bosoms of the needy; you have as storehouses the homes of widows; you have as storehouses the mouths of orphaned infants.[^v2-xx-m033]
+
+**In the same place, chapter 14.**
+
+I bring forward true things, because I establish the words of truth. “If you wish to be perfect,” he says, “sell all that you have, and give to the poor, and you will have treasure in heaven.” And do not be saddened when you hear this, lest it also be said to you, as was said to that rich young man, “How difficultly will those who have possessions enter God's kingdom!” Rather, when you read these things, consider that death can snatch those things from you, and a superior's power can take them away. Then, that you will be able to exchange little things for great, perishable for eternal, treasures of money for treasures of grace. These are corrupted; those remain. Consider that you do not possess these alone, for the moth possesses them, rust possesses them, which consumes money. Avarice has given you these partners. But see what debtors grace gives you. “The lips of the righteous will bless the one splendid in breads, and the testimony of his goodness will be.” It makes God the Father your debtor, who, for the gift by which the poor person has been helped, will pay interest like a debtor to a good creditor. It makes God's Son your debtor, who says, “I hungered, and you gave me food. I thirsted, and you gave me drink. I was a stranger, and you gathered me in. Naked, and you covered me.” Whatever has been bestowed upon one of the least, he says has been bestowed upon himself. You do not know, O human being, how to heap up riches. If you wish to be rich, be poor to the world, so that you may be rich to God. One rich in faith is rich to God. One who is rich in mercy is rich in God.[^v2-xx-m034]
+
+**Chrysostom, on Romans, chapter 13.**
+
+But if something is to be given on loan, we particularly seek out those whom we hope will give much; and we anxiously look around for those whom we think will be grateful when they receive. But here we do the opposite. For we leave God, who will render not merely a hundredfold but even that number increased by manifold interest. For what reason do you not give to him, who will certainly repay and will repay more than you lent? Perhaps because you think he will repay only after a long time? Yet he repays in this life.[^v2-xx-m035]
+
+**In the same place.**
+
+Whoever gave to God received a hundredfold, although they gave little. For tell me, I ask, what great thing did Peter give? Was it anything but a torn net and a rod? But God in turn opened to him the houses of the entire world, and laid open land and sea together, and granted that all should invite him into their homes—indeed, should sell what was theirs and bring it to his feet.[^v2-xx-m036]
+
+**Chrysostom, on Romans, chapter 3.**
+
+Therefore, moving every stone, let us take care to have Christ as our
+
+<!-- source: PA118 -->
+
+debtor. For this present time is the time for lending. Now, certainly, Christ is situated in need; if you now lend him nothing, when you depart from here he will certainly have no need of your things. For here he thirsts, here he hungers.[^v2-xx-m037]
+
+**Chrysostom, on Genesis, chapter 1, homily 3.**
+
+For, he says, one who has mercy on the poor lends to God. See the rare and admirable nature of this interest. One person receives, and another is bound by the loan. Nor is this alone wonderful, but also that in this kind of interest there is no place for ingratitude or any other loss. For not merely a simple repayment, as is common, is promised, but a hundredfold and more, only in the present age; but in the future, eternal life. And in the present life, if someone promised us only double for the things given by us, we would be ready to offer him all our substance, where there is great ingratitude, many frauds of the avaricious, and many who are considered sincere do not even pay the principal sum itself, sometimes unwilling because of ingratitude, often also unable because of poverty.
+
+Nothing of this sort can be thought of the Lord of all things, for the principal sum is safe, a hundredfold is promised here to those expending alms, and eternal life is laid up for the future. Therefore what defense will remain for us if we are negligent and do not hasten to receive a hundredfold for a few things, future things for present, eternal for temporal, and rather lock up money behind doors and bars, and cannot bear to share it—otherwise laid up in vain—with the needy, whose intercession we shall be permitted to use in the future age? For friends must be made for you from the mammon of iniquity, so that when you fail they may receive you into eternal tabernacles.[^v2-xx-m038]
+
+**In the same place, chapter 13, homily 34.**
+
+Therefore, attending not merely to the one who receives, let us be liberal in giving alms; but let us rather consider who he is who accounts what is bestowed upon the poor as spent upon himself, and promises payment for the gifts. And thus, looking toward him in mind, let us endeavor to give with great readiness, and make an ample sowing while there is still time, so that we may also reap abundantly. For one who sows sparingly, he says, will also reap sparingly. Therefore let us scatter those good seeds with a hand by no means sparing, so that we may reap much in its own time.[^v2-xx-m039]
+
+**In the same place, chapter 23, homily 48.**
+
+For our affairs are not all enclosed within this life, nor shall we always be in this foreign region, but not long afterward we shall return to our own homeland. Therefore let us do everything so that we shall not be needy elsewhere. For what advantage is it to leave many riches in a foreign
+
+<!-- source: PA118-IA1 -->
+
+region, but lack necessities in one's own country and homeland? Therefore, I ask, let us hasten while there is still time, so that we may transfer there even the things we have in this foreign land. For although they are very far apart, nevertheless the transport is easy, and we securely transfer there and lay up in a treasury that cannot be plundered whatever we send ahead through the hands of the poor. For their hands lay up the things given to them in heavenly storehouses.[^v2-xx-m040]
+
+**In the same place, chapter 39, homily 55.**
+
+Therefore let us pour out our resources upon the needy with a liberal mind, from those things which the Lord gave us; and what was given by him let us give to him again, so that thus it may again become ours with gain. For his liberality is so great that, although he receives from the things which he himself gave, nevertheless he does not consider that he receives his own, but promises that he will render them to us with great munificence, provided only that we are willing to do our part, and thus distribute to the poor as though depositing these things into the Lord's hands, knowing that whatever his hand receives he not only returns, but bestows upon us again multiplied, declaring the glory of his liberality.[^v2-xx-m041]
+
+**Chrysostom, on John, chapter 3, homily 24.**
+
+Now is the time of sowing; therefore now we must not gather, but scatter. Let us scatter so that we may gather, so that we may reap a harvest. For this time, as I said, calls us to sowing, so that we distribute, not gather; expend, not store away. Let us not despise the favorable time, but cast seed very abundantly, nor in any respect spare our resources, so that we may experience God's manifold reward and liberality toward us, by the grace and kindness of our Lord Jesus Christ.[^v2-xx-m042]
+
+**Basil, in the Sermon on that saying, “I Will Pull Down,” etc.**
+
+Imitate the earth, O human being; bring forth fruit as it does, lest you appear worse than an inanimate thing. It, therefore, nourishes fruits not for its own enjoyment but for your use. But you gather for yourself this fruit of beneficence which you ought to have shown. For the favors of good works return to those who have done them. You gave to the hungry, and what was given becomes yours, returning with an addition. For just as grain fallen into the earth becomes gain for the one who cast it away, so bread thrown to the hungry yields manifold benefit afterward.[^v2-xx-m043]
+
+**Ambrose, On Duties, book 1, chapter 11.**
+
+Nothing so commends a Christian soul as mercy, first toward the poor, so that you consider the offspring of nature common, which produces the fruits of the earth for everyone's use; so that you bestow what you have upon the poor person, and help your partner and one formed like you. You bestow a coin; he receives life. You give money; he considers it his substance. Your denarius is his wealth. Besides, he confers more upon you, since he is the debtor of salvation. If you
+
+<!-- source: PA119 -->
+
+clothe a naked person, you clothe yourself with righteousness. If you bring a stranger under your roof, if you receive the needy, he will acquire for you the friendships of the saints and eternal tabernacles. That favor is no small thing: you sow bodily things and receive spiritual things.[^v2-xx-m044]
+
+**Ambrose, book On Naboth the Jezreelite, chapter 11.**
+
+Whatever you confer upon the needy benefits you; whatever you spend upon the poor grows for you. It is written, “One who has mercy on the poor lends to God.” He himself is fed with food in the poor person, and already in these things is the fruit of mercy. It is sown on earth; it sprouts in heaven. It is planted among the poor; it shoots forth with God. “Do not say,” God says, “I shall give tomorrow.” He who does not permit you to say, “I shall give tomorrow,” how does he permit you to say, “I shall not give”? You do not bestow upon the poor person from your own, but return to him from his own. For you alone appropriate what is common and was given for everyone's use. The earth belongs to all, not to the rich. But fewer are those who do not use their own than those who use it.[^v2-xx-e013] Therefore you return a debt; you do not bestow what is not owed.[^v2-xx-m045]
+
+**Augustine, sermon 25, On the Words of the Lord.**
+
+Rich and poor are two things contrary to one another, but again they are two things necessary to one another. No one would be in need if they supported one another, and no one would suffer if both helped one another. The rich person was made on account of the poor, and the poor on account of the rich. It belongs to the poor person to pray, to the rich person to spend, to God to repay great things for small. From his little mercy a great abundance is born. The field of the poor is fruitful; it quickly returns fruit to its lords.[^v2-xx-m046]
+
+**In the same place.**
+
+Give to one who asks, so that you yourself may receive. Bestow upon the poor if you do not wish to be burned by flames. Give to Christ on earth, so that he may repay you in heaven.[^v2-xx-m047]
+
+**Augustine, homily 47.**
+
+Give from what God has given you; he himself made you rich, therefore return to him what is his. He himself says that he receives what is given to the poor; he proclaims that what has been sown in the poor person's heart has been bestowed upon himself.[^v2-xx-m048]
+
+**In the same place.**
+
+I gave you more so that you might have the means to give to the poor. I did not give to the poor person for this reason, that I might test you, not because I did not have the means to give to both, but through the poor person I wished to test you. It is I who made rich and poor; I appointed you a dispenser among my goods. Do mercy, because you will lose nothing and will not offend me who gave to you. Give; why do you hesitate? But if you give, I shall give more. Why do you claim for yourself alone what I gave to both? Why do you alone eat what I created for both?[^v2-xx-m049]
+
+**Gregory, in the Register.**
+
+Whatever is bestowed upon the poor, if weighed with subtle consideration, is not a gift but a loan, because what is given is without doubt received with multiplied fruit.[^v2-xx-m050]
+
+<!-- source: PA119-IA1 -->
+
+**Ambrose, book On Tobit, chapter 2.**
+
+The more grievous an evil usury is, the more praiseworthy is one who avoids it. Give money if you have it; let that which is idle for you benefit others. Give as though you would not receive it back, so that it may count as gain if it is returned. One who does not return the money will return gratitude. If you are defrauded of money, you will acquire righteousness; for righteous is one who has mercy and lends. If money is lost, mercy is acquired. For it is written: “One who does mercy lends to his neighbor.”[^v2-xx-m051]
+
+## Question IIII. What use of riches brings damnation, and what use is pious, good, and salutary? Etc.
+
+**Answer.**
+
+**Basil, on Luke's saying, “I Will Pull Down My Barns and Greater,” etc.**
+
+Consider, O human being, him who gave; be mindful of yourself: who are you? What do you dispense? From whom did you receive it? Why were you preferred to many? You are the minister of a good God, the steward of fellow servants. Do not think that everything was prepared for your belly; consider the things you have in your hands as belonging to others. For a short time they will affect you with joy, then they will perish as fleeting things. But an account to be rendered for these things is exacted from you precisely. Yet you keep everything enclosed behind doors and bars, and have it stopped up with seals; you lie awake amid cares and take counsel against yourself, using yourself as a foolish counselor: “What shall I do?” It was ready to say: “I shall fill the souls of the hungry, open the barns, and call all the needy.”[^v2-xx-m052]
+
+**In the same place.**
+
+Imitate the earth, O human being; bring forth fruit as it does, lest you appear worse than an inanimate thing. It, therefore, nourishes fruits not for its own enjoyment but for your use. But you gather for yourself this fruit of beneficence which you ought to have shown. For the favors of good works return to those who have done them. You gave to the hungry, and what was given becomes yours, returning with an addition. For just as grain fallen into the earth becomes gain for the one who cast it away, so bread thrown to the hungry yields manifold benefit afterward. Therefore let the end of agriculture be for you the beginning of heavenly sowing. “Sow,” he says, “for yourselves unto righteousness.” Why, therefore, are you anxious? Why do you torment yourself, striving to enclose riches in mud and bricks? A good name is better than many riches. But if you admire riches because of the honor arising from them, consider how much more conducive to glory it is to be called the father of innumerable children than to have innumerable staters in your purse. And you will leave money here even unwillingly; but you will carry the glory of good works to the Lord,
+
+<!-- source: PA120 -->
+
+when all the people standing around before the common judge will call you nourisher and benefactor, and confer upon you all the names of humanity.[^v2-xx-m053]
+
+**In the same place.**
+
+O how precious will that word seem to you on that day of judgment: “Come, blessed of my Father; possess the kingdom prepared for you from the laying of the world's foundations. For I hungered, and you gave me food; I thirsted, and you gave me drink; I was naked, and you clothed me.” Again, what horror and sweat and darkness will arise for you when you hear the condemnation: “Depart from me, accursed, into the outer darkness prepared for the devil and his angels. For I hungered, and you did not give me anything to eat; I thirsted, and you did not give me drink; I was naked, and you did not clothe me.” For there the plunderer is not accused, but one who did not share his goods is condemned.[^v2-xx-m054]
+
+**Ambrose, book On Naboth, etc., chapter 7.**
+
+Fruitfulness, riches, the abundance of the whole world ought to be the fertility of all. But you do not say this; rather, you say, “I shall pull down my barns.” Rightly will you destroy those from which no poor person goes away laden. The barns are receptacles of iniquity, not aids of piety. Rightly will he destroy who does not know how to build wisely. A rich person who does not know eternal things will destroy his own. He will destroy the barns because he does not know how to distribute his grain, but how to enclose it.[^v2-xx-m055]
+
+**In the same place.**
+
+For fruitfulness belongs to all; only to the miser is it gainful. He delights more in the enormity of prices than in the abundance of supplies, and prefers to have something which he alone may sell rather than something which he may sell with everyone. See him fearing lest the heap of grain overflow, lest, abounding beyond the barns, it be poured out among the poor and an occasion of some good be acquired for the needy. The rich person claims the earth's produce for himself alone, not because he wishes to use it himself, but to deny it to others.[^v2-xx-m056]
+
+**In the same place, chapter 13.**
+
+Hear plainly what kind of praise befits a rich person: “I delivered,” he says, “the poor person from the hand of the powerful, and I helped the orphan who had no helper. The blessing of one about to perish came upon me, and the widow's mouth blessed me. I put on righteousness; I was an eye for the blind, a foot for the lame; I was the father of orphans.” And below: “A stranger did not dwell before my doors, but my door stood open to everyone coming. But if I sinned shamelessly, I did not hide my fault; nor did I fear the multitude of the people so as not to announce before them if I allowed a weak person to go out of my door with an empty bosom. Also, if I held any debtor's bond, I tore it and returned it without delay, without recovery of the debt.” For why should I repeat also that he said that he had wept over every weak person and groaned when he saw a man in necessity, but himself amid good things? But then also that the days of evils had been worse for him when he saw that he had things and others were in need.[^v2-xx-m057]
+
+<!-- source: PA120-IA1 -->
+
+**Augustine, on John, tractate 41.**
+
+One who loves God does not love money much. And I, soothing weakness, did not dare say, “He does not love money,” but, “He does not love money much,” as though money should be loved, but not much. O, if we love God worthily, we shall not love coins at all. Money will be for you an instrument of pilgrimage, not an incitement to desire, something you use for necessity, not something you enjoy for delight. Love God, if what you heard and praise has accomplished anything in you. Use the world; let the world which you entered not capture you. You are making a journey; you came to go out, not to remain. You are making a journey; this life is an inn. Use money as a traveler in an inn uses a table, a golden cup, a little bed: intending to leave them, not remain.[^v2-xx-m058]
+
+**Cyprian, sermon 1, On Almsgiving.**
+
+You fear lest perhaps your patrimony fail if you begin to work liberally from it; and you do not know, wretched one, that while you fear lest your household property fail, life itself and salvation fail. And while you attend lest any of your things be diminished, you do not consider that you yourself are diminished, loving mammon more than your soul, so that while you fear lest you lose your patrimony on your own behalf, you yourself perish on behalf of your patrimony.[^v2-xx-m059]
+
+**In the same place.**
+
+Why do you increase the weight of your patrimony for your punishment, so that the wealthier you are to the world, the poorer you become to God? Divide your revenues with the Lord your God; share your fruits with Christ; make Christ a participant with you from the yield of earthly possessions, so that he may make you a coheir with himself of the heavenly kingdoms.[^v2-xx-m060]
+
+**Basil, on that saying of Luke, “I Will Pull Down the Barns,” etc.**
+
+“Whom,” he says, “do I injure if I retain and preserve my own?” What things, tell me, are yours? Having received them from where, did you bring them into life? Just as if someone, having occupied a place to watch in a theater, afterward prevents those entering, judging as his own private property what has been set out commonly for all according to use. Such are the rich. For they occupy common things beforehand and, by that very anticipation, make them private.[^v2-xx-m061]
+
+**Chrysostom, on Romans, chapter 3.**
+
+Why, therefore, do you deprive yourself of those things of which God wished you to be lord? For indeed he commanded you to contribute them to others precisely so that you might possess them rightly. For as long as you alone detain them, truly not even you yourself will have them. But as soon as you expend them upon others, then truly you yourself have received them. But what can be done by us that may equal Christ's love? He himself poured out blood for enemies; but we do not even give money for one who has deserved well. He gave his own blood; but we do not even give money, which nevertheless is not ours. He went first; we do not even follow afterward. He acted for our salvation; but we do not even act for our own benefit.[^v2-xx-m062]
+
+**Augustine, homily 7.**
+
+You think you give; be unwilling to take away, and you have given. One to whom you give rejoices; one from whom you take away weeps. Which of these two will God hear? You say to him,
+
+<!-- source: PA121 -->
+
+to whom you have given, “Give thanks, because you received.” But another says to you from the other side, “I groan, because you took away.” And you took almost everything, and gave that man a little. If you had given to the needy everything you had taken from another, God does not love even such works. God says to you: “Fool, I commanded you to give, but not from another's property. If you have something, give from your own. If you do not have anything to give from your own, it will be better to give to no one than to despoil another.”[^v2-xx-m063]
+
+**Augustine, homily 47.**
+
+Give to the needy, confer upon one who does not have, assist one perishing from hunger. It is cruel not to give from what you have to one whom you know not to have; it is grievous not to sustain the needy person's poverty from your abundance. Hence we are always scourged in our crops, because we do not do good to the needy. In fact, if you consider, O human being, whence come losses, dangers, and false accusations, except from our barrenness?[^v2-xx-m064]
+
+**Augustine, sermon 62, To the Brothers.**
+
+There are many who hope that they make alms from others' tears. They despoil one, clothe another; they empty one, refresh another with someone else's things. Alms acquired with iniquity are an abomination before God.[^v2-xx-m065]
+
+**Augustine, book On the Christian Life, chapter 12.**
+
+But others consider themselves justified in this, that they make a little almsgiving from the substance of the poor, and bestow upon one person a very little from that which they took away from very many. One is fed from that through which more hunger, and barely a few are covered from the spoils of many. God does not seek such alms, nor does he wish piety to be offered to one from cruelty to another. For it is better for you not to make alms than, in order to do little for a few, to strip very many, and to despoil very many who are clothed so that you may clothe one. God approves those alms which are ministered from just labors, as it is written: “Honor God from your just labors, and offer him firstfruits from the fruits of your righteousness.” For he abominates and rejects those alms which are offered from others' tears. For what advantage is it if one blesses you from that for which more curse you? Or what do alms conferred from another's substance bring you? In fact, one must not fear that God does not have the means to feed his poor unless you seize another's property.[^v2-xx-m066]
+
+**Distinction, case 14, question 5.**
+
+No one who robs, if when dying he has the means to restore, will be saved. If he cannot find those to whom the things belonged, let him bestow them upon the Church or the poor.[^v2-xx-e003][^v2-xx-m067]
+
+**Jerome.**
+
+That Crates the Theban, once a very rich man, when he was going to Athens to practice philosophy, cast away a great weight of gold, nor did he think that he could possess both virtues and riches together. We, loaded down with gold, follow the poor Christ; and, under the pretext of almsgiving, brooding over our former resources, how can we faithfully distribute another's things when we fearfully keep back our own?[^v2-xx-m068]
+
+**Augustine, Psalm 10.**
+
+The men of riches have slept their sleep, and the men of riches have found nothing
+
+<!-- source: PA121-IA1 -->
+
+in their hands. For they slept in their desires; it delights them. That sleep passed, that life passed, and they found nothing in their hands, because they placed nothing in Christ's hand. Do you wish to find something in your hands afterward? Do not now despise the poor person's hand, and regard empty hands if you wish to have full hands.[^v2-xx-m069]
+
+**Origen, on Job, tractate 1.**
+
+When someone has become rich, let him not trust in gold, nor attend to the storing of silver, but let him store these things in the commandments of the Most High, and give them in alms to the poor; rather, let him sow and scatter them widely through the souls of the wretched, through the mouths of the hungry, or the mouths of the weak, through the destitute and wretched, according to what was said: “Sow for yourselves unto righteousness, so that you may reap the fruit of life”; and, “He scattered, he gave to the poor; his righteousness remains forever.” But such a person reaps manifoldly on the day of resurrection.[^v2-xx-m070]
+
+**Cyprian, tractate 2, On the Dress of Virgins.**
+
+Let the poor perceive you as rich; let the needy perceive you as wealthy. Lend your patrimonies to God; feed Christ; entrust your treasures there, where no thief digs through, where no lurking robber breaks in. Acquire possessions for yourself, but rather heavenly ones. More in the same place.[^v2-xx-m071]
+
+**Cyprian, sermon 1, On Almsgiving.**
+
+For whatever belongs to God is common in our use, nor is anyone restricted from his benefits and gifts so that the whole human race may not equally enjoy divine goodness and generosity. Thus day equally illuminates, the sun shines, rain waters, the wind breathes, and those who sleep have one sleep; the splendor of stars and moon is common. By this example of equality, one who as a possessor on earth shares his revenues and fruits with the brotherhood, while he is common and just in gratuitous gifts, is an imitator of God the Father.[^v2-xx-m072]
+
+**Basil, Sermon in Famine and Drought.**
+
+Let us who possess reason not appear crueler than beasts. For they use in common by nature those things which grow from the earth, and flocks of sheep graze upon one and the same mountain, and very many horses take fodder on one and the same plain, and all individually yield to one another the necessary enjoyment of those things needed for sustenance. But we hide in our bosom those things which are common. We alone have those things which belong to many. Let us revere the Greeks' accounts full of love toward human beings. Among some of them a law endowed with humanity made one table, common foods, and nearly one hearth for a people of immense multitude. Let us leave outsiders and come to the example of the three thousand, and emulate the first ordering of Christians: how all things were common to them—life, soul, concord, a common table, an undivided brotherhood, unfeigned love, making many bodies one, fitting different souls to one agreement.[^v2-xx-m073]
+
+<!-- source: PA122 -->
+
+**Lactantius, book 6, chapter 12, On True Worship.**
+
+This is the greatest and truest fruit of riches: to use resources not for one's own pleasure alone, but for the salvation of many; not for one's own present enjoyment, but for righteousness, which alone does not perish. Therefore one must hold in every way that the hope of receiving be altogether absent from the duty of mercy. For the reward of this work and duty must be expected from God alone. For if you expect it from a human being, this will no longer be humanity but lending a benefit at interest. Nor can one seem to have deserved well who offers what he does not to another but to himself. And yet the matter comes to this: what someone offers to another, hoping for no advantage from him, he truly offers to himself, because he receives a reward from God.[^v2-xx-m074]
+
+**Ambrose, book On Naboth, chapter 15.**
+
+The possession ought to belong to the possessor, not the possessor to the possession. Therefore whoever does not use his patrimony as a possession, who does not know how to bestow upon the poor and dispense, is the slave, not the lord, of his resources, because he guards another's things as a servant and does not use his own as a lord.[^v2-xx-m075]
+
+**Ambrose, On Duties, book 1, chapter 28.**
+
+For nature poured forth all things for all in common. For God thus commanded all things to be generated, so that sustenance might be common to all, and the earth, therefore, might be a certain common possession of all. Nature therefore generated common right; appropriation made private right. In this place they say it pleased the Stoics that all things which are born on earth were created for human use, but that human beings were born for the sake of human beings, so that they might benefit one another among themselves.[^v2-xx-m076]
+
+**In the same place, chapter 25.**
+
+For the wise and righteous person the whole world consists of riches. The righteous person holds common things as his own, his own as common.[^v2-xx-m077]
+
+**Ambrose, On Naboth, chapter 13.**
+
+A naked person cries before your house, and you neglect him, and are anxious about which marbles to clothe your pavements with. A poor person seeks money and does not have it; a human being asks for bread, and your horse chews gold beneath its teeth. But precious ornaments delight you, while others have no grain. How great a judgment do you take upon yourself, O rich person? The people hunger, and you close your barns; the people lament, and you turn your jewel. Unhappy one, in whose power it lies to defend the souls of so many from death, but the will is absent. The gem of your ring could preserve the life of the whole people.[^v2-xx-m078]
+
+**Gregory Nazianzen, Oration.**
+
+Give a little to him from whom you have very much. Give everything to him who freely bestows everything upon you. You will never surpass God's magnificence, even if you leave all that you possess, even if you add yourself to your resources, since giving to God is receiving. For however much you bring, there is always more remaining, and you will give nothing that is your own, since all things are from God. For just as it is impossible that anyone should surpass
+
+<!-- source: PA122-IA1 -->
+
+his own shadow, which accompanies him everywhere and always follows however far he advances, or should always exceed by his bodily stature the height of his head which stands above him: so neither can we surpass God by those things which we expend. For we give him nothing except his own, nor things which exceed his liberality.[^v2-xx-m079]
+
+**In the same place.**
+
+By no means, brothers and friends, let us become evil dispensers of those things which have been granted to us, so that we may not hear Peter saying, “Be ashamed, you who retain another's things.” But rather let us imitate God's equality, and no one will be poor; let us not labor in gathering and preserving while others labor in poverty.[^v2-xx-m080]
+
+**Ambrose, Letters, book 7, epistle 44.**
+
+A little with the fear of God is better than great treasures without fear. A person's riches ought to advance toward the redemption of the soul, not toward destruction. And treasure is redemption if someone uses it well, and again is a snare if someone does not know how to use it. For what is a person's money except a certain provision for the journey—much of it a burden, a moderate amount useful?[^v2-xx-m081]
+
+**In the same place.**
+
+Therefore one who does not wish to lose what is perpetual must not snatch from others what is temporal.[^v2-xx-m082]
+
+**Ambrose, sermon 81.**
+
+Remember, O human being, who he is who bestowed yourself upon you; call to mind who you are. You are God's servant, and the dispensation of the Lord's resources has been entrusted to you. Therefore remember who it is who enjoins upon you the duty of dispensing to his household. What is it that the duty of bestowing is assigned to you by a good and just God, while the necessity of being needy is imposed upon others? Therefore recognize yourself as the dispenser to your fellow servants from the Lord's resources, and do not consider that the earth produces everything for your belly and delights. Recognize the things you hold in your hands as entrusted to you rather than granted.[^v2-xx-m083]
+
+## Question V. How fleeting and slippery is the nature of riches?
+
+**Answer.**
+
+**Basil, Psalm 61.**
+
+The nature of riches is fleeting; it slips past its possessors faster than a torrent. Just as a river which is carried from on high indeed approaches those standing on the bank, but as soon as it touches them immediately withdraws, so also the readiness of riches has a very swift and slippery approach, accustomed to exchange one person for another. Today the field belongs to this man, tomorrow to another, and a little afterward to another. Look upon houses in the city: how many names, since they were
+
+<!-- source: PA123 -->
+
+built, have they changed, bearing a different name from each different possessor? And gold, always flowing away from its holder's hands, passes to another, and from him to another. It is more possible to contain water grasped in the hand than to preserve riches durably.[^v2-xx-m084]
+
+**Basil, Psalm 61, sermon 10.**
+
+If you see someone exceedingly rich, do not proclaim his life blessed. If money flows in from many places and wealthy fountains, do not embrace its abundance. “If riches flow”: admire the expression; the nature of riches is fleeting, it slips past its possessors faster than a torrent, accustomed to exchange one person at one time for another.[^v2-xx-m085]
+
+**Chrysostom, on Genesis, chapter 1, homily 1.**
+
+For all human and carnal things are such that before they arrive they fly away. Such a thing are delights, such a thing human glory and power, such a thing riches, such a thing all the prosperity of this life, having nothing firm, nothing stable, nothing fixed, but running past more than the streams of rivers, and leaving naked and alone those who gape after such things. But spiritual things are not such; rather, contrary to these, they are firm and immovable, admitting no change, extending into every age. Therefore how great a folly would it be to exchange changing things for immovable, temporal for eternal, things remaining perpetually for those which fly away, and those things which will produce grievous punishments for us there for those which will bring the highest happiness in the future age?[^v2-xx-m086]
+
+**Ambrose, On Duties, book 1, chapter 49.**
+
+Often what an avaricious person has heaped up with the greatest anxiety a luxurious heir squanders in headlong expenditure, and a foul glutton, blind to present things and heedless of the future, swallows in a certain whirlpool what was long sought. Often also the hoped-for successor acquires hostility for his share of the inheritance and, by a swift death, transfers the advantage of the succession added to strangers. Why, therefore, do you vainly weave a spider's web, which is empty and without fruit, and suspend like nets useless supplies of riches, which even if they flow bring no advantage, but rather strip you of God's image and clothe you with the earthly one's image?[^v2-xx-m087]
+
+## Question VI. How do scattered riches remain and increase, and retained riches vanish?
+
+**Answer.**
+
+If you fear and dread lest, if you begin to work very much,[^v2-xx-e007] you may perhaps be reduced to scarcity when your patrimony is exhausted by ample working, be fearless in this matter, be secure. That from which expenditure is made for Christ's uses, from which a heavenly work is celebrated, cannot be exhausted. Nor do I promise you this on my own authority, but on the faith of the holy Scriptures and the authority of the divine promise. The Holy Spirit speaks through Solomon and
+
+<!-- source: PA123-IA1 -->
+
+says, “One who gives to the poor will never be in need; but one who turns away his eyes will be in great scarcity,” showing that the merciful and those who work cannot be in need, but rather that the sparing and barren afterward come to poverty.[^v2-xx-m088]
+
+**In the same place.**
+
+God feeds the birds, and, providing daily nourishment for sparrows, neither drink nor food is lacking to those who have no perception of divine things. Do you think anything will be lacking to a Christian, to God's servant, to one devoted to good works, to one dear to his Lord? Unless you think that one who feeds Christ is not fed by Christ himself, or that earthly things are lacking to those to whom heavenly and divine things are bestowed. Whence this unbelieving thought, and whence that impious and sacrilegious meditation? What does a faithless breast do in the house of faith? Why is one who does not believe Christ at all called and said to be a Christian?[^v2-xx-m089]
+
+**Basil, in the Sermon to the Rich.**
+
+But nevertheless what I am about to say will perhaps seem contrary to expectation; nevertheless it is truer than any reality. Riches scattered in the manner which the Lord advises customarily remain, but retained riches are alienated. If you guard them, you will not have them; if you scatter them, you will not lose them. For he scattered, he gave to the poor; his righteousness remains forever.[^v2-xx-m090]
+
+**Chrysostom, on Romans, chapter 3.**
+
+Therefore let us despise money, lest we despise Christ. Let us despise money, I say, so that we may also enjoy money. For if we detain it here, we shall utterly lose it both in this age and in the future. But if we expend it liberally, in the other life we shall enjoy great abundance. Therefore whoever wishes to become rich, let him become poor so that he may be rich; let him consume so that he may collect, scatter so that he may gather.[^v2-xx-m091]
+
+**Chrysostom, 1 Corinthians 15.**
+
+But if anyone does not hear these things, but, still bound to needy things, is held by the pursuit of vices, I would wish him to recall the food of manna and shudder at the example of the punishment inflicted there. For what then happened we see happen to the avaricious. What, therefore, happened? Worms swarmed there from avarice. The same happens also in these foods. The measure is the same for all; we all fill one belly, and with you who pursue pleasure there is more dung.[^v2-xx-m092]
+
+**Ambrose, book On Naboth, chapter 11.**
+
+If you draw nothing from a well, it is easily corrupted by its inactive and degenerate idleness; but when exercised, it grows bright to look at and sweet to drink. So also a heap of riches, sandy in its accumulation, is beautiful in use, but held useless in idleness.
+
+Feed one dying of hunger; for whoever you are who could preserve a human being by feeding him, if you have not fed him, you have killed him by hunger.[^v2-xx-m093]
+
+**Augustine, sermon 25, On the Words of the Lord.**
+
+If we sent something ahead of ourselves, we would not come to an empty lodging.
+
+<!-- source: PA124 -->
+
+For what we give to the poor we send ahead of ourselves; but what we seize, we leave entirely here.[^v2-xx-m094]
+
+**Chrysostom, on John, chapter 1, homily 18.**
+
+A merchant, sailing, spends money upon many people so that he may afterward gain. A farmer, casting seeds into the earth, is exercised by continual daily labor so that he may receive more from it. But here there is no need of such great labor; no ship must be built, no oxen yoked, no earth plowed; no storms, no intemperance of the air, no force of hail must be feared; no waves, no rocks must be encountered. This sailing, this sowing needs only one thing: that riches be scattered. All the rest will be accomplished by that farmer of whom Christ says, “My Father is the farmer.”[^v2-xx-m095]
+
+**Basil, on Luke's saying, “I Will Pull Down.”**
+
+But if you are willing to believe me, with all the doors of your storehouses opened, you will provide riches an ample passage and exit, just as for a great river approaching fruitful land through infinite streams: thus permitting riches themselves to flow away by various paths to the houses of the poor. Wells become more beautiful while they are drained, but when abandoned and quiet they stink. So riches resting and stored away are useless. But those which are moved and transferred are useful in common and fruitful.[^v2-xx-m096]
+
+**Ambrose, book On Naboth.**
+
+For God gives you fruitfulness so that he may either conquer or condemn your avarice, so that you cannot have an excuse. But what he wished to be born through you for many, you reserve for yourself alone; indeed, you also take it away from yourself. For you would preserve it more for yourself if you distributed it to others. For the fruits of good gifts are turned back toward those themselves who have conferred them, and the favor of liberality returns to the author of a good work. Finally, it is written, “Sow for yourselves unto righteousness.” Be a spiritual farmer; sow what benefits you. A good sowing is in the hearts of widows. If the earth returns to you fruits more abundant than it received, how much more will the reward of mercy return multiplied what you have given?[^v2-xx-m097]
+
+## Question VII. Is anyone exempt from the debt of distribution on account of children? Should riches be gathered and preserved on account of children?
+
+**Answer.**
+
+**Cyprian, sermon 1, On Almsgiving.**
+
+That widow in the third book of Kings did not, as a mother, take from her children what she gave to Elijah, but rather cared for her children by what she did kindly and piously, so that from this it may appear how greatly one sins in the Church who, preferring himself and his children to Christ, preserves his riches and does not share his abundant patrimony with the poverty of the needy. “But there are many children in the house, and the numerousness of children restrains you from liberally persisting in good
+
+<!-- source: PA124-IA1 -->
+
+works.” Yet for this very reason you ought to work more, because you are the father of many dear pledges; there are more on whose behalf you entreat God. The offenses of many must be redeemed, the consciences of many prayed for, the souls of many redeemed.[^v2-xx-m098]
+
+**In the same place.**
+
+Therefore, if you truly love your children, if you show them the full and paternal sweetness of charity, you ought to work more, so that you may commend your children to God by just working, and not think of a father for your children who is both temporal and weak, but provide him who is the eternal and firm father of spiritual children. Assign to him your resources which you preserve for heirs. Let him be guardian to your children, he their curator, he their protector by divine majesty against all worldly injuries.[^v2-xx-m099]
+
+**In the same place.**
+
+A patrimony entrusted to God is neither snatched by the commonwealth, nor invaded by the treasury, nor overturned by any legal false accusation. An inheritance is placed in safety which is preserved by God as guardian. This is providing for dear pledges for the future; this is caring with paternal piety for future heirs, according to the faith of holy Scripture, which says: “All day he has mercy and lends, and his seed will be in blessing.”[^v2-xx-m100]
+
+**In the same place.**
+
+Therefore you are a transgressing and betraying father unless you faithfully care for your children, unless you provide for their preservation by religious and true piety. You who strive to commend your children to the devil rather than to Christ by an earthly rather than a heavenly patrimony offend twice and admit a double crime: that you do not prepare the help of God the Father for your children, and that you teach your children to love patrimony more than Christ.[^v2-xx-m101]
+
+**In the same place.**
+
+But neither, most beloved brothers, should this matter restrain and recall a Christian from good and just works—that someone should consider himself able to be excused by the benefit of children—since in spiritual expenditures we ought to consider Christ, who professed that he receives, and we ought to prefer to our children not fellow servants but the Lord, he himself instructing and admonishing: “One who loves,” he says, “father or mother above me is not worthy of me; and one who loves son or daughter above me is not worthy of me.”[^v2-xx-m102]
+
+**In the same place.**
+
+For if God is lent to through alms to the poor, and when something is given to the least it is given to Christ, there is no reason why anyone should prefer earthly things to heavenly or place human things before divine. Thus that widow in the third book of Kings, when in drought and famine, everything being consumed, she had made a hearth-baked bread from the little flour and oil which remained, after consuming which she would die with her children, Elijah came and asked that first something be given him to eat, and then that she with her children eat what remained from it. Nor did she hesitate to obey, or
+
+<!-- source: PA125 -->
+
+as a mother in famine and poverty prefer her children to Elijah. Rather, in God's sight what pleases God is done, while what was sought is offered promptly and gladly, and not a portion from abundance but the whole from a little is given, and, while the children hunger, another is fed first, nor in scarcity and famine is food considered before mercy, so that, while in a salutary work life is carnally despised, the soul may be spiritually preserved.
+
+Therefore Elijah, bearing the type of Christ and showing that he returns repayment to individuals for mercy, answered and said: “Thus says the Lord: the jar of flour will not fail, and the vessel of oil will not diminish until the day on which the Lord will give rain upon the earth.” According to the faith of the divine promise, what the widow offered was multiplied and heaped up; and as just works and the merits of mercy received increase and growth, the vessels of flour and oil were filled. Nor did the mother take from her children what she gave to Elijah, but rather cared for her children by what she did kindly and piously. And she did not yet know Christ, had not yet heard his precepts; not redeemed by his cross and passion, she was not repaying food and drink for blood: so that from this it may appear how greatly one sins in the Church who, preferring himself and his children to Christ, preserves his riches and does not share his abundant patrimony with the poverty of the needy.[^v2-xx-m103]
+
+**Augustine, On the Ten Strings, chapter 12.**
+
+Do not spare perishable treasures, vain treasures; do not increase money under an image of piety. “I preserve it,” you say, “for my children.” A great excuse! “I preserve it for my children”; let us see. Your father preserves for you; you preserve for your children; your children for their children; and so through everyone, and no one is going to do God's precepts. Why do you not rather spend everything upon him who made you from nothing? He who made you himself feeds you; from the things which he made he himself feeds your children also. For you do not better entrust your patrimony to your son than to your Creator.[^v2-xx-m104]
+
+**Augustine, homily 48.**
+
+But you will say: “I have children for whom to labor; I have people for whom to provide; I have people for whom to take the greatest care.” What care do you take for your children? To overwhelm them with the tears of the wretched? This is not loving children, but rather killing them.[^v2-xx-m105]
+
+**In the same place.**
+
+O how many are born poor and afterward become rich! How many are left a great inheritance and afterward are reduced to scarcity! Therefore, if it belongs to God to make poor, it also belongs to him to enrich. Why do you make yourself a provider for your children? Why do you seize things which you do not know will perhaps remain after you, and nourish perpetual punishment for yourself, and leave sorrow to your children?[^v2-xx-m106]
+
+<!-- source: PA125-IA1 -->
+
+**Basil, Sermon to the Rich.**
+
+See that you do not make riches heaped up by immense labors into material for others' sins; then you will be found paying a double punishment, both on account of the things which you yourself did unjustly and of those things for whose perpetration you supplied provisions to another. See more in the same place.[^v2-xx-m107]
+
+**Chrysostom, on Romans, chapter 3.**
+
+Therefore let us not look toward this, how to leave our children rich, but how to leave them distinguished by virtue. For once they begin to rely upon the riches left to them, they will admit care for no other thing, since they already have the means to conceal the wickedness of their conduct, namely through abundance of riches. But if they recognize themselves stripped of every consolation of riches, they will attempt everything so that by virtue itself they may also acquire very great safeguards for their poverty. Therefore, that we may leave virtue to them, take care not to leave riches.[^v2-xx-m108]
+
+**In the same place.**
+
+After our death, if, besides their being deprived of our presence and being of youthful age, we also allow them power over riches, what else, I ask, do we do than thrust the wretched and afflicted into infinite precipices, throwing fire upon fire and pouring oil into a powerful furnace? Therefore, if you wish to leave them rich, leave God as their debtor.[^v2-xx-m109]
+
+## Question VIII. Can riches be acquired without fraud and deceit?
+
+**Answer.**
+
+**Chrysostom, 1 Corinthians 15.**
+
+Resources cannot be snatched and heaped up except to another's loss. In spiritual things it is otherwise. Indeed, on the contrary, no one learns alone unless he helps another together with himself. For as long as you help no one, you cannot learn. For in other things sharing produces decrease; in spiritual things, increase. One who shares nothing is reduced to poverty and brings extreme punishment upon himself. Let the one who buried the talent be a demonstration.[^v2-xx-m110]
+
+**Basil, in the Sermon to the Rich.**
+
+Riches scattered in the manner which the Lord advises customarily remain, but retained riches are alienated. If you guard them, you will not have them; if you scatter them, you will not lose them.[^v2-xx-m111]
+
+**Ambrose, on Ephesians, chapter 5.**
+
+To teach that avarice is a dangerous thing, Paul calls it idolatry, because no sin is greater. Therefore let us see why avarice is called idolatry. Idolatry appropriates and claims God's honor for a creature, when in the name of divinity, which belongs to the Creator alone, it asserts that the creature is a participant with him. But avarice is for this reason equated with it: because the avaricious person appropriates for himself and stores away those things which belong to God, like it; and what he granted in common for the uses of all,
+
+<!-- source: PA126 -->
+
+avarice denies, when it gathers these things to itself precisely so that others may not use them. This thing causes them to sell dearly, so that the poor may not live. For if they were not stored away, the abundance of all things would produce cheapness; finally, among the ancients, because there was no avarice, there was no dearness. Rightly, therefore, it was compared to idolatry, because it harms many, similarly hostile to the Creator. For God wishes and commands that the poor be helped from those things which he created; avarice contradicts. See whether it can be without the devil.[^v2-xx-m112]
+
+**Jerome, to Hedibia.**
+
+For all riches descend from iniquity, and unless one has lost, another cannot find. Hence also that common saying seems to me most true: “A rich person is either unjust or the heir of an unjust person.”[^v2-xx-m113]
+
+## Question IX. How is the entrance of the rich into the kingdom of heaven possible and impossible?
+
+**Answer.**
+
+**Jerome, to Ctesiphon, dialogue 1.**
+
+For just as a camel cannot enter through the eye of a needle, so also a rich person does not enter the kingdoms of heaven. Or if you can show that a rich person enters the kingdoms of heaven, it follows that a camel also enters through the eye of a needle. Nor should you set before me as an example Abraham and the rest whom we read in the Old Testament as rich, that as rich people they entered the kingdoms of heaven, since, using their very riches for good works, they ceased to be rich; indeed, since they were rich not for themselves but for others, and ought to be called God's dispensers rather than rich.[^v2-xx-m114]
+
+**Augustine, Psalm 72.**
+
+In Christ's name and in his fear I exhort you: whoever you are who do not have these things, do not desire them; whoever have them, do not presume upon them. See, I have told you: I do not say you are condemned because you have them, but you are condemned if you presume upon such things, if you are puffed up because of such things, if because of such things you seem great to yourselves, if because of such things you do not recognize the poor, if because of an outstanding vanity you forget the common condition of the human race.[^v2-xx-m115]
+
+**Augustine, On the Words of the Lord.**
+
+It is difficult for one who is rich not to be proud. Remove pride; riches will not harm.[^v2-xx-m116]
+
+**Augustine, Questions on the Old and New Testaments, question 75.**
+
+Therefore whoever holds his resources in such a way that he does not have his hope in them, but is ready to cast them away for faith, walks the way by which one goes to Christ our Lord.[^v2-xx-m117]
+
+**Tertullian, To His Wife, book 2.**
+
+For if the kingdoms of heaven belong to the poor, because they do not belong to the rich, the rich person will find more in a poor person through a greater dowry.[^v2-xx-m118]
+
+**Ambrose, sermon 10.**
+
+For just as the small opening of a needle does not permit a camel, a twisted and misshapen animal,
+
+<!-- source: PA126-IA1 -->
+
+to pass through, so also the narrow gate of heaven by no means permits a rich person, avaricious and deceitful, to enter. For therefore we are born naked into the world, and naked we also approach the washing, so that naked and unencumbered we may also hasten to heaven's gate. But how incongruous and absurd it is that one whom his mother bore naked, whom the Church received naked, should wish to enter heaven rich![^v2-xx-m119]
+
+**Jerome, to Hedibia.**
+
+It is easier for a camel to pass through the eye of a needle than for a rich person to enter God's kingdom. But this is not so much difficult as impossible. For it can never happen that a camel passes through the eye of a needle; therefore a rich person will never be able to enter the kingdoms of heaven. But the camel is twisted and bent, and is weighed down by a heavy load. Therefore we also, when we enter crooked paths and leave the Lord's straight way, and are burdened with the world's riches or the weight of offenses, cannot enter God's kingdom.[^v2-xx-m120]
+
+**Jerome, On Preserving Widowhood.**
+
+“Amen, I say to you, a rich person will enter the kingdom of heaven with difficulty. And again I say to you: it is easier for a camel to pass through the eye of a needle than for a rich person to enter the kingdom of heaven.” Otherwise Zacchaeus the tax collector, whom Scripture mentions as very rich, will seem to have been saved contrary to this sentence. But how that which is impossible among human beings becomes possible with God is taught by the counsel of the Apostle writing to Timothy: “Command the rich of this age not to think proudly, nor to hope in the uncertainty of their riches, but in the living God, who provides us all things abundantly for enjoyment. Let them do good, be rich in good works, bestow readily, share, lay up for themselves a good foundation for the future, so that they may lay hold of true life.” We have learned how a camel can enter through a needle's eye, how a twisted animal, having laid aside the weight of its burdens, may take to itself the wings of a dove and rest in the branches of the tree which grew from a mustard seed.[^v2-xx-m121]
+
+**In the same place.**
+
+Nor do resources harm the rich person if he uses them well, nor does poverty make the poor person more commendable if amid squalor and need he does not avoid sins. The patriarch Abraham and daily examples supply us testimony of both things: of these, the former was God's friend amid the greatest riches, while others, daily caught in crimes, pay penalties to the laws.[^v2-xx-m122]
+
+**Jerome, Consolation to Julia.**
+
+The flame of Gehenna received the rich person clothed in purple. Poor Lazarus, full of sores, whose rotten flesh dogs licked, and who barely sustained his wretched soul from the crumbs of the wealthy man's table, is received into Abraham's bosom and rejoices in so great a patriarch as father. It is difficult, indeed impossible, that someone should enjoy both present and future goods, that he should fill his belly here and his mind there, that he should pass from delights to delights, that he should be first in both ages, that he should appear glorious both in heaven and on earth.[^v2-xx-m123]
+
+<!-- source: PA127 -->
+
+## Question X. Should money be received on loan at interest?
+
+**Answer.**
+
+**Basil, Psalm 14, homily 4.**
+
+To take a loan is the beginning of lying, an occasion of ingratitude, faithlessness, and perjury. The words of one receiving a loan are one thing, and another when the loan with interest is demanded back from him.[^v2-xx-m124]
+
+**Basil, in the same place.**
+
+But when you receive a loan at interest, you will neither become rich nor retain your liberty. One who received a loan is the slave of him who gave the loan, and a hired slave bearing inescapable servitude. Dogs become tame when they receive; a moneylender becomes more irritated when he receives. For he does not cease barking, but demands more; if you swear, he does not believe.[^v2-xx-m125]
+
+**In the same place.**
+
+Poverty produces no disgrace. Why, therefore, do we acquire reproaches for ourselves from debt? No one cures a wound with a wound, nor heals evil by evil, nor corrects poverty by interest. Are you rich? Do not take a loan. Are you poor? Do not take a loan. For if you are rich, you do not need a loan. But if you have nothing, you will not repay the loan.[^v2-xx-m126]
+
+**Chrysostom, on Matthew, chapter 5.**
+
+A usurer's money is like the bite of an asp. For one struck by an asp goes into sleep as though delighted, and dies through the sweetness of slumber, because then the poison secretly runs through all his members. Thus one who receives under interest feels it for a time as a benefit, but the interest runs through all his resources and turns the whole into debt.[^v2-xx-m127]
+
+**Council of Elvira.**
+
+If a layman is proved to have received interest, and, having been corrected, promises that he will now cease and will demand no more, it is decreed that pardon be granted him. But if he persists in that iniquity, let him know that he must be cast out of the Church.
+
+**Basil, on the Psalm, homily 4.**
+
+And indeed one who seeks a loan at interest remains stuck in the midst of despair over his affairs. For when he looks toward poverty, he despairs of repayment; but when toward present necessity, he dares to take a loan at interest. Then this man is indeed conquered, yielding to necessity, while that man departs after fortifying himself with documents and guarantors. But this man, having received the money, is first splendid and cheerful, illuminated by another's riches and presenting an indication of a change of life. The table is sumptuous, the clothing costly, the servants provided with more splendid dress, flatterers and drinking companions infinite wasps of the house. But when the inferiors' money has now flowed away,[^v2-xx-e004] and advancing time brings interest with it, nights bring no rest, the day is not
+
+<!-- source: PA127-IA1 -->
+
+cheerful, the sun not pleasant; rather he bears life with difficulty, hates the days hastening toward the appointed time, fears the months as fathers of interest, and whether he sleeps, in a dream he sees the moneylender—a bad dream—standing at his head, or whether he stays awake, interest is his thought and care.[^v2-xx-m128]
+
+**In the same place.**
+
+Drink waters from your own vessels—that is, consider your own expenditures; do not go to others' fountains, but from your own veins of water gather for yourself the consolations of life. You have bronze vessels, clothing, beasts of burden, furniture of every kind: sell these. It is more tolerable to lose everything than liberty. “But I am ashamed to put these things on public sale.” What, therefore, of the fact that a little afterward another will bring them forth, announce your things for sale through a herald, and before your eyes hand them to a buyer who values them cheaply? Do not go to others' doors. For in fact another's well is narrow. It is preferable, through counsels found gradually, to mitigate necessity, than, suddenly elated by others' things, afterward to be stripped of everything at once.[^v2-xx-m129]
+
+**In the same place.**
+
+To take a loan is the beginning of lying, an occasion of ingratitude, faithlessness, and perjury. The words of one receiving a loan are one thing, and another when the loan with interest is demanded back from him. “Would that I had not then met you! Surely by now I would have found resources to drive away necessity. Did you not put money into my hand against my will? Your gold is alloyed with bronze and your coin adulterated.” Therefore, if one who gives a loan at interest is a friend, do not suffer the loss of his friendship; if an enemy, do not become subject to an enemy. When for a little time you have boasted in another's resources, afterward you will also depart from your paternal ones. You are now poor, but free. But when you receive a loan at interest, you will neither become rich nor retain your liberty. One who received a loan is the slave of him who gave the loan, and a hired slave bearing inescapable servitude. Dogs become tame when they receive; a moneylender becomes more irritated when he receives. For he does not cease barking but demands more; if you swear, he does not believe. He searches your inner affairs, curiously inquires into your dealings. If you go out of the house, he seizes and drags you to himself. If you hide yourself inside, he presses at the doorway and beats the doors, shames you before your wife, insults you before your friends, strangles you in the forum, and, a bad encounter at a festival, furnishes you with a life not worth living. “But,” he says, “necessity is great, and there is no other source of money.” What advantage, therefore, comes from today's delay? For poverty will return to you like a good runner, and the same necessity will be present with an addition.[^v2-xx-m130]
+
+<!-- source: PA128 -->
+
+**In the same place.**
+
+For a loan does not free one entirely, but offers a small postponement of poverty and difficulty of affairs. Let us suffer the troubles of need today and not defer them until tomorrow. If you do not receive a loan, you will be poor alike both today and afterward. But if a loan has been received, you will be more grievously tormented, as interest increases poverty further. And now indeed no one counts your poverty as a fault. For it is an involuntary evil. But if you become liable for interest, there is no one who will not blame you and detest your inconsiderate rashness. Therefore let us not draw to involuntary evils a further voluntary one from our folly. It belongs to a foolish mind not to order oneself from present things, but to commit oneself to uncertain hope and dare to attempt manifest and inescapable loss.[^v2-xx-m131]
+
+**In the same place.**
+
+Do not come to experience this monstrous beast. You see a free sun; why do you begrudge yourself life's liberty? No boxer so flees his adversary's blow as a debtor the moneylender's encounter, hiding his head by columns and walls. “How, therefore,” he says, “shall I be nourished?” You have hands, you have skills; labor for wages, discharge a servant's duty. There are many devices for obtaining sustenance, many occasions. But are you unable to labor? Ask from those able to give. But is it disgraceful to ask? Surely it is more disgraceful that someone should be deprived of what he received on loan. I do not say these things as laying down an absolute law, but showing that everything is more tolerable for you than taking money at interest. An ant, neither begging nor taking a loan, can be nourished; and a bee bestows upon kings the remains of its own nourishment, though nature gave these neither hands nor skills. But you, that sagacious animal, a human being, will be unable to find one skill among all for passing your life.[^v2-xx-m132]
+
+**In the same place.**
+
+Nor were Samson's riddles which he set before the guests such as these. “From the eater came food, and from the strong came sweetness,” and from a hater of mankind came humanity. They do not gather grapes from thorns, nor figs from briars, nor humanity from interest. For every rotten tree produces bad fruits. Some are called hundredth-takers and tenth-takers—names horrible even to hear. Likewise, monthly exactors, like demons bringing epileptic diseases, attacking the poor according to the moon's circuits. Certainly lending is wicked, bringing loss both to giver and receiver: to the latter in money, but to the former in his very soul. A farmer, having received the ear of grain, does not preserve the seed again beneath the root. But you both have fruits and do not relinquish the principal lot and sum; you plant apart from earth, you reap apart from seed. It is doubtful for whom you gather. One who weeps on account of interest is visible; but one who will enjoy its wealth is uncertain. For it is uncertain whether you may leave joy on account of riches to others, with evil from iniquity deposited for yourself in the place of treasure. Therefore neither turn away one wishing to receive a loan from you,
+
+<!-- source: PA128-IA1 -->
+
+nor give your money at interest, so that you may learn useful things from the Old and New Testaments, and depart to the Lord with good hope, to receive there the interest of good works in Christ Jesus our Lord.[^v2-xx-m133]
+
+## Question XI. In what things is usury said to occur?
+
+**Answer.**
+
+**Ambrose.**
+
+Food is usury, and clothing is usury, and whatever is added to the principal is usury, and whatever name you wish to impose upon it, it is usury.[^v2-xx-m134]
+
+**Jerome, on Ezekiel, chapter 10.**
+
+Some think usury is only in money. Foreseeing this, divine Scripture removes superabundance in every thing, so that you do not receive more than you gave. In fields interest of grain and millet and wine and oil and other kinds is customarily exacted. “I gave one measure, which when sown made ten measures. Is it not just that I should receive half a measure more of my own, when through my liberality he has nine and a half of my own?” “Do not err,” says the Apostle; “God is not mocked.”[^v2-xx-m135]
+
+**In the same place.**
+
+Others customarily receive small gifts of different kinds for money, and do not understand that whatever it is is called usury and superabundance if they receive more than what they gave.[^v2-xx-m136]
+
+**Augustine, Psalm 36.**
+
+If you lend at interest to a person—that is, if you give your money on loan to someone from whom you expect more than you gave—not money alone, but something more than you gave, whether it be wheat, wine, oil, or anything else: if you expect to receive more than you gave, you are a moneylender, and in this must be reproved, not praised.[^v2-xx-m137]
+
+**Decretum, distinction, case 14, question 3.**
+
+Some think interest is only in money. Foreseeing this, divine Scripture removes superabundance in every thing, so that you do not receive more than you gave. Likewise others customarily receive small gifts of different kinds for money lent at interest, and do not understand that Scripture calls whatever it is usury and superabundance if they receive back more than what they gave.[^v2-xx-m138]
+
+**In the same place.**
+
+Very many, evading the Law's precepts, when they have given money to merchants, do not exact interest in money, but receive benefits from their merchandise as though they were interest. Indeed, let them hear what the Law says: “You shall not receive,” it says, “the interest of foods, nor
+
+<!-- source: PA129 -->
+
+of all things.” Likewise, food is usury, clothing is usury, and whatever is added to the principal is usury, and whatever name you wish to impose upon these things, it is usury. Likewise, if someone thinks a banquet should be prepared, he sends to the merchant to bring him a little cup of wormwood wine gratis; he sends to the innkeeper to seek Picene or Tyrian wine; to the butcher, to procure him a sausage; to another, to prepare fruits for him.[^v2-xx-m139]
+
+**In the same place.**
+
+Whoever at the time of harvest or vintage buys provisions or wine, not from necessity but because of desire—for example, buys a measure of wine for two coins and preserves it until it is sold for four denarii or more—we call this shameful gain.[^v2-xx-m140]
+
+## Question XII. How insatiable are the rich, the avaricious, and usurers?
+
+**Answer.**
+
+**Cyprian, Sermon on Fasting and Temptation.**
+
+What further do you eagerly seek? What more do you avariciously desire? Can your ambition be filled even thus, or can your hunger be satisfied if the bones of this world are thrown to your teeth and the entire mass of things thrust into your jaws? You have the world; you do not have God. The world passes away; you, who do not stand, will fall with it, pass away, and collapse.[^v2-xx-m141]
+
+**Basil, in the Sermon to the Rich.**
+
+But you say that you are poor? And I agree. For one is poor who needs many things, and insatiable desire makes us needy of many things. You strive to add another ten to ten talents; when they have become twenty, you seek another twenty. And always what is added does not halt appetite, but kindles desire. For just as the arrival of an abundance of wine provides drunkards an occasion for drinking, so the newly enriched, when they have acquired many things, desire more, what is always added nourishing the disease, and their pursuit is turned to the contrary. For present things, however great, do not gladden them as much as missing things, and things they think are lacking to them, sadden them, so that their souls are always consumed by cares while they establish a contest with the richer.[^v2-xx-m142]
+
+**In the same place.**
+
+Whatever the eye sees, the avaricious person desires. The eye is not satisfied by seeing, and the avaricious person is not filled by receiving. The underworld has not said, “It suffices,” nor has the avaricious person ever said, “It is enough.” When will you use present things? When will you enjoy them, since you are always worn out by the labors of acquiring?[^v2-xx-m143]
+
+**Basil, Sermon in Lacizis.**
+
+For the disease of avarice never rests, but is like the nature
+
+<!-- source: PA129-IA1 -->
+
+of fire. For fire, after it has touched a blaze, hastens to devour all the material, and no one can stop it before the material fails. But what can restrain an avaricious person? He is more grievous than fire, devouring everything continually.[^v2-xx-m144]
+
+**Chrysostom, on Matthew, chapter 19, homily 64.**
+
+For just as those who suffer fever from the heat of acute bile not only do not extinguish their heat by drinking but even kindle and inflame it, so those who suffer from avarice, when they bring money to this desire more bitter than all bile, kindle themselves with a greater flame.[^v2-xx-m145]
+
+**Ambrose, book 1, On Cain and Abel.**
+
+What shall I say of avarice, the insatiable desire for money and a certain lust for bronze, which, the more it has taken away, the more believes itself needy? Envious toward everyone, cheap to itself, needy in disposition amid the greatest riches, it diminishes what abounds in perception. There is no measure of seizing where there is no measure of desiring. Thus it inflames the soul, thus feeds the soul with its fire, so that it differs in this alone: that the former is an adulteress of bodily forms, the latter of lands.[^v2-xx-e005] It shakes the elements, furrows the sea, digs out the earth, tires heaven with vows, grateful neither for clear weather nor for cloudy, condemns the yearly yields, and accuses the earth's offspring.[^v2-xx-m146]
+
+**Ambrose, book On Naboth, chapter 1.**
+
+How far do you rich people extend your insane desires? Will you alone dwell upon the earth? Why do you cast out nature's partner? The earth was founded in common for all, both rich and poor. Why do you rich alone arrogate a private right to yourselves? Nature, which generates all poor, does not know the rich. For we are not born with garments, nor are we generated with gold and silver. It pours forth its own naked into the light, needing food, clothing, and drink; naked the earth receives those whom it has produced; it does not know how to enclose the boundaries of possessions in a tomb. A narrow turf equally suffices and abounds for poor and rich. See more in the same place.[^v2-xx-m147]
+
+**In the same place.**
+
+O rich person, you do not know how poor you are, how needy you seem to yourself, you who call yourself rich. The more you have, the more you require, and whatever you acquire, you nevertheless still need for yourself. Avarice is inflamed by gain, not extinguished. Desire has certain steps, as it were; the more it ascends, the more it hastens to higher things, from which the fall is grievous for one about to slip.[^v2-xx-m148]
+
+**Ambrose, Letters, book 3, epistle 10.**
+
+Do you think that he possesses who, brooding over his treasure day and night, is tormented by avaricious and wretched anxiety? But he is needy, and although he seems rich to others, he is poor to himself, who does not use what he has, since he still seizes other things and desires other things. For where there is no measure to desire, what fruit of riches is there? No one is rich who cannot take with himself from here what he has.
+
+<!-- source: PA130 -->
+
+For what is left here is not ours, but another's.[^v2-xx-m149]
+
+**Ambrose, book On Tobit, chapter 13.**
+
+The moneylender swallows everyone's patrimony like a wave, and himself does not know how to be filled. Yet very many use the sea for gain; no one uses a moneylender except for loss. There is advantage for many; here, shipwreck for everyone. There are many animals which quickly begin to generate, but also quickly cease to generate. Principal quickly generates, and never ceases; indeed, when it has received a beginning of growth, its increase extends infinitely. Then everything which grows, when it has arrived at the form of its nature and measured size, ceases from increase; but moneylenders' money always increases with time, and, extending itself beyond the form of its mother principal, does not contain a measure. More in the same place.[^v2-xx-m150]
+
+**Ambrose, book On Tobit, chapter 5.**
+
+A moneylender's money does not know how to stand longer in one place, accustomed to pass through very many people, to be held in one little bag. It desires to be turned over and counted; it requires use so that it may acquire interest. It is a kind of sea-wave, not fruit. Money never rests; it slips as though dashed against a rock, thus strikes the debtor's bosom, and immediately flows back to where it came from. It comes with murmuring, returns with groaning. Yet frequently the sea, placid, stands free of winds; the wave of interest is always tossed. It submerges shipwrecked people, casts them out naked, strips the clothed, leaves them unburied. Therefore you seek a coin and receive shipwreck. See more in the same place.[^v2-xx-m151]
+
+**Augustine, On the Words of the Lord.**
+
+What is that greed of desire, when even beasts themselves have a measure? For they then seize when they hunger, but spare prey when they have felt satiety. The avarice of the rich alone is insatiable: it always seizes and is never satisfied, neither fears God nor reveres a human being, neither spares a father nor recognizes a mother, neither obeys a brother nor keeps faith with a friend.[^v2-xx-m152]
+
+**Augustine, homily 30.**
+
+Everyone will burn the more with the poverty of avarice, the greater he has made those riches by loving them more. How, therefore, are they riches, with whose growth poverty grows? The greater they are, they bring their lovers no satiety, but inflame desire.[^v2-xx-m153]
+
+**Augustine, sermon 48, To the Brothers in the Desert.**
+
+All things are enclosed within their limits; avarice alone is enclosed by no end. All vices grow old in a human being; avarice alone grows young. O rage lacking every end! Is not earth bounded by its limits, water limited by its boundaries, air enclosed by its end, heaven confined by its limits? Avarice alone does not know a limit. More in the same place.[^v2-xx-m154]
+
+<!-- source: PA130-IA1 -->
+
+**Bernard, sermon 3, In the Season of the Resurrection.**
+
+For what measure has human desire set for itself? Would not one who acquires a little money through interest similarly endeavor to gain the entire world, if possibility were not lacking, if ability sufficed for his will? I say confidently that the entire world cannot suffice for anyone who is in his own will.[^v2-xx-m155]
+
+**Basil, on Psalm 14, homily 4.**
+
+Seeds are born with the progress of time, and animals are perfected with time. But interest is generated today, and today begins to give birth. Animals which give birth quickly quickly cease to give birth. But sums of money, taking a swift beginning of avarice, acquire an infinite increase, always proceeding further. Individual things which grow, when they have arrived at a mature size proper to themselves, cease to grow. But the avaricious person's silver increases together with all time. When the power of bearing comes to animals' offspring, they themselves cease to become pregnant. But moneylenders' sums both bear successors and renew the old.[^v2-xx-m156]
+
+**In the same place, on Luke's saying, “I Will Pull Down,” etc.**
+
+Tears are not pitiable with you, nor do groans soften your heart. But you are inflexible and merciless. You see all things as gold, imagine gold; this is your dream when sleeping, and possesses your mind when waking. For just as those who are disturbed in mind by insanity do not see things, but imagine them from their affection, so, with your soul occupied by love of money, you see everything as gold, everything as silver; you look upon gold more pleasantly than upon the sun. You wish all things to be transmuted into the nature of gold, and are intent upon this thing with your powers. For what do you not contrive on account of gold? Grain becomes gold for you, wine congeals into gold, wool is changed into gold for you. Every merchandise, every craft brings you gold. Gold itself generates itself while it is multiplied in interest. And there is no satiety, and desire finds no end. Indeed, we often permit gluttonous children to fill themselves with those things they desire, so that through excessive satiety we may induce disgust in them. But the avaricious person is not thus; rather, the more things he is filled with, the more he desires.[^v2-xx-m157]
+
+## Question XIII. What are the evils, disadvantages, and torments of avarice and usury, etc.?
+
+**Answer.**
+
+**Basil, on Luke's saying, “I Will Pull Down.”**
+
+The rich person also speaks these things; he is afflicted with pain in his heart and gnawed away by care. For what affects others with joy, that very thing consumes the avaricious person. For he does not rejoice, himself filled within with all things, but wealth flowing around him and storehouses
+
+<!-- source: PA131 -->
+
+overflowing afflict his soul, lest perhaps, looking toward outsiders, it become an occasion of some good for the needy. And indeed his soul's disposition seems to me similar to the disposition of gluttons, who would rather burst from gluttony than share their leftovers with the needy.[^v2-xx-m158]
+
+**Ambrose, book On Naboth, chapter 3.**
+
+The rich mourn if they cannot plunder another's things; if a poor person has not yielded his resources, they cannot conceal the force of their grief. They desire to sleep, veil their face lest they see anything in the world belonging to another, lest they learn that anything in this world is not theirs, lest they hear that a neighbor possesses something beside them, lest they hear a poor person contradicting them.[^v2-xx-m159]
+
+**In the same place, chapter 4.**
+
+You rich indeed snatch everything from the poor, take away all things, leave nothing; you rich rather sustain a punishment equal to the poor. They fast when they do not have; you fast when you have. Therefore you exact punishment from yourselves before inflicting it upon the poor. Therefore by your own disposition you pay the hardships of wretched poverty. And the poor indeed do not have anything to use; but you neither use it yourselves nor allow others to use it. You dig gold from the veins of metal, but hide it again. How many people's lives do you bury in that gold! Why are those things preserved, when you have read of the avaricious rich man: “He stores treasures, and does not know for whom he gathers them”? An idle heir waits; a disdainful heir reproaches you for dying late. He hates the increases of his inheritance, hastens toward losses. What, therefore, is more wretched, when you leave no gratitude even with him for whom you labor? Because of him you endure mournful hunger all your days, fearing the daily losses of our table;[^v2-xx-e014] because of him you love daily fasts.[^v2-xx-m160]
+
+**Cyprian, Letters, book 2, epistle 2.**
+
+The continual anxiety of wavering thought torments the rich, trembling amid their riches, lest a plunderer ravage them, lest an assassin attack, lest the hostile envy of anyone wealthier disturb them with calumnious lawsuits. Neither food nor sleep reaches them securely. That man sighs at a banquet, although he drinks from a jewel, and although a softer couch encloses in its deep bosom his body, languid from feasts, he keeps vigil amid feathers. Nor does the wretch understand that these are splendid punishments for him, that he is held bound by gold and is possessed rather than possesses riches.[^v2-xx-m161]
+
+**In the same place.**
+
+And O detestable blindness of minds and profound darkness of insane desire: although he can unburden himself and be relieved of weights, he goes on rather brooding over his increasing fortune, goes on obstinately clinging to penal heaps. There is no bestowal from them upon clients, no sharing with the needy. And they call money theirs which, like another's, they guard locked at home by anxious labor, possessing it only so that another may not
+
+<!-- source: PA131-IA1 -->
+
+be permitted to possess it. And O how great a difference in names! They call those things goods from which they have no use except for evil things.[^v2-xx-m162]
+
+**Basil, Psalm 14, homily 4.**
+
+In this one thing we poor surpass the rich: freedom from cares; and we deride them keeping vigil while we sleep, and always intent upon things and anxious while we lack anxiety and are relaxed.[^v2-xx-m163]
+
+**Basil, Sermon in Lacizis.**
+
+These cares consume the avaricious person's soul. A dog barks, and the rich person thinks it is a thief. The noise of a mouse is heard, and the rich person's heart leaps. He holds his servant suspect, holds everything suspect, regards his growing sons as plotters, because their age presses upon the succession. There is also another disease of the avaricious. He places the account of his sustenance in his fingers and has it partly publicly, partly buried, laying it up for uncertain hopes—hopes which are not hopes. For if the deposit were for hope, the preparation of furniture would in every case have been made for eternal hope.[^v2-xx-m164]
+
+**Chrysostom, 1 Corinthians 15.**
+
+How does the wealthy person differ from the poor? Does he not clothe one body, nourish one belly? How, therefore, does he differ? By the cares by which he is consumed, I think; by neglect of God, pollution of body, destruction of soul: these are the things by which he surpasses the poor.[^v2-xx-m165]
+
+**Chrysostom, on Matthew, chapter 17, homily 57.**
+
+For a moneylender never uses his things pleasantly, nor rejoices because he has them, but when interest has been brought to him, he rejoices not so much that an addition has been made as grieves that interest has not yet equaled the principal. And therefore before that destructive offspring is brought forth more perfectly, it is compelled to produce another offspring. Thus those loans are compelled to return into principal and bear the immature and aborted birth of vipers. Certainly those offspring of money are such that they gnaw the souls of the wretched more than those beasts customarily tear their parents' wombs.[^v2-xx-m166]
+
+**Bernard, On Conversion, chapter 12.**
+
+The insatiable love of riches torments the soul far more by desire than it refreshes it by their use, since indeed their acquisition is found full of labor, their possession of fear, their loss of grief. Finally, where there are many resources, there are also many who eat them; and indeed the use of riches is with others, while to the rich falls only the name and anxiety.[^v2-xx-m167]
+
+**Bernard, On the Song, sermon 21.**
+
+If the goods are truly yours, expend them for gain, and obtain heavenly things in exchange for earthly. If you cannot, confess that you are not the lord of your money but its slave, its guardian, not possessor. Finally, you are conformed to your purse as a slave to his mistress: just as he necessarily rejoices with her rejoicing and grieves with her grieving, you also grow in mind together with your growing purse, and
+
+<!-- source: PA132 -->
+
+decrease with its decreasing. For you are both contracted by sadness when it is emptied and relaxed by joy—or certainly puffed up by pride—when it is filled.[^v2-xx-m168]
+
+## Question XIIII. How accursed are usury, avarice, and riches, etc.?
+
+**Answer.**
+
+**Cyprian, sermon 1, On Almsgiving.**
+
+What do we answer to these things, most beloved brothers? By what reasoning do we defend the minds of the rich, covered with sacrilegious barrenness and a certain night of darkness? By what excuse do we cleanse them? We who are less than the devil's servants, so that we do not repay Christ even with moderate things in return for the price of his passion and blood? He gave us precepts, instructed us what his servants ought to do, promises a reward to those who work, and threatens punishment to the barren; he pronounced his sentence and foretold what he would judge. What excuse can there be for one ceasing, what defense for the barren, except that, when the servant does not do what is commanded, the Lord does what he threatens?[^v2-xx-m169]
+
+**Basil, in the Sermon to the Rich.**
+
+It is immense insanity, when gold is in the mines, to search the earth, but when it is visible, again to hide it in the earth. Then it happens that, burying riches, you also bury your heart itself. For where your treasure is, there also is your heart.[^v2-xx-m170]
+
+**Basil, Psalm 14, homily 4.**
+
+Certainly lending is wicked, bringing loss both to giver and receiver: to the latter indeed in money, but to the former in his very soul. A farmer, having received the ear of grain, does not preserve the seed again beneath the root. But you both make fruits and do not relinquish the principal lot and sum. You plant apart from earth, reap apart from seed; it is doubtful for whom you gather.[^v2-xx-m171]
+
+**Chrysostom, on Matthew, chapter 1, homily 5.**
+
+For nothing is more shameful, nothing crueler, than this age's usury. Indeed, a moneylender of this sort increases his own property with another's disadvantage, and catches more abundant gains from a friend's calamity; and moreover he demands the reward of kindness, as though fearing lest he seem merciless.[^v2-xx-m172]
+
+**In the same place, chapter 4, homily 13.**
+
+And let us always despise whatever exceeds the measure of necessary use. For nothing so makes a human being subject to the devil as gaping after resources and being overcome by love of possessing.[^v2-xx-m173]
+
+**In the same place, chapter 17, homily 57.**
+
+A grievous disease, most beloved, and one needing great attention has fallen upon the Church. For although we are commanded not even to store away money from just labors, but to keep houses open to the poor, from
+
+<!-- source: PA132-IA1 -->
+
+others' poverty we collect resources for ourselves, thinking we have discovered an excusable kind of avarice and plunder.[^v2-xx-m174]
+
+**In the same place.**
+
+But what is many people's excuse? “I lent at interest,” they say, “but I offered it to the poor.” Good words, please! God does not receive such sacrifices. Do not quibble with the law. It is much better not to give to the poor than to give in this way.[^v2-xx-m175]
+
+**Basil, on Psalm 14, homily 4.**
+
+Therefore in this Psalm, describing the perfect person who will come to an unaccused life, he enumerated among his useful deeds: “Who did not give his money at interest.” In many places of Scripture this sin is reproved. For Ezekiel also counts interest and receiving anything beyond the principal among the greatest evils. And the Law openly forbade it: “You shall not give at interest to your father and to your neighbor.”[^v2-xx-e008] And again it says, “Deceit upon deceit, and interest upon interest.” And concerning a city wealthy in a multitude of evils, what does the Psalm say? “Interest and deceit do not fail in its streets.”[^v2-xx-m176]
+
+**In the same place.**
+
+For in fact it has an excess of inhumanity, that one, needy of necessities, should seek a loan, but the other should not be content with the money, but devise revenues for himself and collect wealth from the poor person's calamities. Therefore the Lord manifestly commands us, saying, “Give to one who asks you, and do not turn away one wishing to receive a loan from you.” For this discourse exhorts us to fellowship and mutual love and nature's familiarity. For a human being is a civil and social animal. In common polity and mutual intercourse, liberality is necessary for the correction of the needy. Give to one who asks you. He wishes you, on account of charity, to be relaxed in simplicity and accommodating toward those who ask.[^v2-xx-m177]
+
+**In the same place.**
+
+But when the avaricious person sees a man bending himself from necessity, a suppliant before his knees, what humble thing does he not do? What does he not say? He does not have mercy on one acting and supplicating beyond his dignity; he does not consider nature, is not softened by prayers, but stands immovable and implacable, does not yield to prayers, is not broken by tears, persists in denial, swearing and protesting that he entirely lacks money and himself also is looking around to see whether he can find anyone to give him a loan. And thus, confirming a lie by an oath, he acquires perjury as an accessory gain to the evil of inhumanity. But after the one seeking a loan has mentioned interest and named pledges, then, lowering his eyebrow, he smiles, and perhaps also mentions paternal friendship, and calls him an intimate and friend. “And we shall see,” he says, “whether any money has been laid up for us. But it is the deposit of a friendly man, who deposited it with us for gain. Indeed, he demands grievous interest from it. But we shall certainly remit something and give it for less interest.” Feigning such things, flattering with such words and enticing the wretched
+
+<!-- source: PA133 -->
+
+person, when he has bound him with documents and, in addition to pressing poverty, has also taken away the man's liberty, he departs.[^v2-xx-m178]
+
+**In the same place.**
+
+Tell me, do you seek money and revenues from a needy person? And if he could make you richer, what was he seeking around your doors? Going forth for help, he found an enemy. Seeking helpful medicines, he fell upon poisons. When you ought to have mitigated the man's poverty, you multiply his need, seeking that the solitude be despoiled of fruits. Just as if some physician, entering a sick person's room, instead of restoring his health, should moreover take away even the little strength remaining: you make the calamities of the wretched an occasion of revenues. And just as farmers wish for rain for the multiplication of seeds, so you seek human poverty and need, so that your money may become efficacious and profitable. You do not know that you make a greater aid to sins than you devise an increase of riches from interest.[^v2-xx-m179]
+
+**Ambrose, On Naboth, chapter 3.**
+
+You have greater care for the spoils of the poor than for your own advantages. You consider it your injury if a poor person has something judged worthy of a rich person's possession. You consider whatever belongs to another your loss. Why do losses delight you? The world was created for all, which you few rich people endeavor to reserve for yourselves. For not only earthly possession, but heaven itself, air, and sea are claimed for the use of a few rich people. This field, which you rich enclose within your possessions—how many peoples could it feed? Do angels have divided spaces of heaven, that you distinguish earth by boundaries placed? The Prophet cries: “Woe to those who join house to house and estate to estate.” He accuses them of ineffectual avarice.[^v2-xx-m180]
+
+**In the same place.**
+
+A bird associates itself with birds. Finally, heaven is very often covered by the flight of an immense flock. A herd animal joins a herd animal, a fish fishes; nor do they consider it a loss, but a fellowship of living, when they take a very great company of companions and seek a certain safeguard in the consolation of more frequent society. You alone, O human being, exclude your partner, enclose wild beasts, build the dwellings of beasts, destroy those of human beings. You bring the sea within your estates lest monsters be lacking; you extend the earth's boundaries so that you may be unable to have a neighbor.[^v2-xx-m181]
+
+**In the same place, chapter 13.**
+
+You clothe walls with gold; you strip human beings. A naked person cries before your house, and you neglect him, and are anxious about which marbles to clothe your pavements with. A poor person seeks money and does not have it; a human being asks for bread, and your horse chews gold beneath its teeth. But precious ornaments delight you, while others have no grain. How great a judgment you take upon yourself, O rich person! The people hunger, and you close your barns; the people lament, and you turn your jewel. Unhappy one, in whose power it lies to defend the souls of so many from death, but the will is absent: the gem of your ring could preserve the life of the whole people.[^v2-xx-m182]
+
+<!-- source: PA133-IA1 -->
+
+**Chrysostom, on Matthew, chapter 1, homily 5.**
+
+But if you wish to question the external lawgivers, you will learn from them that interest has always been judged a sign of extreme shamelessness. Therefore they do not even permit the most eminent men, whom they call senators, to be defiled by advantages of this kind, but prohibit by law lest those who govern the commonwealth be stained by such gain.[^v2-xx-m183]
+
+**In the same place, chapter 19, homily 64.**
+
+But if the rich simply are saved with difficulty, what will those who seize do? For if not giving one's own is an impediment to the kingdom, how great a fire will one who occupies another's things draw upon himself?[^v2-xx-m184]
+
+**Chrysostom, on John, chapter 3, homily 23.**
+
+For just as thorns are barren, so also are riches. Just as they tear those who touch them, so does desire for these. Just as they are easily caught by fire and held in hatred by farmers, so are the affairs of this age. Finally, as beasts, vipers, and scorpions hide among thorns, so they hide in the deceits of riches.[^v2-xx-m185]
+
+**Chrysostom, on Genesis, chapter 3, homily 33.**[^v2-xx-e009]
+
+“Depart from me; if you go to the left, I to the right; if you to the right, I to the left.” Consider the best conduct and distinguished modesty of this righteous man, but first, I beg, consider how great a loss comes from riches, how great a contention from many resources. Herds were increased, flocks multiplied, many riches flowed in, and immediately concord is torn apart. Before there was peace and the bond of charity; now quarrel and contention. For where there are “mine” and “yours,” there is every kind of lawsuit and occasion of contention. But where these are not, there secure peace and concord dwell.[^v2-xx-m186]
+
+**Ambrose, on Colossians, chapter 3.**
+
+Avarice is the root of all evils, for it is capable of all offenses, so that it may fulfill the desire of its greed—which is impossible—always, always drinking and always thirsting. Therefore not without reason he showed both evils under one name. For they are almost fulfilled by one work. Because just as idolatry endeavors to take glory away from the one God, lest he alone have what is peculiar to him, the name of divinity worthy of him alone, so also avarice extends itself into God's property, so that, if it can happen, one person alone may appropriate to himself his creature, which God made for all.[^v2-xx-m187]
+
+**Ambrose, in Prayer 2, at Mass.**[^v2-xx-e010]
+
+Avarice is marked by equal execration in both Testaments. But in the New also: “Avarice, which is the service of idols.” From it also seven forms of wickedness are produced, namely betrayal, fraud, deceit, perjury, unrest, violence, and hardening against mercy.[^v2-xx-m188]
+
+**Ambrose, On Duties, book 2, chapter 26.**
+
+Therefore avarice is deadly, money enticing, which contaminates those who have it and does not help those who do not have it. Yet grant that money sometimes helps,
+
+<!-- source: PA134 -->
+
+still it helps one who is inferior and himself desiring it. We possess what we use; but what is beyond use has not the fruit of possession, but the danger of keeping.[^v2-xx-m189]
+
+**Ambrose, book On Naboth, chapter 6.**
+
+Whom have riches redeemed from the underworld? Whose sickness has money mitigated? What advantage do they bring me if they cannot free me from death? What advantage do they bring me if they cannot be with me after death? Here they are acquired, here they are left.[^v2-xx-m190]
+
+**Ambrose, book On Tobit, chapter 13.**
+
+A moneylender always wishes to acquire, never to lose, to guard his coin, always to fill up his money, never to heal, always to kill.[^v2-xx-m191]
+
+**Ambrose, On the Good of Death, chapter 5.**
+
+A bird which descends from on high, or which cannot lift itself on high, is frequently either caught in snares, deceived by birdlime, or entangled in some ambush. Thus also let our soul beware of descending to these worldly things. There is a snare in gold, birdlime in silver, a bond in an estate, a nail in love. While we seek gold, we are strangled; while we seek silver, we cling in its birdlime; while we invade an estate, we are bound. Why do we seek worthless mud, the loss of a precious soul?[^v2-xx-m192]
+
+**Ambrose, book On Tobit, chapter 3.**
+
+Such are your benefits, O rich people: you give less and demand more. Such is your humanity that you despoil even while you help. For the poor person is fruitful for your gain; the needy person is your usurer. Under your compulsion he has something to repay, but does not have anything to spend. Clearly merciful men: one whom you release from another you bind to yourselves; one who lacks sustenance pays interest. Is anything more grievous? He seeks medicine; you offer poison. He implores bread; you offer a sword. He begs liberty; you inflict servitude. He prays for release; you tighten the knot of the misshapen snare.[^v2-xx-m193]
+
+**Ambrose.**
+
+Exact interest from those whom you deservedly desire to harm, against whom arms are rightfully brought: from such a person interest is lawfully taken. From one whom you cannot conquer in war, exact interest, whom it would not be a crime to kill. One who demands interest fights without iron; one who is a usurious exactor of an enemy avenges himself upon an enemy without a sword. Therefore where there is the right of war, there is the right of usury.[^v2-xx-m194]
+
+**Jerome, on Matthew, chapter 13.**
+
+Riches are flattering, doing one thing and promising another. Their possession is slippery, while they are carried here and there, and with an unstable step either desert those who have them or replenish those who do not. Hence also the Lord asserts that the rich enter the kingdom of heaven with difficulty, as riches choke God's word and soften the rigor of virtues.[^v2-xx-m195]
+
+**Jerome, on Habakkuk, chapter 3.**
+
+See people cross seas, keep vigil before the doors of the powerful,
+
+<!-- source: PA134-IA1 -->
+
+suffer everything which the condition of slaves scarcely suffers, so that they may gather riches, so that they may receive some dignity; and after they have attained this, surrender themselves to luxury and pleasures and every iniquity, so that luxury consumes what avarice gathered. Therefore these people, in return for their labors, become a lodging of demons, and those who ought to have been God's temple are the tabernacle of Ethiopians.[^v2-xx-m196]
+
+**Augustine, Psalm 72.**
+
+Consider yourself, who you are toward the poor person—yourself, not what you have. For why do you despise your brother? In your mothers' wombs you were both naked. Certainly also when you depart from this life and those bodies, without the soul, have rotted, the bones of rich and poor are distinguished.[^v2-xx-e011] I speak of the equal condition, of the very lot of the human race in which all are born. And although one is rich and another poor here, they will not always be here. And just as the rich person did not come rich, so neither will he depart rich. The very entrance of both is the same and the exit equal.[^v2-xx-m197]
+
+**Augustine, On Free Choice.**
+
+When avarice rules someone, he is shown subject to all evils, because from avarice all evils arise and the thorns of all sins are produced.[^v2-xx-m198]
+
+**Bernard, sermon 3, In the Season of the Resurrection.**
+
+Truly a great abuse, and exceedingly great, that a worthless little worm should wish to be rich, for whose sake the God of majesty and Lord of hosts wished to become poor.[^v2-xx-m199]
+
+**Bernard, sermon 4, In Advent.**
+
+Avarice is borne on the wheels of four vices, which are pusillanimity, inhumanity, contempt of God, and forgetfulness of death. Then the beasts of burden drawing it are tenacity and rapacity, and over both of these one charioteer presides: the ardor of possessing.[^v2-xx-m200]
+
+**Bernard, On the Song, sermon 24.**
+
+For what is more unbecoming than to bear a bent soul in an upright body? It is a perverse and foul thing that an earthen vessel, which is the body from earth, should have its eyes upward, freely look up to the heavens, and delight its sight with the heavenly lights, but that the spiritual and heavenly creature should, on the contrary, draw its eyes—that is, its inward senses and affections—downward into earth, and that she who ought to be nourished in scarlet should cling to mud like one of the swine and embrace dung. Be ashamed, my soul, to have exchanged the divine likeness for a bestial one. Be ashamed to roll in mire, you who are from heaven.[^v2-xx-m201]
+
+**Ambrose, on Luke, book 4, chapter 4.**
+
+But if the Lord Jesus did not desire his own things, do you seek another's? If the Creator of all things despised the world's glory by the virtue of undergoing poverty, why do you disdain what you were born as, and seek what is not owed? Why do you lay up for lasting punishment those things which cannot be lasting for your use? Beware of ambushes, beware of frauds. And in this very
+
+<!-- source: PA135 -->
+
+fact that the devil shakes the whole world by crafty fraud to overthrow a human being, and fights by the enticements of the entire age, his flatteries must be more carefully guarded against by you.[^v2-xx-m202]
+
+**Ambrose, book On Joseph the Patriarch, chapter 2.**
+
+Piety does not know the gain of money in which there is a loss of piety. Why do you wonder if quarrels arise among brothers on account of a farm or house, when envy burned among the sons of holy Jacob on account of a tunic?[^v2-xx-m203]
+
+**Ambrose, book On Tobit, chapter 11.**
+
+But a moneylender's money conceives, bears, and nourishes all its evils, and itself grows more in its offspring, more numerous through a sad progeny. No less winding than a serpent, and gathering itself entirely into a circle to preserve its head. It lashes with the rest of its body; it thrusts that alone forth for wounds; binding with immense coils those whom it has caught, it perishes only by the head; with the head safe, even if its remaining part has been shattered, it revives.
+
+Yet serpents have different times for conceiving and giving birth. Interest-money creeps from the day of its agreement with increasing interest; it does not know how to suffer birth pangs, because it rather pours pains into others. There are pains as of one giving birth; hence the Greeks also called interest *tokoi*, because it seems to arouse birth pangs in the debtor's soul. The Kalends come; the principal bears a hundredth. Individual months come; interest is generated. An evil progeny of evil parents: this is the generation of vipers.[^v2-xx-m204]
+
+**Chrysostom, Timothy 3, homily 7.**
+
+Nothing is equally ungrateful as an avaricious person. Nothing is thus without any sense of ingratitude as one desirous of money.[^v2-xx-e012] He is the enemy of the whole world, is indignant that there are any human beings, for he desires everything to be deserted so that he alone may possess everything; and he thinks many other things with himself: would that, by the force of earthquakes, with the city overthrown and everyone crushed, he himself alone might be left, so that he could receive everyone's fortunes.[^v2-xx-m205]
+
+## Question XV. Pleasure is always the companion of riches.
+
+**Answer.**
+
+**Cyril, book 7, Against Julian.**
+
+Indeed, in those who fare so well, the spur of desire for delights is more vehement, and with desire set in motion the mind is carried, as it were, with all reins let loose, no one delaying it. For love of pleasures is always in a certain way the companion of riches, as also Isocrates the sophist himself says: “But riches are ministers of vices more than of virtues.”[^v2-xx-m206]
+
+<!-- source: PA135-IA1 -->
+
+## Question XVI. Is a Christian person permitted to hold private property, and by what right?
+
+**Answer.**
+
+**Augustine, on John, tractate 6.**
+
+By what right do you defend estates—divine or human? Let them answer. We have divine right in the Scriptures, human right in the laws of kings. From where does each person possess what he possesses? Is it not by human right? For by divine right the earth is the Lord's, and one earth supports poor and rich. Yet by human right one says: “This estate is mine, this house is mine, this slave is mine.” Remove the rights of emperors, and who dares say, “That estate is mine,” or, “That slave is mine,” or, “This house is mine”? Possessions are possessed through the rights of kings.[^v2-xx-m207]
+
+## Question XVII. The difference between the alms of the poor and of the rich.
+
+**Answer.**
+
+**Augustine, Questions on the Testaments, question 124.**
+
+Mercy is one in rich and poor, but is reckoned differently to the rich person, differently to the poor, because it is more to be praised in the poor than in the rich. For the poor person who has not feared to bestow from his scantiness hopes that repayment will be made to him by God, both in the present and in the future. For he believes Scripture saying, “One who bestows upon the poor will not be in need.” Hence also that little poor woman, while the rich cast in many things, alone merited to be praised by God, because she did not fear to bestow from her scarcity. But the rich bestow secure in their riches; the poor person, however, secure in the Lord. Therefore the rich do well when they bestow upon the needy, but the poor much better. And through this the poor person's reward is one thing and the rich person's another. For if the rich person does not do this, he will be beaten. For so much is not demanded from the poor. And therefore a merciful poor person is praiseworthy.
+
+<!-- source: PA136 -->
+
+# XXI. Lying, Calumny, Detraction
+
+I. What lying, calumny, perjury, and detraction are. How many kinds of lying and detraction there are.
+
+II. Whether it is sometimes lawful to lie for some cause. And whether every lie is a sin.
+
+III. Liars, detractors, and calumniators harm themselves more than others.
+
+IIII. Lies and calumnies recoil upon the calumniators through the patience of the godly. And how detractions ought to be despised and overcome by silence.
+
+V. One must not judge the hidden things of another's heart.
+
+VI. How detestable lies and detractions are before God and men. With how many and what evils detractors burden themselves.
+
+VII. With what diligence the godly ought to guard against and flee lies, calumnies, and detractions.
+
+**Lying, Calumny, Detraction.**
+
+Psalm 5. Thou shalt destroy all who speak a lie.
+
+Psalm 63. For the mouth of those who speak a lie shall be stopped.
+
+Proverbs 6. There are six things which the Lord hates, and his soul detests a seventh: lofty eyes, a lying tongue, hands shedding innocent blood, a heart devising the worst thoughts, feet swift to run to evil, a false witness bringing forth lies, etc.
+
+Proverbs 12. He who speaks what he knows is a judge of righteousness; but he who lies is a fraudulent witness.
+
+The same. The lip of truth shall be firm forever; but he who is a hasty witness fashions a lying tongue.[^v2-xxi-n01]
+
+The same. Lying lips are an abomination to the Lord; those who act faithfully please him.
+
+<!-- source: PA136-IA1 -->
+
+Proverbs 10. Lying lips are hidden hatred; he who brings forth reproach is foolish.
+
+Proverbs 13. The righteous man will detest a lying word; but the wicked man brings confusion and is confounded.
+
+Proverbs 17. Composed words do not become a fool, nor a lying lip a prince.
+
+Proverbs 19. A false witness shall not be unpunished, and he who speaks lies shall not escape.
+
+The same. A poor man is better than a lying man.
+
+Proverbs 20. The bread of lying is sweet to a man, and afterward his mouth shall be filled with gravel.
+
+Proverbs 21. A lying witness shall perish.
+
+Proverbs 25. A cloud and wind without rain is he who makes magnificent promises but fails in performance.
+
+A hammer, a sword, and a sharp arrow is the man who speaks false witness against his neighbor.
+
+Proverbs 30. There are two things which I have asked of thee; deny them not before I die: remove far from me vanity and a lying word.
+
+Ecclesiasticus 7. Love not a lie against thy brother, nor do likewise against a friend. Be not willing to lie any lie, for persistence in it is not good.[^v2-xxi-n07]
+
+Ecclesiasticus 20. The slip of a false tongue is like one falling upon a pavement; so shall the fall of the wicked come swiftly.
+
+The same. A thief is preferable to the persistence of a lying man; but both shall inherit destruction.
+
+Ecclesiasticus 25. My soul hates three kinds, and I am greatly burdened by their life: a proud poor man, a lying rich man, and a foolish and insolent old man.
+
+Acts 5. Why has thy heart attempted to lie to the Holy Spirit?[^v2-xxi-n02]
+
+Colossians 3. Lie not to one another.
+
+Ephesians 4. Putting away lying, speak the truth.
+
+## Question I. What are lying, calumny, perjury, and detraction?
+
+How many kinds of lying and detraction are there, etc.?
+
+**Answer.**
+
+**Augustine, On Lying, to Consentius, chapter 3.**[^v2-xxi-m01]
+
+Therefore we must see what a lie is. For not everyone who says something false lies, if he believes or supposes that what he says is true. But believing and supposing differ in this: sometimes the man who believes perceives that he does not know what he believes, although he has no doubt at all concerning the thing which he knows that he does not know, if he believes it most firmly. But the man who supposes thinks that he knows what he does not know. Yet whoever declares what he holds in his mind as believed or supposed does not lie, even if it is false.
+
+**The same.**[^v2-xxi-m02]
+
+Therefore he lies who has one thing in his mind and declares another by words or by any signs whatsoever. Hence the liar is also said to have a double heart, that is, a double thought: one of the thing which he either knows or thinks to be true and does not bring forth; the other of the thing which he brings forth in its place, knowing or thinking it to be false.
+
+**The same.**[^v2-xxi-m03]
+
+Thus the man who declares something false as true, which nevertheless he supposes to be true, may be called mistaken and rash; but he is not rightly called a liar, because, when he declares it, he has no double heart and does not desire to deceive, but is deceived. But the liar's fault lies in the desire in his own mind to deceive by declaring something, whether he deceives when he is believed as he declares what is false,
+
+<!-- source: PA137 -->
+
+or does not deceive, either when he is not believed, or when, with the will to deceive, he declares a truth which he does not think true.
+
+**Decretum, cause 22, question 2.**[^v2-xxi-m04]
+
+He swears deceitfully who promises otherwise than he is going to act, since perjury is wickedly to deceive one who believes.
+
+**The same.**[^v2-xxi-m05]
+
+It must be observed that an oath has these companions: truth, judgment, and righteousness. If these are lacking, it will by no means be an oath, but perjury. Again, if a man swears falsely, he lies; but to swear while lying is nothing other than to commit perjury. Since, therefore, all who speak a lie are to be destroyed, according to that saying of the Psalmist, Thou shalt destroy all who speak a lie, much more damnable are those convicted of swearing while lying, because they take the name of their God in vain.
+
+But it is one thing to swear falsely, another to swear deceitfully. For not everyone who is going to act otherwise than he promises swears deceitfully. For although the apostle was going to act otherwise than he promised the Corinthians in the first epistle, when he said, I will come unto you, nevertheless he did not swear deceitfully or promise falsely. For he swears deceitfully or promises falsely in whose mind it is that he will not act as he promises. But he who promises something false which he thinks to be true neither swears deceitfully nor promises falsely.
+
+**The same.**[^v2-xxi-m06]
+
+Men swear falsely either when they deceive or when they are deceived. A man thinks that what is false is true, and swears rashly; or he knows or thinks it to be false, and nevertheless swears to it as true; and nevertheless they differ in guilt. Now these two perjuries which I have mentioned differ. Suppose that a man swears who thinks that what he swears to is true: he thinks it to be true, and yet it is false. That man does not commit perjury from his heart; he is deceived. He holds as true what is false; he does not knowingly interpose his oath for a false thing. Take another, who knows it to be false, and says that it is true, and swears as though what he knows to be false were true. Ye see how detestable this beast is, and how it ought to be banished from human affairs. For who would wish this to happen? All men detest such things. Suppose another: he thinks it to be false and swears as though it were true; by chance it is true. For example, that thou mayest understand:
+
+It rains in that place. Thou questionest a man, and he says that it has rained; and it suits his business that he should say, It rains; but he thinks that it has not rained. He is a perjurer. What matters is how the word proceeds from the mind. Nothing makes a tongue guilty except a guilty mind. Since, therefore, this man's mind was not guilty—for he did not know that what he swore to be true was false—
+
+<!-- source: PA137-IA1 -->
+
+and he seemed to himself to have discovered, not rashly or negligently but with great diligence, that what he falsely swore was true, he is by no means to be judged guilty of perjury.[^v2-xxi-n03] Again, the saying that he who swears falsely lies ought not to be understood universally. For not everyone who says something false lies, just as not everyone who lies says something false.
+
+**The same.**[^v2-xxi-m07]
+
+But he who lies speaks against what he thinks in his mind, with the will to deceive. And surely words were instituted for this reason: not that men might deceive one another by them, but that by them each might bring his thoughts to another's knowledge. Therefore to use words for deceit, rather than for that for which they were instituted, is a sin. Nor ought any lie to be thought not to be a sin because we can sometimes benefit someone by lying. For we can also do so by stealing, if the poor man to whom something is openly given feels the benefit, and the rich man from whom it is secretly taken feels no harm; yet indeed no one has said that such theft is not a sin. And below: no one is to be judged a liar who says something false which he thinks true, because, so far as lies in him, he does not deceive but is deceived. Therefore the man who incautiously believes false things and holds them as true is to be accused not of lying, but sometimes of rashness. And rather, on the contrary, so far as lies in him, that man lies who says as true what he thinks false. For as regards his mind, because he does not say what he thinks, he does not say what is true, although what he says is found to be true. Nor is he in any way free from lying who unknowingly speaks the truth with his mouth but knowingly lies in his will. Therefore, without considering the things themselves concerning which something is said, but only the speaker's intention, the man who unknowingly says something false because he thinks it true is better than the man who knowingly bears the intention of lying, not knowing that what he says is true.
+
+**The same.**[^v2-xxi-m08]
+
+The blessed apostle Paul is not therefore to be believed to have deceived—far be it!—or to have been contrary to himself, because, when he had promised that he would go to the Spaniards, he could not fulfill what he promised, being occupied by greater causes through divine ordering. For so far as his own will was concerned, he declared what he had truly wished to accomplish; but as regards the secrets of divine counsel, which as a man he could not know entirely, although full of God's Spirit, he left it undone, being forestalled by heavenly ordering.
+
+Nor, because the blessed apostle Peter, from a feeling of divine reverence, answered the Lord himself, Thou shalt never wash my feet, will he be thought to have deceived—far be it!—or by no means to have stood by his judgment, because soon afterward he yielded to the divine will, and, constrained by the causes of human salvation, willingly permitted that to be done which he had said he would not do.
+
+Therefore that man lies in swearing falsely who knows that what he swears is false. For a lie, as Augustine says, is a false signification of the voice with the will to deceive. But since deceiving always belongs to the will, while being deceived
+
+<!-- source: PA138 -->
+
+belongs either to weakness or to rashness, and what proceeds from the will is more serious than what proceeds from rashness or weakness, it sometimes happens that being deceived is either no sin or a very small one; sometimes, from the differing consideration of the things themselves, deceiving is less serious than being deceived.
+
+**The same.**[^v2-xxi-m09]
+
+In matters in which it makes no difference for attaining the kingdom of God whether they are believed or not, and whether true things are thought false, to err in these and to think one thing for another is not to be regarded as a sin; or, if it is, it is very small and very light.
+
+**The same.**[^v2-xxi-m10]
+
+In the consideration of the things themselves which are spoken of, the difference is this great. For whether a man is deceived or lies, wherever being deceived is a lesser evil than lying as regards a man's will, nevertheless it is far more tolerable to lie in matters separated from religion than to be deceived in matters without belief or knowledge of which God cannot be worshiped. Again, the saying, Thou shalt destroy all who speak a lie, is not to be understood of every lie. For there are certain lies in which some fault exists, yet they are not damnable; indeed, they are not to be regarded as lies. And there are other lies which are more serious faults, concerning which is understood, Thou shalt destroy all who speak a lie. But that it may appear which lies are venial and which damnable, a distinction must be made as to how many kinds of lying there are.
+
+**The same.**[^v2-xxi-m11]
+
+The first is a capital lie, to be fled far away from, which is made in the teaching of religion; no one ought to be brought to this lie under any condition. The second is if one unjustly injures someone, which is such that it benefits no one and harms someone. The third is that which benefits one person in such a way that it harms another, although it does not harm him unto bodily defilement. The fourth comes from the mere lust of lying and deceiving, which is a strange lie.[^v2-xxi-n04] The fifth is that which is made from the desire to please by agreeable speech. All these being entirely avoided and rejected, there follows the sixth kind, which harms no one and benefits someone: for example, if a man knows where another's money is, which is to be unjustly taken away, and lies that he does not know. The seventh kind of lying is that which both harms no one and benefits someone: as if one lies, being unwilling to betray a man sought for death. The eighth kind of lying is that which both harms no one and benefits someone by protecting him from bodily defilement.
+
+Therefore one must not lie in the teaching of piety, because it is a great crime and the first kind of detestable lying. Therefore one must not lie in the second kind, because injury must be done to no one. One must not lie in the third kind, because no one is to be helped through another's injury. One must not lie in the fourth kind because of the lust of lying, which is vicious in itself. One must not lie in the fifth kind, because not even truth is to be declared for the sake of pleasing men;
+
+<!-- source: PA138-IA1 -->
+
+how much less a lie, which in itself, because it is a lie, is surely shameful. One must not lie in the sixth kind, for the truth of testimony is not rightly corrupted for anyone's temporal advantage and safety. But no one is to be led to everlasting salvation with a lie assisting. Nor must one lie in the seventh kind, for no one's temporal advantage or safety is to be preferred to the perfecting of faith; nor should anyone perceive himself to be so badly moved by our right actions that he becomes worse even in mind and far more removed from piety. Nor must one lie in the eighth kind, because among good things the chastity of the mind is preferred to the modesty of the body, and among evil things what we ourselves do is more damnable for us than what we permit to be done.
+
+But in these eight kinds each sins the less when he lies, the farther one departs from the first. Yet whoever thinks that there is any kind of lie which is not a sin shamefully deceives himself when he regards himself as an honorable deceiver of others.
+
+**Bernard, On the Song of Songs, sermon 24.**[^v2-xxi-m12]
+
+And there are kinds of this plague: some openly and irreverently vomit forth the poison of detraction as soon as it comes into their mouths. Others, however, attempt with a certain coloring of pretended modesty to disguise the malice they have conceived, which they cannot restrain. Thou seest deep sighs sent before it, and thus with a certain gravity and slowness, with a sorrowful face, lowered brows, and a lamenting voice, the slander comes forth; and it is indeed the more persuasive, the more those who hear believe that it is brought forth with an unwilling heart and with a feeling of sympathy rather than maliciously. It grieves me greatly, he says, because I love him well enough, and I could never correct him in this matter. And another says: I had indeed learned this about him very well, but it would never have become known through me; but since the matter has been made public by another, I cannot deny the truth. I say it grieving: it really is so.
+
+## Question II. Whether it is sometimes lawful to lie for some cause, and whether every lie is a sin.
+
+**Answer.**
+
+**Decretum, cause 22, question 2.**[^v2-xxi-m13]
+
+When thou liest for humility's sake, if thou wast not a sinner before thou didst lie, by lying thou wilt become what thou hadst avoided. But truth itself is not in thee unless thou so callest thyself a sinner that thou also acknowledgest thyself to be one. But truth itself is to say what is. For how is there humility where falsehood reigns?
+
+**The same.**[^v2-xxi-m14]
+
+But it seems to me not absurd that every lie is indeed a sin, but that it makes a great difference with what intention and concerning what matters each person lies. For the man who lies to help does not sin in the same way as the man who
+
+<!-- source: PA139 -->
+
+lies with the will to harm; nor does the man who by lying sends a traveler onto the wrong road do as much harm as the man who corrupts the way of life by a deceptive lie.
+
+**The same.**[^v2-xxi-m15]
+
+One ought to deceive no one either by an artful lie or by a simple word. For in whatever manner anyone lies, he kills the soul.
+
+**The same.**[^v2-xxi-m16]
+
+Let no one suppose that a perfect and spiritual man ought to lie for this temporal life, by the death of which—whether his own or another's—the soul is not killed. But because it is one thing to lie, another to conceal the truth, since it is one thing to say what is false, another to be silent about what is true, if perhaps anyone is unwilling to betray a man unto this visible death, he ought to be prepared to conceal the truth, not to speak falsehood, so that he may neither betray nor lie, nor kill his own soul for another's body.
+
+But there are two kinds of lies in which the fault is not great, yet which are not without fault: when we either jest or lie to help our neighbor. But that first kind in jest is not pernicious for this reason, that it does not deceive: for the person to whom it is said knows that it was said for the sake of jesting. But the second is less serious for this reason, that it retains some goodwill. Yet that which has no double heart is not even to be called a lie. For example: suppose a sword is entrusted to someone, and he promises that he will return it when the man who entrusted it asks for it. If by chance that man demands his sword while mad, it is manifest that it must not be returned until his sanity is restored, lest he kill either himself or another. This man therefore has no double heart, because the one to whom the sword was entrusted, when he promised that he would return it upon demand, did not think that a madman could demand it. It is manifest that sometimes to be silent about truth is not to be blamed; but to speak falsehood is not found to have been permitted to the saints.
+
+**The same.**[^v2-xxi-m17]
+
+Flee every kind of lying with the utmost care. Speak falsehood neither by chance nor deliberately; nor strive to lie in order to help, nor defend anyone's life by any deceit whatsoever. Guard against lying in all things.
+
+**The same.**[^v2-xxi-m18]
+
+If anyone flees to thee who could be freed from death by thy lie, thou must not lie. For the mouth which lies kills the soul. Since therefore eternal life is lost through lying, one must never lie for anyone's temporal life.
+
+<!-- source: PA139-IA1 -->
+
+## Question III. Liars, detractors, and calumniators harm themselves more than others, etc.
+
+**Answer.**
+
+**Chrysostom, On Matthew, chapter 12, homily 43.**[^v2-xxi-m19]
+
+For the plotter and calumniator kills himself first, just as the man who lights a fire first grows hot; as the man who strikes hard flints with his hand is himself beaten, not the stones; the man who kicks against the goads strikes himself. But, on the contrary, the man who endures injury with a great mind punishes his adversary like a flint, fire, and a goad, especially since those who inflict injury have no strength, but are easily dissolved like mud. Therefore to suffer injury is not an evil, but to do injury or not to know how to endure it.
+
+**Cyprian, Letters, book 1, letter 3.**[^v2-xxi-m20]
+
+For it is not the man who hears abuse, but the man who utters it, who is miserable; nor is the man who is beaten by his brother, but the man who strikes his brother, a sinner under the law. And when the guilty inflict injury upon the innocent, those who think that they inflict injury suffer it.
+
+## Question IIII. Lies and calumnies recoil upon the calumniators through the patience of the godly.
+
+And how detractions ought to be despised and overcome by silence.
+
+**Answer.**
+
+**Chrysostom, On Matthew, chapter 12, homily 43.**[^v2-xxi-m21]
+
+For the plotter and calumniator kills himself first, just as the man who lights a fire first grows hot; as the man who strikes hard flints with his hand is himself beaten, not the stones; the man who kicks against the goads strikes himself. But, on the contrary, the man who endures injury with a great mind punishes his adversary like a flint, fire, and a goad, especially since those who inflict injury have no strength, but are easily dissolved like mud. Therefore to suffer injury is not an evil, but to do injury or not to know how to endure it.
+
+**Cyprian, Letters, book 1, letter 3.**[^v2-xxi-m22]
+
+And this, brother, is truly madness: not to think or know that lies do not deceive for long; that night lasts only until day grows light, but when the day is made bright and the sun has risen, darkness and gloom yield to light, and the robberies which raged through the night cease.
+
+**Ambrose, On Duties, book 1, chapter 35.**[^v2-xxi-m23]
+
+If therefore thou art silent, he bursts all the more; he regards himself as conquered, mocked, held in contempt, and made a fool of. If thou answerest, he thinks that he has become superior, because he has found his equal. For if thou art silent, it will be said: That man abused this one; he despised it. If thou bringest a reproach, it will be said: Both have abused one another; each is condemned, no one is acquitted.
+
+<!-- source: PA140 -->
+
+**The same, chapter 6.**[^v2-xxi-m24]
+
+Thus the man who is quickly moved by injury makes himself seem worthy of reproach while he wishes to prove himself unworthy of it. Therefore he who despises injury is better than he who grieves over it. For the man who despises it disdains it as though he did not feel it; but the man who grieves is tormented as though he had felt it.
+
+**Bernard, On the Song of Songs, sermon 24.**[^v2-xxi-m25]
+
+Let there be no concern to thee, they say, about the unjust reproach of these slanderous women, since it is established that the upright love thee. It is surely good consolation, when we do well and are blasphemed by the wicked, if the upright love us. Against the mouth of those speaking unjust things, the opinion of good men together with the testimony of conscience is entirely sufficient.
+
+## Question V. Whether one should judge the hidden things of another's heart.
+
+**Answer.**
+
+**Chrysostom, On Matthew, chapter 12, homily 43.**[^v2-xxi-m26]
+
+But if, from a desire to judge, thou wishest to be a judge, I shall show thee a seat which will bring thee great gain and stain thee with no filth of crime. Let thy mind and thought sit as judge over thy soul and conscience; bring all thy offenses into the midst, examine what thou hast committed in thy mind, and appoint worthy punishments for each. Say continually to thyself: Why hast thou dared this and this? Why hast thou perpetrated that and that? But if thy conscience flees from these things and curiously examines those of others, say to it: I am not a judge over others, nor wilt thou undergo judgment for others. For what is it to thee if this man or that lives badly? Whatever the reason for which thou didst commit this and that offense, do not defend it. Accuse thy own footsteps, not another's.
+
+**Augustine, On True Innocence.**[^v2-xxi-m27][^v2-xxi-n05]
+
+To judge rashly concerning the hidden things of another's heart is a sin; and it is unjust to reprove from suspicion a man of whom nothing but good works is seen, since God alone is judge of those things which are unknown to man, because he is righteous and a true examiner.
+
+**Augustine, On the Seasons, sermon 1 for the Fourth Sunday after Trinity.**[^v2-xxi-m28][^v2-xxi-n06]
+
+Therefore we judge our neighbors dangerously concerning those things which are known to God and unknown to us. For of these the Lord said: Judge not, that ye be not judged. But concerning those evils which are open and public, we both can and ought to judge and reprove, yet with charity and love, hating not the man but the sin, detesting not the vicious person but the vice, the disease rather than the sick man. For if a public adulterer, robber, habitual drunkard, traitor, or proud man has not been judged or chastised, there will be fulfilled in them what the most blessed martyr Cyprian said of such people: He who caresses a sinner with flattering words supplies fuel for sin.
+
+**The same.**[^v2-xxi-m29]
+
+For the greater part of the human race is shown to be prompt and ready, with indiscreet judgment, for
+
+<!-- source: PA140-IA1 -->
+
+reproof, although it does not wish to be judged by others in the manner in which it wishes to judge others. For this reason divine Scripture admonishes, saying: Before thou inquirest, blame no one; when thou hast inquired, rebuke justly. Every man wishes first to be questioned, and afterward, if he is guilty, patiently bears reproof. And whatever we all wish to be done to us by others, it is just that we should strive to fulfill this toward others. Let us first question patiently and inquire carefully; and when we have learned something more certainly, then let us be able either to reprove it, if it is evil, or to defend it, if good, because of what is written: All things whatsoever ye wish men to do unto you, do ye also likewise unto them.
+
+## Question VI. How detestable lies and detractions are before God and men.
+
+With how many and what evils detractors burden themselves.
+
+**Answer.**
+
+**Hilary, On the Trinity, book 11.**[^v2-xxi-m30]
+
+Every calumny is indeed wicked, because falsehood contradicts truth, having now cast off the restraint of shame; nevertheless it sometimes puts forward some covering of an ambiguous excuse, so that what is shameless in its meaning may be modest in its defense.
+
+**Augustine, On True Innocence.**[^v2-xxi-m31]
+
+The inventions of lying are difficult and laborious. But he who wishes to speak the truth does not labor. For the good are more at rest than the wicked, and the words of the truthful are more unencumbered than the inventions of liars.
+
+**The same.**[^v2-xxi-m32]
+
+When a man lives according to himself, not according to God, he is like the devil; for neither ought an angel to have lived according to an angel, but according to God, so that he might stand in the truth and speak truth from him, not a lie from his own. Hence it is not vainly said that every sin is a lie, because no sin is committed except by a will which is contrary to truth, that is, to God.
+
+**Jerome, On the Life of Clerics.**[^v2-xxi-m33]
+
+Refrain from detraction of the tongue; guard thy words, and know that through everything which thou speakest of others thou art judged by thy own conscience, and art thyself caught in those things which thou wast accusing in others. Nor indeed is that a just excuse: When others relate things, I cannot do them an injury. No one willingly relates something to an unwilling hearer. An arrow is never fixed in a stone; sometimes, rebounding, it strikes the man who aims it. Let the detractor learn, when he sees that thou dost not willingly hear, not readily to detract. Mingle not with detractors, says Solomon, because their destruction shall come suddenly; and who knows the ruin of both? Namely, both of the man who detracts and of the man who lends his ear to detraction.
+
+<!-- source: PA141 -->
+
+**Ambrose, Letters, book 7, letter 44.**[^v2-xxi-m34]
+
+Therefore he who does not wish to lose what is perpetual should not snatch from others what is temporal. Let no one speak deceitfully to his neighbor either. A snare is in our lips, and often each person is not disentangled but entangled by his own words. The mouth of the malevolent is a deep pit. Great is the fall of innocence, but greater that of malevolence. The innocent man, while he readily believes, quickly slips; yet, having slipped, he rises again. But the slanderer is cast headlong by his own arts, whence he can never leap out and escape. Therefore let each one weigh his words without fraud and deceit.
+
+**Bernard, On the Song of Songs, sermon 24.**[^v2-xxi-m35]
+
+Let not my soul come into the counsel of detractors, because God hates them, as the apostle says: Detractors, hateful to God. Hear how God himself, speaking in the Psalm, confirms this judgment: The man who detracts from his neighbor, he says, I persecuted. Nor is it strange, since this vice especially is known to attack and persecute charity, which is God, and indeed more fiercely than the others, as ye also can observe. Everyone who detracts first betrays himself as empty of charity. Then what else does he intend by detracting, except that the man from whom he detracts should come into the hatred or contempt of those before whom he detracts? Therefore with his slanderous tongue he strikes charity in all who hear him and, so far as lies in him, kills and extinguishes it utterly.
+
+## Question VII. With what diligence ought the godly to guard against and flee lies, calumnies, and detractions?
+
+**Answer.**
+
+**Chrysostom, On Matthew, chapter 12, homily 37.**[^v2-xxi-m36]
+
+Let us flee, therefore, let us flee offenses of this kind, and strive to inflict injury neither by word nor by deed. For he did not say, If thou accusest publicly, if thou bringest it before a judge; but simply, If thou speakest ill, even if thou hast done it privately, even if thou hast spoken truly, not falsely, nevertheless thou wilt not escape the utmost punishments; nor even if thou hast spoken from conviction. For the sentence against thee will be pronounced by God not from that man's deeds, but from thy words. For he says, By thy words thou shalt be condemned. Dost thou not observe that the Pharisee also, although he spoke true and manifest things and disclosed nothing certain, was nevertheless condemned?[^v2-xxi-n08] But if even manifest things are not to be spoken to the dishonor of others, how much more ought doubtful things to be committed to silence? For a judge has been appointed for the sinner; do not thou snatch the dignity of the Only-begotten with a rash impulse. It is reserved for that judge alone.
+
+**Ambrose, On Duties, book 1, chapter 3.**[^v2-xxi-m37]
+
+Bind thy speech, lest it run riot, grow wanton, and gather sins to itself through much speaking. Let it be restrained and confined within its own banks: an overflowing river quickly gathers mud. Bind thy thought; let it not be loose and flowing abroad, lest it be said of thee: There is no plaster to apply, nor oil, nor
+
+<!-- source: PA141-IA1 -->
+
+bandage. Sobriety of mind has its own reins, by which it is ruled and governed. Let there be a door to thy mouth, so that it may be shut when it ought and barred more carefully, lest anyone stir thy voice to anger and thou repay reproach with reproach. Be angry and sin not. Therefore, although we grow angry, because this feeling belongs to nature, not to our control, let us not bring forth evil speech from our mouth, lest we rush into guilt. But let there be a yoke and a balance for thy words, that is, humility and measure, so that thy tongue may be subject to thy mind. Let it be restrained by the bonds of a rein; let it have its own bridle, by which it can be called back. Let it bring forth words according to measure, examined by the balance of righteousness, so that there may be gravity in thought, weight in speech, and moderation in words.
+
+**Gregory Nazianzen, Apology.**[^v2-xxi-m38]
+
+We observe one another's sins, not that we may lament them, but that we may reproach them; nor that we may amend them, but that we may add wound to wound, and from our neighbors' wounds have an excuse for our own sins also. Among us, conduct does not establish who is bad and good, but disagreement and agreement in opinion; and what we praise today we blame tomorrow, while what is blamed among others is held in admiration among us. And everything is willingly granted toward this end, that impiety may be practiced: so magnanimous are we in perpetrating malice.
+
+<!-- source: PA141-IA1 -->
+
+# XXII. Pride
+
+I. Pride is from the devil, and is the cause of evils, the mother of sins.
+
+II. With what diligence Christians ought to flee and guard against pride, to whom no room for pride has been left, since they know that they have everything from God, and that pride contaminates even God's best gifts.
+
+III. God confounds pride by punishments and plagues inflicted through the smallest animals, and by giving our first parents their first clothing, made from skins.
+
+IIII. What difference there is between pride and the other sins.
+
+<!-- source: PA142 -->
+
+**Pride.**
+
+Numbers 15. The soul which commits anything through pride, whether he be a citizen or a stranger, because he has been rebellious against the Lord, shall perish from his people.
+
+Deuteronomy 17. But the man who is proud, unwilling to obey the command of the priest who ministers at that time to the Lord thy God, shall die by the judge's decree; and thou shalt take away evil from Israel. And all the people, hearing, shall fear, so that no one thereafter may swell with pride.
+
+Job 11. A vain man is lifted up into pride, and thinks himself born free like a wild ass's colt.
+
+Job 20. If his pride mounts even unto heaven and his head touches the clouds, he shall at last perish like a dunghill.
+
+Job 35. They shall cry out, and he shall not hear, because of the pride of the wicked.
+
+Psalm 30. He shall abundantly repay those who act proudly.
+
+Psalm 35. Let not the foot of pride come to us.
+
+Psalm 88. Thou hast humbled the proud man as one wounded.
+
+Psalm 100. With a proud eye and an insatiable heart, with this man I did not eat.
+
+Psalm 131. Lord, my heart has not been proud, nor have my eyes been lifted up; nor have I arrogated great and ostentatious things to myself, nor things which have not been granted.[^v2-xxii-n01]
+
+Proverbs 8. I detest pride and an evil way, and a double-tongued mouth.[^v2-xxii-n02]
+
+Proverbs 11. Where there is pride, there will also be reproach.
+
+Proverbs 13. Among the proud there are always quarrels.
+
+Proverbs 14. In the fool's mouth is a rod of pride.
+
+Proverbs 16. Pride precedes destruction, and the spirit is exalted before a fall.
+
+Proverbs 16. It is better to be humbled with the meek than to divide spoils with the proud.
+
+Proverbs 21. The unlearned man is called proud and arrogant, who works pride in anger.
+
+Proverbs 29. Humiliation follows the proud, and glory shall uphold the humble in spirit.
+
+Wisdom 13. All foolish and unhappy men are beyond measure proud in their souls.[^v2-xxii-n11]
+
+Ecclesiasticus 3. There will be no healing for the synagogue of the proud.
+
+Ecclesiasticus 3. Son, conduct thy affairs with meekness, and thou shalt be dear to an approved man. The greater thou art, the more humbly conduct thyself, that thou mayest find grace before the Lord. Many indeed are eminent, but mysteries are opened to the meek, because the Lord's power is great, and he obtains glory from men.
+
+Ecclesiasticus 10. Pride is hateful before God and men.
+
+Ecclesiasticus 10. The beginning of man's pride is to apostatize from God.
+
+Ecclesiasticus 10. The beginning of every sin is pride; he who holds to it shall be filled with curses, and it shall overthrow him in the end.
+
+Ecclesiasticus 10. God has destroyed the seats of proud rulers and made the meek sit in their place. God has dried up the roots of proud nations and planted the humble from those same nations.
+
+Ecclesiasticus 10. God has destroyed the memory of the proud and left the memory of those humble in understanding.
+
+Ecclesiasticus 13. He who touches pitch is stained by it, and he who has dealings with a proud man will become like him.
+
+Ecclesiasticus 23. Lord, Father and God of my life, give me not lofty eyes, but keep a giant's spirit always far from thy servants; turn from me vain hopes and desires.[^v2-xxii-n03]
+
+Ecclesiasticus 25. My soul hates three kinds, and I am greatly burdened by their life: a proud poor man, a lying rich man, and a foolish and insolent old man.
+
+Matthew 18. See the chapter.
+
+Matthew 20. See the chapter.
+
+Luke 1. He has scattered the proud in the mind of their heart.
+
+Luke 14. For he who humbles himself shall be exalted.
+
+1 Peter 5. God resists the proud.
+
+Romans 12. Let no one think arrogantly of himself, beyond what he ought to think of himself, but let him think so as to think modestly and soberly, as God has distributed to each the measure of faith.
+
+Galatians 5. Let us not be desirous of vain glory, provoking one another, envying one another.
+
+<!-- source: PA142-IA1 -->
+
+## Question I. Pride is from the devil, and is the cause of evils, the mother of sins.
+
+**Answer.**
+
+**Tertullian, On the Apparel of Women.**[^v2-xxii-m01]
+
+What is born is God's work. Therefore what is fabricated is the devil's business. How wicked it is to lay Satan's devices over God's work!
+
+**Cyprian, Letters, book 1, letter 3.**[^v2-xxii-m02]
+
+Exaltation and inflammation and arrogant and proud boasting are not born from the teaching of Christ, who teaches humility, but from the spirit of Antichrist.
+
+**Chrysostom, On Matthew, chapter 18, homily 59.**[^v2-xxii-m03]
+
+Certainly nothing is worse than arrogance and pride, which so cast down even the powers of mind granted to men by nature that they seem to make men mad instead of prudent, and foolish in mind. For just as, if someone who is a cubit in stature thinks himself like the mountains, indeed even taller, and therefore raises himself as though about to surpass the mountains, we shall seek no other proof of his madness: so, when thou seest a puffed-up man who regards himself as better than the rest and thinks himself despised if he is compared with other men, seek no other sign of the man's folly.
+
+**Augustine, On the Gospel of John, tractate 25, chapter 6.**[^v2-xxii-m04]
+
+By pride we are cast out; by humility we return. Pride is the head of all diseases, because pride is the head of all sins. When a physician disperses an illness, if he cures what has happened through some cause, but does not cure the cause itself through which it happened, he seems to heal for a time; while the cause remains, the disease returns. For example, I shall say this more plainly. A humor in the body produces scabies or sores; a great fever and no small pain arise in the body. Certain medicines are offered which soothe the scabies and calm that heat of the sore; they are applied and do good. Thou seest the man who had sores and scabies healed. But because that humor has not been expelled, the sore returns again. The physician, recognizing this, purges the humor and removes the cause, and there will be no sores. Whence, therefore, does iniquity abound? Through pride. Cure pride, and there will be no iniquity.
+
+Therefore, that the cause of all diseases might be cured, that is, pride, the Son descended and became humble. Why art thou proud, O man? The Son of God became humble for thee. Perhaps thou wouldst be ashamed to imitate a humble man; at least imitate a humble God. The Son of God came in man and became humble. Thou art commanded to be humble; thou art not commanded to become a beast from a man. He, God, became man; thou, man, acknowledge that thou art man. All thy humility is to know thyself.
+
+**Augustine, On True Innocence.**[^v2-xxii-m05][^v2-xxii-n04]
+
+The proud devil led proud man unto
+
+<!-- source: PA143 -->
+
+death. Humble Christ led obedient man back unto life. For just as the former, exalted, fell and cast down the man who consented, so the latter, humbled, rose and raised up the man who believed.
+
+**The same.**[^v2-xxii-m06]
+
+Thou boastest in riches and the nobility of thy ancestors, and exultest in thy country and beauty of body and the honors which are bestowed upon thee by men. Look upon thyself, because thou art mortal, and because thou art earth and wilt go into the earth. Look around at those who before thee shone with like splendors. Where are those whom the powerful among the citizens courted? Where are the unconquerable emperors? Where are those who arranged assemblies and feasts? Where are the most splendid riders of horses? Where are the leaders of armies? Where are the tyrannical satraps? Now all is dust, now all ashes, now the memory of their life is in a few words. Look upon tombs and see who is slave, who lord, who poor, who rich. Distinguish, if thou canst, the prisoner from the king, the strong from the weak, the beautiful from the deformed. Be mindful, therefore, lest thou ever be lifted up; but thou wilt be mindful if thou lookest upon thyself.
+
+**Augustine, On Psalm 18.**[^v2-xxii-m07]
+
+And I shall be cleansed from the great offense. Let us consider: from what offense? What is that great offense? Perhaps it is something other than what I am about to say; nevertheless I shall not conceal what I think. I judge pride to be the great offense. Perhaps this has also been signified otherwise in his saying: And I shall be cleansed from the great offense. Dost thou ask how great this offense is, which cast down an angel, which made a devil from an angel and forever shut the kingdom of heaven against him? This is the great offense, and the head and cause of all offenses. For it is written: Pride is the beginning of every sin. And lest thou despise it as a light thing, he says: The beginning of man's pride is to apostatize from God.
+
+**The same.**[^v2-xxii-m08]
+
+Because of this vice, because of this great sin of pride, God came humble. This cause, this great sin, this vast disease of souls brought the almighty Physician down from heaven, humbled him even unto the form of a servant, treated him with reproach, and hung him upon the tree, so that through the healing power of such medicine this swelling might be cured. At last let man blush to be proud, for whose sake God became humble.
+
+**Bernard, On the Psalm “He Who Dwells,” etc., sermon 6.**[^v2-xxii-m09]
+
+Ambition is a subtle evil, a secret poison, a hidden plague, an artificer of deceit, the mother of hypocrisy, the parent of envy, the origin of vices, the fountain of crimes, the rust of virtues, the moth of holiness, the blinder of hearts, creating diseases from remedies, generating sickness from medicine.
+
+**Bernard, Sermon on the Deceitfulness of the Present Life.**[^v2-xxii-m10]
+
+For just as waters are usually lacking in solitudes, and deserted places are accustomed to be barren and dry, so impenitence accompanies pride. For an exalted heart, hard and without piety, ignorant
+
+<!-- source: PA143-IA1 -->
+
+of compunction, is dry of all the dew of spiritual grace, because God resists the proud but gives grace to the humble.
+
+## Question II. With what diligence Christians ought to flee and guard against pride.
+
+No room for pride has been left to them, since they know that they have everything from God, and that pride contaminates even God's best gifts.
+
+**Answer.**
+
+**Tertullian, Apology against the Gentiles, chapter 45.**[^v2-xxii-m11][^v2-xxii-n05]
+
+If I am to defend the matter of uprightness: behold, Diogenes, with muddy feet, tramples upon Plato's proud couches with another pride. A Christian is not proud even toward a poor man.
+
+**Tertullian, On the Apparel of Women.**[^v2-xxii-m12]
+
+But know that a perfect woman, that is, a chaste Christian woman, must not merely not desire to be desired, but must abhor it: first, because the eagerness to please through beauty, which we know to be naturally an inviter of lust, does not come from an upright conscience.
+
+**Hilary, On Psalm 123.**[^v2-xxii-m13]
+
+For the whole nature of men is insolent in prosperity, and, forgetful of its weakness, boasts inconsiderately in prosperous things. This ought to be absent from a man instructed in God's teaching. For what room for boasting has been left to us when we remember that all things are from God?
+
+**Cyprian, Letters, book 2, letter 2.**[^v2-xxii-m14]
+
+Boasting is idle; although whatever is not ascribed to man's virtue but proclaimed concerning God's gift cannot be a matter of boasting, but of gratitude. That we now do not sin has begun to belong to faith; that sin was committed before belonged to human error. It is God's, I say, it is God's, everything that we can do. From him we live, from him we have strength; from him, having taken and received vigor, while still placed here we foreknow the signs of things to come.
+
+**Chrysostom, On Genesis, chapter 1, homily 5.**[^v2-xxii-m15]
+
+But what are the things by which we are offended? Many and various; but especially to look toward human glory and not to know how to despise it. For this becomes a cause of many evils to us, and takes away whatever spiritual riches we possess, and makes us destitute of the usefulness which can be received from them. What, therefore, I ask, is more pernicious than this loss? Since it makes even those things which we think we possess fly away from us. Thus that Pharisee became less than the publican, because he could not govern his tongue, but through it, as through a window, poured out all his riches. So great an evil is vain glory. For tell me, why dost thou gape so eagerly after human praise? Dost thou not know that, as a shadow vanishes, and if anything is more worthless than it, so their praise also, scattered into the air, vanishes? Moreover, the race of men is inconstant and changeable, and they themselves, not long afterward, blame the man whom they now praise; this never happens in God's judgment.
+
+**Chrysostom, On John, chapter 1, homily 15.**[^v2-xxii-m16]
+
+The wise man says well: The beginning of pride is not to know the
+
+<!-- source: PA144 -->
+
+Lord. The angel would not have been cast out of heaven, nor have fallen, changed into the devil, unless he had defiled himself with this crime. This cast him headlong, this thrust him into hell, this was the cause of all evils for him; this has such power that it corrupts every virtue of the soul, almsgiving, prayers, fasting, and the other goods of the soul. Pride among men, he says, is unclean before God. Therefore it is not only fornication or adultery that pollutes a man, but pride also, and indeed far more than those. Why? Because, although fornication is unworthy of pardon, someone can nevertheless bring forward pleasure as an excuse; but pride cannot bring forward even the least thing on account of which it might obtain at least a shadow of pardon. But it is nothing other than a corruption of mind and a most grievous disease, deriving its origin from nothing other than madness.
+
+**The same.**[^v2-xxii-m17]
+
+For nothing is madder than a proud man, although he is very rich, although endowed with much of this external wisdom, although powerful, although all things which seem desirable to man are heaped upon him. For he who is proud in human goods is miserable and unhappy, and loses the reward of them all.
+
+**Ambrose, On Duties, book 2, chapter 8.**[^v2-xxii-m18]
+
+Because our life is hidden with Christ in God. Therefore let no one seek to shine here, let no one arrogate anything to himself, let no one boast. Christ was unwilling to be known here; he was unwilling that his name should be proclaimed in the Gospel. When he was dwelling on earth, he came to remain hidden from this world. Therefore let us also similarly hide our life after Christ's example; let us flee boasting, let us not desire to be proclaimed. It is better to be here with humility and there in glory. When, he says, Christ shall appear, then shall ye also appear with him in glory.
+
+**Augustine, On the Epistle of John, tractate 8.**[^v2-xxii-m19]
+
+And see how great works pride does. Consider in thy heart how similar, and almost equal, it makes them to charity. Charity feeds the hungry; pride also feeds him. Charity does so that God may be praised; pride, that it may itself be praised. Charity clothes the naked; pride also clothes him. Charity fasts; pride also fasts. All the good works which charity wishes to do and does, pride thinks up in opposition, and as it were drives its own horses. But inward charity takes away the place of ill-driven pride—not of pride driving ill, but of pride driven ill. Woe to the man whose charioteer is pride, for he must needs go headlong.[^v2-xxii-n06]
+
+**Bernard, On the Lord's Advent, sermon 1.**[^v2-xxii-m20]
+
+Why, therefore, art thou proud, earth and ashes? If God did not spare the proud angels, how much less thee, rottenness and worm? He did nothing, he performed nothing; he only thought pride, and in a moment, in the twinkling of an eye, was cast headlong beyond repair, because, according to the evangelist, he did not stand in the truth. Flee pride, my brethren, flee it greatly. Pride is the beginning of every sin; it so swiftly darkened Lucifer himself—shining more brightly than all the stars—with eternal gloom; it changed not merely an angel, but the first of the angels, into the devil.
+
+<!-- source: PA144-IA1 -->
+
+**Bernard, Devout Meditations, chapter 3.**[^v2-xxii-m21][^v2-xxii-n07]
+
+Why dost thou fatten and adorn thy flesh with precious things, which worms are to devour in the tomb after a few days, but dost not adorn thy soul with good works, which is to be presented to God and his angels in heaven? Why dost thou despise thy soul and prefer the flesh to it? That the mistress should serve and the maidservant rule is a great abuse.
+
+**Augustine, The City of God, book 5, chapter 14.**[^v2-xxii-m22]
+
+Therefore this desire is undoubtedly better resisted when one yields to it.[^v2-xxii-n08] For each man is the more like God, the cleaner he is from this uncleanness; and although it is not entirely rooted out of the heart in this life, since it does not cease to tempt even minds progressing well, at least let the desire for glory be overcome by the love of righteousness. For this vice is so hostile to pious faith, if the desire for glory is greater in the heart than the fear or love of God, that the Lord said: How can ye believe, expecting glory from one another, and not seeking the glory which is from God alone? More in the same place.
+
+**The same, chapter 17.**[^v2-xxii-m23]
+
+Take away boasting, and what are all men but men? But if the perversity of the world allowed each man to be the more honored as he is the better, even so human honor ought not to be held a great thing, because smoke has no weight.
+
+## Question III. God confounds pride by punishments and plagues inflicted through the smallest animals, and by giving our first parents their first clothing, made from skins.
+
+**Answer.**
+
+**Chrysostom, On Genesis, chapter 13, homily 18.**[^v2-xxii-m24]
+
+Therefore let the clothing of garments be a continual reminder to us, by which we may remember from how many good things we have fallen, and learn with how great a punishment the human race has been afflicted because of disobedience. Let those therefore tell us who use such great display that they are now altogether unwilling to hear of the use of wool, but clothe themselves in silk and have come to such madness that they weave gold into their garments, and especially women devoted to this softness: Why, tell me, I beseech thee, dost thou so adorn thy body and rejoice in clothing of this kind? Dost thou not consider that this covering was devised as a great punishment because of transgression? And why dost thou not hear Paul saying: Having food and clothing, let us be content with these? Thou seest that care is to be taken of one thing alone: namely, that the body should not be naked, but covered.
+
+**Augustine, On the Epistle of John, tractate 8.**[^v2-xxii-m25]
+
+Therefore, by what was the pride of the Egyptians tamed? By frogs and flies. God could also have sent lions, but some great man must be terrified by a lion. The prouder they were, the more their evil neck was broken by contemptible and abject things.
+
+<!-- source: PA145 -->
+
+**Augustine, On the Gospel of John, tractate 2, chapter 1.**[^v2-xxii-m26]
+
+But why do we suffer many evils from the creature which the Lord made, unless because we have offended God? Do the angels suffer these things? Perhaps we too would not fear these things in that life. For thy punishment accuse thy sin, not the judge. For because of pride God ordained that this smallest and most abject creature should itself torment us; and when a man has been proud and boasted against God, and, though mortal, has terrified a mortal, and, though a man, has not acknowledged his fellow man—when he has raised himself up, let him be subjected to fleas. What is it, human pride, that thou puffest thyself up? A man spoke a reproach to thee, and thou hast swollen and grown angry: resist the fleas, that thou mayest sleep. Know who thou art. For that ye may know, brethren: these things which were troublesome to us were created to tame our pride. If God could have tamed Pharaoh's proud people by bears, by lions, by serpents, why did he send flies and frogs upon them? So that pride might be tamed by the most worthless things.
+
+## Question IIII. What difference is there between pride and the other sins?
+
+**Answer.**
+
+**Augustine, On True Innocence.**[^v2-xxii-m27]
+
+All vices have force only in evil deeds; pride alone must be guarded against even in right deeds.
+
+**The same.**[^v2-xxii-m28]
+
+Humble confession in evil deeds is better than proud boasting in good deeds.
+
+**The same.**[^v2-xxii-m29]
+
+Since pride is the love of one's own excellence, but envy is hatred of another's happiness, it is plain which is born from which. For by loving his own excellence, each man either envies his equals because they are equal to him, or his inferiors lest they become equal to him, or his superiors because he is not equal to them. Therefore everyone is envious by being proud, not proud by being envious.
+
+**Augustine, On Nature and Grace, against Pelagius, chapter 26.**[^v2-xxii-m30]
+
+Therefore every sin, unless I am mistaken, is contempt of God, and every contempt of God is pride. For what is so proud as to despise God? Therefore every sin is also pride, Scripture itself saying: Pride is the beginning of every sin. Let him inquire diligently, and he will find in the law that the sin of pride is much distinguished from the other sins. For many sins are committed through pride, but not all things which are done wrongly are done proudly: certainly by the ignorant, certainly by the weak, certainly very often by those who weep and groan. And indeed, although pride is itself a great sin, it exists by itself without the others, so that even very often, as I said, it comes upon and creeps in with a swifter foot, not in sins, but in right deeds themselves.[^v2-xxii-n09]
+
+<!-- source: PA145-IA1 -->
+
+**Augustine, On Obedience and Humility, chapter 1.**[^v2-xxii-m31][^v2-xxii-n10]
+
+I say plainly to you: God hates all sins—lying, perjury, theft, and the rest. If anyone is caught in these, he cannot lift up his eyes, but we regard him as accursed. If anyone is proud, he does much worse than adultery, and yet we speak with him. He who is a fornicator can say something: My flesh conquered me; my youth overcame me. I do not say that he is permitted to do this, or that he ought to excuse himself, since God hates this also; but I speak by comparison of the evil. Whoever has committed another sin—for example, if he has committed theft—can excuse himself. For what does he say? I committed theft because I was cold, because I was dying of hunger, because I was sick. What will the proud man be able to say? Therefore pride is a greater evil because it has no excuse. The other vices harm those who commit them; but pride harms more than all. This, therefore, I say, lest ye think that pride is not a sin.
+
 <!-- Editorial footnotes and original marginal annotations -->
 
 [^v2-pre-titus]: The title page cites Titus 2 without verse numbers; the passage is Titus 2:11–13. Its wording is translated as printed, including *illuxit* (“hath shone forth”), *salutifera omnibus hominibus* (“bringing salvation to all men”), and *illustrationem gloriae* (“the appearing of the glory”). Familiar English biblical phrasing is used where it agrees with this Latin; the Latin has not been replaced by another version.
@@ -7360,7 +9116,7 @@ Perhaps someone thinks and says, “Many Christians are rich, avaricious, coveto
 [^v2-vii-n04]: The print ends “is infidelis est,” “he is unbelieving.” This is retained rather than substituted with “he is proud” from 1 Timothy 6:4.
 [^v2-vii-n05]: The print’s awkward “quantum si non fuissent” is retained as “as though they had not existed”; the sentence has not been silently reconstructed from another Tertullian text.
 [^v2-vii-n06]: The extract ends with the incomplete clause “& dum in Hypocrisi vigilant nocituri.” Its incompleteness is preserved. The attribution is reproduced as printed and does not establish that this work is genuinely Augustine’s.
-[^v2-vii-n07]: The primary Google capture labeled PA50-IA1 duplicates folio 49 verso and omits the true 50 verso. This passage and the next two extracts on that surface are translated from the corresponding leaf in another copy of the same 1563 edition, Regensburg/BSB bsb11059676, image 00110. Its opening “stiones inire” joins the primary PA50 “quae-,” and its closing “unus-” joins PA51 “quisque.” [Replacement source image](https://api.digitale-sammlungen.de/iiif/image/v3/bsb11059676_00110/full/1800,/0/default.jpg).
+[^v2-vii-n07]: Google capture PA50-IA1 repeats folio 49 verso, and PA50-IA2 repeats 50 recto; the correct primary capture of 50 verso is PA50-IA3. This passage and the next two extracts were initially translated and compared from the same leaf in the Regensburg/BSB copy bsb11059676, image 00110, and subsequently checked directly against the located primary PA50-IA3. The opening “stiones inire” joins PA50 “quae-,” and the closing “unus-” joins PA51 “quisque.” This is a correction to capture navigation, not a missing-leaf replacement. [Corroborating alternate image](https://api.digitale-sammlungen.de/iiif/image/v3/bsb11059676_00110/full/1800,/0/default.jpg).
 [^v2-vii-n08]: “Cyprian” is the printed attribution for On the Trinity, books 6, 8, 11, and 12, here and in their “same” headings. These are passages from Hilary’s On the Trinity; the printed attribution is retained and disclosed. The opening passage is confirmed in the [Latin text of Hilary](https://www.clerus.org/bibliaclerusonline/de/e5w.htm).
 [^v2-vii-m01]: Margin: “Heresy is whatever thinks against the truth.”
 [^v2-vii-m02]: Margin: “Whence heresies are named.”
@@ -7930,3 +9686,312 @@ Perhaps someone thinks and says, “Many Christians are rich, avaricious, coveto
 [^v2-xix-m36]: **Margin:** “What is acquired from unlawful things must not be thought alms.”
 [^v2-xix-m37]: **Margin:** “A sacrifice from injustice is a stained offering.”
 [^v2-xix-m38]: **Margin:** “Another's goods must not be taken away on the pretext that they are to be distributed to the poor.”
+[^v2-xx-m001]: **Margin:** “Why interest is called *tokos* by the Greeks, and from where the Latin *foenus* is named.”
+[^v2-xx-m002]: **Margin:** “The rich and avaricious are most unjust.”
+[^v2-xx-m003]: **Margin:** “Who are called men of riches.”
+[^v2-xx-m004]: **Margin:** “Who properly is a despoiler and plunderer.”
+[^v2-xx-m005]: **Margin:** “Who is avaricious; who is rich.”
+[^v2-xx-m006]: **Margin:** “What a rich person is.”
+[^v2-xx-m007]: **Margin:** “The beauty of riches is not in purses but in the poor people's nourishment.”
+[^v2-xx-m008]: **Margin:** “Riches, since they will not remain with us forever, must not be sought; rather those goods which will be with us perpetually must be pursued.”
+[^v2-xx-m009]: **Margin:** “What true, placid, and solid tranquility is.”
+[^v2-xx-m010]: **Margin:** “Who is truly rich and poor.”
+[^v2-xx-m011]: **Margin:** “Who ought to be called truly the wealthiest of all.”
+[^v2-xx-m012]: **Margin:** “Why money is called *chrēmata* by the Greeks, and who is its slave and lord.”
+[^v2-xx-m013]: **Margin:** “Superfluous riches bring no advantage in this life, but harm in many ways.”
+[^v2-xx-m014]: **Margin:** “Retaining only necessities, we shall understand that we have many superfluous things.”
+[^v2-xx-m015]: **Margin:** “One who has gold in his chest is not truly happy, but one who has God in his conscience.”
+[^v2-xx-m016]: **Margin:** “When someone ought to be said to have gold.”
+[^v2-xx-m017]: **Margin:** “Poor in his cell, rich in his conscience.”
+[^v2-xx-m018]: **Margin:** “Who are held to be rich before God.”
+[^v2-xx-m019]: **Margin:** “Those who honor the rich, and not rather those distinguished by virtue and piety, are senseless and insane.”
+[^v2-xx-m020]: **Margin:** “Human error alone makes gold, red earth, precious.”
+[^v2-xx-m021]: **Margin:** “The avaricious person hungers for earthly things like a beggar; the pious despises them like a lord.”
+[^v2-xx-m022]: **Margin:** “One who slaughters a poor person by usury is no less cruel than one who snatches some things from a rich person.”
+[^v2-xx-m023]: **Margin:** “Who is truly rich: namely, the faithful person, whose possession is the whole world.”
+[^v2-xx-m024]: **Margin:** “Who is truly poor.”
+[^v2-xx-m025]: **Margin:** “God is lent to through alms to the poor.”
+[^v2-xx-m026]: **Margin:** “Let the pious, despising the world, give earthly things to Christ, to receive heavenly things.”
+[^v2-xx-m027]: **Margin:** “The widow in the Gospel confounds all grasping rich people.”
+[^v2-xx-m028]: **Margin:** “Great blindness: to accept a rich person's surety but not admit God as payer on behalf of the poor.”
+[^v2-xx-m029]: **Margin:** “Bread thrown to the hungry brings fruit, like grain fallen into the earth.”
+[^v2-xx-m030]: **Margin:** “One who has mercy on the poor hands something over to God at interest.”
+[^v2-xx-m031]: **Margin:** “God will render great things for a few things given to the poor.”
+[^v2-xx-m032]: **Margin:** “One must not await the high price of provisions or necessity, but always distribute liberally. For the rewards will be great.”
+[^v2-xx-m033]: **Margin:** “Nothing is better than bestowing upon the poor.”
+[^v2-xx-m034]: **Margin:** “How much more excellent it is to lay up treasure in heaven than on earth, and to be rich before God rather than in this age.”
+[^v2-xx-m035]: **Margin:** “We lend to those from whom we hope to receive much. But we lend nothing to God, who promised that he would repay a hundredfold.”
+[^v2-xx-m036]: **Margin:** “God returns a hundredfold even for a little.”
+[^v2-xx-m037]: **Margin:** “Since the present time is the time for lending, let us take care to have Christ as our debtor.”
+[^v2-xx-m038]: **Margin:** “The admirable nature of the interest which is with God.”
+[^v2-xx-m039]: **Margin:** “In distributing alms, one must attend not to the poor person but to him who promises payment for the gifts.”
+[^v2-xx-m040]: **Margin:** “Let us transfer our treasures into that life in which we shall remain perpetually.”
+[^v2-xx-m041]: **Margin:** “Let us deposit what we give to the poor into the Lord's hands, from whom we shall receive multiplied things for the gifts.”
+[^v2-xx-m042]: **Margin:** “The present time is not a time for gathering, but for sowing and scattering.”
+[^v2-xx-m043]: **Margin:** “Let the pious imitate the earth. For just as it produces with fruit the grain it receives, so bread given to the hungry returns fruit.”
+[^v2-xx-m044]: **Margin:** “Nothing so commends a Christian soul as mercy toward the poor.”
+[^v2-xx-m045]: **Margin:** “Whatever you confer upon the needy benefits you; nor do you bestow upon the poor person from your own, but return to him from his own.”
+[^v2-xx-m046]: **Margin:** “Rich and poor are two contrary things, and two things necessary to one another.”
+[^v2-xx-m047]: **Margin:** “One must give to Christ on earth, so that he may repay in heaven.”
+[^v2-xx-m048]: **Margin:** “One must give from what God gave, not what we seize by fraud.”
+[^v2-xx-m049]: **Margin:** “Why God does not distribute goods equally to rich and poor.”
+[^v2-xx-m050]: **Margin:** “What is given to the poor is not a gift but a loan.”
+[^v2-xx-m051]: **Margin:** “What the use of money ought to be.”
+[^v2-xx-m052]: **Margin:** “Riches must not be enclosed behind doors and bars, but, with treasuries and barns opened, the souls of the hungry must be filled.”
+[^v2-xx-m053]: **Margin:** “Let the pious imitate the earth. For just as it produces grain with fruit, so bread given to the hungry returns fruit.”
+[^v2-xx-m054]: **Margin:** “On the day of judgment, ‘Come’ will be the sweetest word, but ‘Depart’ the saddest.”
+[^v2-xx-m055]: **Margin:** “One truly destroys his barns who knows how to enclose grain, rather than distribute it.”
+[^v2-xx-m056]: **Margin:** “The rich person claims the earth's produce for himself alone, not because he wishes to use it himself, but to deny it to others.”
+[^v2-xx-m057]: **Margin:** “What kind of praise befits a rich person.”
+[^v2-xx-m058]: **Margin:** “Loving God alone, use money for necessity, not for delight.”
+[^v2-xx-m059]: **Margin:** “A resolution of the objection of those who fear lest their resources be diminished by liberality.”
+[^v2-xx-m060]: **Margin:** “The wealthier someone is to the world, the poorer he becomes to God.”
+[^v2-xx-m061]: **Margin:** “Whether someone does injury to the poor by retaining his own.”
+[^v2-xx-m062]: **Margin:** “We shall never be able to do as much toward the poor for Christ's sake as he himself has done for us.”
+[^v2-xx-m063]: **Margin:** “Alms must be given from one's own, not from another's.”
+[^v2-xx-m064]: **Margin:** “Whence we are scourged in crops and scarcity of things.”
+[^v2-xx-m065]: **Margin:** “Alms made from others' tears are an abomination before God.”
+[^v2-xx-m066]: **Margin:** “Useless alms, by which some are helped and more despoiled. Alms ministered from just labors please.”
+[^v2-xx-m067]: **Margin:** “Things snatched must be returned either to those from whom they were taken or to the poor.”
+[^v2-xx-m068]: **Margin:** “Crates the Theban cast gold into the sea; Christians loaded down with gold follow Christ.”
+[^v2-xx-m069]: **Margin:** “If the rich wish to have full hands, let them fill Christ's hands.”
+[^v2-xx-m070]: **Margin:** “Riches must be sown among the poor, so that they may bring fruit.”
+[^v2-xx-m071]: **Margin:** “Let the rich entrust their treasures to Christ.”
+[^v2-xx-m072]: **Margin:** “One who as a possessor on earth shares his fruits with the brotherhood is an imitator of God the Father.”
+[^v2-xx-m073]: **Margin:** “The avaricious and ungenerous are crueler than beasts.”
+[^v2-xx-m074]: **Margin:** “What the truest use of riches is.”
+[^v2-xx-m075]: **Margin:** “One who does not know how to bestow upon the poor and dispense is the slave, not the lord, of his resources.”
+[^v2-xx-m076]: **Margin:** “Nature generated common right; appropriation made private right.”
+[^v2-xx-m077]: **Margin:** “The righteous person holds his own things as common.”
+[^v2-xx-m078]: **Margin:** “Riches are consumed in luxury which could support the necessities of many.”
+[^v2-xx-m079]: **Margin:** “One must give cheerfully and abundantly.”
+[^v2-xx-m080]: **Margin:** “One must give liberally and abundantly.”
+[^v2-xx-m081]: **Margin:** “Money is a person's provision for the journey: much is a burden, a moderate amount useful.”
+[^v2-xx-m082]: **Margin:** “One who snatches what is temporal loses what is perpetual.”
+[^v2-xx-m083]: **Margin:** “What a rich person ought to consider, and to examine who he is.”
+[^v2-xx-m084]: **Margin:** “How fleeting are all the world's riches.”
+[^v2-xx-m085]: **Margin:** “Riches flow; therefore they are fleeting.”
+[^v2-xx-m086]: **Margin:** “All human and carnal things fly away before they arrive; but spiritual things by no means do so.”
+[^v2-xx-m087]: **Margin:** “One who anxiously heaps up riches vainly weaves a spider's web.”
+[^v2-xx-m088]: **Margin:** “Let no one fear being reduced to scarcity by ample liberality, because one who gives to the poor will not be in need.”
+[^v2-xx-m089]: **Margin:** “Unworthy of the Christian name is one who, although he feeds Christ, fears lest he not be fed by Christ.”
+[^v2-xx-m090]: **Margin:** “Scattered riches remain; retained riches are alienated.”
+[^v2-xx-m091]: **Margin:** “Money retained perishes; expended, it will bring abundant fruit.”
+[^v2-xx-m092]: **Margin:** “What happened to those gathering manna happens to the avaricious today.”
+[^v2-xx-m093]: **Margin:** “Like a well, riches are useless in idleness, but flow more abundantly through use.”
+[^v2-xx-m094]: **Margin:** “One must give to Christ on earth, so that he may repay in heaven.”
+[^v2-xx-m095]: **Margin:** “How riches are to be acquired without labor.”
+[^v2-xx-m096]: **Margin:** “Riches stored away are useless, but distributed riches fruitful.”
+[^v2-xx-m097]: **Margin:** “Why God gives fruitfulness and riches.”
+[^v2-xx-m098]: **Margin:** “One sins in the Church who, preferring himself and his children to Christ, preserves his riches and does not share with the poor.”
+[^v2-xx-m099]: **Margin:** “What a father who truly loves his children ought especially to do.”
+[^v2-xx-m100]: **Margin:** “One who has mercy and lends to the poor provides best for his children.”
+[^v2-xx-m101]: **Margin:** “A father is a transgressor and betrayer who commends his children to the devil by an earthly rather than a heavenly patrimony.”
+[^v2-xx-m102]: **Margin:** “No one can excuse himself from helping the poor by the multitude of his children.”
+[^v2-xx-m103]: **Margin:** “That what is given to the poor is not taken from one's children is shown by the example of the widow in the book of Kings.”
+[^v2-xx-m104]: **Margin:** “The objection of those who assert that their things must be preserved for their children is resolved.”
+[^v2-xx-m105]: **Margin:** “To take care for one's children and neglect the poor is not to love one's children but to kill them.”
+[^v2-xx-m106]: **Margin:** “Whence the rich are reduced to poverty and the poor become rich.”
+[^v2-xx-m107]: **Margin:** “Heaped-up riches bring a double punishment.”
+[^v2-xx-m108]: **Margin:** “Why riches must not be left to one's children.”
+[^v2-xx-m109]: **Margin:** “A father leaving riches to his children thrusts the wretched into infinite precipices.”
+[^v2-xx-m110]: **Margin:** “Sharing is a loss in other things, an increase in spiritual things.”
+[^v2-xx-m111]: **Margin:** “Scattered riches remain; retained riches are alienated.”
+[^v2-xx-m112]: **Margin:** “Why avarice is called idolatry by Paul.”
+[^v2-xx-m113]: **Margin:** “All riches descend from iniquity.”
+[^v2-xx-m114]: **Margin:** “Which rich people do not enter the kingdoms of heaven, and how holy rich people have entered.”
+[^v2-xx-m115]: **Margin:** “Let one who does not have riches not desire them; let one who has them not presume upon them; and when they condemn.”
+[^v2-xx-m116]: **Margin:** “With pride removed, riches do not harm.”
+[^v2-xx-m117]: **Margin:** “How riches must be held, so that they do not condemn.”
+[^v2-xx-m118]: **Margin:** “The poor person is richer than the rich, because the kingdom of heaven is his.”
+[^v2-xx-m119]: **Margin:** “We are born naked, we are reborn naked. Therefore let us hasten naked to heaven's gate.”
+[^v2-xx-m120]: **Margin:** “When and how the rich person cannot enter the kingdom of heaven.”
+[^v2-xx-m121]: **Margin:** “How the entrance of the rich into the kingdom of heaven is impossible and possible.”
+[^v2-xx-m122]: **Margin:** “Riches do not close entrance into the kingdom of heaven, just as poverty does not open it.”
+[^v2-xx-m123]: **Margin:** “It is very difficult that someone can enjoy present and future goods.”
+[^v2-xx-m124]: **Margin:** “To take a loan is the beginning of lying and an occasion of ingratitude.”
+[^v2-xx-m125]: **Margin:** “To receive a loan is to cast oneself into servitude.”
+[^v2-xx-m126]: **Margin:** “Why a loan should not be received.”
+[^v2-xx-m127]: **Margin:** “A usurer's money is like the bite of an asp.”
+[^v2-xx-m128]: **Margin:** “What kind of life one taking a loan at interest leads at first, and what kind afterward.”
+[^v2-xx-m129]: **Margin:** “One's own expenditures must be considered, and one must live so that it is not necessary to take a loan from others.”
+[^v2-xx-m130]: **Margin:** “How wretched is the condition of one taking a loan at interest.”
+[^v2-xx-m131]: **Margin:** “It is better first to live in poverty than, having received a loan at interest, afterward to be more grievously tormented by interest.”
+[^v2-xx-m132]: **Margin:** “All the disadvantages of poverty are more tolerable than taking money at interest; and by what means necessary sustenance can be obtained.”
+[^v2-xx-m133]: **Margin:** “A loan given at interest brings loss both to the giver and to the receiver, but especially to the giver, etc.”
+[^v2-xx-m134]: **Margin:** “Whatever is added to the principal is usury.”
+[^v2-xx-m135]: **Margin:** “In what things usury occurs.”
+[^v2-xx-m136]: **Margin:** “Even small gifts are usury.”
+[^v2-xx-m137]: **Margin:** “Whoever receives anything beyond the principal is a moneylender.”
+[^v2-xx-m138]: **Margin:** “Whatever is demanded beyond what was given is usury.”
+[^v2-xx-m139]: **Margin:** “Whatever is added to the principal is usury.”
+[^v2-xx-m140]: **Margin:** “One pursues shameful gain who buys for less in order to sell for more.”
+[^v2-xx-m141]: **Margin:** “The avaricious person's desire is insatiable.”
+[^v2-xx-m142]: **Margin:** “Why the rich are truly poor.”
+[^v2-xx-m143]: **Margin:** “Avarice is insatiable like the underworld.”
+[^v2-xx-m144]: **Margin:** “The disease of avarice is like the nature of fire.”
+[^v2-xx-m145]: **Margin:** “Avarice is compared to the insatiable thirst of someone suffering fever.”
+[^v2-xx-m146]: **Margin:** “The insatiable heat and thirst of avarice.”
+[^v2-xx-m147]: **Margin:** “Nature, which generates everyone poor, does not know the rich.”
+[^v2-xx-m148]: **Margin:** “The rich do not know that they are poor.”
+[^v2-xx-m149]: **Margin:** “An avaricious rich person is not a possessor of goods, and although he seems rich to others, he is poor to himself.”
+[^v2-xx-m150]: **Margin:** “A moneylender swallows everything like a wave and is never filled.”
+[^v2-xx-m151]: **Margin:** “A moneylender's money does not know how to stand in one place; it is always tossed by the wave of interest.”
+[^v2-xx-m152]: **Margin:** “The cruelty of avarice is contrary to nature.”
+[^v2-xx-m153]: **Margin:** “The more riches grow, the more poverty grows.”
+[^v2-xx-m154]: **Margin:** “All things except avarice are enclosed within their limits, and all vices except avarice grow old in a human being.”
+[^v2-xx-m155]: **Margin:** “Not even the entire world suffices for an avaricious person.”
+[^v2-xx-m156]: **Margin:** “Interest alone has an infinite increase.”
+[^v2-xx-m157]: **Margin:** “The moneylender thinks, sees, dreams, wishes, and hunts nothing but gold.”
+[^v2-xx-m158]: **Margin:** “The disposition of the avaricious person's soul is similar to the disposition of gluttons, etc.”
+[^v2-xx-m159]: **Margin:** “Avaricious rich people are always in sorrow and mourning.”
+[^v2-xx-m160]: **Margin:** “The poor person's condition is much better than that of the avaricious rich person.”
+[^v2-xx-m161]: **Margin:** “By how much anxiety the rich are perpetually tormented.”
+[^v2-xx-m162]: **Margin:** “How great and how detestable is the blindness of the avaricious.”
+[^v2-xx-m163]: **Margin:** “In what the poor surpass the rich.”
+[^v2-xx-m164]: **Margin:** “By what and how many cares the avaricious are consumed.”
+[^v2-xx-m165]: **Margin:** “In what the wealthy person differs from the poor.”
+[^v2-xx-m166]: **Margin:** “Why the moneylender never uses his things pleasantly or rejoices.”
+[^v2-xx-m167]: **Margin:** “Love of riches torments the soul by desire and labor; but possession torments it by fear.”
+[^v2-xx-m168]: **Margin:** “When someone is a lord or slave of riches.”
+[^v2-xx-m169]: **Margin:** “The rich person is inexcusable in sacrilegious barrenness.”
+[^v2-xx-m170]: **Margin:** “The insanity of people digging gold from the earth and again hiding it in the same.”
+[^v2-xx-m171]: **Margin:** “Lending is wicked both for giver and receiver.”
+[^v2-xx-m172]: **Margin:** “Nothing is crueler than usury.”
+[^v2-xx-m173]: **Margin:** “Love of possessing makes a human being subject to the devil.”
+[^v2-xx-m174]: **Margin:** “Money must not be stored away even from just labors.”
+[^v2-xx-m175]: **Margin:** “It is better not to give to the poor than to bestow from interest.”
+[^v2-xx-m176]: **Margin:** “In how many places of Scripture usury is reproved.”
+[^v2-xx-m177]: **Margin:** “A rich person taking interest from the poor exceeds all inhumanity.”
+[^v2-xx-m178]: **Margin:** “An avaricious rich person is broken neither by the poor person's prayers nor tears nor any other thing, except the mention of interest and pledges.”
+[^v2-xx-m179]: **Margin:** “Those taking money at interest receive poisons for remedies.”
+[^v2-xx-m180]: **Margin:** “The rich think everything which was created for the use of all must be claimed for themselves alone.”
+[^v2-xx-m181]: **Margin:** “All animals love fellowship and intercourse. The human being alone cannot bear a partner.”
+[^v2-xx-m182]: **Margin:** “How sad a judgment the rich summon upon themselves.”
+[^v2-xx-m183]: **Margin:** “Even by the nations, interest has always been judged a sign of extreme shamelessness.”
+[^v2-xx-m184]: **Margin:** “If the rich are saved with difficulty, what will those who seize do?”
+[^v2-xx-m185]: **Margin:** “Why riches are compared to thorns.”
+[^v2-xx-m186]: **Margin:** “Resources are an occasion of contention; where poverty is, there are peace and concord.”
+[^v2-xx-m187]: **Margin:** “Why avarice and idolatry are called by one name.”
+[^v2-xx-m188]: **Margin:** “Avarice is marked by execration in both Testaments, and from it seven forms of wickedness are produced.”
+[^v2-xx-m189]: **Margin:** “Money contaminates those who have it and does not help those who do not.”
+[^v2-xx-m190]: **Margin:** “Riches bring no advantage: they do not redeem from death, and remain here.”
+[^v2-xx-m191]: **Margin:** “The moneylender always acquires, never loses.”
+[^v2-xx-m192]: **Margin:** “There is a snare in gold and birdlime in silver; therefore the rich are strangled like little birds.”
+[^v2-xx-m193]: **Margin:** “What the benefits of the rich are, and how, in benefiting, they harm.”
+[^v2-xx-m194]: **Margin:** “From whom interest may rightfully be exacted.”
+[^v2-xx-m195]: **Margin:** “Riches are flattering, and their possession slippery.”
+[^v2-xx-m196]: **Margin:** “What avarice gathers, luxury consumes, and makes lodgings of Satan from temples of God.”
+[^v2-xx-m197]: **Margin:** “Let the rich not despise the poor, because both have the same entrance and an equal exit.”
+[^v2-xx-m198]: **Margin:** “One over whom avarice rules is subject to all evils.”
+[^v2-xx-m199]: **Margin:** “A great abuse: that a worthless little worm should wish to be rich, for whose sake Christ became poor.”
+[^v2-xx-m200]: **Margin:** “Avarice rides upon four wheels of vices.”
+[^v2-xx-m201]: **Margin:** “What is more unbecoming than that a human being, created with an upright face, should become bent and contemplate earthly things?”
+[^v2-xx-m202]: **Margin:** “Why riches must not be sought.”
+[^v2-xx-m203]: **Margin:** “Riches are a cause and occasion of lawsuits.”
+[^v2-xx-m204]: **Margin:** “Interest is winding like a serpent and gathering itself into a circle, and why the Greeks call it *tokoi*.”
+[^v2-xx-m205]: **Margin:** “Nothing is equally without a sense of ingratitude as an avaricious person.”
+[^v2-xx-m206]: **Margin:** “Pleasure is the companion of riches.”
+[^v2-xx-m207]: **Margin:** “By what right someone possesses private property.”
+[^v2-xx-e001]: The print reads *oratum suum pervertit*, here rendered “perverts his utterance”; the noun may be corrupt. It has not been silently replaced by the usual biblical *avertit oculum suum*, “turns his eye away” (Ecclesiasticus 27:1; [Latin text](https://scriptura.fsspx.org/en/vulgata/sir/27)).
+[^v2-xx-e002]: The print has *creditas dimisisset*, omitting the object of the entrusting. “To the earth” is supplied in brackets from the parallel Latin translation by Griffolini; the [CLIO comparison](https://clioproject.net/homilies/comparison.php?page=19.3.12) records the same omission in the 1486 and 1530 editions. This agreement identifies a Latin textual tradition, without proving which edition Musculus used. Musculus’s homily number is retained. His Greek derivation also retains the printed χράομαι, followed by the Latin gloss “to use.”
+[^v2-xx-e003]: The brief first sentence leaves “without making restitution” implicit. The following *si* begins a separate conditional direction, with *tribuat* (“let him bestow”); it does not forbid giving to the poor when the owners cannot be found. The parallel is Gratian, case 14, question 5, canon 4, a *palea* attributed there to Jerome ([Friedberg text, p. 601 of this PDF](https://www.documentacatholicaomnia.eu/03d/1139-1150%2C_Gratianus_de_Clusio%2C_Concordantiam_Discordantium_Canonum_seu_Decretum_Gratiani_%28Friedberg_1879%29%2C_LT.pdf#page=601)). Musculus’s mixed heading “Distinction, case” is retained.
+[^v2-xx-e004]: The print reads *inferiorum pecuniae*, “the inferiors’ money,” although the context concerns borrowed money. This awkward reading has been retained rather than silently corrected.
+[^v2-xx-e005]: The comparison is between ordinary lust and avarice: *illa formarum adultera sit, ista terrarum*. The contrasting pronouns and the wordplay between bodily forms and lands are preserved.
+[^v2-xx-e006]: Biblical titles, chapter numbers, wording, and repetitions follow the 1563 print. Thus the Gehazi reference is printed “2 Kings 5”; the episode is in 4 Kings 5 in the usual Vulgate numbering, or 2 Kings 5 in modern English numbering. The three unheaded continuations under Ecclesiasticus 31 and 1 Timothy 6 remain separate entries. The extract attributions and older patristic numbering below likewise reproduce Musculus; they are not an assertion that every work is authentically by its named author.
+[^v2-xx-e007]: No author heading is printed for this first extract of Question VI. The passage matches Cyprian, *On Works and Alms* 9 ([Latin edition, p. 41](https://liberius.net/livres/Sanctorum_Patrum_opuscula_selecta_%28tome_4%29_000000638.pdf#page=49)); the following “In the same place” also belongs to this work. The print’s missing heading has not been silently supplied. “Work” and “working” here refer to deeds of almsgiving.
+[^v2-xx-e008]: The print has *patri tuo*, “to your father,” rather than the biblical *fratri tuo*, “to your brother.” The printed reading is retained.
+[^v2-xx-e009]: The heading prints chapter 3. The opening words concern Abraham and Lot in Genesis 13:9; the chapter number in Musculus’s heading is retained.
+[^v2-xx-e010]: This passage is identifiable in *Precationes*, prayer 2, section 9, transmitted among works attributed to Ambrose. The [Latin text derived from Corpus Corporum and Migne, PL 17](https://la.wikisource.org/wiki/Precationes) labels the author uncertain. The translation preserves Musculus’s attribution; the precise edition he used has not been identified.
+[^v2-xx-e011]: Musculus prints the indicative *dinoscuntur* followed by a full stop, retained here, although it sits awkwardly in the argument for equality. The parallel [Augustine, Exposition of Psalm 72, section 13](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_091_testo.htm) has *dignoscantur*: “let the bones of rich and poor be distinguished!”—a rhetorical challenge. The variant is disclosed rather than silently changing the text to “are not distinguished.” The print’s preceding *extra anima* is also rendered without silently substituting the parallel *exhalata anima*.
+[^v2-xx-e012]: Both the body and margin print *ingratitudinis*, “of ingratitude.” The awkward expression is retained. The passage is Chrysostom, homily 7 on **Second** Timothy, discussing chapter 3; the [parallel translation](https://www.newadvent.org/fathers/230707.htm) describes the lover of money as insensible. Musculus’s abbreviated heading does not specify First or Second Timothy.
+[^v2-xx-e013]: The print reads *pauciores, qui non utuntur suo, quam qui utuntur*, including “fewer” and the negative in the first clause. The counterintuitive comparison is retained.
+[^v2-xx-e014]: The print has *mensae nostrae*, “of our table,” despite the surrounding second-person address. This shift has been retained.
+[^v2-xxi-n01]: The wording of the second Proverbs 12 entry is retained from the print. Its second clause differs substantially from the familiar rendering of Proverbs 12:19, which contrasts the permanence of truthful lips with the brief duration of a lying tongue.
+[^v2-xxi-n02]: The print has “Cur tentauit cor tuum mentiri spiritui sancto?” The question is translated as printed; it does not contain the familiar Acts 5:3 wording that Satan filled the heart.
+[^v2-xxi-n03]: The printed extract moves abruptly from the man who knowingly swears against his belief to the man whose mind was innocent. That change of example or referent is retained, rather than repaired by supplying an omitted transition.
+[^v2-xxi-n04]: The print reads “mirum mendacium,” hence “a strange lie.” The parallel in [Augustine, *On Lying* 14.25](https://www.augustinus.it/latino/menzogna/menzogna_libro.htm) reads “merum mendacium,” a pure or sheer lie. The printed vowel is retained.
+[^v2-xxi-n05]: The heading “On True Innocence” is retained as printed. This collection circulated under Augustine's name; the attribution should not be taken as independent verification of Augustine's authorship of the compilation.
+[^v2-xxi-n06]: The sermon title and liturgical reference follow the printed collection. They do not establish an authentic Augustinian sermon attribution.
+[^v2-xxi-m01]: Margin: “What a lie is.”
+[^v2-xxi-m02]: Margin: “Who properly lies.”
+[^v2-xxi-m03]: Margin: “Who is not rightly said to lie.”
+[^v2-xxi-m04]: Margin: “He commits perjury who promises otherwise than he is going to act.”
+[^v2-xxi-m05]: Margin: “What companions an oath ought to have.”
+[^v2-xxi-m06]: Margin: “Concerning the man who swears falsely to what he thinks true.”
+[^v2-xxi-m07]: Margin: “To say something false which one thinks true is not to lie.”
+[^v2-xxi-m08]: Margin: “He does not lie who has no intention of deceiving.”
+[^v2-xxi-m09]: Margin: “To be deceived in matters which do not pertain to faith is either a very small sin or none.”
+[^v2-xxi-m10]: Margin: “In matters which pertain to faith, it is more serious to be deceived than to deceive others.”
+[^v2-xxi-m11]: Margin: “How many kinds of lying there are.”
+[^v2-xxi-m12]: Margin: “Kinds of detraction.”
+[^v2-xxi-m13]: Margin: “It is not lawful for anyone to lie for humility's sake.”
+[^v2-xxi-m14]: Margin: “Not every lie is equally a sin.”
+[^v2-xxi-m15]: Margin: “No one is to be deceived in any manner.”
+[^v2-xxi-m16]: Margin: “A perfect man ought not to lie for anyone's temporal life.”
+[^v2-xxi-m17]: Margin: “We ought not to provide for another's safety by our own sin.”
+[^v2-xxi-m18]: Margin: “Whether one should lie to preserve anyone's life.”
+[^v2-xxi-m19]: Margin: “The calumniator first kills himself; but the patient man punishes his adversary like flint and fire.”
+[^v2-xxi-m20]: Margin: “Those who inflict injury suffer it.”
+[^v2-xxi-m21]: Margin: “The calumniator first kills himself; but the patient man punishes his adversary like flint and fire.”
+[^v2-xxi-m22]: Margin: “Lies do not deceive for long.”
+[^v2-xxi-m23]: Margin: “Calumniators and slanderers are burst by the patience of the godly; through impatience they become superior.”
+[^v2-xxi-m24]: Margin: “He who despises injury is better than he who grieves over it.”
+[^v2-xxi-m25]: Margin: “The reproach of the unjust must be despised.”
+[^v2-xxi-m26]: Margin: “In what seat we ought to sit when about to judge others.”
+[^v2-xxi-m27]: Margin: “One must not judge the hidden things of another's heart.”
+[^v2-xxi-m28]: Margin: “One must not judge unknown things; but how one may judge manifest things piously.”
+[^v2-xxi-m29]: Margin: “Those about to judge others should first judge themselves.”
+[^v2-xxi-m30]: Margin: “Why every calumny is wicked.”
+[^v2-xxi-m31]: Margin: “The inventions of lying are difficult and laborious.”
+[^v2-xxi-m32]: Margin: “A man living according to himself is like the devil; and why every sin is a lie.”
+[^v2-xxi-m33]: Margin: “With how many and what evils detractors burden themselves.”
+[^v2-xxi-m34]: Margin: “Slanderers are entangled in a snare and cast headlong into a pit.”
+[^v2-xxi-m35]: Margin: “Why God hates detractors.”
+[^v2-xxi-m36]: Margin: “Detraction must be fled even in true and manifest things; how much more in doubtful things.”
+[^v2-xxi-m37]: Margin: “How the tongue must be restrained, lest it calumniate and speak ill even in anger.”
+[^v2-xxi-m38]: Margin: “We observe others' sins, not that we may lament them, but that we may reproach them and have an excuse for our own sins.”
+[^v2-xxi-n07]: The print reads “Noli amare,” “Love not,” rather than the familiar Latin “Noli arare,” “Plow not.” The printed wording is retained.
+[^v2-xxi-n08]: The print says “nec certum aliquid retexerit,” literally that he disclosed nothing certain, although the preceding words call his statements true and manifest. This apparent inconsistency is preserved rather than silently corrected.
+[^v2-xxii-n01]: The Psalm quotations retain the printed forms, including “nobis” (“us”) in Psalm 35 and “non edebam” (“I did not eat”) in Psalm 100. The printed Psalm reference is 131; the quotation corresponds to Psalm 131 in common English numbering (130 in the usual Vulgate numbering). Its expanded wording is retained.
+[^v2-xxii-n02]: “Double-tongued” translates the printed “bilingue.”
+[^v2-xxii-n03]: The print has “Giganteum animum,” “a giant's spirit,” an expression for overweening pride. Its imagery is retained.
+[^v2-xxii-n04]: The On True Innocence heading and attribution are retained as printed; the collection's circulation under Augustine's name does not establish Augustine's authorship of the compilation.
+[^v2-xxii-n05]: The printed Tertullian chapter number, 45, is retained. The Diogenes and Plato comparison belongs to the argument comparing philosophers with Christians in the Apology; numbering should not be silently harmonized across editions.
+[^v2-xxii-n06]: The distinction between pride driving and being driven, followed immediately by pride as charioteer, follows the printed wording. The seeming reversal is not silently repaired.
+[^v2-xxii-n07]: The Devout Meditations circulated under Bernard's name. The printed attribution is reproduced without claiming independent confirmation of its authorship.
+[^v2-xxii-n08]: The print reads “cum ceditur,” “when one yields to it,” without a negative. The apparent contradiction with “resisted” is preserved; the [parallel text of The City of God 5.14](https://www.augustinus.it/latino/cdd/cdd_05_libro.htm) reads “quam ceditur,” meaning “than one yields to it.”
+[^v2-xxii-n09]: The opening argument is Pelagius's, quoted and answered by Augustine; Augustine's response begins “Let him inquire.” This is explicit in the [parallel text, On Nature and Grace 29.33](https://www.augustinus.it/latino/natura_grazia/natura_grazia_libro.htm). Musculus prints chapter 26 and omits the introductory attribution of the argument. The excerpt and its printed citation are retained.
+[^v2-xxii-n10]: The On Obedience and Humility title and Augustine attribution follow the printed collection; they are not a claim of independently established authorship.
+[^v2-xxii-n11]: The Wisdom 13 entry is translated as printed, including its description of the foolish and unhappy as proud in their souls; it is not silently replaced with the more familiar opening of Wisdom 13:1.
+[^v2-xxii-m01]: Margin: “Pride is the devil's work, as something not born but fabricated.”
+[^v2-xxii-m02]: Margin: “Arrogance and pride do not belong to Christ's teaching.”
+[^v2-xxii-m03]: Margin: “Nothing is worse than pride; this is demonstrated by reasoning and a comparison.”
+[^v2-xxii-m04]: Margin: “Pride is the head of all sins and diseases. He shows by a comparison that, when this cause is removed, all sins are taken away.”
+[^v2-xxii-m05]: Margin: “The devil led man unto death through pride; Christ led him back unto life through his humility.”
+[^v2-xxii-m06]: Margin: “What the proud ought to consider and ponder, that they may know how vain pride is.”
+[^v2-xxii-m07]: Margin: “Pride alone is the great offense, the head and cause of all sins.”
+[^v2-xxii-m08]: Margin: “Pride, the greatest sin, brought the almighty Physician down from heaven.”
+[^v2-xxii-m09]: Margin: “How very great an evil ambition is.”
+[^v2-xxii-m10]: Margin: “That impenitence follows pride is declared by a comparison.”
+[^v2-xxii-m11]: Margin: “To condemn pride with proud humility is greater pride.”
+[^v2-xxii-m12]: Margin: “The eagerness to please through beauty does not come from an upright conscience.”
+[^v2-xxii-m13]: Margin: “No room for boasting has been left to the godly.”
+[^v2-xxii-m14]: Margin: “Boasting is idle, because nothing is ours.”
+[^v2-xxii-m15]: Margin: “Nothing is more pernicious than pride, which takes away even spiritual riches.”
+[^v2-xxii-m16]: Margin: “Pride, the beginning of sin, contaminates even outstanding virtues.”
+[^v2-xxii-m17]: Margin: “He who is proud in good things loses their reward.”
+[^v2-xxii-m18]: Margin: “By Christ's example we are admonished to hide our life, rather than to shine in the world.”
+[^v2-xxii-m19]: Margin: “Pride does works similar to those of charity.”
+[^v2-xxii-m20]: Margin: “Pride must be guarded against, since it changed even the prince of the angels into the devil.”
+[^v2-xxii-m21]: Margin: “It is great madness to adorn the flesh and contaminate the soul.”
+[^v2-xxii-m22]: Margin: “The desire for glory is hostile to faith.”
+[^v2-xxii-m23]: Margin: “When boasting is removed, what are men but men?”
+[^v2-xxii-m24]: Margin: “Clothing was given by God to the first parents, not for pride, but as a punishment of confusion and disgrace.”
+[^v2-xxii-m25]: Margin: “Why God punished the Egyptians through frogs and flies.”
+[^v2-xxii-m26]: Margin: “Why we suffer many evils from tiny animals.”
+[^v2-xxii-m27]: Margin: “Pride must be guarded against even in right deeds.”
+[^v2-xxii-m28]: Margin: “Confession in evil things is better than boasting in good things.”
+[^v2-xxii-m29]: Margin: “The distinction between pride and envy.”
+[^v2-xxii-m30]: Margin: “Every sin is pride, yet pride itself is far distinguished from the other sins.”
+[^v2-xxii-m31]: Margin: “Pride is therefore the greatest sin, because it alone has no excuse.”

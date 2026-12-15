@@ -19,7 +19,7 @@ This is Andreas Musculus's work, not Wolfgang Musculus's *Loci communes theologi
 
 The primary Munich catalogue explicitly gives **[4], 210, [13] Bl.**: four preliminary leaves, 210 numbered leaves, and thirteen final unnumbered leaves. This bibliographic extent totals **227 leaves, or 454 page faces**. That arithmetic describes the catalogue collation, not a count of distinct usable images or pages containing translatable text.
 
-The digital object has **462 scan entries**, including duplicate captures. The parent process verified duplicate title images PP1/PP3. This report has not reconciled all eight additional images against the catalogue extent; do not infer that every extra image is a duplicate, or that every catalogue leaf is complete, without the separate image audit.
+The digital object has **462 scan entries**. The subsequent [complete physical audit](physical-sequence.md) reconciles these as 454 catalogued book faces, six repeated captures, and two additional terminal blank captures. It records 451 distinct text-bearing surfaces, three blank faces within the catalogued extent, and no missing text-bearing source surface. In particular, true folios 50v and 182v are present at PA50-IA3 and PA182-IA3; the intervening captures repeat earlier faces. Consult the audit and its per-ID JSON mapping rather than treating the scan count as a leaf count.
 
 Direct page-image checks establish:
 
