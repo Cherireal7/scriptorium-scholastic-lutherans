@@ -2,17 +2,17 @@
 
 ## Current state — 15 December 2026
 
-**Complete preliminary matter and Loci I–II translated and source-compared. The volume remains incomplete.** No finished Volume II PDF or DOCX exists.
+**Complete preliminary matter and Loci I–VI integrated and source-compared. The volume remains incomplete.** No finished Volume II PDF or DOCX exists.
 
 The user authorized this volume on 15 December with “lets get on it,” superseding the earlier stop after the completed Melanchthon work for this volume only. Do not reopen Volume I, Andreae, Melanchthon's completed works, Selnecker, or Flacius.
 
-Canonical translation: **`review/musculus-loci-vol-ii-1563.md`**. The machine-readable ledger is `progress.json`. Local `work/` files are ignored, historical staging fragments; all eight current fragments are integrated. Their hashes are recorded in `audit/assembly.json`. Continue the canonical master; do not overwrite newer work from those fragments. No translating agent has unfinished assigned work from this batch.
+Canonical translation: **`review/musculus-loci-vol-ii-1563.md`**. The machine-readable ledger is `progress.json`. Local `work/` files are ignored staging fragments; the original eight fragments and Loci III–VI are integrated, while later completed chapters remain staged. Their hashes are recorded in `audit/assembly.json`. Continue the canonical master; do not overwrite newer work from those fragments. A new finish-all run is active: agents own Loci III–VIII, IX–XV and XVI–XX; the parent owns XXVIII–XXIX and both indexes. Loci XXI–XXVII will be assigned next. See progress.json; do not duplicate active work.
 
 ## Exact continuation
 
-**Next image: PA34. Begin Locus III, “Hope and Confidence in God; Perseverance in Faith; Constancy, etc.”** Translate its title, all five outline items, then its complete Scripture collection and subsequent questions. The first outline item begins *Pactum inter Christum & suos, pati velle*. No Locus III translation has yet been inserted.
+The canonical master now includes complete preliminaries and Loci I–VI, ending PA47-IA1, *Deus malis non tentatur.* **Next contiguous locus: VII, PA48**, actively assigned to the translation agent; do not duplicate it. Audited later chapters IX–XI, XVI–XVIII, XXVIII–XXIX are staged locally. Other assigned chapters and both original indexes continue in parallel.
 
-The completed text ends at PA33-IA1, Cyprian's final extract in Invocation Question XVII: *si petamus ipsius oratione?* PA33 is misnumbered **29** in the printed running foliation; it is not the earlier folio 29. Preserve image anchors and record such source anomalies.
+A missing physical folio50 verso in the primary scan has been recovered from the same-edition Regensburg copy: `sources-original/alternate-bsb11059676/00110.jpg`. Primary PA50-IA1 duplicates49v; it must not be translated twice. The replacement begins *stiones inire* and joins PA50's *quae-*; it ends *unus-quisque* into51r. The primary file remains intact. Clean index surfaces431–458 from that copy also recover references obscured by blue annotations.
 
 ## Verified source and acquisition
 
@@ -33,9 +33,11 @@ Andreas Musculus (1514–1581), *Locorum communium theologicorum ... Tomus secun
 | I. On Good Works, PA1–PA18 | All 7 outline items, all 48 labelled Scripture entries including 12 chapter pointers, all 7 questions, **191 extracts and 187 marginal annotations**. | audit/goodworks-a.md, goodworks-b.md, goodworks-c.md |
 | II. On Invocation, PA18-IA1–PA33-IA1 | All 17 outline items, full Scripture collection (105 labelled reference/ibid. entries plus unlabelled continuations), all 17 questions, **138 extracts and 135 marginal annotations**. | audit/invocation-a.md, invocation-b.md, invocation-c.md, invocation-d.md |
 
-Total: **24 questions, 329 extracts, 322 original marginal annotations**, plus all preliminary and Scripture material. The master has approximately **46,200 words including notes**, with **378 footnote definitions**. One editorial note is deliberately referenced twice. All original marginalia are retained as notes; additional editorial notes identify source variants and citation limits.
+Additional completed loci III–VI preserve 20 questions, 90 extracts and 86 marginal annotations, plus every outline and Scripture entry. Their separate reports are `audit/locus-03.md` through `audit/locus-06.md` and assembly hashes are in `audit/assembly-loci-03-06.json`.
 
-**76 of 462 source identifiers traversed (16.45%); 386 remain.** The translated text occupies 73 distinct substantive images; the other three traversed identifiers are the accounted blank/duplicate captures. This is an image-sequence measure, not a word-based completion estimate or final publication-readiness measure.
+Integrated total: **44 questions, 419 extracts, 408 original marginal annotations**; **61,801 words including notes**, **495 note definitions and 497 references**. Repeated note references are intentional.
+
+**104 of 462 source identifiers traversed (22.51%); 358 remain** in the contiguous master. Later completed stages are not counted in that percentage. This is an image-sequence measure, not publication readiness.
 
 ## Audit status and limitations
 
@@ -47,7 +49,7 @@ See `audit/OPEN-ISSUES.md` and the tranche reports. Identification of every hist
 
 ## Remaining work and verification
 
-Translate Loci III–XXIX and both indexes; complete the source-order/completeness audit and whole-volume comparison records; consolidate consequential citation checks; then prepare and verify the complete house-format PDF and editable DOCX, including contents, footnotes, pagination and fonts. No final export or whole-volume completion is claimed now.
+Translate the remaining loci VII–XXIX and both indexes; complete the source-order/completeness audit and whole-volume comparison records; consolidate consequential citation checks; then prepare and verify the complete house-format PDF and editable DOCX, including contents, footnotes, pagination and fonts. No final export or whole-volume completion is claimed now.
 
 Run `python3 validate-progress.py` after updating the canonical master and ledger. `acquire-source.py` resumes image acquisition; `prepare-source.py` generates missing raw Latin OCR using the trained data beside the existing Volume I source directory. Reacquisition/OCR is unnecessary for the present local copy.
 

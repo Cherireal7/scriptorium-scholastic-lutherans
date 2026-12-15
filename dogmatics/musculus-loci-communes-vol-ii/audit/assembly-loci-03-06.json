@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "stages": [
+    {
+      "stage": "work/locus-03.md",
+      "sha256": "dc44d0ab5d97e6e23dcfeadb9e75e657523c2f3eacd414b9a496113e42975f25",
+      "comparison": "audit/locus-03.md"
+    },
+    {
+      "stage": "work/locus-04.md",
+      "sha256": "221788533fa0dcde87d76b53bd1ea4632abdac989aa4baa1ffb2e4e13b83bc32",
+      "comparison": "audit/locus-04.md"
+    },
+    {
+      "stage": "work/locus-05.md",
+      "sha256": "8273a5c79f2a22f42337e608ed7f81b3b8655c3e9ab38fa929f7f08e61b1bcdc",
+      "comparison": "audit/locus-05.md"
+    },
+    {
+      "stage": "work/locus-06.md",
+      "sha256": "db82984efb0ca42ecb36e4aa7155acf439d03f5c478057259821ad0a66fec01a",
+      "comparison": "audit/locus-06.md"
+    }
+  ],
+  "master_sha256": "154acbac6ea8e2ed2ae67a70a3b57c696fa8e195893d40d899e4f8d974faa52d"
+}

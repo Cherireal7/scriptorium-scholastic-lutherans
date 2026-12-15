@@ -2104,6 +2104,800 @@ What prayer can be more spiritual than that which has been given to us by Christ
 
 Therefore let us pray, dearly beloved brothers, as God our master taught. It is a friendly and familiar prayer to ask God from what is his own, for Christ's prayer to ascend to his ears. Let the Father recognize his Son's words when we offer prayer; let him who dwells within the breast also be in the voice. And since we have him as an advocate before the Father for our sins, when we sinners ask for our offenses, let us bring forth our advocate's words. For since he says, “Whatever you ask from the Father in my name, he will give you,” how much more effectively do we obtain what we ask in Christ's name if we ask with his own prayer?[^v2-ii-d-m41]
 
+<!-- source: PA34 -->
+
+# III. Hope and Confidence in God; Perseverance in Faith; Constancy, etc.
+
+**I.** The covenant between Christ and his own is to be willing to suffer; and one who fears to suffer cannot belong to him who suffered.
+
+**II.** Salvation is promised to those who persevere, not to those who begin; therefore the cross must be borne with great constancy and perseverance.
+
+**III.** The stronger the saints are under the cross, the weaker Satan is, and conversely.
+
+**IIII.** Under persecution we should imitate the serpent, which exposes its whole body and wraps up and covers only its head.
+
+**V.** Why God wished all the elect to be subject to affliction and the cross.
+
+**Hope and Confidence in God; Perseverance in Faith; Constancy, etc.**
+
+**2 Paralipomenon 16.** The eyes of the Lord behold the whole earth and give strength to those who believe in him with a perfect heart.
+
+**2 Paralipomenon 20.** Believe in the Lord your God, and you will be secure.
+
+**Job 2.** Even if he kills me, I will hope in him.[^v2-iii-job]
+
+**Psalm 5.** And let all who hope in you rejoice; they will exult forever, and you will dwell in them.
+
+**Psalm 9.** And let those who know your name hope in you, because you have not forsaken those who seek you, O Lord.
+
+**Psalm 21.** Our fathers hoped in you; they hoped, and you delivered them. They cried to you and were saved; they hoped in you and were not confounded.
+
+**Psalm 35.** Taste and see that the Lord is sweet; blessed is the man who hopes in him.[^v2-iii-psalm35]
+
+**Psalm 36.** Hope in the Lord and do good, and inhabit the earth, and you will be fed with its riches. Delight in the Lord, and he will give you the petitions of your heart. Reveal your way to the Lord, and hope in him, and he will act.
+
+**Psalm 39.** Blessed is the man whose hope is the name of the Lord.
+
+**Psalm 54.** Cast your care upon the Lord, and he will nourish you; he will never allow the righteous man to waver.
+
+**Psalm 27.** The Lord is my helper and my protector; my heart hoped in him, and I was helped.
+
+<!-- source: PA34-IA1 -->
+
+**Psalm 55.** I have hoped in God; I will not fear what flesh may do to me.
+
+**Psalm 61.** See the whole Psalm.
+
+**Psalm 70.** See the whole Psalm.
+
+**Psalm 72.** But for me it is good to cling to God, to place my hope in the Lord.
+
+**Psalm 83.** Blessed is the person who hopes in you.
+
+**Psalm 90.** See the whole Psalm.
+
+**Psalm 113.** The house of Aaron hoped in the Lord; he is their helper and their protector. Those who fear the Lord hoped in the Lord; he is their helper and their protector.
+
+**Psalm 117.** The Lord is my helper; I will not fear what a human being may do to me. The Lord is my helper, and I will look down upon my enemies. It is good to trust in the Lord rather than to trust in a human being. It is good to hope in the Lord rather than to hope in princes.
+
+**Psalm 144.** See the whole Psalm.
+
+**Psalm 124.** See the Psalm.
+
+**Proverbs 28.** Whoever hopes in the Lord will be saved.
+
+**Jeremiah 17.** Blessed is the man who trusts in the Lord, and the Lord will be his confidence.
+
+**Ecclesiasticus 2.** Believe God, and he will restore you; direct your way and hope in him. You who fear the Lord, believe him, and your reward will not be made void. You who fear the Lord, hope in him, and mercy will come to you for delight. Know that no one has hoped in the Lord and been confounded.
+
+**1 Maccabees 2.** And thus consider from generation to generation that all who hope in him are not weakened.
+
+**John 16.** Have confidence; I have overcome the world.
+
+**Matthew 10.** But whoever perseveres to the end will be saved.
+
+## Question I. Is the covenant between Christ and his own to be willing to suffer? And can one who fears to suffer belong to him who suffered? Etc.
+
+**Answer.**
+
+**Tertullian, On Flight in Persecution.**
+
+He is the Lord; he is powerful; all things are his. Wherever I am, I am in his hand. Let him do what he wishes; I do not depart. And if he wishes me to perish, let him himself destroy me, provided that I preserve myself for him.[^v2-iii-m01]
+
+**In the same place.**
+
+One who fears to suffer cannot belong to him who suffered. But one who does not fear to suffer will be perfect in love—God's love, certainly. For perfect love casts out fear. And therefore many are called, few chosen. The person sought is not one ready to follow the broad way, but the narrow. And therefore the Paraclete is necessary, the guide into all truths, the exhorter to every kind of endurance. Those who have received him have known neither how to flee persecution nor how to buy it off, having him who will be on our behalf: just as he will speak in the interrogation, so he will help in the suffering.[^v2-iii-m02]
+
+**Tertullian, To Scapula.**
+
+We, indeed, neither tremble nor are terrified at what we suffer from those who do not know us, since we came to this sect under a covenant, having certainly accepted its condition, to enter these combats, pledging even our own lives,[^v2-iii-auctoritati][^v2-iii-m03]
+
+<!-- source: PA35 -->
+
+desiring to obtain what God promises and fearing to suffer what he threatens against a contrary life. Finally, we contend with all your cruelty, even bursting forth of our own accord, and rejoice more when condemned than when acquitted.
+
+## Question II. Is salvation promised to those who begin, or to those who persevere?
+
+**Answer.**
+
+**Cyprian, Epistles, book 1, epistle 5.**
+
+But we exhort you by our common faith, by the true and simple love of our heart toward you, that you who have conquered the adversary in this first encounter may maintain your glory with brave and persevering virtue. We are still in the world; still stationed in the battle line, we fight daily for our life. We must take care that after these beginnings we also advance toward growth, and that what you have already begun to be through happy first exercises may be brought to completion in you. It is a small thing to have been able to acquire something; it is a greater thing to be able to preserve what has been acquired. So faith itself and saving birth give life through being preserved, not through being received. Nor does attainment at once preserve a person for God, but completion does.[^v2-iii-m04]
+
+**Cyril, On John, book 6, chapter 1.**
+
+What profit is there, I ask, in having undergone a hard contest, if someone, broken in spirit, finally surrenders his defeated hands to the enemy? What profit in having launched a ship upon the sea and plowed the broad deep, if at last, before it reaches the harbor, the ship, driven by storms and waves, breaks apart? What profit in having begun the structure of a house, if one has not completed it? Eternal salvation is promised to those who persevere to the end, not to those who begin. Remember Lot's wife, who, turning back, was changed into a pillar of salt. Likewise no one putting his hand to the plow and looking back is fit for God's kingdom. Therefore do not flatter yourselves because you have heard or received my word. That is the beginning of salvation; but unless you remain in my word, it will by no means profit you.[^v2-iii-m05]
+
+**Augustine, Questions on the Old and New Testament.**[^v2-iii-attribution]
+
+And if temptations come, let us not depart from the fear of God, nor hope for help from any source other than him, remembering that it is written, “I was little, and indeed I have grown old, and I have never seen the righteous forsaken, nor his seed seeking bread.” Therefore one who hopes in God with his whole mind can never be deceived, although tribulations arise for a time through Satan's snares. The examples of holy men teach us that they are permitted by God only for the increase of our merits. For if they are borne with an even mind, here consolation is given to us with its effect, and in the life to come eternal consolation with glory. For our God, who is righteous, and with whom there is no acceptance of persons, permits us to be tempted because he loves us, so that after labor he may be able to give us the most ample rewards.[^v2-iii-m06]
+
+<!-- source: PA35-IA1 -->
+
+## Question III. The stronger the saints are under the cross, the weaker Satan is? And conversely.
+
+**Answer.**
+
+**Origen, On Exodus, homily 4, chapter 6.**
+
+For the more constantly and bravely we stand, the weaker and more powerless Pharaoh will be. But if we begin to be either weak or doubtful, he will become stronger and more steadfast against us. And that of which Moses gave a figure is truly fulfilled in us. For when he lifted his hands, Amalek was conquered. But if he lowered them as though weary and let down his weakened arms, Amalek grew strong. Thus, therefore, let us too lift up our arms in the power of Christ's cross, and let us raise holy hands in prayer in every place without wrath or disputation, so that we may merit the Lord's help.[^v2-iii-m07]
+
+## Question IIII. Under persecution should we imitate the serpent, which exposes its whole body and wraps up and covers only its head?
+
+**Answer.**
+
+**Epiphanius, Against Heresies, book 1, tome 3, heresy 38.**
+
+There is, however, no prudence in the serpent except these two things. First, when it suffers persecution, knowing that its whole life is in its head, and fearing the command previously spoken to it by God on account of man—namely, “You will guard your head from him, and he his heel from you”[^v2-iii-serpent]—when it has wrapped its whole body around its head, it hides its skull but surrenders the rest of its body through extraordinary cunning. Thus that only-begotten God who came forth from the Father wishes us, in the time of persecution and in the time of temptation, to surrender all that is ours to sword and fire, but to preserve our own head: that is, not to deny Christ. For the head of every man is Christ, the head of woman is man, and the head of Christ is God.[^v2-iii-m08]
+
+**Chrysostom, On Matthew, chapter 10, homily 34.**
+
+For just as the serpent surrenders its whole self and does not care at all if its body is cut, so long as it preserves its head intact, in the same way you too should not care about losing everything except faith. Pour out all your money; surrender your body; if necessary, do not spare even life itself, provided only that you preserve faith, which is the head and root.[^v2-iii-m09]
+
+<!-- source: PA36 -->
+
+## Question V. Why does God wish all the elect to be subject to affliction and the cross? Etc.
+
+**Answer.**
+
+**Augustine, Psalm 93.**
+
+God is good. If God were to cease and did not mingle bitterness with the world's felicities, we would forget him. But when the anxieties of troubles make waves in the soul, that faith which was sleeping there is awakened. For it was calm when Christ fell asleep on the sea. While he slept, a storm arose, and they began to be in danger. Thus in the Christian heart too there will be tranquility and peace, but only as long as our faith is awake. But if our faith sleeps, we are in danger.[^v2-iii-m10]
+
+<!-- source: PA36 -->
+
+# IIII. Thanksgiving; Praise of the Divine Name; Gratitude toward God
+
+**I.** Nothing is more acceptable to God than the sacrifice of praise, which alone he requires and asks of us for all his benefits.
+
+**II.** No gratitude of human hearts can attain to the greatness of God's benefits.
+
+**III.** Thanks must be given to God no less in adversity than in prosperity.
+
+**IIII.** Even the smallest animals and birds, by their examples, exhort and admonish us to glorify and praise God in the morning, in the evening, and throughout life.
+
+**Thanksgiving, etc.**
+
+**Genesis 35.** Jacob is commanded to make an altar to God and give him thanks.
+
+**Genesis 14.** Melchizedek blesses God for Abraham's victory.
+
+**Genesis 46.** Jacob gives thanks for his son Joseph.
+
+**Judges 5.** Deborah and Barak sing to the Lord after Sisera has been slain.
+
+**1 Kings 2.** Hannah's gratitude.
+
+**2 Kings 5.** Hiram blesses God for all that he has done for Solomon.[^v2-iv-kings]
+
+**2 Kings 8.** Solomon, after building the temple and prosperously completing everything, blesses God with a long prayer.[^v2-iv-kings]
+
+<!-- source: PA36-IA1 -->
+
+**Esdras 7.** Ezra blesses God because he has given the king a benevolent heart toward the Jews.
+
+**1 Paralipomenon 79.** David blesses the Lord before the whole multitude.[^v2-iv-chronicles]
+
+**2 Paralipomenon.** See chapters 5, 7, 20.
+
+**1 Kings 2.** Whoever honors me, I will glorify him; but those who despise me will be without honor.
+
+**Tobit 12.** Bless the God of heaven and confess him before all the living, because he has exercised his mercy with us.
+
+**Deuteronomy 32.** Ascribe greatness to our God. God's works are perfect, and all his ways are truth.
+
+**Isaiah 12.** Confess the Lord and call upon his name; make his inventions known among the peoples.
+
+**Judith 13.** Praise the Lord our God, who has not forsaken those who hope in him.
+
+**Ecclesiasticus 39.** Praise the song together and bless the Lord in his works; ascribe greatness to his name and confess him with the voice of your lips.
+
+**Ecclesiasticus 51.** I will confess you, O Lord and King, and praise you together, God my Savior; I will confess your name, because you have become my helper and protector.
+
+**Psalm 7.** I will confess the Lord according to his righteousness and sing to the name of the Lord Most High.
+
+**Psalm 9.** I will confess you, O Lord, with my whole heart; I will recount all your wonders. I will rejoice and exult in you; I will sing to your name, O Most High.
+
+**See Psalms** 21, 32, 33, 34, 50, 51, 56, 66, 70, 85, 94, 95, 97, 99, 104, 105, 110, 117, 135, 137, 144, 145, 146, 147, 148, 149.
+
+**Matthew 26.** He gives thanks and gave it to them, saying.
+
+**Ephesians 5.** Be filled with the Spirit, speaking to yourselves in psalms and hymns and spiritual songs, singing and making melody in your heart to the Lord, always giving thanks for all things in the name of our Lord Jesus Christ to God and the Father.
+
+**Colossians 3.** Teach and admonish one another with songs and praises and spiritual canticles, singing with grace in your hearts to the Lord.
+
+**Hebrews 13.** Through him, therefore, let us always offer to God the sacrifice of praise, that is, the fruit of lips confessing his name.
+
+## Question I. Is anything more acceptable to God than the sacrifice of praise, which alone he requires and asks of us for all his benefits? Etc.
+
+**Answer.**
+
+**Chrysostom, On Genesis, chapter 26, homily 52.**
+
+For nothing is so pleasing to God as a grateful soul giving thanks. For although he daily attends all of us with innumerable benefits, whether we know them or are ignorant of them, whether we wish it or do not wish it, he nevertheless demands nothing else from us than to be thankful for what has been done for us, so that through that very thanksgiving he may be moved to give more abundant things.[^v2-iv-m01]
+
+**Bernard, Sermon against the Vice of Ingratitude.**
+
+“Were not ten cleansed? And where are the nine?” I believe you remember that these are the Savior's words, reproving the ingratitude of those nine. Indeed, we read that they prayed, entreated, and petitioned well, who raised their voice, saying, “Jesus, son of David, have mercy on us.”[^v2-iv-lepers] But they lacked the fourth thing which the Apostle added: thanksgiving, since they neither
+
+<!-- source: PA37 -->
+
+returned nor gave thanks to God. Even to this day we also see many asking quite insistently for what they have recognized they lack; but we know very few who seem to give worthy thanks for benefits received. Nor is it blameworthy that we ask insistently; but our being found ungrateful plainly denies our petition its effect. And perhaps this too seems to be clemency: to deny the ungrateful what they ask, lest it happen to us that we are judged the more gravely for ingratitude, the more we are proved to have been ungrateful as benefits were heaped upon us.[^v2-iv-m02]
+
+**In the same place.**
+
+Happy, however, was that Samaritan, who recognized that he had nothing which he had not received. For that reason he preserved what was entrusted to him and returned to the Lord with thanksgiving. Happy is one who, at each gift of grace, returns to him in whom is the fullness of all graces. While we show ourselves not ungrateful to him for what we have received, we make room within ourselves for grace, so that we may merit to receive still greater things. For it is altogether our ingratitude alone that hinders us from progress in our manner of life, since the giver, in a certain way reckoning as lost what the ungrateful person has received, guards himself thereafter lest he lose the more, the more he confers upon the ungrateful. Happy, therefore, is one who, reckoning himself a foreigner, returns no small thanks even for each smallest benefit, not doubting that what is bestowed upon a stranger and an unknown person is gratuitous, nor concealing it.[^v2-iv-m03]
+
+## Question II. Can any gratitude of human hearts attain to the greatness of God's benefits? Etc.
+
+**Answer.**
+
+**Chrysostom, On Matthew, chapter 18, homily 62.**
+
+O the depth of God's riches and wisdom and knowledge! He has provided us baptism for the remission of sins; he has rescued us from punishments; he has appointed us heirs of the kingdom; he has promised infinite good things to those who sincerely believe; he has stretched forth his hand; he has poured the Spirit into our hearts. How, then, ought we to be disposed toward him after so many and such great things freely bestowed upon us? Do you suppose that, if we died daily for him who loves us so wonderfully, we could return worthy thanks—indeed, repay even the smallest part of our debt?[^v2-iv-m04]
+
+**Augustine, Meditations, chapter 16.**[^v2-iv-meditations]
+
+O how greatly we are debtors to you, Lord our God, redeemed at so great a price, saved by so great a gift, and aided by so glorious a benefit! How greatly you are to be feared, loved, blessed, praised, honored, and glorified by us miserable people, whom you have so loved, so saved, so sanctified, so exalted! Surely we owe you all that we can do, all that we live, all that we understand. But
+
+<!-- source: PA37-IA1 -->
+
+who has anything that is not yours? You, Lord our God, from whom all good things proceed: for your sake and your holy name's sake, give us of your good things, so that from your goods and gifts we may serve you and be pleasing in truth, and daily return to you the praises owed for such great benefits of your mercy. For we cannot serve or please you from any other source than your gift.[^v2-iv-m05]
+
+## Question III. Must thanks be given to God no less in adversity than in prosperity? Etc.
+
+**Answer.**
+
+**Chrysostom, On Romans, chapter 1.**
+
+Not only the rich but also the poor ought to give thanks; not only the healthy but also the sick; not only those for whom things turn out as they wish, but also those for whom everything falls out badly, contrary to their mind's intention. For to give thanks when matters are prosperous has nothing exceptional in it. But when many waves arise, so that one is in danger with the ship already overturned, then for the first time the soul's grateful goodwill, if present, becomes conspicuous.[^v2-iv-m06]
+
+**Chrysostom, On Ephesians, chapter 5, sermon 19.**
+
+Therefore give thanks even if you do not see the reason for the outcome. For this at last is thanksgiving. But if you give thanks when you have received benefits, abound in possessions, are well, and enjoy prosperous success in your affairs, you do nothing great, nothing exceptional. What is sought, however, is that you give thanks while in tribulations, in pains, and in sorrow.[^v2-iv-m07]
+
+**Chrysostom, On Colossians, chapter 7, homily 7.**[^v2-iv-colossians]
+
+Therefore let us give thanks in all things, whatever happens; for this is to be grateful. Indeed, to do this in prosperity is no great thing, for the very nature of things drives one to it. But when we give thanks while in extremities, then it is excellent. For when others curse and are disgusted, we give thanks. See how great a philosophy this is. First, you gladden God; second, you put the devil to shame; third, you make the evil that has been done amount to nothing. For at the same time that you give thanks, God cuts away the pain and the devil departs. For if you are ill-tempered, he presses upon you more, as one who has already accomplished what he wished; God, as one blasphemed, abandons you, and the evil increases. But if you give thanks, the devil departs as one who has achieved nothing, and God in turn, as one honored, bestows greater honor upon you. See more in the same place.[^v2-iv-m08]
+
+**Augustine, Psalm 32.**[^v2-iv-psalm32]
+
+“I will bless the Lord at all times; his praise will always be in my mouth.” What is “at all times”? It means “always.” And what is “I will bless”? It means “his praise in my mouth.” At all times and always, whether in prosperity or in adversity. For if in prosperity and not in adversity, how is it at all times? How always? And we have heard
+
+<!-- source: PA38 -->
+
+many such utterances from many people: when some happiness comes to them, they exult, rejoice, sing to God, praise God. They are not to be disapproved; indeed, we should rejoice for them, because they are many.[^v2-iv-multi] But these people, who have already begun to praise God on the side of prosperity, must be taught to recognize the Father when he scourges and not to murmur against the hand of the one who corrects them, lest, remaining always crooked, they merit to be disinherited. Let them now be made upright. What does “upright” mean? That nothing God does displeases them, that they can praise God even in adversity and say, “The Lord gave; the Lord took away; as it pleased the Lord, so it has been done. Blessed be the name of the Lord.”[^v2-iv-job] Such praise befits the upright, who will not first praise and afterward find fault.[^v2-iv-m09]
+
+**Augustine, Psalm 91.**
+
+Therefore let our desire increase. Let us be Christians only for the sake of the age to come. Let no one hope for present goods; let no one promise himself worldly happiness because he is a Christian, but let him use present happiness as he can, in what way he can, when he can, as much as he can. When it is present, let him give thanks for God's consolation. When it is absent, let him give thanks for God's justice. Let him be grateful everywhere, ungrateful nowhere. Let him be grateful to the Father who consoles and caresses, and grateful to the Father who corrects, scourges, and gives discipline. For he always loves, whether he caresses or threatens. And let him say what you heard in the Psalm: “It is good to confess the Lord and to sing to your name, O Most High.”[^v2-iv-m10]
+
+**Augustine, On True Invocation, chapter 70.**
+
+Let one who praises God in the wonders of his benefits also praise him in the terrors of his punishments; for he both caresses and threatens. If he did not caress, there would be no exhortation; if he did not threaten, there would be no correction.[^v2-iv-m11]
+
+## Question IIII. Do even the smallest animals and birds, by their examples, exhort and admonish us to glorify and praise God in the morning, in the evening, and throughout life? Etc.
+
+**Answer.**
+
+**Ambrose, Sermon 43.**
+
+Christ is our helper in good things and our preserver in evils. Therefore, when we rise at dawn, before we proceed from the bedchamber we ought to give thanks to the Savior and perform acts of devotion before all worldly acts, because he guarded us while resting and sleeping in our beds. For who but God guards a sleeping person, who, so relaxed into sleep and forgetful of his human strength, becomes so estranged from himself that he does not know what he is or where he dwells, and certainly cannot help himself? Therefore God is necessarily present to those who sleep, because sleepers cannot help themselves; and he himself guards the human race from nighttime snares, because at that time no one else keeps watch to guard it.[^v2-iv-m12]
+
+<!-- source: PA38-IA1 -->
+
+**In the same place.**
+
+Therefore I owe thanks to him who keeps watch so that I may sleep securely. For God himself receives us as we go to bed in a certain bosom of rest, preserves us hidden in a treasury of peace, and protects darkness with a certain defense against light, so that the malice of hostile men, which cannot be driven away by kindness, may be repelled by darkness, and obscurity may offer the weary the peace which humanity did not offer. For while a person does not know where to pursue his adversary, he unwillingly grants the peace which he was unwilling to grant voluntarily. Therefore, when we rise, we ought to give thanks to Christ and perform every work of the day in the Savior's sign.[^v2-iv-m13]
+
+**In the same place.**
+
+But also when evening closes the day, we ought to offer him praise through the Psalter and sing his glory with melodious sweetness, so that, having completed the contest of our labors, we may merit rest like victors, and the oblivion of sleep may be a certain palm of victory for our labor. We are taught to do this, brothers, not only by reason but also admonished by examples. For do we not see the smallest birds, when nature brings forth the rising day with light, sounding with varied sweetness in the chambers of their nests, and doing this eagerly before they go out, so that, since they cannot do so with speech, they may soothe their Creator with sweetness? And just as each of them, since it cannot do so by confession, displays its obedience with little melodies, so that the one which has sounded more sweetly seems to give thanks more devoutly, they likewise do this when the course of the day is completed. What, then, does this song arranged at fixed times and this unceasing effort mean, except that it is a certain unbounded confession of thanks? For the innocent bird, unable to do so with speech, caresses its shepherd with sweetness.[^v2-iv-m14]
+
+**In the same place.**
+
+Birds, therefore, give thanks for cheap food; you are fed with the most precious banquets and are ungrateful. Who, therefore, possessing human understanding, would not blush to close the day without the celebration of Psalms, when the birds themselves leap about to express gratitude with the Psalter's sweetness; and not to sound forth with the sweetness of verses the glory of him whose praise the birds pronounce with melodious song? Therefore, brother, imitate the smallest birds by returning thanks to the Creator morning and evening. And if you are more devout, imitate the nightingale: because the day alone does not suffice for it to speak praises, it runs through the spaces of the night with wakeful song. You too, therefore, surpassing the day with your praises, add the nighttime courses to your work, and console the sleepless diligence of the labor you have undertaken with the Psalter's sequence.[^v2-iv-m15]
+
+<!-- source: PA39 -->
+
+# V. Idolatry, Magic, Astrology
+
+**I.** From where idolatry derives its origin.
+
+**II.** Nothing is so contrary to the Christian religion as astrology and the imaginings of those who cast nativities.
+
+**III.** Idols must be shunned and abolished, and the one God worshiped.
+
+**IIII.** Why the Romans, although they received the gods of all nations, refused to receive Christ.
+
+**V.** Why the oracles fell silent after Christ was born.
+
+**VI.** What the vanity of the Gentiles' augury is.
+
+**Idolatry, Magic, Astrology.**
+
+**Genesis 1.** Let there be lights in the firmament of heaven, and let them divide night and day, and let them be for signs and seasons and days and years, so that they may shine in the firmament of heaven and illuminate the earth.
+
+**Genesis 35.** Cast away the foreign gods that are in your midst.
+
+**Exodus 2.** See the chapter.[^v2-v-exodus]
+
+**Exodus 32.** See the chapter.
+
+**Leviticus 20.** The soul that turns aside to magicians and soothsayers and commits fornication with them: I will set my face against it, to destroy it from the midst of its people.
+
+**Leviticus 20.** A man or woman in whom there is a pythonic spirit or a spirit of divination shall die the death; they shall overwhelm them with stones; let their blood be upon them.
+
+**Leviticus 19.** You shall not practice augury or observe dreams.[^v2-v-dreams]
+
+**Leviticus 19.** Do not turn to idols, nor shall you make molten gods for yourselves.
+
+**Leviticus 26.** You shall not make for yourselves an idol or a graven image, nor erect pillars, nor place a figured stone in your land to worship it.
+
+**Deuteronomy 4.** See the chapter.
+
+**Deuteronomy 6.** See the chapter.
+
+**Deuteronomy 13.** See the chapter.
+
+**Deuteronomy 17.** See the chapter.
+
+**Deuteronomy 18.** See the chapter.
+
+**Deuteronomy 12.** See the chapter.
+
+**Deuteronomy 27.** Cursed is the man who makes a graven or molten image, an abomination to the Lord.
+
+**1 Paralipomenon 12.** Saul died because he consulted the woman with a pythonic spirit and did not hope in the Lord.[^v2-v-saul]
+
+**Judges 10.** See the chapter.
+
+**Wisdom 14.** See the chapter.
+
+<!-- source: PA39-IA1 -->
+
+**1 Kings 11.** See the chapter.[^v2-v-kings]
+
+**1 Kings 11, 13, and 14.** See the chapters.
+
+**1 Kings 18.** See the chapter.
+
+**1 Kings 28.** Saul removed the magicians and soothsayers.
+
+**2 Kings 5.** See the chapter.
+
+**2 Kings 18.** See the chapter.
+
+**2 Kings 27.** See the chapter.
+
+**4 Kings 23.** See the chapter.
+
+**Isaiah 2.** See the chapter.
+
+**Jeremiah 2.** See the chapter.
+
+**Ezekiel 14.** See the chapter.
+
+**Habakkuk 2.** Woe to him who says to wood, “Awake; arise.”[^v2-v-habakkuk]
+
+**Romans 1.** See the chapter.
+
+**1 Corinthians 10.** Flee idolatry.
+
+**Acts 21.** That they abstain from idols.
+
+## Question I. From where does idolatry derive its origin?
+
+**Answer.**
+
+**Origen, On Judges, homily 2.**
+
+Did not the error of all paganism take its beginning from this: that men wish the things they love greatly to be gods, and ascribe the divine name to every sort of human vice and desire? For those greedy for money and burning with the love of avarice say that among the Syrians Mammon is the god of that desire. Lovers of lust and pleasure assign to themselves Venus as the goddess of this vice by which they are driven.[^v2-v-m01]
+
+**Cyprian, On the Vanity of Idols, treatise 4.**
+
+That idols are not gods, that there is one God, and that it has been granted to believers.[^v2-v-cyprian-opening] That those whom the multitude worships are not gods is known from this. They were once kings, who, because of the memory of their royalty, afterward began to be worshiped among their people even in death. Hence temples were established for them; hence images were fashioned to preserve the faces of the dead in a likeness. For they also slaughtered sacrificial victims and celebrated feast days by rendering honors. Thus what had first been adopted as consolations became sacred rites for their descendants.[^v2-v-m02]
+
+**Augustine, Questions on the Old and New Testament, question 113.**[^v2-v-questions]
+
+For the devil sowed on earth the transgression he had begun in heaven, persuading men to worship many gods, among whom he might hold the chief place. For he wished to be the head and beginning of the rest, which was owed not to him but to the Savior. Therefore the Savior pursues him even to the earth, so that, restraining him, he may show the transgression of his error by the truth manifested in himself. Hence it was said, “Truth has sprung from the earth.”[^v2-v-truth] For, cast out of heaven, he fled to the earth, to fulfill among those below the divinity he had planned for himself among those above.[^v2-v-m03]
+
+<!-- source: PA40 -->
+
+**Lyra, On Numbers, chapter 23.**
+
+According to what is said in the Scholastic History, idols took their origin from Belus, king of the Assyrians. When he died, his son Ninus, who founded Nineveh, made an idol to console himself for his father's death, showing it such reverence that he spared his servants who had offended whenever they fled to the idol. From this idols began to be honored and worshiped in other places; and just as idolatry was carried from there to other places, so was its name. For just as the Assyrians called that idol Belus, so the Babylonians called their idol Bel; other peoples, Baal; others, Baal; others, Baalim; others, Beelphegor, by compounding another name with it. The Jews, however, called idols Beelzebub, that is, “god of flies,” because flies gathered from the sacrifices made there.[^v2-v-m04]
+
+**Cyril, Against Julian, book 6.**
+
+Since he vainly mocks believers in Christ, as though they had imprudently chosen to worship many men, not gods, in place of the one God, I shall attempt to show that the charges which they wickedly cast upon the worshipers of truth belong to the Greeks' ignorance. For they themselves sacrificed to men, and indeed to shameful, lustful men, blameworthy in every way. Such indeed was that most celebrated Hercules, whom they say was the son of Alcmene and Jupiter, for whom they established a great and exceptional reward because he had defiled fifty virgins in a single night.[^v2-v-m05]
+
+**In the same place.**
+
+I pass over the lustful and wicked son of Semele; but I will add Cleomedes, whom they report to have been a cruel and savage boxer, yielding little to fierce beasts.
+
+**In the same place.**
+
+Moreover, those who lived at that time decreed three and ten times that Alexander, Philip's son, should be called a god. Indeed, Alexander himself called one of his intimates and a procurer of obscene women, whose name was Hephaestion, a god, and commanded that he be worshiped with an altar and sacrifices.
+
+**Justin, On Monarchy.**
+
+Human nature had from the beginning obtained understanding together with salvation, so that it might learn the truth and at the same time the worship of the one Lord of all things. But envy, creeping in, snatched it aside to fashion idols, forgetful of its own greatness. And this custom, confirmed by length of time, prevailed among the multitude, already accustomed to error, more than truth itself. For truth itself was sufficient of itself to reveal itself from those things beneath the heavens which display the order of their Maker. But forgetfulness, because of God's patience, overcame men's minds and acted maliciously, transferring to mortals the name owed to the true God alone. Thus the contagion of evil spread from a few to many, while common custom gradually casts them down from the firm and immutable knowledge of truth. For by celebrating festivals and rites in honor of great men at the beginning, they caused their descendants to forget the universal belief.[^v2-v-m06]
+
+<!-- source: PA40-IA1 -->
+
+**Augustine, The City of God, book 18, chapter 6.**
+
+Apis, king of the Argives, crossed by ship into Egypt. When he died there, he was made the greatest of all the Egyptians' gods; afterward they called him Serapis. Concerning him it was established that whoever said he had been a man should pay the penalty of death. And since in all the temples where Isis and Serapis were worshiped there was also an image which, with its finger pressed upon its lips, appeared to admonish that silence be kept, Varro thinks this signified that it should not be said that they had been human beings.[^v2-v-m07]
+
+**Cyril, Against Julian, book 6.**
+
+The most ancient Greeks, especially the Phoenicians and Egyptians, from whom other men received this custom, called those great men gods who had discovered anything for the preservation of human life or had benefited the nations in some respect. Regarding these as benefactors and authors of many good works, they worshiped them as gods; and, preparing temples for those set over some useful thing, they consecrated columns and rods in their names. For those whom the Phoenicians especially revered they decreed the greatest feast days. Chiefly, however, they naturally gave names from their own kings to the world's elements and to certain reputed gods. The sun and moon, the planets, stars and elements, and the things they perceived together with them, they recognized as gods alone: these indeed mortal, but those immortal.[^v2-v-m08]
+
+## Question II. Is anything so contrary to the Christian religion as astrology and the imaginings of those who cast nativities?
+
+**Answer.**
+
+**Ambrose, Hexaemeron, book 4, chapter 4.**
+
+For, to take something from their argument for the sake of refuting rather than approving it, they say that the moment of birth has great force, and that it must be ascertained by certain minute and definite instants; and unless it is ascertained accurately, the difference is very great. For the birth of a poor man and a powerful man, a needy man and a rich man, an innocent man and a guilty man, differs by a brief atom and tiny moment. Often one destined for a long life and one who will die in earliest childhood are born in the same hour, if the remaining circumstances differ and are separated by some point. Let them answer how they can ascertain this. Suppose a woman is giving birth: surely the midwife first recognizes it, examines the crying by which the birth is ascertained, and observes whether it is male or female.
+
+How many moments do you suppose pass during these delays? Suppose the astrologer is ready. Surely a man cannot be present at childbirth? While the midwife sends word, the Chaldean hears, and sets the horoscope in another person's lot. The newborn's fates have already shifted; the inquiry concerns one person, and another's nativity is presented. Suppose their opinion about the necessities of births is true: the calculation cannot be true;
+
+<!-- source: PA41 -->
+
+points pass away; irrecoverable time flees. There is no doubt: I am led to believe that time consists in an atom and a moment, in the twinkling of an eye, since we shall all be raised in an atom, in a moment, in the twinkling of an eye.[^v2-v-m09]
+
+**Augustine, Questions on the Old and New Testament, question 115.**
+
+Nothing is so contrary to Christians as to devote themselves to the art of astrology. For this is recognized as hostile to God's law. If people are born to be evil, and conversely to be good, the law is said to have been given in vain; and not only this, but the lawgiver will be regarded as unjust. For one who, by giving a law, compels men to act contrary to what they were born to be, knowing that nature cannot be changed, seems surely to have given the law for this purpose: to have an opportunity to satisfy his cruelty through a man's death. For why does he forbid what he knows cannot be averted? Or how does he condemn a man who has not done what he could not do?[^v2-v-m10]
+
+**In the same place.**
+
+Therefore, if faith must be given to God's law, which is proved to have been justly given, the art of astrology must be avoided and shunned; for the devil's cunning and subtlety invented it.[^v2-v-m11]
+
+**Augustine, Confessions, book 4, chapter 3.**
+
+“Behold, you have been made whole; sin no more, lest something worse happen to you.” They attempt to destroy all this saving counsel when they say, “From heaven comes your unavoidable cause of sinning; Venus did this, or Saturn, or Mars”—so that man, being flesh, may be without blame, and the Creator and Orderer of the stars [bear it].[^v2-v-confession-gap] And who is this but our God, the sweetness and origin of righteousness, who renders to each according to his works and does not despise a contrite and humbled heart?[^v2-v-m12]
+
+**Cyril, On the Gospel of John, book 5, chapter 5.**
+
+But why do we contend to vindicate Christ's freedom from the fatal necessity of the stars, when not even the least of men is subject to it, so that his works, proceeding from freedom of will, depend upon heaven? For if you grant this, no praise or reward is owed to those who act rightly, since they are driven by heaven to live well and blessedly. Indeed, neither exhortations nor counsels for right living should be employed, since no one can in any way resist the stars when they compel him to good. In vain, therefore, is the promise of the kingdom of heaven made to those who have kept God's commandments, and God's commandments are proposed for observance to those wishing to enter life.
+
+Again, no blame or punishment will be owed to those who act wickedly if all human actions proceed from fate. For since heaven drives men to act wickedly, they cannot avoid that evil. No one is rightly blamed for what does not lie in his power. In vain, therefore, are threats of eternal punishment contained in the Scriptures to deter men from evil; uselessly are they dissuaded from wicked work; in vain do the Prophets and Gospels attempt to call us back from vices,
+
+<!-- source: PA41-IA1 -->
+
+since it does not lie within us to abstain from evil works.
+
+But another, far more serious difficulty follows: namely, that God, the supremely good Author of things, must deservedly be accused and blamed, since he made heaven the cause of all the evils perpetrated by men. For since thefts and murders are deservedly condemned, that from which such great evils flow to men—namely, heaven—must also rightly be condemned. Therefore, with stronger reason, God too will be accused, since he implanted in heaven that power which drives men to evil.[^v2-v-m13]
+
+**In the same place.**
+
+Before man are life and death, good and evil; whatever pleases him will be given to him. But if man's good or evil depends upon heaven, as foretellers of fate—or rather tellers of falsehood—maintain, how has man been left in the hand of his own counsel, to stretch forth his hand to whatever he wishes? For then what pleases him will not be given to him, but what pleases heaven.[^v2-v-m14]
+
+**In the same place.**
+
+But if heaven bends human minds toward ruined and perverse conduct, our destruction is not from ourselves but from heaven, whose bending us toward wickedness we cannot oppose or resist. Finally, God too will be found unjust, who commanded everyone through the Prophet to depart from evil and do good, to restrain the tongue from evil and the lips from speaking deceit. Yet this will be impossible for many, namely, those who, through the aspect of the stars and the disposition of heaven, are made alien to good, driven to evil, and impelled to devise deceits and frauds.[^v2-v-m15]
+
+**Augustine, To Simplicianus, question 2, letter C.**
+
+From one act of intercourse, so that he might give no place to astrologers—or rather to those whom they called casters of nativities, who conjecture people's characters and fortunes from their births. For they find absolutely nothing to say as to why, when there was one conception at one and the same point of time, under the same disposition of heaven and the stars, and a different disposition could not possibly be recorded for each, there was so great a difference between those twins. And if they wish, they easily perceive that those responses which they sell to the wretched are put forward by no exposition of an art, but by random conjecture.[^v2-v-m16]
+
+**Augustine, The City of God, book 5, chapter 1.**
+
+But those who think that the stars determine, without God's will, what we do or what good or evil we undergo must be repelled from everyone's ears: not only from the ears of those who hold the true religion, but also of those who wish to be worshipers of gods of whatever kind, even false ones. For what else does this opinion accomplish except that no god at all should be worshiped or entreated?[^v2-v-m17]
+
+**In the same place.**
+
+Those, however, who make the position of the stars, which in some fashion determine what sort of person someone is and what good comes to him or what evil befalls him, depend upon God's will—if they think the stars have this power bestowed on them by his supreme power, so that they willingly determine these things—do a great injury to heaven, in whose most illustrious senate, as it were,
+
+<!-- source: PA42 -->
+
+and most splendid council chamber they suppose that the commission of crimes is decreed.[^v2-v-m18]
+
+**In the same place.**
+
+What judgment, then, is left to God concerning human deeds to which heavenly necessity is applied, since he is Lord of both the stars and men?
+
+See more in the same place.
+
+See chapter 3, concerning the potter's wheel, by which the casters of nativities are confounded.
+
+See also chapters 4, 5, 6, 7, etc.[^v2-v-m19]
+
+**Athenagoras, Embassy for the Christians.**
+
+Now when they ask us why we do not supplicate statues and honor the same gods as almost all the cities, they do so without reason. For those very people who charge us with this fault, that we do not follow the same gods whom they acknowledge, do not agree among themselves. Thus the Athenians established Celeus and Metanira as gods for themselves. The Lacedaemonians established Menelaus, for whom they perform sacrifices and celebrate feast days. The people of Ilium, who do not even hear his name—and would not wish to hear it, as that of an enemy—celebrate their own Hector. The Chians honor Aristaeus, considering him both Jupiter and Apollo; the Thasians, Theagenes, by whom a killing was committed even at the Olympic games; the Samians, Lysander, after so many killings inflicted by him and so many evils perpetrated. Alcman and Hesiod honor Medea, and the Cilicians Niobe; the Sicilians, Philip son of Butacides; the Amathusians, Oresilaus; the Carthaginians, Anulcas.[^v2-v-names] But my days will fail me before I recount them all. Since, therefore, they disagree among themselves about their gods, what is there to blame in us when we do not assent? If, then, we are accused of impiety because we do not practice worship in common with them, all cities and all nations alike will be impious on the same charge, for they do not all venerate the same gods.
+
+See more in the same place.[^v2-v-m20]
+
+**In the same place.**
+
+For Hesiod and Homer, whom I suppose to have lived no more than four hundred years before me, first sang for the Greeks the generation of the gods in their poems, gave them names and assigned their epithets, and described their lineages, honors, different arts, and forms.
+
+See more in the same place.[^v2-v-m21]
+
+## Question III. Must idols be shunned and abolished, and the one God worshiped?
+
+**Answer.**
+
+**Cyprian, On the Vanity of Idols, treatise 4.**
+
+Bees have one king, flocks one leader, and herds one ruler. Much more is there one Ruler of the world, who commands by his word all things whatsoever, orders them by reason, and completes them by his power.[^v2-v-m22]
+
+<!-- source: PA42-IA1 -->
+
+**Augustine, On Free Choice, book 3, chapter 14.**
+
+For we are commanded to strive, in order to become blessed, not toward a creature but toward the Creator himself. If we are persuaded of something concerning him other than what is fitting and true, we are deceived by a most destructive error. For by proceeding toward what either does not exist or, if it exists, does not make men blessed, no one can attain the blessed life.[^v2-v-m23]
+
+**Augustine, On True Religion, chapter 55.**
+
+Let our religion not be the worship of human works. For the craftsmen themselves who make such things are better; yet we ought not to worship them. Let our religion not be the worship of beasts. For even the lowest men are better, yet we ought not to worship them. Let our religion not be the worship of dead men, because, if they lived piously, they are not so disposed as to seek such honors; rather, they wish us to worship him by whose illumination they rejoice that we are fellow servants of their merit. They must therefore be honored for imitation, not adored as a matter of religion. But if they lived wickedly, wherever they are, they must not be worshiped.
+
+Let our religion not be the worship of demons, because all superstition, although a great punishment and most dangerous disgrace for men, is their honor and triumph. Let our religion not be the worship of earth and waters, because even darkened air is purer and brighter than these, yet we ought not to worship it. Let our religion not be even the worship of purer and clearer air, because it is darkened when light is absent; and the brightness even of this fire is purer than it, yet surely we ought not to worship fire, since we kindle and extinguish it at will. Let our religion not be the worship of ethereal and heavenly bodies: although they are rightly preferred to all other bodies, nevertheless any life whatsoever is better than they.[^v2-v-m24]
+
+**Hegesippus, Tripartite Ecclesiastical History, book 9.**[^v2-v-tripartite]
+
+Moreover, at that time they say the river of Egypt receded backward about the first rising of the water. When this occurred, the Egyptians raged because they were not permitted to celebrate the customary sacrifices to the river. The governor, perceiving that a sedition was being stirred up, reported it to the emperor. But the emperor judged it better to serve the divine faith than to prefer the Nile's draughts and sacrileges to piety.
+
+“May that river never flow,” he said, “if the waters of sacred Paradise must be polluted by magical arts and the flow of blood.” After this was done, a little later the Nile overflowed so abundantly that it spread its waters even higher than it was accustomed to do.[^v2-v-m25]
+
+**Cyril, Against Julian, book 6.**
+
+Therefore, since, as he himself says, Numa was honorable and good and endowed with splendid understanding, he also established very many laws for priests. Let us therefore inquire carefully what manner of worship he had. Dionysius of Halicarnassus, who carefully composed the history of the Romans, wrote concerning him that he built temples and shrines, but there was no image in them. For because he commended the philosophy of Pythagoras, whose
+
+<!-- source: PA43 -->
+
+doctrines he also followed, he had learned that God is entirely without such appearance and form, and he affirmed that God delights in mental, not carnal, sacrifices. For that reason he also named the temples he built temples of Faith, through which alone God is seen by men insofar as they are capable, and he commanded his subjects to swear by faith.[^v2-v-m26]
+
+**Council of Elvira.**
+
+It was resolved that there ought not to be pictures in the church, lest what is worshiped or adored be depicted upon the walls.
+
+## Question IIII. Why did the Romans, although they received the gods of all nations, refuse to receive Christ?
+
+**Answer.**
+
+**Tertullian, Against the Gentiles, chapter 5.**
+
+There was an ancient decree that no god should be consecrated by the emperor unless approved by the senate, as Marcus Aemilius concerning his god Alburnus. This too supports our case: that among you divinity is weighed according to human judgment. Unless a god pleases a man, he will not be a god. Man will now have to be propitious to God. Therefore Tiberius, in whose time the Christian name entered the world, brought before the senate, with the prior support of his own vote, what had been announced to him from Syrian Palestine, which had there revealed the truth of that divinity itself. The senate, because it had not itself approved it, rejected it. Caesar remained of his opinion, threatening danger to the accusers of Christians.[^v2-v-m27]
+
+**Augustine, On the Harmony of the Gospels, book 1, chapter 12.**
+
+The Romans were accustomed to propitiate by worship the gods of the nations whom they subjugated and to adopt their sacred rites. They were unwilling to do this concerning the God of the Hebrew nation when they either attacked or conquered it. I believe this was because they saw that, if they received the sacred rites of that God, who commanded that he alone be worshiped and even that images be destroyed, they would have to abandon all those whom they had previously undertaken to worship, through whose religions they thought their empire had grown.[^v2-v-m28]
+
+**In the same place, chapter 17.**
+
+Nevertheless, nevertheless, these people must be asked more carefully whom they think the God of Israel is, and why they did not receive him for worship as they did the gods of the other nations whom the Roman empire subdued, especially since their opinion is that a wise man should worship all gods. Why, then, has this one been rejected from the number of the rest? If he has very great power, why is he alone not worshiped by them? If he has little or no power, why, now that their images have been shattered, is he already almost the only one worshiped by all nations?
+
+Those people can never be freed from the bond of this question who, although
+
+<!-- source: PA43-IA1 -->
+
+they worship greater and lesser gods whom they think to be gods, do not worship this God, who has prevailed over all whom they worship. For if he is of great power, why was he thought worthy of rejection? If he is of little or no power, why has he been able to do so much after being rejected? If he is good, why is he alone separated from the other good ones? If he is evil, why is he, one alone, not separated from so many good ones?[^v2-v-separated] If he is truthful, why are his precepts rejected? If he is a liar, why are his predictions fulfilled?[^v2-v-m29]
+
+## Question V. Why did the oracles fall silent after Christ was born?
+
+**Answer.**
+
+**Cyril, Against Julian, book 6.**
+
+As to his saying that the diabolical spirit failed in them, I indeed commend his words; nevertheless, he does not know why falsehood ceased and the oracles which, as he says, arose of themselves fell silent. For after Christ shone forth in the world, all the tyranny of demons was suppressed, and the deception was dissolved like a stage filled with childish games. They themselves are contained within the gates of hell, although formerly the most profane and destructive demons caused the world to err.[^v2-v-m30]
+
+## Question VI. What is the vanity of the Gentiles' augury?
+
+**Josephus, Against Apion, book 1.**
+
+A certain Jew, Mosellamus, was eminent among Greek and barbarian archers. When many were hastening together and a certain soothsayer was taking an augury and asking everyone to stop, he inquired why they had all halted. The soothsayer showed him the bird they were watching and said that, if it was expedient for them all to remain, the bird would remain; but if it rose and flew forward, they should proceed; whereas if it went backward, they should all retreat. He again kept silent, drew his bow, loosed an arrow, and struck and killed the bird. When the soothsayer and certain others became indignant and cursed him, he said, “Why do you rage, taking into your hands a most ill-omened bird? Could this bird, ignorant of its own safety, indicate prosperity to us concerning our journey? For if it had been able to foreknow the future, it would certainly not have come to this place, fearing that it might perish by an arrow from Mosellamus the Jew.”[^v2-v-m31]
+
+<!-- source: PA44 -->
+
+# VI. Invocation of Saints
+
+**I.** What the state of the departed saints is, and whether they know what takes place here in life.
+
+**II.** Whether the departed saints pray for the Church.
+
+**III.** Whether saints should be invoked and worshiped.
+
+**IIII.** What the veneration of saints ought to be.
+
+**V.** Whether Mary, the Lord's mother, died or not, and was assumed into heaven.
+
+Whether Mary should be invoked.
+
+**Invocation of Saints.**
+
+**Exodus 20.** You shall have no foreign gods before me.
+
+**Psalm 65.** Let all the earth worship you and sing to you; it sings a psalm to your name.
+
+**Psalm 49.** Invoke me in the day of tribulation, and I will deliver you, and you will honor me.
+
+**John 14.** Whatever you ask in my name, I will do, so that the Father may be glorified through the Son. If you ask anything through my name, I will do it.[^v2-vi-john14]
+
+**John 16.** Amen, amen, I say to you: whatever you ask the Father in my name, he will give you.
+
+## Question I. What is the state of the departed saints, and do they know what takes place here in life?
+
+**Answer.**
+
+**Epiphanius, Against Heresies, book 3, tome 2, heresy 79.**
+
+The saints are in honor; their rest is in glory; their departure hence is in perfection; their lot is in blessedness in holy dwellings; their rejoicing is with angels; their abode is in heaven; their conversation is in the divine Scriptures; their glory is in incomparable and perpetual honor; their prizes are in Christ Jesus our Lord, through whom and with whom be glory to the Father with the Holy Spirit forever and ever.[^v2-vi-m01]
+
+**Augustine, Psalm 108.**
+
+Are any of the dead also touched by grief concerning the things that happen to their own people after each one's death? Or should those whose awareness is elsewhere,
+
+<!-- source: PA44-IA1 -->
+
+whether well or ill according to their merits, be thought to know even these things? To this I reply that it is indeed a great question, and one not to be discussed at present, since it requires a longer work: whether, or to what extent, or how, the spirits of the dead know what takes place around us. Yet, to state briefly what can be said, if they had no care for us, the Lord would not have said that the rich man who suffered torments in hell said, “I have five brothers there, lest they too come into this place of torments.” But let those who attempt to understand this otherwise understand it however they please. And since it must be confessed that it does not follow that, if the dead know their own people are living because they see them neither in the places of punishment where that rich man was nor in the rest of the blessed where he recognized Lazarus and Abraham, although far off, they must therefore also know the joyful or sorrowful things that happen around their dear ones, I say this: there are few men of such a mind that, at least while they live, they neglect and altogether despise what good or evil may happen to their own people after their death.[^v2-vi-m02]
+
+**Augustine, On the Spirit and the Soul, chapter 29.**[^v2-vi-spirit]
+
+For the spirits of the departed are there where they neither see nor hear what is done or happens to men in this life. Nevertheless they have care for the living, although they do not know at all what they are doing, just as we have care for the dead, although we certainly do not know what they are doing.[^v2-vi-m03]
+
+## Question II. Do the departed saints pray for the Church?
+
+**Answer.**
+
+**Origen, On Joshua, homily 16, folio 165.**
+
+I think thus: that all those fathers who fell asleep before us fight alongside us and help us with their prayers.[^v2-vi-m04]
+
+## Question III. Should saints be invoked and worshiped?
+
+**Epiphanius, Against Heresies, book 3, tome 2, heresy 29.**[^v2-vi-heresy29]
+
+But neither is Elijah to be adored, even if he is among the living, nor is John to be adored, although through his prayers he made his falling asleep marvelous—or rather, received grace from God. But neither is Thecla adored, nor any saint. For the ancient error shall not rule over us, so that we abandon the living one and adore the things made by him. For they worshiped and adored the creature rather than the Creator and became foolish. For if he does not wish angels to be adored, how much more does this apply to her who was born of Anna, who was given to Anna from Joachim, who through prayers and all diligence was given according to the promise to her father and mother, yet was not born otherwise, outside human nature, but like all people, from a man's seed and a woman's womb.[^v2-vi-m05]
+
+<!-- source: PA45 -->
+
+**Augustine, On Free Choice, book 3, chapter 21.**
+
+For we are commanded to strive, in order to become blessed, not toward a creature but toward the Creator himself. If we are persuaded of something concerning him other than what is fitting and true, we are deceived by a most destructive error. For by proceeding toward what either does not exist or, if it exists, does not make men blessed, no one can attain the blessed life.[^v2-vi-m06]
+
+**Augustine, On True Religion, chapter 55.**
+
+Let our religion not be the worship of human works. For the craftsmen themselves who make such things are better; yet we ought not to worship them. Let our religion not be the worship of beasts. For even the lowest men are better, yet we ought not to worship them. Let our religion not be the worship of dead men, because, if they lived piously, they are not so disposed as to seek such honors; rather, they wish us to worship him by whose illumination they rejoice that we are fellow servants of their merit. They must therefore be honored for imitation, not adored as a matter of religion. But if they lived wickedly, wherever they are, they must not be worshiped.
+
+Let our religion not be the worship of demons, because all superstition, although a great punishment and most dangerous disgrace for men, is their honor and triumph. Let our religion not be the worship of earth and waters, because even darkened air is purer and brighter than these, yet we ought not to worship it. Let our religion not be even the worship of purer and clearer air, because it is darkened when light is absent; and the brightness even of this fire is purer than it, yet surely we ought not to worship fire, since we kindle and extinguish it at will. Let our religion not be the worship of ethereal and heavenly bodies: although they are rightly preferred to all other bodies, nevertheless any life whatsoever is better than they.[^v2-vi-m07]
+
+**Augustine, Against Faustus, book 20, chapter 21.**
+
+For the saints themselves, whether men or angels, do not wish to have rendered to them what they wish to be owed to the one God. This appeared in Paul and Barnabas, when the Lycaonians, moved by the miracles done through them, wished to sacrifice to them as gods. For, tearing their garments, confessing and persuading them that they were not gods, they forbade these things to be done to them. It appeared also in the angels, as we read in the Apocalypse of the angel forbidding himself to be adored and saying to his worshiper, “I am your fellow servant and that of your brothers.”[^v2-vi-m08]
+
+**Augustine, Questions on the Gospels, book 2, chapter 38.**
+
+By an unchangeable divine sentence, no aid of mercy can be offered by the righteous, even if they wish to offer it.[^v2-vi-sentence] By this he clearly admonishes men to help those whom they can in this life, lest afterward, even if they have been received most favorably, they cannot assist those whom they love. For what is written, “that they too may receive you into eternal tabernacles,” was not written concerning the proud and merciless, such as this rich man is shown to have been, as though they should merit to be received by the saints into those tabernacles, but concerning those who have made most devoted friends for themselves by works of mercy. Yet the righteous do not receive even these as though doing them a favor by their own power, but by the promise
+
+<!-- source: PA45-IA1 -->
+
+and permission of him who forewarned them by his counsel to make friends for themselves, and who in the goodness of the Deliverer deigned himself to be fed, clothed, received in hospitality, and visited in each of his least ones. Yet whether that reception occurs immediately after this life or at the end of the age in the resurrection of the dead and the final recompense of judgment is no small question.[^v2-vi-m09]
+
+**Augustine, On the Merits and Remission of Sins, book 1, chapter 10.**
+
+Let something of this sort be read to me concerning those who have imitated his saints: whether anyone has been said to be justified in Paul or in Peter or in any of these whose authority stands high among God's people.[^v2-vi-m10]
+
+**In the same place, chapter 14.**
+
+For the Apostle could rightly say, “Be imitators of me, as I also am of Christ.” But he would never say, “Be justified by me, as I also have been justified by Christ.” For there can be, are, and have been many righteous men worthy of imitation; but no one is both righteous and justifying except Christ. Hence it is said, “To one who believes in him who justifies the ungodly, faith is reckoned for righteousness.” Whoever, therefore, dares to say, “I justify you,” must consequently also say, “Believe in me.” None of the saints could rightly say this except the Holy of Holies: “Believe in God, and believe in me,” so that, because he himself justifies the ungodly, to one who believes in him who justifies the ungodly faith may be reckoned for righteousness.[^v2-vi-m11]
+
+**Bernard, On the Feast of All Saints, sermon 2.**
+
+What purpose, then, does our praise serve for the saints? What purpose does our glorification serve? What purpose does this very solemnity of ours serve? What use are earthly honors to those whom the heavenly Father honors according to the Son's true promise? What use are proclamations of praise to them? They are full. It is altogether so, most beloved: the saints do not need our goods, nor is anything bestowed upon them by our devotion. Plainly, our venerating their memory concerns our interest, not theirs.[^v2-vi-m12]
+
+**Cyril, Against Julian, book 6.**
+
+But we neither say that the holy martyrs are gods nor are accustomed to adore them. Rather, we praise them with the highest honors because they contended vigorously for the truth and preserved the purity of the faith, so that they even despised their own life and, bidding farewell to the terrors of death, prevailed in the greatest dangers and possessed such fortitude as if they were going to erect statues of their own life for themselves. Therefore it is not unworthy—indeed, it is necessary—that those glorious in such renowned works be honored with perpetual praises.[^v2-vi-m13]
+
+**In the same place.**
+
+We find this practice also among the most ancient Greeks to be beyond rejection. For when certain men formerly faced danger at Marathon on behalf of all Greece and afterward fell in noble death while fighting the army of Xerxes, it became a custom at Athens to crown them with annual praises when people assembled at their tombs.[^v2-vi-m14]
+
+<!-- source: PA46 -->
+
+**In the same place.**
+
+We, however, have not said that the holy martyrs have been made gods, but are accustomed to deem them worthy of every honor, in a certain way storing up for them an unfading memory as honors and a reward for such conspicuous fortitude.[^v2-vi-m15]
+
+**The Book of Councils, in a Letter of Pope Leo.**
+
+For although the death of many saints was precious in the Lord's sight, nevertheless the slaughter of no innocent person was the redemption of the world. The righteous received crowns; they did not give them. From the fortitude of the faithful arose examples of patience, not gifts of righteousness. For each one's death was particular to himself, nor did anyone by his own end pay anything of another's debt, since among the sons of men our Lord Jesus Christ alone has now appeared as the one who truly was the spotless Lamb.
+
+## Question IIII. What ought the veneration of saints to be?
+
+**Answer.**
+
+**Augustine, Psalm 88.**
+
+Attend, therefore, most beloved; all of you unanimously hold fast to God as Father and the Church as mother. Celebrate the birthdays of the saints with sobriety, so that we may imitate those who have gone before, and those who pray for you may rejoice over you, so that the Lord's blessing may remain upon you forever.[^v2-vi-m16]
+
+**Augustine, The City of God, book 8, chapter 27.**
+
+Yet we do not establish temples, priesthoods, rites, and sacrifices for these same martyrs, because they are not our God, but their God is. We do indeed honor their memorials as those of holy men of God, who contended for the truth even to the death of their bodies, so that the true religion might become known, false religions having been conquered and convicted. Even if some had perceived this previously, they suppressed it through fear.
+
+But who has ever heard a priest of the faithful standing at an altar, even one built over the holy body of a martyr for God's honor and worship, say in his prayers, “I offer sacrifice to you, Peter or Paul or Cyprian”? For at their memorials an offering is made to God, who made them both men and martyrs and associated them with his holy angels in heavenly honor, so that at that celebration we may give thanks to the true God for their victories and, invoking him for help, may exhort ourselves to imitate such crowns and palms by renewing their memory.
+
+Whatever services, therefore, are rendered by religious people in the places of the martyrs are ornaments of their memorials, not rites or sacrifices to the dead as though to gods. Those who bring their feasts there—a thing which the better Christians do not do, and in most lands no such custom exists—nevertheless, whoever
+
+<!-- source: PA46-IA1 -->
+
+does this, after setting them out, prays and carries them away to eat, or even gives some of them generously to the needy. They wish the feasts to be sanctified there through the merits of the martyrs in the name of the martyrs' Lord. But one who knows the one Christian sacrifice offered there to God knows that these are not sacrifices to the martyrs.
+
+Therefore we worship our martyrs neither with divine honors nor with human crimes, as those people worship their gods. We neither offer sacrifices to them nor turn their disgraces into their sacred rites.[^v2-vi-m17]
+
+**Augustine, Against Faustus, book 20, chapter 4.**[^v2-vi-faustus]
+
+You have turned their sacrifices into love feasts, their idols into martyrs, whom you worship with similar vows. You appease the shades of the departed with wine and banquets; you celebrate the Gentiles' solemn days with them.[^v2-vi-m18]
+
+**In the same place, chapter 21.**
+
+The Christian people, however, celebrate together the memorials of the martyrs with religious solemnity, both to awaken imitation and so that they may be associated with their merits and helped by their prayers. Yet we establish altars to none of the martyrs, but to the God of the martyrs himself, although at the memorials of martyrs. For which of the bishops, standing at an altar in the places of the holy bodies, has ever said, “We offer to you, Peter or Paul or Cyprian”? Rather, what is offered is offered to God, who crowned the martyrs, at the memorials of those whom he crowned, so that from the admonition of those very places a greater affection may arise to sharpen love, both toward those whom we can imitate and toward him by whose help we can do so.
+
+Therefore we honor martyrs with that honor of love and fellowship with which holy men of God are honored even in this life, whose hearts we perceive to be prepared for such suffering on behalf of the Gospel's truth. Yet we honor the former all the more devoutly, inasmuch as we do so more securely after all uncertainties have been overcome, and proclaim them with more confident praise as victors already in a happier life than as those still fighting in this one. But with that worship which in Greek is called *latria*, which cannot be expressed by one word in Latin, since it is a certain service owed to divinity itself, we neither worship nor teach that anyone should be worshiped except the one God.[^v2-vi-m19]
+
+**In the same place.**
+
+But how can those who make themselves drunk at the martyrs' memorials be approved by us, when sound doctrine condemns them even if they do this in their own houses? Yet what we teach is one thing, and what we endure another; what we are ordered to enjoin is one thing, and what we are commanded to correct—and compelled to tolerate until we correct it—is another.[^v2-vi-m20]
+
+**Eusebius, Ecclesiastical History, book 4, chapter 15.**
+
+For we can never abandon Christ, who endured death for the salvation of the whole world, nor worship anyone else, since we know the true God, who alone should be worshiped. But let us love and venerate the martyrs as the Lord's disciples, as those who preserve their faith wholly toward their Master and Lord, with whom we too desire to share in faith and perseverance of love.[^v2-vi-m21]
+
+<!-- source: PA47 -->
+
+**In the same place.**
+
+In that place, even now, with the Lord's help, we hold solemn and crowded assemblies, especially on the day of his suffering. We also celebrate the memorials of those who suffered before, so that by outstanding examples the minds of those who follow may be stirred to the path of their predecessors.[^v2-vi-m22]
+
+## Question V. Did Mary, the Lord's mother, die or not, and was she assumed into heaven?
+
+Whether Mary should be invoked.
+
+**Answer.**
+
+**Epiphanius, Against Heresies, book 3, tome 2, heresy 78.**
+
+But certain people themselves also seem to have erred. Let them search the traces of the Scriptures, and they will certainly find neither Mary's death, nor whether she died or did not die, nor whether she was buried or not buried. And although John undertook a journey into Asia, Scripture nowhere says that he took the holy virgin away with him, but simply remained silent because of the miracle's excellence, lest it bring men's minds to astonishment. For I do not dare, but, reflecting, impose silence upon myself. For perhaps we may somewhere also find traces of that holy and blessed woman, just as neither is it granted to discover her death.[^v2-vi-m23]
+
+**In the same place.**
+
+Yet I do not define this altogether, and I do not say that she remained immortal; nor do I affirm whether she died. For Scripture went beyond the human mind and left it in suspense because of the precious and most excellent vessel, lest anyone come to suspect carnal things concerning her.[^v2-vi-m24]
+
+**In the same place.**
+
+Just as we say that we have heard this—that some were so daring that they cast themselves most readily into sin—so we were astonished when we again heard something else: namely, that others in turn are so foolish that, in treating of the holy ever-virgin herself, they strove and still strive to introduce her as God and are led by a certain frenzy and madness. For they report that certain women there in Arabia, from the regions of Thrace, introduced this vanity: to sacrifice a certain little cake in the name of the ever-virgin, assemble together, and attempt something beyond measure in the holy virgin's name, in a wicked and blasphemous undertaking, and to celebrate sacred rites in her name through women. All this is impious and wicked, alien to the preaching of the Holy Spirit, so that it is entirely a diabolical work and the doctrine of an unclean spirit.[^v2-vi-m25]
+
+**In the same place.**
+
+For whether the holy virgin died and was buried, her falling asleep is in honor, her death in chastity, and her crown in virginity; or whether she was taken away, as it is written, “A sword shall pass through her soul,”
+
+<!-- source: PA47-IA1 -->
+
+her glory is among the martyrs, and her holy body is in praises, through whom light arose for the world; or whether she remained—for it is not impossible for God to do all that he wills, and her end is known to no one—it is not fitting to worship the saints beyond what is proper, but to honor their Lord. Therefore let the error of the deceived cease.
+
+For Mary is not God, nor does she have her body from heaven, but from the conception of a man and a woman, yet ordained according to promise like Isaac. And let no one offer in her name, for he destroys his own soul. Nor, again, let anyone rage and insult the holy virgin. Far be it! For she was not joined to flesh after the Savior's birth, nor before his birth.[^v2-vi-m26]
+
+**In the same place, heresy 79.**
+
+Mary's body was indeed holy, yet not God. The virgin herself was indeed a virgin and honored, but was not given to us for adoration; rather, she herself adored him who was born from her in the flesh, but came from heaven, from the Father's bosom. For this reason the Gospel safeguards them, saying that the Lord himself said, “What concern is there for me and you, woman? My hour has not yet come.” Lest some should think the holy virgin more exceptional, he called her “woman,” as though prophesying what would occur on earth on account of these heretical sects, lest some, admiring the holy woman excessively, fall into this heresy and its ravings.[^v2-vi-m27]
+
+**In the same place.**
+
+For it is impossible for anyone on earth to be born outside human nature; this was fitting for him alone, and to him alone nature yielded. He, as the fashioner and one possessing power over the matter, formed himself from the virgin as from earth: he who descended from heaven, and God the Word put on flesh from the holy virgin. Yet this was not so that the virgin should be adored, nor to make her God, nor so that we should offer in her name, nor so that after so many ages he should display women as priests and sacrificers. It did not please God for this to be done in Solomon, nor in Mary.[^v2-vi-salomon][^v2-vi-m28]
+
+**In the same place.**
+
+Let Mary be held in honor; let the Father and Son and Holy Spirit be adored. Let no one adore Mary. I do not say a woman—indeed, not even a man: this mystery is reserved for God. Not even angels receive such glorification. Let what has been wrongly written in the hearts of the deceived be erased. Let desire for the tree be removed from their eyes; let the creature turn again to the Lord; let Eve with Adam show reverence, so that she may worship her God and not be led by the serpent's voice, but remain in God's commandment: “Do not eat of the tree.” And it was a tree; it does not err, but through the tree itself the disobedience of error occurred. Let no one eat of the error concerning holy Mary. For although the tree is beautiful, it is nevertheless not for food. Although Mary is most beautiful, holy, and honored, she is not for adoration.[^v2-vi-m29]
+
+**In the same place.**
+
+Let Mary be held in honor; let the Lord be adored. For the righteous present error to no one. God is not tempted by evils.[^v2-vi-m30]
+
 <!-- Editorial footnotes and original marginal annotations -->
 
 [^v2-pre-titus]: The title page cites Titus 2 without verse numbers; the passage is Titus 2:11–13. Its wording is translated as printed, including *illuxit* (“hath shone forth”), *salutifera omnibus hominibus* (“bringing salvation to all men”), and *illustrationem gloriae* (“the appearing of the glory”). Familiar English biblical phrasing is used where it agrees with this Latin; the Latin has not been replaced by another version.
@@ -2484,3 +3278,120 @@ Therefore let us pray, dearly beloved brothers, as God our master taught. It is 
 [^v2-ii-d-m39]: **Margin:** “Christ himself prescribed a form of praying, so that we may more easily be heard by the Father in the Son's words.”
 [^v2-ii-d-m40]: **Margin:** “The prayer given by the Son of God is most effective.”
 [^v2-ii-d-m41]: **Margin:** “We must pray in the Son's words, so that we may more effectively obtain what we ask from the Father, who recognizes his Son's words.”
+[^v2-iii-job]: The source prints “Job 2”; the quoted words correspond to Job 13:15. The printed citation is preserved.
+[^v2-iii-psalm35]: The source prints “Psalm 35.” This quotation corresponds to Psalm 33:9 in the Latin numbering, Psalm 34:8 in the KJV; the printed number is retained.
+[^v2-iii-auctoritati]: The image clearly prints *auctoritati*, a dative noun that leaves the construction irregular. “Pledging” follows *auctorati*, the reading in the [Latin comparison text of *To Scapula* 1](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Astoa0275.stoa003.opp-lat1%3A1/). This is an explicit interpretive repair, not a claim that *auctorati* is the printed reading.
+[^v2-iii-attribution]: The heading preserves Musculus's attribution to Augustine. *Questions on the Old and New Testament* is transmitted among pseudo-Augustinian writings and is commonly associated with Ambrosiaster; this heading does not independently authenticate Augustinian authorship.
+[^v2-iii-serpent]: The source's version of Genesis 3:15 speaks of guarding the head and heel. This differs consequentially from the KJV's reciprocal “bruise” wording; it is retained because the ensuing interpretation depends on protection of the head. Although the extract announces “two things,” Musculus prints only the first here.
+[^v2-iii-m01]: **Margin:** “A worthy utterance, which ought to be in the mouth of all the godly under the cross.”
+[^v2-iii-m02]: **Margin:** “One who fears to suffer cannot belong to him who suffered.”
+[^v2-iii-m03]: **Margin:** “The covenant of the godly with Christ is to be willing to suffer.”
+[^v2-iii-m04]: **Margin:** “In this life those stationed in the battle line must fight and must not succumb in the contests.”
+[^v2-iii-m05]: **Margin:** “That salvation is promised to those who persevere, not to those who begin, is explained by comparisons.”
+[^v2-iii-m06]: **Margin:** “Under temptation let us not depart from the fear of God; let us seek help from the Lord alone, who gives the most ample rewards after labor.”
+[^v2-iii-m07]: **Margin:** “The stronger we are under the cross, the weaker Satan is, and conversely.”
+[^v2-iii-m08]: **Margin:** “Under persecution we should imitate the serpent, which exposes its whole body and wraps up and covers only its head.”
+[^v2-iii-m09]: **Margin:** “With the serpent's prudence let us expose our whole selves to blows, preserving faith intact.”
+[^v2-iii-m10]: **Margin:** “God mingles bitterness with felicities so that faith may be awakened.”
+[^v2-iv-kings]: The source prints *2 Reg.* in both entries. Hiram's blessing and Solomon's temple prayer occur in 1 Kings 5 and 8 in modern English numbering, corresponding to 3 Kings in the traditional Latin arrangement. The printed labels are preserved. The earlier “1 Kings 2” is the Latin designation corresponding to 1 Samuel 2.
+[^v2-iv-chronicles]: The source clearly prints *1 Par. 79*. The passage is 1 Chronicles 29:10; the impossible printed chapter number is retained and disclosed.
+[^v2-iv-lepers]: The source places “son of David” in the lepers' appeal. Luke 17:13 instead has “Jesus, Master.” The wording actually quoted by Musculus is retained.
+[^v2-iv-meditations]: The heading retains the source's attribution. The *Meditations* transmitted under Augustine's name are pseudo-Augustinian; the label does not authenticate his authorship.
+[^v2-iv-colossians]: The source prints “chapter 7,” although Colossians has four chapters. That citation label is retained rather than silently replaced.
+[^v2-iv-psalm32]: The heading correctly identifies Augustine's exposition of Psalm 32, second exposition, first discourse, §3. Within that exposition he quotes Latin Psalm 33:2, KJV Psalm 34:1. See the [Latin text](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_042_testo.htm).
+[^v2-iv-multi]: Musculus prints only *quia multi*, retained here. The [Augustine comparison text](https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_042_testo.htm) adds *nec tunc*: “because many do not [praise God] even then.” That omitted qualification is not silently restored.
+[^v2-iv-job]: The source includes “as it pleased the Lord, so it has been done” in Job 1:21. This Latin addition is absent from the KJV and is retained here.
+[^v2-iv-m01]: **Margin:** “For all his benefits God requires nothing else from us than gratitude of mind.”
+[^v2-iv-m02]: **Margin:** “Ingratitude made the lepers unhappy; and therefore God mercifully denies the ungrateful what they ask, lest by ingratitude they heap greater evils upon themselves.”
+[^v2-iv-m03]: **Margin:** “Gratitude, by which one returns to God, makes the Samaritan happy.”
+[^v2-iv-m04]: **Margin:** “No gratitude can attain to the greatness of God's benefits.”
+[^v2-iv-m05]: **Margin:** “We are debtors to God in the sacrifice of praise because of his infinite benefits.”
+[^v2-iv-m06]: **Margin:** “Thanks must be given to God in prosperity and adversity.”
+[^v2-iv-m07]: **Margin:** “True gratitude is to give thanks even under the cross.”
+[^v2-iv-m08]: **Margin:** “It is excellent to give thanks to God in adversity, not in prosperity.”
+[^v2-iv-m09]: **Margin:** “God must be blessed at all times, that is, in prosperity and adversity.”
+[^v2-iv-m10]: **Margin:** “We ought to be grateful to God when he caresses, corrects, and scourges.”
+[^v2-iv-m11]: **Margin:** “Why God must be praised in benefits and terrors.”
+[^v2-iv-m12]: **Margin:** “Before every action, when we rise in the morning, thanks must be given to God for the nighttime benefits he has bestowed.”
+[^v2-iv-m13]: **Margin:** “The benefits God grants us while we sleep, and how we ought to be grateful for them.”
+[^v2-iv-m14]: **Margin:** “The birds teach that God should be praised morning and evening and throughout life.”
+[^v2-iv-m15]: **Margin:** “How great is human blindness in not giving thanks for infinite benefits, when animals are grateful even for cheap food.”
+[^v2-v-exodus]: The source prints “Exodus 2.” Exodus 20 would suit this collection, but no zero is visible; the printed pointer is retained.
+[^v2-v-saul]: The source prints “1 Paralipomenon 12”; Saul's consultation and death occur in 1 Chronicles 10:13–14. The printed number is preserved.
+[^v2-v-kings]: The source's Kings labels are retained throughout, including the repeated chapter 11 and “2 Kings 27,” which does not fit the traditional Latin four-book arrangement (2 Kings = 2 Samuel). The Saul entry clearly uses that Latin arrangement; other pointers may mix numbering or contain errors. They are not silently harmonized.
+[^v2-v-habakkuk]: Musculus's shortened quotation places both imperatives with the wood; Habakkuk 2:19 in the KJV distinguishes the appeal to wood from the appeal to the dumb stone. His quoted wording is retained.
+[^v2-v-questions]: The headings retain Musculus's attribution to Augustine. The *Questions on the Old and New Testament* are pseudo-Augustinian and commonly associated with Ambrosiaster; the labels do not authenticate Augustine's authorship.
+[^v2-v-names]: The unusual printed forms “Oresilaus” and “Anulcas” are retained here rather than silently replaced by forms from another edition.
+[^v2-v-tripartite]: “Hegesippus” is the attribution printed in Musculus's heading. The *Tripartite History* is the compilation associated with Cassiodorus and Epiphanius Scholasticus; this heading is not an authentication of Hegesippus's authorship. The margin identifies the emperor as Constantine, and that identification too is retained as source wording.
+[^v2-v-m01]: **Margin:** “From where the error of idolatry took its beginning.”
+[^v2-v-m02]: **Margin:** “From where idols originated.”
+[^v2-v-m03]: **Margin:** “Idolatry originated from the devil, who sought on earth the divinity denied him in heaven.”
+[^v2-v-m04]: **Margin:** “The origin of idols.”
+[^v2-v-m05]: **Margin:** “The Greeks offered the honor of gods to the most shameful men.”
+[^v2-v-m06]: **Margin:** “How idolatry spread from a few to many.”
+[^v2-v-m07]: **Margin:** “From where the Egyptians' greatest god had his origin.”
+[^v2-v-m08]: **Margin:** “The origin of idolatry.”
+[^v2-v-m09]: **Margin:** “The vanity of those who cast nativities is demonstrated by an example.”
+[^v2-v-m10]: **Margin:** “Nothing is so contrary to Christians as devoting themselves to the art of astrology.”
+[^v2-v-m11]: **Margin:** “The art of astrology must be shunned by Christians.”
+[^v2-v-m12]: **Margin:** “Astrology establishes Stoic fate and makes God the author of evils.”
+[^v2-v-m13]: **Margin:** “Astrological fates overthrow all Christianity and establish God as the author of evils.”
+[^v2-v-m14]: **Margin:** “Foretellers of fate are tellers of falsehood.”
+[^v2-v-m15]: **Margin:** “If the astrologers' assertions are true, then in evils God must be accused, not we.”
+[^v2-v-m16]: **Margin:** “The different natures of twins overthrow the foundation of the art of astrology.”
+[^v2-v-m17]: **Margin:** “Those who think the stars determine what is done must not be heard.”
+[^v2-v-m18]: **Margin:** “Those who cast nativities do an injury to heaven.”
+[^v2-v-m19]: **Margin:** “Those who cast nativities abolish God's judgment.”
+[^v2-v-m20]: **Margin:** “The Gentiles have the greatest disagreement among themselves concerning their gods. Therefore it must not be blamed that we do not worship the same gods as they.”
+[^v2-v-m21]: **Margin:** “Hesiod and Homer first sang the generation of the gods.”
+[^v2-v-m22]: **Margin:** “Even the brutes, having one leader, testify that one God, not many, must be worshiped.”
+[^v2-v-m23]: **Margin:** “Blessedness consists not in a creature but in the Creator alone.”
+[^v2-v-m24]: **Margin:** “Why idols must not be worshiped.”
+[^v2-v-m25]: **Margin:** “Constantine's memorable deed against the worship of idols.”
+[^v2-v-m26]: **Margin:** “Numa placed no images in temples.”
+[^v2-v-m27]: **Margin:** “The Romans' decree that no god should be consecrated unless approved by the senate.”
+[^v2-v-m28]: **Margin:** “Why the Romans, although they received the gods of all the nations they conquered, were unwilling to receive Christ.”
+[^v2-v-m29]: **Margin:** “The Romans can offer no reason why they did not receive Christ into the number of the gods.”
+[^v2-v-m30]: **Margin:** “Why the diabolical spirit fell silent after Christ was born.”
+[^v2-v-m31]: **Margin:** “Augury is foolish.”
+[^v2-v-dreams]: “Observe dreams” translates the printed *observabitis somnia*. Leviticus 19:26 in the KJV instead reads “observe times”; the Latin witness's wording is retained.
+[^v2-v-cyprian-opening]: The first three clauses reproduce a defective title-like opening: *quod credentibus datum sit* has no expressed subject. The manuscript and printed variants are recorded in the [CSEL edition's apparatus](https://upload.wikimedia.org/wikipedia/commons/2/2d/Corpus_scriptorum_ecclesiasticorum_latinorum_%28IA_corpusscriptorum0003unse_q8n0%29.pdf#page=27). The fuller title mentions salvation given through Christ; that missing wording has not been inserted into Musculus's extract.
+[^v2-v-truth]: The print reads the defective *veri de terra orta est*. “Truth” makes the evident repair *veritas*, corresponding to Latin Psalm 84:12 (KJV 85:11); the repair is disclosed here.
+[^v2-v-confession-gap]: Musculus's text jumps from *caro &* to *syderum creator & ordinator*, omitting the clause that assigns blame to the Creator. The bracketed words supply that required sense; the [Latin comparison text of Confessions 4.3.4](https://www.augustinus.it/latino/confessioni/conf_04_libro.htm) contains the missing contrast explicitly. The remaining omitted description of human flesh has not been imported.
+[^v2-v-separated]: Musculus prints *non separatur*, “is not separated,” retained in the translation. The [comparison text of On the Harmony of the Gospels 1.17.25](https://www.augustinus.it/latino/consenso_evangelisti/consenso_evangelisti_1_libro.htm) reads *non superatur*, “is not overcome,” which gives the expected argument.
+[^v2-vi-john14]: The source has *per Filium*, “through the Son,” rather than the KJV's “in the Son” at John 14:13, and *per nomen meum*, “through my name,” in the next sentence. Its wording is retained.
+[^v2-vi-spirit]: The heading preserves Musculus's attribution. *On the Spirit and the Soul* is a medieval pseudo-Augustinian work; the heading does not establish Augustine's authorship.
+[^v2-vi-sentence]: The printed *per incommutabilem divinae sententiae* is grammatically incomplete. “By an unchangeable divine sentence” renders the evident sense without pretending that a missing noun is printed.
+[^v2-vi-faustus]: This extract is Faustus's accusation against Christians, quoted in Augustine's work, not Augustine's own assertion. The printed attribution to the containing work is preserved. The speaker is confirmed in the [Latin text of Against Faustus 20.4–5](https://www.augustinus.it/latino/contro_fausto/libro_20_testo.htm).
+[^v2-vi-salomon]: The source clearly prints *in Salomone*, translated “in Solomon.” This unexpected name is retained rather than silently replaced.
+[^v2-vi-m01]: **Margin:** “The state of the saints after departure from the body.”
+[^v2-vi-m02]: **Margin:** “Whether the departed know what takes place here.”
+[^v2-vi-m03]: **Margin:** “The saints neither see nor hear what takes place in this life.”
+[^v2-vi-m04]: **Margin:** “The departed saints help us by their prayers.”
+[^v2-vi-m05]: **Margin:** “None of the saints should be adored.”
+[^v2-vi-m06]: **Margin:** “We are commanded to strive toward the Creator, not a creature, so that we may become blessed.”
+[^v2-vi-m07]: **Margin:** “Neither the saints nor their images should be worshiped.”
+[^v2-vi-m08]: **Margin:** “The saints do not wish divine worship to be rendered to them.”
+[^v2-vi-m09]: **Margin:** “The saints cannot offer any aid of mercy.”
+[^v2-vi-m10]: **Margin:** “No one has ever been justified in the saints.”
+[^v2-vi-m11]: **Margin:** “No one justifies except Christ.”
+[^v2-vi-m12]: **Margin:** “The saints do not need our glorification.”
+[^v2-vi-m13]: **Margin:** “What the veneration of saints was in Cyril's time.”
+[^v2-vi-m14]: **Margin:** “The Greeks also celebrated in perpetual remembrance those who died for their country.”
+[^v2-vi-m15]: **Margin:** “How saints should be venerated.”
+[^v2-vi-m16]: **Margin:** “What the veneration of saints ought to be.”
+[^v2-vi-m17]: **Margin:** “What the veneration of saints ought to be.”
+[^v2-vi-m18]: **Margin:** “Abuse of the veneration of saints.”
+[^v2-vi-m19]: **Margin:** “How the memory of martyrs should be celebrated.”
+[^v2-vi-m20]: **Margin:** “Abuses of the ancients in the veneration of saints.”
+[^v2-vi-m21]: **Margin:** “Christ alone should be worshiped, but martyrs should be honored as disciples.”
+[^v2-vi-m22]: **Margin:** “Let the veneration of saints be for the sake of imitation.”
+[^v2-vi-m23]: **Margin:** “Whether Mary, the Lord's mother, died or not.”
+[^v2-vi-m24]: **Margin:** “Why nothing concerning Mary's death is handed down in Scripture.”
+[^v2-vi-m25]: **Margin:** “Mary should not be invoked.”
+[^v2-vi-m26]: **Margin:** “Whether Mary died or was translated, she should not be invoked.”
+[^v2-vi-m27]: **Margin:** “The Lord's mother is indeed most holy, yet not given for adoration.”
+[^v2-vi-m28]: **Margin:** “Although Mary is the mother of the Son of God, she should nevertheless not be adored.”
+[^v2-vi-m29]: **Margin:** “Mary should not be adored, although she is holy and honored.”
+[^v2-vi-m30]: **Margin:** “Let Mary be held in honor, but not adored.”
+[^v2-vi-heresy29]: The enlarged print clearly reads “heresy 29,” independently checked by a second reader. The passage concerns the material usually numbered 79; the printed label is preserved.

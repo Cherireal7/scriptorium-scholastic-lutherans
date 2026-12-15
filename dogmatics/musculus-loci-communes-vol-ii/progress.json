@@ -9,9 +9,9 @@
   "source_images_acquired": 462,
   "raw_ocr_files": 462,
   "physical_book_completeness": "not yet fully audited",
-  "traversed_source_identifiers": 76,
-  "source_sequence_percent": 16.45,
-  "remaining_source_identifiers": 386,
+  "traversed_source_identifiers": 104,
+  "source_sequence_percent": 22.51,
+  "remaining_source_identifiers": 358,
   "metric_caveat": "Image-sequence coverage includes separately accounted blank/duplicate captures; not a word count or publication-readiness percentage.",
   "integrated_source_images": [
     "PP1",
@@ -86,7 +86,35 @@
     "PA32",
     "PA32-IA1",
     "PA33",
-    "PA33-IA1"
+    "PA33-IA1",
+    "PA34",
+    "PA34-IA1",
+    "PA35",
+    "PA35-IA1",
+    "PA36",
+    "PA36-IA1",
+    "PA37",
+    "PA37-IA1",
+    "PA38",
+    "PA38-IA1",
+    "PA39",
+    "PA39-IA1",
+    "PA40",
+    "PA40-IA1",
+    "PA41",
+    "PA41-IA1",
+    "PA42",
+    "PA42-IA1",
+    "PA43",
+    "PA43-IA1",
+    "PA44",
+    "PA44-IA1",
+    "PA45",
+    "PA45-IA1",
+    "PA46",
+    "PA46-IA1",
+    "PA47",
+    "PA47-IA1"
   ],
   "nontext_or_duplicate_captures": {
     "PP2": "blank verso with show-through",
@@ -112,6 +140,42 @@
       "labelled_scripture_entries": 105,
       "scripture_entry_caveat": "Also preserves unlabelled continuations and bare directions.",
       "outline_items": 17
+    },
+    {
+      "number": "III",
+      "title": "Hope and Confidence in God; Perseverance in Faith; Constancy, etc.",
+      "questions": 5,
+      "extracts": 10,
+      "marginal_annotations": 10,
+      "labelled_scripture_entries": 27,
+      "outline_items": 5
+    },
+    {
+      "number": "IIII",
+      "title": "Thanksgiving; Praise of the Divine Name; Gratitude toward God",
+      "questions": 4,
+      "extracts": 15,
+      "marginal_annotations": 15,
+      "labelled_scripture_entries": 24,
+      "outline_items": 4
+    },
+    {
+      "number": "V",
+      "title": "Idolatry, Magic, Astrology",
+      "questions": 6,
+      "extracts": 34,
+      "marginal_annotations": 31,
+      "labelled_scripture_entries": 34,
+      "outline_items": 6
+    },
+    {
+      "number": "VI",
+      "title": "Invocation of Saints",
+      "questions": 5,
+      "extracts": 31,
+      "marginal_annotations": 30,
+      "labelled_scripture_entries": 5,
+      "outline_items": 5
     }
   ],
   "integrated_question_sequence": [
@@ -138,7 +202,27 @@
     "XIIII",
     "XV",
     "XVI",
-    "XVII"
+    "XVII",
+    "I",
+    "II",
+    "III",
+    "IIII",
+    "V",
+    "I",
+    "II",
+    "III",
+    "IIII",
+    "I",
+    "II",
+    "III",
+    "IIII",
+    "V",
+    "VI",
+    "I",
+    "II",
+    "III",
+    "IIII",
+    "V"
   ],
   "preliminaries": "Title, complete dedication dated13January1563, all28author-catalogue entries; separate scan comparison complete.",
   "comparison_records": [
@@ -149,20 +233,23 @@
     "audit/invocation-a.md",
     "audit/invocation-b.md",
     "audit/invocation-c.md",
-    "audit/invocation-d.md"
+    "audit/invocation-d.md",
+    "audit/locus-03.md",
+    "audit/locus-04.md",
+    "audit/locus-05.md",
+    "audit/locus-06.md"
   ],
   "citation_audit": "Selective consequential comparisons complete for current batch; other historical references and printed anomalies remain disclosed.",
   "final_formatting_and_exports": "not started for this incomplete volume",
   "next": {
-    "image": "PA34",
-    "locus": "III",
-    "heading": "Spes et confidentia in Deum. Perseverantia in fide. Constantia, etc.",
-    "start": "Begin chapter title, five-part outline, then complete Scripture collection. No Locus III text has yet been inserted.",
-    "first_outline_incipit": "Pactum inter Christum & suos, pati velle"
+    "image": "PA48",
+    "locus": "VII",
+    "heading": "Heresies",
+    "start": "Active translating agent owns VII\u2013VIII; do not duplicate. Integrate its completed stages when comparisons pass."
   },
-  "last_translated_words": "si petamus ipsius oratione?",
-  "active_staging": "All eight initial tranches integrated. No agent has an unfinished assigned translation. Local work/ files are ignored historical stages; canonical master controls continuation.",
-  "words_including_notes": 46223,
-  "footnote_definitions": 378,
-  "master_sha256": "ff967135897ef175eddf4b20361e97e4ea70226dd8a4b38bc7bc1ca4fdf40379"
+  "last_translated_words": "Deus malis non tentatur.",
+  "active_staging": "Finish-all run active: III\u2013VI newly integrated; VII\u2013VIII, XII\u2013XV, XVIII\u2013XX in progress. IX\u2013XI, XVI\u2013XVII and XXVIII\u2013XXIX completed in local staging with separate audits. Parent translating original indexes. XXI\u2013XXVII to be assigned as agents finish.",
+  "words_including_notes": 61801,
+  "footnote_definitions": 495,
+  "master_sha256": "154acbac6ea8e2ed2ae67a70a3b57c696fa8e195893d40d899e4f8d974faa52d"
 }

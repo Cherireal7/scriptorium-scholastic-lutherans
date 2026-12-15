@@ -4,7 +4,7 @@ Updated 2026-12-15. This file is an index to the detailed tranche reports and re
 
 ## Whole-volume work still required
 
-- Translate Loci III–XXIX and both original indexes. The next source is PA34, **III. Spes et confidentia in Deum ...**, beginning with its five-part outline and Scripture collection.
+- Complete the remaining loci VII–XXIX and both original indexes; current active assignments and completed stages are in HANDOFF.md and progress.json. Loci III–VI are integrated.
 - Reconcile the complete physical scan sequence, duplicates, blank leaves, printed foliation errors, and any missing text. All 462 digital identifiers are acquired, but that does not establish completeness of the physical book. Viewer PA211/PA212 belong to unnumbered index matter.
 - Complete the volume's final comparison and formatting review. No final PDF/DOCX or whole-volume certification exists.
 - Carry forward unresolved intermediary editions and attributions. Selective consequential citation checks are required; exhaustive historical bibliography must not indefinitely prevent delivery when uncertainties are honestly disclosed.
@@ -21,3 +21,7 @@ Updated 2026-12-15. This file is an index to the detailed tranche reports and re
 - **II, Questions V–XVII:** detailed source and citation caveats are recorded in invocation-c.md and invocation-d.md and in the corresponding footnotes. Preserve those records when continuing or building the edition. The source's VolumeI cross-reference is an abbreviation to be preserved, not permission to invent or duplicate an omitted passage.
 
 Every translated portion has a separate comparison report specifying the actual extent of its review. Mechanical validation cannot replace those comparisons. Printed variants belong in reader-facing notes as well as in these audit records.
+
+## Recovered source gap and additional comparisons
+
+Primary PA50-IA1 repeats49v; the missing50v has been recovered in the same1563edition, Regensburg bsb11059676 image00110, with both cross-page joins confirmed. It is being translated in VII. Clean Regensburg index images431–458 are available to read original references obscured by later blue annotations. See each new locus audit for consequential variants and remaining bibliographical uncertainties.
